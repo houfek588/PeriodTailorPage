@@ -1,0 +1,23 @@
+id: '014'
+list: '14'
+strana: recto
+sken: 76
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo de paño. ✠ bbbbqo. | bb.
+  cs: Krátký plášť {Ferreruelo} ze sukna (bbbbqo. = 4⅜ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_076_obr_1_ferreruelo_pano_4p375.jpg
+  popis: |-
+    Střihový plán krátkého pláště ze sukna šíře 2 vary: vlevo velký hlavní díl ze dvou polovin (A) s tečkovaně vyznačeným výkrojem krku a malým půlkruhovým límcem dole, u obou polovin šifra BMO (1⅝ vary); vpravo vedle sebe boční klíny (A, C). Pod plánem měřítko s písmeny C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo de paño que tenga de bara de Castilla quatro baras quarta y ochauo, es necessario cortalle al reues, como los demas manteos, porque no salgan seualos en la pieça de la cama; y de la parte de nuestra mano yzquierda sale el cuello, y el arbol de dicho ferreruelo; y de la parte de nuestra mano derecha salen las camas al lado la vna de la otra. Tiene de paño de bara de Valencia quatro baras: y de bara de Aragon quatro baras y media menos tres dedos: y de Cataluña la mitad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště ze sukna, na který je třeba po kastilské vaře čtyři vary, čtvrtina a osmina, je nutné stříhat jej obráceně jako ostatní pláště {manteos}, aby na přířezu bočního klínu nevycházely zkosené okraje {seualos}.[^1] Na straně po naší levé ruce vyjde límec {cuello} a hlavní díl {arbol} pláště a na straně po naší pravé ruce boční klíny {camas} jeden vedle druhého. Podle valencijské vary je sukna třeba čtyři vary, podle aragonské čtyři vary a půl bez tří prstů a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu {traça} to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: K nejasnému slovu „seualos“ viz poznámku na [[010|listu 10]].

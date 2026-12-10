@@ -1,0 +1,21 @@
+id: '049'
+list: '49'
+strana: recto
+sken: 111
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa y ropilla de paño. ✠ Vqo. | bb.
+  cs: |-
+    Plášť {Capa} a svrchní kabátec {ropilla} ze sukna (Vqo. = 5⅜ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_111_obr_1_capa_ropilla_pano_49.jpg
+  popis: |-
+    Střihový plán pláště s kápí a svrchního kabátce ze sukna širokého 2 vary (spotřeba 5⅜ vary). Vlevo hlavní díl pláště s obloukem vyznačeným tečkovanou čarou (A), vpravo druhá polovina pláště a mezi nimi kápě a díly svrchního kabátce; pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská a aragonská, viz [[023|fol. 23]]) označené C, B, A. Šifry v nákresu: BQIII (1¼ vary a tři prsty – délka pláště), MI, O, M, S, OT, MIII, BQ, TT.
+- typ: odstavec
+  de: |-
+    Para cortar esta capa y ropilla de paño, que tenga de bara de Castilla cinco baras quarta, y ochauo, y de largo bara quarta y tres dedos, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol de la capa, y debaxo sale la capilla, haldas delanteras, quartos delanteros, collares, y mangas, y de las orillas salen las camas, haldas traseras, y espalda, y de los medios salen recaudos para dicha ropilla. Tiene de paño de bara de Valencia cinco baras: y de bara de Aragon cinco baras dos tercios: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento plášť a svrchní kabátec ze sukna, na který je třeba pět kastilských var, čtvrt a osmina, přičemž plášť má na délku varu, čtvrt a tři prsty, je nutné rozprostřít sukno podélně; po naší levé ruce vychází hlavní díl pláště a pod ním vychází kápě {capilla}, přední šosy {haldas}, přední díly, límce a rukávy, od okrajů látky vycházejí boční klíny {camas}, zadní šosy a zadní díl a ze zbytků mezi díly vycházejí drobné díly a doplňky pro řečený svrchní kabátec. Sukna je valencijskou varou pět var, aragonskou pět a dvě třetiny vary a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle téhož střihu.

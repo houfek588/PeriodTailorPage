@@ -1,0 +1,60 @@
+id: tab-10
+list: tabule 10
+strana: recto
+sken: 318
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Saya grande de terciopelo, o damasco, con mangas con punta al vso de Valencia, y mangas redondas. XXbb. | tt.
+  cs: |-
+    Velké dámské šaty {Saya grande} ze sametu {terciopelo} nebo damašku {damasco} se špičatými rukávy po valencijském způsobu a s kulatými rukávy[^1] (XXbb. = 22 var | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_318_obr_1_saya_grande_terciopelo.jpg
+  popis: |-
+    Střihový plán k 1. střihu: velké dámské šaty (saya grande) ze sametu nebo damašku z hedvábí širokého ⅔ vary, přeloženého na polovinu (22 var). Vlevo přední díl, přední klíny, špičatý rukáv a límec, dál velké klíny šatů (lomené čáry vyznačené tečkami), vpravo spodní díl a kulaté rukávy, díly živůtku a drobné díly; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. B, C, T, a, qB, BBBC, BTT, BM; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar esta saya grande de terciopelo, o damasco, que tenga de bara de Castilla veynte y dos baras, y de largo bara y media, es necessario trastrocar dicha seda, y doblar la metad de las baras sobre la otra metad, a pelo y lauor, si lauor tuuiere, y de la parte de nuestra mano yzquierda sale la delantera de esta saya, cuchillos delanteros, vna manga con punta, cuello, tablas de mangas, cuchillos grandes de saya, recuchillo de cuchillo grande, la otra manga con punta, y encima la halda de la saya, y encima la halda de la saya salen las mangas, quartos delanteros, y traseros de cuera de saya, y de los medios salen recaudos para dicha saya. Esta traça me pidio en mi examen Iuan Alonso en compañia de los veedores y examinadores de la Corte, y Villa de Madrid. Lleua de seda de bara de Valencia veynte baras: y de bara de Aragon veynte y dos baras y dos tercias: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení těchto velkých dámských šatů ze sametu nebo damašku, na které je třeba po kastilské vaře dvacet dvě vary a na délku vara a půl, je nutné uvedené hedvábí obrátit {trastrocar} a přeložit polovinu var přes druhou polovinu, po vlasu a po vzoru, má-li vzor. Na straně po naší levé ruce vyjde přední díl těchto šatů, přední klíny {cuchillos}, jeden špičatý rukáv, límec {cuello}, pruhy {tablas} rukávů, velké klíny šatů, podklín {recuchillo} velkého klínu, druhý špičatý rukáv a nad nimi spodní díl {halda} šatů; nad spodním dílem šatů vyjdou rukávy a přední a zadní díly živůtku {cuera} šatů a z prostředních zbytků vyjdou drobné díly {recaudos} pro tyto šaty. Tento střih ode mne při mé mistrovské zkoušce {examen} žádal Iuan Alonso spolu s ohledači {veedores} a zkoušejícími {examinadores} dvora a města Madridu. Hedvábí se spotřebuje podle valencijské vary dvacet var, podle aragonské vary dvacet dvě vary a dvě třetiny a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Saya de seda de media halda para muger. ✠ Xbbbs. | tt.
+  cs: |-
+    Hedvábné dámské šaty {Saya} s poloviční vlečkou {media halda} pro ženu (Xbbbs. = 13⅙ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_318_obr_2_saya_seda_media_halda.jpg
+  popis: |-
+    Střihový plán ke 2. střihu: hedvábné dámské šaty s poloviční vlečkou z hedvábí širokého ⅔ vary, přeloženého na polovinu po šíři (13⅙ vary). Vlevo přední díly, zadní podklíny a přířezy pruhů rukávů, dál přední a velké zadní klíny (lomené čáry vyznačené tečkami), vpravo pruh rukávu, spodní díl, kulatý rukáv, díly živůtku a límec; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. B, C, T, a, o, qB, BBS, BBO, BM; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar esta saya de seda, que tenga de bara de Castilla treze baras y sesma, y de largo bara y media, y de largo de halda dos baras y sesma, es necessario doblar la metad de la seda encima la otra metad a lo ancho, a flor, y lauor, si lauor tuuiere, y de la parte de nuestra mano yzquierda salen los delanteros de la saya, recuchillos traseros, pieças de tablas de mangas, cuchillos delanteros, cuchillos traseros grandes, tabla de manga, halda de saya, manga redonda, quartos delanteros y traseros, y cuello de esta dicha saya. Esta traça me pidio en mi examen Mateo Puello Arias, en compañia de los veedores y examinadores de la Corte y Villa de Madrid. Lleua de seda de bara de Valencia doze baras: y de bara de Aragon catorze baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení těchto hedvábných šatů, na které je třeba po kastilské vaře třináct var a šestina, na délku vara a půl a na délku spodního dílu {halda} dvě vary a šestina, je nutné přeložit polovinu hedvábí přes druhou polovinu po šíři, po květech a po vzoru, má-li vzor. Na straně po naší levé ruce vyjdou přední díly šatů, zadní podklíny, přířezy {pieças} pruhů rukávů, přední klíny, velké zadní klíny, pruh rukávu, spodní díl šatů, kulatý rukáv, přední a zadní díly [živůtku] a límec těchto šatů. Tento střih ode mne při mé zkoušce žádal Mateo Puello Arias spolu s ohledači a zkoušejícími dvora a města Madridu. Hedvábí se spotřebuje podle valencijské vary dvanáct var, podle aragonské vary čtrnáct var a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Ropa, vasquiña, y jubon de terciopelo para niña. ✠ Vbbb. | tt.
+  cs: |-
+    Svrchní šat {Ropa}, svrchní sukně {vasquiña} a kabátec {jubon} ze sametu pro dívku (Vbbb. = 8 var | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_318_obr_3_ropa_vasquina_jubon_nina.jpg
+  popis: |-
+    Střihový plán ke 3. střihu: svrchní šat, svrchní sukně a kabátec ze sametu pro dívku z hedvábí širokého ⅔ vary (8 var). Vlevo přední díly svrchního šatu a límce, dál zadní klíny svrchní sukně, pruhy rukávů a rukávy, zadní díl sukně a zadní díly šatu, vpravo rukávy kabátce, přední díl sukně a na konci přední a zadní díly kabátce; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, B, C, M, T, IT, MO, MII, IBq, BI; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa, vasquiña, y jubon de terciopelo para niña, que tenga de bara de Castilla ocho baras, y de largo bara y quarta menos vn dedo, y la vasquiña vna bara, es necessario trastrocar la seda, y metella a flor, y lauor si lauor tuuiere, y de la parte de nuestra mano yzquierda salen los quartos delanteros de la ropa, y collares, cuello de ropa, cuchillos traseros de vasquiña, tablas de mangas, y mangas, cuello de jubon, trasera de vasquiña, quartos traseros de ropa, mangas de jubon, delantera de vasquiña con vna pieça que va apuntada encima los quartos traseros de la ropa, quartos delanteros y traseros de jubon al cabo de la seda a la parte de nuestra mano drecha, y de los medios salen recaudos para esta dicha ropa, y vasquiña. Esta traça me pidio en mi examen Pedro Gonçalez veedor mayor de la Corte. Lleua de bara de Valencia siete baras quarta y ochauo: y de bara de Aragon ocho baras y media: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça. Este fue el examen que hize en la Corte, por ocasion del presente libro, quando fui a examinalle, y pedir licencia a su Magestad para imprimille.
+  cs: |-
+    Pro vystřižení tohoto svrchního šatu, svrchní sukně a kabátce ze sametu pro dívku, na které je třeba po kastilské vaře osm var, na délku vara a čtvrt bez jednoho prstu a na svrchní sukni jedna vara, je nutné hedvábí obrátit a položit je po květech a po vzoru, má-li vzor. Na straně po naší levé ruce vyjdou přední díly svrchního šatu a límce {collares}, límec šatu, zadní klíny svrchní sukně, pruhy rukávů a rukávy, límec kabátce, zadní díl svrchní sukně, zadní díly svrchního šatu, rukávy kabátce, přední díl svrchní sukně s jedním přířezem, který je připojen nad zadními díly svrchního šatu, a na konci hedvábí po naší pravé ruce přední a zadní díly kabátce; z prostředních zbytků vyjdou drobné díly pro tento svrchní šat a svrchní sukni. Tento střih ode mne při mé zkoušce žádal Pedro Gonçalez, vrchní ohledač {veedor mayor} dvora. Spotřebuje se podle valencijské vary sedm var, čtvrtina a osmina, podle aragonské vary osm var a půl a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var. To byla zkouška, kterou jsem vykonal u dvora kvůli této knize, když jsem ji šel dát přezkoumat a žádat Jeho Veličenstvo o povolení ji vytisknout.
+- typ: odstavec
+  de: LAVS DEO.
+  cs: Chvála Bohu.[^2]
+poznamky:
+- n: 1
+  text: |-
+    V tisku je u tohoto nadpisu jen šifra bez křížku; nadpis zabírá celou šíři řádku.
+- n: 2
+  text: |-
+    Závěrečná formule knihy, vytištěná uprostřed pod posledním odstavcem tohoto listu (signatura Q 6). V digitalizaci následuje tento list až po [[tab-11|tabuli 11]], v tisku však stál za ní: kustos „Saya“ na konci tabule 11 navazuje na první nadpis této tabule („Saya grande…“). Tabule 10 je tedy poslední list knihy.

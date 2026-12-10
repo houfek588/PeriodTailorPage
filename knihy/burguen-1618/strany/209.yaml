@@ -1,0 +1,20 @@
+id: '209'
+list: '209'
+strana: recto
+sken: 271
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manto de paño de la orden de S. Geronymo por otra traça. qVb. | bb.
+  cs: Plášť {Manto} ze sukna {paño} řádu sv. Jeronýma podle jiného střihu {traça} (qVb. = 5¾ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_271_obr_1_manto_geronymo_otra.jpg
+  popis: |-
+    Střihový plán jeronymitského pláště ze sukna šíře 2 vary podle druhého střihu: vlevo velký hlavní díl s tečkovanou čárou přehybu a obloukovým spodním okrajem, u přehybu šrafovaný půlkruhový výkroj (šifra BTT = 1⅔ vary, délka pláště), vpravo škapulíř (BTT), boční klíny, jejich přířezy a kápě (šifry qo, m; písmena a, c, o). Šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar este manto de paño de la orden de San Geronymo, que tenga de bara de Castilla seys baras menos quarta, y de largo bara y dos tercias, es necessario tender el paño a lo largo, y a lo ancho, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo del arbol sale el escapulario, camas, pieças de camas, y capilla, y de la despuntadura delantera sale vna pieça de las camas. Lleua de paño de bara de Valencia cinco baras y quarta: y de bara de Aragon seys baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento plášť ze sukna řádu sv. Jeronýma, na nějž podle kastilské vary připadá šest var bez čtvrti a jehož délka je vara a dvě třetiny, je třeba rozprostřít sukno do délky i do šíře. Po naší levé ruce vyjde hlavní díl {arbol}, pod hlavním dílem škapulíř {escapulario}, boční klíny {camas}, přířezy bočních klínů a kápě {capilla} a z předního odstřižku {despuntadura} jeden přířez bočních klínů. Sukna spotřebuje podle valencijské vary pět var a čtvrt, podle aragonské vary šest var a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

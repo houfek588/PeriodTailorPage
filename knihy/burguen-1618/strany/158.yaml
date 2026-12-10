@@ -1,0 +1,23 @@
+id: '158'
+list: '158'
+strana: recto
+sken: 220
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Vasquiña de damasco, o terciopelo. ✠ Vbbm. | tt.
+  cs: Svrchní sukně {Vasquiña} z damašku nebo sametu (Vbbm. = 7½ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_220_obr_1_vasquina_damasco_158.jpg
+  popis: |-
+    Střihový plán svrchní sukně z damašku nebo sametu (fol. 158): hedvábí rozložené po délce; vlevo a uprostřed zadní a přední díl narýsované podle směru vzoru, vpravo jednovrstvé zadní a přední klíny s malými přířezy dole (šrafované plochy jsou odpad). V nákresu písmena A, B, a a šifry délek (Bq, IIIB, BM, T), pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar esta vasquiña de damasco, o terciopelo, que tenga de bara de Castilla siete baras y media, y de largo bara y media, es necessario tender la seda a lo largo, y del vn cabo a flores se trasaran la trasera y delantera, y despuas de trasadas se cortara la seda que tiene trasera, y delantera justa y cabal, y se metera a pelo y lauor, si lauor tnuiere, y de la seda que queda senzilla entera con la otra metad de la vasquiña se sacaran los cuchillos traseros y delanteros, senzillos como parece aqui figurado, y es traça extrauagante y muy buena: los cuchillos lleuaran vnas piecezillas abaxo como se ve. Lleua de seda de bara de Valencia siete baras menos dozauo: y de bara de Aragon ocho baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Ke střihu této svrchní sukně z damašku nebo sametu, která má mít podle kastilské vary sedm a půl vary a na délku jednu a půl vary, je třeba rozložit hedvábí po délce a na jednom konci narýsovat podle květů vzoru zadní a přední díl; po jejich narýsování se ustřihne hedvábí, které zabírá zadní a přední díl, přesně a beze zbytku, a položí se po vlasu a podle vzoru, má-li látka vzor;[^1] z hedvábí, které zůstane v jedné vrstvě vcelku spolu s druhou polovinou svrchní sukně, se vykrojí zadní a přední klíny {cuchillos}, jednoduché, jak je zde vyobrazeno; je to zvláštní a velmi dobrý střih: klíny budou mít dole malé přířezy, jak je vidět. Spotřebuje se podle valencijské vary sedm var bez dvanáctiny hedvábí, podle aragonské vary osm var a pro Katalánsko o polovinu méně než aragonských var. A vyjde při kterékoli z uvedených var podle tohoto střihu.
+poznamky:
+- n: 1
+  text: Tiskové chyby „despuas“ (= despues) a „tnuiere“ (= tuuiere); „trasaran, trasadas“ je tisková podoba slov traçaran, traçadas (narýsují, narýsované).

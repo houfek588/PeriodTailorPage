@@ -1,0 +1,32 @@
+id: '015'
+list: '15'
+strana: recto
+sken: 77
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_077_obr_1_ferreruelo_raxa_4p17_4p88.jpg
+  popis: |-
+    Střihový plán dvou krátkých plášťů z raše šíře 1⅔ vary, raš rozprostřená po délce: vlevo hlavní díl prvního pláště ze dvou polovin (A) se šifrou BqO (1⅜ vary), vpravo hlavní díl druhého pláště (B) se šifrou BM (1½ vary), oba s tečkovaně vyznačeným výkrojem krku a malým půlkruhovým límcem; uprostřed boční klíny a přířezy (O, C, TT). Pod plánem měřítko s písmeny C, B, A.
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo de raxa. ✠ bbbbs. | btt.
+  cs: Krátký plášť {Ferreruelo} z raše {raxa} (bbbbs. = 4⅙ vary | btt. = 1⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo de raxa que tenga de bara de Castilla quatro baras y sesma, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda sale el arbol deste ferreruelo, y de abaxo de la parte de las orillas salen las camas, pieças de camas, y cuello. Tiene de bara de Valencia quatro baras menos ochauo: y de bara de Aragon quatro baras y media. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště z raše, na který je třeba po kastilské vaře čtyři vary a šestina, je nutné raš rozprostřít po délce. Na straně po naší levé ruce vyjde hlavní díl {arbol} pláště a dole u okrajů {orillas} boční klíny {camas}, přířezy {pieças} bočních klínů a límec {cuello}. Podle valencijské vary je třeba čtyři vary bez osminy a podle aragonské čtyři vary a půl.[^1] Podle téhož střihu {traça} to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo de raxa. ✠ oV. | btt.
+  cs: Krátký plášť z raše (oV. = 4⅞ vary | btt. = 1⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo de raxa que tenga de bara de Castilla cinco baras menos ochauo, es necessario tender la raxa a lo largo, y de la parte de nuestra mano derecha sale el arbol deste ferreruelo, y de la parte de nuestra mano yzquierda salen las camas, pieças de camas, y cuello. Tiene de bara de Valencia quatro baras y media: y de Aragon cinco baras y ochauo: y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta mesma traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště z raše, na který je třeba po kastilské vaře pět var bez osminy, je nutné raš rozprostřít po délce. Na straně po naší pravé ruce vyjde hlavní díl pláště a na straně po naší levé ruce boční klíny, přířezy bočních klínů a límec. Podle valencijské vary je třeba čtyři vary a půl, podle aragonské pět var a osmina a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: Sloupec [1] na rozdíl od [2] neuvádí přepočet pro Katalánsko.

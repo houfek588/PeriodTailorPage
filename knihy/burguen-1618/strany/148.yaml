@@ -1,0 +1,20 @@
+id: '148'
+list: '148'
+strana: recto
+sken: 210
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa de Iglesia, de damasco, o brocado. ✠ bXt. | tt.
+  cs: Pluviál {Capa de Iglesia} z damašku nebo brokátu (bXt. = 9⅓ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_210_obr_1_capa_iglesia_damasco.jpg
+  popis: |-
+    Střihový plán pluviálu z květovaného damašku nebo brokátu na látce široké ⅔ vary (spotřeba 9⅓ vary). Vlevo hlavní díl s tečkovaně vyznačeným obloukem (a, B; šifra SBB = 1⅚ vary, přední délka; OBT), uprostřed velké a malé boční klíny (B, C, O), vpravo jednoduše položená část na štít (kápi) a ozdobný pruh (TT, mm). Šrafované plošky jsou odpad, pod plánem měřítko tří var (C, B, A).
+- typ: odstavec
+  de: |-
+    Para cortar esta capa de Iglesia, de seda que tenga flores, y de bara de Castilla nueue baras y tercia, y de largo detras, dos baras y tercia, es necessario sacar dos tercias senzillas para cortar la capilla, y la demas seda se trastrocara, y se apuntaran la metad de las baras encima la otra metad, a pelo y lauor, si lauor tuuiere. Ha se de aduertir que la trasera desta capa ha de yr flores arriba, y que las trauiessas de las costuras yran delante: lleua de largo delante dos baras menos sesma, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo salen las camas grandes, y debaxo las camas grandes salen las pequeñas, y al lado dellas sale la senefa. Lleua de seda de bara Valencia ocho baras y media: y de bara de Aragon diez baras menos quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto pluviálu z květovaného hedvábí, na který je třeba podle kastilské vary devět var a třetina a který má vzadu na délku dvě vary a třetinu, je nutné oddělit dvě třetiny [vary] v jedné vrstvě na vystřižení štítu {capilla}; zbytek hedvábí se obrátí {trastrocar} a polovina var se sešpendlí přes druhou polovinu, po vlasu a po vzoru, má-li vzor. Je třeba upozornit, že zadní díl tohoto pluviálu musí jít květy vzhůru a příčné švy {trauiessas} budou vpředu. Vpředu má na délku dvě vary bez šestiny. Po naší levé ruce vychází hlavní díl {arbol}, pod ním velké boční klíny {camas}, pod velkými bočními klíny malé a vedle nich ozdobný pruh {senefa}. Hedvábí se spotřebuje podle valencijské vary osm a půl vary, podle aragonské vary deset var bez čtvrtiny a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.

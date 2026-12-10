@@ -1,0 +1,33 @@
+id: '188'
+list: '188'
+strana: recto
+sken: 250
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_250_obr_1_vaquero_terciopelo_raxa.jpg
+  popis: |-
+    Dva střihové plány přepásaného šatu (vaquero) pro dítě. Vlevo sametový šat z látky šíře ⅔ vary přeložené napříč: přední díly, přední klíny, krátké a dlouhé rukávy, límec, zadní díly, zadní klíny a podklíny. Vpravo šat z raše šíře 1⅔ vary rozložené naplocho: přední díly a krátké rukávy, nad nimi zadní díly, přední klíny, límec a dlouhé rukávy. V dílech jsou šifry rozměrů a písmena ve fraktuře (mj. B, T, D, a, c, o, BIII, IIB); šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: nadpis
+  uroven: 2
+  de: Vaquero de terciopelo para niño, o niña. bbbbqo. | tt.
+  cs: Sametový přepásaný šat {Vaquero} pro chlapce nebo dívku (bbbbqo. = 4⅜ vary | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este vaquero de terciopelo, que tenga de bara de Castilla quatro baras quarta y ochauo, y de largo bara y tres dedos, es necessario trastrocar dicha seda, y metella a pelo y lauor, si lauor tuuiere, y doblar la mitad de las baras encima la otra mitad a lo ancho, y de la parte de nuestra mano yzquierda salen los quartos delanteros, cuchillos delanteros, mangas cortas, cuello, mangas largas, quartos traseros, cuchillos traseros, y recuchillos traseros; y de los medios recaudo para dicho vaquero. Lleua de seda de bara de Valencia quatro baras: y de bara de Aragon quatro baras tercia y dos dedos: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento sametový přepásaný šat, na nějž podle kastilské vary připadají čtyři vary, čtvrt a osmina a jehož délka je vara a tři prsty, je třeba tuto hedvábnou látku obrátit {trastrocar}, položit všechny díly po vlasu a po vzoru, má-li vzor, a přeložit polovinu var přes druhou polovinu napříč. Po naší levé ruce vyjdou přední díly, přední klíny, krátké rukávy, límec, dlouhé rukávy, zadní díly, zadní klíny a zadní podklíny {recuchillos}; a ze zbytků mezi díly drobné díly pro tento šat. Hedvábí spotřebuje podle valencijské vary čtyři vary, podle aragonské vary čtyři vary, třetinu a dva prsty a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Vaquero de niño, o niña, bqo. | btt.
+  cs: Přepásaný šat pro chlapce nebo dívku (bqo. = 1⅜ vary | btt. = 1⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este vaquero de raxa, que tenga de bara de Castilla bara quarta y ochauo, y de largo bara menos dos dedos, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros, y mangas cortas, y encima salen los quartos traseros, cuchillos delanteros, cuello, y mangas largas; y de los medios salen recaudos para dicho vaquero. Ha se de aduertir que los vaqueros han de ser de cuerpo tan anchos de cinta delantera como trasera, y de arcas assi mismo; y los ruedos de abaxo sean parejos, para que caygan bien los acalados del passaman que se pondran en ellos. Lleua de bara de Valencia bara y quarta: y de Aragon bara media y tres dedos: y de Cataluña la metad menos de las baras de Aragon. Y saldra de dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento přepásaný šat z raše {raxa}, na nějž podle kastilské vary připadá vara, čtvrt a osmina a jehož délka je vara bez dvou prstů, je třeba rozprostřít raš podélně. Po naší levé ruce vyjdou přední díly a krátké rukávy, nad nimi zadní díly, přední klíny, límec a dlouhé rukávy; a ze zbytků mezi díly vyjdou drobné díly pro tento šat. Je třeba dbát, aby přepásané šaty byly v těle stejně široké v pase vpředu jako vzadu a stejně tak v bocích {arcas} a aby obvod {ruedos} dole byl všude stejný, aby dobře splývaly prýmkové ozdoby {acalados del passaman},[^1] které se na něj našijí. Spotřebuje podle valencijské vary varu a čtvrt, podle aragonské vary půldruhé vary a tři prsty a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při uvedených varách.
+poznamky:
+- n: 1
+  text: |-
+    Acalados – nejasný výraz, snad prolamované (calado) nebo vykrajované ozdoby z prýmku (passamano) našité na spodním okraji šatu.

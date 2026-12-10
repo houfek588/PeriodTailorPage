@@ -1,0 +1,33 @@
+id: '186'
+list: '186'
+strana: recto
+sken: 248
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_248_obr_1_vasquina_seda_nina.jpg
+  popis: |-
+    Dva střihové plány dívčí hedvábné svrchní sukně (vasquiña) na látce šíře ⅔ vary. Vlevo první střih: zadní díl z látky přeložené podélně a přední díl se zadními klíny z látky přeložené napříč; vpravo druhý střih: přední díly z přehybu, zadní díl a velké přední klíny. V dílech jsou šifry rozměrů a písmena ve fraktuře (mj. a, B, c, SB, ms, op), šrafované plošky jsou zbytky látky; pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: nadpis
+  uroven: 2
+  de: Vasquiña de seda para niña. bbbqii. | tt.
+  cs: Hedvábná svrchní sukně {Vasquiña} pro dívku (bbbqii. = 3¼ vary a 2 prsty | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta vasquiña de seda, que tenga de bara de Castilla tres baras quarta y dos dedos, y de largo bara y dozauo, es necessario doblar la seda a lo angosto, y de alli sacar la trasera, y lo demas de la seda se desdoblara, y doblara a lo ancho la metad de la seda encima la otra metad, y de alli se sacara la delantera de la vasquiña, y cuchillos traseros. Lleua de seda de bara de Valencia tres baras: y de bara de Aragon tres baras y media menos tres dedos: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera delas dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tuto hedvábnou svrchní sukni, na niž podle kastilské vary připadají tři vary, čtvrt a dva prsty a jejíž délka je vara a dvanáctina, je třeba přeložit hedvábí podélně a z něho vyjmout zadní díl; zbytek hedvábí se rozloží a přeloží napříč, polovina přes druhou polovinu, a z něho se vyjme přední díl svrchní sukně a zadní klíny. Hedvábí spotřebuje podle valencijské vary tři vary, podle aragonské vary tři a půl vary bez tří prstů a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Otra vasquiña de seda para niña. bbbqii. | tt.
+  cs: Jiná hedvábná svrchní sukně pro dívku (bbbqii. = 3¼ vary a 2 prsty | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta vasquiña de seda por otra traça, que tenga de bara de Castilla tres baras quarta y dos dedos, es necessario doblar la seda a lo angosto, y de alli se cortaran los delanteros de la vasquiña del lomo de la seda, y lo demas de la seda se desdoblara, y doblara a lo ancho, y de alli se sacara la trasera, cuchillos grandes delanteros: y guiarse han conforme se ve en la traça. Tiene de seda de bara de Valencia tres baras: y de bara de Aragon tres baras y media menos dos dedos. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Chceme-li tuto hedvábnou svrchní sukni ustřihnout podle jiného střihu tak, aby na ni podle kastilské vary připadaly tři vary, čtvrt a dva prsty, je třeba přeložit hedvábí podélně a z přehybu {lomo} hedvábí ustřihnout přední díly svrchní sukně; zbytek hedvábí se rozloží, přeloží napříč a z něho se vyjme zadní díl a velké přední klíny; řídit se přitom bude podle toho, co je vidět na střihu. Hedvábí má podle valencijské vary tři vary a podle aragonské vary tři a půl vary bez dvou prstů.[^1] Podle téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Sloupec [2] neuvádí přepočet pro Katalánsko ani délku sukně. Oproti prvnímu střihu je aragonská míra o prst větší (bez dvou, ne bez tří prstů), ačkoli kastilská spotřeba je táž.

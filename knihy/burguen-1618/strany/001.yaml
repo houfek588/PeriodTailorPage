@@ -1,0 +1,41 @@
+id: '001'
+list: '1'
+strana: recto
+sken: 63
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_063_obr_1_jubon_tela_seda_3x.jpg
+  popis: |-
+    Střihové plány tří kabátců na látce šíře ⅔ vary, zleva: kabátec ze zlatohlavu, kabátec z hedvábí a kabátec z hedvábí se zbrojním rukávem. Díly (přední a zadní díly, vrchní a spodní díly rukávů, límce) jsou světlé, odpad šrafovaný; v dílech jsou šifry měr (qB, MI, MIII, M, T, S, SS, O). Pod plány měřítko dělené čárkami s písmeny C, B, A.
+- typ: nadpis
+  uroven: 2
+  de: Iubon de tela. qbbb. | tt.
+  cs: Kabátec {Iubon} ze zlatohlavu (qbbb. = 2¾ vary | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este jubon de tela de oro que tenga de bara de Castilla tres baras menos quarta, es necessario trastrocar la tela, por si a caso tuuiere flores. Tiene de tela de bara de Valencia dos baras y media: y de Aragon tres baras menos ochauo: y de Cataluña la metad menos que las baras de Aragon. Y saldra por qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto kabátce ze zlatohlavu {tela de oro}, na který je třeba po kastilské vaře tři vary bez čtvrtiny, je nutné látku obrátit {trastrocar} pro případ, že by měla květy. Podle valencijské vary je látky třeba dvě vary a půl, podle aragonské tři vary bez osminy a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Iubon de seda. qbbb. | tt.
+  cs: Kabátec z hedvábí {seda} (qbbb. = 2¾ vary | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este jubon de seda que tenga de baras de Castilla tres baras menos quarta, es necessario guiarse por la traça. Tiene de seda de baras de Valencia dos baras y media: y de Aragon tres baras menos ochauo: y de Cataluña la metad menos que las baras de Aragon. Y saldra por qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto hedvábného kabátce, na který je třeba po kastilské vaře tři vary bez čtvrtiny, je nutné řídit se střihem. Podle valencijské vary je hedvábí třeba dvě vary a půl, podle aragonské tři vary bez osminy a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Iubon de seda. qbbb. | tt.
+  cs: Kabátec z hedvábí (qbbb. = 2¾ vary | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este jubon de seda con manga de armar, es necessario trastrocar la dicha seda si a caso tuuiere flores, y guiarse por la traça. Tiene de seda de bara de Castilla tres baras menos quarta: y de Valencia dos baras y media: de Aragon tres baras menos ochauo: y de Cataluña la metad menos de las de Aragon. Y saldra de qualquiera de las dichas baras.
+  cs: |-
+    Pro vystřižení tohoto hedvábného kabátce se zbrojním rukávem {manga de armar}[^1] je nutné hedvábí obrátit, kdyby snad mělo květy, a řídit se střihem. Hedvábí je třeba po kastilské vaře tři vary bez čtvrtiny, podle valencijské dvě vary a půl, podle aragonské tři vary bez osminy a pro Katalánsko o polovinu méně než aragonských. Vyjde to při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: Manga de armar – doslova „rukáv ke zbroji“; patrně rukáv kabátce nošeného pod zbrojí. Přesný tvar není v textu popsán.

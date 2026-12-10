@@ -1,0 +1,58 @@
+id: p11v
+list: '[11] v'
+strana: verso
+sken: 30
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    dentro las formas en los largos de las ropas, sus caracteres de letras, assi en los ruedos, como en las mangas, en collares, ombros, bocas mangas, y largos de mangas, los quales conoceran por las letras goticas que estan atras señaladas, de largos y ruedos de los dichos vestidos. No quiero ser mas prolixo, porque para los hombres de ingenio menos de lo dicho bastaua; y para los que no le tienen, aunque diga mas aprouechara poco.
+  cs: |-
+    uvnitř tvarů v délkách svrchních šatů {ropas} jejich písmenné znaky, jak na obvodech {ruedos}, tak na rukávech, na límcích, ramenou, ústích rukávů a délkách rukávů, jež poznáte podle gotických písmen vyznačených výše pro délky a obvody řečených oděvů. Nechci se již více rozepisovat, neboť lidem bystrého ducha stačilo i méně než to, co bylo řečeno; a těm, kdo jej postrádají, by neprospělo, ani kdybych řekl více.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Tratado primero de la reduccion del paño que tenga dos baras de ancho, en otro paño, o tela de siete quartas que sean de marca.
+  cs: |-
+    První pojednání o přepočtu sukna o šířce dvou var na jiné sukno či látku o stanovené šířce sedmi čtvrtí.
+- typ: odstavec
+  de: |-
+    1/2 TIENE media bara de paño de dos baras de ancho, tanto como siete dozauos de otra tela, o paño de siete quartas de marca.
+  cs: |-
+    1/2 PŮL vary sukna o šířce dvou var vydá tolik jako sedm dvanáctin jiné látky či sukna o stanovené šířce {de marca}[^1] sedmi čtvrtí.
+- typ: odstavec
+  de: |-
+    1 Tiene vna bara de paño de dos baras de ancho, tanto como vna bara y vna septima de otra tela, o paño de siete quartas de marca. Tomaran por septima vna sesma, porque el numero de septima no lo vsamos nosotros, y como la diferencia es poca de la sesma a la septima, ni el que lo da lo siente, ni el Sastre gana.
+  cs: |-
+    1 Jedna vara sukna o šířce dvou var vydá tolik jako jedna vara a jedna sedmina jiné látky či sukna o stanovené šířce sedmi čtvrtí. Místo sedminy vezměte šestinu, protože zlomek sedminy my nepoužíváme, a jelikož je rozdíl mezi šestinou a sedminou nepatrný, ani ten, kdo látku dává, to nepocítí, ani krejčí na tom nevydělá.
+- typ: odstavec
+  de: |-
+    1 1/2 Tiene vna bara y media de paño que tenga dos baras de ancho, tanto como vna bara y tres quartas de otra tela, o paño de siete quartas de marca.
+  cs: |-
+    1 1/2 Půldruhé vary sukna o šířce dvou var vydá tolik jako jedna vara a tři čtvrtiny jiné látky či sukna o stanovené šířce sedmi čtvrtí.
+- typ: odstavec
+  de: |-
+    2 Tienen dos baras de paño de dos baras de ancho, tanto como dos baras y vna tercia de otra tela, o paño que tengan siete quartas de marca.
+  cs: |-
+    2 Dvě vary sukna o šířce dvou var vydají tolik jako dvě vary a jedna třetina jiné látky či sukna o stanovené šířce sedmi čtvrtí.
+- typ: odstavec
+  de: |-
+    3 Tienen tres baras de paño de dos baras de ancho, tanto como tres baras y media de otro paño, o tela de siete quartas de marca.
+  cs: |-
+    3 Tři vary sukna o šířce dvou var vydají tolik jako tři a půl vary jiného sukna či látky o stanovené šířce sedmi čtvrtí.
+- typ: odstavec
+  de: |-
+    4 Tienen quatro baras de paño de dos baras de ancho, tanto como quatro baras y dos tercias de otra tela, o paño de siete quartas de marca de ancho.
+  cs: |-
+    4 Čtyři vary sukna o šířce dvou var vydají tolik jako čtyři vary a dvě třetiny jiné látky či sukna o stanovené šířce sedmi čtvrtí.
+- typ: odstavec
+  de: |-
+    5 Tienen cinco baras de paño de dos baras de ancho, tanto como cinco baras y tres quartas de otro paño que tenga siete quartas de ancho de marca.
+  cs: |-
+    5 Pět var sukna o šířce dvou var vydá tolik jako pět var a tři čtvrtiny jiného sukna o stanovené šířce sedmi čtvrtí.
+poznamky:
+- n: 1
+  text: |-
+    *De marca* – podle úředně stanovené míry (*marca* = předepsaná míra, zde šíře látky); edice překládá „stanovená šířka“. Přepočty v tabulkách jsou zaokrouhlené na díly vary, které Burguen používá (srov. níže sedminu nahrazenou šestinou).

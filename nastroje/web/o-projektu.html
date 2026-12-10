@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O projektu – {{WEB}}</title>
+{{SEO}}
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/tema.js"></script>
+</head>
+<body>
+<a class="preskocit" href="#obsah">Přeskočit na obsah</a>
+<header class="hlava"><div class="wrap hlava-in">
+  <a class="znak" href="index.html" title="{{WEB}} – úvodní stránka"><img src="assets/logo.png" alt="{{WEB}} – úvodní stránka" width="42" height="40"></a>
+  <a class="logo" href="index.html"><span class="jm">{{WEB}}</span><small>{{PODTITUL}}</small></a>
+  <nav class="menu">
+    <a href="index.html">Knihovna</a>
+    <a href="hledani.html">Hledání</a>
+    <a href="o-projektu.html" class="on">O projektu</a>
+  </nav>
+  <form class="hledat" action="hledani.html" role="search"><input type="search" name="q" placeholder="Hledat ve všech knihách…" aria-label="Hledat ve všech knihách"></form>
+  <nav class="socialni" aria-label="Sociální sítě">{{SOCIALNI}}</nav>
+  <button id="prepinac-tema" class="tl ikona" type="button" title="Světlý / tmavý režim" aria-label="Přepnout motiv">◐</button>
+</div></header>
+<main class="wrap clanek" id="obsah" tabindex="-1">
+  <h1>O projektu</h1>
+{{OBSAH}}</main>
+<footer class="pata wrap">{{PATICKA}}</footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+id: '039'
+list: '39'
+strana: recto
+sken: 101
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo y ropilla de seda. ✠ XVm. | tt.
+  cs: |-
+    Krátký plášť {Ferreruelo} a svrchní kabátec {ropilla} z hedvábí (XVm. = 15½ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_101_obr_1_ferr_ropilla_seda_f39.jpg
+  popis: |-
+    Střihový plán krátkého pláště a svrchního kabátce z hedvábí široké ⅔ vary (spotřeba 15½ vary), látka přeložená napůl. Vlevo dvě poloviny hlavního dílu pláště s obloukem vyznačeným tečkovanou čarou (písmena A a B), vpravo klíny a díly svrchního kabátce. Šifry v nákresu: BM (1½ vary – délka pláště), SO, B, T, M, O, MD, SS, S, MI, QB, TT.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo y ropilla de seda que tenga de bara de Castilla quinze baras y media, y de largo bara y media, es necessario doblar la metad de las baras sobre la otra metad, y de la parte de nuestra mano yzquierda sale el arbol de este ferreruelo, y collares, pieças de socamas, y camas grandes, y debaxo salen las socamas, cuello, haldas traseras, y delanteras, quartos delanteros, espalda, y mangas, y sobrecuello del ferreruelo, y de los medios salen recaudos para dicha ropilla. Lleua de seda de bara de Valencia catorze baras y sesma : y de bara de Aragon diez y seys baras quarta y ochauo : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento krátký plášť a svrchní kabátec z hedvábí, na který je třeba patnáct a půl kastilské vary, přičemž plášť má na délku půldruhé vary, je nutné přeložit polovinu délky přes druhou polovinu; po naší levé ruce vychází hlavní díl tohoto krátkého pláště a límce, přířezy podklínů {socamas} a velké boční klíny {camas} a pod nimi vycházejí podklíny, límec, zadní a přední šosy {haldas}, přední díly, zadní díl a rukávy a svrchní límec {sobrecuello} krátkého pláště a ze zbytků mezi díly vycházejí drobné díly a doplňky pro řečený svrchní kabátec. Hedvábí se spotřebuje čtrnáct valencijských var a šestina, šestnáct aragonských var, čtvrt a osmina a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle téhož střihu.

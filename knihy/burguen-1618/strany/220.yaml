@@ -1,0 +1,66 @@
+id: '220'
+list: '220'
+strana: recto
+sken: 282
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteos y ferreruelos de seda.
+  cs: Pláště (manteo) {Manteos} a krátké pláště {ferreruelos} z hedvábí {seda}
+- typ: odstavec
+  de: |-
+    Manteo de seda que tenga de bara Castellana xvbbbm. de largo dbb. de bara de Valencia xvbb. de largo qbb. de bara de Aragon xxd. y de largo bb.
+  cs: |-
+    Plášť (manteo) z hedvábí: látky po kastilské vaře xvbbbm. = 18½ vary, délka dbb. = 2 vary bez 1/12; po valencijské vaře xvbb. = 17 var, délka qbb. = 1¾ vary; po aragonské vaře xxd. = 20 a 1/12 vary[^1], délka bb. = 2 vary.
+- typ: odstavec
+  de: |-
+    Otro manteo de seda que tenga de bara de Castilla xvbbb. de largo obb. de bara de Valencia xvbm. de largo qiiibb. de bara de Aragon oxvbbbb. y de largo iiibb.
+  cs: |-
+    Jiný plášť (manteo) z hedvábí: látky po kastilské vaře xvbbb. = 18 var, délka obb. = 1⅞ vary; po valencijské vaře xvbm. = 16½ vary, délka qiiibb. = 1¾ vary bez 3 prstů; po aragonské vaře oxvbbbb. = 18⅞ vary, délka iiibb. = 2 vary bez 3 prstů.
+- typ: odstavec
+  de: |-
+    Otro manteo de seda que tenga de bara de Castilla xvbbm. de largo sbb. de bara de Valencia xvb. de largo bmoiii. de bara de Aragon xvbbb. y de largo iiibb.
+  cs: |-
+    Jiný plášť (manteo) z hedvábí: látky po kastilské vaře xvbbm. = 17½ vary, délka sbb. = 1⅚ vary; po valencijské vaře xvb. = 16 var, délka bmoiii. = 1⅝ vary a 3 prsty; po aragonské vaře xvbbb. = 18 var, délka iiibb. = 2 vary bez 3 prstů.
+- typ: odstavec
+  de: |-
+    Otro manteo de seda que tenga de bara de Castilla iiixvbb. de largo bqqqii. de bara de Valencia xvm. de largo bmoiii. de bara de Aragon xvbbtt. y de largo bmtt.
+  cs: |-
+    Jiný plášť (manteo) z hedvábí: látky po kastilské vaře iiixvbb. = 17 var bez 3 prstů, délka bqqqii. = 1¾ vary a 2 prsty; po valencijské vaře xvm. = 15½ vary, délka bmoiii. = 1⅝ vary a 3 prsty; po aragonské vaře xvbbtt. = 17⅔ vary, délka bmtt. = 2⅙ vary.[^2]
+- typ: odstavec
+  de: |-
+    Otro manteo de seda que tenga de bara de Castilla sxvb. de largo qbb. de bara de Valencia xbbbbm. de largo ibmo. de bara de Aragon xvmd. y de largo sbb.
+  cs: |-
+    Jiný plášť (manteo) z hedvábí: látky po kastilské vaře sxvb. = 15⅚ vary, délka qbb. = 1¾ vary; po valencijské vaře xbbbbm. = 14½ vary, délka ibmo. = 1⅝ vary bez 1 prstu; po aragonské vaře xvmd. = 15½ a 1/12 vary, délka sbb. = 1⅚ vary.
+- typ: odstavec
+  de: |-
+    Otro manteo de seda que tenga de bara de Castilla xvt. de largo iiqqq. de bara de Valencia xbbbb. de largo bmiii. de bara de Aragon xvb. y de largo bqqqiii.
+  cs: |-
+    Jiný plášť (manteo) z hedvábí: látky po kastilské vaře xvt. = 15⅓ vary, délka iiqqq. = ¾ vary bez 2 prstů[^3]; po valencijské vaře xbbbb. = 14 var, délka bmiii. = 1½ vary a 3 prsty; po aragonské vaře xvb. = 16 var, délka bqqqiii. = 1¾ vary a 3 prsty.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo o manteo de seda que tenga de bara Castellana sxv. de largo bms. de bara de Valencia xbbbm. de largo bmiii. de bara de Aragon xvm. y de largo qbb.
+  cs: |-
+    Jiný krátký plášť nebo plášť (manteo) z hedvábí: látky po kastilské vaře sxv. = 14⅚ vary, délka bms. = 1⅔ vary; po valencijské vaře xbbbm. = 13½ vary, délka bmiii. = 1½ vary a 3 prsty; po aragonské vaře xvm. = 15½ vary, délka qbb. = 1¾ vary.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de seda que tenga de bara de Castilla xbbbbq. de largo bmo. de bara de Valencia xbbb. de largo bm. de bara de Aragon xbbbbm. de largo bmoiii.
+  cs: |-
+    Jiný krátký plášť z hedvábí: látky po kastilské vaře xbbbbq. = 14¼ vary, délka bmo. = 1⅝ vary; po valencijské vaře xbbb. = 13 var, délka bm. = 1½ vary; po aragonské vaře xbbbbm. = 14½ vary, délka bmoiii. = 1⅝ vary a 3 prsty.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de seda que tenga de bara de Castilla xbbbtt. de largo bmd. de bara de Valencia xbbmii. de largo iibm. de bara de Aragon xbbbbtt. y de largo bms.
+  cs: |-
+    Jiný krátký plášť z hedvábí: látky po kastilské vaře xbbbtt. = 13⅔ vary, délka bmd. = 1½ a 1/12 vary; po valencijské vaře xbbmii. = 12½ vary a 2 prsty, délka iibm. = 1½ vary bez 2 prstů; po aragonské vaře xbbbbtt. = 14⅔ vary, délka bms. = 1⅔ vary.
+poznamky:
+- n: 1
+  text: |-
+    Tak v tisku; vzhledem ke kastilským 18½ a valencijským 17 varám by se čekalo asi 19¼ vary – patrně tisková chyba.
+- n: 2
+  text: |-
+    Tak v tisku (b + m + tt = 2⅙ vary); u ostatních var je délka kolem 1¾ vary, patrně tisková chyba (snad bmt. = 1⅚ vary).
+- n: 3
+  text: |-
+    Tak v tisku; u ostatních var je délka kolem 1½–1¾ vary, patrně vypadlo b (iibqqq. = 1¾ vary bez 2 prstů).

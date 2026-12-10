@@ -1,0 +1,24 @@
+id: '102'
+list: '98'
+strana: recto
+sken: 164
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Gauan de chamelote. ✠ Xbbbbs. | miii
+  cs: Plášť s kapucí {Gauan} z kamelotu {chamelote} (Xbbbbs. = 14⅙ vary | miii = ½ vary a 3 prsty)[^1]
+- typ: obrazek
+  soubor: str_164_obr_1_gauan_chamelote.jpg
+  popis: |-
+    Střihový plán pláště s kapucí z úzkého kamelotu (šíře ½ vary a 3 prsty, spotřeba 14⅙ vary), látka přeložená po šířce. Vlevo tři pruhy s předními a zadními díly složenými z klínů (A, B, C, E) se šifrou bm (1½ vary – délka pláště z textu), vpravo kápě, rukáv, přířezy a límec (bqo, mo, T, O); zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar este gauan de chamelote, que tenga de bara de Castilla catorze baras y sesma, y de largo bara y media, es necessario apuntar la metad de las baras encima la otra metad a lo ancho, de suerte que venga a hazer lomo por vn cabo, y de la parte de nuestra mano yzquierda salen los quartos delanteros quarteados como parece aqui figurado, y la trasera de abaxo tambien quarteada, y cada vno de los delanteros y traseros lleua quatro nesgas, como parece aqui figurado; es bien estè desta suerte por ser angosto el chamelote y parecer mal tantas costuras que auria en el trastrocarse a cada nesga con los quartos delanteros y traseros hilo drecho con sesgo, y saldran las costuras baxo los calados delos passamanos, y desta suerte no se vera ninguna costura, y salen muy bien porque yo hize dellos: debaxo las nesgas sale la manga, y pieça de manga, cuello, y capilla, y de los medios salen recaudos para dicho gauan. Lleua de chamelote de bara de Valencia treze baras menos dozauo: y de bara de Aragon quinze baras menos sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto pláště s kapucí z kamelotu, na který je třeba po kastilské vaře čtrnáct var a šestina a který je dlouhý varu a půl, je nutné sestehovat polovinu délky na druhou polovinu po šířce tak, aby na jednom konci vznikl přehyb {lomo}. Na straně po naší levé ruce vyjdou přední díly složené ze čtyř částí {quarteados}, jak je zde vyobrazeno, a dole zadní díl rovněž ze čtyř částí; každý z předních i zadních dílů má čtyři klíny {nesgas}, jak je zde vyobrazeno. Je dobře, že je to takto, protože kamelot je úzký a špatně by vypadalo tolik švů, kolik by jich vzniklo, kdyby se měl každý klín obracet proti předním a zadním dílům, rovnou nití proti šikmé; švy vyjdou pod prolamovanými prýmky {passamanos}, a tak nebude vidět žádný šev. Vychází to velmi dobře, protože jsem takové sám dělal. Pod klíny vyjde rukáv a přířez rukávu, límec a kápě {capilla} a ze zbytků mezi díly drobné díly pro zmíněný plášť. Podle valencijské vary je kamelotu třeba třináct var bez dvanáctiny, podle aragonské patnáct var bez šestiny a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba foliace: vytištěno 98 místo 102 (viz pozn. u id 099).

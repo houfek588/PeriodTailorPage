@@ -1,0 +1,20 @@
+id: '017'
+list: '17'
+strana: recto
+sken: 79
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Dos ferreruelos de raxa. ✠ Vbbm. | btt.
+  cs: Dva krátké pláště {ferreruelos} z raše {raxa} (Vbbm. = 7½ vary | btt. = 1⅔ vary)
+- typ: obrazek
+  soubor: str_079_obr_1_dos_ferreruelos_raxa.jpg
+  popis: |-
+    Střihový plán dvou krátkých plášťů z raše šíře 1⅔ vary, raš rozprostřená po délce: vlevo hlavní díl prvního pláště ze dvou polovin (A) se šifrou Bq (1¼ vary), vpravo hlavní díl druhého pláště (B) se šifrou BqIII (1¼ vary a 3 prsty), oba s tečkovaně vyznačeným výkrojem krku a malým půlkruhovým límcem; uprostřed boční klíny a přířezy (A, C, TT). Pod plánem měřítko s písmeny C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar estos dos ferreruelos de raxa, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda sale el arbol deste ferreruelo, y del otro cabo de la parte de nuestra mano derecha sale el otro arbol, y de los medios salen las camas, y pieças de camas y cuellos. Tiene de raxa de bara Castellana siete baras y media: y de bara de Valencia siete baras menos quarta, y de bara de Aragon ocho baras menos quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldran de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení těchto dvou krátkých plášťů z raše je nutné raš rozprostřít po délce. Na straně po naší levé ruce vyjde hlavní díl {arbol} jednoho pláště a na druhém konci, po naší pravé ruce, druhý hlavní díl; z prostředka vyjdou boční klíny {camas}, přířezy {pieças} bočních klínů a límce {cuellos}. Po kastilské vaře je raše třeba sedm var a půl, podle valencijské vary sedm var bez čtvrtiny, podle aragonské osm var bez čtvrtiny a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu {traça} vyjdou při kterékoli z uvedených var.

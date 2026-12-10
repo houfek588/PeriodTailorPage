@@ -1,0 +1,24 @@
+id: '106'
+list: '102'
+strana: recto
+sken: 168
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Balandran de paño. ✠ Vmd. | bb.
+  cs: Balandrán {Balandran} ze sukna (Vmd. = 5 7/12 vary | bb. = 2 vary)[^1]
+- typ: obrazek
+  soubor: str_168_obr_1_balandran_pano_2.jpg
+  popis: |-
+    Druhý střihový plán balandránu ze sukna šíře 2 vary (spotřeba 5 7/12 vary). Vlevo hlavní díl (B) s tečkovanými liniemi, uprostřed klíny (A) a přední díly se šifrou bm (1½ vary – délka z textu), vpravo druhá polovina hlavního dílu (B), kápě a přířezy (T, O, S, C, TT, bqo); zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar este balandran de paño, que tenga de bara de Castilla cinco baras y media y dozauo, y de largo bara y media, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo del arbol salen los quartos delanteros, y encima los quartos delanteros salen las pieças de las camas, y capilla, y de las orillas salen las camas y cuchillos de quartos delanteros, y de la despuntadura delantera del ferreruelo sale el cuello, yran los quartos cosidos por dentro del ferreruelo, endrecho aquellos puntillos que estan señalados encima el delantero del ferreruelo: solo quedara por coser la sacadura por donde ha de salir el braço. Lleua de paño de bara de Valencia cinco baras y ochauo : y de bara de Aragon seys baras menos sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto balandránu ze sukna, na který je třeba po kastilské vaře pět var, půl a dvanáctina a který je dlouhý varu a půl, je nutné rozprostřít sukno podélně. Na straně po naší levé ruce vyjde hlavní díl {arbol}, pod hlavním dílem přední díly a nad předními díly přířezy bočních klínů {camas} a kápě {capilla}, od okrajů látky boční klíny a klíny předních dílů a z předního odstřižku krátkého pláště {ferreruelo} límec. Přední díly se přišijí zevnitř krátkého pláště v místě oněch teček, které jsou vyznačeny na předním díle krátkého pláště; nesešitý zůstane jen výkroj, kudy má vycházet paže. Podle valencijské vary je sukna třeba pět var a osmina, podle aragonské šest var bez šestiny a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba foliace: vytištěno 102 místo 106 (viz pozn. u id 099).

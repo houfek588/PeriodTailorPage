@@ -1,0 +1,64 @@
+id: '227'
+list: '227'
+strana: recto
+sken: 289
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteos y sotanas de paño.
+  cs: Pláště (manteo) {Manteos} a sutany {sotanas} ze sukna {paño}
+- typ: odstavec
+  de: |-
+    Otro manteo y sotana de paño que tenga de bara Castellana bxo. de largo manteo y sotana bqqqii. de manga qqq. de ruedo v. de bara Valenciana vbbbq. de largo bmoi. de manga iiim. y de ruedo qv. de bara de Aragon bxm. de largo obb. de manga qqqii. y de ruedo vq.
+  cs: |-
+    Jiný plášť (manteo) a sutana ze sukna: látky po kastilské vaře bxo. = 9⅛ vary, délka pláště i sutany bqqqii. = 1¾ vary a 2 prsty, rukáv {manga} qqq. = ¾ vary, obvod {ruedo} v. = 5 var; po valencijské vaře vbbbq. = 8¼ vary, délka bmoi. = 1⅝ vary a 1 prst, rukáv iiim. = ½ vary bez 3 prstů[^1], obvod qv. = 4¾ vary; po aragonské vaře bxm. = 9½ vary, délka obb. = 1⅞ vary, rukáv qqqii. = ¾ vary a 2 prsty, obvod vq. = 5¼ vary.
+- typ: odstavec
+  de: |-
+    Otro manteo y sotana de paño que tenga de bara Castellana bxiii. de largo sotana y manteo qbb. de manga qqq. y de ruedo qv. de bara Valenciana vbbb. de largo bmo. de manga iiiqqq. y de ruedo bbbbm. de bara de Aragon bxm. de largo sbb. de manga qqqii. y de ruedo v.
+  cs: |-
+    Jiný plášť (manteo) a sutana ze sukna: látky po kastilské vaře bxiii. = 9 var a 3 prsty, délka sutany i pláště qbb. = 1¾ vary, rukáv qqq. = ¾ vary, obvod qv. = 4¾ vary; po valencijské vaře vbbb. = 8 var, délka bmo. = 1⅝ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů, obvod bbbbm. = 4½ vary; po aragonské vaře bxm. = 9½ vary, délka sbb. = 1⅚ vary, rukáv qqqii. = ¾ vary a 2 prsty, obvod v. = 5 var.
+- typ: odstavec
+  de: |-
+    Otro manteo y sotana de paño que tenga de bara de Castilla vbbbmd. de largo entrambos ibqqq. de ruedo la sotana qv. de manga qqq. de bara Valenciana qvbbb. de largo bmd. de manga iiiqqq. y de ruedo bbbbm. de bara de Aragon iibx. de largo bqqqiii. de manga qqqii. y de ruedo v.
+  cs: |-
+    Jiný plášť (manteo) a sutana ze sukna: látky po kastilské vaře vbbbmd. = 8½ a 1/12 vary, délka obou ibqqq. = 1¾ vary bez 1 prstu, obvod sutany qv. = 4¾ vary, rukáv qqq. = ¾ vary; po valencijské vaře qvbbb. = 7¾ vary, délka bmd. = 1½ a 1/12 vary, rukáv iiiqqq. = ¾ vary bez 3 prstů, obvod bbbbm. = 4½ vary; po aragonské vaře iibx. = 9 var bez 2 prstů, délka bqqqiii. = 1¾ vary a 3 prsty, rukáv qqqii. = ¾ vary a 2 prsty, obvod v. = 5 var.
+- typ: odstavec
+  de: |-
+    Otro manteo y sotana de paño que tenga de bara Castellana vbbbs. de largo entrambos iibqqq. de manga qqq. y de ruedo qv. de bara Valenciana vbbm. de largo bmiii. de manga iiiqqq. y de ruedo bbbbq. de bara de Aragon vbbbmiii. de largo bqqqii. de manga qqqii. y de ruedo v.
+  cs: |-
+    Jiný plášť (manteo) a sutana ze sukna: látky po kastilské vaře vbbbs. = 8⅙ vary, délka obou iibqqq. = 1¾ vary bez 2 prstů, rukáv qqq. = ¾ vary, obvod qv. = 4¾ vary; po valencijské vaře vbbm. = 7½ vary, délka bmiii. = 1½ vary a 3 prsty, rukáv iiiqqq. = ¾ vary bez 3 prstů, obvod bbbbq. = 4¼ vary; po aragonské vaře vbbbmiii. = 8½ vary a 3 prsty, délka bqqqii. = 1¾ vary a 2 prsty, rukáv qqqii. = ¾ vary a 2 prsty, obvod v. = 5 var.
+- typ: odstavec
+  de: |-
+    Otro manteo y sotana de paño que tenga de bara de Castilla ovbbb. de largo bms. de manga qqq. y de ruedo bbbbm. de bara de Valencia vbbq. de largo bmii. de manga iiiqqq. de ruedo bbbbq. de bara de Aragon vbbbq. de largo qbb. de manga qqqii. y de ruedo qv.
+  cs: |-
+    Jiný plášť (manteo) a sutana ze sukna: látky po kastilské vaře ovbbb. = 7⅞ vary, délka bms. = 1⅔ vary, rukáv qqq. = ¾ vary, obvod bbbbm. = 4½ vary; po valencijské vaře vbbq. = 7¼ vary, délka bmii. = 1½ vary a 2 prsty, rukáv iiiqqq. = ¾ vary bez 3 prstů, obvod bbbbq. = 4¼ vary; po aragonské vaře vbbbq. = 8¼ vary, délka qbb. = 1¾ vary, rukáv qqqii. = ¾ vary a 2 prsty, obvod qv. = 4¾ vary.
+- typ: odstavec
+  de: |-
+    Otro manteo y sotana de paño que tenga de bara Castellana qvbbb. de largo bmo. y de ruedo qv. y de manga qqq. de bara Valenciana vbbboi. de largo bm. y de ruedo mv. y de manga iiiqqq. de bara de Aragon vbbb. y de ruedo vq. de largo bmoiii. de manga qqqi.
+  cs: |-
+    Jiný plášť (manteo) a sutana ze sukna: látky po kastilské vaře qvbbb. = 7¾ vary, délka bmo. = 1⅝ vary, obvod qv. = 4¾ vary, rukáv qqq. = ¾ vary; po valencijské vaře vbbboi. = 8⅛ vary a 1 prst, délka bm. = 1½ vary, obvod mv. = 4½ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů; po aragonské vaře vbbb. = 8 var, obvod vq. = 5¼ vary, délka bmoiii. = 1⅝ vary a 3 prsty, rukáv qqqi. = ¾ vary a 1 prst.
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelos y sotanillas de paño.
+  cs: Krátké pláště {Ferreruelos} a krátké sutany {sotanillas} ze sukna
+- typ: odstavec
+  de: |-
+    Ferreruelo y sotanilla de paño que tenga de bara Castellana vbbmo. de largo el ferreruelo bmii. y la sotana ibm. de manga qqq y de ruedo bbbqqq. de bara de Valencia vbb. de largo el ferreruelo iiibm. y la sotana bqo. de manga iiiqqq. y de ruedo bbbb. de bara de Aragon vbbbs. de largo el ferreruelo bmiii. y la sotana bm. de manga qqqii. y de ruedo bbbbm.
+  cs: |-
+    Krátký plášť a krátká sutana ze sukna: látky po kastilské vaře vbbmo. = 7⅝ vary, délka krátkého pláště bmii. = 1½ vary a 2 prsty, sutany ibm. = 1½ vary bez 1 prstu, rukáv qqq = ¾ vary, obvod bbbqqq. = 3¾ vary; po valencijské vaře vbb. = 7 var, délka krátkého pláště iiibm. = 1½ vary bez 3 prstů, sutany bqo. = 1⅜ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů, obvod bbbb. = 4 vary; po aragonské vaře vbbbs. = 8⅙ vary, délka krátkého pláště bmiii. = 1½ vary a 3 prsty, sutany bm. = 1½ vary, rukáv qqqii. = ¾ vary a 2 prsty, obvod bbbbm. = 4½ vary.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo y sotanilla de paño que tenga de bara Castellana vbt. de largo el ferreruelo bmo. y la sotana bmi. de manga qqq. y de ruedo bbbqqq. de bara de Valencia qvbb. de largo el ferreruelo bqoiii. y la sotana bqo. de manga iiiqqq. y de ruedo bbbm. de bara de Aragon vbbqqqii. de largo el ferreruelo bmiii. y la sotana bmi. la manga qqqii. y de ruedo bbbb.
+  cs: |-
+    Jiný krátký plášť a krátká sutana ze sukna: látky po kastilské vaře vbt. = 6⅓ vary, délka krátkého pláště bmo. = 1⅝ vary, sutany bmi. = 1½ vary a 1 prst, rukáv qqq. = ¾ vary, obvod bbbqqq. = 3¾ vary; po valencijské vaře qvbb. = 6¾ vary, délka krátkého pláště bqoiii. = 1⅜ vary a 3 prsty, sutany bqo. = 1⅜ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů, obvod bbbm. = 3½ vary; po aragonské vaře vbbqqqii. = 7¾ vary a 2 prsty, délka krátkého pláště bmiii. = 1½ vary a 3 prsty, sutany bmi. = 1½ vary a 1 prst, rukáv qqqii. = ¾ vary a 2 prsty, obvod bbbb. = 4 vary.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo y sotanilla de paño que tenga de bara de Castilla vb. de largo el ferreruelo iiibm. y la sotanilla bqo. de manga qb. y de ruedo bbbtt. de bara de Valencia vm. de largo el ferreruelo bt. y la sotanilla bqiii. de manga iiiqqq. y de ruedo bbbqoiii. de bara de Aragon vbq. de largo el ferreruelo bm. y la sotanilla iiibm. de manga qqqii. y de ruedo obbbb.
+  cs: |-
+    Jiný krátký plášť a krátká sutana ze sukna: látky po kastilské vaře vb. = 6 var, délka krátkého pláště iiibm. = 1½ vary bez 3 prstů, krátké sutany bqo. = 1⅜ vary, rukáv qb. = ¾ vary, obvod bbbtt. = 3⅔ vary; po valencijské vaře vm. = 5½ vary, délka krátkého pláště bt. = 1⅓ vary, krátké sutany bqiii. = 1¼ vary a 3 prsty, rukáv iiiqqq. = ¾ vary bez 3 prstů, obvod bbbqoiii. = 3⅜ vary a 3 prsty; po aragonské vaře vbq. = 6¼ vary, délka krátkého pláště bm. = 1½ vary, krátké sutany iiibm. = 1½ vary bez 3 prstů, rukáv qqqii. = ¾ vary a 2 prsty, obvod obbbb. = 3⅞ vary.
+poznamky:
+- n: 1
+  text: |-
+    Tak v tisku; u ostatních položek je valencijský rukáv iiiqqq. (¾ vary bez 3 prstů), patrně tisková chyba.

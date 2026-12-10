@@ -1,0 +1,20 @@
+id: '122'
+list: '122'
+strana: recto
+sken: 184
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Garnacha de paño para Letrado. ✠ dV. | bb.
+  cs: Úřední plášť {Garnacha} ze sukna pro právníka (dV. = 5 var bez 1/12 | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_184_obr_1_garnacha_pano_letrado_2.jpg
+  popis: |-
+    Druhý střihový plán úředního pláště pro právníka ze sukna šíře 2 vary (spotřeba 5 var bez 1/12). Zleva přední díly (A) se šifrou bttii, zadní díly (B) se šifrou dbtt, vpravo kápě a malá kápě (B, C, SB), rukávy a přířezy rukávů (T, S, TII, O); svisle šifry bmd, bbd, mii; zbytky šrafované. Šifry jsou rozměry dílů (délka pláště v textu je 1⅔ vary). Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar esta garnacha de paño, que tenga de bara de Castilla cinco baras menos dozauo, y de largo bara y dos tercias, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda del lomo del paño salen los quartos delanteros, encima de los quartos delanteros salen los traseros, encima de los traseros salen la capilla, y capillica, y del cabo del paño a la parte de nuestra mano drecha salen las mangas, y de las orillas salen las pieças de mangas, cuchillos traseros y delanteros. Tiene de paño de bara de Valencia quatro baras y media: y de bara de Aragon cinco baras y sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto úředního pláště ze sukna, na který je třeba po kastilské vaře pět var bez dvanáctiny a který je dlouhý varu a dvě třetiny, je nutné rozprostřít sukno podélně. Na straně po naší levé ruce od přehybu {lomo} sukna vyjdou přední díly, nad předními díly zadní, nad zadními kápě {capilla} a malá kápě {capillica}, na konci sukna po naší pravé ruce rukávy a od okrajů látky přířezy rukávů, zadní a přední klíny. Podle valencijské vary je sukna třeba čtyři vary a půl, podle aragonské pět var a šestina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.

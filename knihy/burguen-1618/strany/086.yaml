@@ -1,0 +1,25 @@
+id: 086
+list: '86'
+strana: recto
+sken: 148
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo y sotana de seda para clerigo. ✠ XXVbtt. | tt.
+  cs: |-
+    Plášť {Manteo} a sutana {sotana} z hedvábí pro duchovního (XXVbtt. = 26⅔ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_148_obr_1_manteo_sotana_seda_clerigo.jpg
+  popis: |-
+    Střihový plán pláště a sutany pro duchovního na hedvábí šíře ⅔ vary přeloženém na polovinu (fol. 86): vlevo dvě poloviny hlavního dílu pláště (A), uprostřed a vpravo velké a malé boční klíny, přední a zadní díly sutany, klíny a rukávy; šrafované plochy jsou odpad. Šifry: SBB (1⅚ vary – délka sutany), SB (⅚ vary), BM (1½ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary); písmena A, B, C, E, T. Pod plánem měřítko, pod textem ozdobné vinětky.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo y sotana de seda, que tenga de bara de Castilla veyntiseys baras y dos tercias, y de largo dos baras menos sesma, es necessario doblar la mitad de las baras encima la otra mitad, y de la parte de nuestra mano yzquierda se redoblara la delantera del dicho ferreruelo encima de la trasera, y debaxo salen las camas grandes, y debaxo las camas grandes salen las pequeñas, quartos delanteros, y quartos traseros, collares, cuchillos delanteros, y traseros, mangas, y cuello del dicho manteo, y de los medios salen recaudos para esta dicha sotana. Lleua de seda de bara de Valencia veyntiquatro baras quarta y ochauo: y de Aragon veyntiocho baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto pláště a sutany z hedvábí, na které je třeba po kastilské vaře dvacet šest var a dvě třetiny a jež mají na délku dvě vary bez šestiny, je nutné přeložit polovinu var přes druhou polovinu. Po naší levé ruce se přední díl zmíněného krátkého pláště[^1] přeloží přes zadní a pod ním vycházejí velké boční klíny {camas}, pod velkými bočními klíny malé, přední díly {quartos delanteros} a zadní díly {quartos traseros}, límce {collares}, přední a zadní klíny {cuchillos}, rukávy a límec {cuello} zmíněného pláště a ze zbytků uprostřed drobné díly a doplňky {recaudos} pro tuto sutanu. Podle valencijské vary je hedvábí třeba dvacet čtyři var, čtvrt a osminu, podle aragonské dvacet osm var a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „del dicho ferreruelo“ (zmíněného krátkého pláště), ačkoli jde o plášť (manteo); zřejmě přejato z textu jiného střihu.

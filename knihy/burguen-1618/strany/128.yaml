@@ -1,0 +1,20 @@
+id: '128'
+list: '128'
+strana: recto
+sken: 190
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Habito y pellico de la Orden de San Iuan. ✠ XV. | tt.
+  cs: Hábit {Habito} a kožíšek {pellico} řádu sv. Jana (XV. = 15 var | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_190_obr_1_habito_pellico_san_juan.jpg
+  popis: |-
+    Střihový plán hedvábného hábitu a kožíšku (pellico) řádu sv. Jana na látce široké ⅔ vary (spotřeba 15 var), hedvábí přeložené na polovinu. Vlevo u přehybu kožíšek (šifra BBS = 2⅙ vary, délka), dále vlečky, přední a zadní díly a klíny (písmena B, T), vpravo rukávy a límec. V nákresu šifry SBB, oB, S, qB, m, TT; šrafované plošky jsou odpad, pod plánem měřítko tří var (C, B, A).
+- typ: odstavec
+  de: |-
+    Para cortar este habito, y pellico de seda, de la Orden de san Iuan, que tenga de bara de Castilla quinze baras, y de largo dos baras y sesma, es necessario doblar la metad de las baras encima la otra metad, y de la parte de nuestra mano yzquierda del lomo de la seda sale el pellico, y debaxo salen las colas, y debaxo dellas salen el cuello, quartos delanteros y quartos traseros, cuchillos y mangas. Lleua de seda de bara de Valencia treze baras y media: y de bara de Aragon quinze baras y media: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto hedvábného hábitu a kožíšku řádu sv. Jana, na které je třeba podle kastilské vary patnáct var a které mají na délku dvě vary a šestinu, je nutné přeložit polovinu var přes druhou polovinu; po naší levé ruce od přehybu {lomo} hedvábí vychází kožíšek, pod ním vycházejí vlečky {colas} a pod nimi límec {cuello}, přední díly a zadní díly, klíny a rukávy. Hedvábí se spotřebuje podle valencijské vary třináct a půl vary, podle aragonské vary patnáct a půl vary a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.

@@ -1,0 +1,24 @@
+id: '187'
+list: '187'
+strana: recto
+sken: 249
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa, vasquiña, y manteo de seda lisa para niña. Vm. | btt.
+  cs: Svrchní šat {Ropa}, svrchní sukně {vasquiña} a spodní sukně {manteo} z hladkého hedvábí pro dívku (Vm. = 5½ vary | btt. = 1⅔ vary)
+- typ: obrazek
+  soubor: str_249_obr_1_ropa_vasquina_manteo_nina.jpg
+  popis: |-
+    Střihový plán dívčího svrchního šatu, svrchní sukně a spodní sukně z hladkého hedvábí přeloženého napříč. Zleva: přední hlavní díl svrchního šatu, límec a rukáv, zadní díl a klín svrchní sukně, zadní díly svrchního šatu, druhý rukáv, přední díly svrchní sukně, boční klíny spodní sukně a zadní klín svrchní sukně; vpravo na konci látky hlavní díl spodní sukně. V dílech jsou šifry rozměrů a písmena ve fraktuře (mj. B, BO, BT, T, D, a, c), šrafované plošky jsou zbytky; pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa, vasquiña, y manteo de seda, que tenga de bara de Castilla onze baras, y de largo la ropa bara y tercia, y la vasquiña bara y ochauo, y el manteo vna bara, es necessario doblar la metad de la seda encima la otra metad a lo ancho, y de la parte de nuestra mano yzquierda sale el arbol delantero de la ropa, cuello, y la vna manga, trasera de vasquiña, cuchillo de delantera de vasquiña, quartos traseros de ropa, la otra manga, delanteros de vasquiña, camas de manteo, y cuchillo trasero de vasquiña; y del cabo de la seda a la parte de nuestra mano derecha sale el arbol del manteo, y de los medios salen recaudos para este vestido. Lleua de bara de Valencia diez baras y tres dedos: y de bara de Aragon onze baras y dos tercias: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Chceme-li ustřihnout tento svrchní šat, svrchní sukni a spodní sukni z hedvábí, na něž podle kastilské vary připadá jedenáct var,[^1] přičemž svrchní šat je dlouhý varu a třetinu, svrchní sukně varu a osminu a spodní sukně jednu varu, je třeba přeložit polovinu hedvábí přes druhou polovinu napříč. Po naší levé ruce vyjde přední hlavní díl {arbol} svrchního šatu, límec a jeden rukáv, zadní díl svrchní sukně, klín předního dílu svrchní sukně, zadní díly svrchního šatu, druhý rukáv, přední díly svrchní sukně, boční klíny {camas} spodní sukně a zadní klín svrchní sukně; na konci hedvábí po naší pravé ruce vyjde hlavní díl spodní sukně a ze zbytků mezi díly vyjdou drobné díly {recaudos} pro tento oděv. Podle valencijské vary spotřebuje deset var a tři prsty, podle aragonské vary jedenáct a dvě třetiny vary a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Šifra v nadpisu Vm. (5½ vary) je polovina jedenácti var uvedených v textu; patrně udává délku plánu, na němž je látka přeložená napůl (polovina přes druhou polovinu). Šíře btt. (1⅔ vary) je u hedvábí neobvykle velká; v tisku tak stojí.

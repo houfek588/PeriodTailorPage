@@ -1,0 +1,60 @@
+id: '233'
+list: '233'
+strana: recto
+sken: 295
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Diferentes trajes, assi para hombres como para mugeres.
+  cs: Různé oděvy {trajes}, jak pro muže, tak pro ženy
+- typ: odstavec
+  de: |-
+    Garnacha de seda que tenga de bara Castellana xv. de largo qbb. de manga sb. y de ruedo vbbb. de bara de Valencia qxbbbb. de largo iiibm. de manga qb. y de ruedo vbb. de bara de Aragon oxvb. de largo sbb. de manga ob. y de ruedo vbbbs.
+  cs: |-
+    Úřední plášť {Garnacha} z hedvábí {seda}: látky po kastilské vaře xv. = 15 var, délka qbb. = 1¾ vary, rukáv {manga} sb. = ⅚ vary, obvod {ruedo} vbbb. = 8 var; po valencijské vaře qxbbbb. = 13¾ vary, délka iiibm. = 1½ vary bez 3 prstů, rukáv qb. = ¾ vary, obvod vbb. = 7 var; po aragonské vaře oxvb. = 15⅞ vary, délka sbb. = 1⅚ vary, rukáv ob. = ⅞ vary, obvod vbbbs. = 8⅙ vary.
+- typ: odstavec
+  de: |-
+    Garnacha de chamelote que tenga de bara de Castilla xvbbbq. de largo qbb. de manga sb. y de ruedo dvbbm. de bara de Valencia qxvbt. de largo iiibm. de manga qb. y de ruedo dvbb. de bara de Aragon bxx. de largo sbb. de manga ob. y de ruedo tvbbb.
+  cs: |-
+    Úřední plášť z kamelotu {chamelote}: látky po kastilské vaře xvbbbq. = 18¼ vary, délka qbb. = 1¾ vary, rukáv sb. = ⅚ vary, obvod dvbbm. = 7½ vary bez 1/12; po valencijské vaře qxvbt. = 16 1/12 vary, délka iiibm. = 1½ vary bez 3 prstů, rukáv qb. = ¾ vary, obvod dvbb. = 7 var bez 1/12; po aragonské vaře bxx. = 19 var, délka sbb. = 1⅚ vary, rukáv ob. = ⅞ vary, obvod tvbbb. = 7⅔ vary.
+- typ: odstavec
+  de: |-
+    Manteo y museta de paño de Obispo que tengan de bara de Castilla vbbbs. de largo sbb. de falda b. de museta tt. de capilla de museta qii. de bara de Valencia vbbm. de largo btt. de falda iiib. de museta md. de capilla de museta q. de bara de Aragon vbbbmo. de largo obb. de falda bd. de museta qib. y de capilla de museta qiii.
+  cs: |-
+    Biskupský plášť (manteo) {Manteo} a moceta {museta} ze sukna {paño}: látky po kastilské vaře vbbbs. = 8⅙ vary, délka sbb. = 1⅚ vary, šos {falda} b. = 1 vara, moceta tt. = ⅔ vary, kápě mocety {capilla} qii. = ¼ vary a 2 prsty; po valencijské vaře vbbm. = 7½ vary, délka btt. = 1⅔ vary, šos iiib. = 1 vara bez 3 prstů, moceta md. = ½ a 1/12 vary, kápě mocety q. = ¼ vary; po aragonské vaře vbbbmo. = 8⅝ vary, délka obb. = 1⅞ vary, šos bd. = 1 a 1/12 vary, moceta qib. = ¾ vary bez 1 prstu, kápě mocety qiii. = ¼ vary a 3 prsty.
+- typ: odstavec
+  de: |-
+    Habito de San Iuan y pellico que tenga de bara de Castilla xv. de largo el pellico sbb y el habito lo mismo: de manga qb. y de ruedo bbbb. de bara de Valencia xbbbm. de largo entrambos btt. de manga tti. y de ruedo bbbmo. de bara de Aragon xvm. de largo entrambos obb. de manga qqqii. y de ruedo bbbbq.
+  cs: |-
+    Hábit {Habito} svatého Jana a kožíšek {pellico}: látky po kastilské vaře xv. = 15 var, délka kožíšku sbb = 1⅚ vary, hábit totéž; rukáv qb. = ¾ vary, obvod bbbb. = 4 vary; po valencijské vaře xbbbm. = 13½ vary, délka obou btt. = 1⅔ vary, rukáv tti. = ⅔ vary a 1 prst, obvod bbbmo. = 3⅝ vary; po aragonské vaře xvm. = 15½ vary, délka obou obb. = 1⅞ vary, rukáv qqqii. = ¾ vary a 2 prsty, obvod bbbbq. = 4¼ vary.
+- typ: odstavec
+  de: |-
+    Ropa de trompeta de la ciudad de Valencia, que sea de grana, y tenga de bara de Castilla qv. de largo bms. de manga bm. y de ruedo vbs. de bara de Valencia bbbbqo de largo bqo. de manga bqo. de ruedo vm. de bara de Aragon v. de largo bmd. de manga btt. y de ruedo vbq.
+  cs: |-
+    Svrchní šat {Ropa} trubače města Valencie: látky po kastilské vaře qv. = 4¾ vary, délka bms. = 1⅔ vary, rukáv bm. = 1½ vary, obvod vbs. = 6⅙ vary; po valencijské vaře bbbbqo = 4⅜ vary, délka bqo. = 1⅜ vary, rukáv bqo. = 1⅜ vary, obvod vm. = 5½ vary; po aragonské vaře v. = 5 var, délka bmd. = 1½ a 1/12 vary, rukáv btt. = 1⅔ vary, obvod vbq. = 6¼ vary.
+- typ: odstavec
+  de: |-
+    Ropa de grana para el Vedel de las Escuelas, que tenga de bara de Castilla qv. de largo bm. de ruedo xmo. de bara de Valencia bbbbqo. de largo bqo. y de ruedo x. de bara de Aragon v. de largo bmd. y de ruedo xtt.
+  cs: |-
+    Svrchní šat ze šarlatu {grana} pro pedela {Vedel} univerzity {Escuelas}: látky po kastilské vaře qv. = 4¾ vary, délka bm. = 1½ vary, obvod xmo. = 10⅝ vary; po valencijské vaře bbbbqo. = 4⅜ vary, délka bqo. = 1⅜ vary, obvod x. = 10 var; po aragonské vaře v. = 5 var, délka bmd. = 1½ a 1/12 vary, obvod xtt. = 10⅔ vary.
+- typ: odstavec
+  de: |-
+    Vasquiña de paño para muger que tenga de bara Castellana bbtt. de largo bmiii. de ruedo bbbbqo. de bara de Valencia bbtd. de largo bqs. y de ruedo bbbb. de bara de Aragon oiiibbb. de largo bbtt. y de ruedo qv.
+  cs: |-
+    Ženská svrchní sukně {Vasquiña} ze sukna: látky po kastilské vaře bbtt. = 2⅔ vary, délka bmiii. = 1½ vary a 3 prsty, obvod bbbbqo. = 4⅜ vary; po valencijské vaře bbtd. = 2⅓ a 1/12 vary, délka bqs. = 1 5/12 vary, obvod bbbb. = 4 vary; po aragonské vaře oiiibbb. = 2⅞ vary bez 3 prstů, délka bbtt. = 2⅔ vary[^1], obvod qv. = 4¾ vary.
+- typ: odstavec
+  de: |-
+    Dos vasquiñas de raxa que tengan de bara de Castilla vq. de largo bm. de ruedo qbbbb. de bara de Valencia ov. de largo bqo. y de ruedo bbbmd. de bara de Aragon vmd. de largo bmd. y de ruedo bbbbiii.
+  cs: |-
+    Dvě svrchní sukně z raše {raxa}: látky po kastilské vaře vq. = 5¼ vary, délka bm. = 1½ vary, obvod qbbbb. = 3¾ vary; po valencijské vaře ov. = 4⅞ vary, délka bqo. = 1⅜ vary, obvod bbbmd. = 3½ a 1/12 vary; po aragonské vaře vmd. = 5½ a 1/12 vary, délka bmd. = 1½ a 1/12 vary, obvod bbbbiii. = 4 vary a 3 prsty.
+- typ: odstavec
+  de: |-
+    Vasquiña de raxa tenga de bara de Castilla bbb. de largo bm. y de ruedo bbbbo. de bara de Valencia qbbb. de largo bqo. y de ruedo sbbbb. de bara de Aragon bbboiii. de largo bmd. y de ruedo bbbbqo.
+  cs: |-
+    Svrchní sukně z raše: látky po kastilské vaře bbb. = 3 vary, délka bm. = 1½ vary, obvod bbbbo. = 4⅛ vary; po valencijské vaře qbbb. = 2¾ vary, délka bqo. = 1⅜ vary, obvod sbbbb. = 3⅚ vary; po aragonské vaře bbboiii. = 3⅛ vary a 3 prsty, délka bmd. = 1½ a 1/12 vary, obvod bbbbqo. = 4⅜ vary.
+poznamky:
+- n: 1
+  text: |-
+    Tak v tisku; vzhledem ke kastilské a valencijské délce (asi 1½ vary) patrně tisková chyba za btt. (1⅔ vary).

@@ -1,0 +1,7 @@
+# Vývojové a pomocné nástroje navíc k requirements.txt. Python >= 3.9 (CI používá 3.11).
+# Instalace: pip install -r requirements-dev.txt
+-r requirements.txt
+# nastroje/optimalizuj_obrazky.py (Image.Resampling vyžaduje Pillow >= 9.1)
+Pillow>=9.1
+# Paritní testy JS × Python (testy/test_parita_py_js.py) potřebují Node.js >= 18 v PATH – není to balíček pip.
+# Bez Node se lokálně přeskočí; v CI (VYZADOVAT_NODE=1) musí proběhnout.

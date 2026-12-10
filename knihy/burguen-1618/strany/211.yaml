@@ -1,0 +1,20 @@
+id: '211'
+list: '211'
+strana: recto
+sken: 273
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manto de paño para frayle de la Vitoria. ✠ bbbbqo. | sbb.
+  cs: Plášť {Manto} ze sukna {paño} pro bratra „de la Vitoria“ [minimitu] (bbbbqo. = 4⅜ vary | sbb. = 1⅚ vary)
+- typ: obrazek
+  soubor: str_273_obr_1_manto_frayle_vitoria.jpg
+  popis: |-
+    Střihový plán minimitského pláště ze sukna šíře 1⅚ vary rozprostřeného do délky i do šíře: velký hlavní díl s tečkovanou čárou středu a obloukovým spodním okrajem, uprostřed u horního okraje šrafovaný kruhový výkroj krku (m), dole klíny (šifra qBB = 1¾ vary, délka pláště; písmena a, B), vpravo kápě a boční klíny (c, o). Šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar este manto de paño para frayle Minimo, que tenga de bara de Castilla quatro baras quarta y ochauo, y de largo dos baras menos quarta, es necessario tender el paño a lo largo, y a lo ancho, y de la parte de nuestra mano yzquierda sale el arbol, cuchillos, capilla, y camas, del modo que parece aqui figurado. Lleua de paño de bara de Valencia quatro baras: y de bara de Aragon quatro baras media y ochauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento plášť ze sukna pro bratra minimitu, na nějž podle kastilské vary připadají čtyři vary, čtvrt a osmina a jehož délka je dvě vary bez čtvrti, je třeba rozprostřít sukno do délky i do šíře. Po naší levé ruce vyjde hlavní díl {arbol}, klíny, kápě {capilla} a boční klíny {camas} tak, jak je zde vyobrazeno. Sukna spotřebuje podle valencijské vary čtyři vary, podle aragonské vary čtyři vary, půl a osminu a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

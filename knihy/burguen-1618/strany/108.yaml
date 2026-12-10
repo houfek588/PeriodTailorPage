@@ -1,0 +1,24 @@
+id: '108'
+list: '104'
+strana: recto
+sken: 170
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Balandran de seda. ✠ Xbbbb. | tt.
+  cs: Balandrán {Balandran} z hedvábí (Xbbbb. = 14 var | tt. = ⅔ vary)[^1]
+- typ: obrazek
+  soubor: str_170_obr_1_balandran_seda.jpg
+  popis: |-
+    Střihový plán balandránu z hedvábí šíře ⅔ vary (spotřeba 14 var), látka přeložená napůl. Vlevo a uprostřed části hlavního dílu (B) s tečkovanými liniemi a šifrou bqo (1⅜ vary – délka z textu), mezi nimi boční klíny a podklíny (A, bt, ss), vpravo přední díly a drobné přířezy (C, T, O, tt) a oddělený úsek s kápí; zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar este balandran de seda, que tenga de bara de Castilla catorze baras, y de largo bara quarta y ochauo, es necessario diuidir de la seda bara menos ochauo para sacar la capilla porque no tenga costura por medio, y la demas seda se doblara la mitad de las baras encima la otra mitad a pelo y lauor si lauor tuuiere, y de la parte de nuestra mano yzquierda sale el arbol, debaxo del arbol salen los quartos delanteros, pieças delanteras, camas y socamas, pieças de capilla, pieças de socamas y cuello. Lleua de seda de bara de Valencia treze baras menos sesma : y de bara de Aragon catorze baras y media y tres dedos: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto balandránu z hedvábí, na který je třeba po kastilské vaře čtrnáct var a který je dlouhý varu, čtvrt a osminu, je nutné z hedvábí oddělit varu bez osminy na kápi {capilla}, aby neměla šev uprostřed, a zbytek hedvábí přeložit polovinou délky na druhou polovinu po vlasu a po vzoru, má-li vzor. Na straně po naší levé ruce vyjde hlavní díl {arbol}, pod hlavním dílem přední díly, přední přířezy, boční klíny {camas} a podklíny {socamas}, přířezy kápě, přířezy podklínů a límec. Podle valencijské vary je hedvábí třeba třináct var bez šestiny, podle aragonské čtrnáct var, půl a tři prsty a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba foliace: vytištěno 104 místo 108 (viz pozn. u id 099).

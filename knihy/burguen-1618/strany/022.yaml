@@ -1,0 +1,20 @@
+id: '022'
+list: '22'
+strana: recto
+sken: 84
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo de seda, o manteo. ✠ XVbtt. | tt.
+  cs: Krátký plášť {Ferreruelo} z hedvábí {seda} nebo plášť {manteo} (XVbtt. = 16⅔ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_084_obr_1_ferreruelo_seda_manteo.jpg
+  popis: |-
+    Střihový plán krátkého pláště nebo pláště z hedvábí šíře ⅔ vary, hedvábí přeložené polovinou délky na druhou polovinu: vlevo hlavní díl s tečkovaně vyznačenými oblouky, malým půlkruhovým límcem a šiframi Bqqqii (1¾ vary a 2 prsty, délka pláště); vpravo velké a malé boční klíny a přířezy (A, B, C, TT). Pod plánem měřítko s písmeny C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo de seda, que tenga de bara de Castilla diez y seys baras y dos tercias, y de largo dos baras y dos dedos menos quarta, es necessario doblar la mitad de las baras sobre la otra mitad; y de la parte de nuestra mano yzquierda sale el arbol deste manteo, y debaxo del arbol salen las camas grandes; y debaxo de dichas camas salen las camas pequeñas, cuello, y pieças de camas. Tiene de seda de bara Valenciana quinze baras: y de bara de Aragon diez y siete baras y media: y de canas de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště z hedvábí, na který je třeba po kastilské vaře šestnáct var a dvě třetiny a který je dlouhý dvě vary a dva prsty bez čtvrtiny, je nutné přeložit polovinu délky na druhou polovinu. Na straně po naší levé ruce vyjde hlavní díl {arbol} tohoto pláště, pod hlavním dílem velké boční klíny {camas} a pod nimi malé boční klíny, límec {cuello} a přířezy {pieças} bočních klínů. Podle valencijské vary je hedvábí třeba patnáct var, podle aragonské sedmnáct var a půl a podle katalánských can {canas} o polovinu méně než aragonských var. Podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.

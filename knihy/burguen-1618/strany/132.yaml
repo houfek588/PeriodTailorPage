@@ -1,0 +1,25 @@
+id: '132'
+list: '132'
+strana: recto
+sken: 194
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Tunicela y esclauina de peregrino de sayal. ✠ bXt. | bs.
+  cs: |-
+    Poutnická tunicela {Tunicela} a pelerína {esclauina} z hrubého sukna {sayal} (bXt. = 9⅓ vary | bs. = 1⅙ vary)
+- typ: obrazek
+  soubor: str_194_obr_1_tunicela_esclavina_sayal.jpg
+  popis: |-
+    Střihový plán poutnické tunicely a peleríny (esclavina) z hrubého sukna (sayal) širokého 1⅙ vary (spotřeba 9⅓ vary), látka přeložená napříč. Vlevo přední a zadní díly tunicely kladené hlavou k hlavě a klíny (a, B, šifry qBB, Ba, S), vpravo šosy peleríny a mezi nimi napříč rukávy (B, TT, O). Další šifry v nákresu: qB, qiii, q; šrafované plošky jsou odpad, pod plánem měřítko tří var (C, B, A).
+- typ: odstavec
+  de: |-
+    Para cortar esta tunicela y esclauina de sayal para peregrino, que tenga de bara de Castilla nueue baras y tercia, y de largo dos baras menos quarta, es necessario doblar la metad de las baras encima la otra metad a lo ancho, y de la parte de nuestra mano yzquierda salen los quartos delanteros, y encima salen los traseros cabeça con cabeça, y cuchillos delanteros y traseros, y debaxo salen los faldones delanteros de la esclauina, y debaxo los traseros, y del medio salen las mangas al traues, lo qual no es falta por ser sayal: la esclauina sale con costuras por los lados, como parece aqui figurado. Y es muy buena desta suerte, porque suelen hazer algunas a todo ruedo como ferreruelo, y quedan con sobrado ruedo, y demasiados pliegues: y suelen hazer otras de medio ruedo, que tampoco no son buenas, porque tienen poco ruedo, y assi me ha parecido que sea de vn medio bueno, que no sea de tanto, ni tampoco ruedo; y pues va la esclauina cubierta con pieles no se pareceran las costuras de los lados sino muy poco. Lleua de sayal de bara de Valencia ocho baras y media: y de bara de Aragon diez baras menos quarta. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení této poutnické tunicely a peleríny z hrubého sukna, na které je třeba podle kastilské vary devět var a třetina a které mají na délku dvě vary bez čtvrtiny, je nutné přeložit polovinu var napříč přes druhou polovinu; po naší levé ruce vycházejí přední díly, nad nimi zadní díly hlavou k hlavě a přední i zadní klíny, pod nimi přední šosy {faldones} peleríny a pod nimi zadní a ze středu vycházejí rukávy napříč, což u hrubého sukna není na závadu. Pelerína vychází se švy po stranách, jak je zde vyobrazeno. A takto je velmi dobrá, neboť někteří dělají peleríny do plného kola jako krátký plášť {ferreruelo} a mají pak přílišný obvod {ruedo} a příliš mnoho záhybů; jiní je dělají do půlkola, a ty také nejsou dobré, protože mají malý obvod. Proto se mi zdálo správné zvolit dobrou střední míru, aby obvod nebyl ani tak velký, ani tak malý; a protože je pelerína pokryta kožešinami, boční švy nebudou skoro vidět. Hrubého sukna se spotřebuje podle valencijské vary osm a půl vary a podle aragonské vary deset var bez čtvrtiny.[^1] A vyjde to z kterékoli z uvedených var podle tohoto střihu.
+poznamky:
+- n: 1
+  text: |-
+    Text neuvádí přepočet pro Katalánsko.

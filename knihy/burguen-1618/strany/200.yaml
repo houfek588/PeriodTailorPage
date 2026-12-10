@@ -1,0 +1,24 @@
+id: '200'
+list: '200'
+strana: recto
+sken: 262
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Cugulla de estameña de Reus, de frayles Bernardos. sXbbb. | bb.
+  cs: Kukla {Cugulla} z etamínu z Reusu pro bratry bernardiny (sXbbb. = 12⅚ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_262_obr_1_cugulla_bernardos.jpg
+  popis: |-
+    Střihový plán kukly cisterciáků z etamínu šíře 2 vary rozprostřeného podélně: vlevo čtyři délky hlavního dílu označené šifrou SBB (1⅚ vary, délka kukly), uprostřed velké klíny s vyznačeným výřezem na rukáv (SBB) a další klíny, vpravo velké a malé rukávy a na konci látky kápě. Šifry ve fraktuře dále Bm, SB, qB, Bq, m. Pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar esta cugulla de estameña de Reus, de la orden de los Bernardos, que tenga de bara de Castilla treze baras menos sesma, y de largo dos baras menos sesma, es necessario tender la estameña a lo largo, y de la parte de nuestra mano yzquierda sale el arbol, y encima del arbol salen los cuchillos grandes con vna abertura que parece señalada encima del mesmo cuchillo, y essa ha de seruir de sacadura para pegar las mangas, y encima salen otros quatro cuchillos, los quales van apegados entre el arbol y los cuchillos grandes, y encima salen las mangas grandes, y pequeñas, y del cabo de la estameña a la parte de nuestra mano derecha sale la capilla: suele lleuar por baxo vn ruedezillo de paño angosto, o vn repulgo con vn pespunte. Lleua de bara de Valencia onze baras y dos tercias: y de bara de Aragon treze baras y quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Chceme-li ustřihnout tuto kuklu z etamínu {estameña} z Reusu pro řád bernardinů,[^1] na niž podle kastilské vary připadá třináct var bez šestiny a jejíž délka je dvě vary bez šestiny, je třeba rozprostřít etamín podélně. Po naší levé ruce vyjde hlavní díl {arbol}, nad hlavním dílem velké klíny s otvorem, který je vyznačen nahoře na klínu a poslouží jako výkroj pro přišití rukávů; nad nimi vyjdou další čtyři klíny, které se všijí mezi hlavní díl a velké klíny, nad nimi velké a malé rukávy a na konci etamínu po naší pravé ruce kápě {capilla}. Dole mívá úzký lem ze sukna {paño} nebo zahnutý okraj prošitý stehem. Spotřebuje podle valencijské vary jedenáct var a dvě třetiny, podle aragonské vary třináct var a čtvrt a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Frayles Bernardos – ve Španělsku cisterciáci (podle sv. Bernarda z Clairvaux), nikoli františkáni observanti, jimž se ve střední Evropě říkalo bernardini. Cugulla (cuculla, kukla) je jejich široký chórový oděv s kápí a dlouhými rukávy.

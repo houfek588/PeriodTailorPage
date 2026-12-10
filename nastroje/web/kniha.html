@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITULEK}}</title>
+{{SEO}}
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="../assets/app.css">
+<script src="../assets/tema.js"></script>
+</head>
+<body>
+<a class="preskocit" href="#obsah">Přeskočit na obsah</a>
+<header class="hlava">
+  <div class="wrap hlava-in">
+    <a class="znak" href="../index.html" title="{{WEB}} – úvodní stránka a všechny knihy"><img src="../assets/logo.png" alt="{{WEB}} – úvodní stránka" width="42" height="40"></a>
+    <a class="logo" href="../index.html"><span class="jm">{{WEB}}</span><small>{{PODTITUL}}</small></a>
+    <nav class="menu">
+      <a href="../index.html" class="on">Knihovna</a>
+      <a href="../hledani.html">Hledání</a>
+      <a href="../o-projektu.html">O projektu</a>
+    </nav>
+    <span class="hledat"></span>
+    <nav class="socialni" aria-label="Sociální sítě">{{SOCIALNI}}</nav>
+    <button id="prepinac-tema" class="tl ikona" type="button" title="Světlý / tmavý režim" aria-label="Přepnout motiv">◐</button>
+  </div>
+</header>
+<div class="kniha-lista">
+  <div class="wrap kniha-lista-in">
+    <button id="prepinac-obsah" class="tl ikona" type="button" aria-expanded="false" aria-controls="obsah-drawer" title="Obsah knihy (klávesa T)" aria-label="Otevřít obsah knihy">☰</button>
+    <a class="kniha-nazev" href="#/" title="Úvod knihy"><b>{{NAZEV}}</b><small>{{AUTOR_ROK}}</small></a>
+    <button id="prepinac-orig" class="tl" type="button" aria-pressed="true" title="Zobrazit/skrýt originál (klávesa O)">Originál</button>
+    <button id="prepinac-lista" class="tl ikona mobil-jen" type="button" aria-expanded="false" aria-controls="kniha-ovladani" title="Hledání a navigace" aria-label="Hledání a navigace">🔍</button>
+    <div class="kniha-ovladani" id="kniha-ovladani">
+      <nav class="menu menu-kniha" aria-label="Kniha">
+        <a href="#/" data-m="obsah">Obsah</a>
+        <a href="#/strany" data-m="strany">Strany</a>
+        <a href="#/rejstrik" data-m="rejstrik">Rejstřík</a>
+        <a href="#/tisk" data-m="tisk">PDF</a>
+      </nav>
+      <div class="hledat"><input id="q" type="search" placeholder="Hledat v překladu i originálu…" autocomplete="off" aria-label="Hledat v knize"></div>
+    </div>
+  </div>
+</div>
+<main class="wrap" id="obsah" tabindex="-1"></main>
+<div id="obsah-clona" class="drawer-clona" hidden></div>
+<aside id="obsah-drawer" class="drawer" aria-label="Obsah knihy" hidden></aside>
+<div id="tisk-vystup"></div>
+<footer class="pata wrap">
+  <a href="../index.html">← Všechny knihy</a> · <a href="../hledani.html">Hledání a glosář</a> · <a href="../o-projektu.html">O projektu</a> · <a href="#/o-edici">O edici</a>{{PATICKA_KNIHY}}
+</footer>
+<div id="bublina" role="tooltip" hidden></div>
+<script src="data.js"></script>
+<script src="../assets/jadro.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

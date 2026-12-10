@@ -1,0 +1,34 @@
+id: p10v
+list: '[10] v'
+strana: verso
+sken: 28
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    dar el largo a la ropa, que seran dos baras menos sesma, y de ruedo diez y seys palmos de aquella bara geometrica, y a la vasquiña diez y ocho palmos, y de largo bara y media: y si fuere para muger mas pequeña de lo ordinario, se tomara la medida por bara pequeña de geometria, y gouernarse ha por la misma orden y estilo que se ha propuesto para la grande.
+  cs: |-
+    dát délku svrchnímu šatu {ropa}, která bude činit dvě vary bez šestiny, a na obvod {ruedo} šestnáct dlaní oné geometrické vary, a svrchní sukni {vasquiña} osmnáct dlaní a na délku půldruhé vary; a půjde-li o ženu menší, než je běžné, vezme se míra podle malé geometrické vary a bude se postupovat stejným řádem a způsobem, jaký byl navržen pro velkou.
+- typ: odstavec
+  de: |-
+    Si se vuiere de cortar para niña muy pequeña, se tomara la medida del largo de la ropa de dos baras menos sesma, formando bara pequeña de geometria, y con ella le dara dos baras menos sesma, como està dicho, de largo a la ropa, y de ruedo diez y seys palmos, y de largo la vasquiña bara y media, y de ruedo diez y ocho palmos, y de cadera la vasquiña media bara de dicha bara pequeña, y a la puerta vna tercia, y assi se gouernaran por esta traça, con las pequeñas, y con las mas grandes. Y pongo esta regla por esta razon, que ay Sastres que si tienen vestidos extrauagantes que sean mas largos, o mas pequeños de lo ordinario, o para niños, no saben como regirse, y assi no saben jamas lo que tienen de ruedo, ni de largo dichos vestidos.
+  cs: |-
+    Bude-li třeba stříhat pro velmi malou dívku, vezme se míra délky svrchního šatu jako dvě vary bez šestiny tak, že se utvoří malá geometrická vara, a s ní se dá svrchnímu šatu na délku dvě vary bez šestiny, jak bylo řečeno, a na obvod šestnáct dlaní, a svrchní sukni na délku půldruhé vary a na obvod osmnáct dlaní, a v bocích se dá svrchní sukni půl vary řečené malé vary a u rozparku {puerta}[^1] jednu třetinu, a takto se budou podle tohoto střihu řídit jak u malých, tak u větších. A toto pravidlo uvádím z toho důvodu, že jsou krejčí, kteří když mají mimořádné oděvy, jež jsou delší či menší než obvykle, anebo pro děti, nevědí, jak si počínat, a tak nikdy nevědí, jaký obvod ani délku řečené oděvy mají.
+- typ: odstavec
+  de: |-
+    Ha me sucedido en Valencia preguntarme quanto paño, o seda es menester para vestir los gigantes cada vno de por si, a lo qual di de respuesta que seys baras de paño, y veynte de seda; y es en esta forma: que se auia de tomar la medida de lo largo al gigante, y della se auia de formar dos baras menos sesma de bara geometrica, y sacar della la bara menos sesma, y dela entera traçar vna bara de paño, o seda, y verse ha quantas baras de nuestra bara ordinaria caben en ella, y por ahi se sabra quantas baras ordinarias de la bara comun sera menester para vestir dichos gigantes, por lo que se sabra puntualmente que baras de seda, o lanas aura menester cada estatura de hombre, o muger, grandes, medianos, y pequeños: y con esto queda entendido que la bara de geometria crece y mengua, y se puede con ella traçar qualquier cosa.
+  cs: |-
+    Ve Valencii se mi stalo, že se mě ptali, kolik sukna či hedvábí je třeba k odění [procesních] obrů {gigantes},[^2] každého zvlášť, načež jsem odpověděl, že šest var sukna a dvacet var hedvábí; a postup je takový: je třeba vzít míru délky obra a z ní vytvořit dvě vary bez šestiny geometrické vary, odečíst z ní varu bez šestiny a ze zbývající celé vary rozvrhnout jednu varu sukna či hedvábí, načež se ukáže, kolik var naší běžné vary se do ní vejde, a podle toho se pozná, kolik běžných var obecné vary bude zapotřebí k odění řečených obrů; tímto způsobem se přesně zjistí, kolik var hedvábí či vlněných látek bude potřebovat každá postava muže či ženy, velká, střední i malá; a tím je zřejmé, že geometrická vara roste i zmenšuje se a lze s ní narýsovat cokoli.
+- typ: odstavec
+  de: |-
+    Aduierto agora a los Sastres, que es muy ordinario quando algunos se cortan de vestir, pedir el vno dos o tres dedos mas largo el vestido, y otro mas corto; y es muy ordinario sus dueños al sacar de los vestidos dezir que los quieren cortos, y al estar hechos los quieren largos y bien cumplidos, cosa que causa
+  cs: |-
+    Upozorňuji nyní krejčí, že je zcela běžné, když si někdo nechává stříhat oděv, že jeden žádá oděv o dva či tři prsty delší a jiný kratší; a bývá velmi časté, že zákazníci při stříhání oděvů říkají, že je chtějí krátké, a když jsou hotové, chtějí je dlouhé a dostatečně velké, což způsobuje,
+poznamky:
+- n: 1
+  text: |-
+    *Puerta* (dveře) – rozparek, otvor svrchní sukně.
+- n: 2
+  text: Gigantes – velké figury obrů nošené v průvodech o Božím těle ve Valencii a jinde ve Španělsku.

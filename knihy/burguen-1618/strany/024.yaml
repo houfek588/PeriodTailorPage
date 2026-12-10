@@ -1,0 +1,20 @@
+id: '024'
+list: '24'
+strana: recto
+sken: 86
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo de seda. ✠ Xbbbo. | tt.
+  cs: Krátký plášť {Ferreruelo} z hedvábí {seda} (Xbbbo. = 13⅛ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_086_obr_1_ferreruelo_seda_3.jpg
+  popis: |-
+    Střihový plán krátkého pláště z hedvábí šíře ⅔ vary, hedvábí přeložené polovinou délky na druhou polovinu: vlevo hlavní díl (A) s tečkovaně vyznačenými oblouky, malým půlkruhovým límcem a šiframi BMIII (1½ vary a 3 prsty, délka pláště); vpravo velké boční klíny, podklíny, límce a přířezy (A, B, C, BO, T, TT, OC). Pod plánem měřítko s písmeny C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo de seda, que tenga de bara Castellana treze baras y ochauo, y de largo bara media y dozauo, es necessario doblar la mitad de las baras encima la otra mitad tendida a lo largo, y de la parte de nuestra mano yzquierda sale el arbol, y de baxo del arbol salen las camas grandes, y de baxo de dichas camas salen socamas, cuello, y sobre cuello, y entre el arbol y las camas grandes salen vnas pieças de las socamas. Tiene de bara de Valencia doze baras: y de Aragon catorze baras menos sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště z hedvábí, na který je třeba po kastilské vaře třináct var a osmina a který je dlouhý vara, půl a dvanáctina, je nutné přeložit polovinu délky na druhou polovinu rozprostřenou po délce. Na straně po naší levé ruce vyjde hlavní díl {arbol}, pod hlavním dílem velké boční klíny {camas}, pod těmito klíny podklíny {socamas}, límec {cuello} a svrchní límec {sobre cuello} a mezi hlavním dílem a velkými bočními klíny vyjdou přířezy {pieças} podklínů. Podle valencijské vary je třeba dvanáct var, podle aragonské čtrnáct var bez šestiny a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.

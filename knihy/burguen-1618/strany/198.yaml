@@ -1,0 +1,20 @@
+id: '198'
+list: '198'
+strana: recto
+sken: 260
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Habito de anascote para monjas Canonigas de S. Pedro. Vbtt. | bsq.
+  cs: Hábit {Habito} z anaskotu pro jeptišky kanovnice od sv. Petra (Vbtt. = 6⅔ vary | bsq. = 1 5/12 vary)
+- typ: obrazek
+  soubor: str_260_obr_1_habito_canonigas_s_pedro.jpg
+  popis: |-
+    Střihový plán hábitu jeptišek kanovnic od sv. Petra z anaskotu šíře 1 5/12 vary přeloženého napříč: vlevo klíny a ramenní dílky, pod nimi zadní díly a rukávy, vpravo přední díly (tečkovaná čára uprostřed). Šifry délek ve fraktuře mj. qBB (1¾ vary, délka hábitu), OBB, BO, BT, BS, BIII; písmena a, B, c, o. Šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar este habito de anascote, que tenga de bara Castellana seys baras y dos tercias, y de largo dos baras menos quarta, es necessario doblar la mitad de las baras encima la otra mitad a lo ancho, y de la parte de nuestra mano derecha salen los quartos delanteros, y de la otra mano salen los cuchillos delanteros, y traseros, y ombrillos, y debaxo los cuchillos traseros salen los quartos traseros, y debaxo los quartos traseros salen las mangas y pieças de mangas, y de los medios salen recaudos de anascote para riuetes. Lleua de anascote de bara de Valencia seys baras y dozauo: y de bara de Aragon siete baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Chceme-li ustřihnout tento hábit z anaskotu {anascote}, na nějž podle kastilské vary připadá šest var a dvě třetiny a jehož délka je dvě vary bez čtvrti, je třeba přeložit polovinu var přes druhou polovinu napříč. Po naší pravé ruce vyjdou přední díly, na druhé straně přední a zadní klíny a ramenní dílky {ombrillos}, pod zadními klíny zadní díly, pod zadními díly rukávy a přířezy rukávů a ze zbytků mezi díly vyjdou kousky anaskotu na lemovky {riuetes}. Anaskotu spotřebuje podle valencijské vary šest var a dvanáctinu, podle aragonské vary sedm var a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.

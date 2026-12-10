@@ -1,0 +1,20 @@
+id: '138'
+list: '138'
+strana: recto
+sken: 200
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capote Galdres de paño para Clerigo. ✠ bbbb. | bb.
+  cs: Kapot {Capote} galdres {Galdres} ze sukna pro duchovního (bbbb. = 4 vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_200_obr_1_capote_galdres_clerigo.jpg
+  popis: |-
+    Střihový plán kapotu galdres ze sukna širokého 2 vary (spotřeba 4 vary), sukno rozprostřené podélně. Vlevo zadní díly s tečkovaně vyznačeným výstřihem (A), nad nimi límec a šosy, uprostřed přední díly (B, C), od okrajů klíny a rukávy (T, L). Šifry v nákresu: BTT (1⅔ vary), iiiBm, BT, S, O, q; šrafované plošky jsou odpad, pod plánem měřítko tří var (C, B, A).
+- typ: odstavec
+  de: |-
+    Para cortar este capote que tiene por nombre Galdres, o sotana de clerigo pobre, que tenga de paño de bara de Castilla quatro baras; y de largo dos baras menos quarta, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda salen los quartos traseros, encima los quartos traseros sale el cuello y haldones, los quales van pegados en la sacadura del cuello, y debaxo salen los quartos delanteros, y de las orillas salen los cuchillos y mangas. Lleua de bara de Valencia tres baras y dos tercias: y de bara de Aragon quatro baras y sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto kapotu, který se nazývá galdres neboli sutana {sotana} chudého duchovního, na který je třeba podle kastilské vary čtyři vary sukna a který má na délku dvě vary bez čtvrtiny, je nutné rozprostřít sukno podélně; po naší levé ruce vycházejí zadní díly, nad zadními díly límec a šosy {haldones}, které se přišívají do výstřihu u krku, pod nimi přední díly a od okrajů látky klíny a rukávy. Podle valencijské vary je třeba tři vary a dvě třetiny, podle aragonské vary čtyři vary a šestina a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.

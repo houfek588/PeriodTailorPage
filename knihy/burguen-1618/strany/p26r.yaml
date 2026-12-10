@@ -1,0 +1,146 @@
+id: p26r
+list: '[26] r'
+strana: recto
+sken: 59
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - Gauan de chamelote. 102. y por error 98
+  - Gauan Lombardo de paño. 112
+  - Gauan Romano de paño. 137
+  - Garnacha de paño para Letrado. 121
+  - Otra diferente. 122
+  - Garnacha de raxa para Letrado. 123
+  - Garnacha de seda para Letrado. 124
+  - Garnacha de chamelote para Letrado 125
+  - Galerilla de raxa para muger. 169
+  - Galerilla de seda lisa. 170
+  cs:
+  - Plášť s kapucí {Gauan} z kamelotu {chamelote}. 102, omylem 98
+  - Lombardský plášť s kapucí ze sukna. 112
+  - Římský plášť s kapucí ze sukna. 137
+  - Úřední plášť {Garnacha} ze sukna pro právníka {Letrado}. 121
+  - Jiný, odlišný. 122
+  - Úřední plášť z raše {raxa} pro právníka. 123
+  - Hedvábný úřední plášť pro právníka. 124
+  - Úřední plášť z kamelotu pro právníka 125
+  - Svrchní šat {Galerilla} z raše pro ženu. 169
+  - Svrchní šat [galerilla] z hladkého hedvábí. 170
+- typ: nadpis
+  uroven: 3
+  de: H
+  cs: H
+- typ: seznam
+  de:
+  - Habito, y pellico de la orden de san Iuan. 128
+  - Habitillo de estameña para niño de la orden de Predicadores. 189
+  - Habitillo de estameña para niño dela orden de los Minimos. 189
+  - Habitillo de estameña para niño, de la orden de Predicadores. 190
+  - |-
+    Habitillo de estameña para niña, dela orden que les pareciere que sea. 191
+  - Habito de estameña, y escapulario para muger. 192
+  - Habito de monjas de la orden de Predicadores. 194
+  - Habito de monja Dominica. 197
+  - Habito de anascote para monjas Canonigas de San Pedro. 198
+  - Habito de sayal para frayle de la orden de san Francisco. 202
+  - Habito de paño para frayle Augustino 206
+  - Habito, y capilla de paño para frayle de la Vitoria. 210
+  cs:
+  - Hábit {Habito} a kožíšek {pellico} řádu svatého Jana. 128
+  - |-
+    Malý hábit {Habitillo} z etamínu {estameña} pro chlapce, řádu kazatelů. 189
+  - Malý hábit z etamínu pro chlapce, řádu minimitů. 189
+  - Malý hábit z etamínu pro chlapce, řádu kazatelů. 190
+  - |-
+    Malý hábit z etamínu pro dívku, toho řádu, který se jim bude zdát vhodný. 191
+  - Hábit z etamínu a škapulíř pro ženu. 192
+  - Hábit jeptišek řádu kazatelů. 194
+  - Hábit dominikánské jeptišky. 197
+  - Hábit z anaskotu {anascote} pro jeptišky kanovnice svatého Petra. 198
+  - Hábit z hrubého sukna {sayal} pro bratra řádu svatého Františka. 202
+  - Hábit ze sukna pro bratra augustiniána 206
+  - Hábit a kápě ze sukna pro bratra „de la Vitoria“ [minimitu]. 210[^1]
+- typ: nadpis
+  uroven: 3
+  de: I
+  cs: I
+- typ: seznam
+  de:
+  - Iubones de hombre. 1
+  - Iubones de muger. 2. y 3.
+  cs:
+  - Mužské kabátce {Iubones}. 1
+  - Ženské kabátce. 2 a 3.
+- typ: nadpis
+  uroven: 3
+  de: L
+  cs: L
+- typ: seznam
+  de:
+  - Loba Flamenca de paño para luto de Reyes. 130
+  - Media loba de paño para clerigo. 94
+  - Media loba de raxa para clerigo. 95
+  - Media loba de seda para clerigo. 96
+  - Media loba de chamelote para clerigo. 97
+  cs:
+  - Vlámský talár {Loba} ze sukna pro královský smutek. 130
+  - Polotalár {Media loba} ze sukna pro duchovního. 94
+  - Polotalár z raše pro duchovního. 95
+  - Hedvábný polotalár pro duchovního. 96
+  - Polotalár z kamelotu pro duchovního. 97
+- typ: nadpis
+  uroven: 3
+  de: M
+  cs: M
+- typ: seznam
+  de:
+  - Manteo, o ferreruelo de paño. 10
+  - Manteo de paño para clerigo. 12
+  - Otro manteo. 13
+  - Manteo, o ferreruelo de seda para clerigo. 16
+  - Manteo de raxa. 18
+  - Otro manteo de raxa diferente. 19
+  - Manteo de anascote. 20
+  - Manteo, o ferreruelo de seda. 22
+  - Manteo de chamelote. 26
+  - Otro manteo de chamelote. 30
+  - Manteo y sotana de paño para clerigo. 76
+  - Manteo y sotana de raxa para clerigo 80
+  - Manteo y sotana de anascote para clerigo. 82
+  - Manteo, y sotana de vayeta para clerigo. 83
+  - Manteo y sotana de seda para clerigo. 86
+  - Manteo y museta de paño para Obispo 126
+  - Manto de seda para caualleros dela orden de san Iuan. 128
+  - Marlota y capellar de seda para juego de cañas. 135
+  - Mantellina de damasco de cristianar. 161
+  cs:
+  - Plášť {Manteo} neboli krátký plášť {ferreruelo} ze sukna. 10
+  - Plášť ze sukna pro duchovního. 12
+  - Jiný plášť. 13
+  - Hedvábný plášť neboli krátký plášť pro duchovního. 16
+  - Plášť z raše. 18
+  - Jiný plášť z raše, odlišný. 19
+  - Plášť z anaskotu. 20
+  - Hedvábný plášť neboli krátký plášť. 22
+  - Plášť z kamelotu. 26
+  - Jiný plášť z kamelotu. 30
+  - Plášť a sutana {sotana} ze sukna pro duchovního. 76
+  - Plášť a sutana z raše pro duchovního 80
+  - Plášť a sutana z anaskotu pro duchovního. 82
+  - Plášť a sutana z bajety {vayeta} pro duchovního. 83
+  - Hedvábný plášť a sutana pro duchovního. 86
+  - Plášť a moceta {museta} ze sukna pro biskupa 126
+  - Hedvábný plášť {Manto} pro rytíře řádu svatého Jana. 128[^2]
+  - |-
+    Hedvábná marlota {Marlota} a plášť {capellar} pro hru s rákosovými kopími {juego de cañas}. 135
+  - Křestní pláštík {Mantellina} z damašku. 161
+poznamky:
+- n: 1
+  text: |-
+    „Frailes de la Victoria“ se ve Španělsku říkalo minimitům (řád sv. Františka z Pauly) podle jejich kláštera Panny Marie Vítězné; srov. níže „frayles de la Vitoria, o Minimos“ (fol. 211).
+- n: 2
+  text: |-
+    Na fol. 128 je „Habito y pellico de la Orden de San Iuan“ (viz výše pod H); hedvábný plášť pro rytíře je na fol. 127, a to pro řád z Calatravy. Údaj rejstříku je chybný.

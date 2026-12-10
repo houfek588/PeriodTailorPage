@@ -1,0 +1,64 @@
+id: '223'
+list: '223'
+strana: recto
+sken: 285
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capas de paño.
+  cs: Pláště {Capas} ze sukna {paño}
+- typ: odstavec
+  de: |-
+    Otra capa de paño que tenga de bara Castellana bbb. y de largo bd. de largo de capilla qqqd. de bara Valenciana qbbb. de largo b. de largo de capilla qqq. de bara de Aragon bbbo. y de largo bs. de capilla sb.
+  cs: |-
+    Jiný plášť ze sukna: látky po kastilské vaře bbb. = 3 vary, délka bd. = 1 a 1/12 vary, délka kápě {capilla} qqqd. = ¾ a 1/12 vary; po valencijské vaře qbbb. = 2¾ vary, délka b. = 1 vara, délka kápě qqq. = ¾ vary; po aragonské vaře bbbo. = 3⅛ vary, délka bs. = 1⅙ vary, kápě sb. = ⅚ vary.
+- typ: odstavec
+  de: |-
+    Otra capa de paño que tenga de bara Castellana bbbb. de largo dbm. y de capilla db. de bara Valenciana bbbmd. de largo bq. de capilla qqq. de bara de Aragon bbbbo. de largo ibm. de largo la capilla sb.
+  cs: |-
+    Jiný plášť ze sukna: látky po kastilské vaře bbbb. = 4 vary, délka dbm. = 1½ vary bez 1/12, kápě db. = 1 vara bez 1/12; po valencijské vaře bbbmd. = 3½ a 1/12 vary, délka bq. = 1¼ vary, kápě qqq. = ¾ vary; po aragonské vaře bbbbo. = 4⅛ vary, délka ibm. = 1½ vary bez 1 prstu, délka kápě sb. = ⅚ vary.
+- typ: odstavec
+  de: |-
+    Otra capa de paño que tenga de bara de Castilla bbbt. tendra de largo bs. y de largo de capilla qqqd. de bara Valenciana bbbd. de largo bd. de capilla qqq. de bara de Aragon bbbbm. de largo bq. y de capilla sb.
+  cs: |-
+    Jiný plášť ze sukna: látky po kastilské vaře bbbt. = 3⅓ vary, délka bs. = 1⅙ vary, délka kápě qqqd. = ¾ a 1/12 vary; po valencijské vaře bbbd. = 3 a 1/12 vary, délka bd. = 1 a 1/12 vary, kápě qqq. = ¾ vary; po aragonské vaře bbbbm. = 4½ vary, délka bq. = 1¼ vary, kápě sb. = ⅚ vary.
+- typ: nadpis
+  uroven: 2
+  de: Capas de raxa.
+  cs: Pláště z raše {raxa}
+- typ: odstavec
+  de: |-
+    Capa de raxa que tenga de bara Castellana bbbb. tendra de largo bt. de largo de capilla qqqd. de bara Valenciana bbbmo. de largo bs. y de capilla qqq. de bara de Aragon bbbbms. de largo bqo. y de capilla sb.
+  cs: |-
+    Plášť z raše: látky po kastilské vaře bbbb. = 4 vary, délka bt. = 1⅓ vary, délka kápě qqqd. = ¾ a 1/12 vary; po valencijské vaře bbbmo. = 3⅝ vary, délka bs. = 1⅙ vary, kápě qqq. = ¾ vary; po aragonské vaře bbbbms. = 4⅔ vary, délka bqo. = 1⅜ vary, kápě sb. = ⅚ vary.
+- typ: odstavec
+  de: |-
+    Otra capa de raxa que tenga de bara Castellana bbbqd. de largo bo. y de largo de capilla qqqd. de bara de Valencia bbbd. y de largo bii. de capilla qqq. de bara de Aragon bbbm. de largo sb. y de capilla sb.
+  cs: |-
+    Jiný plášť z raše: látky po kastilské vaře bbbqd. = 3¼ a 1/12 vary, délka bo. = 1⅛ vary, délka kápě qqqd. = ¾ a 1/12 vary; po valencijské vaře bbbd. = 3 a 1/12 vary, délka bii. = 1 vara a 2 prsty, kápě qqq. = ¾ vary; po aragonské vaře bbbm. = 3½ vary, délka sb. = ⅚ vary, kápě sb. = ⅚ vary.
+- typ: odstavec
+  de: |-
+    Otra capa de raxa que tenga de bara Castellana vm. tendra de largo bmii. de capilla qqqd. de bara Valenciana vd. de largo bqs. de capilla qqq. de bara de Aragon svb. de largo bmo. y de capilla sb.
+  cs: |-
+    Jiný plášť z raše: látky po kastilské vaře vm. = 5½ vary, délka bmii. = 1½ vary a 2 prsty, kápě qqqd. = ¾ a 1/12 vary; po valencijské vaře vd. = 5 a 1/12 vary, délka bqs. = 1 5/12 vary, kápě qqq. = ¾ vary; po aragonské vaře svb. = 5⅚ vary, délka bmo. = 1⅝ vary, kápě sb. = ⅚ vary.
+- typ: nadpis
+  uroven: 2
+  de: Capas de seda.
+  cs: Pláště z hedvábí {seda}
+- typ: odstavec
+  de: |-
+    Capa de seda que tenga de bara Castellana qx. de largo bq. de capilla qqqd. de bara de Valencia vbbbb. de largo bs. de capilla qqq. de bara de Aragon xqo. de largo bt. y de largo de capilla sb.
+  cs: |-
+    Plášť z hedvábí: látky po kastilské vaře qx. = 9¾ vary, délka bq. = 1¼ vary, kápě qqqd. = ¾ a 1/12 vary; po valencijské vaře vbbbb. = 9 var, délka bs. = 1⅙ vary, kápě qqq. = ¾ vary; po aragonské vaře xqo. = 10⅜ vary, délka bt. = 1⅓ vary, délka kápě sb. = ⅚ vary.
+- typ: odstavec
+  de: |-
+    Capa y ropilla de seda que tenga de bara Castellana xbb. y de largo iiibq. de talle de cuerpo la ropilla miii. y de falda t. de capilla la capa qqqiii. de bara de Valencia xbs. de largo bo. de talle la ropilla m. de falda qiii. y de capilla qqq. de bara de Aragon xbbmoiii. de largo bq. de talle la ropilla miiii. de falda qo. y de capilla sb.
+  cs: |-
+    Plášť a svrchní kabátec {ropilla} z hedvábí: látky po kastilské vaře xbb. = 12 var, délka iiibq. = 1¼ vary bez 3 prstů, délka těla svrchního kabátce miii. = ½ vary a 3 prsty, šos {falda} t. = ⅓ vary, kápě pláště qqqiii. = ¾ vary a 3 prsty; po valencijské vaře xbs. = 11⅙ vary, délka bo. = 1⅛ vary, délka těla svrchního kabátce m. = ½ vary, šos qiii. = ¼ vary a 3 prsty, kápě qqq. = ¾ vary; po aragonské vaře xbbmoiii. = 12⅝ vary a 3 prsty, délka bq. = 1¼ vary, délka těla svrchního kabátce miiii. = ½ vary a 4 prsty, šos qo. = ⅜ vary, kápě sb. = ⅚ vary.
+- typ: odstavec
+  de: |-
+    Otra capa y ropilla de seda que tenga de bara de Castilla xbs. de largo bo. de talle la ropilla miii. de falda t. de capilla qqqd. de bara de Valencia xm. de largo biii. de talle de ropilla m. de falda q. y de capilla qqq. de bara de Aragon qxbb. de largo bs. de talle de ropilla miiii. de falda qo. y de capilla sb.
+  cs: |-
+    Jiný plášť a svrchní kabátec z hedvábí: látky po kastilské vaře xbs. = 11⅙ vary, délka bo. = 1⅛ vary, délka těla svrchního kabátce miii. = ½ vary a 3 prsty, šos t. = ⅓ vary, kápě qqqd. = ¾ a 1/12 vary; po valencijské vaře xm. = 10½ vary, délka biii. = 1 vara a 3 prsty, délka těla svrchního kabátce m. = ½ vary, šos q. = ¼ vary, kápě qqq. = ¾ vary; po aragonské vaře qxbb. = 11¾ vary, délka bs. = 1⅙ vary, délka těla svrchního kabátce miiii. = ½ vary a 4 prsty, šos qo. = ⅜ vary, kápě sb. = ⅚ vary.

@@ -1,0 +1,27 @@
+id: '110'
+list: '106'
+strana: recto
+sken: 172
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capote de paño de Galera por otra traça, ✠ bbbbo. | bb.
+  cs: Galejní kapot {Capote de Galera} ze sukna podle jiného střihu (bbbbo. = 4⅛ vary | bb. = 2 vary)[^1]
+- typ: obrazek
+  soubor: str_172_obr_1_capote_galera_pano_2.jpg
+  popis: |-
+    Střihový plán galejního kapotu podle jiného střihu na sukně šíře 2 vary (spotřeba 4⅛ vary). Vlevo přední díly (A) se šifrou bm (1½ vary – délka kapotu z textu) a bqo, uprostřed zadní díly (B, bmd), vpravo kápě složená ze čtyř částí s oválnými průzory (M, O), rukávy a klíny (B, TT); zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar este capote de Galera de paño, que tenga de bara de Castilla quatro baras y ochauo, y de largo bara y media, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros, y encima salen los quartos traseros con su capilla, quarteada como parece, yra toda cerrada con sus antojos en drecho de los ojos, de suerte que despues de cerrada no se diuisara nada del rostro; la barbada lleuara ojales, y botones, y los quartos delanteros yran pegados al ombro, y debaxo la barbada; y lleuara este capote botones de arriba abaxo, y sino vna abertura para poder passar la cabeça: al cabo del paño a la parte de nuestra mano drecha salen las mangas, y de las orillas salen los cuchillos traseros, y delanteros. Lleua de paño de bara de Valencia quatro baras menos quarta: y de bara de Aragon quatro baras y tercia. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto galejního kapotu ze sukna, na který jsou třeba po kastilské vaře čtyři vary a osmina a který je dlouhý varu a půl, je nutné rozprostřít sukno podélně. Na straně po naší levé ruce vyjdou přední díly a nad nimi zadní díly s kápí {capilla} složenou ze čtyř částí, jak je vidět. Kápě bude celá uzavřená, s průzory {antojos} před očima, takže po uzavření nebude z obličeje nic vidět; podbradek {barbada} bude mít knoflíkové dírky a knoflíky a přední díly budou připojeny k rameni a pod podbradek. Kapot bude mít knoflíky odshora dolů, anebo jen otvor, aby jím prošla hlava. Na konci sukna po naší pravé ruce vyjdou rukávy a od okrajů látky zadní a přední klíny. Podle valencijské vary jsou sukna třeba čtyři vary bez čtvrtiny a podle aragonské čtyři vary a třetina.[^2] Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba foliace: vytištěno 106 místo 110 (viz pozn. u id 099). Kustoda „Balan-“ pod textem neodpovídá následujícímu listu (Capote de raxa de Galera).
+- n: 2
+  text: |-
+    Přepočet pro Katalánsko tu chybí.

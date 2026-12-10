@@ -1,0 +1,23 @@
+id: 008
+list: '8'
+strana: recto
+sken: 70
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Dos ferreruelos juntos de paño. ✠ Vbb. | bb
+  cs: Dva krátké pláště {ferreruelos} ze sukna dohromady (Vbb. = 7 var | bb = 2 vary)
+- typ: obrazek
+  soubor: str_070_obr_1_dos_ferreruelos_pano_1.jpg
+  popis: |-
+    Střihový plán dvou krátkých plášťů ze sukna šíře 2 vary, sukno rozprostřené po délce: vlevo a vpravo hlavní díly obou plášťů (každý ze dvou polovin, písmena A) s tečkovaně vyznačeným výkrojem krku a malým půlkruhovým límcem dole, uprostřed mezi nimi boční klíny (písmena A, C, T). Šifry délky: BqIII (1¼ vary a 3 prsty) u levého a BM (1½ vary) u pravého pláště. Pod plánem měřítko s písmeny C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar estos dos ferreruelos de paño de siete baras de Castilla, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol, y del otro cabo de la parte de nuestra mano derecha sale el otro arbol, y de los medios salen las camas y vn cuello, y de los dos cabos salen las pieças de las camas, y el otro cuello. Tienen de vara de Valencia seys varas quarta y ochauo: y de vara de Aragon siete varas y quarto: de Cataluña la mitad menos que de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení těchto dvou krátkých plášťů ze sukna ze sedmi kastilských var je nutné sukno rozprostřít po délce. Na straně po naší levé ruce vyjde hlavní díl {arbol} a na druhém konci, po naší pravé ruce, druhý hlavní díl; z prostředka vyjdou boční klíny {camas}[^1] a jeden límec {cuello} a z obou konců přířezy {pieças} bočních klínů a druhý límec. Podle valencijské vary je třeba šest var, čtvrtina a osmina, podle aragonské vary sedm var a čtvrtina a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu {traça} to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: V tisku „cãmas“ s nadbytečnou tildou.

@@ -1,0 +1,24 @@
+id: '130'
+list: '130'
+strana: recto
+sken: 192
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Loba Flamenca de paño para luto de Reyes. oVbbbb. | bb.
+  cs: Vlámský talár {Loba} ze sukna pro královský smutek (oVbbbb. = 8⅞ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_192_obr_1_loba_flamenca_luto_reyes.jpg
+  popis: |-
+    Střihový plán vlámského smutečního taláru (loba) ze sukna širokého 2 vary. Vlevo hlavní díl s předními a zadními díly v jednom kuse spojenými v ramenou (a, šifra OBB = 1⅞ vary, délka), pod ním zadní klíny, kápě (capirón) s klínem, rukávy a šestidílný baret (B, C, e); v nákresu dále šifry BBBm, BM, mBB. Šrafované plošky jsou odpad, pod plánem měřítko tří var (C, B, A).
+- typ: odstavec
+  de: |-
+    Para cortar esta loba Flamenca de paño para luto Real, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros pegados enteros con los quartos traseros a los ombros; de suerte que viene a ser el arbol todo de vna pieça, y debaxo del arbol estan los cuchillos traseros, y capiron, y cuchillo de capiron que se pega dentro aquella hendedura que se parece en el capiron, y debaxo estan las mangas, y vn bonete de seys quartos con su pared puesta entre el capiron y la manga, y dentro los delanteros y traseros sale el cuchillo delantero, y vn recuchillo del capiron: la escotadura es grande, y ha de ser frunzida para que venga bien al cuello. Lleua de paño de bara Castellana nueue baras, y de largo dos baras menos ochauo, y de halda vna bara y sesma: de paño de bara de Valencia ocho baras y dozauo: y de bara de Aragon nueue baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto vlámského taláru ze sukna pro královský smutek je nutné rozprostřít sukno podélně; po naší levé ruce vycházejí přední díly spojené vcelku se zadními díly v ramenou, takže celý hlavní díl {arbol} je z jednoho kusu; pod hlavním dílem jsou zadní klíny, kápě {capiron} a klín kápě, který se všívá do onoho rozparku, jenž je vidět na kápi; pod nimi jsou rukávy a šestidílný baret {bonete} s obrubou {pared}, umístěný mezi kápí a rukávem; mezi předními a zadními díly vychází přední klín a podklín kápě. Výstřih je velký a musí se nařasit, aby dobře seděl ke krku. Sukna se spotřebuje podle kastilské vary devět var[^1] při délce dvě vary bez osminy a vlečce {halda} jedna vara a šestina; podle valencijské vary osm var a dvanáctina, podle aragonské vary devět var a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.
+poznamky:
+- n: 1
+  text: |-
+    Šifra v nadpisu oVbbbb. znamená 8⅞ vary (9 bez osminy), text uvádí devět var.

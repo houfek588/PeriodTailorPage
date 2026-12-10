@@ -1,0 +1,34 @@
+id: p02r
+list: '[2] r'
+strana: recto
+sken: 11
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TASSA.
+  cs: ÚŘEDNÍ CENA {TASSA}.
+- typ: odstavec
+  de: |-
+    YO Iuan de Xerez, Escriuano de Camara del Rey nuestro señor, de los que residen en su Consejo, doy fee, que auiendose presentado ante los señores del dicho Consejo vn libro intitulado Geometria, y traça de Sastres, que con licencia de los dichos señores fue impresso à instancia de Francisco de la Rocha Bourguen, vezino de la ciudad de Valencia, le tassaron à cinco marauedis cada pliego en papel, y à este precio, y no à mas mandaron se venda, y que esta fee de tassa se ponga al principio de cada vn libro de los que assi fueren impressos en virtud de la dicha licencia, y priuilegio. Y para que dello conste, di esta fee en la Villa de Madrid à veinte y seis dias del mes de Março de mil y seiscientos y diez y ocho años.
+  cs: |-
+    Já, Juan de Xerez, komorní písař krále, našeho pána, jeden z těch, kteří působí při jeho Radě, osvědčuji, že když byla pánům řečené Rady předložena kniha nazvaná Geometrie a střih krejčovský, která byla s povolením řečených pánů vytištěna na žádost Francisca de la Rocha Bourguena,[^1] měšťana města Valencie, stanovili jí cenu pět maravedí {marauedis} za každý arch nevázaného výtisku a nařídili, aby se za tuto cenu, a ne dráž, prodávala a aby toto osvědčení o ceně bylo vloženo na začátek každého výtisku, který bude takto vytištěn na základě řečeného povolení a privilegia. A aby to bylo doloženo, vydal jsem toto osvědčení v městě Madridu dvacátého šestého dne měsíce března roku tisícího šestistého osmnáctého.
+- typ: odstavec
+  de: Iuan de Xerez.
+  cs: Juan de Xerez.
+- typ: nadpis
+  uroven: 1
+  de: Fee de Erratas.
+  cs: Osvědčení o tiskových chybách {Fee de Erratas}.
+- typ: odstavec
+  de: |-
+    ESTE Libro intitulado Geometria, y traça de Sastres concuerda con su original. En Madrid à 8. de Febrero de 1618. años.
+  cs: |-
+    Tato kniha nazvaná Geometrie a střih krejčovský souhlasí se svou předlohou. V Madridu dne 8. února roku 1618.
+- typ: odstavec
+  de: El Licenciado Murcia de la Llana.
+  cs: Licenciát Murcia de la Llana.
+poznamky:
+- n: 1
+  text: Jméno autora je v osvědčení o ceně vysázeno v podobě „Bourguen“.

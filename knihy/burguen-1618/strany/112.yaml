@@ -1,0 +1,27 @@
+id: '112'
+list: '108'
+strana: recto
+sken: 174
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Gauan Lombardo de paño. ✠ bbbq. | bb.
+  cs: Lombardský plášť s kapucí {Gauan Lombardo} ze sukna (bbbq. = 3¼ vary | bb. = 2 vary)[^1]
+- typ: obrazek
+  soubor: str_174_obr_1_gauan_lombardo_pano.jpg
+  popis: |-
+    Střihový plán lombardského pláště s kapucí ze sukna šíře 2 vary (spotřeba 3¼ vary). Vlevo zadní díly (A) se šifrou bqiii (1¼ vary a 3 prsty – délka pláště z textu) a tečkovanou linií, vpravo přední díly (B), kápě, přední šosy a malé šosy kápě (BO, MO, T, O, bq); zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar este gauan Lombardo de paño, que tenga de bara de Castilla tres baras y quarta, y de largo bara quarta y tres dedos, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda salen los quartos traseros, y encima salen los quartos delanteros al lado vno del otro, y debaxo sale la capilla, y haldones delanteros, y debaxo los haldones salen vnos haldones pequeños de la capilla, y entre los quartos delanteros y traseros salen los cuchillos, y de la despuntadura trasera sale el cuello: los haldones delanteros van cosidos sobre los quartos delanteros, de modo que sirue para gente que va acauallo, y los haldones siruen para cubrir las manos que lleuan la rienda; los quartos delanteros y traseros van abotonados hasta los arsones. Lleua de bara de Valencia tres baras: y de Aragon tres baras tercia y dozauo. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto lombardského pláště s kapucí ze sukna, na který jsou třeba po kastilské vaře tři vary a čtvrt a který je dlouhý varu, čtvrt a tři prsty, je nutné rozprostřít sukno podélně. Na straně po naší levé ruce vyjdou zadní díly, nad nimi přední díly vedle sebe, pod nimi kápě {capilla} a přední šosy {haldones}, pod šosy malé šosy kápě, mezi předními a zadními díly klíny a ze zadního odstřižku límec. Přední šosy se přišívají na přední díly, takže [plášť] slouží lidem, kteří jezdí na koni, a šosy zakrývají ruce, které drží otěže; přední a zadní díly se zapínají na knoflíky až k sedlovým hruškám {arsones}. Podle valencijské vary jsou třeba tři vary a podle aragonské tři vary, třetina a dvanáctina.[^2] Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba foliace: vytištěno 108 místo 112 (viz pozn. u id 099); následující list má už správné číslo 113, čísla 109–112 v tisku chybějí.
+- n: 2
+  text: |-
+    Přepočet pro Katalánsko tu chybí.

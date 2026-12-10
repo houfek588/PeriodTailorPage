@@ -1,0 +1,21 @@
+id: '073'
+list: '73'
+strana: recto
+sken: 135
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo y sotanilla de paño. ✠ Vmd. | bb.
+  cs: |-
+    Krátký plášť {Ferreruelo} a krátká sutana {sotanilla} ze sukna (Vmd. = 5½ a 1/12 vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_135_obr_1_ferreruelo_sotanilla_pano_1.jpg
+  popis: |-
+    Střihový plán krátkého pláště a krátké sutany na suknu šíře 2 vary (fol. 73), kreslený obráceně než jiné střihy: vlevo hlavní díl pláště ze dvou polovin (A) s tečkovaně vyznačeným výkrojem krku, vpravo boční klíny, přední a zadní díly sutany a rukávy; šrafované plochy jsou odpad. Šifry: BqO (1⅜ vary – délka), BqIII (1¼ vary a 3 prsty), qB (¾ vary), S (⅙ vary), O (⅛ vary); písmena A, B, C, T. Pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo y sotanilla de paño, que tenga de bara de Castilla cinco baras y media y dozauo, y de largo bara quarta y ochauo, es necessario tender el paño a lo largo, y doblar la trasera del ferreruelo encima la delantera, y debaxo la delantera salen camas del dicho ferreruelo del lomo del paño con vna pieça que parece apuntada encima el delantero del ferreruelo, y debaxo las camas salen los quartos delanteros, y de las orillas salen collares, cuchillos traseros, quartos traseros, pieças de camas, y mangas arrimadas al arbol del ferreruelo; y de la despuntadura trasera del ferreruelo sale el cuello. Ha se de aduertir que esta traça està traçada al reues de otras traças, porque sale mejor de esta suerte que de lo ordinario, y sale todo pelo abaxo. Lleua de paño de bara de Valencia cinco baras y tres dedos: y de bara de Aragon seys baras menos sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště a krátké sutany ze sukna, na které je třeba po kastilské vaře pět var, půl a dvanáctinu a jež mají na délku varu, čtvrt a osminu, je nutné rozprostřít sukno po délce a přeložit zadní díl krátkého pláště přes přední. Pod předním dílem vycházejí z přehybu {lomo} sukna boční klíny {camas} krátkého pláště s přířezem {pieça}, který je vidět přistehovaný na předním dílu krátkého pláště, pod bočními klíny přední díly {quartos delanteros} a od okrajů {orillas} límce {collares}, zadní klíny {cuchillos}, zadní díly {quartos traseros}, přířezy bočních klínů a rukávy přiložené k hlavnímu dílu {arbol} krátkého pláště; ze zadního odstřižku {despuntadura} krátkého pláště vychází límec {cuello}. Je třeba upozornit, že tento střih je narýsován obráceně než jiné střihy, protože takto vychází lépe než obvyklým způsobem a vše vychází vlasem dolů. Podle valencijské vary je sukna třeba pět var a tři prsty, podle aragonské vary šest var bez šestiny a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto téhož střihu {traça} to vyjde při kterékoli z uvedených var.

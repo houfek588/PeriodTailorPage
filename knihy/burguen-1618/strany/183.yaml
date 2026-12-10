@@ -1,0 +1,23 @@
+id: '183'
+list: '183'
+strana: recto
+sken: 245
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Otro manto de seda para muger. ✠ XVbtt. | tt.
+  cs: Jiný dámský hedvábný plášť {manto} (XVbtt. = 16⅔ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_245_obr_1_otro_manto_seda_muger.jpg
+  popis: |-
+    Střihový plán jiného dámského hedvábného pláště (fol. 183): nahoře pruh látky rozložený po délce, rozdělený tečkovanými čarami, se šrafovanými odpady a obloukem okraje vpravo; vlevo pod ním vodorovně zakreslené další pruhy (šíře) látky s obloukovou linií zakulacení. V nákresu písmena a, B, D, c, o a šifra BBD (2 vary a 1/12 = délka pláště), pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar este manto de seda, que tenga de bara de Castilla deziseys baras y dos tercias, y de largo dos baras y dozauo, es necessario tender la tela a lo largo, y de la parte de nuestra mano yzquierda se cortara el largo del manto doblando la metad del largo encima la otra metad, y luego se dara vn galente de media quarta en quadro azia fuera, y azia dentro de la primera tela encima de la esquina primera, y se redondeara de alli la primera y segunda tela, y de media quarta en quadro mas abaxo de la segunda tela se dara vn galente a fuera del dicho manto, y se redondeara de alli, y todo aquel xabon y galente que hallaran se hinchira de la dicha tela, y saldra el manto muy bueno; y es cosa que tengo experimentada y prouada muchas vezes. Lleua de bara de Valencia quinze baras y media: y de bara de Aragon diez y siete baras y media: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Ke střihu tohoto hedvábného pláště, který má mít podle kastilské vary šestnáct var a dvě třetiny a na délku dvě vary a dvanáctinu, je třeba látku rozložit po délce; po naší levé ruce se ustřihne délka pláště tak, že se polovina délky přeloží na druhou polovinu; potom se nad prvním rohem udělá výstupek {galente}[^1] o půl čtvrti [vary] do čtverce směrem ven i dovnitř prvního pruhu a odtud se zakulatí první i druhý pruh; o půl čtvrti do čtverce níže na druhém pruhu se udělá výstupek ven z pláště a odtud se zakulatí; a všechno, co se vyznačí křídou {xabon}, i výstupky, které vzniknou, se vyplní z téže látky. Plášť tak vyjde velmi dobře; mám to mnohokrát vyzkoušené a ověřené. Spotřebuje se podle valencijské vary patnáct a půl vary, podle aragonské vary sedmnáct a půl vary a pro Katalánsko o polovinu méně než aragonských var. A vyjde při kterékoli z uvedených var podle tohoto téhož střihu.
+poznamky:
+- n: 1
+  text: K nejasnému slovu „galente“ viz poznámku na fol. 182; „xabon“ je krejčovská křída (mýdlo), zde tedy obrys vyznačený křídou.

@@ -1,0 +1,21 @@
+id: 069
+list: '69'
+strana: recto
+sken: 131
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Sotana de seda para clerigo. ✠ Xbiii. | tt.
+  cs: |-
+    Sutana {Sotana} z hedvábí pro duchovního (Xbiii. = 11 var a 3 prsty | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_131_obr_1_sotana_seda_clerigo_2.jpg
+  popis: |-
+    Střihový plán hedvábné sutany pro duchovního na hedvábí šíře ⅔ vary přeloženém na polovinu (fol. 69): vlevo přední díly, nad nimi přední klíny, límce a zadní díly, vpravo rukávy; tečkované trojúhelníky s písmenem A, šrafované plochy jsou odpad. Šifry: SBB (1⅚ vary – délka sutany), BIII (vara a 3 prsty), qB (¾ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary). Pod plánem měřítko, pod textem ozdobné vinětky.
+- typ: odstavec
+  de: |-
+    Para cortar esta sotana de seda, que tenga de bara de Castilla onze baras y tres dedos, y de largo dos baras menos sesma, es necessario doblar la mitad de las baras encima de la otra mitad, y apuntar dicha seda porque no rehuya, y tendida a lo largo de la parte de nuestra mano yzquierda salen los quartos delanteros, y encima salen los cuchillos delanteros, collares, y quartos traseros, y del cabo de la seda a la parte de nuestra mano derecha salen las mangas. Lleua de seda de bara de Valencia diez baras y sesma: y de bara de Aragon doze baras menos quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení této sutany z hedvábí, na kterou je třeba po kastilské vaře jedenáct var a tři prsty a jež má na délku dvě vary bez šestiny, je nutné přeložit polovinu var přes druhou polovinu a hedvábí přistehovat, aby neujíždělo. Když je takto rozprostřeno po délce, vycházejí po naší levé ruce přední díly {quartos delanteros}, nad nimi přední klíny {cuchillos}, límce {collares} a zadní díly {quartos traseros} a z konce hedvábí po naší pravé ruce rukávy. Podle valencijské vary je hedvábí třeba deset var a šestinu, podle aragonské vary dvanáct var bez čtvrtiny a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto téhož střihu {traça} to vyjde při kterékoli z uvedených var.

@@ -1,0 +1,60 @@
+id: '218'
+list: '218'
+strana: recto
+sken: 280
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelos de paño.
+  cs: Krátké pláště {Ferreruelos} ze sukna {paño}
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de paño que tenga de bara de Castilla bbbbtd. de largo bmoi. de bara de Valencia bbbb. de largo iibm. de bara de Aragon tv. y de largo btt.
+  cs: |-
+    Jiný krátký plášť ze sukna: látky po kastilské vaře bbbbtd. = 4⅓ a 1/12 vary, délka bmoi. = 1⅝ vary a 1 prst; po valencijské vaře bbbb. = 4 vary, délka iibm. = 1½ vary bez 2 prstů; po aragonské vaře tv. = 4⅔ vary, délka btt. = 1⅔ vary.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de paño que tenga de bara Castellana bbbbs. de largo bms. de bara de Valencia qbbbb. de largo dbm. de bara de Aragon bbbbd. y de largo iibtt.
+  cs: |-
+    Jiný krátký plášť ze sukna: látky po kastilské vaře bbbbs. = 4⅙ vary, délka bms. = 1⅔ vary; po valencijské vaře qbbbb. = 3¾ vary, délka dbm. = 1½ vary bez 1/12; po aragonské vaře bbbbd. = 4 a 1/12 vary, délka iibtt. = 1⅔ vary bez 2 prstů.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de paño que tenga de bara de Castilla obbbb. de largo bm. de bara de Valencia bbbm. de largo bqo. de bara de Aragon bbbbd. y de largo bmd.
+  cs: |-
+    Jiný krátký plášť ze sukna: látky po kastilské vaře obbbb. = 3⅞ vary, délka bm. = 1½ vary; po valencijské vaře bbbm. = 3½ vary, délka bqo. = 1⅜ vary; po aragonské vaře bbbbd. = 4 a 1/12 vary, délka bmd. = 1½ a 1/12 vary.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de paño que tenga de bara de Castilla bbbmd. de largo iiibm. de bara de Valencia bbbq. de largo bqiii. de bara de Aragon qbbbb. y de largo bm.
+  cs: |-
+    Jiný krátký plášť ze sukna: látky po kastilské vaře bbbmd. = 3½ a 1/12 vary, délka iiibm. = 1½ vary bez 3 prstů; po valencijské vaře bbbq. = 3¼ vary, délka bqiii. = 1¼ vary a 3 prsty; po aragonské vaře qbbbb. = 3¾ vary, délka bm. = 1½ vary.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de paño que tenga de bara Castellana bbbt. de largo bt. de bara de Valencia bbb. de largo iibq. de bara de Aragon bbbm. y de largo bqo.
+  cs: |-
+    Jiný krátký plášť ze sukna: látky po kastilské vaře bbbt. = 3⅓ vary, délka bt. = 1⅓ vary; po valencijské vaře bbb. = 3 vary, délka iibq. = 1¼ vary bez 2 prstů; po aragonské vaře bbbm. = 3½ vary, délka bqo. = 1⅜ vary.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de paño que tenga de bara de Castilla bbb. de largo bqi. de bara de Valencia bbm. de largo bo. de bara de Aragon ibbbq. y de largo bt.
+  cs: |-
+    Jiný krátký plášť ze sukna: látky po kastilské vaře bbb. = 3 vary, délka bqi. = 1¼ vary a 1 prst; po valencijské vaře bbm. = 2½ vary, délka bo. = 1⅛ vary; po aragonské vaře ibbbq. = 3¼ vary bez 1 prstu, délka bt. = 1⅓ vary.
+- typ: nadpis
+  uroven: 2
+  de: Manteos de raxa.
+  cs: Pláště (manteo) {Manteos} z raše {raxa}
+- typ: odstavec
+  de: |-
+    Manteo de raxa que tenga de bara Castellana vbbd. tendra de largo obb. de bara de Valencia vbm. de largo qiibb. de bara de Aragon vbbt. y de largo iibb. Aduiertese que las camas se han de cortar del lomo de la raxa.
+  cs: |-
+    Plášť (manteo) z raše: látky po kastilské vaře vbbd. = 7 a 1/12 vary, délka obb. = 1⅞ vary; po valencijské vaře vbm. = 6½ vary, délka qiibb. = 1¾ vary bez 2 prstů; po aragonské vaře vbbt. = 7⅓ vary, délka iibb. = 2 vary bez 2 prstů. Upozorňuji, že boční klíny {camas} se mají stříhat z přehybu {lomo} raše.
+- typ: odstavec
+  de: |-
+    Otro manteo de raxa que tenga de bara de Castilla svbb. de largo sibb. y de bara de Valencia vbq. de largo bmoiii. de bara de Aragon vbbd. y de largo obb.
+  cs: |-
+    Jiný plášť (manteo) z raše: látky po kastilské vaře svbb. = 6⅚ vary, délka sibb. = 1⅚ vary bez 1 prstu; po valencijské vaře vbq. = 6¼ vary, délka bmoiii. = 1⅝ vary a 3 prsty; po aragonské vaře vbbd. = 7 a 1/12 vary, délka obb. = 1⅞ vary.
+- typ: odstavec
+  de: |-
+    Otro manteo de raxa que tenga de bara Castellana vbmd. de largo bqqqi. de bara de Valencia vb. de largo bmo. de bara de Aragon qiivbb. y de largo obb.
+  cs: |-
+    Jiný plášť (manteo) z raše: látky po kastilské vaře vbmd. = 6½ a 1/12 vary, délka bqqqi. = 1¾ vary a 1 prst; po valencijské vaře vb. = 6 var, délka bmo. = 1⅝ vary; po aragonské vaře qiivbb. = 6¾ vary bez 2 prstů, délka obb. = 1⅞ vary.

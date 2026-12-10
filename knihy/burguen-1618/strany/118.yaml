@@ -1,0 +1,24 @@
+id: '118'
+list: '118'
+strana: recto
+sken: 180
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa Romana de raxa. ✠ Vbbt. | btt.
+  cs: Římský šat {Ropa Romana} z raše {raxa} (Vbbt. = 7⅓ vary | btt. = 1⅔ vary)[^1]
+- typ: obrazek
+  soubor: str_180_obr_1_ropa_romana_raxa.jpg
+  popis: |-
+    Střihový plán římského šatu z raše šíře 1⅔ vary. Zleva zadní díly (A) se šifrou qbb (1¾ vary – délka šatu z textu), klíny (C, bm), přední díly (B) se šifrou qbb, vpravo rukávy (T, TT, bmo); svisle šifra bbs; zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa Romana de raxa, que tenga de bara de Castilla seys baras y dos tercias, y de largo dos baras menos quarta, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda salen los quartos traseros, y encima salen los cuchillos traseros, y quartos delanteros, y cuchillos delanteros, recuchillos traseros y mangas, y de los medios salen recaudos de raxa para dicha ropa. Lleua de raxa de bara de Valencia seys baras, y de bara de Aragon siete baras y dozauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto římského šatu z raše, na který je třeba po kastilské vaře šest var a dvě třetiny a který je dlouhý dvě vary bez čtvrtiny, je nutné rozprostřít raš podélně. Na straně po naší levé ruce vyjdou zadní díly, nad nimi zadní klíny, přední díly, přední klíny, zadní podklíny {recuchillos} a rukávy a ze zbytků mezi díly drobné díly z raše pro zmíněný šat. Podle valencijské vary je raše třeba šest var, podle aragonské sedm var a dvanáctina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Šifra spotřeby v nadpisu (Vbbt. = 7⅓ vary) nesouhlasí s textem (6⅔ vary, šifrou tVbb.); jde patrně o tiskovou chybu – i přepočty na valencijskou a aragonskou varu odpovídají 6⅔ kastilské vary (srov. stejnou šifru u římského šatu ze sukna na fol. 117).

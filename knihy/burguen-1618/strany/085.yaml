@@ -1,0 +1,21 @@
+id: 085
+list: '85'
+strana: recto
+sken: 147
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo y sotana de seda. ✠ XVbbb. | tt.
+  cs: |-
+    Krátký plášť {Ferreruelo} a sutana {sotana} z hedvábí (XVbbb. = 18 var | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_147_obr_1_ferreruelo_sotana_seda.jpg
+  popis: |-
+    Střihový plán krátkého pláště a sutany na hedvábí šíře ⅔ vary přeloženém napříč (fol. 85): vlevo dvě poloviny hlavního dílu pláště (A) s tečkovaně vyznačeným výkrojem krku, uprostřed boční klíny, zadní díly, klíny a rukávy, vpravo přední díly; šrafované plochy jsou odpad. Šifry: BM (1½ vary – délka pláště), IIIBM (1½ vary bez 3 prstů), qB (¾ vary), S (⅙ vary), O (⅛ vary); písmena A, B, C, T. Pod plánem měřítko, pod textem ozdobné vinětky.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo y sotana de seda, que tenga de bara de Castilla deziocho baras, y de largo bara y media, es necessario sacar vna sesma para el sobrecuello, y la demas seda se trastocara, y se doblara la mitad de las baras sobre la otra mitad a lo ancho, a flores, o lauor, si lauor tuuiere, y de la parte de nuestra mano yzquierda sale el arbol deste ferreruelo, doblada la trasera encima de la delantera, y debaxo sale el cuello, camas grandes, quartos traseros, y cuchillos, mangas, cuchillos delanteros, collares y camas pequeñas, y del cabo de la seda a la parte de nuestra mano derecha salen los quartos delanteros. Lleua de seda de bara de Valencia dieziseys baras y tercia: y de bara de Aragon diezinueue baras: y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště a sutany z hedvábí, na které je třeba po kastilské vaře osmnáct var a jež mají na délku varu a půl, je nutné odstřihnout šestinu [vary] na svrchní límec {sobrecuello}; ostatní hedvábí se obrátí a polovina var se přeloží přes druhou polovinu napříč, podle květů nebo vzoru, má-li hedvábí vzor. Po naší levé ruce vychází hlavní díl {arbol} tohoto krátkého pláště se zadním dílem přeloženým přes přední a pod ním límec {cuello}, velké boční klíny {camas}, zadní díly {quartos traseros} a klíny {cuchillos}, rukávy, přední klíny, límce {collares} a malé boční klíny a z konce hedvábí po naší pravé ruce přední díly {quartos delanteros}. Podle valencijské vary je hedvábí třeba šestnáct var a třetinu, podle aragonské vary devatenáct var a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.

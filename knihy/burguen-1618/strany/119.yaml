@@ -1,0 +1,20 @@
+id: '119'
+list: '119'
+strana: recto
+sken: 181
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa Romana de seda. ✠ Xbbbqo. | tt.
+  cs: Římský šat {Ropa Romana} z hedvábí (Xbbbqo. = 13⅜ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_181_obr_1_ropa_romana_seda.jpg
+  popis: |-
+    Střihový plán římského šatu z hedvábí šíře ⅔ vary, látka přeložená napůl (spotřeba 13⅜ vary). Zleva přední díly (A) a zadní díly (B) se šifrou qbb (1¾ vary – délka šatu z textu), kápě a klíny (C, A, T, S, O), vpravo rukávy (T, TT, bm); svisle šifry bmoiii a bq; zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa Romana de seda, que tenga de bara de Castilla treze baras quarta y ochauo, y de largo dos baras menos quarta, es necessario doblar la mitad de las baras encima la otra mitad, a pelo y lauor, si lauor tuuiere, y de la parte de nuestra mano yzquierda salen los quartos delanteros, y encima los quartos delanteros salen los quartos traseros, y capilla postiza; encima la capilla salen los cuchillos traseros y delanteros, y del cabo de la seda salen las mangas, y en la sacadura delantera del braço sale el recuchillo trasero, y de los medios salen recaudos para forrar la capilla. Aduierto que esta ropa es para hombres principales, como Inquisidores,&c. Lleua de seda de bara de Valencia doze baras: y de Aragon catorze baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto římského šatu z hedvábí, na který je třeba po kastilské vaře třináct var, čtvrt a osmina a který je dlouhý dvě vary bez čtvrtiny, je nutné přeložit polovinu délky na druhou polovinu, po vlasu a po vzoru, má-li vzor. Na straně po naší levé ruce vyjdou přední díly, nad předními díly zadní díly a nasazovaná kápě {capilla postiza}; nad kápí vyjdou zadní a přední klíny, na konci hedvábí rukávy, v předním výkroji pro paži zadní podklín {recuchillo} a ze zbytků mezi díly drobné díly na podšití kápě. Upozorňuji, že tento šat je pro přední muže, jako jsou inkvizitoři atd. Podle valencijské vary je hedvábí třeba dvanáct var, podle aragonské čtrnáct var a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

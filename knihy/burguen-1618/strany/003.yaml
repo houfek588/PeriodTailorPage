@@ -1,0 +1,32 @@
+id: '003'
+list: '3'
+strana: recto
+sken: 65
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_065_obr_1_jubon_muger_flores_tafetan.jpg
+  popis: |-
+    Střihové plány dvou ženských kabátců na látce přeložené na úzko, zleva: kabátec z květované látky a kabátec z taftu. Díly (rukávy, přední a zadní díly, límce) jsou světlé, odpad šrafovaný; v dílech jsou šifry měr (MI, TT, SS, IM, qB, O). Pod plány měřítko dělené čárkami s písmeny C, B, A.
+- typ: nadpis
+  uroven: 2
+  de: Iubon de muger a flores. ✠ bboiii.
+  cs: Ženský kabátec {Iubon} z květované látky (bboiii. = 2⅛ vary a 3 prsty)
+- typ: odstavec
+  de: |-
+    Para cortar este jubon de tela, es menester doblar la tela a lo angosto, y de la parte de nuestra mano derecha salen las mangas de debaxo braço, y de encima salen las de encima braço, y de la despuntadura de la manga de encima braço salen los quartos delanteros, y de encima salen los quartos traseros, y collares, y recaudos. Tiene de tela de bara de Castilla dos baras ochauo y tres dedos: y de bara de Valencia dos baras: y de bara de Aragon dos baras quarta y dos dedos. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto kabátce z látky {tela} je třeba látku přeložit na úzko (podélně napůl). Na straně po naší pravé ruce vyjdou spodní díly rukávů (pod paží) a nad nimi vrchní díly rukávů (nad paží), z odstřižku vrchního dílu rukávu vyjdou přední díly {quartos delanteros} a nad nimi zadní díly {quartos traseros}, límce {collares} a drobné díly {recaudos}. Po kastilské vaře je látky třeba dvě vary, osminu a tři prsty, podle valencijské vary dvě vary a podle aragonské vary dvě vary, čtvrtinu a dva prsty.[^1] Podle téhož střihu {traça} to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Iubon de tafetan de muger. ✠ bboiii
+  cs: Ženský kabátec z taftu {tafetan} (bboiii = 2⅛ vary a 3 prsty)
+- typ: odstavec
+  de: |-
+    Para cortar este otro jubon de seda, es menester doblar la seda a lo angosto, y de la parte de nuestra mano yzquierda sale la vna manga, y debaxo de la manga salen los quartos delanteros, traseros, y la otra manga, y de los medios sale cuello, y recaudos para el dicho jubon. Lleua de seda por bara de Castilla dos baras ochauo y tres dedos: y de bara Valenciana dos baras: y de Aragon dos baras quarta y dos dedos: y de cana de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas por esta traça.
+  cs: |-
+    Pro vystřižení tohoto druhého kabátce z hedvábí {seda} je třeba hedvábí přeložit na úzko. Na straně po naší levé ruce vyjde jeden rukáv, pod rukávem vyjdou přední a zadní díly a druhý rukáv a z prostředka vyjde límec a drobné díly pro tento kabátec. Hedvábí spotřebuje po kastilské vaře dvě vary, osminu a tři prsty, podle valencijské vary dvě vary, podle aragonské dvě vary, čtvrtinu a dva prsty a podle katalánské cany {cana} o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených [var].
+poznamky:
+- n: 1
+  text: Sloupec [1] na rozdíl od [2] neuvádí přepočet pro Katalánsko.

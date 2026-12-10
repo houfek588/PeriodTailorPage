@@ -1,0 +1,21 @@
+id: '070'
+list: '70'
+strana: recto
+sken: 132
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Sotana de chamelote para clerigo. ✠ Xbb. | md.
+  cs: |-
+    Sutana {Sotana} z kamelotu {chamelote} pro duchovního (Xbb. = 12 var | md. = ½ a 1/12 vary)
+- typ: obrazek
+  soubor: str_132_obr_1_sotana_chamelote_clerigo.jpg
+  popis: |-
+    Střihový plán sutany pro duchovního na kamelotu šíře ½ a 1/12 vary přeloženém napříč (fol. 70): vlevo přední díly, přední klíny a podklíny, límce, rukávy s přířezy a zadní klíny, vpravo zadní díly; tečkované trojúhelníky s písmeny A a B, dále písmena C, E; šrafované plochy jsou odpad. Šifry: SBB (1⅚ vary – délka sutany), BqO (1⅜ vary), qB (¾ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary). Pod plánem měřítko, pod textem ozdobné vinětky.
+- typ: odstavec
+  de: |-
+    Para cortar esta sotana de chamelote, que tenga de bara de Castilla doze baras, y de largo dos baras menos sesma, es necessario doblar la mitad de las baras encima la otra mitad a lo ancho, y apuntar el dicho chamelote porque no rehuya, y de la parte de nuestra mano yzquierda salen los quartos delanteros, cuchillos delanteros, y recuchillos, collares, mangas, y pieças de mangas, cuchillos traseros, y recuchillos, y del cabo de nuestra mano derecha salen los quartos traseros, como se parece aqui figurado. Lleua de chamelote de bara de Valencia onze baras: y de bara de Aragon doze baras y media menos dozauo: y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení této sutany z kamelotu, na kterou je třeba po kastilské vaře dvanáct var a jež má na délku dvě vary bez šestiny, je nutné přeložit polovinu var přes druhou polovinu napříč a kamelot přistehovat, aby neujížděl. Po naší levé ruce vycházejí přední díly {quartos delanteros}, přední klíny {cuchillos} a podklíny {recuchillos}, límce {collares}, rukávy a přířezy {pieças} rukávů, zadní klíny a podklíny a z konce po naší pravé ruce vycházejí zadní díly {quartos traseros}, jak je zde vyobrazeno. Podle valencijské vary je kamelotu třeba jedenáct var, podle aragonské vary dvanáct var a půl bez dvanáctiny a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.

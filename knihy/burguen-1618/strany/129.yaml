@@ -1,0 +1,36 @@
+id: '129'
+list: '129'
+strana: recto
+sken: 191
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_191_obr_1_ropa_grana_trompeta_vedel.jpg
+  popis: |-
+    Dva střihové plány svrchních šatů ze šarlatu (grana) na sukně širokém 2 vary (spotřeba po 4¾ vary). Vlevo šat pro trubače města Valencie: přední a zadní díly, klíny, kápě a rukávy (písmena a, B, T; šifry BM = 1½ vary délky, BT, qBB, iiiBm, BqO). Vpravo šat pro pedela univerzity: rozstřižený hlavní díl, přední a zadní díly a boční klíny (písmena B, C, T; šifra Bm). Šrafované plošky jsou odpad, pod plány měřítko tří var (C, B, A).
+- typ: nadpis
+  uroven: 2
+  de: Ropa de grana de trompeta de la Ciudad de Valencia. qV. | bb.
+  cs: Svrchní šat {Ropa} ze šarlatu {grana} pro trubače města Valencie (qV. = 4¾ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de grana de trompeta, que tenga de bara de Castilla cinco baras y quarta, y de largo bara y media, es necessario tender la grana a lo largo, y dela parte de nuestra mano yzquierda salen los quartos delanteros, y encima los quartos traseros; y encima los quartos traseros salen los cuchillos traseros y delanteros, y encima dellos sale la capilla, y de las orillas salen las mangas. Lleua de grana de bara de Valencia quatro baras quarta y ochauo: y de bara de Aragon cinco baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto šarlatového svrchního šatu pro trubače, na který je třeba podle kastilské vary pět var a čtvrt[^1] a který má na délku půldruhé vary, je nutné rozprostřít šarlat podélně; po naší levé ruce vycházejí přední díly a nad nimi zadní díly; nad zadními díly vycházejí zadní a přední klíny, nad nimi kápě {capilla} a od okrajů látky vycházejí rukávy. Šarlatu se spotřebuje podle valencijské vary čtyři vary, čtvrt a osmina, podle aragonské vary pět var a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.
+- typ: nadpis
+  uroven: 2
+  de: Ropa de grana para el Vedel de las Escuelas. qV. | bb.
+  cs: Šarlatový svrchní šat pro pedela univerzity {Escuelas} (qV. = 4¾ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa del Vedel de las Escuelas, que sea de grana, tiene de bara de Castilla cinco baras menos quarta, y de largo bara y media, es necessario tender la grana a lo largo, y dela parte de nuestra mano yzquierda sale el arbol hendido del modo que se parece aqui, y encima salen vnos quartos delanteros, y traseros, que van pegados dentro los lados de aquellas aberturas que parecen señaladas dentro del arbol de dicha ropa, y se abrocha por los lados, de suerte que aquellos haldones que estan entre medio los lados, siruen de mangas, y de las orillas salen las camas de las mangas, o haldones; del cabo del paño sale el cuello. Tiene de bara de Valencia quatro baras quarta y ochauo: y de bara de Aragon cinco baras. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto svrchního šatu pro pedela univerzity, který má být ze šarlatu, je třeba podle kastilské vary pět var bez čtvrtiny; na délku má půldruhé vary. Je nutné rozprostřít šarlat podélně; po naší levé ruce vychází hlavní díl {arbol} rozstřižený tak, jak je zde vidět, a nad ním vycházejí přední a zadní díly, které se přišívají do stran oněch rozparků vyznačených uvnitř hlavního dílu tohoto šatu; šat se zapíná po stranách, takže šosy {haldones}, které jsou mezi stranami, slouží jako rukávy; od okrajů látky vycházejí boční klíny {camas} rukávů neboli šosů a z konce sukna vychází límec. Podle valencijské vary je třeba čtyři vary, čtvrt a osmina a podle aragonské vary pět var.[^2] A vyjde to z kterékoli z uvedených var podle tohoto střihu.
+poznamky:
+- n: 1
+  text: |-
+    Šifra v nadpisu qV. znamená 4¾ vary (5 bez čtvrtiny), text uvádí 5¼ vary (to by byla šifra Vq.). Valencijská i aragonská spotřeba je stejná jako u druhého střihu na této straně, kde text (4¾) se šifrou qV. souhlasí; chyba je tedy patrně v textu.
+- n: 2
+  text: |-
+    Sloupec [2] neuvádí přepočet pro Katalánsko.

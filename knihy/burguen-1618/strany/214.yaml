@@ -1,0 +1,20 @@
+id: '214'
+list: '214'
+strana: recto
+sken: 276
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Declaracion de las baras Castellana, Valenciana, y de Aragon.
+  cs: Výklad o kastilské, valencijské a aragonské vaře
+- typ: obrazek
+  soubor: str_276_obr_1_grafikon_baras.jpg
+  popis: |-
+    Tři vodorovné pruhy pod sebou – podle textu čtvrt vary valencijské, kastilské a aragonské (zřejmě ve skutečné velikosti); horní je nejdelší, dolní nejkratší, přesahující konce jsou šrafované. Každý pruh začíná značkou XB a písmenem ve fraktuře (shora a, c, u) a je svislými čarami rozdělen na úseky označené písmeny o, q, s, T, D.
+- typ: odstavec
+  de: |-
+    La bara Valenciana tiene de largo vn dozauo mas que la Castellana, de suerte que doze baras de Valencia son treze de Castilla, y doze baras de Valencia son treze baras y media de Aragon; de modo que estas quartas que estan aqui figuradas es quarta de Valencia, quarta de Castilla, y quarta de Aragon; y la quarta de Aragon tambien es quarta de Cataluña, y assi vera el Sastre en qualquier parte de los Reynos que tengo nombrados quanto es mas o menos la vna bara de la otra. Y assi quando quisiere traçar vna traça, o comproualla de este mismo libro, lo hallara por las baras que estan aqui estampadas, y en todo el libro: por lo que no tendra escusa de ignorarlo, pues se lo aduierto.
+  cs: |-
+    Valencijská vara {bara} je o dvanáctinu delší než kastilská, takže dvanáct valencijských var dělá třináct kastilských a dvanáct valencijských var třináct a půl aragonské vary. Vyobrazené čtvrti jsou tedy čtvrt valencijská, čtvrt kastilská a čtvrt aragonská; aragonská čtvrt je zároveň čtvrtí katalánskou. Krejčí tak v kterékoli části jmenovaných království uvidí, o kolik je jedna vara větší nebo menší než druhá. A bude-li chtít narýsovat nějaký střih {traça} nebo jej podle této knihy ověřit, najde to podle var, které jsou zde a v celé knize otištěny; nebude se tedy moci vymlouvat, že to nevěděl, neboť ho na to upozorňuji.

@@ -1,0 +1,29 @@
+id: '062'
+list: '62'
+strana: recto
+sken: 124
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_124_obr_1_sotanilla_pano_62.jpg
+  popis: |-
+    Dva střihové plány krátké sutany ze sukna širokého 2 vary vedle sebe. Vlevo [1] sutana z 2⅙ vary: přední díly (A), zadní díl, límce a rukávy; šifry BQO (1¼ a ⅛ vary – délka sutany), OB, QB, S, TT. Vpravo [2] sutana z 2½ vary: šifry BM (1½ vary – délka sutany), B, S, QB, TT. Pod plánem je měřítko – tři vyobrazené vary (kastilská, valencijská a aragonská, viz [[023|fol. 23]]).
+- typ: nadpis
+  uroven: 2
+  de: Sotanilla de paño. bbs. | bb.
+  cs: Krátká sutana {Sotanilla} ze sukna (bbs. = 2⅙ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta sotanilla de paño que tenga de bara de Castilla dos baras y sesma, y de largo bara quarta y ochauo, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros, y encima salen collares, y mangas, y de las orillas salen la espalda, y pieças, y de los medios salen recaudos para dicha sotanilla. Lleua de paño de bara de Valencia dos baras: y de Aragon dos baras y quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihla tato krátká sutana ze sukna, na kterou jsou třeba dvě kastilské vary a šestina a která má na délku varu, čtvrt a osminu, je nutné rozprostřít sukno podélně; po naší levé ruce vycházejí přední díly, nad nimi vycházejí límce a rukávy, od okrajů látky vychází zadní díl a přířezy a ze zbytků mezi díly vycházejí drobné díly a doplňky pro řečenou krátkou sutanu. Sukna se spotřebuje valencijskou varou dvě vary, aragonskou dvě a čtvrt vary a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle téhož střihu.
+- typ: nadpis
+  uroven: 2
+  de: Sotanilla de paño. bbm. | bb.
+  cs: Krátká sutana ze sukna (bbm. = 2½ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta sotanilla de paño, que tenga de bara de Castilla dos baras y media, y de largo bara y media, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros, y encima salen las pieças de los quartos traseros, y mangas; y de las orillas salen los quartos traseros, y de los medios recaudos para dicha sotanilla. Lleua de paño de bara de Valencia dos baras y quarta: y de Aragon dos baras media y ochauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Aby se ustřihla tato krátká sutana ze sukna, na kterou jsou třeba dvě a půl kastilské vary a která má na délku půldruhé vary, je nutné rozprostřít sukno podélně; po naší levé ruce vycházejí přední díly, nad nimi vycházejí přířezy zadních dílů a rukávy, od okrajů látky vycházejí zadní díly a ze zbytků mezi díly drobné díly a doplňky pro řečenou krátkou sutanu. Sukna se spotřebuje valencijskou varou dvě a čtvrt vary, aragonskou dvě a půl vary a osmina a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle tohoto střihu.

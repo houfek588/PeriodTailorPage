@@ -1,0 +1,23 @@
+id: '169'
+list: '169'
+strana: recto
+sken: 231
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Galerilla de raxa para muger. ✠ bbbt. | btt.
+  cs: Dámský svrchní šat {Galerilla} z raše {raxa} (bbbt. = 3⅓ vary | btt. = 1⅔ vary)[^1]
+- typ: obrazek
+  soubor: str_231_obr_1_galerilla_raxa_muger.jpg
+  popis: |-
+    Střihový plán dámského svrchního šatu (galerilla) z raše, látka rozložená po délce (fol. 169): vlevo u okrajů přední díly, nad nimi zadní klíny, vpravo zadní díly, u přehybu rukávy a přední klíny; šrafované plochy jsou odpad. V nákresu písmena a a šifry délek SBB (1⅚ vary = délka šatu), QB, q, o, S, M, B, BO, pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar esta galerilla de raxa, que tenga de bara de Castilla tres baras, y de largo dos baras menos sesma, es necessario tender la raxa a lo largo, y de las orillas a la parte de nuestra mano yzquierda salen los quartos delanteros, y encima los quartos delanteros salen los cuchillos traseros, y del otro cabo de la raxa de la parte de nuestra mano drecha salen los quartos traseros, y del lomo de la raxa arrimados a los quartos traseros salen las mangas, y cuchillos delanteros, y de la despuntadura delantera sale el cuello, y de los medios recaudos de raxa para dicha galerilla. Lleua de raxa de bara de Valencia tres baras y dos dedos menos quarta: y de bara de Aragon tres baras y sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Ke střihu tohoto svrchního šatu z raše, který má mít podle kastilské vary tři vary a na délku dvě vary bez šestiny, je třeba raš rozložit po délce; od okrajů {orillas} po naší levé ruce vycházejí přední díly, nad předními díly zadní klíny {cuchillos}, na druhém konci raše po naší pravé ruce zadní díly a od přehybu {lomo} raše, přiložené k zadním dílům, rukávy a přední klíny; z předního odstřižku vychází límec a ze zbytků mezi díly drobné díly {recaudos} z raše pro tento šat. Spotřebuje se podle valencijské vary tři vary a dva prsty bez čtvrti raše, podle aragonské vary tři vary a šestina a pro Katalánsko o polovinu méně než aragonských var. A vyjde při kterékoli z uvedených var podle tohoto střihu.
+poznamky:
+- n: 1
+  text: Šifra v nadpisu (bbbt. = 3⅓ vary) nesouhlasí s textem, který uvádí podle kastilské vary jen tři vary; hodnotám pro Valencii a Aragonii odpovídají spíše tři vary. Patrně tisková chyba šifry.

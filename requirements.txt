@@ -1,0 +1,3 @@
+# Běh nástrojů (build webu, kontroly, testy). Python >= 3.9 (CI používá 3.11).
+# Instalace: pip install -r requirements.txt   (vývoj navíc: pip install -r requirements-dev.txt)
+PyYAML>=6.0

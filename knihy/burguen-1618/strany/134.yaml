@@ -1,0 +1,20 @@
+id: '134'
+list: '134'
+strana: recto
+sken: 196
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Albornoz de seda, de juego de Cañas. ✠ Vb. | tt.
+  cs: Hedvábný burnus {Albornoz} pro hru s rákosovými kopími {juego de Cañas} (Vb. = 6 var | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_196_obr_1_albornoz_seda_canas.jpg
+  popis: |-
+    Střihový plán hedvábného burnusu (albornoz) na látce široké ⅔ vary (spotřeba 6 var), hedvábí přeložené napříč. Vlevo čtvercová kápě o straně třetiny vary (písmena T, L), vedle hlavní díl s tečkovaným obrysem (A, šifra BTT = 1⅔ vary, délka), vpravo velké a malé boční klíny (A, B). Další šifra v nákresu Bm; šrafované plošky jsou odpad, pod plánem měřítko tří var (C, B, A).
+- typ: odstavec
+  de: |-
+    Para cortar este albornoz de juego de cañas, que tenga de seda de bara de Castilla seys baras, y de largo bara y dos tercias, es necessario si a caso fuere de seda que tenga flores, trastrocar la dicha seda, y doblar la metad de las baras encima la otra metad a lo ancho, y de la parte de nuestra mano yzquierda sale la capilla de este albornoz de vna tercia en quadro como parece, de suerte que cerrandola quede hecha la capilla, y debaxo del arbol salen las camas grandes, y debaxo las camas grandes salen las pequeñas. Lleua de seda de bara de Valencia cinco baras media y dozauo: y de bara de Aragon seys baras y media: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto burnusu pro hru s rákosovými kopími, na který je třeba podle kastilské vary šest var hedvábí a který má na délku varu a dvě třetiny, je nutné, bylo-li by hedvábí květované, obrátit je {trastrocar} a přeložit polovinu var napříč přes druhou polovinu; po naší levé ruce vychází kápě {capilla} tohoto burnusu, čtverec o straně jedné třetiny vary, jak je vidět, takže po sešití je kápě hotová; pod hlavním dílem {arbol} vycházejí velké boční klíny {camas} a pod velkými bočními klíny malé. Hedvábí se spotřebuje podle valencijské vary pět var, půl a dvanáctina, podle aragonské vary šest a půl vary a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.

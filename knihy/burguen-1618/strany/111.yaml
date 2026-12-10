@@ -1,0 +1,24 @@
+id: '111'
+list: '105'
+strana: recto
+sken: 173
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capote de raxa de Galera. ✠ dV. | btt.
+  cs: Galejní kapot {Capote de Galera} z raše {raxa} (dV. = 5 var bez 1/12 | btt. = 1⅔ vary)[^1]
+- typ: obrazek
+  soubor: str_173_obr_1_capote_raxa_galera.jpg
+  popis: |-
+    Střihový plán galejního kapotu z raše šíře 1⅔ vary (spotřeba 5 var bez 1/12). Vlevo přední díly (A) se šifrou bm (1½ vary – délka kapotu z textu), uprostřed zadní díly (B) s kápí (M, O, ms), vpravo rukávy a klíny (bs, T, tt); zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar este capote de Galera, que tenga de raxa de bara de Castilla cinco baras menos dozauo, y de largo bara y media, es necessario tender la raxa a lo largo, y dela parte de nuestra mano yzquierda salen los quartos delanteros, y encima los quartos traseros, y capilla pegada al mismo quarto: encima la capilla salen las mangas, y de las orillas salen los cuchillos delanteros y traseros. Lleua de raxa de bara de Valencia quatro baras y media : y de bara de Aragon cinco baras y ochauo : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto galejního kapotu, na který je třeba po kastilské vaře pět var raše bez dvanáctiny a který je dlouhý varu a půl, je nutné rozprostřít raš podélně. Na straně po naší levé ruce vyjdou přední díly a nad nimi zadní díly s kápí {capilla} připojenou k témuž dílu; nad kápí vyjdou rukávy a od okrajů látky přední a zadní klíny. Podle valencijské vary je raše třeba čtyři vary a půl, podle aragonské pět var a osmina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba foliace: vytištěno 105 (totéž číslo jako na id 109) místo 111; podle posunu foliace na listech id 099–112 by se čekalo 107 (viz pozn. u id 099).

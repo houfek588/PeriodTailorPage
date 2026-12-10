@@ -1,0 +1,62 @@
+id: tab-06
+list: tabule 6
+strana: recto
+sken: 309
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: '[Ropa de seda de leuantar pa]ra Clerigo. ✠ Xbbb. | tt.'
+  cs: |-
+    [Domácí župan {ropa de leuantar} z hedvábí pro] duchovního[^1] (Xbbb. = 13 var | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_309_obr_1_ropa_seda_p309_cast.jpg
+  popis: |-
+    Pravá část střihového plánu k 1. střihu (domácí župan z damaškového hedvábí pro duchovního); levá část listu v digitalizaci chybí. Vidět jsou díly s přímými a lomenými obrysy (tečkované čáry), šrafovaný odpad a stupnice měřítka. Písmena a šifry v nákresu mj. A, B, SBB, S, O.
+- typ: odstavec
+  de: |-
+    [nečitelné]s, y de largo dos bara menos sesma, es necessario trastrocar dicha seda, y doblar la metad de las baras encima la otra [nečitelné]ar, porque se encoge el damasco; y de la parte de nuestra mano yzquierda salen los quartos delanteros, mangas, collares, [nečitelné] quartos traseros. Esta traça me pidio en mi examen Sebastian Gutierrez, examinador de la Villa de Madrid. Lleua de [nečitelné] Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    [nečitelné] a na délku dvě vary bez šestiny,[^2] je nutné toto hedvábí obrátit {trastrocar} a přeložit polovinu var přes druhou [nečitelné], protože damašek se sráží. Na straně po naší levé ruce vyjdou přední díly, rukávy, límce {collares}, [nečitelné] zadní díly. Tento střih ode mne při mé mistrovské zkoušce {examen} žádal Sebastian Gutierrez, zkoušející {examinador} města Madridu. Spotřebuje se [nečitelné] pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: '[Media loba de seda con dos pa]res de mangas. ✠ Xbbs. | tt.'
+  cs: |-
+    [Polotalár {media loba} z hedvábí se dvěma páry] rukávů (Xbbs. = 12⅙ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_309_obr_2_media_loba_seda_cast.jpg
+  popis: |-
+    Pravá část střihového plánu ke 2. střihu (polotalár z hedvábí se dvěma páry rukávů); levá část listu v digitalizaci chybí. Vidět jsou klíny a podklíny (vlevo), velké zaoblené díly rukávů (vpravo), šrafovaný odpad a stupnice měřítka. Písmena a šifry v nákresu mj. B, C, T, TT, qB, qBB.
+- typ: odstavec
+  de: |-
+    [nečitelné]e baras y sesma, y de largo dos baras menos dozauo, es necessario doblar la mitad de las baras sobre la otra metad, y [nečitelné]llos delanteros, y encima la trasera de la dicha media loba sale el cuello, cuchillos grandes traseros, y recuchillos, y [nečitelné] el cabo de la seda a la parte de nuestra mano [nečitelné] salen los dos pares de mangas, y de los medios recaudos de seda para esta media loba. Esta traça me pidio en mi examen en la Villa de Madrid, Alonso Izquierdo [nečitelné]gon doze baras media y dozauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de di[nečitelné]
+  cs: |-
+    [nečitelné] var a šestina a na délku dvě vary bez dvanáctiny, je nutné přeložit polovinu var přes druhou polovinu a [nečitelné] přední [klíny], a nad zadním dílem tohoto polotaláru vyjde límec {cuello}, velké zadní klíny {cuchillos} a podklíny {recuchillos} a [nečitelné] konce hedvábí po naší [nečitelné] ruce vyjdou dva páry rukávů a ze zbytků mezi díly drobné díly {recaudos} z hedvábí pro tento polotalár.[^3] Tento střih ode mne při mé zkoušce ve městě Madridu žádal Alonso Izquierdo [nečitelné] [ara]gonské vary dvanáct var, půl a dvanáctina a pro Katalánsko o polovinu méně než aragonských var. Podle [nečitelné]
+- typ: nadpis
+  uroven: 2
+  de: '[nečitelné] Canonigo. ✠ XVbmo | tt.'
+  cs: |-
+    [nečitelné] kanovníka[^4] (XVbmo = 16⅝ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_309_obr_3_ropa_capiron_seda_cast.jpg
+  popis: |-
+    Pravá část střihového plánu ke 3. střihu (svrchní šat kanovníka s kápí – capirón); levá část listu v digitalizaci chybí. Vidět jsou velké klíny (tečkované a plné obrysy), kápě s náprsními díly vpravo, šrafovaný odpad a stupnice měřítka. Písmena a šifry v nákresu mj. A, B, C, e, M, T, BIII.
+- typ: odstavec
+  de: |-
+    [nečitelné] y seys baras media y ochauo, y de largo dos baras menos sesma, es necessario doblar la mitad de las baras sobre la otra [nečitelné]n los cuchillos grandes, traseros, y delanteros, y debaxo sale el capiron, y pechos de capiron, cuchillos delante[nečitelné] recaudos para dicha ropa. Este capiron suele yr forrado los pechos de armiños en Inuierno, y en Verano de raso carmesi, [nečitelné] Iuan Alonso examinador de la Villa de Madrid. Lleua de seda de bara Valenciana quinze baras y sesma: y de bara de [nečitelné] y quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    [nečitelné] var, půl a osmina a na délku dvě vary bez šestiny, je nutné přeložit polovinu var přes druhou [nečitelné] velké klíny, zadní i přední, a pod nimi vyjde kápě {capiron} a náprsní díly kápě, přední klíny [nečitelné] drobné díly pro tento šat. Tato kápě bývá na náprsních dílech podšita v zimě hermelínem a v létě karmínovým atlasem {raso}, [nečitelné] Iuan Alonso, zkoušející města Madridu. Hedvábí se spotřebuje podle valencijské vary patnáct var a šestina a podle [nečitelné] a čtvrtina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tento list je v digitalizaci zachycen jen neúplně: celkový snímek chybí, sken 309 ukazuje pravou část listu (asi polovinu) a úzký pruh ze střední části je vidět na pravém okraji snímku 307 (navazuje přesně na sken 309: „enco-ge“, „E-sta“, „me-nos“). Levá část listu nebyla nasnímána; chybějící text je označen [nečitelné]. Začátky prvních dvou nadpisů (v hranatých závorkách) jsou čteny z tisku tohoto listu prosvítajícího zrcadlově na snímku 308, stejně jako konec 3. řádku 2. odstavce („… salen los dos pares de mangas, y de los medios recaudos de seda …“) a poslední řádek 3. odstavce („… y quarta: y de Cataluña …“). Kustoda „Ropa“ na předchozí tabuli (sken 308) odpovídá 1. nadpisu tohoto listu; kustoda „Ropa“ tohoto listu ukazuje na [[tab-07|tabuli 7]].
+- n: 2
+  text: |-
+    V tisku „dos bara menos sesma“ (bez -s).
+- n: 3
+  text: |-
+    Podle prosvítajícího tisku; slovo za „nuestra mano“ (pravé či levé ruce) přečíst nelze.
+- n: 4
+  text: |-
+    Začátek nadpisu nelze přečíst; podle prosvítajícího tisku začíná slovem „Ropa“ – jde o svrchní šat kanovníka s kápí (capirón), jak ukazuje text střihu.

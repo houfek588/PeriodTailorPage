@@ -1,0 +1,29 @@
+id: '006'
+list: '6'
+strana: recto
+sken: 68
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_068_obr_1_ropilla_seda_1_2.jpg
+  popis: |-
+    Střihové plány dvou svrchních kabátců (ropilla) z hedvábí šíře ⅔ vary: vlevo ze sametu s květy (3⅞ vary), vpravo z damašku nebo jiného květovaného hedvábí (4⅓ a 1/12 vary). Díly (přední a zadní díly, rukávy, šosy, límec) jsou světlé, odpad šrafovaný; v dílech jsou šifry měr (např. MIIII, M, MI, MIII, T, TT, S, SS). Pod plány měřítko dělené čárkami s písmeny C, B, A.
+- typ: nadpis
+  uroven: 2
+  de: Ropilla de seda. ✠ obbbb. | tt.
+  cs: Svrchní kabátec {Ropilla} z hedvábí (obbbb. = 3⅞ vary | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta ropilla de terciopelo de cosa que tenga flores, que tenga de bara de Castilla quatro baras menos ochauo, es necessario trastrocar la dicha seda por respecto de las flores, y doblar la mitad de las baras encima de la otra mitad, y de la parte de nuestra mano yzquierda salen los quartos delanteros y traseros, y en lo demas seguiran la traça. Tiene de bara de Valencia tres baras y media: y de bara de Aragon quatro: y de Cataluña dos canas. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto svrchního kabátce ze sametu {terciopelo} či jiné látky, která má květy, na který je třeba po kastilské vaře čtyři vary bez osminy, je nutné uvedené hedvábí kvůli květům obrátit {trastrocar} a přeložit polovinu délky na druhou polovinu. Na straně po naší levé ruce vyjdou přední a zadní díly a ve zbytku se řiďte střihem {traça}. Podle valencijské vary je třeba tři vary a půl, podle aragonské čtyři a pro Katalánsko dvě cany {canas}. Podle téhož střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Ropilla de seda. ✠ bbbbtd. | tt.
+  cs: Svrchní kabátec z hedvábí (bbbbtd. = 4⅓ a 1/12 vary | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta ropilla de damasco, o de otra seda que tenga flores, que tenga de bara Castellana quatro baras tercia y dozauo, es necessario trastrocar la dicha seda, y doblar la mitad de las baras encima la otra mitad a pelo, o lauor si la tuuiere: y de la parte de nuestra mano derecha salen las mangas, quartos traseros, y delanteros, y en lo demas seguiran la traça. Tiene de seda de bara Valenciana quatro baras: y de bara de Aragon quatro baras y media y ochauo: y de Cataluña la metad menos que las baras de Aragon. Saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto svrchního kabátce z damašku {damasco} nebo jiného hedvábí, které má květy, na který je třeba po kastilské vaře čtyři vary, třetina a dvanáctina, je nutné uvedené hedvábí obrátit a přeložit polovinu délky na druhou polovinu po vlasu nebo po vzoru, má-li jej. Na straně po naší pravé ruce vyjdou rukávy, zadní a přední díly a ve zbytku se řiďte střihem. Podle valencijské vary je hedvábí třeba čtyři vary, podle aragonské čtyři vary, půl a osmina a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.

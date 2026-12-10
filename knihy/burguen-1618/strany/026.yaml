@@ -1,0 +1,23 @@
+id: '026'
+list: '26'
+strana: recto
+sken: 88
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo de chamelote. ✠ XXtt. | miii.
+  cs: Plášť {Manteo} z kamelotu {chamelote} (XXtt. = 20⅔ vary | miii. = ½ vary a 3 prsty)
+- typ: obrazek
+  soubor: str_088_obr_1_manteo_chamelote_1.jpg
+  popis: |-
+    Střihový plán pláště (manteo) z kamelotu šíře ½ vary a 3 prsty, látka přeložená polovinou délky na druhou polovinu a rozprostřená po délce: vlevo hlavní díl složený z úzkých pruhů (A, B, C) s tečkovaně vyznačenými oblouky, malým půlkruhovým límcem a šiframi SBB (1⅚ vary, délka pláště); vpravo velké a další boční klíny, podklíny a límec (A, C, O, T). Pod plánem měřítko s písmeny C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo de chamelote, que tenga de bara de Castilla venyte baras y dos tercias, es necessario doblar la mitad de las baras encima la otra mitad, y tender el chamelote a lo largo; y de la parte de nuestra mano yzquierda sale el arbol de dicho manteo, y de abaxo salen las camas grandes, y debaxo las camas grandes salen las otras camas, y debaxo dellas salen las socamas, y cuello. Tendra de largo de bara de Castilla dos baras menos sesma: y de chamelote de bara de Valencia deziocho baras quarta y ochauo: y de bara de Aragon venyte y vna bara y tercia: y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto pláště z kamelotu, na který je třeba po kastilské vaře dvacet[^1] var a dvě třetiny, je nutné přeložit polovinu délky na druhou polovinu a kamelot rozprostřít po délce. Na straně po naší levé ruce vyjde hlavní díl {arbol} pláště, dole velké boční klíny {camas}, pod velkými bočními klíny další boční klíny a pod nimi podklíny {socamas} a límec {cuello}. Na délku bude mít po kastilské vaře dvě vary bez šestiny. Kamelotu je podle valencijské vary třeba osmnáct var, čtvrtina a osmina, podle aragonské dvacet jedna vara a třetina a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu {traça} to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: V tisku dvakrát „venyte“ místo „veynte“ (dvacet).

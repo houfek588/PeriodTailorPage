@@ -1,0 +1,23 @@
+id: '182'
+list: '182'
+strana: recto
+sken: 244
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manto de seda para muger. ✠ Xbbbm. | ob.
+  cs: Dámský hedvábný plášť {Manto} (Xbbbm. = 13½ vary | ob. = ⅞ vary)
+- typ: obrazek
+  soubor: str_244_obr_1_manto_seda_muger.jpg
+  popis: |-
+    Střihový plán dámského hedvábného pláště (fol. 182): nahoře pruh látky rozložený po délce, rozdělený tečkovanými čarami, se šrafovanými odpady a obloukem okraje vpravo; vlevo pod ním svisle zakreslené další pruhy (šíře) látky s obloukovou linií zakulacení, sahající podél prvních řádků textu. V nákresu písmena u, a, B, C, c, o, pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar este manto de seda para muger, que tenga de bara de Castilla treze baras y media, y de largo dos baras, es necessario tender la tela a lo largo, y a lo ancho, y doblar la delantera primera del manto sobre la otra metad, y cortar dicha tela redondeandola dende la esquina primera, y la segunda tela se doblara, y se arrimara a la otra, y se redondeara de la primera esquina hasta la metad de la tela, y mudarse ha el galente media quarta afuera encima de la segunda tela, y desde alli se dara vn redondo encima de la manta, o donde se cortare, y se hinchira todo aquel redondo de las dichas telas que vendran a ser quatro, y sino alcançare el galente de medio palmo de la segunda tela a lo largo de detras, mudarse ha mas baxo hasta que alcance el largo, y saldra el manto desta suerte muy bueno; y es cierto que le he buscado todos los modos de galentes, y no he hallado otro mejor. Lleua de seda de bara de Valencia doze baras y media: y de bara de Aragon catorze baras y tercia: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Ke střihu tohoto dámského hedvábného pláště, který má mít podle kastilské vary třináct a půl vary a na délku dvě vary, je třeba látku rozložit po délce i po šířce, přeložit první přední pruh pláště na druhou polovinu a tento pruh ustřihnout do oblouku od prvního rohu; druhý pruh se přeloží, přiloží k prvnímu a zakulatí od prvního rohu až do poloviny pruhu, přičemž se výstupek {galente}[^1] posune o půl čtvrti [vary] ven nad druhým pruhem; odtud se vede oblouk po plášti {manta}, nebo kudy se bude stříhat, a celý ten oblouk se vyplní z uvedených pruhů, kterých budou čtyři. Kdyby výstupek o půl dlaně u druhého pruhu nedosáhl vzadu na délku, posune se níž, až délky dosáhne, a plášť takto vyjde velmi dobře; a jistě jsem pro něj zkoušel všechny způsoby výstupků a lepší jsem nenašel. Spotřebuje se podle valencijské vary dvanáct a půl vary hedvábí, podle aragonské vary čtrnáct var a třetina a pro Katalánsko o polovinu méně než aragonských var. A vyjde při kterékoli z uvedených var podle tohoto téhož střihu.
+poznamky:
+- n: 1
+  text: Význam slova „galente“ není jistý; podle souvislosti (zde i na fol. 183) jde patrně o pravoúhlé odsazení (zub) obrysu o ⅛ vary, jímž se navazují pruhy látky při zakulacení okraje. „Tela“ zde znamená pruh látky v celé šíři.

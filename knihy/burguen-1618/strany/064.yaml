@@ -1,0 +1,21 @@
+id: '064'
+list: '64'
+strana: recto
+sken: 126
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Sotanilla de raxa. ✠ qbbb. | btt.
+  cs: |-
+    Krátká sutana {Sotanilla} z raše {raxa} (qbbb. = 2¾ vary | btt. = 1⅔ vary)
+- typ: obrazek
+  soubor: str_126_obr_1_sotanilla_raxa_64.jpg
+  popis: |-
+    Střihový plán krátké sutany na raši šíře 1⅔ vary rozprostřené po délce (fol. 64): vlevo přední díly, u okrajů zadní díly položené hlavou k patě, pod zadním dílem rukávy; tečkované trojúhelníky s písmeny A a B (zřejmě přířezy a místa, kam se přikládají), šrafované plochy jsou odpad. Šifry: BqO (1⅜ vary – délka sutany), qB (¾ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary). Pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar esta sotanilla de raxa, que tenga de bara de Castilla tres baras menos quarta, y de largo bara quarta y ochauo, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros, y collares de la despuntadura delantera, y de las orillas salen los quartos traseros pie con cabeça, y encima del delantero salen las pieças delanteras, y debaxo la trasera de la sotana salen las mangas, y pieças traseras, y de los medios salen recaudos para dicha sotana. Lleua de raxa de bara de Valencia dos baras y media: y de bara de Aragon tres baras menos ochauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení této krátké sutany z raše, na kterou je třeba po kastilské vaře tři vary bez čtvrtiny a jež má na délku varu, čtvrt a osminu, je nutné rozprostřít raš po délce. Po naší levé ruce vycházejí přední díly {quartos delanteros} a z předního odstřižku {despuntadura} límce {collares}, od okrajů {orillas} vycházejí zadní díly {quartos traseros} položené hlavou k patě, nad předním dílem přední přířezy {pieças}, pod zadním dílem sutany rukávy a zadní přířezy a ze zbytků uprostřed drobné díly a doplňky {recaudos} pro tuto sutanu. Podle valencijské vary je raše třeba dvě vary a půl, podle aragonské vary tři vary bez osminy a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto téhož střihu {traça} to vyjde při kterékoli z uvedených var.

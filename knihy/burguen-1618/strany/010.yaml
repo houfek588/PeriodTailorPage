@@ -1,0 +1,23 @@
+id: '010'
+list: '10'
+strana: recto
+sken: 72
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo, o ferreruelo de paño. ✠ dVm. | bb.
+  cs: Plášť {Manteo} nebo krátký plášť {ferreruelo} ze sukna (dVm. = 5½ vary bez 1/12 | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_072_obr_1_manteo_ferreruelo_pano.jpg
+  popis: |-
+    Střihový plán pláště (manteo) nebo krátkého pláště ze sukna šíře 2 vary, sukno rozprostřené po délce: vlevo velký hlavní díl ze dvou polovin (A) s tečkovaně vyznačeným výkrojem krku a malým půlkruhovým límcem dole, šifry qBB (2¾ vary) u obou polovin; vpravo boční klíny a jejich přířezy (A, C, TT). Pod plánem měřítko s písmeny C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo, o manteo de paño, que tenga de bara de Castilla cinco baras y media menos dozauo, es necessario tender el paño a lo largo, y de la parte de mano yzquierda sale el arbol del ferreruelo traçado al reues, como parece figurado, y es la causa porque no lleuen las camas seualos, como suelen, traçandole a la haz, y debaxo la delantera salen las camas de las orillas del paño, y del lomo sale el cuello, y pieças de camas al cabo del paño de nuestra mano derecha. Lleua de paño de bara Valenciana cinco baras: y de bara de Aragon seys baras menos quarta: y de Cataluña, la mitad menos que las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště nebo pláště ze sukna, na který je třeba po kastilské vaře pět var a půl bez dvanáctiny, je nutné sukno rozprostřít po délce. Na straně po levé ruce vyjde hlavní díl {arbol} pláště, narýsovaný obráceně, jak je vidět na vyobrazení; důvodem je, aby boční klíny {camas} neměly zkosené okraje {seualos},[^1] jak tomu bývá, když se rýsuje po líci {a la haz}. Pod předním dílem vyjdou boční klíny z okrajů {orillas} sukna, z přehybu {lomo} vyjde límec {cuello} a na konci sukna po naší pravé ruce přířezy {pieças} bočních klínů. Podle valencijské vary je sukna třeba pět var, podle aragonské šest var bez čtvrtiny a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu {traça} to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: Slovo „seualos“ (tak v tisku) je nejasné; snad tisková chyba za „sesgos“ (šikmé, zkosené okraje). Smysl je, že klíny vystřižené při obvyklém rýsování by nevycházely z okrajů látky a měly by šikmé hrany.

@@ -1,0 +1,20 @@
+id: 094
+list: '94'
+strana: recto
+sken: 156
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Media loba de paño para clerigo. ✠ V. | bb.
+  cs: Polotalár {Media loba} ze sukna pro duchovního (V. = 5 var | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_156_obr_1_media_loba_pano_clerigo.jpg
+  popis: |-
+    Střihový plán polotaláru ze sukna pro duchovního na látce šíře 2 vary (spotřeba 5 var). Vlevo velký zadní díl (A), uprostřed přední díl a klíny (B), vpravo další díly polotaláru (A, T); zbytky látky jsou šrafované. Šifra bqqqii (1¾ vary a 2 prsty) odpovídá délce polotaláru z textu; další šifry rozměrů dílů (qbbb, tt …). Pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská a aragonská, viz [[023|fol. 23]]) označené C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar esta media loba de paño, que tenga de bara de Castilla cinco baras, y de largo vna bara tres quartas y dos dedos, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale la trasera de esta media loba pelo arriba, y la delantera de abaxo pelo abaxo, y del cabo del paño a la parte de nuestra mano derecha salen los cuchillos grandes, y de las orillas salen las mangas, y de enmedio de la trasera y delantera de la media loba salen cuchillos delanteros, y cuello, y recaudo de paño para la sobredicha. Lleua de paño de bara de Valencia quatro baras media y ochauo : y de bara de Aragon cinco baras y tercia : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto polotaláru ze sukna, na který je třeba po kastilské vaře pět var a který je dlouhý jednu varu, tři čtvrtiny a dva prsty, je nutné rozprostřít sukno podélně. Na straně po naší levé ruce vyjde zadní díl tohoto polotaláru vlasem nahoru a pod ním přední díl vlasem dolů, na konci sukna po naší pravé ruce vyjdou velké klíny, od okrajů látky rukávy a z prostoru mezi zadním a předním dílem polotaláru přední klíny, límec a drobné díly ze sukna pro zmíněný polotalár. Podle valencijské vary je sukna třeba čtyři vary, půl a osminu, podle aragonské pět var a třetinu a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.

@@ -1,0 +1,24 @@
+id: '063'
+list: '63'
+strana: recto
+sken: 125
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Sotanilla de paño con dos pares de mangas. ✠ qbbb. | bb
+  cs: |-
+    Krátká sutana {Sotanilla} ze sukna se dvěma páry rukávů (qbbb. = 2¾ vary | bb = 2 vary)
+- typ: obrazek
+  soubor: str_125_obr_1_sotanilla_pano_dos_mangas_63.jpg
+  popis: |-
+    Střihový plán krátké sutany se dvěma páry rukávů na suknu šíře 2 vary rozprostřeném po délce (fol. 63): vlevo u přehybu přední díly, na druhém konci jedny rukávy a límce, u okrajů zadní díly a pod nimi druhé rukávy; šrafované plochy jsou odpad. Šifry délek dílů: BqO (1⅜ vary – délka sutany), qB (¾ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary). Pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar esta sotanilla de paño con dos pares de mangas, que tenga de bara de Castilla tres baras menos quarta, y de largo bara quarta y ochauo, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros del lomo del paño, y del otro cabo del paño salen las vnas mangas y collares, y de las orillas salen los quartos traseros, y debaxo los quartos traseros salen las otras mangas, y de los medios salen recaudos para dicha sotana. Lleua de paño de bara de Valencia dos baras y media: y de bara de Aragon tres baras menos ochauo. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení této krátké sutany ze sukna se dvěma páry rukávů, na kterou je třeba po kastilské vaře tři vary bez čtvrtiny a jež má na délku varu, čtvrt a osminu, je nutné rozprostřít sukno po délce. Po naší levé ruce vycházejí z přehybu {lomo} sukna přední díly {quartos delanteros}, z druhého konce sukna jedny rukávy a límce {collares}, od okrajů {orillas} zadní díly {quartos traseros}, pod zadními díly druhé rukávy a ze zbytků uprostřed drobné díly a doplňky {recaudos} pro tuto sutanu. Podle valencijské vary je sukna třeba dvě vary a půl a podle aragonské vary tři vary bez osminy.[^1] A podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: Údaj pro Katalánsko tisk u tohoto střihu neuvádí.

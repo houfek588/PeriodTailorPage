@@ -1,0 +1,21 @@
+id: 084
+list: '84'
+strana: recto
+sken: 146
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo y sotanilla de seda. ✠ XVm. | tt.
+  cs: |-
+    Krátký plášť {Ferreruelo} a krátká sutana {sotanilla} z hedvábí (XVm. = 15½ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_146_obr_1_ferreruelo_sotanilla_seda.jpg
+  popis: |-
+    Střihový plán krátkého pláště a krátké sutany na hladkém hedvábí šíře ⅔ vary přeloženém napříč (fol. 84): vlevo dvě poloviny hlavního dílu pláště (A) s tečkovaně vyznačeným výkrojem krku, vpravo klíny, boční klíny, rukávy a díly sutany; šrafované plochy jsou odpad. Šifry: BM (1½ vary – délka pláště), BqO (1⅜ vary), qB (¾ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary); písmena A, B, C. Pod plánem měřítko, pod textem ozdobné vinětky.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo y sotanilla de seda lisa, que tenga de bara de Castilla quinze baras y media, y de largo el ferreruelo bara y media, es necessario sacar vna sesma de la dicha seda para el sobrecuello, y las demas baras de seda se doblaran la mitad encima la otra mitad a lo ancho, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo del arbol sale el cuello, cuchillos traseros, camas grandes, camas pequeñas, collares, y mangas, quartos traseros, cuchillos delanteros y quartos delanteros, y de los medios salen recaudos para dicha sotana. Lleua de seda de bara de Valencia catorze baras y ochauo: y de bara de Aragon diez y seys baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště a krátké sutany z hladkého hedvábí, na které je třeba po kastilské vaře patnáct var a půl, přičemž krátký plášť má na délku varu a půl, je nutné odstřihnout šestinu [vary] hedvábí na svrchní límec {sobrecuello} a zbylé vary hedvábí se přeloží polovinou přes druhou polovinu napříč. Po naší levé ruce vychází hlavní díl {arbol} a pod hlavním dílem límec {cuello}, zadní klíny {cuchillos}, velké boční klíny {camas}, malé boční klíny, límce {collares} a rukávy, zadní díly {quartos traseros}, přední klíny a přední díly {quartos delanteros} a ze zbytků uprostřed drobné díly a doplňky {recaudos} pro tuto sutanu. Podle valencijské vary je hedvábí třeba čtrnáct var a osminu, podle aragonské vary šestnáct var a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto téhož střihu {traça} to vyjde při kterékoli z uvedených var.

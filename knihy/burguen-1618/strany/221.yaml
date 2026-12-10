@@ -1,0 +1,64 @@
+id: '221'
+list: '221'
+strana: recto
+sken: 283
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelos de seda.
+  cs: Krátké pláště {Ferreruelos} z hedvábí {seda}
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de seda que tenga de bara Castellana xbbbs. de largo bmiii. de bara de Valencia xb. de largo bqoiii. de bara de Aragon qxbbbb. y de largo bmo.
+  cs: |-
+    Jiný krátký plášť z hedvábí: látky po kastilské vaře xbbbs. = 13⅙ vary, délka bmiii. = 1½ vary a 3 prsty; po valencijské vaře xb. = 11 var, délka bqoiii. = 1⅜ vary a 3 prsty; po aragonské vaře qxbbbb. = 13¾ vary, délka bmo. = 1⅝ vary.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de seda que tenga de bara de Castilla xbbm. de largo bmi. de bara de Valencia xbm. de largo bqoi. de bara de Aragon xbbbs. y de largo bmd.
+  cs: |-
+    Jiný krátký plášť z hedvábí: látky po kastilské vaře xbbm. = 12½ vary, délka bmi. = 1½ vary a 1 prst; po valencijské vaře xbm. = 11½ vary, délka bqoi. = 1⅜ vary a 1 prst; po aragonské vaře xbbbs. = 13⅙ vary, délka bmd. = 1½ a 1/12 vary.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de seda que tenga de bara de Castilla xbb. de largo iibm. de bara de Valencia xb. de largo ibqo. y de bara de Aragon xbbm. y de largo bmii.
+  cs: |-
+    Jiný krátký plášť z hedvábí: látky po kastilské vaře xbb. = 12 var, délka iibm. = 1½ vary bez 2 prstů; po valencijské vaře xb. = 11 var, délka ibqo. = 1⅜ vary bez 1 prstu; po aragonské vaře xbbm. = 12½ vary, délka bmii. = 1½ vary a 2 prsty.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de seda que tenga de bara de Castilla xbm. de largo bqo. de bara de Valencia xm. de largo bqd. de bara de Aragon xbb. y de largo iibm.
+  cs: |-
+    Jiný krátký plášť z hedvábí: látky po kastilské vaře xbm. = 11½ vary, délka bqo. = 1⅜ vary; po valencijské vaře xm. = 10½ vary, délka bqd. = 1¼ a 1/12 vary; po aragonské vaře xbb. = 12 var, délka iibm. = 1½ vary bez 2 prstů.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de seda que tenga de bara Castellana xqqqs. de largo bqs. de bara de Valencia x. de largo bqii. de bara de Aragon xbqs. y de largo ibm.
+  cs: |-
+    Jiný krátký plášť z hedvábí: látky po kastilské vaře xqqqs. = 10 11/12 vary, délka bqs. = 1 5/12 vary; po valencijské vaře x. = 10 var, délka bqii. = 1¼ vary a 2 prsty; po aragonské vaře xbqs. = 11 5/12 vary, délka ibm. = 1½ vary bez 1 prstu.
+- typ: nadpis
+  uroven: 2
+  de: Ferrer. de paño y ropillas.
+  cs: Krátké pláště ze sukna {paño} a svrchní kabátce {ropillas}
+- typ: odstavec
+  de: |-
+    Ferreruelo y ropilla de paño que tenga de bara de Castilla v. de largo dbm. y de talle la ropilla md. de falda dm. de bara de Valencia bbbbmd. de largo bqo. y de talle la ropilla m. de falda qs. de bara de Aragon vq. de largo bmii. y de talle la ropilla miiii. y de falda m.
+  cs: |-
+    Krátký plášť a svrchní kabátec ze sukna: látky po kastilské vaře v. = 5 var, délka dbm. = 1½ vary bez 1/12, délka těla svrchního kabátce md. = ½ a 1/12 vary, šos {falda} dm. = ½ vary bez 1/12; po valencijské vaře bbbbmd. = 4½ a 1/12 vary, délka bqo. = 1⅜ vary, délka těla svrchního kabátce m. = ½ vary, šos qs. = 5/12 vary; po aragonské vaře vq. = 5¼ vary, délka bmii. = 1½ vary a 2 prsty, délka těla svrchního kabátce miiii. = ½ vary a 4 prsty, šos m. = ½ vary.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo y ropilla de paño que tenga de bara Castellana svb. de largo bmd. de talle la ropilla md. de falda m. de bara de Valencia vq. de largo dbm. de talle la ropilla m. y de falda iim. de bara de Aragon vb. de largo bmd. de talle la ropilla miiii. y de falda mii.
+  cs: |-
+    Jiný krátký plášť a svrchní kabátec ze sukna: látky po kastilské vaře svb. = 5⅚ vary, délka bmd. = 1½ a 1/12 vary, délka těla svrchního kabátce md. = ½ a 1/12 vary, šos m. = ½ vary; po valencijské vaře vq. = 5¼ vary, délka dbm. = 1½ vary bez 1/12, délka těla svrchního kabátce m. = ½ vary, šos iim. = ½ vary bez 2 prstů; po aragonské vaře vb. = 6 var, délka bmd. = 1½ a 1/12 vary, délka těla svrchního kabátce miiii. = ½ vary a 4 prsty, šos mii. = ½ vary a 2 prsty.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo y ropilla de paño que tenga de bara de Castilla vb. de largo bm. y de talle la ropilla md. de falda mo. de bara de Valencia iiivm. de largo bqo. de talle la ropilla m. y de falda md. de bara de Aragon vbq. y de largo bmiiii. de talle de ropilla miiii. y de falda ms.
+  cs: |-
+    Jiný krátký plášť a svrchní kabátec ze sukna: látky po kastilské vaře vb. = 6 var, délka bm. = 1½ vary, délka těla svrchního kabátce md. = ½ a 1/12 vary, šos mo. = ⅝ vary; po valencijské vaře iiivm. = 5½ vary bez 3 prstů, délka bqo. = 1⅜ vary, délka těla svrchního kabátce m. = ½ vary, šos md. = ½ a 1/12 vary; po aragonské vaře vbq. = 6¼ vary, délka bmiiii. = 1½ vary a 4 prsty, délka těla svrchního kabátce miiii. = ½ vary a 4 prsty, šos ms. = ⅔ vary.
+- typ: nadpis
+  uroven: 2
+  de: Ferrer. de raxa, y ropillas.
+  cs: Krátké pláště z raše {raxa} a svrchní kabátce
+- typ: odstavec
+  de: |-
+    Ferreruelo y ropilla de raxa que tenga de bara Castellana vm. de largo bqo. de talle de cuerpo la ropilla md. y de falda dm. de bara de Valencia v. de largo bq. de talle de ropilla m. y de falda qo. de bara de Aragon qvb. de largo iiibm. de talle la ropilla miiii. y de falda iiim.
+  cs: |-
+    Krátký plášť a svrchní kabátec z raše: látky po kastilské vaře vm. = 5½ vary, délka bqo. = 1⅜ vary, délka těla svrchního kabátce md. = ½ a 1/12 vary, šos dm. = ½ vary bez 1/12; po valencijské vaře v. = 5 var, délka bq. = 1¼ vary, délka těla svrchního kabátce m. = ½ vary, šos qo. = ⅜ vary; po aragonské vaře qvb. = 5¾ vary, délka iiibm. = 1½ vary bez 3 prstů, délka těla svrchního kabátce miiii. = ½ vary a 4 prsty, šos iiim. = ½ vary bez 3 prstů.

@@ -1,0 +1,21 @@
+id: 092
+list: '92'
+strana: recto
+sken: 154
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa Turca de raxa de leuantar. ✠ bbbb. | btt.
+  cs: |-
+    Turecký domácí župan {Ropa Turca … de leuantar} z raše {raxa} (bbbb. = 4 vary | btt. = 1⅔ vary)
+- typ: obrazek
+  soubor: str_154_obr_1_ropa_turca_raxa_levantar.jpg
+  popis: |-
+    Střihový plán tureckého domácího županu s kápí na raši šíře 1⅔ vary rozprostřené po délce (fol. 92): vlevo přední díly, nad nimi kápě a zadní díly, u okrajů klíny a rukávy; tečkované trojúhelníky s písmeny A a B, šrafované plochy jsou odpad. Šifry: BTT (1⅔ vary – délka županu), BT (1⅓ vary), BO (1⅛ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary). Pod plánem měřítko, pod textem ozdobné vinětky.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa Turca de raxa de leuantar, que tenga de bara de Castilla quatro baras, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros, encima los quartos delanteros la capilla, quartos traseros, y de las orillas salen los cuchillos traseros, mangas, y cuchillos delanteros, y de los medios recaudos de raxa para dicha ropa : tiene de largo bara y dos tercias. Tiene de raxa de bara de Valencia tres baras y dos tercias : y de bara de Aragon quatro baras ochauo y tres dedos : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto tureckého domácího županu z raše, na který je třeba po kastilské vaře čtyři vary, je nutné rozprostřít raš po délce. Po naší levé ruce vycházejí přední díly {quartos delanteros}, nad předními díly kápě {capilla} a zadní díly {quartos traseros}, od okrajů {orillas} zadní klíny {cuchillos}, rukávy a přední klíny a ze zbytků uprostřed drobné díly a doplňky {recaudos} z raše pro tento župan; na délku má varu a dvě třetiny. Podle valencijské vary je raše třeba tři vary a dvě třetiny, podle aragonské vary čtyři vary, osminu a tři prsty a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto téhož střihu {traça} to vyjde při kterékoli z uvedených var.

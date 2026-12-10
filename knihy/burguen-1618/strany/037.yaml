@@ -1,0 +1,21 @@
+id: '037'
+list: '37'
+strana: recto
+sken: 99
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo y ropilla de raxa. ✠ Vb. | bmo.
+  cs: |-
+    Krátký plášť {Ferreruelo} a svrchní kabátec {ropilla} z raše {raxa} (Vb. = 6 var | bmo. = 1⅝ vary)
+- typ: obrazek
+  soubor: str_099_obr_1_ferr_ropilla_raxa_f37.jpg
+  popis: |-
+    Střihový plán krátkého pláště a svrchního kabátce z raše široké 1⅝ vary (spotřeba 6 var). Vlevo hlavní díl pláště s obloukem vyznačeným tečkovanou čarou a písmenem A, vpravo druhá polovina pláště a díly svrchního kabátce. Pod plánem je měřítko – tři vyobrazené vary (kastilská, valencijská a aragonská, viz [[023|fol. 23]]) označené C, B (?), A. Šifry v nákresu: IIBM (1½ vary bez dvou prstů – délka pláště), M, C, O, MI, S, TT, MIII, QB, IB (?), T.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo y ropilla de raxa, que tenga de bara de Castilla seys baras, y de largo bara y media menos dos dedos, es necessario tender el paño a lo largo ; y de la parte de nuestra mano yzquierda sale el arbol, y de debaxo del arbol salen las haldas delanteras, y traseras, espalda trasera, cuello, y sobrecuello, collares, quartos delanteros, y mangas, y de la despuntadura salen las pieças de las camas. Lleua de raxa de bara de Valencia cinco baras y media : y de bara de Aragon seys baras y tercia, y de los medios salen recaudos para dicha ropilla : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento krátký plášť a svrchní kabátec z raše, na který je třeba šest kastilských var, přičemž plášť má na délku půldruhé vary bez dvou prstů, je nutné rozprostřít sukno podélně; po naší levé ruce vychází hlavní díl a pod hlavním dílem vycházejí přední a zadní šosy {haldas}, zadní díl, límec a svrchní límec {sobrecuello}, límce, přední díly a rukávy a z odstřižku vycházejí přířezy bočních klínů {camas}. Raše se spotřebuje pět a půl valencijské vary, šest a třetina aragonské vary, přičemž ze zbytků mezi díly vycházejí drobné díly a doplňky pro řečený svrchní kabátec, a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle téhož střihu.

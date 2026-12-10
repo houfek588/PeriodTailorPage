@@ -1,0 +1,36 @@
+id: '152'
+list: '152'
+strana: recto
+sken: 214
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_214_obr_1_ferreruelos_bohemio.jpg
+  popis: |-
+    Dva střihové plány hedvábného krátkého pláště (ferreruelo) místo českého pláště na látce široké ⅔ vary. Vlevo (spotřeba 5⅜ vary): hlavní díl s tečkovaně vyznačeným obloukem a středovou čarou (a, šifra B = 1 vara, délka), pod ním boční klíny a límec (C, L). Vpravo ženský cestovní plášť (spotřeba 4⅚ vary): hlavní díl (O, šifra iiiB = vara bez 3 prstů, délka), boční klíny, límec a svrchní límec (C, T, TT). Šrafované plošky jsou odpad, pod plány měřítko tří var (C, B, A).
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo de seda que sirua en lugar de bohemio. Vqo. | tt.
+  cs: |-
+    Hedvábný krátký plášť {Ferreruelo} místo českého pláště {bohemio} (Vqo. = 5⅜ vary | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo, que tenga de seda de bara de Castilla cinco baras quarta y ochauo, y de largo vna bara, es necessario doblar la mitad de las baras encima la otra mitad, a pelo y lauor, si lauor tuuiere, y de la parte de nuestra mano yzquierda sale el arbol, y de baxo salen las camas, y cuello. Lleua de seda de bara de Valencia cinco baras: y de bara de Aragon seys baras menos sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště, na který je třeba podle kastilské vary pět var, čtvrt a osmina hedvábí a který má na délku jednu varu, je nutné přeložit polovinu var přes druhou polovinu, po vlasu a po vzoru, má-li vzor; po naší levé ruce vychází hlavní díl {arbol} a pod ním boční klíny {camas} a límec. Hedvábí se spotřebuje podle valencijské vary pět var, podle aragonské vary šest var bez šestiny a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Ferreruelo de camino para muger que sirua en lugar de bohemio. sV. | tt.
+  cs: |-
+    Ženský cestovní krátký plášť místo českého pláště (sV. = 4⅚ vary | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo de seda, que tenga de bara de Castilla cinco baras menos sesma, y de largo bara menos tres dedos, es necessario trastrocar la seda, y ponella a pelo o lauor, si lauor tuuiere, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo la trasera del arbol salen las camas, cuello, y sobrecuello. La delantera deste arbol ha de tener vn golpe para sacar los braços, como si fuera bohemio. Lleua de seda de bara de Valencia quatro baras y media menos tres dedos: y de bara de Aragon cinco baras y ochauo. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto hedvábného krátkého pláště, na který je třeba podle kastilské vary pět var bez šestiny a který má na délku varu bez tří prstů, je nutné hedvábí obrátit {trastrocar} a položit po vlasu nebo po vzoru, má-li vzor; po naší levé ruce vychází hlavní díl, pod zadní částí hlavního dílu boční klíny, límec a svrchní límec {sobrecuello}. Přední část tohoto hlavního dílu musí mít průstřih {golpe} na prostrčení paží, jako by to byl český plášť. Hedvábí se spotřebuje podle valencijské vary čtyři a půl vary bez tří prstů a podle aragonské vary pět var a osmina.[^1] A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.
+poznamky:
+- n: 1
+  text: |-
+    Sloupec [2] neuvádí přepočet pro Katalánsko.

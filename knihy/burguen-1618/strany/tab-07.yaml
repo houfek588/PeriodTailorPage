@@ -1,0 +1,68 @@
+id: tab-07
+list: tabule 7
+strana: recto
+sken: 310
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Ropa de damasco, o terciopelo para Iurado de la ciudad de Valencia. ✠ XXm. | tt.
+  cs: |-
+    Svrchní šat {Ropa} z damašku {damasco} nebo sametu {terciopelo} pro juráta města Valencie[^1] (XXm. = 20½ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_310_obr_1_ropa_jurado_valencia.jpg
+  popis: |-
+    Střihový plán k 1. střihu: svrchní šat (ropa) z damašku nebo sametu pro valencijského juráta z hedvábí širokého ⅔ vary, přeloženého na polovinu (20½ vary). Vlevo hlavní díl, dál přední a zadní díly a klíny, vpravo obdélníky dvou kápí (capirones) a odděleného kusu na pruhy (gias); šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, B, C, a, SBB, B SBB, CBT, BO, MII, BT; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de damasco, o terciopelo, para Iurado de la ciudad de Valencia, que tenga de bara de Castilla veynte baras y media, y de largo dos baras menos sesma, es necessario sacar primero bara y tercia de dicho damasco para hazer las dos gias, y la demas seda se trastrocara, y se doblaran la metad de las baras sobre la otra metad, a pelo y lauor, si lauor tuuiere, y de la parte de nuestra mano yzquierda sale el arbol de esta dicha ropa, y debaxo del arbol salen los quartos delanteros, y traseros, y encima de los quartos traseros salen los cuchillos traseros, y delanteros, y en medio dellos salen las alas que siruen en lugar de mangas, y del cabo de la seda salen dos capirones, el vno sirue para quando se trae la ropa, y el otro sirue para quando van sin ella, y con capa con capilla. En esta ropa han de lleuar los capirones vnos rollos redondos, o roscas, que van pegados en vn redondo que haze el capiron, y la gia va prendida debaxo, la rosca lleua quatro lazos de liston carmesi de seda; y los delanteros de esta ropa, y cuello, lleuan vn parche de hilo de oro tirado de quatro dedos de ancho, que coge las delanteras y cuello al rededor de esta ropa, y es ropa muy autorizada. Aduierto que esta ropa lleua los delanteros a pos flores, y la trasera va a flores. Esta traça me pidio en mi examen Mateo Puello Arias, examinador de la Corte. Lleua de seda de bara de Valencia diez y ocho baras: y de bara de Aragon veynte y dos baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto svrchního šatu z damašku nebo sametu pro juráta města Valencie, na který je třeba po kastilské vaře dvacet var a půl a na délku dvě vary bez šestiny, je nutné nejprve odebrat varu a třetinu uvedeného damašku na zhotovení dvou pruhů {gias};[^2] zbylé hedvábí se obrátí {trastrocar} a polovina var se přeloží přes druhou polovinu, po vlasu a po vzoru, má-li vzor. Na straně po naší levé ruce vyjde hlavní díl {arbol} tohoto šatu a pod hlavním dílem vyjdou přední a zadní díly, nad zadními díly vyjdou zadní a přední klíny {cuchillos} a mezi nimi vyjdou křídla {alas}, která slouží místo rukávů; na konci hedvábí vyjdou dvě kápě {capirones}: jedna slouží, když se tento šat nosí, a druhá, když se chodí bez něho, v plášti {capa} s kápí {capilla}. U tohoto šatu mají kápě kulaté válečky neboli věnce {roscas}, které jsou přišity na kruhový okraj, jejž kápě tvoří, a pruh je připnut pod ním; věnec má čtyři mašle z karmínové hedvábné stuhy. Přední díly a límec {cuello} tohoto šatu mají lem z tažené zlaté nitě široký čtyři prsty, který obíhá přední díly a límec kolem celého šatu; je to šat velmi vážený. Upozorňuji, že tento šat má přední díly položené proti květům vzoru a zadní díl po květech. Tento střih ode mne při mé mistrovské zkoušce {examen} žádal Mateo Puello Arias, zkoušející {examinador} dvora. Hedvábí se spotřebuje podle valencijské vary osmnáct var, podle aragonské vary dvacet dvě vary a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Habito Real de seda, o telas de oro, o damasco para Reyes de España. ✠ XXV. | tt.
+  cs: |-
+    Královský hábit {Habito} z hedvábí, zlatohlavu {telas de oro} nebo damašku pro španělské krále (XXV. = 25 var | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_310_obr_2_habito_real_espana.jpg
+  popis: |-
+    Střihový plán ke 2. střihu: královský hábit španělských králů z hedvábí, zlatohlavu nebo damašku širokého ⅔ vary, přeloženého na polovinu (25 var). Vlevo hlavní díl a velké a malé boční klíny (oblouky vyznačené tečkami), vpravo pelerína (haldones); šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, B, a, SBB, BBBO, TT; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar este habito, o ropa Real de Reyes de España, que tenga de bara de Castilla veynte y cinco baras de seda, y de largo dos baras menos sesma, y de trasera y falda tres baras y ochauo, es necessario trastrocar dicha seda, y doblar la metad de las baras encima de la otra metad, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo del arbol salen las camas grandes, y debaxo las camas grandes salen las camas pequeñas, y debaxo las camas pequeñas salen vnos haldones; los cuellos van pegados en la sacadura del cuello de dicho habito, y van forrados de armiños por la parte defuera, y es donde suele ponerse su Magestad el Tuson. Este habito va abierto por delante, solo debaxo de los dichos faldones, o capilla va prendido con dos corchetes de oro, y la dicha halda suele lleuar vn Grande de su Corte. Esta traça me pidio en mi examen Francisco de Tauira, Veedor mayor de la Villa de Madrid. Lleua de seda de bara de Valencia veynte y dos baras y dos tercias: y de bara de Aragon veynte y seys baras y dos tercias: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto hábitu neboli královského šatu španělských králů, na který je třeba po kastilské vaře dvacet pět var hedvábí, na délku dvě vary bez šestiny a na zadní díl s vlečkou {falda} tři vary a osmina, je nutné uvedené hedvábí obrátit a přeložit polovinu var přes druhou polovinu. Na straně po naší levé ruce vyjde hlavní díl a pod hlavním dílem vyjdou velké boční klíny {camas}, pod velkými bočními klíny vyjdou malé boční klíny a pod malými bočními klíny vyjde pelerína {haldones}.[^3] Límce se přišívají do výstřihu tohoto hábitu, zvenčí jsou podšity hermelínem a právě tam si Jeho Veličenstvo obvykle klade Zlaté rouno. Tento hábit je vpředu otevřený, jen pod uvedenou pelerínou {faldones} neboli kápí je sepnut dvěma zlatými háčky; uvedenou vlečku {halda} obvykle nese některý grand jeho dvora. Tento střih ode mne při mé zkoušce žádal Francisco de Tauira, vrchní ohledač {Veedor mayor} města Madridu. Hedvábí se spotřebuje podle valencijské vary dvacet dvě vary a dvě třetiny, podle aragonské vary dvacet šest var a dvě třetiny a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Habito Real de seda, o telas de oro para los Reyes de Francia. ✠ XXV. | tt.
+  cs: |-
+    Královský hábit z hedvábí nebo zlatohlavu pro francouzské krále (XXV. = 25 var | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_310_obr_3_habito_real_francia.jpg
+  popis: |-
+    Střihový plán ke 3. střihu: královský hábit francouzských králů z hedvábí nebo zlatohlavu širokého ⅔ vary, přeloženého na polovinu (25 var). Vlevo přední díly střižené jako u kasule, dál zadní díly (oblouky vyznačené tečkami), velké klíny, pelerína a zadní podklíny; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, B, C, SBB, TT, MS, qBBBB; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar este habito, o ropa Real de seda, o telas de oro para Reyes de Francia, que tenga de bara de Castilla veynte y cinco baras, y de largo por delante dos baras menos sesma, y por detras quatro baras menos quarta, es necessario doblar la mitad de las baras encima la otra mitad, y de la parte de nuestra mano yzquierda salen los delanteros cortados como delanteras de casulla, algo mas anchos, y va esta ropa abierta por los lados, y encima los quartos delanteros salen los traseros, y encima los quartos traseros salen los cuchillos grandes, haldones, o capilla, y encima los haldones salen los recuchillos traseros: estos haldones, o capilla suelen yr forrados de armiños, donde suelen traer los Reyes la insignia de San Miguel, o del Espiritu Santo, en vn collar de ombos. Esta halda la suele traer vn cauallero de la orden del Espiritu Santo. Esta traça me pidio en mi examen Francisco de Soria Sastre de la Reyna nuestra Señora. Lleua de seda de bara de Valencia diez y siete baras y dos tercias: y de bara de Aragon veynte y seys baras y dos tercias: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto hábitu neboli královského šatu z hedvábí nebo zlatohlavu pro francouzské krále, na který je třeba po kastilské vaře dvacet pět var a na délku vpředu dvě vary bez šestiny a vzadu čtyři vary bez čtvrtiny, je nutné přeložit polovinu var přes druhou polovinu. Na straně po naší levé ruce vyjdou přední díly střižené jako přední díly kasule, o něco širší – tento šat je po stranách otevřený –, nad předními díly vyjdou zadní díly, nad zadními díly velké klíny a pelerína neboli kápě a nad pelerínou zadní podklíny {recuchillos}. Tato pelerína neboli kápě bývá podšita hermelínem a králové na ní obvykle nosí odznak svatého Michala nebo Ducha svatého na řádovém řetězu.[^4] Tuto vlečku obvykle nese rytíř řádu Ducha svatého. Tento střih ode mne při mé zkoušce žádal Francisco de Soria, krejčí královny, naší paní. Hedvábí se spotřebuje podle valencijské vary sedmnáct var a dvě třetiny,[^5] podle aragonské vary dvacet šest var a dvě třetiny a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Iurado (val. jurat) – jeden z volených správců (radních) města Valencie; svrchní šat s kápí a pruhem byl jejich úředním oděvem.
+- n: 2
+  text: |-
+    Gia (chía) – dlouhý pruh látky připnutý ke kápi (capirón) a spadající přes rameno.
+- n: 3
+  text: |-
+    Haldones (dále i faldones) tu nejsou šosy, ale pelerína kolem ramen, kterou text sám nazývá i kápí (capilla); u francouzského hábitu (3. střih) stejně.
+- n: 4
+  text: |-
+    V tisku „en vn collar de ombos“ – snad tisková chyba za „ombros“ (řetěz přes ramena).
+- n: 5
+  text: |-
+    Tak v tisku („diez y siete baras y dos tercias“); při 25 kastilských a 26⅔ aragonských varách udává předchozí střih 22⅔ valencijské vary, údaj je tedy zřejmě chybný.

@@ -1,0 +1,21 @@
+id: 093
+list: '93'
+strana: recto
+sken: 155
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa Turca de damasco de leuantar. ✠ tX. | tt.
+  cs: |-
+    Turecký domácí župan {Ropa Turca … de leuantar} z damašku (tX. = 9⅔ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_155_obr_1_ropa_turca_damasco_levantar.jpg
+  popis: |-
+    Střihový plán tureckého domácího županu na damašku šíře ⅔ vary přeloženém na polovinu (fol. 93): vlevo přední díly, uprostřed rukávy nad zadními díly, vpravo klíny a kápě; tečkované trojúhelníky s písmeny A a B, šrafované plochy jsou odpad. Šifry: BTT (1⅔ vary – délka županu), BT (1⅓ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary). Pod plánem měřítko, pod textem ozdobné vinětky.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa Turca de damasco, que tenga de bara de Castilla diez baras menos tercia, y de largo bara y dos tercias, es necessario sacar vna tercia de damasco para cortar la capilla, y la demas seda se trastocara, y se apuntara la metad de las baras encima la otra metad a flores o lauor si lauor tuuiere, y de la parte de nuestra mano yzquierda salen los quartos delanteros, y encima los traseros van las mangas, y de la otra parte van los cuchillos delanteros, y traseros. Lleua de seda de bara de Valencia nueue baras menos dozauo : y de bara de Aragon diez baras y media : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto tureckého županu z damašku, na který je třeba po kastilské vaře deset var bez třetiny a jenž má na délku varu a dvě třetiny, je nutné odstřihnout třetinu [vary] damašku na kápi {capilla}; ostatní hedvábí se obrátí a polovina var se přistehuje na druhou polovinu podle květů nebo vzoru, má-li hedvábí vzor. Po naší levé ruce vycházejí přední díly {quartos delanteros}, nad zadními díly jsou rukávy a na druhé straně přední a zadní klíny {cuchillos}. Podle valencijské vary je hedvábí třeba devět var bez dvanáctiny, podle aragonské vary deset var a půl a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto téhož střihu {traça} to vyjde při kterékoli z uvedených var.

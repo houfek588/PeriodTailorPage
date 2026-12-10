@@ -1,0 +1,86 @@
+# Šablona nastavení webu. Zkopíruj jako projekt.yaml, vyplň a spusť: python -I nastroje/build.py
+# Povinný je jen `nazev`. Údaj, který chybí nebo je prázdný (''), se na webu nevypíše.
+# Texty označené „HTML povoleno“ se vkládají bez úprav – piš je jako HTML (<b>, <a href="…">).
+
+nazev: Název webu
+# Verze webu (MAJOR.MINOR.PATCH) – zobrazuje se v patičce všech stránek.
+verze: '0.1.0'
+podtitul: krátký popis pod názvem v hlavičce
+# Veřejná adresa webu (canonical, Open Graph náhledy, sitemap.xml a robots.txt). Prázdné = bez nich.
+url: ''
+# Jazyk a region obsahu webu pro Open Graph (og:locale); prázdné = bez značky
+locale: cs_CZ
+# Jazyk originálu knihy, která nemá v kniha.yaml klíč `jazyk` (de, it, fr, la, es, nl, en, pl, cs…)
+vychozi_jazyk: de
+
+# Autor a kontakt (patička, stránka O projektu, odkazy „nahlásit chybu“ e-mailem)
+autor: ''
+email: ''
+# Osobní sociální sítě autora – podpis na stránce O projektu (klíče jako u `socialni`)
+autor_socialni: {}
+
+# Skupina nebo instituce, pro kterou web vzniká (patička „pro skupinu …“, titulek ikon sítí). Nepovinné.
+skupina:
+  nazev: ''
+  url: ''
+
+# Ikony sociálních sítí v hlavičce. Ikony mají klíče facebook, instagram, youtube, x (nebo twitter), github
+# a web; jiný klíč se zobrazí jako textový odkaz s jeho názvem. Příklad:
+#   youtube: https://www.youtube.com/@kanal
+socialni: {}
+
+# Formulář „nahlásit chybu“ (Google Formuláře). Prázdné `odeslat` = odkazy otevřou e-mail.
+# Identifikátory polí (entry.…) jsou vidět v odkazu „Získat předvyplněný odkaz“ v editoru formuláře.
+# Formulář nesmí vyžadovat přihlášení ani sbírat ověřené e-maily (jinak odeslání z webu nefunguje).
+formular:
+  odeslat: ''        # https://docs.google.com/forms/d/e/…/formResponse
+  pole:
+    kniha: ''
+    strana: ''
+    odkaz: ''
+    sporny: ''
+    navrh: ''
+    vysvetleni: ''
+    email: ''
+  # Poznámka pod oknem „Nahlásit chybu“ (kam se hlášení ukládá)
+  poznamka: ''
+
+# Repozitář projektu – na stránce O projektu odkaz pro hlášení chyb (…/issues). Prázdné = bez odkazu.
+repozitar: ''
+
+# Podpora projektu. Vyplň, co chceš zveřejnit; prázdné položky se nezobrazí.
+# Když nevyplníš odkaz ani účet, stránka vyzve k podpoře e-mailem (je-li vyplněný `email`).
+dar:
+  vyzva: ''          # úvodní odstavec výzvy (HTML povoleno)
+  odkaz: ''          # např. https://ko-fi.com/… nebo https://www.paypal.me/…
+  odkaz_text: ''     # text tlačítka, např. „Podpořit přes Ko-fi“
+  ucet: ''           # číslo účtu pro převod, např. 123456789/0800
+  zprava: ''         # doporučená zpráva pro příjemce
+  qr: ''             # obrázek QR platby v nastroje/web/ (prázdné = bez QR)
+
+# ---- Texty webu (HTML povoleno). Prázdný text = odstavec se nevypíše.
+# Úvod a upozornění na rozcestníku (Knihovna); {{HLASENI}} = věta o hlášení chyb (formulář / e-mail výše).
+uvod: ''
+ai_upozorneni: ''
+
+# Text stránky O projektu: HTML soubor (cesta od kořene projektu) se zástupnými značkami {{EMAIL}}, {{AUTOR}},
+# {{DAR}}, {{REPO}}, {{SKENY_ZDROJE}}… (popis v hlavičce obsah/o-projektu.html). Chybí-li soubor,
+# stránka ukáže jen podporu projektu, autora a zdroje skenů.
+o_projektu: obsah/o-projektu.html
+
+# Popisy stránek pro vyhledávače a náhledy odkazů (meta description, og:description).
+# Zástupné značky: {nazev} název webu, {podtitul} podtitul (jinak název), {pocet} počet knih;
+# u knihy {nazev}, {autor}, {rok}, {autor_rok} („autor, rok“) – kniha s vlastním `popis` v kniha.yaml použije ten.
+seo:
+  index: '{podtitul}. Edice {pocet} knih s překladem a odkazy na skeny.'
+  o_projektu: 'O projektu {nazev}: cíle, metodika a možnosti zapojení.'
+  hledani: 'Hledání v překladech i originálech všech {pocet} knih a společný glosář.'
+  kniha: '{nazev} ({autor_rok}) – dvojjazyčná edice s českým překladem a věcným rejstříkem.'
+
+# Texty čtečky knihy (prostý text, bez HTML). Každý jde pro jednu knihu přepsat stejným klíčem v knihy/<kniha>/kniha.yaml
+# (prázdná hodnota '' text v té knize vypne).
+texty:
+  preklad_paticka: ''      # patička knihy před odkazem „nahlaste chybu“, např. „Překlad: Jan Novák“
+  preklad_o_edici: ''      # stránka „O edici“: původ a stav překladu
+  pravopis_poznamka: ''    # stránka „O edici“: věta o pravopisu originálu (za kniha.yaml → zdroj_textu)
+  rejstrik_podnadpis: ''   # podnadpis věcného rejstříku knihy

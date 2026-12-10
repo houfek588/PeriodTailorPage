@@ -1,0 +1,36 @@
+id: '145'
+list: '145'
+strana: recto
+sken: 207
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_207_obr_1_calcon_ropilla_pano_1_2.jpg
+  popis: |-
+    Dva střihové plány kalhot ke kolenům (calçon) a svrchního kabátce (ropilla) ze sukna širokého 2 vary (spotřeba po 2¼ vary); měřítko tří var (C, B, A) je tu nahoře. Vlevo sukno rozprostřené napříč: přední díly, límce, nohavice kalhot, šosy, rukávy a zadní díl; vpravo sukno rozprostřené podélně: nohavice, přední a zadní šosy, zadní díl, rukávy, přední díly a límce. Písmena a šifry v nákresu mj. S, T, O, q, SB, qB, qiii; šrafované plošky jsou odpad.
+- typ: nadpis
+  uroven: 2
+  de: Calçon, y ropilla de paño. bbq. | bb.
+  cs: Kalhoty ke kolenům {Calçon} a svrchní kabátec {ropilla} ze sukna (bbq. = 2¼ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar este calçon y ropilla de paño, que tenga de bara de Castilla dos baras y quarta, es necessario tender el paño a lo ancho, y de la parte de nuestra mano derecha salen los quartos delanteros, collares, calçones, haldas, mangas, y espalda, y de los medios saldran recaudos para este vestido. Lleua de paño de bara de Valencia dos baras: y de Aragon dos bara y tercia. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení těchto kalhot ke kolenům a svrchního kabátce ze sukna, na které je třeba podle kastilské vary dvě vary a čtvrt, je nutné rozprostřít sukno napříč; po naší pravé ruce vycházejí přední díly, límce {collares}, nohavice kalhot {calçones}, šosy {haldas}, rukávy a zadní díl {espalda} a ze zbytků mezi díly vyjdou drobné díly pro tento oděv. Sukna se spotřebuje podle valencijské vary dvě vary a podle aragonské dvě vary a třetina.[^1] A vyjde to z kterékoli z uvedených var podle tohoto střihu.
+- typ: nadpis
+  uroven: 2
+  de: Calçon y ropilla de paño por otra traça. bbq. | bb.
+  cs: Kalhoty ke kolenům a svrchní kabátec ze sukna podle jiného střihu (bbq. = 2¼ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar este calçon y ropilla de paño, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el vn calçon, y haldas delanteras, espalda, mangas, y haldas traseras, quartos delanteros, el otro calçon, y collares, y de los medios salen recaudos para dicho vestido. Lleua de paño de bara de Valencia dos baras: y de bara de Aragon dos baras y tercia. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení těchto kalhot ke kolenům a svrchního kabátce ze sukna je nutné rozprostřít sukno podélně; po naší levé ruce vychází jedna nohavice kalhot, přední šosy, zadní díl, rukávy, zadní šosy, přední díly, druhá nohavice a límce a ze zbytků mezi díly drobné díly pro tento oděv. Sukna se spotřebuje podle valencijské vary dvě vary a podle aragonské vary dvě vary a třetina.[^2] A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.
+poznamky:
+- n: 1
+  text: |-
+    Sloupec [1] neuvádí přepočet pro Katalánsko; „dos bara“ je v tisku (místo *baras*).
+- n: 2
+  text: |-
+    Sloupec [2] neuvádí kastilskou spotřebu (tu udává jen šifra v nadpisu) ani přepočet pro Katalánsko.

@@ -1,0 +1,27 @@
+id: '109'
+list: '105'
+strana: recto
+sken: 171
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capote de Galera de paño. ✠ bbbbo. | bb.
+  cs: Galejní kapot {Capote de Galera} ze sukna (bbbbo. = 4⅛ vary | bb. = 2 vary)[^1]
+- typ: obrazek
+  soubor: str_171_obr_1_capote_galera_pano_1.jpg
+  popis: |-
+    Střihový plán galejního kapotu ze sukna šíře 2 vary (spotřeba 4⅛ vary). Vlevo zadní díl s kápí (B) se šifrou bm (1½ vary – délka kapotu z textu), uprostřed přední díly, klíny a rukávy (md, S, bs), vpravo kukla a drobné díly (T, bd), dole klíny (A); zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar este capote de paño de Galera, que tenga de bara de Castilla quatro baras y ochauo, y de largo bara y media, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale la trasera con su capilla pegada con el mismo, y debaxo salen los quartos delanteros pelo abaxo, y debaxo los quartos delanteros salen los cuchillos delanteros y mangas, y arrimado a las mangas sale vn monteron papahigo, y entre los quartos delanteros, y traseros, salen los cuchillos traseros. Aduierto que este capote sirue para los que andan por mar en Galeras o Nauios, y por esso se llama capote de Galera. Tiene de paño de bara de Valencia quatro baras menos quarta: y de bara de Aragon quatro baras y tercia: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto galejního kapotu ze sukna, na který jsou třeba po kastilské vaře čtyři vary a osmina a který je dlouhý varu a půl, je nutné rozprostřít sukno podélně. Na straně po naší levé ruce vyjde zadní díl s kápí {capilla} připojenou k němu vcelku, pod ním přední díly vlasem dolů, pod předními díly přední klíny a rukávy, u rukávů kukla {monteron papahigo}[^2] a mezi předními a zadními díly zadní klíny. Upozorňuji, že tento kapot slouží těm, kdo se plaví po moři na galejích nebo lodích, a proto se nazývá galejní kapot. Podle valencijské vary jsou sukna třeba čtyři vary bez čtvrtiny, podle aragonské čtyři vary a třetina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba foliace: vytištěno 105 místo 109 (viz pozn. u id 099).
+- n: 2
+  text: |-
+    Montera (monterón) papahigo – suknová čepice s klapnami, které se stahují přes uši, krk a obličej (proti větru a chladu).

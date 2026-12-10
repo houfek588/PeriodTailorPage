@@ -1,0 +1,20 @@
+id: '172'
+list: '172'
+strana: recto
+sken: 234
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa de terciopelo para muger. ✠ mX. | tt.
+  cs: Dámský svrchní šat {Ropa} ze sametu (mX. = 9½ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_234_obr_1_ropa_terciopelo_muger.jpg
+  popis: |-
+    Střihový plán dámského svrchního šatu ze sametu, látka obrácená a přeložená (fol. 172): zleva přední díly, přířezy rukávů a zadní díly, zadní a přední klíny a límec, vpravo na konci látky rukávy; šrafované plochy jsou odpad. V nákresu písmena A, a, c a šifry délek SBB (1⅚ vary = délka šatu), B, BC, S, SS, QB, Mo, pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de terciopelo, que tenga de bara de Castilla nueue baras y media, y de largo dos baras menos sesma, es necessario trastrocar la seda, y doblar la metad de las baras sobre la otra metad, a pelo y lauor, si lauor tuuiere. Ha se de aduertir si fuere terciopelo liso ha de yr pelo arriba al reues del paño: y de la parte de nuestra mano yzquierda salen los quartos delanteros, pieças de mangas, y quartos traseros, cuchillos traseros, y delanteros, cuello y mangas del otro cabo de la seda a la parte de nuestra mano derecha, y de los medios salen recaudos para dicha ropa. Lleua de seda de bara de Valencia nueue baras menos sesma: y de bara de Aragon diez baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Ke střihu tohoto svrchního šatu ze sametu, který má mít podle kastilské vary devět a půl vary a na délku dvě vary bez šestiny, je třeba hedvábí obrátit {trastrocar} a přeložit polovinu var na druhou polovinu, po vlasu a podle vzoru, má-li látka vzor. Je třeba upozornit, že jde-li o hladký samet, musí jít vlasem vzhůru, obráceně než sukno; po naší levé ruce vycházejí přední díly, přířezy rukávů a zadní díly, zadní a přední klíny {cuchillos}, límec a na druhém konci hedvábí po naší pravé ruce rukávy; ze zbytků mezi díly vycházejí drobné díly {recaudos} pro tento šat. Spotřebuje se podle valencijské vary devět var bez šestiny hedvábí, podle aragonské vary deset var a pro Katalánsko o polovinu méně než aragonských var. A vyjde při kterékoli z uvedených var podle tohoto téhož střihu.

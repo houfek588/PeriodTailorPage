@@ -1,0 +1,32 @@
+id: '165'
+list: '165'
+strana: recto
+sken: 227
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_227_obr_1_faldellin_damasco_terciopelo.jpg
+  popis: |-
+    Dva střihové plány spodní sukně (fol. 165): vlevo z damašku, vpravo ze sametu; látka obrácená a přeložená, hlavní díl (arbol), nad ním malé a velké boční klíny (camas), šrafované plochy jsou odpad. V nákresech písmena a, C a šifry délek (B, mS, BQo, BT), pod plány měřítko.
+- typ: nadpis
+  uroven: 2
+  de: Faldellin, o manteo de damasco. Vbbb. | tt.
+  cs: Spodní sukně {Faldellin} neboli {manteo} z damašku (Vbbb. = 8 var | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este faldellin, o manteo de damasco, que tenga de bara de Castilla ocho baras, y de largo bara quarta y ochauo, es necessario trastrocar esta dicha seda, y metella a flores, y apuntar la metad delas baras encima la otra metad, y de la parte de nuestra mano derecha sale el arbol, y encima del arbol salen las camas pequeñas, y encima las camas pequeñas salen las camas grandes, y todo va flor arriba por las dos delanteras, y lo hallo por mejor aunque trae costura por detras, que no los enteros que van flor arriba solo en la delantera derecha: cada vno hara en esso lo que le pareciere, aunque yo soy de este parecer. Lleua de bara de Valencia siete baras y quarta: y de bara de Aragon ocho baras y tercia. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Ke střihu této spodní sukně z damašku, která má mít podle kastilské vary osm var a na délku jednu varu, čtvrt a osminu, je třeba toto hedvábí obrátit {trastrocar}, položit je podle květů a sešpendlit polovinu var na druhou polovinu; po naší pravé ruce vychází hlavní díl {arbol}, nad hlavním dílem malé boční klíny {camas} a nad malými bočními klíny velké boční klíny; vše jde na obou předních dílech květy vzhůru. Pokládám to za lepší, i když to má vzadu šev, než celistvé sukně, které jdou květy vzhůru jen na pravém předním dílu; každý ať si v tom počíná, jak se mu bude zdát, já však zastávám tento názor. Spotřebuje se podle valencijské vary sedm var a čtvrt a podle aragonské vary osm var a třetina.[^1] A vyjde při kterékoli z uvedených var podle tohoto téhož střihu.
+- typ: nadpis
+  uroven: 2
+  de: Otro faldellin, o manteo de terciopelo. Vbbqo. | tt.
+  cs: Jiná spodní sukně ze sametu (Vbbqo. = 7⅜ vary | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este manteo de terciopelo, que tenga de bara de Castilla siete baras quarta y ochauo, es necessario guiarse conforme el primero. Lleua de seda de bara de Valencia seys baras y dos tercias: y de bara de Aragon siete baras y dos tercias: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Ke střihu této spodní sukně ze sametu, která má mít podle kastilské vary sedm var, čtvrt a osminu, je třeba řídit se podle prvního [střihu]. Spotřebuje se podle valencijské vary šest var a dvě třetiny hedvábí, podle aragonské vary sedm var a dvě třetiny a pro Katalánsko o polovinu méně než aragonských var. A vyjde při kterékoli z uvedených var podle tohoto téhož střihu.
+poznamky:
+- n: 1
+  text: Sloupec [1] neuvádí přepočet pro Katalánsko.

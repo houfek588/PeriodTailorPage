@@ -1,0 +1,42 @@
+id: p04v
+list: '[4] v'
+strana: verso
+sken: 16
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    nuestra licencia y prouision, y todo lo en ella contenido os tengan, guarden, tener, guardar, y cumplir hagan, y no permitan, ni den lugar a que sea hecho lo contrario en manera alguna, si demas de nuestra yra e indignacion en la pena sobredicha dessean no incurrir. En testimonio de lo qual mandamos despachar las presentes con nuestro sello Real comun en el dorso selladas. Dat. en Madrid a catorze dias del mes de Abril año del nacimiento de nuestro Señor Iesu Christo mil seyscientos y quinze.
+  cs: |-
+    naše povolení a opatření i vše v něm obsažené Vám zachovávali a dodržovali a dali zachovávat, dodržovat a plnit a nedopustili ani nedali příležitost, aby se jakkoli stalo něco opačného, nechtějí-li kromě našeho hněvu a nevole upadnout ve výše zmíněný trest. Na důkaz čehož jsme nařídili vyhotovit tuto listinu opatřenou na rubu naší obecnou královskou pečetí. Dáno v Madridu čtrnáctého dne měsíce dubna léta od narození našeho Pána Ježíše Krista tisícího šestistého patnáctého.
+- typ: odstavec
+  de: Yo el Rey.
+  cs: Já, král.
+- typ: odstavec
+  de: |-
+    Dominus Rex mandauit mihi Don Francisco Gassol, visa per Roig Vicecancellarium, Tallada, Fontanet, Martinez, & Perez Manrrique, Regentes Cancellariam.
+  cs: |-
+    Pán král nařídil mně, donu Franciscu Gassolovi; prohlédli místokancléř Roig, Tallada, Fontanet, Martínez a Pérez Manrrique, regenti kanceláře.
+- typ: odstavec
+  de: V. Roig Vicecancellarius.
+  cs: Viděl Roig, místokancléř.
+- typ: odstavec
+  de: V. Don Saluator Fontanet Regens. | V. Don Philippus Tallada R.
+  cs: |-
+    Viděl don Salvator Fontanet, regent. | Viděl don Philippus Tallada, regent.
+- typ: odstavec
+  de: V. Perez Manrrique R. | V. Martinez Bloclin R.
+  cs: Viděl Pérez Manrrique, regent. | Viděl Martínez Bloclin, regent.
+- typ: odstavec
+  de: In diuersorum xj. Fol. Cxviii.
+  cs: '[Zapsáno] v rejstříku Diversorum XI, fol. CXVIII.[^1]'
+- typ: odstavec
+  de: |-
+    Concede vuestra Magestad licencia a Francisco de la Rocha Burguen, para que por tiempo de diez años pueda imprimir y vender en los Reynos de la Corona de Aragon vn libro que ha compuesto, intitulado Geometria y traça de Sastres.
+  cs: |-
+    Vaše Veličenstvo uděluje povolení Franciscu de la Rocha Burguen, aby po dobu deseti let mohl tisknout a prodávat v královstvích Aragonské koruny knihu, kterou sepsal, nazvanou Geometrie a střih krejčovský.
+poznamky:
+- n: 1
+  text: Záznam o zápisu listiny do rejstříku aragonské kanceláře („Diversorum“, svazek XI, list 118).

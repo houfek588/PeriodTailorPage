@@ -1,0 +1,24 @@
+id: '196'
+list: '196'
+strana: recto
+sken: 258
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manto de anascote para monja Dominica. ✠ Vbbo. | bqs.
+  cs: Plášť {Manto} z anaskotu pro dominikánskou jeptišku (Vbbo. = 7⅛ vary | bqs. = 1 5/12 vary)
+- typ: obrazek
+  soubor: str_258_obr_1_manto_anascote_dominica.jpg
+  popis: |-
+    Střihový plán pláště dominikánské jeptišky z anaskotu šíře 1 5/12 vary: vlevo tři celé šíře látky (délky) označené šifrou SBB (1⅚ vary), vpravo zbytek látky rozložený na přední a zadní klíny (šifry SBB, qs, písmena B). Pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar este manto de anascote para monja Dominica, que tenga de bara Castellana siete baras y ochauo, es necessario cortar a lo estrecho tres largarias cada vna de dos baras y sesma, y lo demas del anascote abrille a lo ancho, y de alli se sacaran las nesgas delanteras, y traseras, de suerte que han de yr acosturadas sesgo con hilo drecho, y fronzirse ha arriba al ygual del cuello de su dueño, y redondearse ha sobre el dueño despues de fronzido, por causa que ha de quedar mas largo de ombros, y detras que delante. Lleua de anascote de bara de Valencia seys baras y media: y de bara de Aragon siete baras quarta y sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Chceme-li ustřihnout tento plášť z anaskotu {anascote} pro dominikánskou jeptišku, na nějž podle kastilské vary připadá sedm var a osmina, je třeba napříč ustřihnout tři délky {largarias}, každou o dvou varách a šestině,[^1] zbytek anaskotu rozložit do šíře a z něho vyjmout přední a zadní klíny {nesgas}; ty se přišijí šikmým krajem k rovné niti. Plášť se nahoře nařasí podle krku nositelky a po nařasení se na ní zaoblí, protože na ramenou a vzadu má zůstat delší než vpředu. Anaskotu spotřebuje podle valencijské vary šest a půl vary, podle aragonské vary sedm var, čtvrt a šestinu a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Ve vyobrazení jsou tyto tři délky označeny šifrou SBB, tj. 2 vary bez šestiny (1⅚ vary); tomu odpovídá i celková spotřeba 7⅛ vary. Údaj textu „dos baras y sesma“ (2⅙ vary) je patrně tisková chyba za „dos baras menos sesma“.

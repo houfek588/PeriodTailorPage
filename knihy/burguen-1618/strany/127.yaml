@@ -1,0 +1,27 @@
+id: '127'
+list: '127'
+strana: recto
+sken: 189
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manto de seda para Caualleros de la Orden de Calatraua. Xbbbbt. | tt.
+  cs: Hedvábný plášť {Manto} pro rytíře řádu Calatrava (Xbbbbt. = 14⅓ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_189_obr_1_manto_orden_calatrava.jpg
+  popis: |-
+    Střihový plán hedvábného řádového pláště (manto) rytířů z Calatravy na látce široké ⅔ vary (spotřeba 14⅓ vary). Pás hedvábí je tečkovanými čarami rozdělen na šíře (tela) pláště; zleva přeložená první šíře (A, šifra SBB), dále šíře B a C s klíny, vpravo malý klín (C, O). Šrafované plošky jsou odpad; pod plánem měřítko tří var (C, B, A).
+- typ: odstavec
+  de: |-
+    Para cortar este habito de seda de la Orden de Calatraua, se entendera que estos mantos van cortados del mismo orden que vn manto de muger, y assi se entendera que esta seda està senzilla excepto la primera tela del manto que està doblada de la misma suerte que vn manto quando se corta: ha se de aduertir que la tela primera tiene dos baras y sesma de largo por delante, y està doblado, y toda la demas seda de que se cortaran las camas està senzilla encima: de la primera tela de este habito se cortara la segunda, y encima de la segunda se cortara la tercera, y encima de la tercera se cortara la quarta con vna socama pequeña que està al cabo de la seda: ha de lleuar enmedio la delantera vn habito pequeño de la misma orden. Ha se de aduertir que estos habitos suelen ser blancos, y se suelen hazer de ordinario de vn burato blanco. Lleua de bara de Valencia treze baras: y de bara de Aragon quinze baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto hedvábného hábitu {habito} řádu Calatrava je třeba vědět, že tyto pláště {mantos} se stříhají stejným způsobem jako ženský plášť, a proto toto hedvábí leží v jedné vrstvě, kromě první šíře {tela} pláště, která je přeložena tak, jako když se stříhá ženský plášť; je třeba upozornit, že první šíře má vpředu na délku dvě vary a šestinu a je přeložená a všechno ostatní hedvábí, z něhož se stříhají boční klíny {camas}, leží nad ní v jedné vrstvě: od první šíře tohoto hábitu se vystřihne druhá, nad druhou třetí a nad třetí čtvrtá s malým podklínem {socama}, který leží na konci hedvábí. Uprostřed předního dílu má mít malý hábit téhož řádu.[^1] Je třeba upozornit, že tyto hábity bývají bílé a obvykle se šijí z bílého burátu {burato}. Podle valencijské vary je třeba třináct var, podle aragonské vary patnáct var a pro Katalánsko o polovinu méně než aragonských var.[^2] A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.
+poznamky:
+- n: 1
+  text: |-
+    *Hábito* zde znamená řádový odznak – kříž řádu Calatrava našitý na plášť (srov. *llevar el hábito* = nosit odznak rytířského řádu).
+- n: 2
+  text: |-
+    Text neuvádí kastilskou spotřebu; tu udává jen šifra v nadpisu (14⅓ vary).

@@ -1,0 +1,60 @@
+id: '234'
+list: '234'
+strana: recto
+sken: 296
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Vasquiñas de mugeres.
+  cs: Ženské svrchní sukně {Vasquiñas}
+- typ: odstavec
+  de: |-
+    Vasquiña llana de seda que tenga de bara Castellana sbx. de largo btt. de ruedo sv. de bara de Valencia vbbb. de largo bm. de ruedo bbbbqs. de bara de Aragon bxs. de largo qbb. y de ruedo v.
+  cs: |-
+    Prostá svrchní sukně {Vasquiña llana} z hedvábí {seda}: látky po kastilské vaře sbx. = 8⅚ vary, délka btt. = 1⅔ vary, obvod {ruedo} sv. = 4⅚ vary; po valencijské vaře vbbb. = 8 var, délka bm. = 1½ vary, obvod bbbbqs. = 4 5/12 vary; po aragonské vaře bxs. = 9⅙ vary, délka qbb. = 1¾ vary, obvod v. = 5 var.
+- typ: odstavec
+  de: |-
+    Vasquiña de seda lisa que tenga de bara Castellana vbbo. de largo bm. y de ruedo bbbbqo. de bara de Valencia vbq. de largo bqo. y de ruedo bbbb. de bara de Aragon vbbtd. de largo bmd. y de ruedo iiibbbbtt.
+  cs: |-
+    Svrchní sukně z hladkého hedvábí {seda lisa}: látky po kastilské vaře vbbo. = 7⅛ vary, délka bm. = 1½ vary, obvod bbbbqo. = 4⅜ vary; po valencijské vaře vbq. = 6¼ vary, délka bqo. = 1⅜ vary, obvod bbbb. = 4 vary; po aragonské vaře vbbtd. = 7⅓ a 1/12 vary, délka bmd. = 1½ a 1/12 vary, obvod iiibbbbtt. = 4⅔ vary bez 3 prstů.
+- typ: odstavec
+  de: |-
+    Otra vasquiña de damasco que tenga de bara Castellana vbbm. de largo bm. de ruedo bbbbt. de bara de Valencia vbb. de largo bqo. y de ruedo bbbb. de bara de Aragon vbbb. de largo bmd. y de ruedo iibbbbtt.
+  cs: |-
+    Jiná svrchní sukně z damašku {damasco}: látky po kastilské vaře vbbm. = 7½ vary, délka bm. = 1½ vary, obvod bbbbt. = 4⅓ vary; po valencijské vaře vbb. = 7 var, délka bqo. = 1⅜ vary, obvod bbbb. = 4 vary; po aragonské vaře vbbb. = 8 var, délka bmd. = 1½ a 1/12 vary, obvod iibbbbtt. = 4⅔ vary bez 2 prstů.
+- typ: odstavec
+  de: |-
+    Vasquiña de lanilla que tenga de bara Castellana ov. de largo bm. y de ruedo iibbbbq. de bara de Valencia bbbbmo. de largo bqoii. y de ruedo bbbb. de bara de Aragon vq. de largo iibmo. y de ruedo iiibbbbm.
+  cs: |-
+    Svrchní sukně z vlněné látky {lanilla}: látky po kastilské vaře ov. = 4⅞ vary, délka bm. = 1½ vary, obvod iibbbbq. = 4¼ vary bez 2 prstů; po valencijské vaře bbbbmo. = 4⅝ vary, délka bqoii. = 1⅜ vary a 2 prsty, obvod bbbb. = 4 vary; po aragonské vaře vq. = 5¼ vary, délka iibmo. = 1⅝ vary bez 2 prstů, obvod iiibbbbm. = 4½ vary bez 3 prstů.
+- typ: odstavec
+  de: |-
+    Vasquiña de chamelote que tenga de bara Castellana vbbbm. de largo bm. y de ruedo bbbbqiii. de bara de Valencia qvbbb. de largo bqo. y de ruedo bbbb. de bara de Aragon iiivbbb. de largo bmd. y de ruedo iiibbbbm.
+  cs: |-
+    Svrchní sukně z kamelotu {chamelote}: látky po kastilské vaře vbbbm. = 8½ vary, délka bm. = 1½ vary, obvod bbbbqiii. = 4¼ vary a 3 prsty; po valencijské vaře qvbbb. = 7¾ vary, délka bqo. = 1⅜ vary, obvod bbbb. = 4 vary; po aragonské vaře iiivbbb. = 8 var bez 3 prstů, délka bmd. = 1½ a 1/12 vary, obvod iiibbbbm. = 4½ vary bez 3 prstů.
+- typ: nadpis
+  uroven: 2
+  de: Manteos, o faldellines de mugeres.
+  cs: Ženské spodní sukně {Manteos, o faldellines}
+- typ: odstavec
+  de: |-
+    Manteo de grana rodado para muger que tenga de bara Castellana qbbb. de largo bt. de ruedo vm. de bara de Valencia bbm. y de largo iiibq. y de ruedo v. de bara de Aragon dbbb. de largo bqo. y de ruedo ovb.
+  cs: |-
+    Ženská kruhová spodní sukně {Manteo … rodado} ze šarlatu {grana}: látky po kastilské vaře qbbb. = 2¾ vary, délka bt. = 1⅓ vary, obvod vm. = 5½ vary; po valencijské vaře bbm. = 2½ vary, délka iiibq. = 1¼ vary bez 3 prstů, obvod v. = 5 var; po aragonské vaře dbbb. = 3 vary bez 1/12, délka bqo. = 1⅜ vary, obvod ovb. = 5⅞ vary.
+- typ: odstavec
+  de: |-
+    Manteo de raxa rodado para muger que tenga de bara de Castilla bbb. de largo bqd. y de ruedo vm. de bara de Valencia qbbb. de largo bq. y de ruedo v. de bara de Aragon bbbs. de largo iiibm. y de ruedo vb.
+  cs: |-
+    Ženská kruhová spodní sukně z raše {raxa}: látky po kastilské vaře bbb. = 3 vary, délka bqd. = 1¼ a 1/12 vary, obvod vm. = 5½ vary; po valencijské vaře qbbb. = 2¾ vary, délka bq. = 1¼ vary, obvod v. = 5 var; po aragonské vaře bbbs. = 3⅙ vary, délka iiibm. = 1½ vary bez 3 prstů, obvod vb. = 6 var.
+- typ: odstavec
+  de: |-
+    Manteo de seda rodado para muger que tenga de bara de Castilla vbbm. de largo bt. y de ruedo vqo. de bara de Valencia vbb. de largo ibq. y de ruedo qv. de bara de Aragon vbbb. de largo btd. y de ruedo qvb.
+  cs: |-
+    Ženská kruhová spodní sukně z hedvábí: látky po kastilské vaře vbbm. = 7½ vary, délka bt. = 1⅓ vary, obvod vqo. = 5⅜ vary; po valencijské vaře vbb. = 7 var, délka ibq. = 1¼ vary bez 1 prstu, obvod qv. = 4¾ vary; po aragonské vaře vbbb. = 8 var, délka btd. = 1⅓ a 1/12 vary, obvod qvb. = 5¾ vary.
+- typ: odstavec
+  de: |-
+    Manteo de damasco rodado para muger todo a flores, que tenga de bara Castellana vbbb. de largo bqo. y de ruedo vm. de bara de Valencia vbbq. de largo bq. y de ruedo vs. de bara de Aragon vbbbt. de largo iiibm. y de ruedo qvb.
+  cs: |-
+    Ženská kruhová spodní sukně z damašku, celá s květy {a flores}: látky po kastilské vaře vbbb. = 8 var, délka bqo. = 1⅜ vary, obvod vm. = 5½ vary; po valencijské vaře vbbq. = 7¼ vary, délka bq. = 1¼ vary, obvod vs. = 5⅙ vary; po aragonské vaře vbbbt. = 8⅓ vary, délka iiibm. = 1½ vary bez 3 prstů, obvod qvb. = 5¾ vary.

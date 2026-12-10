@@ -1,0 +1,72 @@
+id: p17v
+list: '[17] v'
+strana: verso
+sken: 42
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: tanto como onze baras y quarta de otra tela de cinco quartas de marca.
+  cs: |-
+    tolik jako jedenáct var a čtvrt jiné látky o stanovené šířce pěti čtvrtí.
+- typ: odstavec
+  de: |-
+    9 Tienen nueue baras de paño de siete quartas de ancho, tanto como doze baras y dos tercias de otra tela de cinco quartas de marca.
+  cs: |-
+    9 Devět var sukna o šířce sedmi čtvrtí vydá tolik jako dvanáct var a dvě třetiny jiné látky o stanovené šířce pěti čtvrtí.
+- typ: odstavec
+  de: |-
+    10 Tienen diez baras de paño de siete quartas de ancho, tanto como catorze baras de otra tela de cinco quartas de marca.
+  cs: |-
+    10 Deset var sukna o šířce sedmi čtvrtí vydá tolik jako čtrnáct var jiné látky o stanovené šířce pěti čtvrtí.
+- typ: odstavec
+  de: |-
+    11 Tienen onze baras de paño de siete quartas de ancho, tanto como quinze baras y media de otra tela de cinco quartas de marca.
+  cs: |-
+    11 Jedenáct var sukna o šířce sedmi čtvrtí vydá tolik jako patnáct a půl vary jiné látky o stanovené šířce pěti čtvrtí.
+- typ: odstavec
+  de: |-
+    12 Tienen doze baras de paño de seys quartas de ancho, tanto como diez y siete baras menos sesma de tela, o paño que tenga cinco quartas de marca.
+  cs: |-
+    12 Dvanáct var sukna o šířce šesti čtvrtí[^1] vydá tolik jako sedmnáct var bez šestiny látky či sukna, které má stanovenou šířku pěti čtvrtí.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Tratado vndecimo de la reduccion del paño que tenga siete quartas de ancho, en otros paños, o telas de quatro quartas de marca.
+  cs: |-
+    Jedenácté pojednání o přepočtu sukna o šířce sedmi čtvrtí na jiná sukna či látky o stanovené šířce čtyř čtvrtí.
+- typ: odstavec
+  de: |-
+    1/2 TIENE media bara de paño de siete quartas de ancho, tanto como siete ochauos de otro paño, o tela de quatro quartas de marca.
+  cs: |-
+    1/2 PŮL vary sukna o šířce sedmi čtvrtí vydá tolik jako sedm osmin jiného sukna či látky o stanovené šířce čtyř čtvrtí.
+- typ: odstavec
+  de: |-
+    1 Tiene vna bara de paño de siete quartas de ancho, tanto como bara y tres quartas de otra tela de quatro quartas de marca.
+  cs: |-
+    1 Jedna vara sukna o šířce sedmi čtvrtí vydá tolik jako vara a tři čtvrtě jiné látky o stanovené šířce čtyř čtvrtí.
+- typ: odstavec
+  de: |-
+    1 1/2 Tienen bara y media de paño de siete quartas de ancho, tanto como dos baras y dos tercias de otra tela de quatro quartas de marca.
+  cs: |-
+    1 1/2 Jedna a půl vary sukna o šířce sedmi čtvrtí vydá tolik jako dvě vary a dvě třetiny jiné látky o stanovené šířce čtyř čtvrtí.
+- typ: odstavec
+  de: |-
+    2 Tienen dos baras de paño de siete quartas de ancho, tanto como tres baras y media de otro paño de quatro quartas de marca.
+  cs: |-
+    2 Dvě vary sukna o šířce sedmi čtvrtí vydají tolik jako tři a půl vary jiného sukna o stanovené šířce čtyř čtvrtí.
+- typ: odstavec
+  de: |-
+    3 Tienen tres baras de paño de siete quartas de ancho, tanto como cinco baras y quarta de otro paño, o tela que tenga quatro quartas de marca.
+  cs: |-
+    3 Tři vary sukna o šířce sedmi čtvrtí vydají tolik jako pět var a čtvrt jiného sukna či látky, která má stanovenou šířku čtyř čtvrtí.
+- typ: odstavec
+  de: |-
+    4 Tienen quatro baras de paño de siete quartas de ancho, tanto como siete baras de otra tela que tenga quatro quartas de marca.
+  cs: |-
+    4 Čtyři vary sukna o šířce sedmi čtvrtí vydají tolik jako sedm var jiné látky, která má stanovenou šířku čtyř čtvrtí.
+poznamky:
+- n: 1
+  text: |-
+    V tisku chybně „de seys quartas de ancho“ (šesti čtvrtí) místo „de siete quartas“ (sedmi čtvrtí): jde o desáté pojednání (sukno o šířce sedmi čtvrtí) a výsledek tomu odpovídá – 12 × 7/4 : 5/4 = 16⅘, Burguen 17 bez šestiny (16⅚); při šířce šesti čtvrtí by vyšlo 14⅖.

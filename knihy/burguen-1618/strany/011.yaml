@@ -1,0 +1,29 @@
+id: '011'
+list: '11'
+strana: recto
+sken: 73
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_073_obr_1_ferreruelo_pano_2p5_2p75.jpg
+  popis: |-
+    Střihové plány dvou krátkých plášťů (ferreruelo) ze sukna šíře 2 vary, sukno rozprostřené po délce: v každém plánu hlavní díl pláště ze dvou polovin (A) s tečkovaně vyznačeným výkrojem krku a malým půlkruhovým límcem dole, u okrajů menší díly a přířezy klínů (O, T, C, OC, TT). Šifry délky pláště: BOIII (1⅛ vary a 3 prsty) vlevo, Bq (1¼ vary) vpravo. Pod plány měřítko s písmeny C, B, A.
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo de paño. ✠ bbm. | bb.
+  cs: Krátký plášť {Ferreruelo} ze sukna (bbm. = 2½ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo de paño, que tenga de bara de Castilla dos baras y media, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol del ferreruelo, y en lo demas guiarse han por la misma traça. Tiene de bara de Valencia dos baras quarta y tres dedos: y de bara de Aragon dos baras y media y ochauo: de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště ze sukna, na který je třeba po kastilské vaře dvě vary a půl, je nutné sukno rozprostřít po délce. Na straně po naší levé ruce vyjde hlavní díl {arbol} pláště a ve zbytku se budou řídit týmž střihem {traça}. Podle valencijské vary je třeba dvě vary, čtvrtina a tři prsty, podle aragonské vary dvě vary, půl a osmina a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo de paño. ✠ qbbb. | bb
+  cs: Krátký plášť ze sukna (qbbb. = 2¾ vary | bb = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo de paño, que tenga de bara Castellana tres baras menos quarta, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol, y del otro cabo salen las camas, y pieças de camas, y paño para cuello: y de la despuntadura delantera de las orillas salen las pieças de las camas. Tiene de paño de bara Valenciana dos baras y media: y de bara de Aragon tres baras menos sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště ze sukna, na který je třeba po kastilské vaře tři vary bez čtvrtiny, je nutné sukno rozprostřít po délce. Na straně po naší levé ruce vyjde hlavní díl, na druhém konci boční klíny {camas}, přířezy {pieças} bočních klínů a sukno na límec {cuello} a z předního odstřižku u okrajů {orillas} vyjdou přířezy bočních klínů. Podle valencijské vary je sukna třeba dvě vary a půl, podle aragonské vary tři vary bez šestiny a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

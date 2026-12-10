@@ -1,0 +1,21 @@
+id: '033'
+list: '33'
+strana: recto
+sken: 95
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo y ropilla de paño. ✠ sVb. | bb.
+  cs: |-
+    Krátký plášť {Ferreruelo} a svrchní kabátec {ropilla} ze sukna (sVb. = 5⅚ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_095_obr_1_ferreruelo_ropilla_pano_33.jpg
+  popis: |-
+    Střihový plán krátkého pláště a svrchního kabátce ze sukna široké 2 vary (spotřeba 5⅚ vary). Vlevo hlavní díl pláště s obloukem vyznačeným tečkovanou čarou a písmeny A, vpravo díly svrchního kabátce. Šifry v nákresu: BMD (1½ vary a dvanáctina – délka pláště), M, S, T, MIII, MI, DB, MD, O.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo y ropilla de paño que tenga de bara de Castilla seys baras menos sesma, y de largo bara y media, y dozauo, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol del ferreruelo, y debaxo salen las haldas traseras, collares, sobrecuello del ferreruelo, quartos delanteros, falda delantera, y espalda, y de las orillas salen las mangas, y camas del ferreruelo, y de la despuntadura delantera sale el cuello. Tiene de paño de bara de Valencia cinco baras y quarta: y de bara de Aragon seys baras: y de Cataluña tres canas. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento krátký plášť a svrchní kabátec ze sukna, na který je třeba šest kastilských var bez šestiny a na délku půldruhé vary a dvanáctina, je nutné rozprostřít sukno podélně; po naší levé ruce vychází hlavní díl krátkého pláště a pod ním vycházejí zadní šosy {haldas}, límce, svrchní límec {sobrecuello} krátkého pláště, přední díly, přední šos a zadní díl; od okrajů látky vycházejí rukávy a boční klíny {camas} krátkého pláště a z předního odstřižku vychází límec. Sukna je valencijskou varou pět a čtvrt vary, aragonskou šest var a v Katalánsku tři cany. A vyjde to z kterékoli z těchto var podle téhož střihu.

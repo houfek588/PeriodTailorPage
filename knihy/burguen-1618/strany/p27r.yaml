@@ -1,0 +1,124 @@
+id: p27r
+list: '[27] r'
+strana: recto
+sken: 61
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - Ropa, y vasquiña de raxa para muger. 174
+  - Ropa, vasquiña, jubon, y escapulario de estameña. 175
+  - Ropa, y vasquiña de estameña de Reus. 176
+  - Ropa de chamelote para muger. 177
+  - Ropa, y vasquiña de damasco, o cosa que tenga flores. 178
+  - Ropa, y vasquiña de terciopelo para muger. 179
+  - Ropa, vasquiña, y manteo de seda lisa para niña. 187
+  - Ropilla, y ferreruelo de chamelote. 41
+  - Ropilla, ferreruelo, y calçon de paño. 53
+  - Ropilla, ferreruelo, y calçon de raxa. 55
+  - Ropilla, ferreruelo, y calçon de seda. 57
+  - Ropilla, ferreruelo, y calçon de chamelote. 59
+  cs:
+  - |-
+    Svrchní šat {Ropa} a svrchní sukně {vasquiña} z raše {raxa} pro ženu. 174
+  - |-
+    Svrchní šat, svrchní sukně, kabátec {jubon} a škapulíř z etamínu {estameña}. 175
+  - Svrchní šat a svrchní sukně z reuského etamínu. 176
+  - Svrchní šat z kamelotu {chamelote} pro ženu. 177
+  - Svrchní šat a svrchní sukně z damašku nebo jiné látky s květy. 178
+  - Svrchní šat a svrchní sukně ze sametu pro ženu. 179
+  - |-
+    Svrchní šat, svrchní sukně a spodní sukně {manteo} z hladkého hedvábí pro dívku. 187
+  - Svrchní kabátec {Ropilla} a krátký plášť {ferreruelo} z kamelotu. 41
+  - |-
+    Svrchní kabátec, krátký plášť a kalhoty ke kolenům {calçon} ze sukna. 53
+  - Svrchní kabátec, krátký plášť a kalhoty ke kolenům z raše. 55
+  - Hedvábný svrchní kabátec, krátký plášť a kalhoty ke kolenům. 57
+  - Svrchní kabátec, krátký plášť a kalhoty ke kolenům z kamelotu. 59
+- typ: nadpis
+  uroven: 3
+  de: S
+  cs: S
+- typ: seznam
+  de:
+  - Sayo de paño Montañes Castellano. 133
+  - Sotanilla de paño. 62
+  - Sotanilla de paño con dos pares de mangas. 63
+  - Sotanilla de raxa. 64
+  - Sotana de raxa. 65
+  - Sotana de paño para clerigo. 66
+  - Otra sotana diferente. 67
+  - Sotana de seda para clerigo. 68
+  - Otra diferente. 69
+  - Sotana de chamelote para clerigo. 70
+  - Otra sotana con dos pares de mangas. 71
+  - Sotanilla, y ferreruelo de paño para mancebito. 72
+  - Sotanilla de paño, y ferreruelo. 73
+  - Otra sotanilla de lo mesmo. 74
+  - Otra diferente. 75
+  - Sotana, y manteo de paño para clerigo. 76
+  - Otra diferente. 77
+  - Otra por otra traça. 78
+  - Sotanilla, y ferreruelo de raxa. 79
+  - Sotana, y manteo de raxa para clerigo. 80
+  - Sotanilla y ferreruelo de lanilla con dos pares de mangas. 81
+  - Sotana y manteo de anascote para clerigo. 82
+  - Sotana y manteo de vayeta para clerigo. 83
+  - Sotanilla, y ferreruelo de seda. 84
+  - Sotana y manteo de seda para clerigo. 86
+  - Saya grande de lanilla para muger. 181
+  - |-
+    Saya grande de niña con manga en punta, y manga redonda de terciopelo. 184
+  - Saya grande de damasco para niña. 185
+  cs:
+  - Kastilský horalský kabát {Sayo} ze sukna. 133
+  - Krátká sutana {Sotanilla} ze sukna. 62
+  - Krátká sutana ze sukna se dvěma páry rukávů. 63
+  - Krátká sutana z raše. 64
+  - Sutana {Sotana} z raše. 65
+  - Sutana ze sukna pro duchovního. 66
+  - Jiná sutana, odlišná. 67
+  - Hedvábná sutana pro duchovního. 68
+  - Jiná, odlišná. 69
+  - Sutana z kamelotu pro duchovního. 70
+  - Jiná sutana se dvěma páry rukávů. 71
+  - Krátká sutana a krátký plášť ze sukna pro mladíčka. 72
+  - Krátká sutana ze sukna a krátký plášť. 73
+  - Jiná krátká sutana z téhož. 74
+  - Jiná, odlišná. 75
+  - Sutana a plášť ze sukna pro duchovního. 76
+  - Jiná, odlišná. 77
+  - Jiná podle jiného střihu {traça}. 78
+  - Krátká sutana a krátký plášť z raše. 79
+  - Sutana a plášť z raše pro duchovního. 80
+  - |-
+    Krátká sutana a krátký plášť z vlněné látky {lanilla} se dvěma páry rukávů. 81
+  - Sutana a plášť z anaskotu {anascote} pro duchovního. 82
+  - Sutana a plášť z bajety {vayeta} pro duchovního. 83
+  - Hedvábná krátká sutana a krátký plášť. 84
+  - Hedvábná sutana a plášť pro duchovního. 86
+  - Slavnostní šaty {Saya grande} z vlněné látky pro ženu. 181
+  - |-
+    Dívčí slavnostní šaty se špičatým rukávem a s kulatým rukávem, ze sametu. 184
+  - Dívčí slavnostní šaty z damašku. 185
+- typ: nadpis
+  uroven: 3
+  de: T
+  cs: T
+- typ: seznam
+  de:
+  - Tunicela, y esclauina de peregrino, de sayal. 132
+  - Tudesquillo de seda. 141
+  - |-
+    Tunicela de estameña, capilla, y escapulario de la orden de santo Domingo. 203
+  - Tunicela de cordellate para todas ordenes. 205
+  - Tunicela de paño para frayle de la orden de san Geronymo. 207
+  cs:
+  - |-
+    Poutnická tunicela {Tunicela} a pelerína {esclauina} z hrubého sukna {sayal}. 132
+  - Německý kabát {Tudesquillo} z hedvábí. 141
+  - Tunicela z etamínu, kápě a škapulíř řádu svatého Dominika. 203
+  - Tunicela z cordellate {cordellate} pro všechny řády. 205
+  - Tunicela ze sukna pro bratra řádu svatého Jeronýma. 207

@@ -1,0 +1,20 @@
+id: '124'
+list: '124'
+strana: recto
+sken: 186
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Garnacha de seda para Letrado ✠ XV. | tt.
+  cs: Úřední plášť {Garnacha} z hedvábí pro právníka (XV. = 15 var | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_186_obr_1_garnacha_seda_letrado.jpg
+  popis: |-
+    Střihový plán úředního pláště pro právníka z hedvábí šíře ⅔ vary (spotřeba 15 var). Zleva přední díly (A) se šifrou qbb (1¾ vary – délka pláště z textu), zadní díly (B) se šifrou bmoiii, klíny a podklíny (C, E, A), vpravo oddělený úsek s kápí a drobnými díly (T, SB, O); svisle šifry btt a bbs; zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar esta garnacha de seda, que tenga de bara de Castilla quinze baras, y de largo dos baras menos quarta, es necessario doblar la metad de las baras encima la otra metad a pelo y lauor, si lauor tuuiere; y si a caso fuere de damasco, que yo las he visto, ha se de cortar algo mas largo que la medida, y de la parte de nuestra mano yzquierda salen los quartos delanteros, y encima los quartos delanteros salen los traseros, y encima los traseros salen los recuchillos delanteros, cuchillos traseros, cuchillos delanteros, y recuchillos traseros, y encima los recuchillos traseros sale la capilla, mangas, y pieças de mangas. Aduierto que se ha de sacar antes de doblar la seda vna tercia para sacar la capilla como parece aqui figurado. Lleua de seda de bara de Valencia catorze baras menos quarta: y de bara de Aragon diez y seys baras menos ochauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto úředního pláště z hedvábí, na který je třeba po kastilské vaře patnáct var a který je dlouhý dvě vary bez čtvrtiny, je nutné přeložit polovinu délky na druhou polovinu po vlasu a po vzoru, má-li vzor; a kdyby snad byl z damašku – a takové jsem viděl –, je třeba ho ustřihnout o něco delší, než je míra. Na straně po naší levé ruce vyjdou přední díly, nad předními díly zadní, nad zadními přední podklíny {recuchillos}, zadní klíny, přední klíny a zadní podklíny a nad zadními podklíny kápě {capilla}, rukávy a přířezy rukávů. Upozorňuji, že před přeložením hedvábí je třeba oddělit třetinu [vary] na kápi, jak je zde vyobrazeno. Podle valencijské vary je hedvábí třeba čtrnáct var bez čtvrtiny, podle aragonské šestnáct var bez osminy a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.

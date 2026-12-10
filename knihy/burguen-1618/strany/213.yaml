@@ -1,0 +1,21 @@
+id: '213'
+list: '213'
+strana: recto
+sken: 275
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_275_obr_1_bandera_guerra_2.jpg
+  popis: |-
+    Vyobrazení hotového válečného praporu: střední pole se šupinovým (vlnitým) vzorem, přes ně burgundský kříž z ratolestí se suky (bastones) a kolem lem (orla) se šachovnicovým vzorem a pilovitým okrajem z trojúhelníků. Pod obrazem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    partirse ha la seda de la bandera por medio, dexando a parte vna ochaua para los bastones, y tenderse ha la seda encima de aquella cruz de medio a medio de los señales, y se cortara la encrucijada de la cruz en medio de la bandera, y se acosturara y ajuntara la dicha cruz vnos braços con otros, y por ahi se formaran los quartos de dicha bandera, y desta suerte se sabra quales son lados, y quales cabos, porque los cabos son mas largos, y los lados mas anchos. Y si a caso lleuare orla al derredor, se aura de tener cuenta en cortar los quartos mas cortos para que vengan a corresponder con la orla, porque no salga la bandera mas larga, o mas corta de lo que se pidiere. Y si a caso fueren todos los quartos de vna misma obra, ajuntarse ha toda la bandera junta, y despues se tendera a lo ancho y largo en el suelo, y se dara vn xabon de esquina a esquina, y despues metersehan los paños dela cruz encima, y se señalaran las esquinas delos braços dela cruz, y se cortaran despues los quartos por aquellos señales, y se pegaran cada vno en su quarto de cruz muy floxos, porque los sesgos del tafetan dan mucho de si.
+  cs: |-
+    hedvábí na prapor se rozdělí napůl, přičemž se stranou ponechá osmina na kříž ze suků {bastones},[^1] a hedvábí se rozprostře přes onen kříž tak, aby středy souhlasily se značkami; uprostřed praporu se vystřihne křížení kříže, ramena kříže se sešijí a spojí jedno s druhým, a tím se vymezí čtvrtiny praporu. Tak se pozná, které jsou boky a které konce, neboť konce jsou delší a boky širší. Bude-li mít prapor kolem dokola lem {orla}, je třeba pamatovat na to, aby se čtvrtiny ustřihly kratší a odpovídaly lemu, aby prapor nevyšel delší nebo kratší, než se žádalo. Budou-li všechny čtvrtiny téhož provedení, sešije se celý prapor dohromady, potom se rozprostře do šíře i délky na podlahu a křídou {xabon} se vede čára od rohu k rohu; pak se navrch položí pruhy kříže, označí se rohy jeho ramen a podle těch značek se potom vystřihnou čtvrtiny. Každá se přišije ke své čtvrtině kříže velmi volně, protože šikmé kraje {sesgos} taftu se hodně vytahují.
+poznamky:
+- n: 1
+  text: |-
+    Bastones – suky (osekané větve) burgundského kříže (cruz de Borgoña, šikmý kříž sv. Ondřeje), znaku španělské pěchoty; viz vyobrazení.

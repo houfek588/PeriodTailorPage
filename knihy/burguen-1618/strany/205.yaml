@@ -1,0 +1,20 @@
+id: '205'
+list: '205'
+strana: recto
+sken: 267
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Tunicela de cordellate para todas ordenes. ✠ Vbiii. | ib.
+  cs: Tunicela {Tunicela} z cordellate pro všechny řády (Vbiii. = 6 var a 3 prsty | ib. = 1 vara bez 1 prstu)
+- typ: obrazek
+  soubor: str_267_obr_1_tunicela_cordellate_ordenes.jpg
+  popis: |-
+    Střihový plán řeholní tunicely z cordellate šíře 1 vara bez prstu rozprostřeného podélně: vlevo hlavní díl (šifra OBB = 1⅞ vary, délka tunicely), od okrajů přední a zadní klíny a podklíny, vpravo na konci látky rukávy a nástavek klínu (šifry SB, mIII; písmena a, B, c, e, T). Šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar esta tunicela de cordellate para frayle de las demas ordenes, que tenga de bara de Castilla seys baras y tres dedos, y de largo dos baras menos ochauo, es necessario tender nuestro cordellate a lo largo, y de la parte de nuestra mano yzquierda sale el arbol, y de las orillas salen los cuchillos delanteros, y traseros, y de abaxo salen los otros recuchillos delanteros y traseros, y cuello, y del cabo del cordellate a la parte de nuestra mano derecha salen las mangas, y vna cabeceadura de cuchillo. Lleua de bara de Valencia cinco baras y media : y de bara de Aragon seys baras y tercia: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Chceme-li ustřihnout tuto tunicelu z cordellate {cordellate} pro bratra ostatních řádů, na niž podle kastilské vary připadá šest var a tři prsty a jejíž délka je dvě vary bez osminy, je třeba rozprostřít náš cordellate podélně. Po naší levé ruce vyjde hlavní díl {arbol}, od okrajů přední a zadní klíny, dole další přední a zadní podklíny {recuchillos} a límec a na konci látky po naší pravé ruce rukávy a jeden nástavek {cabeceadura} klínu. Spotřebuje podle valencijské vary pět a půl vary, podle aragonské vary šest var a třetinu a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.

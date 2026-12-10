@@ -1,0 +1,60 @@
+id: '231'
+list: '231'
+strana: recto
+sken: 293
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelos y gauanes de diferentes trajes.
+  cs: Krátké pláště {Ferreruelos} a pláště s kapucí {gauanes} různého střihu {trajes}
+- typ: odstavec
+  de: |-
+    Ferreruelo Frances con quartos delanteros encima, y capilla, que tenga de bara de Castilla tv. de largo dbm. de quarto delantero b. de ruedo el dicho quarto ob. de capilla mo. de bara de Valencia bbbbq. de largo bt. y de largo el quarto delantero db. y de ruedo dicho quarto sb. y de capilla md. de bara de Aragon v. de largo bmii. de largo el quarto bd. y de ruedo iiib. y de capilla tt.
+  cs: |-
+    Francouzský krátký plášť {Ferreruelo Frances} s nasazenými předními díly {quartos delanteros encima} a s kápí {capilla}: látky po kastilské vaře tv. = 4⅔ vary, délka dbm. = 1½ vary bez 1/12, přední díl {quarto delantero} b. = 1 vara, obvod tohoto dílu {ruedo} ob. = ⅞ vary, kápě mo. = ⅝ vary; po valencijské vaře bbbbq. = 4¼ vary, délka bt. = 1⅓ vary, délka předního dílu db. = 1 vara bez 1/12, obvod tohoto dílu sb. = ⅚ vary, kápě md. = ½ a 1/12 vary; po aragonské vaře v. = 5 var, délka bmii. = 1½ vary a 2 prsty, délka dílu {quarto} bd. = 1 a 1/12 vary, obvod iiib. = 1 vara bez 3 prstů, kápě tt. = ⅔ vary.
+- typ: odstavec
+  de: |-
+    Balandran Español que tenga de bara de Castilla v. de largo bqo. y los quartos delanteros bqo. y de ruedo los dichos quartos bs. y de capilla tt. de bara de Valencia bbbbtt. de largo bq. y el quarto lo mismo, y de ruedo biii. y de capilla mo. de bara de Aragon vt. de largo iibm. y lo mismo el quarto, y de ruedo bq. y de capilla qb.
+  cs: |-
+    Španělský balandrán {Balandran Español}: látky po kastilské vaře v. = 5 var, délka bqo. = 1⅜ vary, přední díly bqo. = 1⅜ vary, obvod těchto dílů bs. = 1⅙ vary, kápě tt. = ⅔ vary; po valencijské vaře bbbbtt. = 4⅔ vary, délka bq. = 1¼ vary, přední díl totéž, obvod biii. = 1 vara a 3 prsty, kápě mo. = ⅝ vary; po aragonské vaře vt. = 5⅓ vary, délka iibm. = 1½ vary bez 2 prstů, přední díl totéž, obvod bq. = 1¼ vary, kápě qb. = ¾ vary.
+- typ: odstavec
+  de: |-
+    Otro balandran de paño que tenga de bara Castellana vmd. de largo bm. y lo mismo los quartos delanteros: y de ruedo el quarto bqo. y de capilla tt. de bara de Valencia vo. de largo bqo. y lo mismo el quarto, y de ruedo el dicho quarto bq. y de capilla mo. de bara de Aragon svb. de largo balandran y quartos delanteros bmii. de ruedo bm. y de capilla ms.
+  cs: |-
+    Jiný balandrán {balandran} ze sukna {paño}: látky po kastilské vaře vmd. = 5½ a 1/12 vary, délka bm. = 1½ vary, přední díly totéž; obvod dílu bqo. = 1⅜ vary, kápě tt. = ⅔ vary; po valencijské vaře vo. = 5⅛ vary, délka bqo. = 1⅜ vary, přední díl totéž, obvod tohoto dílu bq. = 1¼ vary, kápě mo. = ⅝ vary; po aragonské vaře svb. = 5⅚ vary, délka balandránu i předních dílů bmii. = 1½ vary a 2 prsty, obvod bm. = 1½ vary, kápě ms. = ⅔ vary.
+- typ: odstavec
+  de: |-
+    Balandran de raxa que tenga de bara Castellana vbb. de largo bm. y lo mismo los quartos delanteros, y de ruedo el quarto bq. de capilla tt. de bara de Valencia vbqd. de largo entrambos bqoi. de ruedo el quarto bo. y de capilla tt. de bara de Aragon vbbqo de largo entrambos btt. de ruedo el quarto bt. y de capilla qb.
+  cs: |-
+    Balandrán z raše {raxa}: látky po kastilské vaře vbb. = 7 var, délka bm. = 1½ vary, přední díly totéž, obvod dílu bq. = 1¼ vary, kápě tt. = ⅔ vary; po valencijské vaře vbqd. = 6¼ a 1/12 vary, délka obou bqoi. = 1⅜ vary a 1 prst, obvod dílu bo. = 1⅛ vary, kápě tt. = ⅔ vary; po aragonské vaře vbbqo = 7⅜ vary, délka obou btt. = 1⅔ vary, obvod dílu bt. = 1⅓ vary, kápě qb. = ¾ vary.
+- typ: odstavec
+  de: |-
+    Balandran de seda que tenga de bara de Castilla xbbbb. de largo bqo. y lo mismo los quartos delanteros, y de ruedo el quarto bq. y de capilla tt. de bara de Valencia sxbbb. de largo entrambos bq. y de ruedo el quarto bs. y de capilla md. de bara de Aragon xbbbbmiii. de largo entrambos iiibm. de ruedo el quarto bt. y de capilla qqq.
+  cs: |-
+    Balandrán z hedvábí {seda}: látky po kastilské vaře xbbbb. = 14 var, délka bqo. = 1⅜ vary, přední díly totéž, obvod dílu bq. = 1¼ vary, kápě tt. = ⅔ vary; po valencijské vaře sxbbb. = 12⅚ vary, délka obou bq. = 1¼ vary, obvod dílu bs. = 1⅙ vary, kápě md. = ½ a 1/12 vary; po aragonské vaře xbbbbmiii. = 14½ vary a 3 prsty, délka obou iiibm. = 1½ vary bez 3 prstů, obvod dílu bt. = 1⅓ vary, kápě qqq. = ¾ vary.
+- typ: odstavec
+  de: |-
+    Capote de galera de paño que tenga de bara de Castilla bbbbo. de largo capote y quartos delanteros cada vno de por si bm. de capilla md. y de ruedo vm. de manga bd. de bara de Valencia qbbbb de largo entrambos bqo. de capilla m. y de ruedo v. y de manga ib. de bara de Aragon bbbbt. de largo entrambos bmd. de capilla md. de ruedo xqqqd. y de manga bo.
+  cs: |-
+    Galejní kapot {Capote de galera} ze sukna: látky po kastilské vaře bbbbo. = 4⅛ vary, délka kapotu i předních dílů, každého zvlášť bm. = 1½ vary, kápě md. = ½ a 1/12 vary, obvod vm. = 5½ vary, rukáv {manga} bd. = 1 a 1/12 vary; po valencijské vaře qbbbb = 3¾ vary, délka obou bqo. = 1⅜ vary, kápě m. = ½ vary, obvod v. = 5 var, rukáv ib. = 1 vara bez 1 prstu; po aragonské vaře bbbbt. = 4⅓ vary, délka obou bmd. = 1½ a 1/12 vary, kápě md. = ½ a 1/12 vary, obvod xqqqd. = 10¾ a 1/12 vary[^1], rukáv bo. = 1⅛ vary.
+- typ: odstavec
+  de: |-
+    Otro capote de galera de paño que tenga de bara Castellana bbbbo. de largo capote y quartos delanteros cada vno bm. de capilla m. de manga bqo. y de ruedo qvb. de bara de Valencia qbbbb. de largo entrambos bt. de capilla iim. de manga bq. y de ruedo vm. de bara de Aragon bbbbt. de largo entrambos bmd. de capilla mii. de manga dbm. y de ruedo qvb.
+  cs: |-
+    Jiný galejní kapot ze sukna: látky po kastilské vaře bbbbo. = 4⅛ vary, délka kapotu i předních dílů, každého zvlášť bm. = 1½ vary, kápě m. = ½ vary, rukáv bqo. = 1⅜ vary, obvod qvb. = 5¾ vary; po valencijské vaře qbbbb. = 3¾ vary, délka obou bt. = 1⅓ vary, kápě iim. = ½ vary bez 2 prstů, rukáv bq. = 1¼ vary, obvod vm. = 5½ vary; po aragonské vaře bbbbt. = 4⅓ vary, délka obou bmd. = 1½ a 1/12 vary, kápě mii. = ½ vary a 2 prsty, rukáv dbm. = 1½ vary bez 1/12, obvod qvb. = 5¾ vary.
+- typ: odstavec
+  de: |-
+    Capote de galera de raxa que tenga de bara de Castilla dv. de largo bm. de capilla m. de manga bs. de ruedo vms. de bara de Valencia bbbbm. de largo bqo. de manga biii. capilla iim. y de ruedo vq. de bara de Aragon vo. de largo bmd. de manga ibq. de capilla mii. y de ruedo vb.
+  cs: |-
+    Galejní kapot z raše: látky po kastilské vaře dv. = 5 var bez 1/12, délka bm. = 1½ vary, kápě m. = ½ vary, rukáv bs. = 1⅙ vary, obvod vms. = 5⅔ vary; po valencijské vaře bbbbm. = 4½ vary, délka bqo. = 1⅜ vary, rukáv biii. = 1 vara a 3 prsty, kápě iim. = ½ vary bez 2 prstů, obvod vq. = 5¼ vary; po aragonské vaře vo. = 5⅛ vary, délka bmd. = 1½ a 1/12 vary, rukáv ibq. = 1¼ vary bez 1 prstu, kápě mii. = ½ vary a 2 prsty, obvod vb. = 6 var.
+- typ: odstavec
+  de: |-
+    Gauan Lombardo de paño que tenga de bara de Castilla bbbq. de largo bqiii. y de quartos delanteros sobrepuestos bo. de ruedo el quarto delantero b. de capilla mo. de ruedo v. de bara de Valencia bbb. de largo iiibq. de largo de quartos bii. de ruedo el quarto iiib. de capilla md. de ruedo qiiiv. de bara de Aragon bbbtd. de largo bqo. de largo los quartos bs. de capilla md. de ruedo el quarto bs. de ruedo vq.
+  cs: |-
+    Lombardský plášť s kapucí {Gauan Lombardo} ze sukna: látky po kastilské vaře bbbq. = 3¼ vary, délka bqiii. = 1¼ vary a 3 prsty, nasazené přední díly {quartos delanteros sobrepuestos} bo. = 1⅛ vary, obvod předního dílu b. = 1 vara, kápě mo. = ⅝ vary, obvod v. = 5 var; po valencijské vaře bbb. = 3 vary, délka iiibq. = 1¼ vary bez 3 prstů, délka dílů bii. = 1 vara a 2 prsty, obvod dílu iiib. = 1 vara bez 3 prstů, kápě md. = ½ a 1/12 vary, obvod qiiiv. = 4¾ vary bez 3 prstů; po aragonské vaře bbbtd. = 3⅓ a 1/12 vary, délka bqo. = 1⅜ vary, délka předních dílů bs. = 1⅙ vary, kápě md. = ½ a 1/12 vary, obvod dílu bs. = 1⅙ vary, obvod vq. = 5¼ vary.
+poznamky:
+- n: 1
+  text: |-
+    Tak v tisku; vzhledem ke kastilským 5½ a valencijským 5 varám obvodu by se čekalo vqqqd. (5¾ a 1/12 vary) – patrně tisková chyba.

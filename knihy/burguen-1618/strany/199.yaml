@@ -1,0 +1,20 @@
+id: '199'
+list: '199'
+strana: recto
+sken: 261
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manto para monja de la misma orden. ✠ Xm | bqo.
+  cs: Plášť {Manto} pro jeptišku téhož řádu (Xm = 10½ vary | bqo. = 1⅜ vary)
+- typ: obrazek
+  soubor: str_261_obr_1_manto_canonigas_s_pedro.jpg
+  popis: |-
+    Střihový plán pláště jeptišek kanovnic od sv. Petra z anaskotu šíře 1⅜ vary: vlevo hlavní díl ze dvou na sebe přeložených délek (šifra TBB = 1⅔ vary, délka pláště) se dvěma čtverečky s křížkem (místa pro stuhy se šňůrkou, které tvoří kápi) a tečkovanými oblouky spodního okraje, uprostřed a vpravo velký a malý boční klín s vloženým dílem (písmena a, B, c). Šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar este manto de anascote, que tenga de bara de Castilla diez baras y media, y de largo dos baras menos tercia, se ha de aduertir que ha de sobrar arriba en el lomo media bara para la capilla, de modo que han de ser entre largo y capilla dos baras y quarta, y de dentro del arbol donde se ven vnas señales en quadro con vnas cruzezillas encima, se han de echar alli vnas cintas con vn cordonzillo que tenga vn boton corredizo, y esto viene a formar la capilla; es necessario tender el anascote a lo largo y a lo ancho, y se redoblaran dos baras y quarta vna encima de la otra, y de alli se cortara el arbol, y debaxo del arbol sale la cama grande, y debaxo la cama grande sale la otra con vna pieça que està entre la cama grande y la pequeña: guiarse han conforme se parece aqui señalado. Lleua de anascote de bara de Valencia nueue baras media y dozauo: y de bara de Aragon onze baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento plášť z anaskotu {anascote}, na nějž podle kastilské vary připadá deset a půl vary a jehož délka je dvě vary bez třetiny, je třeba dbát, aby nahoře u přehybu zbyla půl vara na kápi {capilla}, takže délka s kápí dohromady činí dvě vary a čtvrt. Uvnitř hlavního dílu {arbol}, kde jsou vidět čtvercové značky s křížky nahoře, se našijí stuhy se šňůrkou s posuvným knoflíkem, a tím se vytvoří kápě. Anaskot je třeba rozprostřít do délky i do šíře a přeložit dvě vary a čtvrt jednu přes druhou; z toho se ustřihne hlavní díl, pod hlavním dílem vyjde velký boční klín {cama} a pod velkým bočním klínem druhý s vloženým dílem, který je mezi velkým a malým bočním klínem; řídit se přitom bude podle toho, co je zde vyznačeno. Anaskotu spotřebuje podle valencijské vary devět var, půl a dvanáctinu, podle aragonské vary jedenáct var a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

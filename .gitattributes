@@ -1,0 +1,17 @@
+# Konce řádků: v repozitáři vždy LF (index je celý LF). Textové soubory se i na Windows rozbalují s LF;
+# existující pracovní kopie s CRLF se tím nemění a git je nehlásí jako změněné (normalizace při git add).
+* text=auto eol=lf
+
+# binární soubory – žádné převody konců řádků ani textové diffy
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.pyc binary

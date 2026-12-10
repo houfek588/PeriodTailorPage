@@ -1,0 +1,29 @@
+id: '163'
+list: '163'
+strana: recto
+sken: 225
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_225_obr_1_faldellin_manteo_raxa.jpg
+  popis: |-
+    Dva střihové plány spodní sukně z raše, látka rozložená po délce (fol. 163). Vlevo: hlavní díl (arbol) vpravo, nad ním boční klíny (camas) a podklíny (socamas). Vpravo: hlavní díl vlevo, z výkroje přířez bočního klínu, pod ním boční klíny a podklíny; šrafované plochy jsou odpad. V nákresech písmena a, B, C, šifra bbb (3 vary) a délka BQD (1 vara, čtvrt a dvanáctina = délka sukně), pod plány měřítko.
+- typ: nadpis
+  uroven: 2
+  de: Faldellin, o manteo de raxa. bbb. | btt.
+  cs: Spodní sukně {Faldellin} neboli {manteo} z raše {raxa} (bbb. = 3 vary | btt. = 1⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este faldellin, o manteo de raxa, que tenga de bara de Castilla tres baras, y de largo bara quarta y dozauo, es necessario tender la raxa a lo largo, y de la parte de nuestra mano derecha sale el arbol, y encima salen las camas, y socamas. Lleua de raxa de bara de Valencia tres baras menos quarta: y de bara de Aragon tres baras y sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Ke střihu této spodní sukně z raše, která má mít podle kastilské vary tři vary a na délku jednu varu, čtvrt a dvanáctinu, je třeba raš rozložit po délce; po naší pravé ruce vychází hlavní díl {arbol} a nad ním boční klíny {camas} a podklíny {socamas}. Spotřebuje se podle valencijské vary tři vary bez čtvrti raše, podle aragonské vary tři vary a šestina a pro Katalánsko o polovinu méně než aragonských var. A vyjde při kterékoli z uvedených var podle tohoto téhož střihu.
+- typ: nadpis
+  uroven: 2
+  de: Otro faldellin, o manteo de raxa. bbb. | btt.
+  cs: Jiná spodní sukně z raše (bbb. = 3 vary | btt. = 1⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este manteo de raxa, que tenga de bara de Castilla tres baras, y de largo bara quarta y dozauo, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda sale el arbol, y de la sacadura sale la pieça de la cama, y debaxo salen las camas y socamas. Lleua de raxa de bara de Valencia tres baras menos quarta: y de bara de Aragon tres baras y sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Ke střihu této spodní sukně z raše, která má mít podle kastilské vary tři vary a na délku jednu varu, čtvrt a dvanáctinu, je třeba raš rozložit po délce; po naší levé ruce vychází hlavní díl, z jeho výkroje {sacadura} přířez bočního klínu a pod ním boční klíny a podklíny. Spotřebuje se podle valencijské vary tři vary bez čtvrti raše, podle aragonské vary tři vary a šestina a pro Katalánsko o polovinu méně než aragonských var. A vyjde při kterékoli z uvedených var podle tohoto téhož střihu.

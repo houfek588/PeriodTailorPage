@@ -1,0 +1,29 @@
+id: '044'
+list: '44'
+strana: recto
+sken: 106
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_106_obr_1_capa_pano_2.jpg
+  popis: |-
+    Dva střihové plány plášťů s kápí ze sukna širokého 2 vary vedle sebe. Vlevo [1] plášť ze 3⅔ vary: dvě poloviny pláště s obloukem vyznačeným tečkovanou čarou (A), vpravo kápě a klíny; šifry BQD (1¼ vary a dvanáctina – délka pláště), QQQIII (?), OB (?), C, D. Vpravo [2] krátký plášť ze 3 var: šifry BD (vara a dvanáctina – délka pláště), QQQIII (?), A, D. Pod plánem je měřítko – tři vyobrazené vary (kastilská, valencijská a aragonská, viz [[023|fol. 23]]) označené C, B, A.
+- typ: nadpis
+  uroven: 2
+  de: Capa de paño. bbbtt. | bb.
+  cs: Plášť {Capa} ze sukna (bbbtt. = 3⅔ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta capa de paño que tenga de bara Castellana tres baras y dos tercias, y de largo bara quarta y dozauo; es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol de la capa, y pieças de camas, y de abaxo sale capilla y camas. Tiene de paño de bara de Valencia tres baras y tercia: y de bara de Aragon quatro baras menos ochauo : y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento plášť ze sukna, na který jsou třeba tři a dvě třetiny kastilské vary a který má na délku varu, čtvrt a dvanáctinu, je nutné rozprostřít sukno podélně; po naší levé ruce vychází hlavní díl pláště a přířezy bočních klínů {camas} a dole vychází kápě {capilla} a boční klíny. Sukna je valencijskou varou tři a třetina vary, aragonskou čtyři vary bez osminy a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle téhož střihu.
+- typ: nadpis
+  uroven: 2
+  de: Capa de paño. bbb. | bb.
+  cs: Plášť ze sukna (bbb. = 3 vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta capa corta de paño que tenga de bara de Castilla tres baras, y de largo bara y dozauo, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol de la capa, y debaxo sale la capilla y camas. Lleua de paño de bara de Valencia tres baras menos quarta: y de Aragon tres baras y quarta: y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Aby se ustřihl tento krátký plášť {capa corta} ze sukna, na který jsou třeba tři kastilské vary a který má na délku varu a dvanáctinu, je nutné rozprostřít sukno podélně; po naší levé ruce vychází hlavní díl pláště a pod ním vychází kápě a boční klíny. Sukna se spotřebuje valencijskou varou tři vary bez čtvrti, aragonskou tři a čtvrt vary a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle tohoto střihu.

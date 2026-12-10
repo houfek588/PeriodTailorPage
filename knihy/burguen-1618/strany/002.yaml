@@ -1,0 +1,43 @@
+id: '002'
+list: '2'
+strana: recto
+sken: 64
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_064_obr_1_jubon_tela_seda_bboiii.jpg
+  popis: |-
+    Střihové plány tří kabátců na látce šíře ⅔ vary, zleva: kabátec ze zlatohlavu, kabátec z taftu a ženský kabátec z hedvábí se zbrojním rukávem. Díly (přední a zadní díly, rukávy, límce) jsou světlé, odpad šrafovaný; v dílech jsou šifry měr (M, TT, O, S, SS, qB, III). Pod plány měřítko dělené čárkami s písmeny C, B, A.
+- typ: nadpis
+  uroven: 2
+  de: Iubon de tela. | bboiii | tt.
+  cs: Kabátec {Iubon} ze zlatohlavu (bboiii = 2⅛ vary a 3 prsty | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este jubon se han de trastrocar la tela a causa delas flores, si las tuuiere, y doblar la metad sobre la metad, y guiarse conforme la traça. Tiene de tela de bara de Castilla dos baras y ochauo y tres dedos: y de bara Valenciana dos baras: y de Aragon dos baras quarta y dos dedos. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto kabátce je třeba zlatohlav {tela}[^1] obrátit {trastrocar} kvůli květům, pokud je má, přeložit polovinu na polovinu a řídit se střihem {traça}. Po kastilské vaře je třeba dvě vary, osminu a tři prsty zlatohlavu, podle valencijské vary dvě vary a podle aragonské dvě vary, čtvrtinu a dva prsty.[^2] Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Iubon de seda. | bboiii. | tt
+  cs: Kabátec z hedvábí {seda} (bboiii. = 2⅛ vary a 3 prsty | tt = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este jubon de tafetan, es menester guiarse por la traça conforme esta figurada. Tiene de seda de bara de Castilla dos baras ochauo y tres dedos: y de Valencia dos baras: y de Aragon dos baras quarta y dos dedos: y de cana de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto kabátce z taftu {tafetan} je třeba řídit se střihem tak, jak je vyobrazen. Hedvábí je třeba po kastilské vaře dvě vary, osminu a tři prsty, podle valencijské dvě vary, podle aragonské dvě vary, čtvrtinu a dva prsty a podle katalánské cany {cana} o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Iubon de seda. | bboiii. | tt.
+  cs: Kabátec z hedvábí (bboiii. = 2⅛ vary a 3 prsty | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este jubon de muger con manga de armar es necessario trastrocar la seda por si tiene flores, y doblar la metad de la seda sobre la otra metad a lo ancho, y guiarse por la traça. Tiene de seda de bara de Castilla dos baras ochauo y tres dedos: y de Valencia dos baras: y de Aragon dos baras quarta y dos dedos. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto ženského kabátce se zbrojním rukávem {manga de armar} je třeba hedvábí obrátit pro případ, že má květy, přeložit polovinu hedvábí na druhou polovinu po šířce a řídit se střihem. Hedvábí je třeba po kastilské vaře dvě vary, osminu a tři prsty, podle valencijské dvě vary a podle aragonské dvě vary, čtvrtinu a dva prsty. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: Tela – v nadpisech střihů Burguen staví „tela“ (zlatohlav, stříbrohlav, brokát; srov. „jubon de tela de oro“ na listu 1) proti „seda“ (hladké hedvábné látky).
+- n: 2
+  text: Sloupce [1] a [3] na rozdíl od [2] neuvádějí přepočet pro Katalánsko.

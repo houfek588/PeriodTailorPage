@@ -1,0 +1,29 @@
+id: p11r
+list: '[11] r'
+strana: recto
+sken: 29
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    gastarse muchos vestidos, y esto es lo que el Sastre ha de tener cuenta. Al tomar medida a mugeres tenga cuydado de que al proualle estè con los mismos chapines que tenia al cortalle, porque hay muger tan variable, que se corta de vestir con vn chapin, y al prouarsele està con otro mas alto, y por esto deue el Sastre en vestidos grandes cortallos siempre largos. Por lo que he querido partir la bara en tantas partes, no para que el Sastre saque por dedos el corte, mas para que sepa los que tiene la bara; y assi procure siempre cortar los vestidos mas largos que cortos, y mas anchos que angostos, para que no tenga enojo el dueño, ni el. En Valencia tenemos gran trabajo los de nuestro oficio, porque nos cortan el paño antes de tundir, y despues de cortado le mojan, y le tunden, y no hay bara que no se encoja media quarta, y esto es gran daño a la Republica y a nosotros. A mi me ha sucedido en quatro baras encogerse con el agua vna quarta, y quarta y media, y en muchas baras es grande perdida; y piensan los dueños que los Sastres se aprouechan dello, y està el defecto en lo que tengo dicho. Este mismo enquentender, tienen los Sastres de Madrid midiendo el paño en el ayre, sin medille sobre tablero, aunque se les da vna pulgarada mas por bara. Midiendole del modo que se mide viene a ser gran daño, porque se alarga mucho al medir, y el Sastre lo halla menos en su casa.
+  cs: |-
+    že přijde nazmar mnoho oděvů, a na to má krejčí pamatovat. Při braní míry ženám nechť dbá na to, aby při zkoušce měla na nohou tytéž vysoké střevíce {chapines}, jaké měla při stříhání, neboť některá žena je tak proměnlivá, že si nechá stříhat šat v jedněch střevících a při zkoušení stojí v jiných, vyšších, a proto má krejčí velké šaty stříhat vždy delší. Varu jsem pak chtěl rozdělit na tolik dílů ne proto, aby krejčí odměřoval střih po prstech, nýbrž aby věděl, kolik jich vara má; a tak nechť se vždy snaží stříhat oděvy spíše delší než kratší a spíše širší než úzké, aby neměl mrzutost ani zákazník, ani on sám. Ve Valencii máme my, kdo provozujeme naše řemeslo, velkou potíž, protože nám dávají sukno ke stříhání ještě před postřihováním a teprve po rozstřižení je namáčejí a postřihují, takže není jediné vary, která by se nesrazila o půl čtvrti, a to je veliká škoda pro obec i pro nás. Mně samotnému se stalo, že se na čtyřech varách sukno vodou srazilo o čtvrtinu, ba i o půldruhé čtvrtiny, a na mnoha varách je to veliká ztráta; a zákazníci si pak myslí, že z toho mají prospěch krejčí, ačkoli chyba vězí v tom, co jsem právě řekl. Stejnou potíž[^1] mají krejčí v Madridu, když měří sukno ve vzduchu, aniž by je měřili na stole, třebaže se jim přidává na každou varu šířka palce navíc. Měří-li se takovým způsobem, stává se z toho veliká škoda, neboť látka se při měření silně natahuje a krejčí pak doma shledá, že mu látka chybí.
+- typ: odstavec
+  de: |-
+    El Sastre que quisiere cortar bien vn vestido, assi de hombre, como de muger, tiene necessidad de tomar bien la medida al dueño, y fiarse della; porque hay Sastre que quando ha tomado la medida, al tiempo de acertar el vestido piensa auer tomado la medida ancha, o angosta, larga, o corta, no se fiando della, por lo que al tiempo del prouar tiene siempre que cercenar; y desta suerte quien bien tomara la medida y con cuydado, lo acertara.
+  cs: |-
+    Krejčí, který chce dobře ustřihnout oděv, jak mužský, tak ženský, musí zákazníkovi dobře vzít míru a spolehnout se na ni; neboť jsou krejčí, kteří poté, co vzali míru, se při přizpůsobování oděvu domnívají, že vzali míru příliš širokou či úzkou, dlouhou či krátkou, a nedůvěřují jí, takže při zkoušce musí pokaždé přistřihovat; kdežto ten, kdo vezme míru dobře a pečlivě, trefí to správně.
+- typ: odstavec
+  de: |-
+    Aduierto este alfabeto A. B. C. D. E. F. G. H. I. O. M. iii. ii. i. tantas quantas destas señales y letras se hallen en los moldes, y estampas del presente libro dentro dellos, corresponden en pieças, camas, y socamas, vnas con otras: y si hallaren sobre las formas vnos punticos, es señal de pieça, o traues de camas, o camas, o cuchillos, o recuchillos. Y por el mismo caso hallaran
+  cs: |-
+    Upozorňuji na tuto abecedu: A, B, C, D, E, F, G, H, I, O, M, iii, ii, i – kolik jen se těchto značek a písmen nachází uvnitř střihových forem a nákresů této knihy, ty si navzájem odpovídají v dílech {pieças}, vsadkách {camas} a podvsadkách {socamas};[^2] a najdete-li na tvarech drobné tečky, je to značka dílu, příčné vsadky, vsadek, klínů {cuchillos} nebo podklínů {recuchillos}. A stejným způsobem najdete
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „enquentender“ v jednom slově (= *en que entender*, potíž, starost).
+- n: 2
+  text: Význam *cama* a *socama* není jistý; v dobových střihových knihách (Alcega 1580) je *cama* díl vsazený pro rozšíření oděvu (obdoba klínu), *socama* zřejmě menší díl pod ním.

@@ -1,0 +1,22 @@
+id: '208'
+list: '208'
+strana: recto
+sken: 270
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Manto, escapulario, y capilla de paño de la orden de S. Geronymo. Vbb | bb
+  cs: |-
+    Plášť {Manto}, škapulíř {escapulario} a kápě {capilla} ze sukna {paño} řádu sv. Jeronýma (Vbb = 7 var | bb = 2 vary)
+- typ: obrazek
+  soubor: str_270_obr_1_manto_escapulario_geronymo.jpg
+  popis: |-
+    Střihový plán jeronymitského pláště se škapulířem a kápí ze sukna šíře 2 vary: vlevo šikmo do sebe vložené klínové díly pláště (šifra SBB = 1⅚ vary, délka pláště; m), vpravo na konci látky rovný díl do středu zad, škapulíř (SBB, SB) a kápě (m). Šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar este manto, escapulario, y capilla de paño para frayle Geronymo, que tenga de bara de Castilla siete baras, y de largo dos baras menos sesma, es necessario tender el paño a lo largo, y a lo ancho, y de la parte de nuestra mano yzquierda se yra cortando nesgando todos los paños vno dentro de otro como parece aqui figurado, y los paños que yran pelo abaxo de alli se sacaran los quartos delanteros, y en el medio de la trasera yra vn paño al hilo, que parece figurado al cabo del paño a la parte de nuestra mano derecha arrimado al escapulario, y al lado del escapulario sale la capilla, la qual va pegada al dicho escapulario. Aduiertese que este manto va frunzido por arriba, y vayan los paños juntados sesgo con hilo drecho. Lleua de paño de bara de Valencia seys baras y media: y de bara de Aragon siete baras y media menos tres dedos: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento plášť, škapulíř a kápi ze sukna pro jeronymitského bratra, na něž podle kastilské vary připadá sedm var a jejichž délka je dvě vary bez šestiny, je třeba rozprostřít sukno do délky i do šíře. Po naší levé ruce se budou všechny díly {paños} stříhat šikmo, jeden vložený do druhého, jak je zde vyobrazeno; z dílů, které půjdou vlasem dolů, se vyjmou přední díly. Doprostřed zadní části přijde jeden díl po niti, který je vyobrazen na konci sukna po naší pravé ruce vedle škapulíře; vedle škapulíře vyjde kápě, která se ke škapulíři přišívá. Upozorňuji, že tento plášť je nahoře nařasený a díly se mají sešívat šikmým krajem k rovné niti. Sukna spotřebuje podle valencijské vary šest a půl vary, podle aragonské vary sedm a půl vary bez tří prstů a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

@@ -1,0 +1,29 @@
+id: '168'
+list: '168'
+strana: recto
+sken: 230
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_230_obr_1_ropa_vayeta_muger.jpg
+  popis: |-
+    Dva téměř shodné střihové plány dámského svrchního šatu z bajety (fol. 168), látka rozložená napříč a přeložená: přední a zadní díly vedle sebe (šikmo dělené), nad nimi rukávy s oblým průramkem a límec; šrafované plochy jsou odpad. V nákresech šifry délek SBB (1⅚ vary = délka šatu), S, SS, o, B, BII, BIII, M, QB, OII, pod plány měřítko.
+- typ: nadpis
+  uroven: 2
+  de: Ropa de vayeta, de muger. dV|bqo.
+  cs: Dámský svrchní šat {Ropa} z bajety {vayeta} (dV = 5 var bez 1/12 | bqo. = 1⅜ vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de vayeta, que tenga de bara de Castilla cinco baras menos dozauo, y de largo dos baras menos sesma, es necessario abrir esta vayeta a lo ancho, y doblar la mitad de las baras sobre la otra mitad, para que no lleue cuchillos, y de la parte de nuestra mano yzquierda salen los quartos delanteros y traseros, el vno al lado del otro, y encima salen las mangas, y cuello, y queda vayeta para recaudos y riuetes. Tiene de bara de Valencia quatro baras y media: y de bara de Aragon cinco baras ochauo y vn dedo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Ke střihu tohoto svrchního šatu z bajety, který má mít podle kastilské vary pět var bez dvanáctiny a na délku dvě vary bez šestiny, je třeba tuto bajetu rozevřít napříč a polovinu var přeložit na druhou polovinu, aby šat neměl klíny {cuchillos}; po naší levé ruce vycházejí přední a zadní díly, jeden vedle druhého, nad nimi rukávy a límec a zbývá bajeta na drobné díly {recaudos} a lemovky {riuetes}. Má podle valencijské vary čtyři a půl vary, podle aragonské vary pět var, osminu a jeden prst a pro Katalánsko o polovinu méně než aragonských var. A vyjde při kterékoli z uvedených var podle tohoto střihu.
+- typ: nadpis
+  uroven: 2
+  de: Ropa de vayeta, de muger. dv|bqo.
+  cs: Dámský svrchní šat z bajety (dv = 5 var bez 1/12 | bqo. = 1⅜ vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de vayeta, que tenga de bara de Castilla cinco baras menos dozauo, y de largo dos baras menos sesma, es necessario guiarse conforme la primera. Lleua de vayeta de bara de Valencia quatro baras y media: y de bara de Aragon cinco baras y ochauo y vn dedo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Ke střihu tohoto svrchního šatu z bajety, který má mít podle kastilské vary pět var bez dvanáctiny a na délku dvě vary bez šestiny, je třeba řídit se podle prvního. Spotřebuje se podle valencijské vary čtyři a půl vary bajety, podle aragonské vary pět var a osmina a jeden prst a pro Katalánsko o polovinu méně než aragonských var. A vyjde při kterékoli z uvedených var podle tohoto téhož střihu.

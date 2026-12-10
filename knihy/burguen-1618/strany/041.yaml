@@ -1,0 +1,25 @@
+id: '041'
+list: '41'
+strana: recto
+sken: 103
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Fereruelo y ropilla de chamelote. ✠ XVbb. | md.
+  cs: |-
+    Krátký plášť {Fereruelo}[^1] a svrchní kabátec {ropilla} z kamelotu {chamelote} (XVbb. = 17 var | md. = 7/12 vary)
+- typ: obrazek
+  soubor: str_103_obr_1_ferreruelo_ropilla_cham_1.jpg
+  popis: |-
+    Střihový plán krátkého pláště a svrchního kabátce z kamelotu širokého 7/12 vary (spotřeba 17 var), látka přeložená napůl. Vlevo dvě poloviny hlavního dílu pláště s obloukem vyznačeným tečkovanou čarou (písmena A a B), vpravo klíny (E) a díly svrchního kabátce. Šifry v nákresu: BQ (1¼ vary – délka pláště), E, B, IM, S, O, MD, SS, TT, QB, T.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo y ropilla de chamelote, que tenga de bara de Castilla diez y siete baras, y de largo bara y quarta, es necessario doblar la mitad de las baras encima la otra mitad, y de la parte de nuestra mano yzquierda sale el arbol deste ferreruelo, y debaxo salen las camas y socamas, espalda, cuello, y collares, haldas traseras y delanteras, quartos delanteros y mangas, y demas recaudos para dicha ropilla. Lleua de bara Valenciana quinze baras y tercia : y de Aragon diez y siete baras y dos tercios : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento krátký plášť a svrchní kabátec z kamelotu, na který je třeba sedmnáct kastilských var, přičemž plášť má na délku varu a čtvrt, je nutné přeložit polovinu délky přes druhou polovinu; po naší levé ruce vychází hlavní díl tohoto krátkého pláště a pod ním vycházejí boční klíny {camas} a podklíny {socamas}, zadní díl, límec a límce, zadní a přední šosy {haldas}, přední díly a rukávy a ostatní drobné díly a doplňky pro řečený svrchní kabátec. Valencijskou varou se spotřebuje patnáct a třetina vary, aragonskou sedmnáct a dvě třetiny vary a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle téhož střihu.
+poznamky:
+- n: 1
+  text: |-
+    Tisk má v nadpisu „Fereruelo“ (v textu „ferreruelo“).

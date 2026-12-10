@@ -1,0 +1,40 @@
+id: p24v
+list: '[24] v'
+strana: verso
+sken: 56
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    9 Tienen nueue baras de paño de vna bara de ancho, tanto como treze baras y media de otra tela de dos tercias de marca.
+  cs: |-
+    9 Devět var sukna o šířce jedné vary vydá tolik jako třináct a půl vary jiné látky o stanovené šířce dvou třetin.
+- typ: odstavec
+  de: |-
+    10 Tienen diez baras de paño de vna bara de ancho, tanto como quinze baras de otra tela de dos tercias de marca.
+  cs: |-
+    10 Deset var sukna o šířce jedné vary vydá tolik jako patnáct var jiné látky o stanovené šířce dvou třetin.
+- typ: odstavec
+  de: |-
+    11 Tienen onze baras de paño de dos baras de ancho, tanto como diez y seys baras y media de otro paño de dos tercias de marca.
+  cs: |-
+    11 Jedenáct var sukna o šířce dvou var[^1] vydá tolik jako šestnáct a půl vary jiného sukna o stanovené šířce dvou třetin.
+- typ: odstavec
+  de: |-
+    12 Tienen doze baras de paño de vna bara de ancho, lo mismo que diez y ocho baras de otra tela de dos tercias de marca.
+  cs: |-
+    12 Dvanáct var sukna o šířce jedné vary vydá totéž co osmnáct var jiné látky o stanovené šířce dvou třetin.
+- typ: odstavec
+  de: |-
+    Y porque temo ser prolixo en esta reduccion de los paños, no me alargo mas, con tener mucho mas que dezir: pero cada vno podra con su trabajo estudiar en ello, que no es menos importante a los que exercitan la tixera el saber reduzir, que el saber cortar.
+  cs: |-
+    A protože se obávám, abych nebyl v tomto přepočítávání suken rozvláčný, nebudu se již dále šířit, ač by bylo ještě mnoho co říci: každý však může vlastním úsilím nad tím bádat, neboť pro ty, kdo vládnou nůžkami, není o nic méně důležité umět přepočítávat než umět stříhat.
+- typ: obrazek
+  soubor: str_056_obr_1_vineta_vaza_konec_traktatu.jpg
+  popis: |-
+    Ozdobná dřevořezová viněta na závěr pojednání o přepočtu látek: váza s kyticí květů mezi rozvilinami a festony v obdélném rámečku.
+poznamky:
+- n: 1
+  text: |-
+    V tisku chybně „de dos baras de ancho“ (o šířce dvou var) místo „de vna bara“: jde o dvacáté druhé pojednání o suknu širokém jednu varu a výsledek tomu odpovídá (11 × 1 : ⅔ = 16½); při šířce dvou var by vyšlo 33 var.

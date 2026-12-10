@@ -1,0 +1,20 @@
+id: '012'
+list: '12'
+strana: recto
+sken: 74
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo de paño para Clerigo. ✠ Vm. | bb.
+  cs: Plášť {Manteo} ze sukna pro duchovního (Vm. = 5½ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_074_obr_1_manteo_clerigo_pano_5p5.jpg
+  popis: |-
+    Střihový plán pláště duchovního (manteo) ze sukna šíře 2 vary, sukno rozprostřené po délce: vlevo velký hlavní díl ze dvou polovin (A) s tečkovaně vyznačeným výkrojem krku a malým půlkruhovým límcem dole, u obou polovin šifra SBB (2 vary bez ⅙, tj. 1⅚ vary); vpravo boční klíny a jejich přířezy (A, C, TT). Pod plánem měřítko s písmeny C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo de paño, que tenga de bara de Castilla cinco baras y media, es necessario tender el paño a lo largo, y de la parte de nuestra mano derecha sale el arbol de este dicho manteo, traçado al reues, como parece aqui figurado; y de la parte de nuestra mano yzquierda de las orillas salen las camas, y pieças de camas, y cuello de manteo. Lleua de paño de bara Valenciana cinco baras y tres dedos: y de bara de Aragon seys baras menos sesma: y de Cataluña la mitad menos de las baras de Aragon: la razon es porque dos baras de Aragon es tanto como vna cana de Cataluña. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto pláště ze sukna, na který je třeba po kastilské vaře pět var a půl, je nutné sukno rozprostřít po délce. Na straně po naší pravé ruce vyjde hlavní díl {arbol} tohoto pláště, narýsovaný obráceně, jak je zde vyobrazeno, a na straně po naší levé ruce vyjdou z okrajů {orillas} boční klíny {camas}, přířezy {pieças} bočních klínů a límec {cuello} pláště. Podle valencijské vary spotřebuje pět var a tři prsty sukna, podle aragonské šest var bez šestiny a pro Katalánsko o polovinu méně než aragonských var; důvodem je, že dvě aragonské vary jsou totéž co jedna katalánská cana {cana}. Podle téhož střihu {traça} to vyjde při kterékoli z uvedených var.

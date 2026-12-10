@@ -1,0 +1,55 @@
+id: '236'
+list: '236'
+strana: recto
+sken: 298
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Otros vestidos de mugeres de diferentes cosas.
+  cs: Další ženské oděvy {vestidos} různého druhu
+- typ: odstavec
+  de: |-
+    Ropa y vasquiña de raxa que tengan de bara de Castilla tvbb. de largo la ropa sbb. y de ruedo sbbbb. de manga qb. y de largo de vasquiña bm. y de ruedo bbbbmo. de bara de Valencia vb. de largo la ropa btt. de ruedo bbbm. y de manga iiiqqq. y de largo la vasquiña bt. de ruedo bbbb. de bara de Aragon dvbb. de largo la ropa dbb. de ruedo bbbb. y de manga sb. de largo la vasquiña bmii. y de ruedo bbbtt.
+  cs: |-
+    Svrchní šat {Ropa} a svrchní sukně {vasquiña} z raše {raxa}: látky po kastilské vaře tvbb. = 6⅔ vary, délka svrchního šatu sbb. = 1⅚ vary, obvod {ruedo} sbbbb. = 3⅚ vary, rukáv {manga} qb. = ¾ vary, délka svrchní sukně bm. = 1½ vary, obvod bbbbmo. = 4⅝ vary; po valencijské vaře vb. = 6 var, délka svrchního šatu btt. = 1⅔ vary, obvod bbbm. = 3½ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů, délka svrchní sukně bt. = 1⅓ vary, obvod bbbb. = 4 vary; po aragonské vaře dvbb. = 7 var bez 1/12, délka svrchního šatu dbb. = 2 vary bez 1/12, obvod bbbb. = 4 vary, rukáv sb. = ⅚ vary, délka svrchní sukně bmii. = 1½ vary a 2 prsty, obvod bbbtt. = 3⅔ vary.
+- typ: odstavec
+  de: |-
+    Ropa, vasquiña, escapulario, y jubon de estameña que tenga de bara de Castilla tvbbb. de largo la ropa sbb. de ruedo sbbbb. y de manga qb. de largo de vasquiña bm. y de ruedo bbbbmo. de escapulario btt. de bara de Valencia vbb. de largo la ropa btt. y de ruedo bbbm. de manga iiiqqq. de largo de vasquiña bt. y de ruedo bbbb. de escapulario bm. de bara de Aragon vbbb. de largo de ropa dbb. de ruedo bbbb. de manga sb. de largo de vasquiña bmii. de ruedo iiibbbtt. de escapulario bttii.
+  cs: |-
+    Svrchní šat, svrchní sukně, škapulíř {escapulario} a kabátec {jubon} z etamínu {estameña}: látky po kastilské vaře tvbbb. = 7⅔ vary, délka svrchního šatu sbb. = 1⅚ vary, obvod sbbbb. = 3⅚ vary, rukáv qb. = ¾ vary, délka svrchní sukně bm. = 1½ vary, obvod bbbbmo. = 4⅝ vary, škapulíř btt. = 1⅔ vary; po valencijské vaře vbb. = 7 var, délka svrchního šatu btt. = 1⅔ vary, obvod bbbm. = 3½ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů, délka svrchní sukně bt. = 1⅓ vary, obvod bbbb. = 4 vary, škapulíř bm. = 1½ vary; po aragonské vaře vbbb. = 8 var, délka svrchního šatu dbb. = 2 vary bez 1/12, obvod bbbb. = 4 vary, rukáv sb. = ⅚ vary, délka svrchní sukně bmii. = 1½ vary a 2 prsty, obvod iiibbbtt. = 3⅔ vary bez 3 prstů, škapulíř bttii. = 1⅔ vary a 2 prsty.
+- typ: odstavec
+  de: |-
+    Ropa y vasquiña de estameña que tengan de bara de Castilla vm, de largo la ropa bbs. de ruedo bbbb. y de manga qb. de largo la vasquiña bm. y de ruedo bbbbt. de bara de Valencia v. de largo la ropa btt. de ruedo bbbtt. y de manga iiiqqq. de largo de vasquiña bt. y de ruedo sbbbb. de bara de Aragon vtt. de largo la ropa dbb. de ruedo iiibbbbq. de manga sb. de largo de vasquiña bmii. y de ruedo bbbbqoii.
+  cs: |-
+    Svrchní šat a svrchní sukně z etamínu: látky po kastilské vaře vm. = 5½ vary, délka svrchního šatu bbs. = 2⅙ vary[^1], obvod bbbb. = 4 vary, rukáv qb. = ¾ vary, délka svrchní sukně bm. = 1½ vary, obvod bbbbt. = 4⅓ vary; po valencijské vaře v. = 5 var, délka svrchního šatu btt. = 1⅔ vary, obvod bbbtt. = 3⅔ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů, délka svrchní sukně bt. = 1⅓ vary, obvod sbbbb. = 3⅚ vary; po aragonské vaře vtt. = 5⅔ vary, délka svrchního šatu dbb. = 2 vary bez 1/12, obvod iiibbbbq. = 4¼ vary bez 3 prstů, rukáv sb. = ⅚ vary, délka svrchní sukně bmii. = 1½ vary a 2 prsty, obvod bbbbqoii. = 4⅜ vary a 2 prsty.
+- typ: odstavec
+  de: |-
+    Ropa de chamelote que tenga de bara de Castilla dxb. de largo sbb. de ruedo bbbb. y de manga qb. de bara de Valencia x. de largo btt. de ruedo qbbbb. y de manga iiiqqq. de bara de Aragon xbt. de largo dbb. de ruedo bbbbs. y de manga sb.
+  cs: |-
+    Svrchní šat z kamelotu {chamelote}: látky po kastilské vaře dxb. = 11 var bez 1/12, délka sbb. = 1⅚ vary, obvod bbbb. = 4 vary, rukáv qb. = ¾ vary; po valencijské vaře x. = 10 var, délka btt. = 1⅔ vary, obvod qbbbb. = 3¾ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů; po aragonské vaře xbt. = 11⅓ vary, délka dbb. = 2 vary bez 1/12, obvod bbbbs. = 4⅙ vary, rukáv sb. = ⅚ vary.
+- typ: odstavec
+  de: |-
+    Ropa y vasquiña de damasco que tengan de bara de Castilla xvbbb. y de largo la ropa sbb. de ruedo bbbb. y de manga qb. de largo la vasquiña bm. de ruedo bbbbt. de bara de Valencia xvbbm. de largo la ropa btt. de ruedo tbbbb. y de manga iiiqqq. de largo la vasquiña obm. y de ruedo bbbb. de bara de Aragon dbxx. de largo la ropa dbb. de ruedo dbbbbm. y de manga sb. de largo la vasquiña bttii. y de ruedo sv.
+  cs: |-
+    Svrchní šat a svrchní sukně z damašku {damasco}: látky po kastilské vaře xvbbb. = 18 var, délka svrchního šatu sbb. = 1⅚ vary, obvod bbbb. = 4 vary, rukáv qb. = ¾ vary, délka svrchní sukně bm. = 1½ vary, obvod bbbbt. = 4⅓ vary; po valencijské vaře xvbbm. = 17½ vary, délka svrchního šatu btt. = 1⅔ vary, obvod tbbbb. = 3⅔ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů, délka svrchní sukně obm. = 1⅜ vary, obvod bbbb. = 4 vary; po aragonské vaře dbxx. = 19 var bez 1/12, délka svrchního šatu dbb. = 2 vary bez 1/12, obvod dbbbbm. = 4½ vary bez 1/12, rukáv sb. = ⅚ vary, délka svrchní sukně bttii. = 1⅔ vary a 2 prsty, obvod sv. = 4⅚ vary.
+- typ: odstavec
+  de: |-
+    Ropa y vasquiña de terciopelo que tengan de bara de Castilla xvbb. de largo la ropa sbb. de ruedo bbbb. de manga qb. y de largo la vasquiña bm. de ruedo bbbbs. de bara de Valencia xvm. de largo la ropa btt. de ruedo tbbbb. y de manga iiiqqq. y de largo de vasquiña bqo. y de ruedo qbbbb. de bara de Aragon bxx. de largo la ropa dbb. de ruedo mv. de manga iiiqqq. de largo la vasquiña bttii. y de ruedo bbbbmd.
+  cs: |-
+    Svrchní šat a svrchní sukně ze sametu {terciopelo}: látky po kastilské vaře xvbb. = 17 var, délka svrchního šatu sbb. = 1⅚ vary, obvod bbbb. = 4 vary, rukáv qb. = ¾ vary, délka svrchní sukně bm. = 1½ vary, obvod bbbbs. = 4⅙ vary; po valencijské vaře xvm. = 15½ vary, délka svrchního šatu btt. = 1⅔ vary, obvod tbbbb. = 3⅔ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů, délka svrchní sukně bqo. = 1⅜ vary, obvod qbbbb. = 3¾ vary; po aragonské vaře bxx. = 19 var, délka svrchního šatu dbb. = 2 vary bez 1/12, obvod mv. = 4½ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů, délka svrchní sukně bttii. = 1⅔ vary a 2 prsty, obvod bbbbmd. = 4½ a 1/12 vary.
+- typ: odstavec
+  de: |-
+    Vaquero de raxa que tenga de bara de Castilla vm. de largo sbb. de manga btt. y de ruedo vbq. de bara de Valencia v. de largo btt. de manga bm. y de ruedo tvb. de bara de Aragon qvb. de largo dbb. de manga sbb. y de ruedo vbmd.
+  cs: |-
+    Přepásaný šat {Vaquero} z raše: látky po kastilské vaře vm. = 5½ vary, délka sbb. = 1⅚ vary, rukáv btt. = 1⅔ vary, obvod vbq. = 6¼ vary; po valencijské vaře v. = 5 var, délka btt. = 1⅔ vary, rukáv bm. = 1½ vary, obvod tvb. = 5⅔ vary; po aragonské vaře qvb. = 5¾ vary, délka dbb. = 2 vary bez 1/12, rukáv sbb. = 1⅚ vary, obvod vbmd. = 6½ a 1/12 vary.
+- typ: odstavec
+  de: |-
+    Saya grande de lanilla que tenga de bara de Castilla qxbbb. de largo de delantera bm. y de largo de falda bbb. de largo de manga qb. y de ruedo toda la saya dvbbb. de bara de Valencia xbb. de largo de delantera bqo. y de largo de falda qbbb. de manga iiiqqq. y de ruedo toda la saya vbbo. de bara de Aragon dxbbbb. de largo de delantera bttii. y de largo de falda bbbo. de manga sb. y de ruedo toda vbbbs.
+  cs: |-
+    Velké šaty {Saya grande} z vlněné látky {lanilla}: látky po kastilské vaře qxbbb. = 12¾ vary, délka předního dílu {delantera} bm. = 1½ vary, délka sukně {falda} bbb. = 3 vary, délka rukávu qb. = ¾ vary, obvod celých šatů dvbbb. = 8 var bez 1/12; po valencijské vaře xbb. = 12 var, délka předního dílu bqo. = 1⅜ vary, délka sukně qbbb. = 2¾ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů, obvod celých šatů vbbo. = 7⅛ vary; po aragonské vaře dxbbbb. = 14 var bez 1/12, délka předního dílu bttii. = 1⅔ vary a 2 prsty, délka sukně bbbo. = 3⅛ vary, rukáv sb. = ⅚ vary, obvod celých šatů vbbbs. = 8⅙ vary.
+poznamky:
+- n: 1
+  text: |-
+    Tak v tisku; u ostatních položek je kastilská délka svrchního šatu sbb. (1⅚ vary), patrně přesmyčka.

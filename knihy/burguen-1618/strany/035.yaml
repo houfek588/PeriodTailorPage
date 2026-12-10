@@ -1,0 +1,21 @@
+id: '035'
+list: '35'
+strana: recto
+sken: 97
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo y ropilla de raxa. ✠ Vm. | bms.
+  cs: |-
+    Krátký plášť {Ferreruelo} a svrchní kabátec {ropilla} z raše {raxa} (Vm. = 5½ vary | bms. = 1⅔ vary)
+- typ: obrazek
+  soubor: str_097_obr_1_ferreruelo_ropilla_raxa_35.jpg
+  popis: |-
+    Střihový plán krátkého pláště a svrchního kabátce z raše široké 1⅔ vary (spotřeba 5½ vary). Vlevo hlavní díl pláště s obloukem vyznačeným tečkovanou čarou, vpravo druhá polovina pláště a mezi nimi díly svrchního kabátce. Šifry a písmena v nákresu: BQO (1¼ a ⅛ vary – délka pláště), C, MD, T, QB, S, MI, SS, A.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo y ropilla de raxa que tenga de bara de Castilla cinco baras y media, y de largo bara quarta y ochauo, es necessario tender la raxa a lo largo; y de la parte de nuestra mano yzquierda sale el arbol deste ferreruelo, y de debaxo del arbol salen las haldas, cuello y mangas, espalda y collares, y del cabo de la raxa a la parte de nuestra mano derecha salen los quartos delanteros, y de las orillas salen las camas, y de la despuntadura del delantero del ferreruelo salen las pieças de las camas. Lleua de raxa de bara de Valencia cinco baras: y de bara de Aragon seys baras y quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento krátký plášť a svrchní kabátec z raše, na který je třeba pět a půl kastilské vary a na délku vara, čtvrt a osmina, je nutné rozprostřít raš podélně; po naší levé ruce vychází hlavní díl tohoto krátkého pláště, pod hlavním dílem vycházejí šosy {haldas}, límec a rukávy, zadní díl a límce, na konci raše po naší pravé ruce vycházejí přední díly, od okrajů látky vycházejí boční klíny {camas} a z odstřižku přední části krátkého pláště vycházejí přířezy bočních klínů. Raše se spotřebuje pět valencijských var, šest a čtvrt aragonské vary a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle téhož střihu.

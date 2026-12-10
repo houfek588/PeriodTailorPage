@@ -1,0 +1,38 @@
+id: '005'
+list: '5'
+strana: recto
+sken: 67
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_067_obr_1_ropilla_raxa_3x.jpg
+  popis: |-
+    Střihové plány tří svrchních kabátců (ropilla) z raše šíře 1⅔ vary, zleva se spotřebou 1¼ vary bez 1 prstu, 1¼ vary a 1½ vary. Díly (přední a zadní díly, rukávy, šosy, límec) jsou světlé, odpad šrafovaný; v dílech jsou šifry měr (např. qB, MI, MIII, O, S, qI, qII). Pod plány měřítko dělené čárkami s písmeny C, B, A.
+- typ: nadpis
+  uroven: 2
+  de: Raxa. ✠ ibq. | btt.
+  cs: Raš {Raxa} (ibq. = 1¼ vary bez 1 prstu | btt. = 1⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta ropilla de raxa de bara y quarta, menos vn dedo, es necessario guiarse por la traça. Tiene de raxa de bara de Valencia bara y ochauo: y de bara de Aragon bara quarta y dos dedos: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto svrchního kabátce {ropilla} z raše, na který je třeba vara a čtvrtina bez jednoho prstu, je nutné řídit se střihem {traça}. Podle valencijské vary je raše třeba vara a osmina, podle aragonské vary vara, čtvrtina a dva prsty a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Raxa. ✠ bq. | btt.
+  cs: Raš (bq. = 1¼ vary | btt. = 1⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta otra ropilla de raxa, que tenga de bara de Castilla bara y quarta, es necessario guiarse por la traça. Tiene de raxa de bara de Valencia bara y quarta, menos dos dedos: y de bara de Aragon bara y media, menos dos dedos: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras.
+  cs: |-
+    Pro vystřižení tohoto druhého svrchního kabátce z raše, na který je třeba po kastilské vaře vara a čtvrtina, je nutné řídit se střihem. Podle valencijské vary je raše třeba vara a čtvrtina bez dvou prstů, podle aragonské vary vara a půl bez dvou prstů a pro Katalánsko o polovinu méně než aragonských var. Vyjde to při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Raxa. ✠ bm. | btt.
+  cs: Raš (bm. = 1½ vary | btt. = 1⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta ropilla que tenga de bara de Castilla bara y media, es necessario tender la raxa a lo largo, y guiarse por la traça. Tiene de raxa de bara de Valencia bara quarta y ochauo: y de bara de Aragon bara y media y sesma: y de Cataluña la mitad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto svrchního kabátce, na který je třeba po kastilské vaře vara a půl, je nutné rozprostřít raš po délce a řídit se střihem. Podle valencijské vary je raše třeba vara, čtvrtina a osmina, podle aragonské vary vara, půl a šestina a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.

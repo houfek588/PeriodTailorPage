@@ -1,0 +1,24 @@
+id: '105'
+list: '101'
+strana: recto
+sken: 167
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Balandran de paño. ✠ V. | bb.
+  cs: Balandrán {Balandran} ze sukna (V. = 5 var | bb. = 2 vary)[^1]
+- typ: obrazek
+  soubor: str_167_obr_1_balandran_pano_1.jpg
+  popis: |-
+    Střihový plán balandránu ze sukna šíře 2 vary (spotřeba 5 var). Vlevo hlavní díl (A) narýsovaný obráceně, s tečkovanými liniemi a dvěma značkami ✠ v místech, kde se přišívají přední díly, vpravo druhá polovina hlavního dílu (A), kápě, přední díly a malé přířezy (O, T, TT, S, BS); zbytky šrafované. Šifra bqo (1⅜ vary) odpovídá délce z textu. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar este balandran de paño, que tenga de bara de Castilla cinco baras, y de largo bara quarta y ochauo, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol traçado al reues, y debaxo del arbol sale la capilla, y debaxo la capilla salen los quartos delanteros, los quales van apuntados y cosidos por la parte de adentro del ferreruelo en el endrecho que veran vnos punticos, de las orillas salen las camas, y vnas piecesillas arrimadas a ellas, que son de los quartos delanteros, y de la despuntadura delantera del ferreruelo sale el cuello, y de los medios salen recaudos. Lleua de paño de bara de Valencia quatro baras y dos tercias: y de bara de Aragon cinco baras y tercia: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto balandránu ze sukna, na který je třeba po kastilské vaře pět var a který je dlouhý varu, čtvrt a osminu, je nutné rozprostřít sukno podélně. Na straně po naší levé ruce vyjde hlavní díl {arbol} narýsovaný obráceně, pod hlavním dílem kápě {capilla} a pod kápí přední díly, které se přistehují a přišijí z vnitřní strany krátkého pláště {ferreruelo} v místě, kde uvidíte tečky; od okrajů látky vyjdou boční klíny {camas} a k nim přiložené malé přířezy, které patří k předním dílům, z předního odstřižku krátkého pláště límec a ze zbytků mezi díly drobné díly. Podle valencijské vary jsou sukna třeba čtyři vary a dvě třetiny, podle aragonské pět var a třetina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba foliace: vytištěno 101 místo 105 (viz pozn. u id 099).

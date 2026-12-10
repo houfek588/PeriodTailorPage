@@ -1,0 +1,36 @@
+id: '045'
+list: '45'
+strana: recto
+sken: 107
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_107_obr_1_capa_capilla_puntiaguda.jpg
+  popis: |-
+    Dva střihové plány plášťů se špičatou kápí ze sukna širokého 2 vary vedle sebe. Vlevo [1] plášť se „židovskou“ kápí ze 4 var: dvě poloviny pláště s obloukem vyznačeným tečkovanou čarou (A), vpravo kápě a klíny (C); šifry DBM (1½ vary bez dvanáctiny – délka pláště), OB (?), QB. Vpravo [2] krátký plášť se špičatou kápí ze 3⅓ vary: šifry BS (vara a šestina – délka pláště), O, OB (?), QB. Pod plánem je měřítko – tři vyobrazené vary (kastilská, valencijská a aragonská, viz [[023|fol. 23]]) označené C, B.
+- typ: nadpis
+  uroven: 2
+  de: Capa en capilla Iudia de paño. bbbb. | bb
+  cs: Plášť {Capa} se „židovskou“ kápí {capilla Iudia} ze sukna (bbbb. = 4 vary | bb = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta capa de paño en capilla puntiaguda, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo del arbol salen las camas, pieças de camas, y capilla. Lleua de paño de bara de Valencia tres baras y media y dozauo: y de Aragon quatro baras y ochauo : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento plášť ze sukna se špičatou kápí,[^1] je nutné rozprostřít sukno podélně; po naší levé ruce vychází hlavní díl a pod hlavním dílem vycházejí boční klíny {camas}, přířezy bočních klínů a kápě. Sukna se spotřebuje valencijskou varou tři a půl vary a dvanáctina, aragonskou čtyři vary a osmina a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle téhož střihu.
+- typ: nadpis
+  uroven: 2
+  de: Capa en capilla puntiaguda de paño. bbbt. | bb.
+  cs: Plášť se špičatou kápí {capilla puntiaguda} ze sukna (bbbt. = 3⅓ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta capa corta de paño con capilla puntiaguda, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo del arbol salen la capipilla y camas. Tiene de paño de bara de Valencia tres baras y dozauo : y de bara de Aragon tres baras y media : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento krátký plášť {capa corta} ze sukna se špičatou kápí, je nutné rozprostřít sukno podélně; po naší levé ruce vychází hlavní díl a pod hlavním dílem vycházejí kápě[^2] a boční klíny. Sukna je valencijskou varou tři vary a dvanáctina, aragonskou tři a půl vary a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle téhož střihu.
+poznamky:
+- n: 1
+  text: |-
+    Nadpis mluví o „židovské“ kápi (capilla Iudia), text o kápi špičaté (capilla puntiaguda) – jde o tutéž špičatou kápi.
+- n: 2
+  text: |-
+    Tisk „la capipilla“ (slabika zdvojená přes konec řádku) místo „la capilla“.

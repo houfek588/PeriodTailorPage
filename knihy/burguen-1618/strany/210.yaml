@@ -1,0 +1,24 @@
+id: '210'
+list: '210'
+strana: recto
+sken: 272
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Habito y capilla de paño para frayle de la Vitoria. Vbm. | sbb.
+  cs: Hábit {Habito} a kápě {capilla} ze sukna {paño} pro bratra „de la Vitoria“ [minimitu] (Vbm. = 6½ vary | sbb. = 1⅚ vary)
+- typ: obrazek
+  soubor: str_272_obr_1_habito_vitoria.jpg
+  popis: |-
+    Střihový plán minimitského hábitu a kápě ze sukna šíře 1⅚ vary rozprostřeného podélně: vlevo hlavní díl od přehybu s klíny od okrajů (šifra SBB = 1⅚ vary, délka hábitu), uprostřed rukávy a další klíny, vpravo na konci látky kápě. Další šifry ve fraktuře: mIII, mD, qo; písmena a, B, c, o. Šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar este habito y capilla de paño para frayle Minimo, que tenga de bara de Castilla seys baras y media, y de largo dos baras menos sesma, es necessario tender a lo largo el paño, y de la parte de nuestra mano yzquierda del lomo del paño sale el arbol, y de las orillas salen las nesgas delanteras y traseras, y de baxo del habito salen las mangas, y otras nesgas, y capilla del cabo del paño a la parte de nuestra mano drecha. Lleua de paño de bara de Valencia seys baras: y de bara de Aragon siete baras menos dozauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento hábit a kápi ze sukna pro bratra minimitu,[^1] na něž podle kastilské vary připadá šest a půl vary a jejichž délka je dvě vary bez šestiny, je třeba rozprostřít sukno podélně. Po naší levé ruce vyjde z přehybu sukna hlavní díl {arbol}, od okrajů přední a zadní klíny {nesgas}, pod hábitem rukávy a další klíny a na konci sukna po naší pravé ruce kápě. Sukna spotřebuje podle valencijské vary šest var, podle aragonské vary sedm var bez dvanáctiny a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    „Frayles de la Vitoria“ – ve Španělsku obvyklé označení minimitů (řád sv. Františka z Pauly), podle jejich konventu Panny Marie Vítězné (Nuestra Señora de la Victoria); text proto střídá „frayle de la Vitoria“ (nadpis) a „frayle Minimo“.

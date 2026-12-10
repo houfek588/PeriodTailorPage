@@ -1,0 +1,20 @@
+id: '121'
+list: '121'
+strana: recto
+sken: 183
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Garnacha de paño para Letrado. ✠ oV. | bb.
+  cs: Úřední plášť {Garnacha} ze sukna pro právníka (oV. = 4⅞ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_183_obr_1_garnacha_pano_letrado_1.jpg
+  popis: |-
+    Střihový plán úředního pláště pro právníka ze sukna šíře 2 vary (spotřeba 4⅞ vary). Zleva přední díly (A) se šifrou btt (1⅔ vary – délka pláště z textu), zadní díly (B) se šifrou dbtt, vpravo kápě a malá kápě, rukávy a drobné díly (A, T, SB, B, O); svisle šifry bmd a dbo; zbytky šrafované. Měřítko pod plánem je na skenu jen částečně patrné.
+- typ: odstavec
+  de: |-
+    Para cortar esta garnacha de paño para Letrado, que tenga de bara de Castilla cinco baras menos ochauo, y de largo bara y dos tercias, es necessario tender el paño a lo largo, y del lomo de la parte de nuestra mano yzquierda salen los quartos delanteros, y encima los quartos delanteros salen los quartos traseros, y encima los quartos traseros salen la capilla y capillica, y al cabo del paño a la parte de nuestra mano drecha salen las mangas, y de las orillas salen los cuchillos delanteros y traseros. Lleua de paño de bara de Valencia quatro baras y media: y de bara de Aragon cinco baras y ochauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto úředního pláště ze sukna pro právníka, na který je třeba po kastilské vaře pět var bez osminy a který je dlouhý varu a dvě třetiny, je nutné rozprostřít sukno podélně. Od přehybu {lomo} na straně po naší levé ruce vyjdou přední díly, nad předními díly zadní díly, nad zadními díly kápě {capilla} a malá kápě {capillica}, na konci sukna po naší pravé ruce rukávy a od okrajů látky přední a zadní klíny. Podle valencijské vary je sukna třeba čtyři vary a půl, podle aragonské pět var a osmina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

@@ -1,0 +1,102 @@
+# Nastavení celého webu (rozcestník, stránka „O projektu“, patička, texty čtečky). Po změně spusť: python -I nastroje/build.py
+# Prázdná šablona s popisem všech klíčů: projekt.example.yaml. Povinný je jen `nazev`; ostatní údaje,
+# které chybí nebo jsou prázdné, se na webu nevypíšou.
+
+nazev: Dobové krejčovství
+# Verze webu (MAJOR.MINOR.PATCH) – zobrazuje se v patičce všech stránek.
+# Kdy které číslo zvýšit: README.md, sekce „Verzování webu“.
+verze: '0.1.0'
+podtitul: české překlady krejčovských knih a střihů 14.–17. století
+# Veřejná adresa webu (pro canonical, Open Graph náhledy, sitemap.xml a robots.txt)
+url: https://houfek588.github.io/PeriodTailorPage
+# Jazyk a region obsahu webu pro Open Graph (og:locale)
+locale: cs_CZ
+# Jazyk originálu knihy, která nemá v kniha.yaml klíč `jazyk` (de, it, fr, la, es, nl, en, pl, cs…)
+vychozi_jazyk: es
+
+autor: Pavel Houfek
+email: houfek.pavel@gmail.com
+# Osobní sociální sítě autora – zobrazí se na stránce O projektu v části Autor (klíče jako u `socialni`)
+autor_socialni:
+  instagram: https://www.instagram.com/pavelthereenactor/
+
+# Skupina, pro kterou web vzniká (patička „pro skupinu …“, titulek ikon sítí). Nepovinné – bez ní se nic nevypíše.
+skupina:
+  nazev: Fähnlein Rattenschwanz
+  url: https://www.rattenschwanz.cz
+
+# Ikony sociálních sítí v hlavičce (stejné jako na webu skupiny). Ikony mají klíče facebook, instagram, youtube,
+# x (nebo twitter), github a web; jiný klíč se zobrazí jako textový odkaz s jeho názvem.
+socialni:
+  facebook: https://www.facebook.com/Praporec-Rattenschwanz-104892576268537
+  instagram: https://www.instagram.com/rattenschwanz_fahnlein/
+
+# Formulář „nahlásit chybu“ (Google Formuláře). Prázdné `odeslat` = odkazy otevřou e-mail jako dřív.
+# Identifikátory polí (entry.…) jsou vidět v odkazu „Získat předvyplněný odkaz“ v editoru formuláře.
+# Formulář nesmí vyžadovat přihlášení ani sbírat ověřené e-maily (jinak odeslání z webu nefunguje).
+formular:
+  # Formulář zatím není – odkazy „nahlásit chybu“ otevřou e-mail. (Formulář Vojenských manuálů sem nepřebírat.)
+  odeslat: ''
+  pole:
+    kniha: entry.769147632
+    strana: entry.1575778694
+    odkaz: entry.317437647
+    sporny: entry.2117547649
+    navrh: entry.162219030
+    vysvetleni: entry.567976945
+    email: entry.688763040
+  # Poznámka pod oknem „Nahlásit chybu“ v knize (kam se hlášení ukládá); prázdné = bez poznámky
+  poznamka: Hlášení se ukládá do Google Formulářů autora projektu.
+
+# Repozitář projektu – na stránce O projektu se objeví odkaz pro hlášení chyb přes GitHub (…/issues). Prázdné = bez odkazu.
+repozitar: 'https://github.com/houfek588/PeriodTailorPage'
+
+# Podpora projektu. Vyplň, co chceš zveřejnit; prázdné položky se nezobrazí.
+# Když nevyplníš nic, stránka vyzve k podpoře e-mailem.
+dar:
+  # Úvodní odstavec výzvy k podpoře (HTML povoleno)
+  vyzva: >-
+    Překlady vznikají ve volném čase a jejich zpracování (výpočetní kapacita pro AI, čas na ruční kontrolu,
+    případně tisk) něco stojí. Pokud vám edice pomáhá, ať při reenactmentu, studiu, výzkumu nebo vedení skupiny,
+    budu vděčný za jakýkoli příspěvek. Děkuji!
+  odkaz: ''          # např. https://ko-fi.com/… nebo https://www.paypal.me/…
+  odkaz_text: ''     # text tlačítka, např. „Podpořit přes Ko-fi“
+  ucet: '238643225/0600'           # číslo účtu pro převod, např. 123456789/0800
+  zprava: ''         # doporučená zpráva pro příjemce, např. „Dobove krejcovstvi“
+  qr: 'payment_qr.png'   # obrázek QR platby v nastroje/web/ (prázdné = bez QR)
+
+# ---- Texty webu (HTML povoleno). Prázdný text = odstavec se nevypíše.
+# Úvod a upozornění na rozcestníku (Knihovna); {{HLASENI}} = věta o hlášení chyb (formulář / e-mail výše).
+uvod: >-
+  Dvojjazyčné edice krejčovských knih a střihových příruček pozdního středověku a raného novověku: konstrukce
+  kabátců (dubletů), nohavic, plášťů a dalších oděvů, spotřeba látek a dobové míry. Originál podle digitalizace
+  a český překlad s poznámkami, věcným rejstříkem a odkazy na skeny.
+ai_upozorneni: >-
+  Překlady jsou zatím převážně <b>strojové (AI)</b> a postupně je kontroluje člověk. U každé strany je
+  vyznačeno, zda už byla ověřena. {{HLASENI}}
+  Více <a href="o-projektu.html">o projektu</a>.
+
+# Text stránky O projektu (HTML se zástupnými značkami, popis v hlavičce souboru). Chybí-li soubor,
+# stránka ukáže jen podporu projektu, autora a zdroje skenů.
+o_projektu: obsah/o-projektu.html
+
+# Popisy stránek pro vyhledávače a náhledy odkazů (meta description, og:description).
+# Zástupné značky: {nazev} název webu, {podtitul} podtitul (jinak název), {pocet} počet knih;
+# u knihy {nazev}, {autor}, {rok}, {autor_rok} („autor, rok“) – kniha s vlastním `popis` v kniha.yaml použije ten.
+seo:
+  index: '{podtitul}. Dvojjazyčné edice {pocet} krejčovských knih se střihy, věcným rejstříkem a odkazy na skeny.'
+  o_projektu: 'O projektu {nazev}: dvojjazyčné edice dobových krejčovských knih a střihů, metodika překladu, zdroje skenů a možnosti zapojení.'
+  hledani: 'Hledání v překladech i originálech všech {pocet} knih a společný glosář krejčovských termínů (oděvy, látky, míry) s výskyty v jednotlivých knihách.'
+  kniha: '{nazev} ({autor_rok}) – dvojjazyčná edice s českým překladem, střihy a věcným rejstříkem.'
+
+# Texty čtečky knihy (prostý text, bez HTML). Každý jde pro jednu knihu přepsat stejným klíčem v knihy/<kniha>/kniha.yaml
+# (prázdná hodnota '' text v té knize vypne).
+texty:
+  # patička knihy před odkazem „nahlaste chybu“
+  preklad_paticka: 'Překlad: AI s postupnou kontrolou člověkem'
+  # stránka „O edici“: původ překladu (před odkazem na hlášení chyb)
+  preklad_o_edici: Překlad vznikl převážně s pomocí AI a postupně ho kontroluje člověk – u každé strany je vyznačeno, zda už byla ověřena.
+  # stránka „O edici“: věta o pravopisu originálu (za kniha.yaml → zdroj_textu)
+  pravopis_poznamka: Zachovává dobový pravopis tisku.
+  # podnadpis věcného rejstříku knihy
+  rejstrik_podnadpis: Oděvy, látky, míry, střihové postupy, osoby a místa s odkazy do textu

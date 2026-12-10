@@ -1,0 +1,20 @@
+id: '020'
+list: '20'
+strana: recto
+sken: 82
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo de anascote. ✠ bX. | bt.
+  cs: Plášť {Manteo} z anaskotu {anascote} (bX. = 9 var | bt. = 1⅓ vary)
+- typ: obrazek
+  soubor: str_082_obr_1_manteo_anascote.jpg
+  popis: |-
+    Střihový plán pláště (manteo) z anaskotu šíře 1⅓ vary, látka rozložená nepřeložená: vlevo jedna polovina hlavního dílu (A), vpravo druhá polovina obráceně (B), obě s tečkovaně vyznačeným výkrojem krku a šiframi OBB (1⅞ vary); uprostřed boční klíny a límec, na koncích přířezy klínů (C). Pod plánem měřítko s písmeny C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo de anascote, que tenga de bara Castellana nueue baras, y de largo dos baras menos ochauo, es necessario tender a lo ancho y a lo largo el anascote, de modo que estè todo desdoblado; y de la parte de nuestra mano yzquierda sale el medio arbol, y de la otra parte a la parte de nuestra mano derecha sale el otro medio arbol trastrocado, como parece, y de los medios salen las camas, y cuello, y de los cabos salen las pieças de las camas. Tiene de bara de Valencia ocho baras y quarta: y de Aragon nueue baras media y ochauo: y de canas de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto pláště z anaskotu, na který je třeba po kastilské vaře devět var a který je dlouhý dvě vary bez osminy, je nutné anaskot rozprostřít na šíři i na délku, aby byl celý rozložený. Na straně po naší levé ruce vyjde polovina hlavního dílu {arbol}, na druhé straně, po naší pravé ruce, druhá polovina hlavního dílu obráceně {trastrocado}, jak je vidět; z prostředka vyjdou boční klíny {camas} a límec {cuello} a z konců přířezy {pieças} bočních klínů. Podle valencijské vary je třeba osm var a čtvrtina, podle aragonské devět var, půl a osmina a podle katalánských can {canas} o polovinu méně než aragonských var. Podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.

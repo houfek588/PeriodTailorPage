@@ -1,0 +1,26 @@
+id: p03r
+list: '[3] r'
+strana: recto
+sken: 13
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    POR comission del Señor Doctor Pedro Antonio Serra Canonigo del Asseo de Çaragoça, Oficial Ecclesiastico, y en lo espiritual, y temporal Vicario general de la ciudad y Arçobispado de Valencia, por el Illustrissimo y Reuerendissimo Señor mi señor Don fray Isidoro Aliaga del Consejo de su Magestad, &c. vi este libro, cuyo titulo es, Geometria y traça perteneciente al oficio de Sastres. Compuesto por Francisco dela Rocha Burguen, y no contiene cosa contra la santa Fe Catolica, ni buenas costumbres, y assi me parece se puede imprimir. En Valencia a 30. de Setiembre de 1617.
+  cs: |-
+    Z pověření pana doktora Pedra Antonia Serry, kanovníka zaragozské katedrály La Seo, církevního oficiála a ve věcech duchovních i světských generálního vikáře města a arcibiskupství valencijského [ustanoveného] nejjasnějším a nejdůstojnějším pánem, mým pánem, donem bratrem Isidorem Aliagou, členem Rady Jeho Veličenstva atd., jsem prohlédl tuto knihu, jejíž název zní Geometrie a střih příslušející k řemeslu krejčovskému, sepsanou Franciscem de la Rocha Burguen; neobsahuje nic proti svaté víře katolické ani dobrým mravům, a proto soudím, že může býti vytištěna. Ve Valencii dne 30. září 1617.
+- typ: odstavec
+  de: El Licenciado Domingo Abbad y Huerta.
+  cs: Licenciát Domingo Abbad y Huerta.
+- typ: odstavec
+  de: |-
+    NOS Pedro Antonio Serra Presbytero, Doctor en ambos drechos, Canonigo de la santa Iglesia Metropolitana de Çaragoça, y por el Illustrissimo y Reuerendissimo Señor Don fray Isidoro Aliaga por la gracia de Dios, y de la santa sede Apostolica, Arçobispo de Valencia, del Consejo de su Magestad, &c. en lo espiritual y temporal Oficial y Vicario general en la presente Ciudad, y diocesi de Valencia. Por quanto por orden y comision nuestra ha visto y reconocido el presente libro intitulado, Geometria y traça perteneciente al oficio de Sastres, compuesto por Francisco de la Rocha Burguen, el Licenciado Domingo Abbad y Huerta, y nos ha hecho relacion, que no ay en el cosa contra la santa Fe Catolica, ni buenas costumbres. Por tanto por tenor de las presentes, damos licencia y facultad, para que en la presente ciudad y Arçobispado se pueda imprimir. Dat. en el Palacio Arçobispal de Valencia a 2. de Octubre de 1617.
+  cs: |-
+    My, Pedro Antonio Serra, kněz, doktor obojího práva, kanovník svatého metropolitního kostela v Zaragoze a z ustanovení nejjasnějšího a nejdůstojnějšího pána dona bratra Isidora Aliagy, z milosti Boží a svatého stolce apoštolského arcibiskupa valencijského, člena Rady Jeho Veličenstva atd., oficiál a generální vikář ve věcech duchovních i světských v tomto městě a diecézi valencijské. Poněvadž z našeho příkazu a pověření prohlédl a posoudil tuto knihu nazvanou Geometrie a střih příslušející k řemeslu krejčovskému, sepsanou Franciscem de la Rocha Burguen, licenciát Domingo Abbad y Huerta a podal nám zprávu, že v ní není nic proti svaté víře katolické ani dobrým mravům, proto mocí této listiny udělujeme povolení a oprávnění, aby mohla býti vytištěna v tomto městě a arcibiskupství. Dáno v arcibiskupském paláci ve Valencii dne 2. října 1617.
+- typ: odstavec
+  de: El Doctor Serra Vicario general.
+  cs: Doktor Serra, generální vikář.
+- typ: odstavec
+  de: Vicente Perez Secretario.
+  cs: Vicente Perez, sekretář.

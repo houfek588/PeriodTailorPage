@@ -1,0 +1,24 @@
+id: '212'
+list: '212'
+strana: recto
+sken: 274
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Bandera de guerra. XXXbb | tt.
+  cs: Válečný prapor {Bandera} (XXXbb = 32 var | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_274_obr_1_bandera_guerra_1.jpg
+  popis: |-
+    Nákres praporu narýsovaného na podlaze: obdélník složený ze svislých pruhů (šíří) taftu, přes který jsou od rohu k rohu vedeny dvě úhlopříčky v podobě ondřejského kříže (čáry křídou, podle nichž se určují čtvrtiny praporu). Pod nákresem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar esta bandera de tafetan para Infanteria, es necessario saber la voluntad del largo y ancho que la quiere el Capitan, y alli determinara quanta seda sera menester. Si tendra de largo quinze quartas, y catorze de ancho, es necessario de seda veyntiocho baras, si a caso fueren pieças reportadas vnas con otras; y si a caso fuere vaziada, y reportadas pieças vnas encima de otras, segun fuere, sera menester juzgar lo demas que entrara en ella, porque a mi me ha sucedido hazer banderas que me han entrado veyntiquatro baras, y en otras veyntiseys, en otras veyntiocho, en otras treynta, yen otras treynta y quatro, yen otras treynta y seys, y hasta quarenta. Aduiertese que las banderas que van trepadas con pieças reportadas encima entra mucha mas seda: y si a caso fuere cada quarto de la bandera diferente de obra, se ha de hazer cada quarto de por si. Y es necessario para tomar la medida y traça delos dichos quartos, traçar primero vna bandera en el suelo del largo y ancho que ha de ser, y de esquina a esquina se dara vn xabon a modo de cruz, y
+  cs: |-
+    Chceme-li ustřihnout tento taftový {tafetan} prapor pro pěchotu, je třeba znát, jak dlouhý a jak široký si ho kapitán přeje, a podle toho se určí, kolik hedvábí bude potřeba. Bude-li mít na délku patnáct čtvrtí [vary] a na šířku čtrnáct, je třeba dvacet osm var hedvábí, jsou-li díly sesazeny jeden vedle druhého; bude-li však prapor prolamovaný a díly našité jeden přes druhý, bude třeba podle provedení odhadnout, kolik látky do něj půjde navíc. Stalo se mi totiž, že jsem dělal prapory, do nichž mi padlo dvacet čtyři var, do jiných dvacet šest, do jiných dvacet osm, do jiných třicet, do jiných třicet čtyři, do jiných třicet šest a až čtyřicet.[^1] Upozorňuji, že do praporů zdobených vykrajovanými díly našitými navrch padne mnohem víc hedvábí; a bude-li každá čtvrtina praporu jiného provedení, musí se každá čtvrtina dělat zvlášť. Abychom vzali míru a střih {traça} těchto čtvrtin, je nutné nejprve narýsovat na podlaze prapor v délce a šířce, jakou má mít, a od rohu k rohu vést krejčovskou křídou {xabon} čáru do kříže a
+poznamky:
+- n: 1
+  text: |-
+    Šifra v nadpisu XXXbb (32 var) neodpovídá vzorovému příkladu v textu (28 var pro prapor 15 × 14 čtvrtí); spotřeba praporu je podle autora proměnlivá (24–40 var). Hodnota v nadpisu zřejmě odpovídá vyobrazenému praporu.

@@ -1,0 +1,28 @@
+id: tab-09
+list: tabule 9
+strana: recto
+sken: 316
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa de seda de Pontifical para Arçobispo, con capiron. ✠ XXXVb. | tt.
+  cs: |-
+    Pontifikální svrchní šat {Ropa} z hedvábí {seda} pro arcibiskupa, s kápí {capiron} (XXXVb. = 36 var | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_316_obr_1_ropa_pontifical_arzobispo.jpg
+  popis: |-
+    Střihový plán pontifikálního šatu arcibiskupa s kápí (36 var hedvábí širokého ⅔ vary): devět pruhů látky položených pod sebou, přes které je u levého okraje veden velký obloukový obrys šatu (čára krejčovskou křídou) s body A, B, C, F, G, H; vpravo dole kápě (capirón) ze zbylého hedvábí. U levého okraje pruhů jsou šiframi zapsány jejich délky, mj. BB, BBqS, BBOIII, BBIII, OBB, TBB, IIIBM, BO; šrafované plošky jsou odpad. Text střihu je vsazen do pravé dolní části plánu.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de Pontifical de Arçobispo con su capiron, de tafetan carmesi, o morado carmesi, que tenga de bara de Castilla treynta y seys baras, y de largo dos baras, y de sacadura el cuello media bara, es necessario guiarse conforme se ve en la traça que van señalados todos los paños vnos baxo de otros que lleguen a termino de nueue paños, y passando vna raya de xabon sobre vna manta, yran hinchiendo de paños, o telas del modo que se ve traçado, y acabado de hinchir el dicho xabon, de la seda que sobra se cortara el capiron del modo que parece aqui figurado. Esta traça me pidio en mi examen Pedro Gonçalez en compañia de todos los demas veedores, y examinadores de Corte, y Villa de Madrid, con otros muchos Sastres de la Corte. Lleua de seda de bara de Valencia treynta tres baras y dos tercias: y de bara de Aragon treynta nueue baras menos sesma: y de Cataluña la metad menos de Isa baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto pontifikálního šatu arcibiskupa s jeho kápí z karmínového nebo karmínově fialového taftu {tafetan}, na který je třeba po kastilské vaře třicet šest var, na délku dvě vary a na výstřih {sacadura} krku půl vary, je nutné řídit se tím, co je vidět na střihu {traça}, kde jsou vyznačeny všechny pruhy látky[^1] jeden pod druhým, až jich je devět; a když se krejčovskou křídou {xabon} vede čára po pokrývce, vyplňuje se [obrys] pruhy neboli šířemi látky tak, jak je to narýsováno, a když je obrys narýsovaný křídou vyplněn, ze zbylého hedvábí se ustřihne kápě tak, jak je zde vyobrazena. Tento střih ode mne při mé mistrovské zkoušce {examen} žádal Pedro Gonçalez spolu se všemi ostatními ohledači {veedores} a zkoušejícími {examinadores} dvora a města Madridu a s mnoha dalšími krejčími dvora. Hedvábí se spotřebuje podle valencijské vary třicet tři vary a dvě třetiny, podle aragonské vary třicet devět var bez šestiny a pro Katalánsko o polovinu méně než aragonských var.[^2] Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    V tisku „paños“ – zde pruhy (šíře) hedvábí, ne sukno.
+- n: 2
+  text: |-
+    V tisku tiskovou chybou „Isa baras“ místo „las baras“.

@@ -1,0 +1,35 @@
+id: '191'
+list: '191'
+strana: recto
+sken: 253
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_253_obr_1_habitillo_estamena_nina.jpg
+  popis: |-
+    Dva střihové plány dívčího hábitku z etamínu rozprostřeného naplocho (šíře 2 vary bez 3 prstů). Vlevo: u přehybu přední díly, vedle nich zadní díly, límec, škapulíř, špičaté a přiléhavé rukávy. Vpravo: přední a zadní díly, široké rukávy, límec a škapulíř, u přehybu přiléhavé rukávy. V dílech jsou šifry rozměrů a písmena ve fraktuře (mj. B, TT, OB, qB, m, o); šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Habitillo de estameña para niña, de la Orden que les pareciere que sea. dbb | iiibb.
+  cs: |-
+    Dívčí hábitek {Habitillo} z etamínu, pro jakýkoli řád, který uznají za vhodný (dbb = 2 vary bez 1/12 | iiibb. = 2 vary bez 3 prstů)
+- typ: odstavec
+  de: |-
+    Para cortar este habitillo de estameña, que tenga de bara de Castilla dos baras menos dozauo, y de largo vna bara, es necessario tender la estameña a lo largo, y dela parte de nuestra mano yzquierda del lomo de la estameña salen los quartos delanteros, y arrimados a los quartos delanteros salen los quartos traseros, y cuello, escapulario, mangas con punta, y mangas justas, y de los medios recaudos de estameña para este habitico. Lleua de bara de Valencia dos baras menos quarta : y de bara de Aragon dos baras. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento hábitek z etamínu {estameña}, na nějž podle kastilské vary připadají dvě vary bez dvanáctiny a jehož délka je jedna vara, je třeba rozprostřít etamín podélně. Po naší levé ruce vyjdou z přehybu etamínu přední díly, hned vedle předních dílů zadní díly, límec, škapulíř {escapulario}, špičaté rukávy a přiléhavé rukávy a ze zbytků mezi díly drobné díly z etamínu pro tento hábitek. Spotřebuje podle valencijské vary dvě vary bez čtvrti a podle aragonské vary dvě vary.[^1] Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Habitillo de estameña para niña. dbb. | iiibb.
+  cs: Dívčí hábitek z etamínu (dbb. = 2 vary bez 1/12 | iiibb. = 2 vary bez 3 prstů)
+- typ: odstavec
+  de: |-
+    Para cortar este habitillo de estameña, que tenga de bara de Castilla dos baras menos dozauo, y de largo vna bara, es necessario tender la estameña a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros y traseros, mangas anchas, cuello, y escapulario, y del lomo de la estameña salen las mangas justas, y de los medios recaudos de estameña para dicho habitico. Lleua de bara de Valencia dos baras menos quarta : y de Aragon dos baras:y de Cataluña vna cana. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento hábitek z etamínu, na nějž podle kastilské vary připadají dvě vary bez dvanáctiny a jehož délka je jedna vara, je třeba rozprostřít etamín podélně. Po naší levé ruce vyjdou přední a zadní díly, široké rukávy, límec a škapulíř, z přehybu etamínu přiléhavé rukávy a ze zbytků mezi díly drobné díly z etamínu pro tento hábitek. Spotřebuje podle valencijské vary dvě vary bez čtvrti, podle aragonské dvě vary a pro Katalánsko jednu canu {cana}. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Sloupec [1] neuvádí přepočet pro Katalánsko; podle sloupce [2] by to byla jedna cana.

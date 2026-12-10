@@ -1,0 +1,21 @@
+id: '135'
+list: '135'
+strana: recto
+sken: 197
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Marlota y capellar de seda para juego de Cañas. ✠ X. | tt.
+  cs: |-
+    Hedvábná marlota {Marlota} a kápový plášť {capellar} pro hru s rákosovými kopími {juego de Cañas} (X. = 10 var | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_197_obr_1_marlota_capellar_canas.jpg
+  popis: |-
+    Střihový plán hedvábné marloty a kápového pláště (capellar) na látce široké ⅔ vary (spotřeba 10 var). Vlevo plášť s tečkovaně vyznačeným výkrojem (A, šifra Bq = 1¼ vary, délka pláště), dále přední díly marloty, boční klíny pláště, klíny a zadní díly (B, A, C; šifra BqO = 1⅜ vary, délka marloty), vpravo pravý rukáv a límec. Další šifry v nákresu: m, q, S, O, SB; šrafované plošky jsou odpad, pod plánem měřítko tří var (C, B, A).
+- typ: odstavec
+  de: |-
+    Para cortar esta marlota y capellar de seda para juego de Cañas, que tenga de bara de Castilla diez baras, y de largo el capellar bara y quarta, y la marlota bara quarta y ochauo, es necessario sacar y diuidir de la seda bara menos sesma para la manga drecha, porque no lleua mas de vna manga por causa de la adarga, y de la parte de nuestra mano yzquierda sale el capellar, y debaxo el capellar salen los quartos delanteros de la marlota, encima los quartos delanteros salen las camas del capellar, cuchillos delanteros, quartos traseros, y cuchillos traseros, y cuello, y de los medios salen recaudos. Lleua de seda de bara de Valencia nueue baras y sesma: y de bara de Aragon diez baras y media y tres dedos: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení této hedvábné marloty a kápového pláště pro hru s rákosovými kopími, na které je třeba podle kastilské vary deset var, přičemž plášť má na délku varu a čtvrt a marlota varu, čtvrt a osminu, je nutné oddělit z hedvábí varu bez šestiny na pravý rukáv, protože [marlota] má jen jeden rukáv kvůli štítu {adarga}; po naší levé ruce vychází plášť, pod pláštěm přední díly marloty, nad předními díly boční klíny {camas} pláště, přední klíny, zadní díly, zadní klíny a límec a ze zbytků mezi díly drobné díly. Hedvábí se spotřebuje podle valencijské vary devět var a šestina, podle aragonské vary deset a půl vary a tři prsty a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto střihu.

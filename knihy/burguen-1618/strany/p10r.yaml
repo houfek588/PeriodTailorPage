@@ -1,0 +1,65 @@
+id: p10r
+list: '[10] r'
+strana: recto
+sken: 27
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: vbbb. Con esto se ven ocho baras.
+  cs: vbbb. Tímto se vyjadřuje osm var.
+- typ: odstavec
+  de: bx. Con esta x. que lleua antes de si vna b. se señalan nueue baras.
+  cs: bx. Tímto x, které má před sebou jedno b, se označuje devět var.
+- typ: odstavec
+  de: x. Con esto se señalan diez baras.
+  cs: x. Tímto se označuje deset var.
+- typ: odstavec
+  de: xb. Con esto se señalan onze baras.
+  cs: xb. Tímto se označuje jedenáct var.
+- typ: odstavec
+  de: xbb. Con esto se ven doze baras.
+  cs: xbb. Tímto se vyjadřuje dvanáct var.
+- typ: odstavec
+  de: xbbb. Con esto se ven treze baras.
+  cs: xbbb. Tímto se vyjadřuje třináct var.
+- typ: odstavec
+  de: xbbbb. Con esto se ven catorze baras.
+  cs: xbbbb. Tímto se vyjadřuje čtrnáct var.
+- typ: odstavec
+  de: xv. Con esto se ven quinze baras.
+  cs: xv. Tímto se vyjadřuje patnáct var.
+- typ: odstavec
+  de: xvb. Con esto se ven diez y seys baras.
+  cs: xvb. Tímto se vyjadřuje šestnáct var.
+- typ: odstavec
+  de: xvbb. Con esto se señala diez y siete baras.
+  cs: xvbb. Tímto se označuje sedmnáct var.
+- typ: odstavec
+  de: xvbbb. Con esto se señala diez y ocho baras.
+  cs: xvbbb. Tímto se označuje osmnáct var.
+- typ: odstavec
+  de: bxx. Con esto se señalan diez y nueue baras.
+  cs: bxx. Tímto se označuje devatenáct var.
+- typ: odstavec
+  de: xx. Con esto se señalan veynte baras.
+  cs: xx. Tímto se označuje dvacet var.
+- typ: odstavec
+  de: |-
+    Finalmente todos los numeros menores que estan puestos antes, o despues de los mayores, los que estaran delante quieren dezir mas, y los detras menos.
+  cs: |-
+    Konečně všechna menší čísla, která jsou umístěna před většími nebo za nimi: ta, jež budou vpředu, znamenají více, a ta vzadu méně.[^1]
+- typ: odstavec
+  de: |-
+    Tambien es necessario hablar de la bara de geometria como se ha de entender, y como se ha de tomar la medida a grandes, y a pequeños; y assi mismo como se han de regir y gouernar los Sastres en sus casas quando quieren traçar en poco lugar qualquier genero de vestido, por lo que qualquier Sastre puede por geometria formar bara pequeña, o grande, y con reduzirla a sus quatro palmos, tercias, y señales, como los tiene la bara ordinaria, pueda traçar qualquier vestido, y traçandole poderle reduzir de aquella bara pequeña, o grande, a nuestra bara ordinaria.
+  cs: |-
+    Rovněž je nutné pohovořit o geometrické vaře {bara de geometria}, jak jí rozumět a jak brát míru velkým i malým lidem; a rovněž jak si mají krejčí počínat u sebe doma, když chtějí na malém prostoru narýsovat jakýkoli druh oděvu, neboť každý krejčí si může pomocí geometrie vytvořit malou či velkou varu, a když ji rozdělí na její čtyři dlaně, třetiny a značky, tak jak je má běžná vara, může narýsovat jakýkoli oděv a po narýsování jej pak převést z oné malé či velké vary na naši běžnou varu.
+- typ: odstavec
+  de: |-
+    Para cortar vn vestido a vna muger de ordinaria estatura, que tenga de largo dos baras menos sesma de bara de Castilla, es necessario dalle a la ropa diez y seys palmos de ruedo, y a la vasquiña bara y media de largo, y de ruedo diez y ocho palmos. Y si fuere de muger mas dispuesta en alto, y gruessa, es menester gouernarse por la geometria, que es tomando la medida a la muger del largo, y aquella medida reduzilla a que sea toda ella dos baras menos sesma de aquella bara mas larga geometrica, y no de la nuestra ordinaria; y de dicha medida sacar vna bara menos sesma de la dicha bara geometrica, y de la bara entera que queda,
+  cs: |-
+    Chceme-li ustřihnout šaty ženě běžné postavy, která měří na výšku dvě vary bez šestiny kastilské vary, je třeba dát svrchnímu šatu {ropa} šestnáct dlaní obvodu {ruedo} a svrchní sukni {vasquiña} půldruhé vary na délku a osmnáct dlaní obvodu. A půjde-li o ženu urostlejší do výšky i do šířky, je třeba řídit se geometrií, totiž vzít ženě míru délky a tuto míru převést tak, aby celá činila dvě vary bez šestiny oné delší geometrické vary, a nikoli naší běžné; a z řečené míry odečíst jednu varu bez šestiny řečené geometrické vary a ze zbývající celé vary
+poznamky:
+- n: 1
+  text: |-
+    „delante“ (vpředu) míní Burguen znaky zapsané za větším znakem (přičítají: xb = 11), „detras“ (vzadu) znaky před ním (odečítají: bx = 9, bxx = 19, qbbb = 2¾).

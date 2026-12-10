@@ -1,0 +1,21 @@
+id: '067'
+list: '67'
+strana: recto
+sken: 129
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Sotana de paño para clerigo. ✠ bbbm. | bb.
+  cs: |-
+    Sutana {Sotana} ze sukna pro duchovního (bbbm. = 3½ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_129_obr_1_sotana_pano_clerigo_2.jpg
+  popis: |-
+    Jiný střihový plán téže sutany pro duchovního na suknu šíře 2 vary rozprostřeném po délce (fol. 67): vlevo přední díly a límce, nad nimi přední klíny a rukávy, u okrajů zadní díly a zadní klíny; tečkované trojúhelníky s písmeny A a B, šrafované plochy jsou odpad. Šifry: SBB (1⅚ vary – délka sutany), qB (¾ vary), S (⅙ vary), O (⅛ vary). Pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar esta sotana de paño, que tenga de bara de Castilla tres baras y media, y de largo dos baras menos sesma, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros, y collares, y encima salen los cuchillos delanteros, y mangas, y de las orillas salen los quartos traseros, y cuchillos traseros, y de los medios recaudos para dicha sotana. Lleua de paño de bara de Valencia tres baras y quarta: y de bara de Aragon quatro baras menos quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení této sutany ze sukna, na kterou je třeba po kastilské vaře tři vary a půl a jež má na délku dvě vary bez šestiny, je nutné rozprostřít sukno po délce. Po naší levé ruce vycházejí přední díly {quartos delanteros} a límce {collares}, nad nimi přední klíny {cuchillos} a rukávy, od okrajů {orillas} zadní díly {quartos traseros} a zadní klíny a ze zbytků uprostřed drobné díly a doplňky {recaudos} pro tuto sutanu. Podle valencijské vary je sukna třeba tři vary a čtvrt, podle aragonské vary čtyři vary bez čtvrtiny a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto téhož střihu {traça} to vyjde při kterékoli z uvedených var.

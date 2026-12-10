@@ -1,0 +1,49 @@
+id: tab-05
+list: tabule 5
+strana: recto
+sken: 308
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo, garnacha, y ropilla de paño para Letrado. ✠ bXtt. | bb.
+  cs: |-
+    Krátký plášť {Ferreruelo}, úřední plášť {garnacha} a svrchní kabátec {ropilla} ze sukna pro právníka (bXtt. = 9⅔ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_308_obr_1_ferreruelo_garnacha_ropilla.jpg
+  popis: |-
+    Střihový plán k 1. střihu: krátký plášť (ferreruelo), úřední plášť (garnacha) a svrchní kabátec (ropilla) pro právníka ze sukna širokého 2 vary, rozprostřeného po délce (9⅔ vary). Vlevo díly úředního pláště s klíny, rukávy, kápí a kápičkou, uprostřed díly svrchního kabátce, vpravo hlavní díl krátkého pláště (oblouk vyznačený tečkami); šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, B, C, T, BM, BMC, SBB, SB, BB, BS, MIII, S, O, m; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo, garnacha, y ropilla de paño, que tenga de bara de Castilla nueue baras y dos tercias, y de largo el ferreruelo bara y media, y la garnacha dos baras menos sesma, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda salen los quartos traseros de la garnacha, cuchillos traseros y delanteros, mangas y pieças de mangas, pieças de camas, halda trasera, capillica de la garnacha, y capilla, quartos delanteros de ropilla, haldas delanteras, quartos delanteros de garnacha, camas de ferreruelo, quartos traseros de ropilla, y collares, arbol de ferreruelo del cabo del paño a la parte de nuestra mano drecha, y de la despuntadura trasera sale el cuello. Esta traça me pidio en mi examen Pedro Gonçalez veedor mayor de la Corte. Lleua de paño de bara de Valencia nueue baras menos sesma: y de bara de Aragon diez baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště, úředního pláště a svrchního kabátce ze sukna, na které je třeba po kastilské vaře devět var a dvě třetiny, přičemž krátký plášť má na délku varu a půl a úřední plášť dvě vary bez šestiny, je nutné rozprostřít sukno po délce. Na straně po naší levé ruce vyjdou zadní díly úředního pláště, zadní a přední klíny {cuchillos}, rukávy a přířezy {pieças} rukávů, přířezy bočních klínů {camas}, zadní šos {halda}, kápička {capillica} úředního pláště a kápě {capilla}, přední díly svrchního kabátce, přední šosy, přední díly úředního pláště, boční klíny krátkého pláště, zadní díly svrchního kabátce a límce {collares}, hlavní díl {arbol} krátkého pláště na konci sukna po naší pravé ruce a ze zadního odstřižku {despuntadura} vyjde límec {cuello}. Tento střih ode mne při mé mistrovské zkoušce {examen} žádal Pedro Gonçalez, vrchní ohledač {veedor mayor} dvora. Sukna se spotřebuje podle valencijské vary devět var bez šestiny, podle aragonské vary deset var a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo, ropilla, y calçon de seda. ✠ XVbbbm. | tt.
+  cs: |-
+    Krátký plášť, svrchní kabátec a kalhoty ke kolenům {calçon} z hedvábí {seda} (XVbbbm. = 18½ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_308_obr_2_ferreruelo_ropilla_calcon.jpg
+  popis: |-
+    Střihový plán ke 2. střihu: krátký plášť (ferreruelo), svrchní kabátec (ropilla) a kalhoty ke kolenům (calçon) z hedvábí širokého ⅔ vary, přeloženého na polovinu (18½ vary). Vlevo hlavní díl krátkého pláště (oblouky vyznačené tečkami), vpravo límce, šosy, boční klíny a podklíny, přední a zadní díly, límec, nohavice a rukávy; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, B, M, OBM, MII, MIII, SB, qB, TT, T, MS, S, O; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo, ropilla, y calçon de seda, que tenga de bara de Castilla diez y ocho baras y media, y de largo bara y media menos dozauo, es necessario trastrocar esta seda, por si acaso tuuiere flores, y doblar la metad de las baras encima la otra metad, a pelo y lauor, si lauor tuuiere, y de la parte de nuestra mano yzquierda sale el arbol de este ferreruelo, y debaxo salen collares, haldas traseras, camas de ferreruelo, haldas delanteras, socamas, quartos traseros, y delanteros, cuello de ferreruelo, calçones, y mangas, y de los medios salen recaudos para dicho vestido. Esta traça me pidio en mi examen Francisco de Soria Sastre de la Reyna nuestra señora, y veedor de la Corte. Lleua de seda de bara de Valencia diez y seys baras y media: y de bara de Aragon diez y nueue baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště, svrchního kabátce a kalhot ke kolenům z hedvábí, na které je třeba po kastilské vaře osmnáct var a půl a na délku vara a půl bez dvanáctiny, je nutné toto hedvábí obrátit {trastrocar} pro případ, že by mělo květy, a přeložit polovinu var přes druhou polovinu, po vlasu a po vzoru, má-li vzor. Na straně po naší levé ruce vyjde hlavní díl tohoto krátkého pláště a pod ním vyjdou límce, zadní šosy {haldas}, boční klíny krátkého pláště, přední šosy, podklíny {socamas}, zadní a přední díly, límec krátkého pláště, nohavice kalhot a rukávy a ze zbytků mezi díly drobné díly {recaudos} pro tento oděv. Tento střih ode mne při mé zkoušce žádal Francisco de Soria, krejčí královny, naší paní, a ohledač dvora. Hedvábí se spotřebuje podle valencijské vary šestnáct var a půl, podle aragonské vary devatenáct var a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Bohemio, calçon, y ropilla de terciopelo todo a flores. ✠ XV. | tt.
+  cs: |-
+    Český plášť {Bohemio}, kalhoty ke kolenům a svrchní kabátec z květovaného sametu {terciopelo} (XV. = 15 var | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_308_obr_3_bohemio_calcon_ropilla.jpg
+  popis: |-
+    Střihový plán ke 3. střihu: český plášť (bohemio), kalhoty ke kolenům (calçon) a svrchní kabátec (ropilla) z květovaného sametu širokého ⅔ vary, přeloženého na polovinu (15 var). Vlevo hlavní díl českého pláště (oblouk vyznačený tečkami), dál klíny, límec, přední a zadní díly, šosy, rukávy a nohavice; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, B, a, C, S, T, BM, SB, qB, TT, MIII, qo, m, o; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar este bohemio, calçon, y ropilla de terciopelo todo a flores, que tenga de bara de Castilla quinze baras, y de largo el bohemio vna bara, es necessario trastrocar dicha seda, y doblar la mitad de las baras sobre la otra metad, a pelo y lauor si lauor tuuiere, y de la parte de nuestra mano drecha sale el arbol de este bohemio, y collares de ropilla, y encima salen los cuchillos delanteros de los quartos delanteros del bohemio, camas del bohemio, cuello, quartos delanteros, haldas traseras de ropilla, mangas, el vn calçon, quartos delanteros, y traseros de ropilla; y del cabo de la seda a la parte de nuestra mano yzquierda sale el otro calçon, y de los medios salen recaudos para dicho vestido. Esta traça me pidio en mi examen en Madrid Francisco de Tauira veedor mayor de la Villa de Madrid. Lleua de seda de bara Valenciana catorze baras: y de bara de Aragon diez y seys baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto českého pláště, kalhot ke kolenům a svrchního kabátce z květovaného sametu, na které je třeba po kastilské vaře patnáct var, přičemž český plášť má na délku jednu varu, je nutné toto hedvábí obrátit a přeložit polovinu var na druhou polovinu, po vlasu a po vzoru, má-li vzor. Na straně po naší pravé ruce vyjde hlavní díl tohoto českého pláště a límce svrchního kabátce a nad nimi vyjdou přední klíny předních dílů českého pláště, boční klíny českého pláště, límec, přední díly, zadní šosy svrchního kabátce, rukávy, jedna nohavice kalhot a přední a zadní díly svrchního kabátce; na konci hedvábí po naší levé ruce vyjde druhá nohavice a ze zbytků mezi díly drobné díly pro tento oděv. Tento střih ode mne při mé zkoušce v Madridu žádal Francisco de Tauira, vrchní ohledač města Madridu. Hedvábí se spotřebuje podle valencijské vary čtrnáct var, podle aragonské vary šestnáct var a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

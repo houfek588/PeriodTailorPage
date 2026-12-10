@@ -1,0 +1,587 @@
+# Sdílený pojmový glosář (1. vrstva – viz GLOSAR.md).
+# Jazykové tvary originálu jsou v glosar/jazyky/<jazyk>.yaml, knižní specifika v knihy/<slug>/glosar.yaml.
+
+kategorie:
+  odevy: Oděvy
+  dily: Části oděvu
+  latky: Látky a materiály
+  strih: Střih a postupy
+  miry: Míry, váhy a mince
+  remeslo: Řemeslo, cechy a úřady
+  osoby: Osoby
+  mista: Místa a národy
+hesla:
+- id: anaskot
+  cs: anaskot
+  kategorie: latky
+  hledat:
+  - \banaskot\w*
+  pozn: |-
+    Anascote – lehká keprová vlněná tkanina (z Hondschoote ve Flandrech), na řeholní oděvy.
+- id: aragonie
+  cs: Aragonie
+  kategorie: mista
+  hledat:
+  - \baragon\w*
+- id: atlas
+  cs: atlas
+  kategorie: latky
+  hledat:
+  - \batlas\w*
+- id: bajeta
+  cs: bajeta
+  kategorie: latky
+  hledat:
+  - \bbajet\w*
+  nepouzivat:
+  - flanel
+  pozn: Bayeta – řídká měkká vlněná tkanina (smuteční a řeholní oděvy).
+- id: balandran
+  cs: balandrán
+  kategorie: odevy
+  hledat:
+  - \bbalandr\w*
+  pozn: Balandrán – volný svrchní plášť s rukávy (např. duchovních).
+- id: bocni-klin
+  cs: boční klín
+  kategorie: dily
+  pozn: |-
+    Cama – boční klín pláště nebo sukně (rozšíření do kruhu); odlišný od klínu (cuchillo).
+- id: cana
+  cs: cana
+  kategorie: miry
+  hledat:
+  - \bcan(a|y)\b
+  pozn: |-
+    Cana – katalánská délková míra; Burguen počítá pro Katalánsko polovinu aragonských var.
+- id: cesky-plast
+  cs: český plášť
+  kategorie: odevy
+  pozn: |-
+    Bohemio – krátký plášť s rukávy a límcem („český“), dvorská móda 16. stol.
+- id: cordellate
+  cs: cordellate
+  kategorie: latky
+  pozn: Cordellate – hrubší vlněná tkanina s keprovým žebrem.
+- id: ctvrtina
+  cs: čtvrt (vary)
+  kategorie: miry
+  pozn: 'Quarta – čtvrtina vary = dlaň (12 prstů); pozor: quarto = díl oděvu.'
+- id: dalmatika
+  cs: dalmatika
+  kategorie: odevy
+  hledat:
+  - \bdalmatik\w*
+- id: damasek
+  cs: damašek
+  kategorie: latky
+  hledat:
+  - \bdamaš\w*
+- id: dlan
+  cs: dlaň
+  kategorie: miry
+  hledat:
+  - \bdla(ň|ně|ní|ním)\b
+  pozn: Palmo – dlaň, čtvrtina vary (12 prstů).
+- id: domaci-zupan
+  cs: domácí župan
+  kategorie: odevy
+  hledat:
+  - \bžupan\w*
+  pozn: |-
+    Ropa de levantar – domácí šat, župan; ropa turca – župan „turecký“ střihem.
+- id: drobne-dily
+  cs: drobné díly a doplňky
+  kategorie: dily
+  pozn: |-
+    Recaudos – drobné díly (podšívkové kousky, poutka, lemy) vycházející ze zbytků látky.
+- id: dvanactina
+  cs: dvanáctina
+  kategorie: miry
+  pozn: Dozavo – dvanáctina vary (4 prsty).
+- id: etamin
+  cs: etamín
+  kategorie: latky
+  hledat:
+  - \betamín\w*
+  pozn: Estameña – řídká vlněná tkanina z česané příze (řeholní oděvy).
+- id: galerilla
+  cs: galerilla
+  kategorie: odevy
+  pozn: Galerilla – krátký ženský svrchní šat; přesný význam nejistý.
+- id: habit
+  cs: hábit
+  kategorie: odevy
+  hledat:
+  - \bhábit\w*
+- id: hedvabi
+  cs: hedvábí
+  kategorie: latky
+  hledat:
+  - \bhedváb\w*
+- id: hlavni-dil
+  cs: hlavní díl
+  kategorie: dily
+  pozn: |-
+    Arbol – hlavní (zadní) díl pláště, sutany nebo taláru, z něhož se ostatní díly odvozují.
+- id: hra-s-rakosy
+  cs: hra s rákosovými kopími
+  kategorie: remeslo
+  pozn: |-
+    Juego de cañas – jezdecká hra (turnaj) s rákosovými oštěpy maurského původu; pro ni se šily zvláštní šaty a čabraky.
+- id: hrube-sukno
+  cs: hrubé sukno (sayal)
+  kategorie: latky
+- id: kabatec
+  cs: kabátec
+  kategorie: odevy
+  hledat:
+  - \bkabát(e)?c\w*
+  nepouzivat:
+  - dublet
+  pozn: |-
+    Jubón – přiléhavý, vycpávaný kabátec (dublet) s rukávy, nošený přímo na košili; základní vrchní oděv muže i ženy.
+- id: kabatecnik
+  cs: kabátečník
+  kategorie: remeslo
+  hledat:
+  - \bkabátečník\w*
+  pozn: Jubetero – řemeslník šijící kabátce (jubones).
+- id: kalhoty-ke-kolenum
+  cs: kalhoty ke kolenům
+  kategorie: odevy
+  pozn: Calzón – kalhoty sahající ke kolenům nebo pod ně, užší než greguescos.
+- id: kamelot
+  cs: kamelot
+  kategorie: latky
+  hledat:
+  - \bkamelot\w*
+  pozn: |-
+    Chamelote – kamelot, tkanina z velbloudí nebo kozí srsti, často s hedvábím.
+- id: kape
+  cs: kápě
+  kategorie: odevy
+  hledat:
+  - \bkáp(ě|í)\b
+  pozn: Capilla – kápě (kapuce) pláště.
+- id: kapicka
+  cs: kápička
+  kategorie: dily
+  hledat:
+  - \bkápičk\w*
+- id: kapot
+  cs: kapot
+  kategorie: odevy
+  hledat:
+  - \bkapot\w*
+  pozn: |-
+    Capote – plášť s kapucí, cestovní a do nečasu; capote de galera = galejní kapot.
+- id: kapuce
+  cs: kapuce
+  kategorie: odevy
+  pozn: Caperuza – samostatná kapuce (odlišná od kápě pláště, capilla).
+- id: kastilie
+  cs: Kastilie
+  kategorie: mista
+  hledat:
+  - \bkastil\w*
+- id: kasule
+  cs: kasule
+  kategorie: odevy
+  hledat:
+  - \bkasul\w*
+  nepouzivat:
+  - ornát
+- id: katalanie
+  cs: Katalánsko
+  kategorie: mista
+  hledat:
+  - \bkatalán\w*
+  nepouzivat:
+  - Katalánie
+- id: kazajka
+  cs: kazajka (cuera)
+  kategorie: odevy
+  pozn: |-
+    Cuera – krátký kabátec nebo kazajka, původně kožená; u ženských šatů (saya) živůtek.
+- id: klin
+  cs: klín
+  kategorie: dily
+  pozn: Cuchillo – klín (trojúhelníkový díl) rozšiřující plášť nebo sukni.
+- id: kozisek
+  cs: kožíšek (pellico)
+  kategorie: odevy
+- id: kratky-plast
+  cs: krátký plášť
+  kategorie: odevy
+  pozn: |-
+    Ferreruelo – krátký kruhový plášť bez kápě, jen s límcem; běžný mužský plášť španělské módy.
+- id: kratky-plast-capa
+  cs: krátký plášť (capa corta)
+  kategorie: odevy
+- id: krejci
+  cs: krejčí
+  kategorie: remeslo
+  hledat:
+  - \bkrejč(í|ích|ím|ími)\b
+- id: krejcovska-krida
+  cs: krejčovská křída
+  kategorie: strih
+  pozn: |-
+    Xabón (jabón de sastre) – mastek („krejčovské mýdlo“) ke kreslení na látku.
+- id: kukla
+  cs: kukla
+  kategorie: odevy
+- id: lanilla
+  cs: vlněná látka (lanilla)
+  kategorie: latky
+  pozn: Lanilla – lehká jemná vlněná tkanina.
+- id: lemovka
+  cs: lemovka
+  kategorie: dily
+  hledat:
+  - \blemovk\w*
+- id: limec
+  cs: límec
+  kategorie: dily
+- id: madrid
+  cs: Madrid
+  kategorie: mista
+  hledat:
+  - \bmadrid\w*
+- id: manteo
+  cs: plášť (manteo)
+  kategorie: odevy
+  pozn: |-
+    Manteo – 1. dlouhý plášť duchovních a studentů s úzkým límcem; 2. u žen spodní sukně (manteo rodado, jinde faldellín). Význam podle kontextu.
+- id: manto
+  cs: plášť (manto)
+  kategorie: odevy
+  pozn: |-
+    Manto – dlouhý plášť, zejména řádový (rytířských řádů) nebo ženský přehoz.
+- id: maravedi
+  cs: maravedí
+  kategorie: miry
+  hledat:
+  - \bmaraved\w*
+- id: mistrovska-zkouska
+  cs: mistrovská zkouška
+  kategorie: remeslo
+- id: mistrovsky-list
+  cs: mistrovský list
+  kategorie: remeslo
+  pozn: Carta de examen – listina o vykonané mistrovské zkoušce.
+- id: mnissky-sat
+  cs: mnišský šat
+  kategorie: odevy
+  pozn: Mongil – černý šat jeptišek a vdov se širokými rukávy.
+- id: moceta
+  cs: moceta
+  kategorie: odevy
+  hledat:
+  - \bmocet\w*
+  pozn: Museta – krátká pelerínka přes ramena (biskupové, kanovníci).
+- id: nabirane-kalhoty
+  cs: nabírané kalhoty
+  kategorie: odevy
+  pozn: Balones – krátké, silně vycpané a nabírané (balonové) kalhoty.
+- id: nesga
+  cs: klín (nesga)
+  kategorie: dily
+- id: obratit-latku
+  cs: obrátit (látku)
+  kategorie: strih
+  pozn: |-
+    Trastrocar – obrátit látku (díly kladené protisměrně), aby vzor nebo vlas šel u všech dílů stejně.
+- id: odstrizek
+  cs: odstřižek
+  kategorie: strih
+  hledat:
+  - \bodstřiž\w*
+  pozn: |-
+    Despuntadura – odstřižený roh či konec látky, z něhož ještě vychází menší díl (často límec).
+- id: ohledac
+  cs: ohledač (cechovní)
+  kategorie: remeslo
+  pozn: |-
+    Veedor – cechovní ohledač, dozorce řemesla; spolu se zkoušejícími (examinadores) zkoušel mistry.
+- id: okraj-latky
+  cs: okraj látky
+  kategorie: strih
+- id: osmina
+  cs: osmina
+  kategorie: miry
+  pozn: Ochavo – osmina vary (6 prstů).
+- id: plast
+  cs: plášť
+  kategorie: odevy
+  pozn: Capa – plášť, obvykle s kápí nebo kapucí (capilla).
+- id: plast-s-kapuci
+  cs: plášť s kapucí
+  kategorie: odevy
+  pozn: Gabán – plášť s kapucí a rukávy.
+- id: plastik
+  cs: pláštík
+  kategorie: odevy
+  hledat:
+  - \bpláštík\w*
+- id: platno
+  cs: plátno
+  kategorie: latky
+  hledat:
+  - \bplátn\w*
+- id: pluvial
+  cs: pluviál
+  kategorie: odevy
+  hledat:
+  - \bpluviál\w*
+- id: podklin
+  cs: podklín
+  kategorie: dily
+  hledat:
+  - \bpodklín\w*
+  pozn: |-
+    Recuchillo a socama – menší klín vsazený pod klín (cuchillo) nebo boční klín (cama); v textu je rozliší termín v závorce.
+- id: polotalar
+  cs: polotalár
+  kategorie: odevy
+  hledat:
+  - \bpolotalár\w*
+- id: postroj
+  cs: koňský postroj (čabraka)
+  kategorie: odevy
+  pozn: Adreço de cauallo – hedvábný potah a výstroj koně pro turnaje a hry.
+- id: prapor
+  cs: prapor
+  kategorie: odevy
+  hledat:
+  - \bprapor\w*
+- id: predni-dil
+  cs: přední díl
+  kategorie: dily
+- id: prehoz
+  cs: přehoz (reboziño)
+  kategorie: odevy
+  pozn: Reboziño – přehoz přes hlavu a ramena.
+- id: prehyb
+  cs: přehyb
+  kategorie: strih
+  hledat:
+  - \bpřehyb\w*
+- id: prepasany-sat
+  cs: přepásaný šat
+  kategorie: odevy
+  pozn: Vaquero – dlouhý šat se šosy, u dětí a žen; přepásaný.
+- id: prirez
+  cs: přířez
+  kategorie: dily
+- id: prisezni
+  cs: přísežný
+  kategorie: remeslo
+  hledat:
+  - \bpřísežn\w*
+  nepouzivat:
+  - konšel
+  pozn: |-
+    Jurado – přísežný, člen městské rady (ve Valencii jurats, v Kastilii zástupci obce).
+- id: prst
+  cs: prst
+  kategorie: miry
+  pozn: Dedo – prst, 1/48 vary.
+- id: prymky
+  cs: prýmky
+  kategorie: strih
+  hledat:
+  - \bprým\w*
+- id: radni
+  cs: radní (veinticuatro)
+  kategorie: remeslo
+  pozn: Veinticuatro – radní městské rady v Andalusii (Sevilla, Córdoba…).
+- id: ramenni-dilek
+  cs: ramenní dílek
+  kategorie: dily
+  pozn: Ombrillos – ramenní dílky (výztuž či lemování ramene) řeholních šatů.
+- id: ras
+  cs: raš
+  kategorie: latky
+  hledat:
+  - \braš\w*
+  nepouzivat:
+  - raže
+  pozn: |-
+    Raxa – hustá vlněná tkanina (raš, z francouzského Arras), lehčí než sukno.
+- id: rimsky-sat
+  cs: římský šat
+  kategorie: odevy
+- id: ruedo
+  cs: obvod (spodní lem)
+  kategorie: dily
+  pozn: Ruedo – obvod spodního okraje pláště nebo sukně.
+- id: rukav
+  cs: rukáv
+  kategorie: dily
+- id: samet
+  cs: samet
+  kategorie: latky
+  hledat:
+  - \bsamet\w*
+- id: sarlat
+  cs: šarlat
+  kategorie: latky
+  hledat:
+  - \bšarlat\w*
+  pozn: Grana – sukno barvené červcem (šarlat), drahé červené sukno.
+- id: saty-saya
+  cs: šaty (saya)
+  kategorie: odevy
+  pozn: |-
+    Saya – ženský šat (živůtek se sukní); saya grande = slavnostní šaty s vlečkou.
+- id: sayo
+  cs: kabát (sayo)
+  kategorie: odevy
+  pozn: Sayo – starší volný kabát se šosy, přes jubón.
+- id: sestina
+  cs: šestina
+  kategorie: miry
+  pozn: Sesma – šestina vary (8 prstů).
+- id: siroke-kalhoty
+  cs: široké kalhoty
+  kategorie: odevy
+  pozn: Greguescos – široké, ke kolenům zúžené kalhoty („řecké“).
+- id: skapulir
+  cs: škapulíř
+  kategorie: odevy
+  hledat:
+  - \bškapulíř\w*
+- id: slavnostni-kape
+  cs: kápě (capirón)
+  kategorie: odevy
+- id: sos
+  cs: šos
+  kategorie: dily
+  hledat:
+  - \bšos\w*
+  pozn: |-
+    Falda / halda – šos, dolní díl oděvu pod pasem; u obřadních a řeholních oděvů vlečka, u ženských šatů sukně (překlad podle souvislosti).
+- id: spodni-sukne
+  cs: spodní sukně
+  kategorie: odevy
+- id: stanovena-sire
+  cs: stanovená šíře
+  kategorie: miry
+  pozn: |-
+    „De marca“ – látka stanovené (předepsané, obvyklé) šíře; převodní tabulky přepočítávají délku mezi látkami různé šíře.
+- id: strih
+  cs: střih (střihový plán)
+  kategorie: strih
+  hledat:
+  - \bstřih\w*
+  pozn: |-
+    Traça – střih, nákres rozvržení dílů oděvu na látce; zároveň Burguenův název pro jednotlivé střihové plány.
+- id: sukno
+  cs: sukno
+  kategorie: latky
+  hledat:
+  - \bsukn(o|a|u|em|ech|y)\b
+  pozn: Paño – valchované vlněné sukno.
+- id: sutana
+  cs: sutana
+  kategorie: odevy
+  hledat:
+  - \bsutan\w*
+  pozn: Sotana – dlouhý spodní oděv duchovních.
+- id: sutanka
+  cs: krátká sutana
+  kategorie: odevy
+  pozn: Sotanilla – krátká sutana (studenti, ministranti).
+- id: svrchni-kabatec
+  cs: svrchní kabátec
+  kategorie: odevy
+  pozn: |-
+    Ropilla – krátký svrchní kabátec se šosy, nošený přes jubón, často s ozdobnými visutými rukávy.
+- id: svrchni-limec
+  cs: svrchní límec
+  kategorie: dily
+- id: svrchni-sat
+  cs: svrchní šat
+  kategorie: odevy
+  pozn: Ropa – dlouhý svrchní šat (mužský i ženský), přes ostatní oděv.
+- id: svrchni-sukne
+  cs: svrchní sukně
+  kategorie: odevy
+  pozn: |-
+    Basquiña (vasquiña) – svrchní sukně, nošená ženami při vycházení z domu.
+- id: tablas
+  cs: přeložky (tablas)
+  kategorie: dily
+- id: taft
+  cs: taft
+  kategorie: latky
+  hledat:
+  - \btaft\w*
+- id: talar
+  cs: talár
+  kategorie: odevy
+  hledat:
+  - \btalár\w*
+  pozn: |-
+    Loba – dlouhý uzavřený svrchní oděv duchovních a studentů; media loba = polotalár.
+- id: talle
+  cs: tělo (délka těla)
+  kategorie: dily
+  pozn: Talle – délka a díl těla (od ramen k pasu).
+- id: tretina
+  cs: třetina
+  kategorie: miry
+  pozn: Tercia – třetina vary (16 prstů).
+- id: tudesquillo
+  cs: německý kabát
+  kategorie: odevy
+- id: tunicela
+  cs: tunicela
+  kategorie: odevy
+- id: uredni-plast
+  cs: úřední plášť
+  kategorie: odevy
+  pozn: |-
+    Garnacha – dlouhý svrchní šat s volnými rukávy, úřední oděv soudců a právníků (letrados).
+- id: valencie
+  cs: Valencie
+  kategorie: mista
+  hledat:
+  - \bvalenci\w*
+- id: vara
+  cs: vara
+  kategorie: miry
+  hledat:
+  - \bvar(a|y|u|ou|ách|ám|ami)?\b
+  nepouzivat:
+  - loket
+  pozn: |-
+    Vara – délková míra; kastilská vara ≈ 83,6 cm, valencijská o dvanáctinu delší (12 valencijských = 13 kastilských), aragonská ≈ 77 cm. Dělí se na 4 dlaně (palmos) a 48 prstů.
+- id: vykroj
+  cs: výkroj
+  kategorie: strih
+- id: zada
+  cs: záda
+  kategorie: dily
+- id: zadni-dil
+  cs: zadní díl
+  kategorie: dily
+- id: zaragueles
+  cs: zaragüelles
+  kategorie: odevy
+  pozn: |-
+    Zaragüelles – široké řasené kalhoty (původně maurské), v 16.–17. stol. i plátěné spodky.
+- id: zbrojni-rukav
+  cs: zbrojní rukáv
+  kategorie: dily
+  pozn: Manga de armar – rukáv kabátce upravený k nošení pod zbrojí.
+- id: zkousejici
+  cs: zkoušející
+  kategorie: remeslo
+- id: zlatohlav
+  cs: zlatohlav
+  kategorie: latky
+  hledat:
+  - \bzlatohlav\w*

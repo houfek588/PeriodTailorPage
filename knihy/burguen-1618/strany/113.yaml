@@ -1,0 +1,24 @@
+id: '113'
+list: '113'
+strana: recto
+sken: 175
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capote galan de paño. ✠ tbbbb. | bb.
+  cs: Parádní kapot {Capote galan} ze sukna (tbbbb. = 3⅔ vary | bb. = 2 vary)[^1]
+- typ: obrazek
+  soubor: str_175_obr_1_capote_galan_pano.jpg
+  popis: |-
+    Střihový plán parádního kapotu ze sukna šíře 2 vary (spotřeba 3⅔ vary). Vlevo hlavní díl (A) s tečkovanou linií a šiframi bbo a bqd (1⅓ vary – délka kapotu z textu), uprostřed a vpravo dva vějíře skládaných šosů (T, BO, O) a klíny, vpravo dole druhá část hlavního dílu (A); zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar este capote galan de paño, que tenga de bara de Castilla quatro baras menos tercia, y de largo bara quarta y dozauo, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol trasero y delantero, y en medio de los lados salen vnos faldones que van pegados al derredor de la sacadura del capote, y debaxo salen los cuchillos traseros, y de las orillas salen las mangas, y de la despuntadura de la trasera sale el cuello. Este capote suele yr guarnecido de passamanos como parece aqui figurado, y es muy galan vestido; porque soy testigo dello por hauelle cortado y cosido. Lleua de paño de bara de Valencia tres baras quarta y sesma: y de bara de Aragon quatro baras menos ochauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto parádního kapotu ze sukna, na který jsou třeba po kastilské vaře čtyři vary bez třetiny a který je dlouhý varu, čtvrt a dvanáctinu, je nutné rozprostřít sukno podélně. Na straně po naší levé ruce vyjde zadní a přední hlavní díl {arbol}, uprostřed po stranách šosy {faldones}, které se přišívají kolem výkroje kapotu, pod nimi zadní klíny, od okrajů látky rukávy a ze zadního odstřižku límec. Tento kapot se obvykle zdobí prýmky {passamanos}, jak je zde vyobrazeno, a je to velmi parádní oděv; jsem toho svědkem, protože jsem ho sám stříhal i šil. Podle valencijské vary jsou sukna třeba tři vary, čtvrt a šestina, podle aragonské čtyři vary bez osminy a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Foliace v tisku přeskakuje ze 108 (id 112) na 113 a je odtud opět správná; zároveň tu začíná složka se signaturou H.

@@ -1,0 +1,11 @@
+# Kontroly konkrétních rozhodnutí glosáře TOHOTO projektu – čte je testy/test_glosar.py.
+# Obecné (strukturální) kontroly glosáře platí vždy; tyto jen hlídají, aby se přijatá rozhodnutí nevrátila.
+
+# jazykové vrstvy glosar/jazyky/<jazyk>.yaml, které musí existovat a mít neprázdné `tvary`
+jazykove_vrstvy: [es]
+
+# id hesla v glosar/zaklad.yaml → očekávané české heslo
+hesla: {}
+
+# id, která v glosar/zaklad.yaml být nesmějí (sloučená nebo zrušená hesla)
+nesmi_existovat: []

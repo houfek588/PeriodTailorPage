@@ -1,0 +1,79 @@
+id: '216'
+list: '216'
+strana: recto
+sken: 278
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Iubones.
+  cs: Kabátce {Iubones}
+- typ: odstavec
+  de: |-
+    Iubon de seda que tenga de bara Castellana iibbqqq. terna de talle miii. de bara Valenciana bbm. y de talle m. de bara de Aragon sbbb. y de talle miiiii.
+  cs: |-
+    Kabátec z hedvábí {seda}: látky po kastilské vaře iibbqqq. = 2¾ vary bez 2 prstů, délka těla {talle} miii. = ½ vary a 3 prsty; po valencijské vaře bbm. = 2½ vary, délka těla m. = ½ vary; po aragonské vaře sbbb. = 2⅚ vary, délka těla miiiii. = ½ vary a 5 prstů.
+- typ: odstavec
+  de: |-
+    Otro jubon de seda que tenga de bara Castellana iibbqqq. y de talle miii. de bara Valenciana bbm. y de talle m. de bara de Aragon sbbb. y de talle miiiii.
+  cs: |-
+    Jiný kabátec z hedvábí: látky po kastilské vaře iibbqqq. = 2¾ vary bez 2 prstů, délka těla miii. = ½ vary a 3 prsty; po valencijské vaře bbm. = 2½ vary, délka těla m. = ½ vary; po aragonské vaře sbbb. = 2⅚ vary, délka těla miiiii. = ½ vary a 5 prstů.[^1]
+- typ: odstavec
+  de: |-
+    Otro jubon de tela de oro con flores, que tenga de bara de Castilla iibbqqq. y de talle md. de bara Valenciana bbm. y de talle m. de bara de Aragon sbbb. y de talle miiiii.
+  cs: |-
+    Jiný kabátec ze zlatohlavu {tela de oro} s květy: látky po kastilské vaře iibbqqq. = 2¾ vary bez 2 prstů, délka těla md. = ½ a 1/12 vary; po valencijské vaře bbm. = 2½ vary, délka těla m. = ½ vary; po aragonské vaře sbbb. = 2⅚ vary, délka těla miiiii. = ½ vary a 5 prstů.
+- typ: odstavec
+  de: |-
+    Iubon de seda con manga de armar de muger, que tenga de bara Castellana bbs. y de talle m. de bara Valenciana bb. y de talle iiim. de bara de Aragon bbq. y de talle mii.
+  cs: |-
+    Ženský kabátec z hedvábí se zbrojním rukávem {manga de armar}: látky po kastilské vaře bbs. = 2⅙ vary, délka těla m. = ½ vary; po valencijské vaře bb. = 2 vary, délka těla iiim. = ½ vary bez 3 prstů; po aragonské vaře bbq. = 2¼ vary, délka těla mii. = ½ vary a 2 prsty.
+- typ: odstavec
+  de: |-
+    Otro jubon que tenga de bara Castellana bbs. y de talle m. y de bara de Valencia bb. y de talle iiim. de bara de Aragon bbq. y de talle mii.
+  cs: |-
+    Jiný kabátec: látky po kastilské vaře bbs. = 2⅙ vary, délka těla m. = ½ vary; po valencijské vaře bb. = 2 vary, délka těla iiim. = ½ vary bez 3 prstů; po aragonské vaře bbq. = 2¼ vary, délka těla mii. = ½ vary a 2 prsty.
+- typ: odstavec
+  de: |-
+    Iubon de tela de oro que tenga de bara Castellana bbs. de talle m. y de bara Valenciana bb. de talle iiim. y de bara de Aragon bbq. y de talle mii.
+  cs: |-
+    Kabátec ze zlatohlavu: látky po kastilské vaře bbs. = 2⅙ vary, délka těla m. = ½ vary; po valencijské vaře bb. = 2 vary, délka těla iiim. = ½ vary bez 3 prstů; po aragonské vaře bbq. = 2¼ vary, délka těla mii. = ½ vary a 2 prsty.
+- typ: nadpis
+  uroven: 2
+  de: Ropillas.
+  cs: Svrchní kabátce {Ropillas}
+- typ: odstavec
+  de: |-
+    Ropilla de paño que tenga de bara Castellana iibms. de talle miii. y de largo de falda mii. de bara de Valencia bm. de largo de talle m. y de falda m. de bara de Aragon ibqqq. de talle miiii. y de falda miiii.
+  cs: |-
+    Svrchní kabátec ze sukna {paño}: látky po kastilské vaře iibms. = 1⅔ vary bez 2 prstů, délka těla miii. = ½ vary a 3 prsty, délka šosu {falda} mii. = ½ vary a 2 prsty; po valencijské vaře bm. = 1½ vary, délka těla m. = ½ vary, šos m. = ½ vary; po aragonské vaře ibqqq. = 1¾ vary bez 1 prstu, délka těla miiii. = ½ vary a 4 prsty, šos miiii. = ½ vary a 4 prsty.
+- typ: odstavec
+  de: |-
+    Otra ropilla de paño que tenga de bara Castellana bm. de talle md. y de falda qoii. de bara de Valencia bqo. de talle m. y de falda qo. de bara de Aragon bms. de talle miiii. y de falda iiim.
+  cs: |-
+    Jiný svrchní kabátec ze sukna: látky po kastilské vaře bm. = 1½ vary, délka těla md. = ½ a 1/12 vary, šos qoii. = ⅜ vary a 2 prsty; po valencijské vaře bqo. = 1⅜ vary, délka těla m. = ½ vary, šos qo. = ⅜ vary; po aragonské vaře bms. = 1⅔ vary, délka těla miiii. = ½ vary a 4 prsty, šos iiim. = ½ vary bez 3 prstů.
+- typ: odstavec
+  de: |-
+    Otra ropilla de paño que tenga de bara de Castilla bq. de talle md. y de falda qo. de bara de Valencia bo. de talle m. y de falda qiii. de bara de Aragon bqii. de talle miiii. y de falda qo.
+  cs: |-
+    Jiný svrchní kabátec ze sukna: látky po kastilské vaře bq. = 1¼ vary, délka těla md. = ½ a 1/12 vary, šos qo. = ⅜ vary; po valencijské vaře bo. = 1⅛ vary, délka těla m. = ½ vary, šos qiii. = ¼ vary a 3 prsty; po aragonské vaře bqii. = 1¼ vary a 2 prsty, délka těla miiii. = ½ vary a 4 prsty, šos qo. = ⅜ vary.
+- typ: odstavec
+  de: |-
+    Otra ropilla de paño que tenga de bara Castellana bo. de talle md. y de falda qiii. de bara de Valencia b. de talle m. y de falda q. de bara de Aragon bs. de talle miiii. y de falda qd.
+  cs: |-
+    Jiný svrchní kabátec ze sukna: látky po kastilské vaře bo. = 1⅛ vary, délka těla md. = ½ a 1/12 vary, šos qiii. = ¼ vary a 3 prsty; po valencijské vaře b. = 1 vara, délka těla m. = ½ vary, šos q. = ¼ vary; po aragonské vaře bs. = 1⅙ vary, délka těla miiii. = ½ vary a 4 prsty, šos qd. = ¼ a 1/12 vary.
+- typ: odstavec
+  de: |-
+    Ropilla de raxa que tenga de bara Castellana bm. de talle md. y de falda qo. de bara de Valencia bqo. de talle m. y de falda q. de bara de Aragon bms. de talle miiii. y de falda qs.
+  cs: |-
+    Svrchní kabátec z raše {raxa}: látky po kastilské vaře bm. = 1½ vary, délka těla md. = ½ a 1/12 vary, šos qo. = ⅜ vary; po valencijské vaře bqo. = 1⅜ vary, délka těla m. = ½ vary, šos q. = ¼ vary; po aragonské vaře bms. = 1⅔ vary, délka těla miiii. = ½ vary a 4 prsty, šos qs. = 5/12 vary.
+- typ: odstavec
+  de: |-
+    Otra ropilla de raxa que tenga de bara Castellana bq. de talle md. y de falda qii. de bara de Valencia iibq. de talle m. y de falda q. de bara de Aragon iibm. de talle miiii. y de falda qd.
+  cs: |-
+    Jiný svrchní kabátec z raše: látky po kastilské vaře bq. = 1¼ vary, délka těla md. = ½ a 1/12 vary, šos qii. = ¼ vary a 2 prsty; po valencijské vaře iibq. = 1¼ vary bez 2 prstů, délka těla m. = ½ vary, šos q. = ¼ vary; po aragonské vaře iibm. = 1½ vary bez 2 prstů, délka těla miiii. = ½ vary a 4 prsty, šos qd. = ¼ a 1/12 vary.
+poznamky:
+- n: 1
+  text: |-
+    Údaje tohoto kabátce jsou v tisku shodné s předchozím (č. 1) – jen „terna de talle“ je nahrazeno „y de talle“.

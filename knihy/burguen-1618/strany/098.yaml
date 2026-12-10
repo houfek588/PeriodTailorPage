@@ -1,0 +1,24 @@
+id: 098
+list: '98'
+strana: recto
+sken: 160
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Gauan de paño. ✠ bbbb. | bb.
+  cs: Plášť s kapucí {Gauan} ze sukna (bbbb. = 4 vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_160_obr_1_gauan_pano.jpg
+  popis: |-
+    Střihový plán pláště s kapucí ze sukna šíře 2 vary (spotřeba 4 vary). Zleva přední díly (A) a zadní díly (B) s tečkovanými liniemi, vpravo kápě a přířezy kápě (BO, qb, T, O, MS), na okrajích rukávy a klíny; zbytky šrafované. Šifra bqo (1⅜ vary) odpovídá délce pláště z textu. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar este gauan de paño, que tenga de bara de Castilla quatro baras, y de largo bara quarta y ochauo, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale la delantera, y debaxo la trasera sale capilla y pieças de capilla, y de las orillas salen las mangas, y cuchillos delanteros y traseros, y de la despuntadura delantera sale el cuello, y de los medios salen recaudos de paño para este dicho gauan. Hase de aduertir, que para que se acaladee bien de passamanos, necessita tener tanto de ruedo en la delantera por baxo como en la trasera, porque de otra suerte saldrian los campos de los calados vnos mas anchos que otros. Tiene de paño de bara de Valencia tres baras y dos tercias: y de bara de Aragon quatro baras y sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto pláště s kapucí ze sukna, na který jsou třeba po kastilské vaře čtyři vary a který je dlouhý varu, čtvrt a osminu, je nutné rozprostřít sukno podélně. Na straně po naší levé ruce vyjde přední díl a pod zadním dílem[^1] kápě {capilla} a přířezy kápě, od okrajů látky rukávy a přední a zadní klíny, z předního odstřižku límec a ze zbytků mezi díly drobné díly ze sukna pro tento plášť. Je třeba upozornit, že aby se dal dobře ozdobit prolamovanými prýmky {passamanos}, musí mít dole na předním díle stejný obvod {ruedo} jako na zadním, protože jinak by pole mezi prolamováním vyšla jedna širší než druhá. Podle valencijské vary jsou sukna třeba tři vary a dvě třetiny, podle aragonské čtyři vary a šestina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Věta tisku („sale la delantera, y debaxo la trasera sale capilla…“) zřejmě vynechává, kde vychází zadní díl; podle nákresu leží zadní díly (B) vedle předních (A).

@@ -1,0 +1,61 @@
+# Sestaví web z knihy/ a nástrojů a nasadí ho na GitHub Pages.
+# Nastavení repozitáře: Settings → Pages → Build and deployment → Source: „GitHub Actions“.
+# Složka docs/ pak nemusí být v gitu – web se pokaždé sestaví čerstvě ze zdrojových YAML.
+name: Web (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - uses: actions/setup-node@v4   # paritní testy JS × Python (testy/test_parita_py_js.py)
+        with:
+          node-version: '20'
+      - run: pip install -r requirements.txt
+      - name: Kontrola dat stran (chyba = build se nenasadí)
+        run: |
+          shopt -s nullglob
+          for k in knihy/*/; do
+            [ -f "$k/kniha.yaml" ] || continue   # jen složky knih
+            python -I nastroje/over_strany.py "$k" --prisne > kontrola.txt || { cat kontrola.txt; exit 1; }
+            tail -n 1 kontrola.txt
+          done
+      - name: Sestavení webu
+        run: python -I nastroje/build.py --prisne
+      - name: Automatické testy a kontrola výstupu
+        env:
+          VYZADOVAT_NODE: '1'   # paritní testy bez Node.js selžou místo přeskočení
+          VYZADOVAT_DOCS: '1'   # kontrola docs/ bez čerstvě sestaveného webu selže místo přeskočení
+        run: python -m unittest discover -s testy -t . -v
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

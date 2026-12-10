@@ -1,0 +1,26 @@
+id: '115'
+list: '115'
+strana: recto
+sken: 177
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Ropa de grana para Perteguer dela Iglesia Catedral de Teruel bbbbq. | bb.
+  cs: |-
+    Svrchní šat {Ropa} ze šarlatu {grana} pro holonoše {Perteguer} katedrálního kostela v Teruelu (bbbbq. = 4¼ vary | bb. = 2 vary)[^1]
+- typ: obrazek
+  soubor: str_177_obr_1_ropa_grana_perteguer_teruel.jpg
+  popis: |-
+    Střihový plán svrchního šatu ze šarlatu pro holonoše teruelské katedrály, látka šíře 2 vary (spotřeba 4¼ vary). Vlevo a vpravo přední díly (A, B) se šifrou bqo (1⅜ vary – délka šatu z textu) a bt, uprostřed zadní díly, klíny a límce (bbtt, tt, S, O, A, B); zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de Perteguer de grana, que tenga de bara de Castilla quatro baras y quarta, y de largo bara quarta y ochauo, es necessario tender la grana a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros de dos baras menos quarta de largo, y encima los quartos delanteros salen los cuchillos delanteros y traseros, y debaxo salen los quartos traseros del cabo del paño a la parte de nuestra mano drecha, y de las orillas salen las mangas entremedias de los quartos delanteros y traseros, y de la despuntadura delantera salen los collares. Lleua de grana de bara de Valencia quatro baras menos ochauo : y de bara de Aragon quatro baras y media menos tres dedos : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto šatu holonoše ze šarlatu, na který jsou třeba po kastilské vaře čtyři vary a čtvrt a který je dlouhý varu, čtvrt a osminu, je nutné rozprostřít šarlat podélně. Na straně po naší levé ruce vyjdou přední díly dlouhé dvě vary bez čtvrtiny, nad předními díly přední a zadní klíny a pod nimi zadní díly na konci sukna po naší pravé ruce; od okrajů látky vyjdou rukávy mezi předními a zadními díly a z předního odstřižku límce. Podle valencijské vary jsou šarlatu třeba čtyři vary bez osminy, podle aragonské čtyři vary a půl bez tří prstů a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Perteguer (kast. pertiguero) – kostelní služebník, který s holí (pértiga) kráčí v čele procesí a dohlíží na pořádek v chrámu. Teruel – biskupské město v Aragonii.

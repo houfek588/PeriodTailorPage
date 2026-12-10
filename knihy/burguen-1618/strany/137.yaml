@@ -1,0 +1,20 @@
+id: '137'
+list: '137'
+strana: recto
+sken: 199
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Gauan Romano de paño. ✠ mV. | bb.
+  cs: Římský plášť s kapucí {Gauan} ze sukna (mV. = 4½ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_199_obr_1_gavan_romano_pano.jpg
+  popis: |-
+    Střihový plán římského pláště s kapucí (gabán) ze sukna širokého 2 vary (spotřeba 4½ vary), sukno rozprostřené podélně. Vlevo hlavní díl s tečkovaně vyznačeným výstřihem (A, B, C; šifra qBB = 1¾ vary, délka), pod ním šosy a přední klíny, vpravo od okraje přední díly a malé boční klíny (A, B, T). Další šifry v nákresu: S, Miii, Bq; šrafované plošky jsou odpad, pod plánem měřítko tří var (C, B, A).
+- typ: odstavec
+  de: |-
+    Para cortar este gauan Romano de paño, que tenga de bara de Castilla quatro baras y media, y de largo dos baras menos quarta, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo del arbol salen vnos haldones que van pegados en la sacadura del cuello, y debaxo salen los cuchillos delanteros, y cuello, y de las orillas salen vnos quartos delanteros que van pegados en el ombro y lados traseros, y encima van vnas camas pequeñas que son de los haldones delanteros, los quales haldones delanteros van prendidos con vnas cintas por detras, y viene por delante ha hazer a modo de sayo. Tiene de paño de bara de Valencia quatro baras y ochauo: y de bara de Aragon cinco baras menos quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto římského pláště s kapucí ze sukna, na který je třeba podle kastilské vary čtyři a půl vary a který má na délku dvě vary bez čtvrtiny, je nutné rozprostřít sukno podélně; po naší levé ruce vychází hlavní díl {arbol}, pod hlavním dílem šosy {haldones}, které se přišívají do výstřihu u krku, pod nimi přední klíny a límec; od okrajů látky vycházejí přední díly, které se přišívají k rameni a k zadním bokům, a nad nimi malé boční klíny {camas}, které patří k předním šosům; tyto přední šosy se vzadu připínají stuhami, takže vpředu [plášť] vypadá jako kabát {sayo}. Sukna je třeba podle valencijské vary čtyři vary a osmina, podle aragonské vary pět var bez čtvrtiny a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.

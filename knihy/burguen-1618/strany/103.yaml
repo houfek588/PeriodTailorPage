@@ -1,0 +1,24 @@
+id: '103'
+list: '99'
+strana: recto
+sken: 165
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo Español con manga y capilla de paño. bbbbqo. | bb.
+  cs: Španělský krátký plášť {Ferreruelo} s rukávem a kápí ze sukna (bbbbqo. = 4⅜ vary | bb. = 2 vary)[^1]
+- typ: obrazek
+  soubor: str_165_obr_1_ferreruelo_espanol_pano.jpg
+  popis: |-
+    Střihový plán španělského krátkého pláště s rukávem a kápí ze sukna šíře 2 vary (spotřeba 4⅜ vary). Vlevo a uprostřed dvě poloviny hlavního dílu (A) s tečkovaně vyznačeným obloukem a šifrou bqo (1⅜ vary – délka pláště z textu), vpravo kápě, svrchní límec, límec a rukávy (O, T, TT, SB), na okrajích boční klíny; zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo de paño, que tenga de bara de Castilla quatro baras quarta y ochauo, y de largo bara quarta y ochauo, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol del ferreruelo, y debaxo sale el sobrecuello, capilla, y mangas, y de las orillas salen las camas, y de la despuntadura delantera sale el cuello, y de los medios recaudos para dicho ferreruelo. Lleua de paño de bara de Valencia quatro baras: y de bara de Aragon quatro baras media y dozauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště ze sukna, na který jsou třeba po kastilské vaře čtyři vary, čtvrt a osmina a který je dlouhý varu, čtvrt a osminu, je nutné rozprostřít sukno podélně. Na straně po naší levé ruce vyjde hlavní díl {arbol} krátkého pláště, pod ním svrchní límec {sobrecuello}, kápě {capilla} a rukávy, od okrajů látky boční klíny {camas}, z předního odstřižku límec a ze zbytků mezi díly drobné díly pro zmíněný krátký plášť. Podle valencijské vary jsou sukna třeba čtyři vary, podle aragonské čtyři vary, půl a dvanáctina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba foliace: vytištěno 99 místo 103 (viz pozn. u id 099).

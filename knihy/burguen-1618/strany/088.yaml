@@ -1,0 +1,21 @@
+id: 088
+list: '88'
+strana: recto
+sken: 150
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa de raxa de leuantar. ✠ bbbbtt. | btt.
+  cs: |-
+    Domácí župan {Ropa de leuantar} z raše {raxa} (bbbbtt. = 4⅔ vary | btt. = 1⅔ vary)
+- typ: obrazek
+  soubor: str_150_obr_1_ropa_raxa_levantar.jpg
+  popis: |-
+    Střihový plán domácího županu na raši šíře 1⅔ vary rozprostřené po délce (fol. 88): vlevo u přehybu přední díly, límce a rukávy, vpravo zadní díly, u okrajů klíny; tečkované trojúhelníky s písmeny A a B, šrafované plochy jsou odpad. Šifry: BMO (1⅝ vary – délka županu), BM (1½ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary). Pod plánem měřítko, pod textem ozdobné vinětky.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de raxa de leuantar, que tenga de bara de Castilla quatro baras y dos tercios, y de largo bara y media y ochauo, es necessario tender la raxa a lo largo, y del lomo de la raxa a la parte de nuestra mano yzquierda salen los quartos delanteros, collares, y mangas, y del cabo de la raxa a la parte de nuestra mano derecha salen los quartos traseros, y de las orillas salen cuchillos delanteros, y traseros, y recaudos para la dicha ropa. Tiene de raxa de bara de Valencia quatro baras y quarta: y de bara de Aragon cinco baras menos sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto domácího županu z raše, na který je třeba po kastilské vaře čtyři vary a dvě třetiny a jenž má na délku varu, půl a osminu, je nutné rozprostřít raš po délce. Z přehybu {lomo} raše po naší levé ruce vycházejí přední díly {quartos delanteros}, límce {collares} a rukávy, z konce raše po naší pravé ruce zadní díly {quartos traseros} a od okrajů {orillas} přední a zadní klíny {cuchillos} a drobné díly a doplňky {recaudos} pro tento župan. Podle valencijské vary je raše třeba čtyři vary a čtvrt, podle aragonské vary pět var bez šestiny a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto téhož střihu {traça} to vyjde při kterékoli z uvedených var.

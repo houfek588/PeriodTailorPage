@@ -1,0 +1,20 @@
+id: 018
+list: '18'
+strana: recto
+sken: 80
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo de raxa. ✠ Vbb. | btt.
+  cs: Plášť {Manteo} z raše {raxa} (Vbb. = 7 var | btt. = 1⅔ vary)
+- typ: obrazek
+  soubor: str_080_obr_1_manteo_raxa.jpg
+  popis: |-
+    Střihový plán pláště (manteo) z raše šíře 1⅔ vary, raš rozprostřená po délce: vlevo hlavní díl pláště (A, B) s tečkovaně vyznačeným výkrojem krku, malým půlkruhovým límcem a šiframi SBB (1⅚ vary), vpravo velké boční klíny a podklíny (A, B, C, CB, TT). Pod plánem měřítko s písmeny C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo de raxa, que tenga de bara de Castilla siete baras, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda sale el arbol de este manteo, y de abaxo del lomo de la raxa salen las camas grandes, y de las orillas salen las socamas, y del cabo de la raxa sale el cuello. Tiene de raxa de bara de Valencia seys baras quarta y ochauo: y de bara de Aragon siete baras y tercia: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto pláště z raše, na který je třeba po kastilské vaře sedm var, je nutné raš rozprostřít po délce. Na straně po naší levé ruce vyjde hlavní díl {arbol} pláště, zespodu od přehybu {lomo} raše velké boční klíny {camas}, od okrajů {orillas} podklíny {socamas} a z konce raše límec {cuello}. Podle valencijské vary je raše třeba šest var, čtvrtina a osmina, podle aragonské sedm var a třetina a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu {traça} to vyjde při kterékoli z uvedených var.

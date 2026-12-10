@@ -1,0 +1,133 @@
+id: p26v
+list: '[26] v'
+strana: verso
+sken: 60
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - Manteo, o faldellin de grana. 162
+  - Otro diferente, 162
+  - Manteo, o faldellin rodado de damasco. 164
+  - Otro manteo, o faldellin de damasco. 165
+  - Otro manteo, o faldellin de terciopelo. 165
+  - Mantellina, o reboziño de damasco, o terciopelo. 166
+  - Otro mantillo, o reboziño de seda lisa. 166
+  - Manto de seda para muger. 182
+  - Otro manto de seda para muger. 183
+  - |-
+    Manto negro de estameña, con capilla negra de la Orden de Predicadores. 190
+  - Mongil de seda trençado, con halda, para muger seglar, o monja. 193
+  - Mongil de anascote de monjas Augustinas. 195
+  - Manto de anascote para monja Dominica. 196
+  - Manto de anascote para monjas Canonigas de San Pedro. 199
+  - |-
+    Manteo, y escapulario con capilla de lanilla de la Orden de San Bernardo. 201
+  - Manto, escapulario, y capilla de paño de la orden de San Geronymo. 208
+  - Otro manto de lo mismo, por otra traça. 209.
+  - Manto de paño para frayles de la Vitoria, o Minimos. 211
+  - Museta y manteo de paño para Obispo. 126
+  - Manteo, ropa, y vasquiña de seda lisa para niña. 187
+  - Media loba. vease la letra L.
+  cs:
+  - Spodní sukně {Manteo, o faldellin} ze šarlatu {grana}. 162
+  - Jiná, odlišná. 162
+  - Kolová spodní sukně {Manteo, o faldellin rodado} z damašku. 164
+  - Jiná spodní sukně z damašku. 165
+  - Jiná spodní sukně ze sametu. 165
+  - |-
+    Pláštík {Mantellina} neboli přehoz {reboziño} z damašku nebo sametu. 166
+  - Jiný pláštík {mantillo} neboli přehoz z hladkého hedvábí. 166
+  - Hedvábný plášť {Manto} pro ženu. 182
+  - Jiný hedvábný plášť pro ženu. 183
+  - Černý plášť z etamínu {estameña} s černou kápí, řádu kazatelů. 190
+  - |-
+    Hedvábný řeholní šat {Mongil} se šňůrováním {trençado} a s vlečkou {halda} pro světskou ženu nebo jeptišku. 193
+  - Řeholní šat z anaskotu {anascote} augustiniánských jeptišek. 195
+  - Plášť z anaskotu pro dominikánskou jeptišku. 196
+  - Plášť z anaskotu pro jeptišky kanovnice svatého Petra. 199
+  - |-
+    Plášť {Manteo} a škapulíř s kápí z vlněné látky {lanilla} řádu svatého Bernarda. 201
+  - Plášť, škapulíř a kápě ze sukna řádu svatého Jeronýma. 208
+  - Jiný plášť z téhož, podle jiného střihu {traça}. 209.
+  - Plášť ze sukna pro bratry „de la Vitoria“ čili minimity. 211
+  - Moceta {Museta} a plášť ze sukna pro biskupa. 126
+  - |-
+    Spodní sukně, svrchní šat {ropa} a svrchní sukně {vasquiña} z hladkého hedvábí pro dívku. 187
+  - Polotalár {Media loba}. Viz pod písmenem L.
+- typ: nadpis
+  uroven: 3
+  de: O
+  cs: O
+- typ: seznam
+  de:
+  - Opa de paño antigua para clerigo. 136
+  cs:
+  - Starobylý svrchní šat {Opa} ze sukna pro duchovního. 136[^1]
+- typ: nadpis
+  uroven: 3
+  de: R
+  cs: R
+- typ: seznam
+  de:
+  - Reboziño, o mantellina de damasco, o terciopelo. 166
+  - Reboziño, o mantillo de seda lisa. 166
+  - Ropillas de paño. 4
+  - Ropillas de raxa. 5
+  - Ropillas de seda. 6
+  - Ropa de paño de leuantar. 87
+  - Ropa de raxa de leuantar. 88
+  - Ropa Española de damasco de leuantar. 89
+  - Ropa Turca de paño de leuantar. 91
+  - Ropa Turca de raxa de leuantar. 92
+  - Ropa Turca de damasco de leuantar. 93
+  - Ropa de grana para perteguer de la Iglesia Catedral de Teruel. 115
+  - Ropa Romana de paño. 117
+  - Ropa Romana de raxa. 118
+  - Ropa Romana de seda. 119
+  - Ropa Romana de chamelote. 120
+  - Ropa de grana de trompeta de la ciudad de Valencia. 129
+  - Ropa de grana para el Vedel de las Escuelas. 129
+  - Ropa de grana de maceros de los Iurados de Valencia. 131
+  - Ropilla y calçon de seda. 147
+  - Ropa de lanilla para muger. 167
+  - Ropa de vayeta para muger. 168
+  - Otra ropa diferente. 168
+  - Ropa de damasco para muger. 171
+  - Ropa de terciopelo para muger. 172
+  - Otra ropa diferente. 173
+  cs:
+  - Přehoz neboli pláštík z damašku nebo sametu. 166
+  - Přehoz neboli pláštík z hladkého hedvábí. 166
+  - Svrchní kabátce {Ropillas} ze sukna. 4
+  - Svrchní kabátce z raše {raxa}. 5
+  - Hedvábné svrchní kabátce. 6
+  - Domácí župan {Ropa de leuantar} ze sukna. 87
+  - Domácí župan z raše. 88
+  - Španělský domácí župan z damašku. 89
+  - Turecký domácí župan ze sukna. 91
+  - Turecký domácí župan z raše. 92
+  - Turecký domácí župan z damašku. 93
+  - |-
+    Svrchní šat ze šarlatu pro kostelníka s holí {perteguer} katedrálního kostela v Teruelu. 115
+  - Římský šat {Ropa Romana} ze sukna. 117
+  - Římský šat z raše. 118
+  - Hedvábný římský šat. 119
+  - Římský šat z kamelotu {chamelote}. 120
+  - Svrchní šat ze šarlatu pro trubače města Valencie. 129
+  - Svrchní šat ze šarlatu pro pedela {Vedel} Škol [univerzity]. 129
+  - |-
+    Svrchní šat ze šarlatu pro žezlonoše {maceros} valencijských přísežných {Iurados}. 131
+  - Hedvábný svrchní kabátec a kalhoty ke kolenům {calçon}. 147
+  - Svrchní šat z vlněné látky pro ženu. 167
+  - Svrchní šat z bajety {vayeta} pro ženu. 168
+  - Jiný svrchní šat, odlišný. 168
+  - Svrchní šat z damašku pro ženu. 171
+  - Svrchní šat ze sametu pro ženu. 172
+  - Jiný svrchní šat, odlišný. 173
+poznamky:
+- n: 1
+  text: |-
+    Nadpis střihu na fol. 136 začíná zdobnou iniciálou R („R Opa de paño antigua para clerigo“), tj. „Ropa“; rejstřík položku patrně omylem zařadil pod O.

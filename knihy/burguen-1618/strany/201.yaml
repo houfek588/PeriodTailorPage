@@ -1,0 +1,22 @@
+id: '201'
+list: '201'
+strana: recto
+sken: 263
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Manteo y escapulario con capilla, de lanilla, del orden de S. Bernardo. XVb. | b.
+  cs: |-
+    Plášť {Manteo} a škapulíř {escapulario} s kápí {capilla} z vlněné látky {lanilla}, řádu sv. Bernarda (XVb. = 16 var | b. = 1 vara)
+- typ: obrazek
+  soubor: str_263_obr_1_manteo_escapulario_bernardo.jpg
+  popis: |-
+    Střihový plán cisterciáckého pláště (manteo), škapulíře a kápě z vlněné látky šíře 1 vara: vlevo z přeložené látky hlavní díl pláště (tečkovaná čára přehybu) s bočními klíny, vpravo škapulíř a kulatá kápě. Šifry délek ve fraktuře: SBB (1⅚ vary, délka pláště i škapulíře), mIII, m; písmena a, c. Šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar este manteo, escapulario, y capilla de lanilla, que tenga de bara de Castilla diez y seys baras, y de largo el manteo dos baras menos sesma, y de largo el escapulario lo mismo, es necessario doblar la metad de la lanilla encima la otra metad a lo ancho, y redoblar a la parte delantera del manteo dos baras menos sesma, de donde se cortara el arbol de este manteo, y debaxo salen las camas, pieças de camas, y cuello. Ha se de aduertir, que se ha de sacar primero antes de cortar, dos baras y media menos dozauo de lanilla para cortar el escapulario y capilla, y de lo restante de la lanilla se doblara la vna encima de la otra como està dicho. Lleua de lanilla de bara de Valencia catorze baras y tercia: y de bara de Aragon diez y seys y dos tercias: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Chceme-li ustřihnout tento plášť, škapulíř a kápi z vlněné látky, na něž podle kastilské vary připadá šestnáct var, přičemž plášť je dlouhý dvě vary bez šestiny a škapulíř stejně, je třeba přeložit polovinu látky přes druhou polovinu napříč a na přední straně pláště přeložit ještě jednou dvě vary bez šestiny; z toho se ustřihne hlavní díl {arbol} tohoto pláště a pod ním vyjdou boční klíny {camas}, přířezy bočních klínů a límec. Je třeba dbát, aby se před stříháním nejprve oddělily dvě a půl vary bez dvanáctiny látky na škapulíř a kápi; zbytek látky se pak přeloží jedna polovina přes druhou, jak bylo řečeno. Vlněné látky spotřebuje podle valencijské vary čtrnáct var a třetinu, podle aragonské vary šestnáct a dvě třetiny a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.

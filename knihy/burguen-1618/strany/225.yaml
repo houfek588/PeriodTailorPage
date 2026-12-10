@@ -1,0 +1,64 @@
+id: '225'
+list: '225'
+strana: recto
+sken: 287
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferr. ropillas, y calçones de raxa, seda, y chamelote.
+  cs: Krátké pláště {Ferr.}, svrchní kabátce {ropillas} a kalhoty ke kolenům {calçones} z raše {raxa}, hedvábí {seda} a kamelotu {chamelote}
+- typ: odstavec
+  de: |-
+    Ferreruelo, ropilla, y calçon de raxa que tenga de bara Castellana vbbm. de largo bqo. de talle miii. de falda qo. de manga qb. y de calçon sb. de bara de Valencia vbb. de largo qo. de talle m. de falda iiqo. y de manga iiiqqq. y de balon qqq. de bara de Aragon vbbbo. de largo iibm. de talle miiii. de falda iiim. de manga qqqo. y de calçon iiib.
+  cs: |-
+    Krátký plášť, svrchní kabátec a kalhoty ke kolenům z raše: látky po kastilské vaře vbbm. = 7½ vary, délka bqo. = 1⅜ vary, délka těla {talle} miii. = ½ vary a 3 prsty, šos {falda} qo. = ⅜ vary, rukáv {manga} qb. = ¾ vary, kalhoty ke kolenům sb. = ⅚ vary; po valencijské vaře vbb. = 7 var, délka qo. = ⅜ vary[^1], délka těla m. = ½ vary, šos iiqo. = ⅜ vary bez 2 prstů, rukáv iiiqqq. = ¾ vary bez 3 prstů, nabírané kalhoty {balon} qqq. = ¾ vary; po aragonské vaře vbbbo. = 8⅛ vary, délka iibm. = 1½ vary bez 2 prstů, délka těla miiii. = ½ vary a 4 prsty, šos iiim. = ½ vary bez 3 prstů, rukáv qqqo. = ⅞ vary, kalhoty ke kolenům iiib. = 1 vara bez 3 prstů.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo, ropilla, y calçon de raxa que tenga de bara de Castilla ovbb. de largo bqiii. de talle miii. de falda qo. de manga qb. de calçon sb. de bara de Valencia vbq. de largo boiii. de talle m. de falda iqo. de manga qb. y de calçon qqq. de bara de Aragon vbbs. de largo bqo. de talle miiii. de falda dm. de manga ob. y de calçon iiib.
+  cs: |-
+    Jiný krátký plášť, svrchní kabátec a kalhoty ke kolenům z raše: látky po kastilské vaře ovbb. = 6⅞ vary, délka bqiii. = 1¼ vary a 3 prsty, délka těla miii. = ½ vary a 3 prsty, šos qo. = ⅜ vary, rukáv qb. = ¾ vary, kalhoty ke kolenům sb. = ⅚ vary; po valencijské vaře vbq. = 6¼ vary, délka boiii. = 1⅛ vary a 3 prsty, délka těla m. = ½ vary, šos iqo. = ⅜ vary bez 1 prstu, rukáv qb. = ¾ vary, kalhoty ke kolenům qqq. = ¾ vary; po aragonské vaře vbbs. = 7⅙ vary, délka bqo. = 1⅜ vary, délka těla miiii. = ½ vary a 4 prsty, šos dm. = ½ vary bez 1/12, rukáv ob. = ⅞ vary, kalhoty ke kolenům iiib. = 1 vara bez 3 prstů.
+- typ: odstavec
+  de: |-
+    Ferreruelo, ropilla, y calçon de seda que tenga de bara de Castilla xvbm. de largo bq. de talle miii. de falda dm. de manga qqq. y de calçon sb. de bara de Valencia xv. de largo bo. de talle m. de falda qo. de manga qqq. y de calçon qqq. de bara de Aragon xvbbbo. de largo bqii. de talle miiii. de falda iiim. de manga sb. y de calçon iiib.
+  cs: |-
+    Krátký plášť, svrchní kabátec a kalhoty ke kolenům z hedvábí: látky po kastilské vaře xvbm. = 16½ vary, délka bq. = 1¼ vary, délka těla miii. = ½ vary a 3 prsty, šos dm. = ½ vary bez 1/12, rukáv qqq. = ¾ vary, kalhoty ke kolenům sb. = ⅚ vary; po valencijské vaře xv. = 15 var, délka bo. = 1⅛ vary, délka těla m. = ½ vary, šos qo. = ⅜ vary, rukáv qqq. = ¾ vary, kalhoty ke kolenům qqq. = ¾ vary; po aragonské vaře xvbbbo. = 18⅛ vary, délka bqii. = 1¼ vary a 2 prsty, délka těla miiii. = ½ vary a 4 prsty, šos iiim. = ½ vary bez 3 prstů, rukáv sb. = ⅚ vary, kalhoty ke kolenům iiib. = 1 vara bez 3 prstů.
+- typ: odstavec
+  de: |-
+    Ferreruelo, ropilla, y calçon de seda que tenga de bara Castellana xvbbb. de largo bqo. de talle miii. de falda iiim. de manga qqq. y de calçon sb. de bara de Valencia xvbm. de largo bq. de talle m. de falda dm. de manga iiiqqq. de calçon qqq. de bara de Aragon bxxo. de largo bm. de talle miiii. de falda m. de manga ob. y de balon iiib.
+  cs: |-
+    Krátký plášť, svrchní kabátec a kalhoty ke kolenům z hedvábí: látky po kastilské vaře xvbbb. = 18 var, délka bqo. = 1⅜ vary, délka těla miii. = ½ vary a 3 prsty, šos iiim. = ½ vary bez 3 prstů, rukáv qqq. = ¾ vary, kalhoty ke kolenům sb. = ⅚ vary; po valencijské vaře xvbm. = 16½ vary, délka bq. = 1¼ vary, délka těla m. = ½ vary, šos dm. = ½ vary bez 1/12, rukáv iiiqqq. = ¾ vary bez 3 prstů, kalhoty ke kolenům qqq. = ¾ vary; po aragonské vaře bxxo. = 19⅛ vary, délka bm. = 1½ vary, délka těla miiii. = ½ vary a 4 prsty, šos m. = ½ vary, rukáv ob. = ⅞ vary, nabírané kalhoty iiib. = 1 vara bez 3 prstů.
+- typ: odstavec
+  de: |-
+    Ferreruelo, ropilla, y calçon de chamelote que tenga de bara de Castilla xx. de largo bq. de talle miii. de falda dm. de manga qqq. de balon sb. de bara de Valencia xvbbbm. de largo bo. de talle m. de falda qoii. de manga qqq. y de calçon qb. de bara de Aragon xxqqq. de largo bqii. de talle miiii. de falda iiim. de manga ob. y de calçon db.
+  cs: |-
+    Krátký plášť, svrchní kabátec a kalhoty ke kolenům z kamelotu: látky po kastilské vaře xx. = 20 var, délka bq. = 1¼ vary, délka těla miii. = ½ vary a 3 prsty, šos dm. = ½ vary bez 1/12, rukáv qqq. = ¾ vary, nabírané kalhoty sb. = ⅚ vary; po valencijské vaře xvbbbm. = 18½ vary, délka bo. = 1⅛ vary, délka těla m. = ½ vary, šos qoii. = ⅜ vary a 2 prsty, rukáv qqq. = ¾ vary, kalhoty ke kolenům qb. = ¾ vary; po aragonské vaře xxqqq. = 20¾ vary, délka bqii. = 1¼ vary a 2 prsty, délka těla miiii. = ½ vary a 4 prsty, šos iiim. = ½ vary bez 3 prstů, rukáv ob. = ⅞ vary, kalhoty ke kolenům db. = 1 vara bez 1/12.
+- typ: nadpis
+  uroven: 2
+  de: Sotanilla de paño, y raxa.
+  cs: Krátké sutany {Sotanilla} ze sukna {paño} a z raše
+- typ: odstavec
+  de: |-
+    Sotanilla de paño que tenga de bara de Castilla bbs. de largo bqo. de manga qb. y de ruedo bbbqqq. de bara de Valencia bb de largo bq. de manga iiiqqq. y de ruedo bbbs. de bara de Aragon bbbq. de largo iiibm. de manga ob. y de ruedo sbbbb.
+  cs: |-
+    Krátká sutana ze sukna: látky po kastilské vaře bbs. = 2⅙ vary, délka bqo. = 1⅜ vary, rukáv qb. = ¾ vary, obvod {ruedo} bbbqqq. = 3¾ vary; po valencijské vaře bb = 2 vary, délka bq. = 1¼ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů, obvod bbbs. = 3⅙ vary; po aragonské vaře bbbq. = 3¼ vary, délka iiibm. = 1½ vary bez 3 prstů, rukáv ob. = ⅞ vary, obvod sbbbb. = 3⅚ vary.
+- typ: odstavec
+  de: |-
+    Otra sotanilla de paño que tenga de bara de Castilla bbm. de largo bm. de manga qqq. y de ruedo bbbb. de bara de Valencia bbq. de largo bt. de manga iiiqqq. y de ruedo qbbbb. de bara de Aragon bbmo. de largo bmiii. de manga qqqii. y de ruedo bbbbs.
+  cs: |-
+    Jiná krátká sutana ze sukna: látky po kastilské vaře bbm. = 2½ vary, délka bm. = 1½ vary, rukáv qqq. = ¾ vary, obvod bbbb. = 4 vary; po valencijské vaře bbq. = 2¼ vary, délka bt. = 1⅓ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů, obvod qbbbb. = 3¾ vary; po aragonské vaře bbmo. = 2⅝ vary, délka bmiii. = 1½ vary a 3 prsty, rukáv qqqii. = ¾ vary a 2 prsty, obvod bbbbs. = 4⅙ vary.
+- typ: odstavec
+  de: |-
+    Otra sotanilla de paño con dos pares de mangas que tenga de bara de Castilla qbbb. de largo bqo. de manga qb. y de ruedo tbbbb. de bara de Valencia bbm. de largo bq. de manga iiiqqq. y de ruedo ibbbt. de bara de Aragon bbbo. de largo iiibm. de manga qqqii. y de ruedo sbbbb.
+  cs: |-
+    Jiná krátká sutana ze sukna se dvěma páry rukávů: látky po kastilské vaře qbbb. = 2¾ vary, délka bqo. = 1⅜ vary, rukáv qb. = ¾ vary, obvod tbbbb. = 3⅔ vary; po valencijské vaře bbm. = 2½ vary, délka bq. = 1¼ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů, obvod ibbbt. = 3⅓ vary bez 1 prstu; po aragonské vaře bbbo. = 3⅛ vary, délka iiibm. = 1½ vary bez 3 prstů, rukáv qqqii. = ¾ vary a 2 prsty, obvod sbbbb. = 3⅚ vary.
+- typ: odstavec
+  de: |-
+    Otra sotanilla de raxa que tenga de bara de Castilla qbbb. de largo bqo. de manga qb. y de ruedo bbbb. de bara de Valencia bbm. de largo bq. de manga iiiqqq. y de ruedo iiibbbm. de bara de Aragon bbbo. de largo iiibm. de manga qqqiii. y de ruedo bbbbq.
+  cs: |-
+    Jiná krátká sutana z raše: látky po kastilské vaře qbbb. = 2¾ vary, délka bqo. = 1⅜ vary, rukáv qb. = ¾ vary, obvod bbbb. = 4 vary; po valencijské vaře bbm. = 2½ vary, délka bq. = 1¼ vary, rukáv iiiqqq. = ¾ vary bez 3 prstů, obvod iiibbbm. = 3½ vary bez 3 prstů; po aragonské vaře bbbo. = 3⅛ vary, délka iiibm. = 1½ vary bez 3 prstů, rukáv qqqiii. = ¾ vary a 3 prsty, obvod bbbbq. = 4¼ vary.
+poznamky:
+- n: 1
+  text: |-
+    Tak v tisku; délka by měla být kolem 1¼–1⅜ vary, patrně vypadlo b (bqo.).

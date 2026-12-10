@@ -1,0 +1,24 @@
+id: '104'
+list: '100'
+strana: recto
+sken: 166
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo Frances, o Ristre de paño. ✠ tV. | bb.
+  cs: Francouzský krátký plášť {Ferreruelo} neboli ristre {Ristre} ze sukna (tV. = 4⅔ vary | bb. = 2 vary)[^1]
+- typ: obrazek
+  soubor: str_166_obr_1_ferreruelo_frances_ristre.jpg
+  popis: |-
+    Střihový plán francouzského krátkého pláště (ristre) ze sukna šíře 2 vary (spotřeba 4⅔ vary). Vlevo hlavní díl (A) s tečkovanými liniemi a značkou ✠, vpravo druhá polovina hlavního dílu (A), kápě, přířezy bočních klínů a přední šosy (C, O, T, S), na okrajích boční klíny; zbytky šrafované. Šifry v nákresu jsou rozměry dílů (ob, bq, qbm, mo). Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo o ristre de paño, que tenga de bara de Castilla cinco baras menos tercia, y de largo bara y media menos dozauo, y de faldones delanteros bara y dozauo, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo del arbol salen las camas, y arrimadas a las camas de las orillas salen la capilla, pieças de camas, y faldones delanteros, y de la despuntadura del ferreruelo sale el cuello, y de los medios recaudo para dicho ferreruelo. Lleua de paño de bara de Valencia quatro baras y quarta: y de bara de Aragon cinco baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště neboli ristre ze sukna, na který je třeba po kastilské vaře pět var bez třetiny, který je dlouhý varu a půl bez dvanáctiny a jehož přední šosy {faldones} jsou dlouhé varu a dvanáctinu, je nutné rozprostřít sukno podélně. Na straně po naší levé ruce vyjde hlavní díl {arbol}, pod hlavním dílem boční klíny {camas} a u okrajů látky, přiložené k bočním klínům, kápě {capilla}, přířezy bočních klínů a přední šosy; z odstřižku krátkého pláště vyjde límec a ze zbytků mezi díly drobné díly pro zmíněný krátký plášť. Podle valencijské vary jsou sukna třeba čtyři vary a čtvrt, podle aragonské pět var a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Foliace: v tisku 100 (poslední nula neúplně otištěná), místo správného 104 – v souladu s posunem foliace o čtyři na listech id 099–112 (viz pozn. u id 099).

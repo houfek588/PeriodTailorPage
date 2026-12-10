@@ -1,0 +1,21 @@
+id: '061'
+list: '61'
+strana: recto
+sken: 123
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo de chamelote. ✠ Xbbm. | md.
+  cs: |-
+    Krátký plášť {Ferreruelo} z kamelotu {chamelote} (Xbbm. = 12½ vary | md. = 7/12 vary)
+- typ: obrazek
+  soubor: str_123_obr_1_ferreruelo_chamelote_61.jpg
+  popis: |-
+    Střihový plán krátkého pláště z kamelotu širokého 7/12 vary (spotřeba 12½ vary), látka přeložená napůl a přední díl přeložený přes zadní. Vlevo hlavní díl pláště s obloukem vyznačeným tečkovanou čarou (A, B), uprostřed klíny a límce (C, TT), vpravo druhá polovina pláště (B, C); pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská a aragonská, viz [[023|fol. 23]]) označené C, B, A. Šifry v nákresu: IIBM (1½ vary bez dvou prstů – délka pláště), TT, B, C.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo de chamelote, que tenga de bara de Castilla doze baras y media, y de largo bara y media menos dos dedos, es necessario doblar la metad del chamelote encima de la otra metad a lo ancho, y redoblar la delantera encima de la trasera; y de la parte de nuestra mano yzquierda sale el arbol, y debaxo del arbol salen cuello, y sobrecuello, socamas, y camas grandes, y pieças de socamas. Lleua de chamelote de bara de Valencia onze baras quarta y ochauo: y de bara de Aragon treze baras: y de Cataluña seys canas y media. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Aby se ustřihl tento krátký plášť z kamelotu, na který je třeba dvanáct a půl kastilské vary a který má na délku půldruhé vary bez dvou prstů, je nutné přeložit polovinu kamelotu přes druhou polovinu po šířce a přední díl přeložit přes zadní; po naší levé ruce vychází hlavní díl a pod hlavním dílem vycházejí límec a svrchní límec {sobrecuello}, podklíny {socamas}, velké boční klíny {camas} a přířezy podklínů. Kamelotu se spotřebuje valencijskou varou jedenáct var, čtvrt a osmina, aragonskou třináct var a v Katalánsku šest a půl cany. A vyjde to z kterékoli z těchto var podle tohoto střihu.

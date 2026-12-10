@@ -1,0 +1,60 @@
+id: '219'
+list: '219'
+strana: recto
+sken: 281
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteos y ferreruelos de raxa.
+  cs: Pláště (manteo) {Manteos} a krátké pláště {ferreruelos} z raše {raxa}
+- typ: odstavec
+  de: |-
+    Otro manteo de raxa que tenga de bara Castellana iii vbm. de largo bmoiii. de bara de Valencia vqqq. de largo bmiii. de bara de Aragon vbm. y de largo bqqqii.
+  cs: |-
+    Jiný plášť (manteo) z raše: látky po kastilské vaře iiivbm. = 6½ vary bez 3 prstů, délka bmoiii. = 1⅝ vary a 3 prsty; po valencijské vaře vqqq. = 5¾ vary, délka bmiii. = 1½ vary a 3 prsty; po aragonské vaře vbm. = 6½ vary, délka bqqqii. = 1¾ vary a 2 prsty.
+- typ: odstavec
+  de: |-
+    Ferreruelo de raxa que tenga de bara de Castilla vb. de largo bms. de bara de Valencia vm. de largo bmi. de bara de Aragon vbq. y de largo qbb.
+  cs: |-
+    Krátký plášť z raše: látky po kastilské vaře vb. = 6 var, délka bms. = 1⅔ vary; po valencijské vaře vm. = 5½ vary, délka bmi. = 1½ vary a 1 prst; po aragonské vaře vbq. = 6¼ vary, délka qbb. = 1¾ vary.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de raxa que tenga de bara de Castilla qvb. de largo bmo. de bara de Valencia vq. de largo bm. y de bara de Aragon vb. y de largo qiibb.
+  cs: |-
+    Jiný krátký plášť z raše: látky po kastilské vaře qvb. = 5¾ vary, délka bmo. = 1⅝ vary; po valencijské vaře vq. = 5¼ vary, délka bm. = 1½ vary; po aragonské vaře vb. = 6 var, délka qiibb. = 1¾ vary bez 2 prstů.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de raxa que tenga de bara de Castilla vt. de largo bmo. de bara de Valencia v. de largo iibm. de bara de Aragon vbms. y de largo btt.
+  cs: |-
+    Jiný krátký plášť z raše: látky po kastilské vaře vt. = 5⅓ vary, délka bmo. = 1⅝ vary; po valencijské vaře v. = 5 var, délka iibm. = 1½ vary bez 2 prstů; po aragonské vaře vbms. = 6⅔ vary[^1], délka btt. = 1⅔ vary.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de raxa que tenga de bara Castellana vs. de largo bmd. de bara de Valencia qv. de largo iiibm. de bara de Aragon vqs. y de largo bms.
+  cs: |-
+    Jiný krátký plášť z raše: látky po kastilské vaře vs. = 5⅙ vary, délka bmd. = 1½ a 1/12 vary; po valencijské vaře qv. = 4¾ vary, délka iiibm. = 1½ vary bez 3 prstů; po aragonské vaře vqs. = 5 5/12 vary, délka bms. = 1⅔ vary.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de raxa que tenga de bara de Castilla dv. de largo bm. de bara de Valencia bbbbm. de largo bqo. de bara de Aragon vo. y de largo bmd. Aduiertese que se ha de cortar al reues, como si fuesse de paño.
+  cs: |-
+    Jiný krátký plášť z raše: látky po kastilské vaře dv. = 5 var bez 1/12, délka bm. = 1½ vary; po valencijské vaře bbbbm. = 4½ vary, délka bqo. = 1⅜ vary; po aragonské vaře vo. = 5⅛ vary, délka bmd. = 1½ a 1/12 vary. Upozorňuji, že se má stříhat obráceně, jako by byl ze sukna.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de raxa que tenga de bara Castellana bbbbmo. de largo bqs. de bara de Valencia bbbbq. de largo bqd. de bara de Aragon sv. y de largo bm.
+  cs: |-
+    Jiný krátký plášť z raše: látky po kastilské vaře bbbbmo. = 4⅝ vary, délka bqs. = 1 5/12 vary; po valencijské vaře bbbbq. = 4¼ vary, délka bqd. = 1¼ a 1/12 vary; po aragonské vaře sv. = 4⅚ vary, délka bm. = 1½ vary.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de raxa que tenga de bara de Castilla bbbbqo. de largo bqo. de bara de Valencia bbbb. de largo bqiii. de bara de Aragon bbbbmiii. y de largo bqoiii.
+  cs: |-
+    Jiný krátký plášť z raše: látky po kastilské vaře bbbbqo. = 4⅜ vary, délka bqo. = 1⅜ vary; po valencijské vaře bbbb. = 4 vary, délka bqiii. = 1¼ vary a 3 prsty; po aragonské vaře bbbbmiii. = 4½ vary a 3 prsty, délka bqoiii. = 1⅜ vary a 3 prsty.
+- typ: odstavec
+  de: |-
+    Otro ferreruelo de raxa que tenga de bara Castellana bbbbd. de largo bt. de bara de Valencia qbbbb. de largo iibq. de bara de Aragon bbbbqi. y de largo bqs.
+  cs: |-
+    Jiný krátký plášť z raše: látky po kastilské vaře bbbbd. = 4 a 1/12 vary, délka bt. = 1⅓ vary; po valencijské vaře qbbbb. = 3¾ vary, délka iibq. = 1¼ vary bez 2 prstů; po aragonské vaře bbbbqi. = 4¼ vary a 1 prst, délka bqs. = 1 5/12 vary.
+poznamky:
+- n: 1
+  text: |-
+    Tak v tisku; vzhledem ke kastilským 5⅓ a valencijským 5 varám by se čekalo asi 5½ vary (vm.) – patrně tisková chyba.

@@ -1,0 +1,136 @@
+id: p25r
+list: '[25] r'
+strana: recto
+sken: 57
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TABLA DE LAS TRAÇAS de vestidos que ay en este Libro.
+  cs: REJSTŘÍK STŘIHŮ oděvů, které jsou v této knize.
+- typ: nadpis
+  uroven: 3
+  de: A
+  cs: A
+- typ: seznam
+  de:
+  - Adreço de seda de cauallo para justas Reales. 139
+  - Adreço de seda de cauallo para justas ordinarias. 140
+  - Albornoz de seda de juego de cañas. 134
+  - Almaticas de Iglesia de damasco, o brocado. 149
+  - Abito, o abitillo. Vease en la letra H.
+  cs:
+  - Hedvábný koňský postroj {Adreço} pro královská klání. 139
+  - Hedvábný koňský postroj pro obyčejná klání. 140
+  - |-
+    Hedvábný jezdecký plášť s kapucí {Albornoz} pro hru s rákosovými kopími {juego de cañas}. 134
+  - Kostelní dalmatiky {Almaticas} z damašku nebo brokátu. 149
+  - Hábit {Abito} neboli malý hábit {abitillo}. Viz pod písmenem H.
+- typ: nadpis
+  uroven: 3
+  de: B
+  cs: B
+- typ: seznam
+  de:
+  - Balandran de paño. 105. y por error 101.
+  - Otro balandran 106. y por error 102.
+  - Balandran de raxa 107. y por error 103.
+  - Balandran de seda 108. y por error 104
+  - Banderas de guerra 212. y 213
+  - Boemio de damasco, o terciopelo. 142
+  cs:
+  - Balandrán {Balandran} ze sukna. 105, omylem [číslováno] 101.[^1]
+  - Jiný balandrán. 106, omylem 102.
+  - Balandrán z raše {raxa}. 107, omylem 103.
+  - Hedvábný balandrán. 108, omylem 104
+  - Válečné prapory {Banderas}. 212 a 213
+  - Český plášť {Boemio} z damašku nebo sametu. 142
+- typ: nadpis
+  uroven: 3
+  de: C
+  cs: C
+- typ: seznam
+  de:
+  - Calçon y ropilla de paño. 145
+  - Calçon de seda, ropilla, y jubon al sesgo. 146
+  - Capa de paño. 43
+  - Otra diferente. 44
+  - Capa en capilla Iudia de paño. 45
+  - Capa en capilla de raxa. 46
+  - Capa de lo mismo para Dotor. 47
+  - Capa en capilla de seda. 48
+  - Capa y ropilla de paño. 49
+  - Otra capa y ropilla de paño. 50
+  - Capa y ropilla de raxa. 51
+  - Otra de lo mismo. 52
+  - Capa en capilla de anascote del orden del Carmen. 204
+  - Capote de galera de paño. 109. y por error 105.
+  - Capote de paño de galera por otra traça 110. y por error 106.
+  - Capote de raxa de galera 111. y por error 105.
+  - Capote galan de paño. 113
+  - Capote de paño para Serrano ganadero. 114
+  - Capote Galdres de paño para clerigo. 138
+  - Capote gironado de paño. 143
+  - Capote ordinario de paño. 143
+  - Capote de Lacayo Frances. 144
+  - Capa de Iglesia de damasco, o brocado. 148
+  - Casulla de damasco, o brocado. 150
+  - Otra casulla de lo mismo. 151
+  - Cugulla de estameña de Reus de frayles Bernardos. 200
+  cs:
+  - Kalhoty ke kolenům {Calçon} a svrchní kabátec {ropilla} ze sukna. 145
+  - |-
+    Hedvábné kalhoty ke kolenům, svrchní kabátec a kabátec {jubon} stříhané našikmo. 146
+  - Plášť {Capa} ze sukna. 43
+  - Jiný, odlišný. 44
+  - Plášť s kápí „iudia“ {capilla Iudia} ze sukna. 45[^2]
+  - Plášť s kápí z raše. 46
+  - Plášť z téhož pro doktora. 47
+  - Hedvábný plášť s kápí. 48
+  - Plášť a svrchní kabátec ze sukna. 49
+  - Jiný plášť a svrchní kabátec ze sukna. 50
+  - Plášť a svrchní kabátec z raše. 51
+  - Jiný z téhož. 52
+  - Plášť s kápí z anaskotu {anascote} karmelitánského řádu. 204
+  - Galejní kapot {Capote de galera} ze sukna. 109, omylem 105.
+  - Galejní kapot ze sukna podle jiného střihu {traça}. 110, omylem 106.
+  - Galejní kapot z raše. 111, omylem 105.
+  - Elegantní kapot {galan} ze sukna. 113
+  - Kapot ze sukna pro horského pastevce {Serrano ganadero}. 114
+  - Kapot galdrés {Galdres} ze sukna pro duchovního. 138
+  - Klínovaný kapot {gironado} ze sukna. 143
+  - Obyčejný kapot ze sukna. 143
+  - Kapot pro francouzského lokaje. 144
+  - Kostelní plášť {Capa de Iglesia} [pluviál] z damašku nebo brokátu. 148
+  - Kasule {Casulla} z damašku nebo brokátu. 150
+  - Jiná kasule z téhož. 151
+  - |-
+    Řeholní kutna {Cugulla} z reuského etamínu {estameña} pro bratry bernardiny. 200
+- typ: nadpis
+  uroven: 3
+  de: D
+  cs: D
+- typ: seznam
+  de:
+  - Declaracion de las baras Castellana, Valenciana, y de Aragon. 214
+  cs:
+  - Výklad o kastilské, valencijské a aragonské vaře. 214
+- typ: nadpis
+  uroven: 3
+  de: E
+  cs: E
+- typ: seznam
+  de:
+  - |-
+    Escapulario, y manto con capilla de lanilla de la orden de San Bernardo. 201
+  cs:
+  - |-
+    Škapulíř a plášť {manto} s kápí z vlněné látky {lanilla} řádu svatého Bernarda. 201
+poznamky:
+- n: 1
+  text: |-
+    Rejstřík u fol. 99–111 uvádí vedle pořadového čísla listu i chybné číslo, které list nese v tisku („y por error“, „a omylem“); edice v označení strany uvádí číslo z tisku.
+- n: 2
+  text: |-
+    Tak i v nadpisu střihu na fol. 45 („Capa en capilla Iudia de paño“); patrně „judía“, tj. „židovská“ kápě – význam nejistý. Druhý střih na témže listu má „capilla puntiaguda“ (špičatou kápi).

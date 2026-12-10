@@ -1,0 +1,20 @@
+id: 029
+list: '29'
+strana: recto
+sken: 91
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo de lanilla. ✠ Vbbbq. | b.
+  cs: Krátký plášť {Ferreruelo} z vlněné látky {lanilla} (Vbbbq. = 8¼ vary | b. = 1 vara)
+- typ: obrazek
+  soubor: str_091_obr_1_ferreruelo_lanilla_2.jpg
+  popis: |-
+    Střihový plán krátkého pláště z vlněné látky (lanilla) šíře 1 vara, látka rozložená nepřeložená: vlevo jedna polovina hlavního dílu (A), vpravo druhá polovina obráceně (B), obě s tečkovaně vyznačenými oblouky a šiframi BqOIII (1⅜ vary a 3 prsty, délka pláště); uprostřed boční klíny a polovina límce (A, B, C, T), na konci svrchní límec (TT). Pod plánem měřítko s písmeny C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo de lanilla que tenga de bara de Castilla ocho baras y quarta, y de largo bara quarta ochauo y tres dedos, es necessario tender la lanilla a lo ancho y a lo largo toda abierta, y de la parte de nuestra mano yzquierda sale el medio arbol, y del otro cabo a la parte de nuestra mano derecha sale el otro trastrocado, y del cabo sale el sobrecuello, y de los medios salen las camas y vn medio cuello, y encima del arbol del ferreruelo a la parte de nuestra mano yzquierda sale el otro. Lleua de bara de Valencia siete baras dos tercios: y de bara de Aragon nueue baras menos sesma: y de Cataluña la mitad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště z vlněné látky, na který je třeba po kastilské vaře osm var a čtvrtina a který je dlouhý vara, čtvrtina, osmina a tři prsty, je nutné látku rozprostřít na šíři i na délku, celou rozevřenou. Na straně po naší levé ruce vyjde polovina hlavního dílu {arbol} a na druhém konci, po naší pravé ruce, druhá polovina obráceně {trastrocado}; z konce vyjde svrchní límec {sobrecuello}, z prostředka boční klíny {camas} a polovina límce {cuello} a nad hlavním dílem pláště, po naší levé ruce, druhá [polovina límce]. Podle valencijské vary spotřebuje sedm var a dvě třetiny, podle aragonské devět var bez šestiny a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu {traça} to vyjde při kterékoli z uvedených var.

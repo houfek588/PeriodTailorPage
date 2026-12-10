@@ -1,0 +1,20 @@
+id: '051'
+list: '51'
+strana: recto
+sken: 113
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa y ropilla de raxa. ✠ Vbb | btt.
+  cs: Plášť {Capa} a svrchní kabátec {ropilla} z raše {raxa} (Vbb = 7 var | btt. = 1⅔ vary)
+- typ: obrazek
+  soubor: str_113_obr_1_capa_ropilla_raxa_1.jpg
+  popis: |-
+    Střihový plán pláště s kápí a svrchního kabátce z raše široké 1⅔ vary (spotřeba 7 var). Vlevo hlavní díl pláště s obloukem vyznačeným tečkovanou čarou (A), vpravo druhá polovina pláště a díly svrchního kabátce; pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská a aragonská, viz [[023|fol. 23]]) označené C, B, A. Šifry v nákresu: IIIBM (1½ vary bez tří prstů – délka pláště), QB, MD, S, O, MI, MIIII (?), SD, QB.
+- typ: odstavec
+  de: |-
+    Para cortar esta capa y ropilla de raxa, que tenga de bara de Castilla siete baras, y de largo bara y media menos tres dedos, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda sale el arbol desta capa, y debaxo del arbol sale vna manga, y debaxo sale la otra del lomo de la raxa, haldas delanteras, quartos delanteros, y capilla, y de las orillas salen espalda, collares, haldas traseras, y camas de dicha capa. Lleua de raxa de bara de Valencia seys baras y media menos tres dedos: y de bara de Aragon siete baras y media: y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Aby se ustřihl tento plášť a svrchní kabátec z raše, na který je třeba sedm kastilských var, přičemž plášť má na délku půldruhé vary bez tří prstů, je nutné rozprostřít raš podélně; po naší levé ruce vychází hlavní díl tohoto pláště, pod hlavním dílem vychází jeden rukáv a pod ním od přehybu raše druhý, přední šosy {haldas}, přední díly a kápě {capilla} a od okrajů látky vycházejí zadní díl, límce, zadní šosy a boční klíny {camas} řečeného pláště. Raše se spotřebuje valencijskou varou šest a půl vary bez tří prstů, aragonskou sedm a půl vary a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle tohoto střihu.

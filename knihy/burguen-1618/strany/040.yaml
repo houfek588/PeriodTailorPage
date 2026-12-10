@@ -1,0 +1,25 @@
+id: '040'
+list: '40'
+strana: recto
+sken: 102
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo y ropilla de seda. ✠ XVbbbm. | tt.
+  cs: |-
+    Krátký plášť {Ferreruelo} a svrchní kabátec {ropilla} z hedvábí (XVbbbm. = 18½ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_102_obr_1_ferr_ropilla_seda_f40.jpg
+  popis: |-
+    Střihový plán krátkého pláště a svrchního kabátce z hedvábí široké ⅔ vary (spotřeba 18½ vary), látka přeložená napůl. Vlevo dvě poloviny hlavního dílu pláště s obloukem vyznačeným tečkovanou čarou (písmena A a B), vpravo klíny a díly svrchního kabátce; pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská a aragonská, viz [[023|fol. 23]]) označené C, B, A. Šifry v nákresu: BMT (1⅚ vary – délka pláště), IIIM, MT, T, B, MI, S, O, BQ, TT.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo y ropilla de seda que tenga de bara de Castilla diez y ocho baras y media, y de largo bara y media y tercio, es necessario doblar la metad de la seda encima la otra mitad, y de la parte de nuestra mano yzquierda sale el arbol deste ferreruelo, y debaxo del arbol salen collares, camas del ferreruelo, y socamas, quartos delanteros, haldas traseras, y delanteras, cuello del ferreruelo, espalda y mangas; y del cabo de la seda de la parte de nuestra mano derecha sale el sobrecuello del ferreruelo. Tiene de bara de Valencia diez y seys baras y media: y de baras de Aragon veynte baras menos quarta. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento krátký plášť a svrchní kabátec z hedvábí, na který je třeba osmnáct a půl kastilské vary, přičemž plášť má na délku půldruhé vary a třetinu, je nutné přeložit polovinu hedvábí přes druhou polovinu; po naší levé ruce vychází hlavní díl tohoto krátkého pláště a pod hlavním dílem vycházejí límce, boční klíny {camas} krátkého pláště a podklíny {socamas}, přední díly, zadní a přední šosy {haldas}, límec krátkého pláště, zadní díl a rukávy; a na konci hedvábí po naší pravé ruce vychází svrchní límec {sobrecuello} krátkého pláště. Valencijskou varou je to šestnáct a půl vary a aragonskou dvacet var bez čtvrti.[^1] A vyjde to z kterékoli z těchto var podle téhož střihu.
+poznamky:
+- n: 1
+  text: |-
+    Spotřebu pro Katalánsko tisk u tohoto střihu neuvádí.

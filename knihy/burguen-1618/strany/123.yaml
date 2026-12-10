@@ -1,0 +1,20 @@
+id: '123'
+list: '123'
+strana: recto
+sken: 185
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Garnacha de raxa para Letrado. ✠ Vbd. | btt.
+  cs: Úřední plášť {Garnacha} z raše {raxa} pro právníka (Vbd. = 6 1/12 vary | btt. = 1⅔ vary)
+- typ: obrazek
+  soubor: str_185_obr_1_garnacha_raxa_letrado.jpg
+  popis: |-
+    Střihový plán úředního pláště (francouzského šatu) pro právníka z raše šíře 1⅔ vary (spotřeba 6 1/12 vary). Zleva přední díly (A) se šiframi bm a qbb (1¾ vary – délka pláště z textu), klíny a podklíny (C, mii), zadní díly (B) se šifrou qbb, vpravo kápě a malá kápě (E, SB, B), rukávy a přířezy (T, S, O); zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar esta garnacha, o ropa Francesa de raxa para Letrado, que tenga de bara de Castilla seys baras y dozauo, y de largo dos baras menos quarta, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros, y encima los quartos delanteros salen los cuchillos delanteros y traseros, y recuchillos traseros, y encima salen los quartos traseros, capilla, y capillica, mangas, y pieças de mangas. Lleua de raxa de bara de Valencia cinco baras media y tres dedos: y de bara de Aragon seys baras y media: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça. Llamase ropa Francesa porque primero se vsò en Francia que por estas partes.
+  cs: |-
+    Pro vystřižení tohoto úředního pláště neboli francouzského šatu {ropa Francesa} z raše pro právníka, na který je třeba po kastilské vaře šest var a dvanáctina a který je dlouhý dvě vary bez čtvrtiny, je nutné rozprostřít raš podélně. Na straně po naší levé ruce vyjdou přední díly, nad předními díly přední a zadní klíny a zadní podklíny {recuchillos} a nad nimi zadní díly, kápě {capilla} a malá kápě {capillica}, rukávy a přířezy rukávů. Podle valencijské vary je raše třeba pět var, půl a tři prsty, podle aragonské šest var a půl a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var. Nazývá se francouzský šat, protože se ve Francii nosil dříve než v našich končinách.

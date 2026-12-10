@@ -1,0 +1,60 @@
+id: '232'
+list: '232'
+strana: recto
+sken: 294
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Otros trajes de diferentes ropas para hombres.
+  cs: Další oděvy {trajes} – různé svrchní šaty {ropas} pro muže
+- typ: odstavec
+  de: |-
+    Capote galan de paño que tenga de bara Castellana bbbtt. de largo bqo. de largo de faldones sobrepuestos iiim. de manga bo. de ruedo vbm. de bara Valenciana bbbqs. de largo bq. y de faldones dm. de manga biii. y de ruedo vb. de bara de Aragon obbbb. de largo btd. largo de faldon m. de manga boii. y de ruedo svbb.
+  cs: |-
+    Parádní kapot {Capote galan} ze sukna {paño}: látky po kastilské vaře bbbtt. = 3⅔ vary, délka bqo. = 1⅜ vary, délka nasazených šosů {faldones sobrepuestos} iiim. = ½ vary bez 3 prstů, rukáv {manga} bo. = 1⅛ vary, obvod {ruedo} vbm. = 6½ vary; po valencijské vaře bbbqs. = 3 5/12 vary, délka bq. = 1¼ vary, šosy {faldones} dm. = ½ vary bez 1/12, rukáv biii. = 1 vara a 3 prsty, obvod vb. = 6 var; po aragonské vaře obbbb. = 3⅞ vary, délka btd. = 1⅓ a 1/12 vary, délka šosu m. = ½ vary, rukáv boii. = 1⅛ vary a 2 prsty, obvod svbb. = 6⅚ vary.
+- typ: odstavec
+  de: |-
+    Capote Serrano de paño que tenga de bara Castellana bbbbqo. de largo bqs. de capilla tt. de manga b. y de ruedo vbq. de bara Valenciana bbbb. de largo bq. de capilla iiitt. de manga db. y de ruedo vb. de bara de Aragon bbbbmo. de largo iiibm. de capilla ttii. de manga biii. y de ruedo vbqo.
+  cs: |-
+    Horalský kapot {Capote Serrano} ze sukna: látky po kastilské vaře bbbbqo. = 4⅜ vary, délka bqs. = 1 5/12 vary, kápě {capilla} tt. = ⅔ vary, rukáv b. = 1 vara, obvod vbq. = 6¼ vary; po valencijské vaře bbbb. = 4 vary, délka bq. = 1¼ vary, kápě iiitt. = ⅔ vary bez 3 prstů, rukáv db. = 1 vara bez 1/12, obvod vb. = 6 var; po aragonské vaře bbbbmo. = 4⅝ vary, délka iiibm. = 1½ vary bez 3 prstů, kápě ttii. = ⅔ vary a 2 prsty, rukáv biii. = 1 vara a 3 prsty, obvod vbqo. = 6⅜ vary.
+- typ: odstavec
+  de: |-
+    Ropa Romana de paño que tenga de bara de Castilla tbb. de largo qbb. de manga bmo. de ruedo vbbbqo. de bara Valenciana vb. de largo btt. de manga btt. y de ruedo vbbmo. de bara de Aragon vbb. de largo dbb. de manga sbm. y de ruedo qbx.
+  cs: |-
+    Římský šat {Ropa Romana} ze sukna: látky po kastilské vaře tbb. = 1⅔ vary[^1], délka qbb. = 1¾ vary, rukáv bmo. = 1⅝ vary, obvod vbbbqo. = 8⅜ vary; po valencijské vaře vb. = 6 var, délka btt. = 1⅔ vary, rukáv btt. = 1⅔ vary, obvod vbbmo. = 7⅝ vary; po aragonské vaře vbb. = 7 var, délka dbb. = 2 vary bez 1/12, rukáv sbm. = 1⅓ vary, obvod qbx. = 8¾ vary.
+- typ: odstavec
+  de: |-
+    Ropa Romana de raxa que tenga de bara Castellana vbtt. de largo qbb. de manga bmo. de ruedo tvbbb. de bara Valenciana vb. de largo btt. de manga bm. y de ruedo vbb. de bara de Aragon vbbd. de largo obb de manga qibb. y de ruedo vbbb.
+  cs: |-
+    Římský šat z raše {raxa}: látky po kastilské vaře vbtt. = 6⅔ vary, délka qbb. = 1¾ vary, rukáv bmo. = 1⅝ vary, obvod tvbbb. = 7⅔ vary; po valencijské vaře vb. = 6 var, délka btt. = 1⅔ vary, rukáv bm. = 1½ vary, obvod vbb. = 7 var; po aragonské vaře vbbd. = 7 a 1/12 vary, délka obb = 1⅞ vary, rukáv qibb. = 1¾ vary bez 1 prstu, obvod vbbb. = 8 var.
+- typ: odstavec
+  de: |-
+    Ropa Romana de seda que tenga de bara Castellana xbbbqo. de largo qbb. de manga bmo. y de ruedo vb. de bara de Valencia xbb. de largo btt. de manga bm. y de ruedo vm. de bara de Aragon xbbbb. de largo obb. de manga qibb y de ruedo vbq.
+  cs: |-
+    Římský šat z hedvábí {seda}: látky po kastilské vaře xbbbqo. = 13⅜ vary, délka qbb. = 1¾ vary, rukáv bmo. = 1⅝ vary, obvod vb. = 6 var; po valencijské vaře xbb. = 12 var, délka btt. = 1⅔ vary, rukáv bm. = 1½ vary, obvod vm. = 5½ vary; po aragonské vaře xbbbb. = 14 var, délka obb. = 1⅞ vary, rukáv qibb = 1¾ vary bez 1 prstu, obvod vbq. = 6¼ vary.
+- typ: odstavec
+  de: |-
+    Ropa Romana de chamelote que tenga de bara Castellana xvm. de largo qbb. de manga bmo. y de ruedo vb. de bara Valenciana xbbbb. de largo btt. de manga bm. y de ruedo vm. de bara de Aragon xvbo. de largo obb. de manga qibb. y de ruedo vbq.
+  cs: |-
+    Římský šat z kamelotu {chamelote}: látky po kastilské vaře xvm. = 15½ vary, délka qbb. = 1¾ vary, rukáv bmo. = 1⅝ vary, obvod vb. = 6 var; po valencijské vaře xbbbb. = 14 var, délka btt. = 1⅔ vary, rukáv bm. = 1½ vary, obvod vm. = 5½ vary; po aragonské vaře xvbo. = 16⅛ vary, délka obb. = 1⅞ vary, rukáv qibb. = 1¾ vary bez 1 prstu, obvod vbq. = 6¼ vary.
+- typ: odstavec
+  de: |-
+    Garnacha de paño para Letrado, que tenga de bara Castellana vo. de largo btt. de manga sb. y de ruedo vbbt. de bara de Valencia bbbbm. de largo bm. de manga qb. y de ruedo vbm. de bara de Aragon vo. de largo bttii. y de manga ob. y de ruedo tvbbb.
+  cs: |-
+    Úřední plášť {Garnacha} ze sukna pro právníka {Letrado}: látky po kastilské vaře vo. = 5⅛ vary, délka btt. = 1⅔ vary, rukáv sb. = ⅚ vary, obvod vbbt. = 7⅓ vary; po valencijské vaře bbbbm. = 4½ vary, délka bm. = 1½ vary, rukáv qb. = ¾ vary, obvod vbm. = 6½ vary; po aragonské vaře vo. = 5⅛ vary, délka bttii. = 1⅔ vary a 2 prsty, rukáv ob. = ⅞ vary, obvod tvbbb. = 7⅔ vary.
+- typ: odstavec
+  de: |-
+    Otra garnacha de paño para Letrado que tenga de bara Castellana dv. y de largo bttii. de manga sb. y de ruedo vbbo. de bara de Valencia bbbbm. de largo bm. de manga qb. y de ruedo vbmiii. de bara de Aragon vs. de largo qbb. de manga ob. y de ruedo iiivbbm.
+  cs: |-
+    Jiný úřední plášť ze sukna pro právníka: látky po kastilské vaře dv. = 5 var bez 1/12, délka bttii. = 1⅔ vary a 2 prsty, rukáv sb. = ⅚ vary, obvod vbbo. = 7⅛ vary; po valencijské vaře bbbbm. = 4½ vary, délka bm. = 1½ vary, rukáv qb. = ¾ vary, obvod vbmiii. = 6½ vary a 3 prsty; po aragonské vaře vs. = 5⅙ vary, délka qbb. = 1¾ vary, rukáv ob. = ⅞ vary, obvod iiivbbm. = 7½ vary bez 3 prstů.
+- typ: odstavec
+  de: |-
+    Garnacha de raxa que tenga de bara de Castilla vbd. de largo qbb. de manga sb. y de ruedo vbm. de bara de Valencia vmiii. de largo iiibm. de manga qb. y de ruedo vb. de bara de Aragon vbm. de largo sbb. de manga ob. y de ruedo vbb.
+  cs: |-
+    Úřední plášť z raše: látky po kastilské vaře vbd. = 6 a 1/12 vary, délka qbb. = 1¾ vary, rukáv sb. = ⅚ vary, obvod vbm. = 6½ vary; po valencijské vaře vmiii. = 5½ vary a 3 prsty, délka iiibm. = 1½ vary bez 3 prstů, rukáv qb. = ¾ vary, obvod vb. = 6 var; po aragonské vaře vbm. = 6½ vary, délka sbb. = 1⅚ vary, rukáv ob. = ⅞ vary, obvod vbb. = 7 var.
+poznamky:
+- n: 1
+  text: |-
+    Tak v tisku; vzhledem k valencijským 6 a aragonským 7 varám by se čekalo asi 6½ vary – patrně tisková chyba.

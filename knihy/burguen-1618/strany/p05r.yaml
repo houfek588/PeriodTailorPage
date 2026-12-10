@@ -1,0 +1,27 @@
+id: p05r
+list: '[5] r'
+strana: recto
+sken: 17
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    AL ILLVSTRISSIMO SEÑOR DON ANDRES ROIG CAVALLERO DEL HABITO DE nuestra Señora de Montesa, y San Iorge de Alfama, Comendador de Silla, del Consejo de su Magestad, y su Vicecanceller en los Reynos de la Corona de Aragon.
+  cs: |-
+    NEJJASNĚJŠÍMU PÁNU DONU ANDRÉSOVI ROIGOVI, RYTÍŘI ŘÁDU Panny Marie z Montesy a svatého Jiří z Alfamy, komturu ze Silly, členu Rady Jeho Veličenstva a jeho místokancléři v královstvích Aragonské koruny.
+- typ: odstavec
+  de: |-
+    La mayor grandeza del Sol, Señor Illustrissimo, es dar calor y luz a todas las cosas, sin reparar en su calidad, y assi se aprouechan igualmente de sus efectos, el noble, y el villano; el pobre y el rico; el Leon soberuio, y el gusano humilde. Imitale en todo V. S. Illustrissima, de suerte que vno de los blasones de su solar con justa razon es su imagen; porque siempre las insignias de los escudos son acreditados testigos de los hechos de sus dueños. A esse Sol saco yo este hijo tan humilde en su ser, como en mi conocimiento; pero alumbrado de sus rayos, confio que los que le despreciaren por mio, le respetaran por verle sujeto a tal amparo. Reconozco en esto lo que deuo a la merced y fauor recebido de V. S. Illustrissima, a quien ofrezco las primicias de mis trabajos, queriendo antes ser culpado de atreuido, que tenido por ingrato. Guarde Dios la persona de V. S. Illustrissima, con aumento de estado infinitos años, &c. De Valencia a 10. de Deziembre de 1617.
+  cs: |-
+    Největší velikostí Slunce, Nejjasnější pane, je udílet teplo a světlo všem věcem bez ohledu na jejich jakost, a tak z jeho účinků mají stejný prospěch urozený i neurozený, chudý i bohatý, pyšný lev i pokorný červ. Ve všem je napodobuje Vaše Jasnost, takže jedním z erbovních znamení Vašeho rodu je právem jeho obraz;[^1] neboť znamení na štítech jsou vždy věrohodnými svědky skutků svých držitelů. K tomuto Slunci vynáším na světlo toto své dítě, stejně nepatrné svou podstatou jako mé vědění; protože je však ozařují jeho paprsky, doufám, že ti, kdo by jím pohrdli jako mým dílem, si ho budou vážit, až ho uvidí pod takovou ochranou. Uznávám tím, čím jsem zavázán milosti a přízni přijaté od Vaší Jasnosti, jíž obětuji prvotiny své práce, chtěje být raději kárán za opovážlivost než považován za nevděčného. Bůh rač chránit osobu Vaší Jasnosti a rozmnožovat Váš stav po nekonečná léta atd. Ve Valencii dne 10. prosince 1617.
+- typ: odstavec
+  de: Menor criado de V. S. Illus.
+  cs: Nejmenší služebník Vaší Jasnosti
+- typ: odstavec
+  de: Francisco de la Rocha Burguen.
+  cs: Francisco de la Rocha Burguen.
+poznamky:
+- n: 1
+  text: Slunce s lidskou tváří je jednou z figur Roigova erbu (viz [[titul|titulní list]]).

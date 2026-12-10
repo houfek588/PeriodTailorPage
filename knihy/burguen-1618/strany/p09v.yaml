@@ -1,0 +1,116 @@
+id: p09v
+list: '[9] v'
+strana: verso
+sken: 26
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: biii. Con esto se señala vna bara y deziseysauo, que es vna bara y tres dedos.
+  cs: biii. Tímto se označuje jedna vara a šestnáctina, což je jedna vara a tři prsty.
+- typ: odstavec
+  de: bd. Con esto señalamos vna bara y dozauo.
+  cs: bd. Tímto označujeme jednu varu a dvanáctinu.
+- typ: odstavec
+  de: bo. Con esto se señala vna bara y vn ochauo.
+  cs: bo. Tímto se označuje jedna vara a jedna osmina.
+- typ: odstavec
+  de: bs. Con esto señalamos vna bara y sesma.
+  cs: bs. Tímto označujeme jednu varu a šestinu.
+- typ: odstavec
+  de: bq. Con esto señalamos vna bara y quarta.
+  cs: bq. Tímto označujeme jednu varu a čtvrtinu.
+- typ: odstavec
+  de: bm. Con esto señalamos vna bara y media.
+  cs: bm. Tímto označujeme jednu a půl vary.
+- typ: odstavec
+  de: bt. Con esto señalamos vna bara y tercia.
+  cs: bt. Tímto označujeme jednu varu a třetinu.
+- typ: odstavec
+  de: bbiii. Con esto señalamos dos baras y tres dedos.
+  cs: bbiii. Tímto označujeme dvě vary a tři prsty.
+- typ: odstavec
+  de: bbd. Con esto señalamos dos baras y dozauo.
+  cs: bbd. Tímto označujeme dvě vary a dvanáctinu.
+- typ: odstavec
+  de: bbo. Con esto se señala dos baras y ochauo.
+  cs: bbo. Tímto se označují dvě vary a osmina.
+- typ: odstavec
+  de: bbs. Con esto señalamos dos baras y sesma.
+  cs: bbs. Tímto označujeme dvě vary a šestinu.
+- typ: odstavec
+  de: bbt. Con esto se señala dos baras y tercia.
+  cs: bbt. Tímto se označují dvě vary a třetina.[^1]
+- typ: odstavec
+  de: bbm. Con esto señalamos dos baras y media.
+  cs: bbm. Tímto označujeme dvě a půl vary.
+- typ: odstavec
+  de: bbqqq. Con esto señalamos dos baras y tres quartas.
+  cs: bbqqq. Tímto označujeme dvě vary a tři čtvrtiny.
+- typ: odstavec
+  de: bbb. Con esto señalamos tres baras.
+  cs: bbb. Tímto označujeme tři vary.
+- typ: odstavec
+  de: bbbiii. Con esto señalamos tres baras y tres dedos.
+  cs: bbbiii. Tímto označujeme tři vary a tři prsty.
+- typ: odstavec
+  de: bbbd. Con esto se señala tres baras y dozauo.
+  cs: bbbd. Tímto se označují tři vary a dvanáctina.
+- typ: odstavec
+  de: bbbo. Con esto se señala tres baras y ochauo.
+  cs: bbbo. Tímto se označují tři vary a osmina.
+- typ: odstavec
+  de: bbbs. Con esto se señala tres baras y sesma.
+  cs: bbbs. Tímto se označují tři vary a šestina.
+- typ: odstavec
+  de: bbbq. Con esto señalamos tres baras y quarta.
+  cs: bbbq. Tímto označujeme tři vary a čtvrtinu.
+- typ: odstavec
+  de: bbbm. Con esto se señala tres baras y media.
+  cs: bbbm. Tímto se označují tři a půl vary.
+- typ: odstavec
+  de: bbbqqq. Con esto señalamos tres baras y tres quartas.
+  cs: bbbqqq. Tímto označujeme tři vary a tři čtvrtiny.
+- typ: odstavec
+  de: bbbb. Con esto señalamos quatro baras.
+  cs: bbbb. Tímto označujeme čtyři vary.
+- typ: odstavec
+  de: bbbbiii. Con esto señalamos quatro baras y tres dedos.
+  cs: bbbbiii. Tímto označujeme čtyři vary a tři prsty.
+- typ: odstavec
+  de: bbbbd. Con esto se señala quatro baras y dozauo.
+  cs: bbbbd. Tímto se označují čtyři vary a dvanáctina.
+- typ: odstavec
+  de: bbbbo. Con esto se señala quatro baras y ochauo.
+  cs: bbbbo. Tímto se označují čtyři vary a osmina.
+- typ: odstavec
+  de: bbbbs. Con esto señalamos quatro baras y sesma.
+  cs: bbbbs. Tímto označujeme čtyři vary a šestinu.
+- typ: odstavec
+  de: bbbbq. Con esto señalamos quatro baras y quarta.
+  cs: bbbbq. Tímto označujeme čtyři vary a čtvrtinu.
+- typ: odstavec
+  de: bbbbt. Con esto se señala quatro baras y tercia.
+  cs: bbbbt. Tímto se označují čtyři vary a třetina.
+- typ: odstavec
+  de: bbbbm. Con esto se señala quatro baras y media.
+  cs: bbbbm. Tímto se označují čtyři a půl vary.
+- typ: odstavec
+  de: bbbbqqq. Con esto se señala quatro baras y tres quartas.
+  cs: bbbbqqq. Tímto se označují čtyři vary a tři čtvrtiny.
+- typ: odstavec
+  de: V. Con esto se señalan cinco baras.
+  cs: V. Tímto se označuje pět var.
+- typ: odstavec
+  de: viii. Con esto se señalan cinco baras y tres dedos.
+  cs: viii. Tímto se označuje pět var a tři prsty.
+- typ: odstavec
+  de: vb. Con esto se ven seys baras.
+  cs: vb. Tímto se vyjadřuje šest var.
+- typ: odstavec
+  de: vbb. Con esto se señalan siete baras.
+  cs: vbb. Tímto se označuje sedm var.
+poznamky:
+- n: 1
+  text: |-
+    Výčet není úplný: chybějí položky bbq. (2¼ vary) a bbbt. (3⅓ vary), zatímco u jedné vary a čtyř var jsou čtvrtina i třetina uvedeny.

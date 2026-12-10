@@ -1,0 +1,20 @@
+id: '194'
+list: '194'
+strana: recto
+sken: 256
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Habito de monjas del orden de Predicadores. ✠ X | bqs.
+  cs: Hábit {Habito} jeptišek řádu kazatelů (X = 10 var | bqs. = 1 5/12 vary)
+- typ: obrazek
+  soubor: str_256_obr_1_habito_monjas_predicadores.jpg
+  popis: |-
+    Střihový plán hábitu dominikánských jeptišek z anaskotu šíře 1 5/12 vary rozprostřeného podélně: zleva přední a zadní hlavní díly, na jejichž horních okrajích vodorovné čárky vyznačují sklady, mezi nimi velké a malé klíny, vpravo rukávy (tečkovaná čára) a ramenní dílky. Šifry délek ve fraktuře: SBB (1⅚ vary, délka hábitu), IIIBB, IIB, TT, m; písmena a, B. Pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar este habito de monja de la orden de Predicadores, que tenga de bara de Castilla diez baras, y de largo dos baras menos sesma, es necessario tender el anascote a lo largo, y de la parte de nuestra mano yzquierda del lomo del anascote salen los quartos delanteros, y encima los quartos traseros, y encima los cuchillos grandes traseros salen los cuchillos pequeños de las orillas del anascote, y se pegan estos los traseros y el sesgo del cuchillo con los hilos drechos del arbol, y los delanteros hilo por hilo, y debaxo los cuchillos salen las mangas grandes, y ombrillos, y mangas justas. Ha se de aduertir, que aquellos señales que se ven señalados encima los arboles, son pliegues que han de dar faysion al cuerpo del habito. Lleua de anascote de bara de Valencia nueue baras : y de bara de Aragon diez baras quarta y ochauo : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento hábit jeptišky řádu kazatelů, na nějž podle kastilské vary připadá deset var a jehož délka je dvě vary bez šestiny, je třeba rozprostřít anaskot {anascote} podélně. Po naší levé ruce vyjdou z přehybu anaskotu přední díly a nad nimi zadní díly; nad velkými zadními klíny vyjdou od okrajů anaskotu malé klíny. Ty se přišívají u zadních dílů šikmým krajem klínu k rovným nitím hlavního dílu {arbol}, u předních nit k niti. Pod klíny vyjdou velké rukávy, ramenní dílky {ombrillos} a přiléhavé rukávy. Je třeba dbát, že značky, které jsou vidět na horních okrajích hlavních dílů, jsou sklady, které mají dát tělu hábitu tvar. Anaskotu spotřebuje podle valencijské vary devět var, podle aragonské vary deset var, čtvrt a osminu a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

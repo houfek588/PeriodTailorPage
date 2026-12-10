@@ -1,0 +1,56 @@
+id: '229'
+list: '229'
+strana: recto
+sken: 291
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteos, y ropas de leuantar, assi Españolas, como Turcas.
+  cs: Pláště (manteo) {Manteos} a domácí župany {ropas de leuantar}, jak španělské, tak turecké
+- typ: odstavec
+  de: |-
+    Manteo y sotana de seda que tenga de bara Castellana xxvbtt. de largo entrambos sbb. de manga sb. y de ruedo la sotana svb. de bara de Valencia xxbbbbqo. de largo entrambos bmo. de manga qqq. y de ruedo vq. de bara de Aragon sxxvbbb. de largo entrambos dbb. de manga ob. y de ruedo vb.
+  cs: |-
+    Plášť (manteo) a sutana {sotana} z hedvábí {seda}: látky po kastilské vaře xxvbtt. = 26⅔ vary, délka obou sbb. = 1⅚ vary, rukáv {manga} sb. = ⅚ vary, obvod sutany {ruedo} svb. = 5⅚ vary; po valencijské vaře xxbbbbqo. = 24⅜ vary, délka obou bmo. = 1⅝ vary, rukáv qqq. = ¾ vary, obvod vq. = 5¼ vary; po aragonské vaře sxxvbbb. = 27⅚ vary, délka obou dbb. = 2 vary bez 1/12, rukáv ob. = ⅞ vary, obvod vb. = 6 var.
+- typ: odstavec
+  de: |-
+    Ropa de leuantar de paño que tenga de bara Castellana bbbb. de largo btt. de manga bm. y de ruedo vt. de bara de Valencia bbbmiii. de largo bmii. de manga bqo. y de ruedo v. de bara de Aragon bbbbq. de largo qbb. de manga bmd. y de ruedo qvb.
+  cs: |-
+    Domácí župan ze sukna {paño}: látky po kastilské vaře bbbb. = 4 vary, délka btt. = 1⅔ vary, rukáv bm. = 1½ vary, obvod vt. = 5⅓ vary; po valencijské vaře bbbmiii. = 3½ vary a 3 prsty, délka bmii. = 1½ vary a 2 prsty, rukáv bqo. = 1⅜ vary, obvod v. = 5 var; po aragonské vaře bbbbq. = 4¼ vary, délka qbb. = 1¾ vary, rukáv bmd. = 1½ a 1/12 vary, obvod qvb. = 5¾ vary.
+- typ: odstavec
+  de: |-
+    Ropa de leuantar de raxa que tenga de bara Castellana bbbbtt. de largo bmo. de manga bm. y de ruedo v. de bara de Valencia bbbbq. de largo bm. de manga bqo. y de ruedo bbbbt. de bara de Aragon sv. de largo qbb. de manga bmd. y de ruedo vso.
+  cs: |-
+    Domácí župan z raše {raxa}: látky po kastilské vaře bbbbtt. = 4⅔ vary, délka bmo. = 1⅝ vary, rukáv bm. = 1½ vary, obvod v. = 5 var; po valencijské vaře bbbbq. = 4¼ vary, délka bm. = 1½ vary, rukáv bqo. = 1⅜ vary, obvod bbbbt. = 4⅓ vary; po aragonské vaře sv. = 4⅚ vary, délka qbb. = 1¾ vary, rukáv bmd. = 1½ a 1/12 vary, obvod vso. = 5⅙ a ⅛ vary.
+- typ: odstavec
+  de: |-
+    Ropa de leuantar de seda que tenga de bara Castellana bxt. de largo btt. de manga bt. y de ruedo bbbbm. de bara de Valencia vbbbmii. de largo bmiii. de manga bs. y de ruedo bbbb. de bara de Aragon tx. de largo qbb. de manga btii. y de ruedo bbbbmd.
+  cs: |-
+    Domácí župan z hedvábí: látky po kastilské vaře bxt. = 9⅓ vary, délka btt. = 1⅔ vary, rukáv bt. = 1⅓ vary, obvod bbbbm. = 4½ vary; po valencijské vaře vbbbmii. = 8½ vary a 2 prsty, délka bmiii. = 1½ vary a 3 prsty, rukáv bs. = 1⅙ vary, obvod bbbb. = 4 vary; po aragonské vaře tx. = 9⅔ vary, délka qbb. = 1¾ vary, rukáv btii. = 1⅓ vary a 2 prsty, obvod bbbbmd. = 4½ a 1/12 vary.
+- typ: odstavec
+  de: |-
+    Ropa de leuantar de chamelote que tenga de bara Castellana xbb. de largo qbb. de manga bm. y de ruedo bbbbm. de bara de Valencia xb. de largo bmd. de manga bt. y de ruedo bbbbd. de bara de Aragon qxbbb. de largo sbb. de manga bmii. y de ruedo v.
+  cs: |-
+    Domácí župan z kamelotu {chamelote}: látky po kastilské vaře xbb. = 12 var, délka qbb. = 1¾ vary, rukáv bm. = 1½ vary, obvod bbbbm. = 4½ vary; po valencijské vaře xb. = 11 var, délka bmd. = 1½ a 1/12 vary, rukáv bt. = 1⅓ vary, obvod bbbbd. = 4 a 1/12 vary; po aragonské vaře qxbbb. = 12¾ vary, délka sbb. = 1⅚ vary, rukáv bmii. = 1½ vary a 2 prsty, obvod v. = 5 var.
+- typ: odstavec
+  de: |-
+    Ropa Turca de leuantar de paño que tenga de bara Castellana bbbtt. de largo btt. de manga bt. y de ruedo sv. de bara de Valencia bbbt. de largo bm. de manga bs. y de ruedo bbbbm. de bara de Aragon sbbbb. de largo qbb. de manga btii. y de ruedo vs.
+  cs: |-
+    Turecký domácí župan {Ropa Turca de leuantar} ze sukna: látky po kastilské vaře bbbtt. = 3⅔ vary, délka btt. = 1⅔ vary, rukáv bt. = 1⅓ vary, obvod sv. = 4⅚ vary; po valencijské vaře bbbt. = 3⅓ vary, délka bm. = 1½ vary, rukáv bs. = 1⅙ vary, obvod bbbbm. = 4½ vary; po aragonské vaře sbbbb. = 3⅚ vary, délka qbb. = 1¾ vary, rukáv btii. = 1⅓ vary a 2 prsty, obvod vs. = 5⅙ vary.
+- typ: odstavec
+  de: |-
+    Ropa Turca de leuantar de raxa que tenga de bara de Castilla bbbb. de largo btt. de manga bt. y de ruedo bbbbm. de bara de Valencia bbbtt. de largo bm. de manga boiii. y de ruedo bbbbo. de bara de Aragon bbbboiii. de largo qbb. de manga bqo. y de ruedo qv.
+  cs: |-
+    Turecký domácí župan z raše: látky po kastilské vaře bbbb. = 4 vary, délka btt. = 1⅔ vary, rukáv bt. = 1⅓ vary, obvod bbbbm. = 4½ vary; po valencijské vaře bbbtt. = 3⅔ vary, délka bm. = 1½ vary, rukáv boiii. = 1⅛ vary a 3 prsty, obvod bbbbo. = 4⅛ vary; po aragonské vaře bbbboiii. = 4⅛ vary a 3 prsty, délka qbb. = 1¾ vary, rukáv bqo. = 1⅜ vary, obvod qv. = 4¾ vary.
+- typ: odstavec
+  de: |-
+    Ropa Turca de leuantar de seda que tenga de bara de Castilla tx. de largo btt. de manga bt. y de ruedo bbbbo. de bara de Valencia dbx. de largo bm. de manga bq. y de ruedo obbbb. de bara de Aragon xm. de largo qbb. de manga iiibm. y de ruedo bbbbt.
+  cs: |-
+    Turecký domácí župan z hedvábí: látky po kastilské vaře tx. = 9⅔ vary, délka btt. = 1⅔ vary, rukáv bt. = 1⅓ vary, obvod bbbbo. = 4⅛ vary; po valencijské vaře dbx. = 9 var bez 1/12, délka bm. = 1½ vary, rukáv bq. = 1¼ vary, obvod obbbb. = 3⅞ vary; po aragonské vaře xm. = 10½ vary, délka qbb. = 1¾ vary, rukáv iiibm. = 1½ vary bez 3 prstů, obvod bbbbt. = 4⅓ vary.
+- typ: odstavec
+  de: |-
+    Media loba de paño que tenga de bara Castellana v. de largo bqqqii. de manga qqqii. y de ruedo iiivbbbm. de bara de Valencia bbbbmo. de largo bmo. de manga qb. y de ruedo vbbb. de bara de Aragon vt. de largo obb. de manga ob. y de ruedo bxq.
+  cs: |-
+    Polotalár {Media loba} ze sukna: látky po kastilské vaře v. = 5 var, délka bqqqii. = 1¾ vary a 2 prsty, rukáv qqqii. = ¾ vary a 2 prsty, obvod iiivbbbm. = 8½ vary bez 3 prstů; po valencijské vaře bbbbmo. = 4⅝ vary, délka bmo. = 1⅝ vary, rukáv qb. = ¾ vary, obvod vbbb. = 8 var; po aragonské vaře vt. = 5⅓ vary, délka obb. = 1⅞ vary, rukáv ob. = ⅞ vary, obvod bxq. = 9¼ vary.

@@ -1,0 +1,20 @@
+id: '116'
+list: '116'
+strana: recto
+sken: 178
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Fieltro de camino, y faldones. ✠ oV | bq.
+  cs: Cestovní plstěný plášť {Fieltro de camino} a šosy {faldones} (oV = 4⅞ vary | bq. = 1¼ vary)
+- typ: obrazek
+  soubor: str_178_obr_1_fieltro_camino_faldones.jpg
+  popis: |-
+    Střihový plán cestovního plstěného pláště a šosů na plsti šíře 1¼ vary (spotřeba 4⅞ vary). Plášť je složen z obloukových dílů (B, C) s tečkovanými liniemi, šosy (T, O, M) mají šifru qqqiii (¾ vary a 3 prsty – délka šosů z textu); v rozích drobné díly. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar este fieltro, y faldones de camino, que tenga de bara de Castilla cinco baras menos ochauo, y de largo vna bara, y de largo de faldones tres quartas y tres dedos, es necessario tender a lo ancho, y a lo largo el fieltro, de donde se ha de cortar, y guiarse conforme la traça està aqui figurada. Lleua de fieltro de bara de Valencia quatro baras y media: y de bara de Aragon cinco baras y sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto plstěného pláště a cestovních šosů, na který je třeba po kastilské vaře pět var bez osminy, přičemž plášť je dlouhý jednu varu a šosy tři čtvrtiny a tři prsty, je nutné rozprostřít plsť, z níž se má stříhat, na šířku i na délku a řídit se střihem, jak je zde vyobrazen. Podle valencijské vary je plsti třeba čtyři vary a půl, podle aragonské pět var a šestina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.

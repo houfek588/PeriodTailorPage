@@ -1,0 +1,20 @@
+id: '048'
+list: '48'
+strana: recto
+sken: 110
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa en capilla de seda. ✠ qX. | tt.
+  cs: Plášť {Capa} s kápí {capilla} z hedvábí (qX. = 9¾ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_110_obr_1_capa_capilla_seda.jpg
+  popis: |-
+    Střihový plán hedvábného pláště s kápí z látky široké ⅔ vary (spotřeba 9¾ vary), látka přeložená napůl. Vlevo dvě poloviny hlavního dílu pláště s obloukem vyznačeným tečkovanou čarou (A), uprostřed klíny (B); vpravo zvlášť ohraničený kus látky na kápi se šiframi P, BQ, D, M. Šifra BQ u pláště = 1¼ vary (délka pláště).
+- typ: odstavec
+  de: |-
+    Para cortar esta capa en capilla de seda, que tenga de bara de Castilla diez baras menos quarta, y de largo bara y quarta, es necessario sacar primeramente de la seda bara menos sesma para hazer la capilla, por que no tenga costura por medio, y la demas seda se doblara la metad de las baras encima la otra metad, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo del arbol salen las camas, y debaxo las camas salen las pieças de la capilla. Tiene de seda de bara de Valencia nueue baras: y de bara de Aragon diez baras quarta, y ochauo: y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento plášť s kápí z hedvábí, na který je třeba deset kastilských var bez čtvrti a který má na délku varu a čtvrt, je nutné nejprve z hedvábí oddělit varu bez šestiny na kápi, aby neměla uprostřed šev; zbylé hedvábí se přeloží polovinou délky přes druhou polovinu a po naší levé ruce vychází hlavní díl, pod hlavním dílem vycházejí boční klíny {camas} a pod bočními klíny vycházejí přířezy kápě. Hedvábí je valencijskou varou devět var, aragonskou deset var, čtvrt a osmina a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle téhož střihu.

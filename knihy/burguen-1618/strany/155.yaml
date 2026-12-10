@@ -1,0 +1,20 @@
+id: '155'
+list: '155'
+strana: recto
+sken: 217
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Vasquiña de raxa. ✠ bbb. | btt.
+  cs: Svrchní sukně {Vasquiña} z raše {raxa} (bbb. = 3 vary | btt. = 1⅔ vary)
+- typ: obrazek
+  soubor: str_217_obr_1_vasquina_raxa.jpg
+  popis: |-
+    Střihový plán svrchní sukně z raše široké 1⅔ vary (spotřeba 3 vary), raš rozprostřená podélně. Vlevo přední díly s tečkovaně vyznačeným pasem (a; šifra Bm = 1½ vary, délka), uprostřed pruhy (gayas) a jejich přířezy (C, T), vpravo zadní díly (B). Další šifry v nákresu: BO, m, iiBm, Bs; šrafované plošky jsou odpad, pod plánem měřítko tří var (C, B, A).
+- typ: odstavec
+  de: |-
+    Para cortar esta vasquiña de raxa, que tenga de bara de Castilla tres baras, y de largo bara y media, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda salen las delanteras, y encima las delanteras salen las traseras, y de las orillas salen las gayas traseras y delanteras, y pieças de gayas, y recaudo de riuete para dicha vasquiña. Tiene de raxa de bara de Valencia tres baras menos quarta: y de bara de Aragon tres baras ochauo y tres dedos: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení této svrchní sukně z raše, na kterou je třeba podle kastilské vary tři vary a která má na délku půldruhé vary, je nutné rozprostřít raš podélně; po naší levé ruce vycházejí přední díly, nad předními díly zadní díly, od okrajů látky zadní a přední pruhy {gayas} a přířezy pruhů a drobné díly na lemování {riuete} této sukně. Raše je třeba podle valencijské vary tři vary bez čtvrtiny, podle aragonské vary tři vary, osmina a tři prsty a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.

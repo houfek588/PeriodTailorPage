@@ -1,0 +1,29 @@
+id: '142'
+list: '142'
+strana: recto
+sken: 204
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_204_obr_1_bohemio_damasco_terciopelo.jpg
+  popis: |-
+    Dva střihové plány českého pláště (bohemio) na hedvábí širokém ⅔ vary: vlevo z damašku (spotřeba 6⅔ vary), vpravo ze sametu (spotřeba 6 var bez osminy a 3 prstů). V obou hlavní díl s tečkovanou středovou čarou (a), boční klíny, přední klíny, límec a přední díly (B, T, q). Šifry délky: iiiB (vara bez 3 prstů) u damaškového, qqqiii (¾ vary a 3 prsty) u sametového pláště; dále BO, OB. Šrafované plošky jsou odpad, pod plány měřítko tří var (C, B, A).
+- typ: nadpis
+  uroven: 2
+  de: Bohemio de damasco. tVbb. | tt.
+  cs: Český plášť {Bohemio} z damašku (tVbb. = 6⅔ vary | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este bohemio de damasco, que tenga de seda de bara de Castilla siete baras menos tercia, y de largo bara menos tres dedos, es necessario trastrocar la seda, y meter la metad de las baras sobre la otra metad a pelo y lauor, si lauor tuuiere, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo salen las camas, y cuchillos delanteros, y cuello; y de la parte de nuestra mano drecha al cabo de la seda, salen los quartos delanteros. Lleua de seda de bara de Valencia seys baras: y de bara de Aragon siete baras y tres dedos: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto českého pláště z damašku, na který je třeba podle kastilské vary sedm var hedvábí bez třetiny a který má na délku varu bez tří prstů, je nutné hedvábí obrátit {trastrocar} a položit polovinu var přes druhou polovinu po vlasu a po vzoru, má-li vzor; po naší levé ruce vychází hlavní díl {arbol}, pod ním boční klíny {camas}, přední klíny a límec a po naší pravé ruce na konci hedvábí přední díly. Hedvábí se spotřebuje podle valencijské vary šest var, podle aragonské vary sedm var a tři prsty a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.
+- typ: nadpis
+  uroven: 2
+  de: Bohemio de terciopelo. oiiivb. | tt.
+  cs: Český plášť ze sametu (oiiivb. = 6 var bez osminy a 3 prstů | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este bohemio de terciopelo, que tenga de bara de Castilla seys baras menos ochauo y tres dedos, y de largo tres quartas y tres dedos, es necessario trastrocar la seda, por si a caso fuere de flores, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo del arbol salen las camas, cuchillos delanteros, y cuello, y quartos delanteros. Lleua de seda de bara de Valencia cinco baras y quarta: y de bara de Aragon seys baras y ochauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto českého pláště ze sametu, na který je třeba podle kastilské vary šest var bez osminy a tří prstů a který má na délku tři čtvrtě vary a tři prsty, je nutné hedvábí obrátit pro případ, že by bylo květované; po naší levé ruce vychází hlavní díl, pod hlavním dílem boční klíny, přední klíny, límec a přední díly. Hedvábí se spotřebuje podle valencijské vary pět var a čtvrt, podle aragonské vary šest var a osmina a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.

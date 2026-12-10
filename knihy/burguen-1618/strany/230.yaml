@@ -1,0 +1,60 @@
+id: '230'
+list: '230'
+strana: recto
+sken: 292
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Medias lobas, y gauanes, assi de paño, como de seda.
+  cs: Polotaláry {Medias lobas} a pláště s kapucí {gauanes}, jak ze sukna {paño}, tak z hedvábí {seda}
+- typ: odstavec
+  de: |-
+    Media loba de raxa que tenga de bara Castellana vbd. de largo qbbii. de manga sb. y de ruedo bxs. de bara de Valencia vm. de largo bmo. de manga qb. y de ruedo vbbbs. de bara de Aragon vbqo. de largo obb. de manga ob. y de ruedo bxt.
+  cs: |-
+    Polotalár z raše {raxa}: látky po kastilské vaře vbd. = 6 a 1/12 vary, délka qbbii. = 1¾ vary a 2 prsty, rukáv {manga} sb. = ⅚ vary, obvod {ruedo} bxs. = 9⅙ vary; po valencijské vaře vm. = 5½ vary, délka bmo. = 1⅝ vary, rukáv qb. = ¾ vary, obvod vbbbs. = 8⅙ vary; po aragonské vaře vbqo. = 6⅜ vary, délka obb. = 1⅞ vary, rukáv ob. = ⅞ vary, obvod bxt. = 9⅓ vary.
+- typ: odstavec
+  de: |-
+    Media loba de seda que tenga de bara de Castilla xbbbbo. de largo qbbii. de manga bs. y de ruedo vbbbm. de bara de Valencia xbbb. de largo bmo. de manga qb. y de ruedo vbbtt. de bara de Aragon oxv. de largo obb. de manga ob. y de ruedo bx.
+  cs: |-
+    Polotalár z hedvábí: látky po kastilské vaře xbbbbo. = 14⅛ vary, délka qbbii. = 1¾ vary a 2 prsty, rukáv bs. = 1⅙ vary, obvod vbbbm. = 8½ vary; po valencijské vaře xbbb. = 13 var, délka bmo. = 1⅝ vary, rukáv qb. = ¾ vary, obvod vbbtt. = 7⅔ vary; po aragonské vaře oxv. = 14⅞ vary, délka obb. = 1⅞ vary, rukáv ob. = ⅞ vary, obvod bx. = 9 var.
+- typ: odstavec
+  de: |-
+    Media loba de chamelote que tenga de bara de Castilla xvbbm. de largo bqqqii. de manga sb. y de ruedo vbbbtt. de bara de Valencia xvtt. de largo bmo. de manga qb. y de ruedo qvbb. de bara de Aragon xvbbb. de largo obb. de manga obi. y de ruedo bx.
+  cs: |-
+    Polotalár z kamelotu {chamelote}: látky po kastilské vaře xvbbm. = 17½ vary, délka bqqqii. = 1¾ vary a 2 prsty, rukáv sb. = ⅚ vary, obvod vbbbtt. = 8⅔ vary; po valencijské vaře xvtt. = 15⅔ vary, délka bmo. = 1⅝ vary, rukáv qb. = ¾ vary, obvod qvbb. = 6¾ vary; po aragonské vaře xvbbb. = 18 var, délka obb. = 1⅞ vary, rukáv obi. = ⅞ vary a 1 prst, obvod bx. = 9 var.
+- typ: odstavec
+  de: |-
+    Gauan de paño que tenga de bara de Castilla bbbb. de largo bqo. de manga bo. de ruedo svbb. y de capilla ms. de bara de Valencia bbbtt. de largo bq. de manga b. de capilla iiitt. y de ruedo vbqo. de bara de Aragon bbbbs. de largo iibm. de manga bs. de capilla ttii. y de ruedo vbbd.
+  cs: |-
+    Plášť s kapucí ze sukna: látky po kastilské vaře bbbb. = 4 vary, délka bqo. = 1⅜ vary, rukáv bo. = 1⅛ vary, obvod svbb. = 6⅚ vary, kápě {capilla} ms. = ⅔ vary; po valencijské vaře bbbtt. = 3⅔ vary, délka bq. = 1¼ vary, rukáv b. = 1 vara, kápě iiitt. = ⅔ vary bez 3 prstů, obvod vbqo. = 6⅜ vary; po aragonské vaře bbbbs. = 4⅙ vary, délka iibm. = 1½ vary bez 2 prstů, rukáv bs. = 1⅙ vary, kápě ttii. = ⅔ vary a 2 prsty, obvod vbbd. = 7 a 1/12 vary.
+- typ: odstavec
+  de: |-
+    Otro gauan de paño que tenga de bara de Castilla bbbb. de largo bqo. de manga bt. de capilla ms. y de ruedo vb. de bara de Valencia bbbtt. de largo bq. de manga bq. de capilla mo. y de ruedo vm. de bara de Aragon bbbbs. de largo iibm. de manga iiibm. de capilla qb. y de ruedo vbq.
+  cs: |-
+    Jiný plášť s kapucí ze sukna: látky po kastilské vaře bbbb. = 4 vary, délka bqo. = 1⅜ vary, rukáv bt. = 1⅓ vary, kápě ms. = ⅔ vary, obvod vb. = 6 var; po valencijské vaře bbbtt. = 3⅔ vary, délka bq. = 1¼ vary, rukáv bq. = 1¼ vary, kápě mo. = ⅝ vary, obvod vm. = 5½ vary; po aragonské vaře bbbbs. = 4⅙ vary, délka iibm. = 1½ vary bez 2 prstů, rukáv iiibm. = 1½ vary bez 3 prstů, kápě qb. = ¾ vary, obvod vbq. = 6¼ vary.
+- typ: odstavec
+  de: |-
+    Gauan de raxa que tenga de bara de Castilla v. de largo bm. de manga bq. de capilla iiiqqq. y de ruedo vbm. de bara de Valencia bbbbmiii. de largo bqo. de manga bo. de capilla mo. y de ruedo svb. de bara de Aragon vq. de largo bmd. de manga bt. de capilla qb. y de ruedo vbtt.
+  cs: |-
+    Plášť s kapucí z raše: látky po kastilské vaře v. = 5 var, délka bm. = 1½ vary, rukáv bq. = 1¼ vary, kápě iiiqqq. = ¾ vary bez 3 prstů, obvod vbm. = 6½ vary; po valencijské vaře bbbbmiii. = 4½ vary a 3 prsty, délka bqo. = 1⅜ vary, rukáv bo. = 1⅛ vary, kápě mo. = ⅝ vary, obvod svb. = 5⅚ vary; po aragonské vaře vq. = 5¼ vary, délka bmd. = 1½ a 1/12 vary, rukáv bt. = 1⅓ vary, kápě qb. = ¾ vary, obvod vbtt. = 6⅔ vary.
+- typ: odstavec
+  de: |-
+    Gauan de seda que tenga de bara Castellana xbb. de largo bm. de manga bt. de capilla ms. y de ruedo vbmo. de bara de Valencia sxb. de largo bqo. de manga bq. de capilla mo. y de ruedo vb. de bara de Aragon xbbbm. de largo bmd. de manga iiibm. de capilla tti. y de ruedo vbb.
+  cs: |-
+    Plášť s kapucí z hedvábí: látky po kastilské vaře xbb. = 12 var, délka bm. = 1½ vary, rukáv bt. = 1⅓ vary, kápě ms. = ⅔ vary, obvod vbmo. = 6⅝ vary; po valencijské vaře sxb. = 10⅚ vary, délka bqo. = 1⅜ vary, rukáv bq. = 1¼ vary, kápě mo. = ⅝ vary, obvod vb. = 6 var; po aragonské vaře xbbbm. = 13½ vary, délka bmd. = 1½ a 1/12 vary, rukáv iiibm. = 1½ vary bez 3 prstů, kápě tti. = ⅔ vary a 1 prst, obvod vbb. = 7 var.
+- typ: odstavec
+  de: |-
+    Gauan de chamelote que tenga de bara de Castilla xbbbbs. de largo bm. de manga bqo. de capilla moii. y de ruedo vtt. de bara de Valencia dxbbb. de largo bqo. de manga bq. de capilla iiitt. y de ruedo vq. de bara de Aragon sxv. de largo bmd. de manga bqoiii. de capilla dqqq. y de ruedo vb.
+  cs: |-
+    Plášť s kapucí z kamelotu: látky po kastilské vaře xbbbbs. = 14⅙ vary, délka bm. = 1½ vary, rukáv bqo. = 1⅜ vary, kápě moii. = ⅝ vary a 2 prsty, obvod vtt. = 5⅔ vary; po valencijské vaře dxbbb. = 13 var bez 1/12, délka bqo. = 1⅜ vary, rukáv bq. = 1¼ vary, kápě iiitt. = ⅔ vary bez 3 prstů, obvod vq. = 5¼ vary; po aragonské vaře sxv. = 14⅚ vary, délka bmd. = 1½ a 1/12 vary, rukáv bqoiii. = 1⅜ vary a 3 prsty, kápě dqqq. = ¾ vary bez 1/12, obvod vb. = 6 var.
+- typ: odstavec
+  de: |-
+    Ferreruelo de paño con capilla y mangas que tenga de bara de Castilla bbbbqo. de largo bqo. de manga sb. de capilla tt. de bara de Valencia bbbb. de largo bq. de manga qb. de capilla mo. de bara de Aragon bbbbmd. de largo iiibm. de manga ob. y de capilla iiqqq.
+  cs: |-
+    Krátký plášť {Ferreruelo} ze sukna s kápí a rukávy: látky po kastilské vaře bbbbqo. = 4⅜ vary, délka bqo. = 1⅜ vary, rukáv sb. = ⅚ vary, kápě tt. = ⅔ vary; po valencijské vaře bbbb. = 4 vary, délka bq. = 1¼ vary, rukáv qb. = ¾ vary, kápě mo. = ⅝ vary; po aragonské vaře bbbbmd. = 4½ a 1/12 vary, délka iiibm. = 1½ vary bez 3 prstů, rukáv ob. = ⅞ vary, kápě iiqqq. = ¾ vary bez 2 prstů.[^1]
+poznamky:
+- n: 1
+  text: |-
+    U tohoto krátkého pláště tisk obvod (ruedo) neuvádí.

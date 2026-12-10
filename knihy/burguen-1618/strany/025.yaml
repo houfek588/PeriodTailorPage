@@ -1,0 +1,20 @@
+id: '025'
+list: '25'
+strana: recto
+sken: 87
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo de chamelote. ✠ Xbbt. | miii.
+  cs: Krátký plášť {Ferreruelo} z kamelotu {chamelote} (Xbbt. = 12⅓ vary | miii. = ½ vary a 3 prsty)
+- typ: obrazek
+  soubor: str_087_obr_1_ferreruelo_chamelote.jpg
+  popis: |-
+    Střihový plán krátkého pláště z kamelotu šíře ½ vary a 3 prsty, látka přeložená polovinou délky na druhou polovinu a ještě přední část na zadní: vlevo hlavní díl (A, B) s tečkovaně vyznačenými oblouky a šifrou délky pláště vlevo dole, vpravo boční klíny, podklíny, přířezy a límce (B, O, T). Pod plánem měřítko s písmeny C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo de chamelote, que tenga de bara Castellana doze baras y tercia, y de largo bara quarta y ochauo, es necessario doblar la mitad de las baras encima la otra mitad, y redoblar la delantera encima de la trasera; y de la parte de nuestra mano yzquierda sale el arbol de este ferreruelo, y de abaxo salen las camas, y de baxo de las camas salen las socamas, pieças de camas, cuello, y sobrecuello. Tiene de bara de Valencia onze baras y media: y de Aragon doze baras media y dozauo: y de canas de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště z kamelotu, na který je třeba po kastilské vaře dvanáct var a třetina a který je dlouhý vara, čtvrtina a osmina, je nutné přeložit polovinu délky na druhou polovinu a ještě přeložit přední část na zadní. Na straně po naší levé ruce vyjde hlavní díl {arbol} pláště, dole boční klíny {camas} a pod bočními klíny podklíny {socamas}, přířezy {pieças} bočních klínů, límec {cuello} a svrchní límec {sobrecuello}. Podle valencijské vary je třeba jedenáct var a půl, podle aragonské dvanáct var, půl a dvanáctina a podle katalánských can {canas} o polovinu méně než aragonských var. Podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.

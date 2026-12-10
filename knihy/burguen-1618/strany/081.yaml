@@ -1,0 +1,21 @@
+id: 081
+list: '81'
+strana: recto
+sken: 143
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo y sotanilla de lanilla con dos pares de mangas. Xbbbq | b.
+  cs: |-
+    Krátký plášť {Ferreruelo} a krátká sutana {sotanilla} z vlněné látky {lanilla} se dvěma páry rukávů (Xbbbq = 13¼ vary | b. = 1 vara)
+- typ: obrazek
+  soubor: str_143_obr_1_ferreruelo_sotanilla_lanilla.jpg
+  popis: |-
+    Střihový plán krátkého pláště a krátké sutany se dvěma páry rukávů na vlněné látce šíře 1 vara přeložené napříč (fol. 81): vlevo hlavní díl pláště (A) s tečkovaně vyznačeným výkrojem krku, vpravo přední díly, boční klíny, rukávy, límce a zadní díly sutany; šrafované plochy jsou odpad. Šifry: BqO (1⅜ vary – délka), BqIII (1¼ vary a 3 prsty), OB (⅞ vary), qB (¾ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary). Pod plánem měřítko, pod textem ozdobné vinětky.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo y sotanilla de lanilla, que tenga de bara de Castilla treze baras y quarta, y de largo bara quarta y ochauo, es necessario doblar la metad de las baras encima la otra metad a lo ancho, y de la parte de nuestra mano yzquierda sale el arbol de este ferreruelo, y debaxo salen los quartos delanteros, camas del ferreruelo, y mangas vnas encima de otras, collares, cuello del ferreruelo, y sobrecuello, y del cabo a la parte de nuestra mano derecha salen los quartos traseros de la sotana, y de los medios salen recaudos para dicha sotana. Lleua de lanilla de bara de Valencia doze baras: y de bara de Aragon catorze baras menos ochauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště a krátké sutany z vlněné látky, na které je třeba po kastilské vaře třináct var a čtvrt a jež mají na délku varu, čtvrt a osminu, je nutné přeložit polovinu var přes druhou polovinu napříč. Po naší levé ruce vychází hlavní díl {arbol} tohoto krátkého pláště a pod ním přední díly {quartos delanteros}, boční klíny {camas} krátkého pláště a rukávy jedny na druhých, límce {collares}, límec {cuello} krátkého pláště a svrchní límec {sobrecuello}, z konce po naší pravé ruce zadní díly {quartos traseros} sutany a ze zbytků uprostřed drobné díly a doplňky {recaudos} pro tuto sutanu. Podle valencijské vary je vlněné látky třeba dvanáct var, podle aragonské vary čtrnáct var bez osminy a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.

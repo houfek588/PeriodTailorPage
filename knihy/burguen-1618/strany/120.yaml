@@ -1,0 +1,20 @@
+id: '120'
+list: '120'
+strana: recto
+sken: 182
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa Romana de chamelote. ✠ XVm. | miii.
+  cs: Římský šat {Ropa Romana} z kamelotu {chamelote} (XVm. = 15½ vary | miii. = ½ vary a 3 prsty)
+- typ: obrazek
+  soubor: str_182_obr_1_ropa_romana_chamelote.jpg
+  popis: |-
+    Střihový plán římského šatu z úzkého kamelotu (šíře ½ vary a 3 prsty, spotřeba 15½ vary), látka přeložená po šířce. Zleva přední a zadní díly (A, B) se šifrou qbb (1¾ vary – délka šatu z textu), klíny a podklíny (C, O, S), vpravo kápě a rukávy (T, TT, I, bm); zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa Romana de chamelote, que tenga de bara de Castilla quinze baras y media, y de largo dos baras menos quarta, es necessario doblar la mitad de las baras encima la otra mitad a lo ancho, y apuntar dicho chamelote porque no rehuya, y de la parte de nuestra mano yzquierda salen los quartos delanteros, y encima los quartos traseros, y encima los quartos traseros salen los cuchillos grandes traseros, y encima los cuchillos grandes salen los recuchillos traseros, y encima los recuchillos traseros salen los cuchillos delanteros, y recuchillos, capilla, mangas, y pieças de mangas, cada vno señalado con sus letras. Lleua de chamelote de bara de Valencia treze baras y ochauo: y de bara de Aragon diez y seys y ochauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto římského šatu z kamelotu, na který je třeba po kastilské vaře patnáct a půl vary a který je dlouhý dvě vary bez čtvrtiny, je nutné přeložit polovinu délky na druhou polovinu po šířce a kamelot sestehovat, aby neujížděl. Na straně po naší levé ruce vyjdou přední díly, nad nimi zadní díly, nad zadními díly velké zadní klíny, nad velkými klíny zadní podklíny {recuchillos}, nad zadními podklíny přední klíny a podklíny, kápě {capilla}, rukávy a přířezy rukávů, každý označený svými písmeny. Podle valencijské vary je kamelotu třeba třináct var a osmina, podle aragonské šestnáct [var] a osmina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.

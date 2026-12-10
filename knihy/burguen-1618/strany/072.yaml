@@ -1,0 +1,21 @@
+id: '072'
+list: '72'
+strana: recto
+sken: 134
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Sotanilla y ferreruelo de paño para mancebito. ✠ tV. | iiibb.
+  cs: |-
+    Krátká sutana {Sotanilla} a krátký plášť {ferreruelo} ze sukna pro mládence (tV. = 4⅔ vary | iiibb. = 2 vary bez 3 prstů)
+- typ: obrazek
+  soubor: str_134_obr_1_sotanilla_mancebito.jpg
+  popis: |-
+    Střihový plán krátkého pláště a krátké sutany pro mládence na suknu šíře 2 vary bez 3 prstů rozprostřeném po délce (fol. 72): vlevo hlavní díl pláště s tečkovaně vyznačeným výkrojem krku (A), vpravo díly sutany, rukávy a boční klíny; šrafované plochy jsou odpad. Šifry: BqIII (1¼ vary a 3 prsty – délka pláště), qB (¾ vary), TT (⅔ vary), O (⅛ vary); písmena A, B, C. Pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo y sotanilla de paño para mancebito, que tenga de bara de Castilla cinco baras menos tercia, y de largo bara quarta y tres dedos, y de sotana bara y quarta, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol del ferreruelo, y debaxo del arbol sale el cuello, mangas, y camas, y de las orillas salen los quartos traseros, cuchillos traseros, quartos delanteros, y de la despuntadura del ferreruelo salen las pieças de las camas y collares, y de los medios recaudos de paño para la sotana. Lleua de paño de bara de Valencia quatro baras y quarta : y de bara de Aragon cinco baras menos ochauo : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště a krátké sutany ze sukna pro mládence, na které je třeba po kastilské vaře pět var bez třetiny, přičemž [plášť] má na délku varu, čtvrt a tři prsty a sutana varu a čtvrt, je nutné rozprostřít sukno po délce. Po naší levé ruce vychází hlavní díl {arbol} krátkého pláště, pod hlavním dílem límec {cuello}, rukávy a boční klíny {camas}, od okrajů {orillas} zadní díly {quartos traseros}, zadní klíny {cuchillos} a přední díly {quartos delanteros}, z odstřižku {despuntadura} krátkého pláště přířezy {pieças} bočních klínů a límce {collares} a ze zbytků uprostřed drobné díly a doplňky {recaudos} ze sukna pro sutanu. Podle valencijské vary je sukna třeba čtyři vary a čtvrt, podle aragonské vary pět var bez osminy a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.

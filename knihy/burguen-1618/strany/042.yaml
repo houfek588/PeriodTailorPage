@@ -1,0 +1,21 @@
+id: '042'
+list: '42'
+strana: recto
+sken: 104
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo y ropilla de chamelote. ✠ tXX. | md.
+  cs: |-
+    Krátký plášť {Ferreruelo} a svrchní kabátec {ropilla} z kamelotu {chamelote} (tXX. = 19⅔ vary | md. = 7/12 vary)
+- typ: obrazek
+  soubor: str_104_obr_1_ferreruelo_ropilla_cham_2.jpg
+  popis: |-
+    Střihový plán krátkého pláště a svrchního kabátce z kamelotu širokého 7/12 vary (spotřeba 19⅔ vary), látka přeložená napůl. Vlevo dvě poloviny hlavního dílu pláště s obloukem vyznačeným tečkovanou čarou (písmena A a B), vpravo klíny (E) a díly svrchního kabátce; pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská a aragonská, viz [[023|fol. 23]]) označené C, B, A. Šifry v nákresu: BT (1⅓ vary – délka pláště), B, O, MI, S, BO, TT, MD, PB (?), T, E.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo y ropilla de chamelote, que tenga de bara de Castilla veynte baras menos tercia, y de largo bara y tercia, es necessario doblar la mitad de las baras encima la otra mitad, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo del arbol salen las camas grandes y socamas, cuello, y sobrecuello deste ferreruelo, espalda, y collares, haldas traseras y delanteras, quartos delanteros, pieças de mangas, y mangas del cabo del chamelote a la parte de nuestra mano drecha; y de los medios salen recaudos para la dicha ropilla. Lleua de chamelote de bara de Valencia diez y ocho baras menos sesma: y de Aragon veynte baras y dos tercios : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento krátký plášť a svrchní kabátec z kamelotu, na který je třeba dvacet kastilských var bez třetiny, přičemž plášť má na délku varu a třetinu, je nutné přeložit polovinu délky přes druhou polovinu; po naší levé ruce vychází hlavní díl a pod hlavním dílem vycházejí velké boční klíny {camas} a podklíny {socamas}, límec a svrchní límec {sobrecuello} tohoto krátkého pláště, zadní díl a límce, zadní a přední šosy {haldas}, přední díly, přířezy rukávů a na konci kamelotu po naší pravé ruce rukávy; a ze zbytků mezi díly vycházejí drobné díly a doplňky pro řečený svrchní kabátec. Kamelotu se spotřebuje valencijskou varou osmnáct var bez šestiny, aragonskou dvacet a dvě třetiny vary a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle téhož střihu.

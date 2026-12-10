@@ -1,0 +1,25 @@
+id: '060'
+list: '60'
+strana: recto
+sken: 122
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 'Ferreruelo de chamelote: ✠ Xbm. | md.'
+  cs: |-
+    Krátký plášť {Ferreruelo} z kamelotu {chamelote} (Xbm. = 11½ vary | md. = 7/12 vary)
+- typ: obrazek
+  soubor: str_122_obr_1_ferreruelo_chamelote_60.jpg
+  popis: |-
+    Střihový plán krátkého pláště z kamelotu širokého 7/12 vary (spotřeba 11½ vary), látka přeložená napůl. Vlevo a uprostřed dvě poloviny pláště s oblouky vyznačenými tečkovanou čarou (A, B, C), vpravo klíny a límce (T, B, C); pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská a aragonská, viz [[023|fol. 23]]) označené C, B, A. Šifry v nákresu: BTO, B, C, T.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo de chamelote, que tenga de bara de Castilla onze baras y media, es necessario doblar la metad de las baras encima de la otra metad a lo ancho; y de la parte de nuestra mano yzquierda sale el arbol, y debaxo del arbol salen pieças de socamas, y camas grandes; y debaxo las camas grandes salen las socamas, cuello y sobrecuello. Tiene de chamelote de bara de Valencia diez baras y media menos dozauo: y de bara de Aragon doze baras: y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento krátký plášť z kamelotu, na který je třeba jedenáct a půl kastilské vary,[^1] je nutné přeložit polovinu délky přes druhou polovinu po šířce; po naší levé ruce vychází hlavní díl, pod hlavním dílem vycházejí přířezy podklínů {socamas} a velké boční klíny {camas} a pod velkými bočními klíny vycházejí podklíny, límec a svrchní límec {sobrecuello}. Kamelotu je valencijskou varou deset a půl vary bez dvanáctiny, aragonskou dvanáct var a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle téhož střihu.
+poznamky:
+- n: 1
+  text: |-
+    Délku pláště text neuvádí; v nákresu stojí u hlavního dílu šifra BTO.

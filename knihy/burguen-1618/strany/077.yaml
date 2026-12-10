@@ -1,0 +1,25 @@
+id: '077'
+list: '77'
+strana: recto
+sken: 139
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo y sotana de paño para clerigo. ✠ bX. | bb.
+  cs: |-
+    Plášť {Manteo} a sutana {sotana} ze sukna pro duchovního (bX. = 9 var | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_139_obr_1_manteo_sotana_pano_2.jpg
+  popis: |-
+    Jiný střihový plán pláště a sutany pro duchovního na suknu šíře 2 vary (fol. 77), autorem doporučený jako nejlepší: vlevo hlavní díl pláště (A), dále zadní a přední díly sutany, rukávy, límce a klíny, u okrajů boční klíny pláště; šrafované plochy jsou odpad. Šifry: SBB (1⅚ vary – délka sutany), SB (⅚ vary), Bq (1¼ vary), S (⅙ vary), O (⅛ vary); písmena A, B, C, T. Pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo y sotana de paño, que tenga de bara de Castilla nueue baras, y de largo dos baras menos sesma, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol deste manteo la delantera doblada encima de la trasera, y debaxo de la trasera salen los quartos traseros, y vna manga y collares entremedias de los quartos traseros y delanteros, y encima de la manga salen los quartos delanteros, y de encima los quartos delanteros salen los cuchillos traseros y delanteros, y de encima los cuchillos delanteros sale la otra manga y cuello de manteo, y de las orillas salen las camas con vna piecessilla a la parte trasera de la cama. Aduierto al lector que esta traça està traçada por lo ordinario que se suele muy extrauagante de las otras, porque es la mejor traça de vestido de clerigo que yo he hallado, y sale todo pelo abaxo. Lleua de paño de bara de Valencia ocho baras y quarta: y de bara de Aragon nueue baras y media y dozauo: y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto pláště a sutany ze sukna, na které je třeba po kastilské vaře devět var a jež mají na délku dvě vary bez šestiny, je nutné rozprostřít sukno po délce. Po naší levé ruce vychází hlavní díl {arbol} tohoto pláště s předním dílem přeloženým přes zadní; pod zadním dílem vycházejí zadní díly {quartos traseros} a mezi zadními a předními díly jeden rukáv a límce {collares}, nad rukávem přední díly {quartos delanteros}, nad předními díly zadní a přední klíny {cuchillos}, nad předními klíny druhý rukáv a límec {cuello} pláště a od okrajů {orillas} boční klíny {camas} s malým přířezem {piecessilla} na zadní straně bočního klínu. Upozorňuji čtenáře, že tento střih je narýsován velmi odlišně od ostatních a od obvyklého postupu,[^1] protože je to nejlepší střih na oděv pro duchovního, jaký jsem našel, a vše vychází vlasem dolů. Podle valencijské vary je sukna třeba osm var a čtvrt, podle aragonské vary devět var, půl a dvanáctinu a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Věta je v tisku syntakticky nejasná: „està traçada por lo ordinario que se suele muy extrauagante de las otras“ (doslova „je narýsován podle obvyklého, jak se obvykle [dělá], velmi odlišně od ostatních“). Překlad sleduje zřejmý smysl, že se střih vymyká obvyklému rozvržení.

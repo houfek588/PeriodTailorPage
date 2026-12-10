@@ -1,0 +1,29 @@
+id: '162'
+list: '162'
+strana: recto
+sken: 224
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_224_obr_1_manteo_faldellin_grana.jpg
+  popis: |-
+    Dva střihové plány spodní sukně ze šarlatu, látka rozložená po délce (fol. 162). Vlevo: vpravo hlavní díl (arbol), nad ním boční klíny (camas) a jejich přířezy. Vpravo (sukně pro ženu): vlevo boční klíny, pod nimi od přehybu hlavní díl; oblouky spodního okraje, šrafované plochy jsou odpad. V nákresech písmena a, c, C a šifry délek (B, qB, BQ, BT), pod plány měřítko.
+- typ: nadpis
+  uroven: 2
+  de: Manteo, o faldellin de grana. qbbb. | bb.
+  cs: Spodní sukně {Manteo} neboli {faldellin} ze šarlatu {grana} (qbbb. = 2¾ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar este manteo de grana, que tenga de bara de Castilla tres baras menos quarta, y de largo bara y tercia, es necessario tender la grana a lo largo, y de la parte de nuestra mano drecha sale el arbol, encima del arbol salen las camas y pieças de camas. Tiene de grana de bara de Valencia dos baras y media: y de bara de Aragon tres baras menos dozauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Ke střihu této spodní sukně ze šarlatu, která má mít podle kastilské vary tři vary bez čtvrti a na délku jednu varu a třetinu, je třeba šarlat rozložit po délce; po naší pravé ruce vychází hlavní díl {arbol} a nad hlavním dílem boční klíny {camas} a přířezy bočních klínů. Má podle valencijské vary dvě a půl vary šarlatu, podle aragonské vary tři vary bez dvanáctiny a pro Katalánsko o polovinu méně než aragonských var. A vyjde při kterékoli z uvedených var podle tohoto téhož střihu.
+- typ: nadpis
+  uroven: 2
+  de: Manteo, o faldellin de grana para muger. qbbb. | bb.
+  cs: Spodní sukně ze šarlatu pro ženu (qbbb. = 2¾ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar este manteo, o faldellin de grana, que tenga de bara de Castilla tres baras menos quarta, y de largo bara y tercia, es necessario tender la grana a lo largo, y de la parte de nuestra mano yzquierda salen las camas, y debaxo sale el arbol del lomo de la grana, y recaudo de riuete para dicho manteo si a caso le queren de grana. Lleua de bara de Valencia dos baras y media: y de Aragon tres baras menos dozauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Ke střihu této spodní sukně ze šarlatu, která má mít podle kastilské vary tři vary bez čtvrti a na délku jednu varu a třetinu, je třeba šarlat rozložit po délce; po naší levé ruce vycházejí boční klíny, pod nimi od přehybu {lomo} šarlatu hlavní díl a látka na lemovku {riuete} pro tuto sukni, chtějí-li ji snad mít ze šarlatu. Spotřebuje se podle valencijské vary dvě a půl vary, podle aragonské tři vary bez dvanáctiny a pro Katalánsko o polovinu méně než aragonských var. A vyjde při kterékoli z uvedených var podle tohoto střihu.

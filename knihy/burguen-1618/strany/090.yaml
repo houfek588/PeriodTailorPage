@@ -1,0 +1,21 @@
+id: 090
+list: '90'
+strana: recto
+sken: 152
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa de chamelote de leuantar para clerigo. Xbb. | md.
+  cs: |-
+    Domácí župan {Ropa de leuantar} z kamelotu {chamelote} pro duchovního (Xbb. = 12 var | md. = ½ a 1/12 vary)
+- typ: obrazek
+  soubor: str_152_obr_1_ropa_chamelote_clerigo.jpg
+  popis: |-
+    Střihový plán domácího županu pro duchovního na kamelotu šíře ½ a 1/12 vary přeloženém napříč (fol. 90): vlevo přední díly, přední klíny, límce, rukávy s přířezy, vpravo zadní klíny a zadní díly; tečkované trojúhelníky s písmeny A a B, šrafované plochy jsou odpad. Šifry: qBB (1¾ vary – délka županu), BM (1½ vary), BO (1⅛ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary). Pod plánem měřítko, pod textem ozdobné vinětky.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de leuantar de chamelote, que tenga de bara de Castilla doze baras, y de largo dos baras menos quarta, es necessario doblar la metad de las baras encima la otra metad a lo ancho, y de la parte de nuestra mano yzquierda salen los quartos delanteros, cuchillos delanteros, collares, mangas, y pieças de mangas, cuchillos traseros, y quartos traseros, y de los medios recaudos para dicha ropa. Lleua de chamelote de bara de Valencia onze baras: y de bara de Aragon treze baras menos quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto domácího županu z kamelotu, na který je třeba po kastilské vaře dvanáct var a jenž má na délku dvě vary bez čtvrtiny, je nutné přeložit polovinu var přes druhou polovinu napříč. Po naší levé ruce vycházejí přední díly {quartos delanteros}, přední klíny {cuchillos}, límce {collares}, rukávy a přířezy {pieças} rukávů, zadní klíny a zadní díly {quartos traseros} a ze zbytků uprostřed drobné díly a doplňky {recaudos} pro tento župan. Podle valencijské vary je kamelotu třeba jedenáct var, podle aragonské vary třináct var bez čtvrtiny a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto téhož střihu {traça} to vyjde při kterékoli z uvedených var.

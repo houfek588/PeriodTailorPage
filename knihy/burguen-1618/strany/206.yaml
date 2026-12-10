@@ -1,0 +1,20 @@
+id: '206'
+list: '206'
+strana: recto
+sken: 268
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Habito de paño de frayle Augustino ✠ Xbbmd. | bb.
+  cs: Hábit {Habito} ze sukna {paño} pro augustiniánského bratra (Xbbmd. = 12½ a 1/12 vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_268_obr_1_habito_augustino.jpg
+  popis: |-
+    Střihový plán augustiniánského hábitu ze sukna šíře 2 vary: vlevo z dvojité vrstvy tunicela s rukávy (tečkované linie), uprostřed kápě a rukáv z jednoduché vrstvy, vpravo hlavní díl pláště z látky rozložené a přeložené (šifra qBB = 1¾ vary, délka pláště) a napříč položený díl na přední díly pláště. Další šifry ve fraktuře: Bm, mD, ob, m, B; písmena a, c. Šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar este habito de paño para frayle Augustino, que tenga de bara de Castilla doze baras media y dozauo, es necessario cortar primero la tunicela a paño doble, como se parece aqui figurado, y despues se desdoblara el paño a lo ancho, y se redoblara la delantera del manto encima de la otra mitad, de suerte que venga a tener de largo dos baras menos quarta, y de alli se cortara el arbol del manto del modo que parece aqui figurado, y de abaxo a paño senzillo sale la capilla, y manga a pelo abaxo vna dentro de otra, como se parece; y el paño que està aqui al traues arrimado al manto, sirue para las delanteras del manto. Este manto suele traer vn riuete del mismo paño por todo el rededor. Lleua de paño de bara de Valencia onze baras y media: y de bara de Aragon treze baras y tercia: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento hábit ze sukna pro augustiniánského bratra, na nějž podle kastilské vary připadá dvanáct var, půl a dvanáctina, je třeba nejprve ustřihnout tunicelu {tunicela} z dvojitého sukna, jak je zde vyobrazeno. Potom se sukno napříč rozloží a přední díl pláště {manto} se přeloží přes druhou polovinu tak, aby měl na délku dvě vary bez čtvrti; z toho se ustřihne hlavní díl {arbol} pláště, jak je zde vyobrazeno, dole z jednoduchého sukna vyjde kápě {capilla} a rukáv vlasem dolů, jeden díl uvnitř druhého, jak je vidět; a sukno, které tu leží napříč u pláště, poslouží na přední díly pláště. Tento plášť mívá po celém obvodu lemovku {riuete} ze stejného sukna. Sukna spotřebuje podle valencijské vary jedenáct a půl vary, podle aragonské vary třináct var a třetinu a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

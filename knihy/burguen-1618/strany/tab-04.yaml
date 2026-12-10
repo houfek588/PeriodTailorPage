@@ -1,0 +1,50 @@
+id: tab-04
+list: tabule 4
+strana: recto
+sken: 306
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo, capote, y calçon de paño. ✠ Vbbs. | bb.
+  cs: |-
+    Krátký plášť {Ferreruelo}, kapot {capote} a kalhoty ke kolenům {calçon} ze sukna (Vbbs. = 7⅙ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_306_obr_1_ferreruelo_capote_calcon.jpg
+  popis: |-
+    Střihový plán k 1. střihu: krátký plášť (ferreruelo), kapot (capote) a kalhoty ke kolenům (calçon) ze sukna širokého 2 vary, rozprostřeného po délce (7⅙ vary). Vlevo krátký plášť narýsovaný obráceně (oblouk vyznačený tečkami), vpravo rukávy, nohavice, přední a zadní díly kapotu, límce a boční klíny; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, T, BM, SB, qB, OB, BS, S, O; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo, capote, y calçon de paño, que tengan de bara de Castilla siete baras y sesma, y de largo bara y media, y el capote bara y sesma, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale este ferreruelo traçado al reues, y debaxo salen las mangas, y calçones, y debaxo las mangas salen los quartos traseros del capote, y encima el trasero del capote salen los quartos delanteros, y collares, y de las orillas salen las camas del ferreruelo, y de la despuntadura trasera del ferreruelo sale el cuello. Esta traça me pidio en mi examen Francisco de Soria Sastre de la Reyna nuestra Señora. Lleua de paño de bara de Valencia seys baras y media: y de bara de Aragon siete baras y tercia: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště, kapotu a kalhot ke kolenům ze sukna, na které je třeba po kastilské vaře sedm var a šestina a na délku vara a půl, u kapotu vara a šestina, je nutné rozprostřít sukno po délce. Na straně po naší levé ruce vyjde tento krátký plášť narýsovaný obráceně a pod ním vyjdou rukávy a nohavice kalhot; pod rukávy vyjdou zadní díly kapotu a nad zadním dílem kapotu vyjdou přední díly a límce {collares}; od okrajů {orillas} vyjdou boční klíny {camas} krátkého pláště a ze zadního odstřižku {despuntadura} krátkého pláště vyjde límec {cuello}. Tento střih ode mne při mé mistrovské zkoušce {examen} žádal Francisco de Soria, krejčí královny, naší paní. Sukna se spotřebuje podle valencijské vary šest var a půl, podle aragonské vary sedm var a třetina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Dos ferreruelos, y vna sotanilla de paño. ✠ X. | bb.
+  cs: |-
+    Dva krátké pláště a jedna krátká sutana {sotanilla} ze sukna (X. = 10 var | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_306_obr_2_dos_ferreruelos_sotanilla.jpg
+  popis: |-
+    Střihový plán ke 2. střihu: dva krátké pláště (ferreruelos) a krátká sutana (sotanilla) ze sukna širokého 2 vary, rozprostřeného po délce (10 var). Vlevo hlavní díl prvního krátkého pláště, vpravo hlavní díl druhého (oblouky vyznačené tečkami), mezi nimi boční klíny, přířezy a díly, rukávy a límce krátké sutany; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, B, C, T, TT, BM, IIIBM, qB, S, O; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar estos dos ferreruelos, y sotanilla de paño, que tengan de bara de Castilla diez baras, y de largo el vn ferreruelo bara y media, y la sotanilla de este ferreruelo bara y media menos tres dedos, y el otro ferreruelo bara y media menos tres dedos, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol del primer ferreruelo, y debaxo salen las camas del de las orillas, y del lomo salen las otras camas para el otro ferreruelo, y pieças de camas, y debaxo salen los quartos delanteros de la sotanilla, mangas, collares, y quartos traseros, y debaxo al cabo del paño a la parte de nuestra mano drecha sale el otro arbol del segundo ferreruelo, y de los cabos salen los cuellos. Esta traça me pidio Francisco de Tauira, Veedor mayor de la Villa de Madrid en mi examen. Lleua de paño de bara de Valencia nueue baras: y de bara de Aragon diez baras y tercia: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení těchto dvou krátkých plášťů a krátké sutany ze sukna, na které je třeba po kastilské vaře deset var, přičemž jeden krátký plášť má na délku varu a půl, krátká sutana k tomuto plášti varu a půl bez tří prstů a druhý krátký plášť varu a půl bez tří prstů, je nutné rozprostřít sukno po délce. Na straně po naší levé ruce vyjde hlavní díl {arbol} prvního krátkého pláště a pod ním vyjdou jeho boční klíny od okrajů; z přehybu {lomo} vyjdou další boční klíny pro druhý krátký plášť a přířezy {pieças} bočních klínů a pod nimi vyjdou přední díly krátké sutany, rukávy, límce a zadní díly; dole na konci sukna po naší pravé ruce vyjde druhý hlavní díl druhého krátkého pláště a z konců vyjdou límce. Tento střih ode mne při mé zkoušce žádal Francisco de Tauira, vrchní ohledač {Veedor mayor} města Madridu. Sukna se spotřebuje podle valencijské vary devět var, podle aragonské vary deset var a třetina a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Capa, ropilla, calçon, y ropa de leuantar de Dotor en Medicina ✠ Xm. | bb.
+  cs: |-
+    Plášť {Capa}, svrchní kabátec {ropilla}, kalhoty ke kolenům a domácí župan {ropa de leuantar} pro doktora medicíny (Xm. = 10½ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_306_obr_3_capa_ropilla_calcon_dotor.jpg
+  popis: |-
+    Střihový plán ke 3. střihu: plášť (capa), svrchní kabátec (ropilla), kalhoty ke kolenům (calçon) a domácí župan (ropa de leuantar) pro doktora medicíny ze sukna širokého 2 vary, rozprostřeného po délce (10½ vary). Vlevo hlavní díl pláště (oblouk vyznačený tečkami), dál kápě, boční klíny, díly svrchního kabátce a županu, nohavice, rukávy, šosy a límce; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, BM, qB, BqO, Bo, SB, MIII, tt, S, O, m; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar esta capa, ropilla, calçon, y ropa de leuantar de paño, que tengan de bara de Castilla diez baras y media, y de largo la capa bara y media, y la ropa de leuantar bara y media, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol de esta capa, y debaxo sale la capilla, camas de capa, quartos delanteros de ropilla, el vn calçon, mangas largas de ropa, vna manga de ropilla, y haldas delanteras, el otro calçon, y otra manga, quartos traseros de ropa, trasera de ropilla, y collares, quartos delanteros de ropa, halda trasera de ropilla, y collares de ropa. Iuan Alonso examinador de la Villa de Madrid me pidio esta traça en mi examen. Lleua de paño de bara de Valencia diez baras menos quarta: y de bara de Aragon onze baras y dozauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto pláště, svrchního kabátce, kalhot ke kolenům a domácího županu ze sukna, na které je třeba po kastilské vaře deset var a půl, přičemž plášť má na délku varu a půl a domácí župan varu a půl, je nutné rozprostřít sukno po délce. Na straně po naší levé ruce vyjde hlavní díl tohoto pláště a pod ním vyjde kápě {capilla}, boční klíny pláště, přední díly svrchního kabátce, jedna nohavice kalhot, dlouhé rukávy županu, jeden rukáv svrchního kabátce a přední šosy {haldas}, druhá nohavice a druhý rukáv, zadní díly županu, zadní díl svrchního kabátce a límce, přední díly županu, zadní šos svrchního kabátce a límce županu. Iuan Alonso, zkoušející {examinador} města Madridu, ode mne při mé zkoušce žádal tento střih. Sukna se spotřebuje podle valencijské vary deset var bez čtvrtiny, podle aragonské vary jedenáct var a dvanáctina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

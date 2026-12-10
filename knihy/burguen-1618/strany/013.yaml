@@ -1,0 +1,20 @@
+id: '013'
+list: '13'
+strana: recto
+sken: 75
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo de paño para Clerigo. ✠ qVb. | bb.
+  cs: Plášť {Manteo} ze sukna pro duchovního (qVb. = 5¾ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_075_obr_1_manteo_clerigo_pano_5p75.jpg
+  popis: |-
+    Střihový plán pláště duchovního (manteo) ze sukna šíře 2 vary, sukno rozprostřené po délce: vlevo velký hlavní díl ze dvou polovin (A) s tečkovaně vyznačeným výkrojem krku a malým půlkruhovým límcem dole, u obou polovin šifra OBB (2 vary bez ⅛, tj. 1⅞ vary); vpravo boční klíny a jejich přířezy (A, C, TT). Pod plánem měřítko s písmeny C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo de paño, que tenga de bara de Castilla seys baras menos quarta, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol deste manteo, traçado al reues, como parece aqui figurado; y de la parte de nuestra mano derecha salen las camas, y pieças de camas, y cuello de manteo. Tiene de paño de bara de Valencia cinco baras y tercia: de bara de Aragon seys baras y sesma: y de cana de Cataluña la mitad de las baras de Aragon. Y entenderseha de aqui adelante que la mitad menos que las baras de Aragon entran de canas Catalanas, porque vna cana de Cataluña es dos baras de Aragon; y assi los Catalanes se valdran de la bara de Aragon para reduzir las demas traças, porque tambien entiendo vsan bara en Cataluña fuera de la cana, y es bara de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto pláště ze sukna, na který je třeba po kastilské vaře šest var bez čtvrtiny, je nutné sukno rozprostřít po délce. Na straně po naší levé ruce vyjde hlavní díl {arbol} tohoto pláště, narýsovaný obráceně, jak je zde vyobrazeno, a na straně po naší pravé ruce boční klíny {camas}, přířezy {pieças} bočních klínů a límec {cuello} pláště. Podle valencijské vary je sukna třeba pět var a třetina, podle aragonské šest var a šestina a podle katalánské cany {cana} polovina počtu aragonských var. Odtud dál se tedy rozumí, že katalánských can jde o polovinu méně než aragonských var, protože jedna katalánská cana jsou dvě aragonské vary; a tak se Katalánci budou při přepočtu ostatních střihů řídit aragonskou varou, neboť jak se domnívám, v Katalánsku vedle cany užívají i varu, a to aragonskou. Podle téhož střihu {traça} to vyjde při kterékoli z uvedených var.

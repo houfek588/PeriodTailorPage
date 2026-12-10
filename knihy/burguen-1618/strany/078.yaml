@@ -1,0 +1,21 @@
+id: 078
+list: '78'
+strana: recto
+sken: 140
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo y sotana de paño para clerigo. ✠ bXd. | bb.
+  cs: |-
+    Plášť {Manteo} a sutana {sotana} ze sukna pro duchovního (bXd. = 9 a 1/12 vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_140_obr_1_manteo_sotana_pano_3.jpg
+  popis: |-
+    Střihový plán pláště a sutany pro duchovního na suknu šíře 2 vary (fol. 78): vlevo hlavní díl pláště (A) s přeloženým zadním dílem, vpravo u okrajů zadní díly sutany, přední klíny a boční klíny; šrafované plochy jsou odpad. Šifry: SBB (1⅚ vary – délka sutany), SB (⅚ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary); písmena A, B, C. Pod plánem měřítko, pod textem ozdobné vinětky.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo y sotana de paño, que tenga de bara de Castilla nueue baras y dozauo, y de largo dos baras menos sesma, es necessario doblar la trasera encima la delantera, y de la parte de nuestra mano yzquierda sale el arbol deste manteo, y debaxo sale vna manga y cuello, y cuchillos traseros, quartos delanteros, collares, y la otra manga, y del cabo del paño a la parte de nuestra mano derecha de las orillas salen los quartos traseros, cuchillos delanteros, y camas. Aduiertase que antes de hazer la sacadura del dicho manteo se buelua la delantera encima de la trasera, porque no se abra a pospelo. Lleua de paño de bara de Valencia ocho baras y tercia: y de bara de Aragon nueue baras y media y dozauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto pláště a sutany ze sukna, na které je třeba po kastilské vaře devět var a dvanáctinu a jež mají na délku dvě vary bez šestiny, je nutné přeložit zadní díl přes přední. Po naší levé ruce vychází hlavní díl {arbol} tohoto pláště a pod ním jeden rukáv a límec {cuello}, zadní klíny {cuchillos}, přední díly {quartos delanteros}, límce {collares} a druhý rukáv; na konci sukna po naší pravé ruce vycházejí od okrajů {orillas} zadní díly {quartos traseros}, přední klíny a boční klíny {camas}. Je třeba dbát, aby se před vystřižením výkroje {sacadura} tohoto pláště přední díl obrátil přes zadní, aby se výkroj nevystřihl proti vlasu. Podle valencijské vary je sukna třeba osm var a třetinu, podle aragonské vary devět var, půl a dvanáctinu a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.

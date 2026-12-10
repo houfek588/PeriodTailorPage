@@ -1,0 +1,36 @@
+id: '144'
+list: '144'
+strana: recto
+sken: 206
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_206_obr_1_capote_ordinario_lacayo.jpg
+  popis: |-
+    Dva střihové plány kapotu ze sukna širokého 2 vary (spotřeba po 2⅙ vary): vlevo obyčejný kapot – pás o šíři dvou třetin vary na rukávy a kápi a zbytek sukna přeložený, s kapotem a rukávy (písmena a, B, O, S; šifry SB, BS, oB, qB, SS); vpravo kapot pro francouzského lokaje – od přehybu rukávy, od okrajů přední díly, klíny a zadní díly (B, C, m, O, S, T; šifra Biii). Šrafované plošky jsou odpad, pod plány měřítko tří var (C, B, A).
+- typ: nadpis
+  uroven: 2
+  de: Capote de paño ordinario. bbs. | bb.
+  cs: Obyčejný kapot {Capote} ze sukna (bbs. = 2⅙ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar este capote de paño, que tenga de bara de Castilla dos baras y sesma, y de largo bara y sesma, es necessario sacar de lo ancho del paño dos tercias para hazer mangas y capilla, y de lo demas del paño se boluera hazer lomo. Ha se de entender que se ha de sacar el paño a lo largo, y se hara lomo a entrambos, y de alli se sacara el capote y mangas. Tiene de bara de Valencia dos baras: y de Aragon dos baras quarta y dos dedos. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto kapotu ze sukna, na který je třeba podle kastilské vary dvě vary a šestina a který má na délku varu a šestinu, je nutné odebrat ze šíře sukna dvě třetiny [vary] na rukávy a kápi {capilla} a zbytek sukna znovu přeložit {lomo}. Rozumí se, že sukno se vezme podélně, obě části se přeloží a z nich se vystřihne kapot a rukávy. Podle valencijské vary je třeba dvě vary a podle aragonské dvě vary, čtvrt a dva prsty.[^1] A vyjde to z kterékoli z uvedených var podle tohoto střihu.
+- typ: nadpis
+  uroven: 2
+  de: Capote de lacayo Frances. bbs. | bb.
+  cs: Kapot pro francouzského lokaje (bbs. = 2⅙ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar este capote de paño, que tenga de bara de Castilla dos baras y sesma, y de largo bara y quarta, es necessario tender el paño a lo largo, y dela parte de nuestra mano yzquierda del lomo salen las mangas, y de las orillas salen delanteros, cuchillos, y quartos traseros, y delos medios recaudos para dicho capote. Lleua de bara de Valencia dos baras: y de Aragon dos baras quarta y dos dedos. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto kapotu ze sukna, na který je třeba podle kastilské vary dvě vary a šestina a který má na délku varu a čtvrt, je nutné rozprostřít sukno podélně; po naší levé ruce od přehybu vycházejí rukávy, od okrajů látky přední díly, klíny a zadní díly a ze zbytků mezi díly drobné díly pro tento kapot. Podle valencijské vary je třeba dvě vary a podle aragonské dvě vary, čtvrt a dva prsty.[^2] A vyjde to z kterékoli z uvedených var podle tohoto střihu.
+poznamky:
+- n: 1
+  text: |-
+    Sloupec [1] neuvádí přepočet pro Katalánsko. Svislá čára mezi šiframi v nadpisu je v tisku jen slabě otištěná.
+- n: 2
+  text: |-
+    Sloupec [2] neuvádí přepočet pro Katalánsko.

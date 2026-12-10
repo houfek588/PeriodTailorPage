@@ -1,0 +1,21 @@
+id: '074'
+list: '74'
+strana: recto
+sken: 136
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo y sotanilla de paño ✠ iiiVm. | bb.
+  cs: |-
+    Krátký plášť {Ferreruelo} a krátká sutana {sotanilla} ze sukna (iiiVm. = 5½ vary bez 3 prstů | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_136_obr_1_ferreruelo_sotanilla_pano_2.jpg
+  popis: |-
+    Střihový plán krátkého pláště a krátké sutany na suknu šíře 2 vary rozprostřeném po délce (fol. 74): vlevo hlavní díl pláště ze dvou polovin (A) s tečkovaně vyznačeným výkrojem krku, vpravo díly sutany, klíny a rukávy; šrafované plochy jsou odpad. Šifry: BqO (1⅜ vary), BqIII (1¼ vary a 3 prsty), qB (¾ vary), S (⅙ vary), O (⅛ vary); písmena A, B, T. Pod plánem měřítko, pod textem ozdobné vinětky.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo y sotanilla de paño, que tenga de bara de Castilla cinco baras y media menos tres dedos, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol del ferreruelo, y de la despuntadura delantera sale el cuello, y debaxo la trasera del ferreruelo salen los quartos delanteros, collares, cuchillos traseros, y mangas, y de las orillas salen los quartos traseros, y camas del ferreruelo, y de los medios salen recaudos para dicha sotana. Lleua de paño de bara de Valencia cinco baras : y de Aragon seys baras menos quarta : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště a krátké sutany ze sukna, na které je třeba po kastilské vaře pět var a půl bez tří prstů, je nutné rozprostřít sukno po délce. Po naší levé ruce vychází hlavní díl {arbol} krátkého pláště, z předního odstřižku {despuntadura} límec {cuello}, pod zadním dílem krátkého pláště přední díly {quartos delanteros}, límce {collares}, zadní klíny {cuchillos} a rukávy, od okrajů {orillas} zadní díly {quartos traseros} a boční klíny {camas} krátkého pláště a ze zbytků uprostřed drobné díly a doplňky {recaudos} pro tuto sutanu. Podle valencijské vary je sukna třeba pět var, podle aragonské šest var bez čtvrtiny a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto téhož střihu {traça} to vyjde při kterékoli z uvedených var.

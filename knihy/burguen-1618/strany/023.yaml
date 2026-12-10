@@ -1,0 +1,23 @@
+id: '023'
+list: '23'
+strana: recto
+sken: 85
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo de seda. ✠ Xbt. | tt.
+  cs: Krátký plášť {Ferreruelo} z hedvábí {seda} (Xbt. = 11⅓ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_085_obr_1_ferreruelo_seda_2.jpg
+  popis: |-
+    Střihový plán krátkého pláště z hedvábí šíře ⅔ vary, hedvábí přeložené polovinou délky na druhou polovinu: vlevo hlavní díl (A) s tečkovaně vyznačenými oblouky, malým půlkruhovým límcem a šiframi IIIBM (1½ vary bez 3 prstů, délka pláště); vpravo velké boční klíny, podklíny a límce (A, B, C, BC). Pod plánem měřítko dělené čárkami s písmeny C, B, A – podle textu „tři vary vyobrazené u paty nákresu“.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo de seda, que tenga de bara de Castilla onze baras y tercia, y de largo bara y media menos tres dedos, es necessario doblar la mitad de las baras encima la otra mitad; y de la parte de nuestra mano yzquierda sale el arbol deste ferreruelo, y de abaxo salen las camas grandes, socamas, cuello, y sobrecuello. Tiene de seda de bara de Valencia diez baras menos quarta: y de bara de Aragon doze baras menos ochauo. El que quisiere saber quanto tiene de largo de bara de Valencia, y de bara de Aragon, lo hallara midiendolo con vn compas, pues que hay tres baras figuradas al pie de la dicha forma. Y si todo no lo voy desmenuzando, es por no causar prolixidad al lector, y para que los que se han de aprouechar, estudien, y se exerçiten en comprouar las formas.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště z hedvábí, na který je třeba po kastilské vaře jedenáct var a třetina a který je dlouhý vara a půl bez tří prstů, je nutné přeložit polovinu délky na druhou polovinu. Na straně po naší levé ruce vyjde hlavní díl {arbol} pláště a dole velké boční klíny {camas}, podklíny {socamas}, límec {cuello} a svrchní límec {sobrecuello}. Podle valencijské vary je hedvábí třeba deset var bez čtvrtiny a podle aragonské dvanáct var bez osminy. Kdo by chtěl vědět, jak je [plášť] dlouhý podle valencijské a podle aragonské vary, zjistí to, když jej změří kružidlem, neboť pod tímto nákresem {forma} jsou vyobrazeny tři vary. A jestliže vše nerozebírám do podrobna, je to proto, abych čtenáře neunavoval rozvláčností, a aby ti, kdo z toho mají mít užitek, studovali a cvičili se v ověřování nákresů.[^1]
+poznamky:
+- n: 1
+  text: Přepočet pro Katalánsko tu chybí.

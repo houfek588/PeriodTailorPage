@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hledání a glosář – {{WEB}}</title>
+{{SEO}}
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/tema.js"></script>
+</head>
+<body>
+<a class="preskocit" href="#obsah">Přeskočit na obsah</a>
+<header class="hlava"><div class="wrap hlava-in">
+  <a class="znak" href="index.html" title="{{WEB}} – úvodní stránka"><img src="assets/logo.png" alt="{{WEB}} – úvodní stránka" width="42" height="40"></a>
+  <a class="logo" href="index.html"><span class="jm">{{WEB}}</span><small>{{PODTITUL}}</small></a>
+  <nav class="menu">
+    <a href="index.html">Knihovna</a>
+    <a href="hledani.html" class="on">Hledání</a>
+    <a href="o-projektu.html">O projektu</a>
+  </nav>
+  <span class="hledat"></span>
+  <nav class="socialni" aria-label="Sociální sítě">{{SOCIALNI}}</nav>
+  <button id="prepinac-tema" class="tl ikona" type="button" title="Světlý / tmavý režim" aria-label="Přepnout motiv">◐</button>
+</div></header>
+<main class="wrap clanek hledani" id="obsah" tabindex="-1">
+  <h1>Hledání<span class="de">v překladech i originálech všech knih a ve společném glosáři</span></h1>
+  <form class="hledani-pole" role="search" id="hledani-form">
+    <input id="hq" type="search" name="q" placeholder="Hledat pojem, slovo nebo citát (česky i v originálu)…" autocomplete="off" aria-label="Hledat ve všech knihách">
+  </form>
+  <div class="hledani-filtry" id="hledani-filtry"></div>
+  <div id="hledani-vysledky" aria-live="polite"></div>
+  <noscript><p class="prazdne">Hledání potřebuje zapnutý JavaScript.</p></noscript>
+</main>
+<footer class="pata wrap">{{PATICKA}}</footer>
+<script src="assets/jadro.js"></script>
+<script src="hledani/katalog.js"></script>
+<script src="assets/hledani.js"></script>
+</body>
+</html>

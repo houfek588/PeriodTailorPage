@@ -1,0 +1,21 @@
+id: 079
+list: '79'
+strana: recto
+sken: 141
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo y sotanilla de raxa. ✠ Vbbq. | btt.
+  cs: |-
+    Krátký plášť {Ferreruelo} a krátká sutana {sotanilla} z raše {raxa} (Vbbq. = 7¼ vary | btt. = 1⅔ vary)
+- typ: obrazek
+  soubor: str_141_obr_1_ferreruelo_sotanilla_raxa.jpg
+  popis: |-
+    Střihový plán krátkého pláště a krátké sutany na raši šíře 1⅔ vary rozprostřené po délce (fol. 79): vlevo hlavní díl pláště ze dvou polovin (A) s tečkovaně vyznačeným výkrojem krku, vpravo přední a zadní díly sutany, rukávy a límce; šrafované plochy jsou odpad. Šifry: BqO (1⅜ vary – délka), BqIII (1¼ vary a 3 prsty), qB (¾ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary). Pod plánem měřítko, pod textem ozdobné vinětky.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo y sotanilla de raxa, que tenga de bara de Castilla siete baras y quarta, y de largo bara quarta y ochauo, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda sale el arbol del ferreruelo, y debaxo salen los quartos delanteros, y mangas, cuello y sobrecuello, quartos traseros, collares, y mangas, y de las orillas salen las camas del ferreruelo, y de los medios recaudos para esta dicha sotana. Lleua de raxa de bara de Valencia seys baras media y ochauo: y de bara de Aragon siete baras y dos tercias: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště a krátké sutany z raše, na které je třeba po kastilské vaře sedm var a čtvrt a jež mají na délku varu, čtvrt a osminu, je nutné rozprostřít raš po délce. Po naší levé ruce vychází hlavní díl {arbol} krátkého pláště a pod ním přední díly {quartos delanteros}, rukávy, límec {cuello} a svrchní límec {sobrecuello}, zadní díly {quartos traseros}, límce {collares} a rukávy, od okrajů {orillas} boční klíny {camas} krátkého pláště a ze zbytků uprostřed drobné díly a doplňky {recaudos} pro tuto sutanu. Podle valencijské vary je raše třeba šest var, půl a osminu, podle aragonské vary sedm var a dvě třetiny a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto téhož střihu {traça} to vyjde při kterékoli z uvedených var.

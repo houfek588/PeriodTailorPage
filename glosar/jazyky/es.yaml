@@ -1,0 +1,410 @@
+# Tvary originálu pro jazyk "es" (2. vrstva – viz GLOSAR.md).
+# Každý klíč v `tvary` musí existovat v glosar/zaklad.yaml.
+# Normalizace jako FR (build.norm_fr): bez diakritiky, u/v, i/j/y, zdvojená písmena; koncovky -s/-es (KONCOVKY_ES).
+
+bez_odkazu: []
+homonyma: {}
+k_rozhodnuti: {}
+tvary:
+  anaskot:
+  - anascote
+  - anascotes
+  aragonie:
+  - Aragon
+  atlas:
+  - raso
+  - rasos
+  bajeta:
+  - vayeta
+  - vayetas
+  - bayeta
+  balandran:
+  - balandran
+  - balandranes
+  bocni-klin:
+  - cama
+  - camas
+  cana:
+  - cana
+  - canas
+  cesky-plast:
+  - bohemio
+  - bohemios
+  cordellate:
+  - cordellate
+  - cordellates
+  ctvrtina:
+  - quarta
+  - quartas
+  dalmatika:
+  - almatica
+  - almaticas
+  - dalmatica
+  damasek:
+  - damasco
+  - damascos
+  dlan:
+  - palmo
+  - palmos
+  domaci-zupan:
+  - ropa de leuantar
+  - ropas de leuantar
+  - ropa de levantar
+  drobne-dily:
+  - recaudo
+  - recaudos
+  dvanactina:
+  - dozauo
+  - dozauos
+  etamin:
+  - estameña
+  - estameñas
+  galerilla:
+  - galerilla
+  - galerillas
+  habit:
+  - habito
+  - habitos
+  - habitillo
+  hedvabi:
+  - seda
+  - sedas
+  hlavni-dil:
+  - arbol
+  - arboles
+  hra-s-rakosy:
+  - juego de cañas
+  - juegos de cañas
+  hrube-sukno:
+  - sayal
+  - sayales
+  kabatec:
+  - jubon
+  - jubones
+  - iubon
+  - iubones
+  kabatecnik:
+  - jubetero
+  - jubeteros
+  - iubetero
+  - iubeteros
+  kalhoty-ke-kolenum:
+  - calçon
+  - calçones
+  - calzon
+  - calzones
+  kamelot:
+  - chamelote
+  - chamelotes
+  kape:
+  - capilla
+  - capillas
+  kapicka:
+  - capillica
+  - capillicas
+  kapot:
+  - capote de galera
+  - capote
+  - capotes
+  kapuce:
+  - caperuza
+  - caperuzas
+  kastilie:
+  - Castilla
+  kasule:
+  - casulla
+  - casullas
+  katalanie:
+  - Cataluña
+  kazajka:
+  - cuera
+  - cueras
+  klin:
+  - cuchillo
+  - cuchillos
+  kozisek:
+  - pellico
+  - pellicos
+  kratky-plast:
+  - ferreruelo
+  - ferreruelos
+  - herreruelo
+  kratky-plast-capa:
+  - capa corta
+  - capas cortas
+  krejci:
+  - sastre
+  - sastres
+  krejcovska-krida:
+  - xabon
+  kukla:
+  - cugulla
+  - cogulla
+  lanilla:
+  - lanilla
+  - lanillas
+  lemovka:
+  - riuete
+  - riuetes
+  - ribete
+  - ribetes
+  limec:
+  - cuello
+  - cuellos
+  - collar
+  - collares
+  madrid:
+  - Madrid
+  manteo:
+  - manteo
+  - manteos
+  manto:
+  - manto
+  - mantos
+  maravedi:
+  - marauedi
+  - marauedis
+  - maravedi
+  mistrovska-zkouska:
+  - examen
+  - examenes
+  mistrovsky-list:
+  - carta de examen
+  - cartas de examen
+  mnissky-sat:
+  - mongil
+  - mongiles
+  moceta:
+  - museta
+  - musetas
+  nabirane-kalhoty:
+  - balones
+  - balon
+  nesga:
+  - nesga
+  - nesgas
+  obratit-latku:
+  - trastrocar
+  - trastocar
+  - trastrocado
+  - trastocara
+  odstrizek:
+  - despuntadura
+  - despuntaduras
+  ohledac:
+  - veedor mayor
+  - veedor
+  - veedores
+  okraj-latky:
+  - orilla
+  - orillas
+  osmina:
+  - ochauo
+  - ochauos
+  - ochaua
+  - ochauas
+  plast:
+  - capa
+  - capas
+  plast-s-kapuci:
+  - gauan
+  - gauanes
+  - gaban
+  - gabanes
+  plastik:
+  - mantellina
+  - mantellinas
+  - mantillo
+  - mantillos
+  - mantilla
+  - mantillas
+  platno:
+  - lienço
+  - lienços
+  - angeo
+  pluvial:
+  - capa de iglesia
+  - capas de iglesia
+  podklin:
+  - recuchillo
+  - recuchillos
+  - socama
+  - socamas
+  polotalar:
+  - media loba
+  - medias lobas
+  postroj:
+  - adreço
+  - adreços
+  prapor:
+  - bandera
+  - banderas
+  predni-dil:
+  - quarto delantero
+  - quartos delanteros
+  - delantera
+  - delanteras
+  prehoz:
+  - reboziño
+  - reboziños
+  prehyb:
+  - lomo
+  - lomos
+  prepasany-sat:
+  - vaquero
+  - vaqueros
+  prirez:
+  - pieça
+  - pieças
+  - pieçezilla
+  prisezni:
+  - iurado
+  - iurados
+  - jurado
+  - jurados
+  prst:
+  - dedo
+  - dedos
+  prymky:
+  - passamanos
+  - passamano
+  - passaman
+  radni:
+  - veyntiquatro
+  - veyntiquatros
+  ramenni-dilek:
+  - ombrillo
+  - ombrillos
+  ras:
+  - raxa
+  - raxas
+  rimsky-sat:
+  - ropa romana
+  - ropas romanas
+  ruedo:
+  - ruedo
+  - ruedos
+  rukav:
+  - manga
+  - mangas
+  samet:
+  - terciopelo
+  - terciopelos
+  sarlat:
+  - grana
+  - granas
+  saty-saya:
+  - saya grande
+  - saya
+  - sayas
+  sayo:
+  - sayo
+  - sayos
+  sestina:
+  - sesma
+  - sesmas
+  siroke-kalhoty:
+  - greguescos
+  - gregüescos
+  - greguiescos
+  skapulir:
+  - escapulario
+  - escapularios
+  slavnostni-kape:
+  - capiron
+  - capirones
+  sos:
+  - falda
+  - faldas
+  - faldon
+  - faldones
+  - halda
+  - haldas
+  - haldon
+  - haldones
+  spodni-sukne:
+  - faldellin
+  - faldellines
+  stanovena-sire:
+  - marca
+  strih:
+  - traça
+  - traças
+  - traza
+  sukno:
+  - paño
+  - paños
+  sutana:
+  - sotana
+  - sotanas
+  sutanka:
+  - sotanilla
+  - sotanillas
+  svrchni-kabatec:
+  - ropilla
+  - ropillas
+  svrchni-limec:
+  - sobrecuello
+  - sobrecuellos
+  svrchni-sat:
+  - ropa
+  - ropas
+  svrchni-sukne:
+  - vasquiña
+  - vasquiñas
+  - basquiña
+  - basquiñas
+  tablas:
+  - tabla
+  - tablas
+  taft:
+  - tafetan
+  - tafetanes
+  talar:
+  - loba
+  - lobas
+  talle:
+  - talle
+  - talles
+  tretina:
+  - tercia
+  - tercias
+  tudesquillo:
+  - tudesquillo
+  - tudesquillos
+  tunicela:
+  - tunicela
+  - tunicelas
+  uredni-plast:
+  - garnacha
+  - garnachas
+  valencie:
+  - Valencia
+  vara:
+  - bara
+  - baras
+  - vara
+  - varas
+  vykroj:
+  - sacadura
+  - sacaduras
+  zada:
+  - espalda
+  - espaldas
+  zadni-dil:
+  - quarto trasero
+  - quartos traseros
+  - trasera
+  - traseras
+  zaragueles:
+  - çaragueles
+  - zaragueles
+  zbrojni-rukav:
+  - manga de armar
+  - mangas de armar
+  zkousejici:
+  - examinador
+  - examinadores
+  zlatohlav:
+  - tela de oro
+  - telas de oro

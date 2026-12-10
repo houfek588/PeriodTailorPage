@@ -1,0 +1,20 @@
+id: '192'
+list: '192'
+strana: recto
+sken: 254
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Habito de estameña, y escapulario para muger. Vs, | iiibb.
+  cs: Ženský hábit {Habito} z etamínu se škapulířem {escapulario} (Vs = 5⅙ vary | iiibb. = 2 vary bez 3 prstů)
+- typ: obrazek
+  soubor: str_254_obr_1_habito_estamena_muger.jpg
+  popis: |-
+    Střihový plán ženského hábitu se škapulířem z etamínu šíře 2 vary bez 3 prstů. Na obou koncích jednoduchou vrstvou ustřižené pruhy na škapulíř (SBB), vlevo přední díly, vpravo zadní díly a klíny, uprostřed z látky znovu přeložené (tečkovaná čára přehybu) široké a přiléhavé rukávy a zádový dílek. V dílech jsou šifry rozměrů a písmena ve fraktuře (mj. SBB, qBB, BD, BT, Bq, TT, a, o); šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar este habito de estameña, que tenga de bara de Castilla cinco baras y sesma, y de largo dos baras menos quarta, y de trasera dos baras menos sesma, es necessario de la vna orilla sacar senzilla media bara y tres dedos, lo que fuere de largo del escapulario, y del otro cabo se sacara otro tanto, y luego a la estameña se le hara lomo nueuo, y se cortaran los quartos delanteros de la parte de nuestra mano yzquierda, y del otro cabo de la estameña de la parte de nuestra mano derecha se cortaran los quartos traseros, cuchillos traseros, y delanteros, y la estameña que queda en medio se boluera a su lomo primero, y del lomo saldran las mangas anchas del habito, y debaxo las mangas anchas salen las mangas justas de la orilla de la estameña, y espaldilla arrimada a la boca manga de vna manga justa; y de los medios salen recaudos de estameña para dicho habito. Lleua de bara de Valencia cinco baras menos quarta : y de bara de Aragon cinco baras quarta y ochauo : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento hábit z etamínu {estameña}, na nějž podle kastilské vary připadá pět var a šestina, s délkou dvě vary bez čtvrti a se zadním dílem dlouhým dvě vary bez šestiny, je třeba u jednoho okraje vyjmout v jednoduché vrstvě půl vary a tři prsty, tolik, kolik má škapulíř na délku, a na druhém konci vyjmout totéž. Potom se etamín přeloží v novém přehybu {lomo} a po naší levé ruce se ustřihnou přední díly; na druhém konci etamínu po naší pravé ruce se ustřihnou zadní díly, zadní a přední klíny. Etamín, který zůstane uprostřed, se vrátí do prvního přehybu a z přehybu vyjdou široké rukávy hábitu, pod širokými rukávy od okraje etamínu přiléhavé rukávy a zádový dílek {espaldilla} hned u ústí jednoho přiléhavého rukávu; a ze zbytků mezi díly vyjdou drobné díly z etamínu pro tento hábit. Spotřebuje podle valencijské vary pět var bez čtvrti, podle aragonské vary pět var, čtvrt a osminu a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

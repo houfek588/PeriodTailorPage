@@ -1,0 +1,24 @@
+id: '136'
+list: '136'
+strana: recto
+sken: 198
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: R Opa de paño antigua para clerigo. ✠ Vbq. | bb.
+  cs: Starobylá hopa {Opa} ze sukna pro duchovního (Vbq. = 6¼ vary | bb. = 2 vary)[^1]
+- typ: obrazek
+  soubor: str_198_obr_1_opa_pano_clerigo.jpg
+  popis: |-
+    Střihový plán starobylé hopy ze sukna širokého 2 vary (spotřeba 6¼ vary), sukno rozprostřené podélně. Přední a zadní díly položené jeden nad druhým s tečkovaně vyznačeným obloukovým spodním okrajem (A, šifra qBB = 1¾ vary, délka), mezi nimi rukávy, u okrajů boční klíny a jejich přířezy (C, T, O; šifra qB). Šrafované plošky jsou odpad, pod plánem měřítko tří var (C, B, A).
+- typ: odstavec
+  de: |-
+    Para cortar esta Opa antigua de paño, que tenga de bara de Castilla seys baras y quarta, y de largo dos baras menos quarta, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros, y quartos traseros, vno encima de otro. Ha se de regir el que la quisiere hazer, conforme la traça. Debaxo el arbol trasero sale la vna manga vna encima de otra; la vna pelo arriba, y la otra pelo abaxo: y esta Opa aunque antigua es muy aseada, y assienta muy bien: y de las orillas salen las camas, de la despuntadura delantera salen las pieças de las camas. Lleua de paño de bara de Valencia seys baras menos ochauo: y de bara de Aragon siete baras menos quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení této starobylé hopy ze sukna, na kterou je třeba podle kastilské vary šest var a čtvrt a která má na délku dvě vary bez čtvrtiny, je nutné rozprostřít sukno podélně; po naší levé ruce vycházejí přední díly a zadní díly, jeden nad druhým. Kdo ji bude chtít zhotovit, ať se řídí střihem. Pod zadním hlavním dílem {arbol} vycházejí rukávy, jeden nad druhým, jeden vlasem nahoru a druhý vlasem dolů. Tato hopa je sice starobylá, ale velmi úhledná a velmi dobře sedí. Od okrajů látky vycházejí boční klíny {camas} a z předního odstřižku přířezy bočních klínů. Sukna se spotřebuje podle valencijské vary šest var bez osminy, podle aragonské vary sedm var bez čtvrtiny a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.
+poznamky:
+- n: 1
+  text: |-
+    *Opa* (hopa) – dlouhý uzavřený šat s rukávy podobný sutaně. V nadpisu stojí před „Opa“ samostatné obrysové R (patrně omylem vsazená iniciála, srov. *Ropa*); text i kustoda předchozího listu mají „Opa“.

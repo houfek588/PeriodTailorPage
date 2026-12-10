@@ -1,0 +1,20 @@
+id: 097
+list: '97'
+strana: recto
+sken: 159
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Media loba de chamelote para clerigo. ✠ XVbbm. | miii
+  cs: Polotalár {Media loba} z kamelotu {chamelote} pro duchovního (XVbbm. = 17½ vary | miii = ½ vary a 3 prsty)
+- typ: obrazek
+  soubor: str_159_obr_1_media_loba_chamelote_clerigo.jpg
+  popis: |-
+    Střihový plán polotaláru z úzkého kamelotu (šíře ½ vary a 3 prsty, spotřeba 17½ vary), látka přeložená napříč. Zleva přední a zadní díl (A, B) se šifrou bmt (1⅚ vary – délka polotaláru z textu), uprostřed klíny a podklíny (C, O, A, E), vpravo rukávy, přířezy rukávů a límec (T, qbt); zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar esta media loba de chamelote, que tenga de bara de Castilla diez y siete baras y media, y de largo bara y media y tercia, es necessario doblar la mitad de las baras encima la otra mitad a lo ancho, y de la parte de nuestra mano yzquierda salen la delantera y trasera, vna baxo de otra, y debaxo la trasera salen los cuchillos grandes de la trasera, y debaxo salen los cuchillos delanteros, y debaxo los cuchillos delanteros salen los otros cuchillos traseros, cuello, pieças de mangas, recuchillo delantero, recuchillo trasero, y mangas. Lleua de bara de Valencia quinze baras y dos tercias: y de bara de Aragon diez y ocho baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto polotaláru z kamelotu, na který je třeba po kastilské vaře sedmnáct a půl vary a který je dlouhý varu, půl a třetinu, je nutné přeložit polovinu délky na druhou polovinu po šířce. Na straně po naší levé ruce vyjdou přední a zadní díl jeden pod druhým, pod zadním dílem velké klíny zadního dílu, pod nimi přední klíny a pod předními klíny ostatní zadní klíny, límec, přířezy rukávů, přední podklín {recuchillo}, zadní podklín a rukávy. Podle valencijské vary je třeba patnáct var a dvě třetiny, podle aragonské osmnáct var a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.

@@ -1,0 +1,126 @@
+id: p05v
+list: '[5] v'
+strana: verso
+sken: 18
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    AL ILLVSTRISSIMO SEÑOR DON ANDRES ROIG CAVALLERO DEL habito de nuestra Señora de Montesa, y San Iorge de Alfama, Comendador de Silla, del Consejo de su Magestad, y su Vicecanceller en los Reynos de la Corona de Aragon.
+  cs: |-
+    NEJJASNĚJŠÍMU PÁNU DONU ANDRÉSOVI ROIGOVI, RYTÍŘI řádu Panny Marie z Montesy a svatého Jiří z Alfamy, komturu ze Silly, členu Rady Jeho Veličenstva a jeho místokancléři v královstvích Aragonské koruny.
+- typ: odstavec
+  de: Por Iuan Baptista Roig, estudiante
+  cs: Od Juana Baptisty Roiga, studenta
+- typ: nadpis
+  uroven: 1
+  de: CANCION.
+  cs: PÍSEŇ.
+- typ: verse
+  de:
+  - 'DEL jardin coronado que en España'
+  - 'de Rosicler precioso'
+  - 'troncos sobre dorados campos goza,'
+  - 'donde jamas segur, corua guadaña'
+  - 'de imbidia, muerte, tiempo presuroso,'
+  - 'ramos, pimpollos, ni su flor destroça:'
+  - 'alli donde reboça'
+  - 'honor en su crisol altas supremas'
+  - 'tiaras sacrosantas, y diademas,'
+  - 'inmensa mano de entre vn sol y vn roque'
+  - 'te boluio piedra de esmerado toque:'
+  - 'y tan cierta lo fuiste,'
+  - 'que a cada vno sus quilates diste.'
+  cs:
+  - 'Ze zahrady korunované, jež ve Španělsku'
+  - 'kmeny z drahocenné růžové červeně'
+  - 'na zlatých polích má k své radosti,'
+  - 'kde nikdy sekera ani zahnutá kosa'
+  - 'závisti, smrti či chvatného času'
+  - 'nezničí větve, výhonky ani její květ,'
+  - 'tam, kde čest ve svém tyglíku'
+  - 'přetéká vznešenými, nejvyššími'
+  - 'přesvatými tiárami a diadémy,'
+  - 'nesmírná ruka z místa mezi sluncem a šachovou věží'
+  - 'tě učinila prubířským kamenem vybraných zkoušek:[^1]'
+  - 'a byl jsi jím tak spolehlivě,'
+  - 'že jsi každému určil jeho karáty.'
+- typ: verse
+  de:
+  - 'Fueron meritos justos de tus sienes'
+  - 'las verdes esmeraldas,'
+  - 'que por mil siglos brillaran en ellas:'
+  - 'siempre las gozes, que en tenerlas, tienes'
+  - 'ramo que brotò del honor guirnaldas:'
+  - 'luz con mas resplandor que las estrellas,'
+  - 'y hazes sus tablas bellas'
+  - 'innumerable numero de espejos'
+  - 'pregoneros de leyes y consejos.'
+  - 'Tu fuerça entre infinitas fue importante,'
+  - 'para que fuesses inuincible Atlante,'
+  - 'pues la Iberica esphera'
+  - 'en tus ombros estriba toda entera.'
+  cs:
+  - 'Spravedlivou odměnou tvých spánků'
+  - 'byly zelené smaragdy,'
+  - 'jež na nich budou tisíc věků zářit:'
+  - 'kéž se z nich vždy těšíš, neboť v nich máš'
+  - 'ratolest, z níž vyrašily věnce cti,'
+  - 'světlo jasnější nad hvězdy,'
+  - 'a jejich krásné plošky činíš'
+  - 'nesčetným množstvím zrcadel,'
+  - 'hlasatelů zákonů a rad.'
+  - 'Tvá síla byla mezi nesčetnými rozhodující,'
+  - 'abys byl nepřemožitelným Atlantem,'
+  - 'neboť iberská sféra'
+  - 'celá spočívá na tvých bedrech.'
+- typ: verse
+  de:
+  - 'Y aunque tan dignamente la corona'
+  - 'primera del gouierno'
+  - 'entre los tuyos tienes, muchos fueron'
+  - 'los que en nuestra Valencia y Barcelona'
+  - 'de tu blason, y de tu nombre eterno'
+  - 'por edad larga, mil exemplos dieron:'
+  - 'al fin resplandecieron'
+  - 'su Rey siruiendo, y la patria honrando:'
+  - 'vnos rigiendo bien, otros juzgando.'
+  - 'Y el herege (proteruo y obstinado'
+  - 'que a la barca de Pedro no va atado'
+  - 'para que en ella reme)'
+  - 'huyò sus armas, y sus letras teme.'
+  cs:
+  - 'A ačkoli tak důstojně nosíš'
+  - 'první korunu vlády'
+  - 'mezi svými, mnoho bylo'
+  - 'těch, kdo v naší Valencii a Barceloně'
+  - 'tvého erbu a tvého věčného jména'
+  - 'po dlouhé věky tisíc příkladů dali:'
+  - 'až nakonec zazářili,'
+  - 'když sloužili svému králi a ctili vlast,'
+  - 'jedni dobrou vládou, druzí soudem.'
+  - 'A kacíř (zpupný a zatvrzelý,'
+  - 'jenž k Petrově lodici není připoután,'
+  - 'aby v ní veslařil)'
+  - 'utekl před jejich zbraněmi a bojí se jejich učenosti.'
+- typ: verse
+  de:
+  - 'De la verdad qué digo podra el mundo'
+  - 'supremo Presidente,'
+  - 'mostrar exemplos claros: oy los tuyos'
+  - 'ponen el sello en todo, y les encumbran'
+  - 'pues con tu Sol se alumbran'
+  - 'los dorados reflexos de los suyos.'
+  cs:
+  - 'Pravdy mých slov může svět,'
+  - 'nejvyšší předsedo,'
+  - 'ukázat jasné příklady: dnes tvoji'
+  - 'všemu vtiskují pečeť a povyšují je,'
+  - 'neboť tvým Sluncem se rozjasňují'
+  - 'zlaté odlesky jejich [předků].'
+poznamky:
+- n: 1
+  text: |-
+    Ruka, slunce a věž (roque, šachová věž) jsou figury erbu rodu Roigů (viz [[titul|titulní list]]). Prubířský kámen (piedra de toque) sloužil ke zkoušení ryzosti zlata – odtud „karáty“ v následujícím verši.

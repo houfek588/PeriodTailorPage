@@ -1,0 +1,155 @@
+id: p25v
+list: '[25] v'
+strana: verso
+sken: 58
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - |-
+    Escapulario de estameña, tunicela, y capilla de la orden de santo Domingo. 203
+  - Escapulario, manto, y capilla de paño de la orden de San Geronymo. 208
+  - Escapulario y habito de estameña para muger. 192
+  cs:
+  - |-
+    Škapulíř z etamínu {estameña}, tunicela {tunicela} a kápě řádu svatého Dominika. 203
+  - Škapulíř, plášť {manto} a kápě ze sukna řádu svatého Jeronýma. 208
+  - Škapulíř a hábit z etamínu pro ženu. 192
+- typ: nadpis
+  uroven: 3
+  de: F
+  cs: F
+- typ: seznam
+  de:
+  - Ferreruelo de paño. 7
+  - Dos ferreruelos juntos de paño. 8. y 9.
+  - Ferreruelo, o manteo de paño. 10
+  - Otro ferreruelo de paño. 11
+  - Ferreruelo de paño. 14
+  - Ferreruelo de raxa. 15
+  - Ferreruelo, o manteo de seda para clerigo. 16
+  - Dos ferreruelos de raxa. 17
+  - Ferreruelo de seda. 21
+  - Ferreruelo de seda, o manteo. 22
+  - Ferreruelo de seda diferente. 23
+  - Otro ferreruelo. 24
+  - Ferreruelo de chamelote. 25
+  - Ferreruelo de seda. 27
+  - Ferreruelo de lanilla. 28
+  - Otro ferreruelo de lo mismo. 29
+  - Ferreruelo, y ropilla de paño. 31
+  - Otro ferreruelo de lo mismo. 32
+  - Otro diferente. 33
+  - Otro diferente. 34
+  - Ferreruelo y ropilla de raxa. 35
+  - Otro de lo mismo. 36
+  - Otro diferente. 37
+  - Ferreruelo y ropilla de seda. 38
+  - Otro por diferente traça. 39
+  - Otro de otra manera. 40
+  - Ferreruelo, y ropilla de chamelote. 41
+  - Otro diferente. 42
+  - Ferreruelo, ropilla, y calçon de paño. 53
+  - Otro diferente. 54
+  - Ferreruelo, ropilla, y calçon de raxa. 55
+  - Otro de lo mismo. 56
+  - Ferreruelo, ropilla, y calçon de seda. 57
+  - Otro diferente. 58
+  - Ferreruelo, ropilla, y calçon de chamelote. 59
+  - Ferreruelo de chamelote. 60
+  - Otro diferente. 61
+  - Ferreruelo, y sotanilla de paño para mancebito. 72
+  - Ferreruelo, y sotanilla de paño. 73
+  - Ferreruelo, y sotanilla de raxa. 79
+  - Ferreruelo, y sotanilla de lanilla con dos pares de mangas. 81
+  - Ferreruelo, y sotanilla de seda. 84
+  - Otro ferreruelo diferente. 85
+  - Ferreruelo Español con manga y capilla de paño. 103. y por error 99.
+  - Ferreruelo Frances, o Ristre de paño. 104
+  - Fieltro de camino, y faldones. 116
+  - Ferreruelo de seda, que sirua en lugar de Bohemio. 152
+  - |-
+    Otro ferreruelo de camino para muger que sirua en lugar de Bohemio. 152
+  - Faldellin Frances de damasco. 161
+  - Faldellin, o manto de raxa. 163
+  - Otro diferente. 163
+  - Faldellin, o manteo rodado de damasco. 164
+  - Faldellin, o manteo de grana. 162
+  cs:
+  - Krátký plášť {Ferreruelo} ze sukna. 7
+  - Dva krátké pláště stříhané spolu ze sukna. 8 a 9.
+  - Krátký plášť neboli plášť {manteo} ze sukna. 10
+  - Jiný krátký plášť ze sukna. 11
+  - Krátký plášť ze sukna. 14
+  - Krátký plášť z raše {raxa}. 15
+  - Hedvábný krátký plášť neboli plášť pro duchovního. 16
+  - Dva krátké pláště z raše. 17
+  - Hedvábný krátký plášť. 21
+  - Hedvábný krátký plášť neboli plášť. 22
+  - Hedvábný krátký plášť, odlišný. 23
+  - Jiný krátký plášť. 24
+  - Krátký plášť z kamelotu {chamelote}. 25
+  - Hedvábný krátký plášť. 27
+  - Krátký plášť z vlněné látky {lanilla}. 28
+  - Jiný krátký plášť z téhož. 29
+  - Krátký plášť a svrchní kabátec {ropilla} ze sukna. 31
+  - Jiný krátký plášť z téhož. 32
+  - Jiný, odlišný. 33
+  - Jiný, odlišný. 34
+  - Krátký plášť a svrchní kabátec z raše. 35
+  - Jiný z téhož. 36
+  - Jiný, odlišný. 37
+  - Hedvábný krátký plášť a svrchní kabátec. 38
+  - Jiný podle odlišného střihu {traça}. 39
+  - Jiný na jiný způsob. 40
+  - Krátký plášť a svrchní kabátec z kamelotu. 41
+  - Jiný, odlišný. 42
+  - |-
+    Krátký plášť, svrchní kabátec a kalhoty ke kolenům {calçon} ze sukna. 53
+  - Jiný, odlišný. 54
+  - Krátký plášť, svrchní kabátec a kalhoty ke kolenům z raše. 55
+  - Jiný z téhož. 56
+  - Hedvábný krátký plášť, svrchní kabátec a kalhoty ke kolenům. 57
+  - Jiný, odlišný. 58
+  - Krátký plášť, svrchní kabátec a kalhoty ke kolenům z kamelotu. 59
+  - Krátký plášť z kamelotu. 60
+  - Jiný, odlišný. 61
+  - Krátký plášť a krátká sutana {sotanilla} ze sukna pro mladíčka. 72
+  - Krátký plášť a krátká sutana ze sukna. 73
+  - Krátký plášť a krátká sutana z raše. 79
+  - Krátký plášť a krátká sutana z vlněné látky se dvěma páry rukávů. 81
+  - Hedvábný krátký plášť a krátká sutana. 84
+  - Jiný krátký plášť, odlišný. 85
+  - Španělský krátký plášť s rukávem a kápí ze sukna. 103, omylem 99.
+  - Francouzský krátký plášť neboli ristre {Ristre} ze sukna. 104
+  - Cestovní plstěný plášť {Fieltro de camino} a šosy {faldones}. 116
+  - |-
+    Hedvábný krátký plášť, který slouží místo českého pláště {Bohemio}. 152
+  - |-
+    Jiný cestovní krátký plášť pro ženu, který slouží místo českého pláště. 152
+  - Francouzská spodní sukně {Faldellin} z damašku. 161
+  - Spodní sukně neboli plášť z raše. 163[^1]
+  - Jiná, odlišná. 163
+  - Kolová spodní sukně {Faldellin, o manteo rodado} z damašku. 164
+  - Spodní sukně {Faldellin, o manteo} ze šarlatu {grana}. 162
+- typ: nadpis
+  uroven: 3
+  de: G
+  cs: G
+- typ: seznam
+  de:
+  - Gauan de paño. 98
+  - Otro gauan por otra traça. 99
+  - Gauan de raxa 100. y por error 96.
+  - Gauan de seda. 101. y por error 97.
+  cs:
+  - Plášť s kapucí {Gauan} ze sukna. 98
+  - Jiný plášť s kapucí podle jiného střihu. 99
+  - Plášť s kapucí z raše. 100, omylem 96.
+  - Hedvábný plášť s kapucí. 101, omylem 97.
+poznamky:
+- n: 1
+  text: |-
+    Na fol. 163 zní nadpis „Faldellin, o manteo de raxa“; „manto“ (plášť) v rejstříku je patrně chyba místo „manteo“ (spodní sukně).

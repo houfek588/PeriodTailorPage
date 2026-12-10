@@ -1,0 +1,83 @@
+id: burguen-1618
+nazev: Geometrie a střih náležející k řemeslu krejčovskému
+nazev_orig: Geometria, y traça perteneciente al oficio de sastres
+podtitul: 'Geometria, y traça perteneciente al oficio de sastres. Donde se contiene el modo y orden de cortar todo genero de vestidos Españoles, y algunos Franceses, y Turcos, sacandolos de qualquier ancharia de tela, assi por la bara de Castilla, como por la de Valencia, Aragon, y Cataluña.'
+autor: Francisco de la Rocha Burguen
+autor_razeni: 'Rocha Burguen, Francisco de la'
+autor_zivot: 'Francouz z hrabství Champagne, krejčovský mistr usazený ve Valencii; mistrovskou zkoušku složil u dvora i v obci Madrid (listiny z února 1615 otištěné v knize). Kolem roku 1615 mu bylo podle nich asi 50 let.'
+vydani: 'Valencie, Pedro Patricio Mey, 1618 (nákladem autora)'
+rok: 1618
+katalog: 'BnF (Gallica); další exempláře BNE R/1675, Folger Shakespeare Library'
+rozsah: '[27] listů předsádky, 236 jednostranně tištěných listů se střihy (fol. 1–236), skládané tabule „Examen“; folio'
+jazyk: es          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ŠPANĚLSKÝ text a tvary
+jazyk_orig: raně novověká španělština (kastilština)
+popis: >-
+  Střihová kniha valencijského krejčovského mistra: výklad kastilské, valencijské, aragonské a katalánské vary a jejích
+  dílů, šifra pro zápis délek látky, tabulky přepočtu spotřeby mezi látkami různé šíře a přes 400 střihových plánů
+  (traças) mužských, ženských, duchovních i dvorských oděvů – kabátců (jubón), nohavic a kalhot (calçon, greguescos),
+  svrchních kabátců (ropilla), plášťů, sukní, řádových hábitů, koňských čabraků i praporu. Závěrem střihy z autorovy
+  mistrovské zkoušky v Madridu.
+prekladatel: Transkripce a překlad s pomocí LLM (podklady autora projektu), revize AI 2026
+strankovani: folio
+strany_poznamka: >-
+  Předsádka (27 listů) není foliována; edice ji čísluje v hranatých závorkách od titulního listu ([1] r = titul,
+  prázdné rubové strany vynechány). Následuje 236 listů se střihy tištěných jen po jedné straně (rub prázdný), foliace
+  fol. 1–236 je v tisku na několika místech chybná (skoky a opakovaná čísla) – edice uvádí číslo z tisku v označení
+  strany a id strany (001–236) počítá listy průběžně. Skládané tabule se střihy z mistrovské zkoušky („Examen“) na konci
+  svazku jsou v digitalizaci nasnímány vždy celé a pak po částech; edice používá celkový snímek (tab-01 … tab-11).
+  Snímky střihových listů jsou v náhledu otočené o 90°, aby se daly číst.
+zdroj_textu: 'Španělský text je přepsán podle digitalizace Bibliothèque nationale de France (Gallica);'
+
+sken:
+  instituce: Bibliothèque nationale de France
+  kratce: BnF
+  portal: gallica.bnf.fr
+  paticka: 'Sken: Bibliothèque nationale de France (Gallica)'
+  signatura: 'BnF, département Littérature et art, V-2980'
+  id: bpt6k8549738
+  url_dilo: https://gallica.bnf.fr/ark:/12148/bpt6k8549738
+  # Gallica nemá 2 průvodní listy ze začátku PDF: snímek f = strana PDF − 2 (titul PDF 9 = f7, fol. 1 PDF 63 = f61).
+  zaklad_id: -2
+  url_strana: https://gallica.bnf.fr/ark:/12148/bpt6k8549738/f{erara_id}.item
+  # Náhledy jsou lokální: Gallica IIIF u této knihy část snímků nevydá (404 „ark is unknown“, 12/2026) a střihové
+  # listy v ní leží na boku. Uložené skeny jsou otočené do čtecí polohy, delší strana 800 px.
+  url_obrazek: obrazky/sken-{sken4}.jpg
+  licence: 'Volné dílo; digitalizace BnF/Gallica – nekomerční užití volné s uvedením zdroje „Source gallica.bnf.fr / BnF“'
+  poznamka: 'Sken = strana PDF stažená z Gallica (325 stran: 1–2 průvodní listy Gallica, 3–8 desky a předsádka, 9 titul); snímek v Gallice f = sken − 2. Střihové listy fol. N ≈ PDF N + 62. Náhledy skenů jsou zmenšené kopie z PDF uložené u edice (obrazky/sken-NNNN.jpg, 800 px); titulní list i jako obrazky/drevorez-1.jpg (obrázek pro sdílení).'
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je ŠPANĚLSKY (Valencie 1618). Pole `de` obsahuje španělský text. Sazba antikva, střihové
+  listy tištěné po jedné straně, na šířku (sken je v náhledu otočený). Text přepisuj podle skenu: zachovej pravopis
+  tisku (u/v, i/j, y, ç, x, ss; vna, auer, baras, Iubon), akcenty nedoplňuj, dlouhé ſ → s (pozor na chybné „afsi“ =
+  „assi“, „fs“ = „ss“), zkratky s tildou rozepiš (q̃ → que, cõ → con). Živá záhlaví, kustody a signatury vynech.
+
+  ŠIFRA DÉLEK: Burguen zapisuje délky látky písmeny (výklad na stranách p09r–p10r): b = vara, m = půl vary, q = čtvrt,
+  qqq = tři čtvrti, t = třetina, s = šestina, o = osmina, d = dvanáctina, i/iii = prst/tři prsty (vara = 48 prstů),
+  V = pět var, x = deset var; znak vpředu (vlevo) odečítá, vzadu (vpravo) přičítá (qbbb = 3 vary bez čtvrti = 2¾,
+  bx = 9). V nadpisu střihu je nejdřív spotřeba látky (kastilské vary), za „|“ šíře látky (bb = 2 vary, tt = ⅔).
+  V `de` šifru ponech přesně podle tisku; v `cs` ji ponech a za ni uveď hodnotu („qbbb. = 2¾ vary“), aspoň v nadpisu
+  střihu. Přepočet šifry KONTROLUJ – chyba v přepisu šifry je věcná chyba.
+
+  STRUKTURA: úroveň 1 = titul, úřední listiny (Tassa, Fee de erratas, aprobace, královská privilegia), věnování,
+  Canción, Al lector, Cartas del examen, Declaracion de la bara de medir, Tabla de las traças, Declaracion de las baras
+  (fol. 214), Traças extrauagantes (fol. 215), Examen hecho… (tab-01); úroveň 2 = Tratados de la reduccion (převodní
+  tabulky), nadpisy jednotlivých střihů (název oděvu + šifra) a nadpisy skupin (Iubones., Ropillas. …) na fol. 216–236.
+  Jiné nadpisy NEVYMÝŠLEJ. Na střihové straně je pořadí bloků: nadpis střihu, popis (odstavec); vyobrazení střihů je
+  na straně jako celek (obrázek s popisem) – na sken se dívej při kontrole písmen a šifer v nadpisech.
+
+  TERMINOLOGIE (výchozí, viz glosář): bara = vara (kastilská, valencijská, aragonská; katalánská cana), palmo = dlaň,
+  dedo = prst, ancho / ancharia = šíře, marca = šíře (míra) látky, traça = střih (střihový plán), cortar = stříhat,
+  paño = sukno, seda = hedvábí, tela (de oro) = (zlato)hlav / látka, terciopelo = samet, damasco = damašek, raso =
+  atlas, tafetan = taft, raxa = raš, chamelote = kamelot, estameña = etamín, lanilla = vlněná látka (lanilla), grana =
+  šarlat (šarlatové sukno), jubon = kabátec, ropilla = svrchní kabátec, calçon = nohavice / kalhoty, greguescos =
+  pumpované kalhoty, balones = nabírané kalhoty (balones), ferreruelo = krátký plášť, capa = plášť (s kápí), manteo =
+  plášť (u žen spodní sukně), sotana = sutana, loba = talár, ropa = svrchní šat, saya = šat (sukně se živůtkem),
+  vasquiña = svrchní sukně, vaquero = přepásaný šat, quarto delantero / trasero = přední / zadní díl, manga = rukáv,
+  cuello = límec, faldon / halda = šos / spodní díl, cuchillo = klín, nesga = klín (nesga), orilla = okraj (kraj) látky,
+  lomo = přehyb, trastrocar = obrátit (látku se vzorem), pelo abaxo = vlasem dolů. Dobová pojmenování oděvů uváděj
+  při prvním výskytu na straně v podobě z tisku ve složené závorce: „krátký plášť {ferreruelo}“.
+
+  VYOBRAZENÍ: výřezy střihů jsou v obrazky/ (str_NNN_obr_K_*.jpg, NNN = strana PDF). `popis` má říct, které oděvy
+  a díly plán ukazuje, a přepsat písmena a šifry v nákresu, pokud jsou čitelné.

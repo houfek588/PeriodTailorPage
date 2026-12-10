@@ -1,0 +1,47 @@
+<!-- Text stránky O projektu. Build ho vloží do nastroje/web/o-projektu.html (pod nadpis „O projektu“).
+     Cestu k souboru určuje projekt.yaml → o_projektu. Zástupné značky doplní build z projekt.yaml:
+     {{WEB}} název webu, {{NAZEV_URL}} název pro předmět e-mailu (mailto:…?subject=), {{EMAIL}}, {{AUTOR}},
+     {{AUTOR_SOCIALNI}}, {{SKUPINA}}, {{SKUPINA_URL}}, {{DAR}} výzva k podpoře (dar), {{REPO}} odkaz na issues,
+     {{HLASENI}} věta o hlášení chyb, {{SKENY_ZDROJE}} seznam institucí, z nichž jsou skeny. -->
+
+  <h2 class="sekce">Proč tento projekt vznikl</h2>
+  <p>Krejčovské knihy 16. a počátku 17. století – španělské střihové příručky Alcegy, Burguena či Anduxara, německé
+  mistrovské knihy krejčovských cechů – jsou nejpřímějším pramenem k tomu, jak se dobové oděvy skutečně stříhaly:
+  jak se díly kabátců, kalhot, plášťů a sukní rozvrhovaly na látku dané šíře, kolik látky který oděv spotřeboval
+  a jakými mírami se počítalo. Česky ale k dispozici nejsou a jejich dobová španělština či němčina, plná řemeslných
+  termínů a šifer měr, je pro většinu zájemců obtížně čitelná.</p>
+  <p>Projekt vznikl především pro potřeby <b>reenactmentu</b> a rekonstrukce historického oděvu – aby se střihy, postupy
+  a dobová terminologie daly snadno dohledat, citovat a porovnat s originálem a se skenem střihového plánu.</p>
+  <p>Každá kniha se dá číst souvisle po kapitolách i po stranách původního tisku, vedle českého překladu je vždy původní
+  text a odkaz na sken. Věcný rejstřík propojuje názvy oděvů, látek, dílů a měr s konkrétními pasážemi.</p>
+
+  <h2 class="sekce">Upozornění: jde převážně o překlad pomocí AI</h2>
+  <div class="upozorneni">
+    <p>Překlad, přepis originálu z OCR i poznámky vznikly <b>převážně s pomocí umělé inteligence</b> (jazykových modelů), kdy
+    jeden model překládal, další překlad nezávisle kontroloval proti originálu a skenu a sjednocoval terminologii podle
+    společného glosáře, apod. Strojová kontrola zachytila stovky chyb, ale nemůže nahradit pečlivé čtení člověkem.</p>
+    <p>V delším horizontu bude každou stranu <b>kontrolovat člověk</b>. U každé strany je proto vyznačeno, zda prošla jen
+    strojovou kontrolou, nebo už byla <span class="ov">✓ ověřena člověkem</span>. Dokud ověřena není, berte prosím překlad
+    jako pracovní a u důležitých míst nahlédněte do originálu.</p>
+  </div>
+
+  <h2 class="sekce">Prosba o komunitní review</h2>
+  <p>Uvítám pomoc každého, kdo čte raně novověkou španělštinu nebo němčinu, zná dobovou krejčovskou terminologii nebo se zabývá
+  historickým oděvem a jeho střihem. Pomoci můžete například:</p>
+  <ul>
+    <li>upozorněním na chybu v překladu nebo v přepisu originálu – u každé strany v knize je odkaz „nahlásit chybu“,
+      který otevře krátký formulář se stranou už vyplněnou; stačí doplnit sporný termín a navržené znění
+      (hlášení se ukládají do Google Formulářů autora, e-mail je nepovinný),</li>
+    <li>návrhem lepšího českého termínu do glosáře,</li>
+    <li>vysvětlením sporných míst – nejistá slova a pasáže jsou v textu označena poznámkou překladatele,</li>
+    <li>převzetím ruční kontroly několika stran nebo celé kapitoly.</li>
+  </ul>
+  <p>Případně se ozvěte e-mailem na <a href="mailto:{{EMAIL}}?subject={{NAZEV_URL}}%20%E2%80%93%20review">{{EMAIL}}</a>.{{REPO}}</p>
+
+  <h2 class="sekce">Podpora projektu</h2>
+  {{DAR}}
+
+  <h2 class="sekce">Autor</h2>
+  <p class="podpis">{{AUTOR}}<br><a href="mailto:{{EMAIL}}">{{EMAIL}}</a>{{AUTOR_SOCIALNI}}</p>
+  <p class="m">Skeny tisků: {{SKENY_ZDROJE}}. Přesné licenční podmínky každého digitalizátu jsou uvedeny v sekci „O edici“
+  příslušné knihy. Edice je nekomerční projekt.</p>

@@ -1,0 +1,20 @@
+id: '197'
+list: '197'
+strana: recto
+sken: 259
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Habito de monja Dominica. ✠ Vbbs. | bqs.
+  cs: Hábit {Habito} dominikánské jeptišky (Vbbs. = 7⅙ vary | bqs. = 1 5/12 vary)
+- typ: obrazek
+  soubor: str_259_obr_1_habito_monja_dominica.jpg
+  popis: |-
+    Střihový plán hábitu dominikánské jeptišky z anaskotu šíře 1 5/12 vary rozprostřeného podélně: vlevo z přehybu přední díly, nad nimi zadní díly, od okrajů přední a zadní klíny, ramenní dílky, rukávy a malý klínek; vpravo na konci látky škapulíř. Šifry délek ve fraktuře mj. SBB (1⅚ vary, délka hábitu), qBB (1¾ vary, délka škapulíře), OBB, BS, BT, mIII; písmena a, B, s. Pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar este habito de anascote para monja Dominica, que tenga de bara de Castilla siete baras y sesma, y de largo dos baras menos sesma, es necessario tender el anascote a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros del lomo del anascote, y encima salen los quartos traseros, y de las orillas salen los cuchillos delanteros, y traseros, ombrillos, mangas, y vn cuchillico de los cuchillos delanteros, y del cabo del anascote a la parte de nuestra mano derecha sale el escapulario de dos baras menos quarta de largo. Lleua de anascote de bara de Valencia seys baras y media: y de bara de Aragon siete baras y media: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento hábit z anaskotu {anascote} pro dominikánskou jeptišku, na nějž podle kastilské vary připadá sedm var a šestina a jehož délka je dvě vary bez šestiny, je třeba rozprostřít anaskot podélně. Po naší levé ruce vyjdou z přehybu anaskotu přední díly, nad nimi zadní díly, od okrajů přední a zadní klíny, ramenní dílky {ombrillos}, rukávy a malý klínek k předním klínům; na konci anaskotu po naší pravé ruce vyjde škapulíř {escapulario} dlouhý dvě vary bez čtvrti. Anaskotu spotřebuje podle valencijské vary šest a půl vary, podle aragonské vary sedm a půl vary a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

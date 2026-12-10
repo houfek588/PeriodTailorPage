@@ -1,0 +1,21 @@
+id: 082
+list: '82'
+strana: recto
+sken: 144
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo y sotana de anascote para clerigo iiiXbbbm. | bqo.
+  cs: |-
+    Plášť {Manteo} a sutana {sotana} z anaskotu {anascote} pro duchovního (iiiXbbbm. = 13½ vary bez 3 prstů | bqo. = 1⅜ vary)
+- typ: obrazek
+  soubor: str_144_obr_1_manteo_sotana_anascote.jpg
+  popis: |-
+    Střihový plán pláště a sutany pro duchovního na anaskotu šíře 1⅜ vary přeloženém napříč i podélně (fol. 82): vlevo hlavní díl pláště (A) s tečkovaně vyznačeným výkrojem krku, vpravo rukávy, boční klíny a přední a zadní díly sutany; šrafované plochy jsou odpad. Šifry: SBB (1⅚ vary – délka sutany), SB (⅚ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary); písmena A, B, C, E, T. Pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo y sotana de anascote, que tenga de bara de Castilla treze baras y media menos tres dedos, y de largo dos baras menos sesma, es necessario doblar la metad de las baras encima la otra metad a lo ancho, y a lo largo, y de la parte de nuestra mano yzquierda sale el arbol del dicho manteo, y de la despuntadura delantera salen cuello, y pieças de los quartos delanteros, y debaxo del manteo salen mangas, camas y pieças de quartos traseros de la sotana, y debaxo salen quartos delanteros, y traseros, lado por lado vno de otro. Lleua de anascote de bara de Valencia doze baras: y de bara de Aragon catorze baras menos sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto pláště a sutany z anaskotu, na které je třeba po kastilské vaře třináct var a půl bez tří prstů a jež mají na délku dvě vary bez šestiny, je nutné přeložit polovinu var přes druhou polovinu napříč i podélně. Po naší levé ruce vychází hlavní díl {arbol} tohoto pláště, z předního odstřižku {despuntadura} límec {cuello} a přířezy {pieças} předních dílů {quartos delanteros}, pod pláštěm rukávy, boční klíny {camas} a přířezy zadních dílů sutany a pod nimi přední a zadní díly {quartos traseros} jeden vedle druhého. Podle valencijské vary je anaskotu třeba dvanáct var, podle aragonské vary čtrnáct var bez šestiny a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto téhož střihu {traça} to vyjde při kterékoli z uvedených var.

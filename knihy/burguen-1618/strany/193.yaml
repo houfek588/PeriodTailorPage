@@ -1,0 +1,26 @@
+id: '193'
+list: '193'
+strana: recto
+sken: 255
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Mongil de seda trençado con halda, para muger seglar, o monja. XVqo. | tt.
+  cs: |-
+    Hedvábný mnišský šat {Mongil} zdobený pletencem {trençado}, se sukní {halda}, pro světskou ženu nebo jeptišku (XVqo. = 15⅜ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_255_obr_1_mongil_seda_trencado.jpg
+  popis: |-
+    Střihový plán hedvábného mnišského šatu (mongil) na látce šíře ⅔ vary přeložené napříč: vlevo přední díly sukně, nad nimi zadní díly, dále velké zadní a přední klíny, přední díly živůtku, pruhy rukávů a límec. V dílech jsou šifry rozměrů a písmena ve fraktuře (mj. BO, BM, qBBB, B, T, a, o, mo); šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar este mongil de seda trençado, que tenga de bara de Castilla quinze baras quarta y ochauo, es necessario doblar la mitad de las baras encima la otra mitad a lo ancho, y de la parte de nuestra mano yzquierda salen los delanteros, y encima de los delanteros salen los quartos traseros, y encima los quartos traseros salen los cuchillos grandes traseros y delanteros, quartos delanteros, tablas de mangas y cuello, y arrimado a la halda trasera sale vn recuchillo de cuchillo trasero, y de los medios salen recaudos para este dicho habito, o mongil. Tambien se suele llamar ropa saya con halda. Lleua de seda de bara de Valencia catorze baras : y de bara de Aragon diez y seys baras y sesma : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento hedvábný mnišský šat zdobený pletencem, na nějž podle kastilské vary připadá patnáct var, čtvrt a osmina, je třeba přeložit polovinu var přes druhou polovinu napříč. Po naší levé ruce vyjdou přední díly [sukně], nad nimi zadní díly, nad zadními díly velké zadní a přední klíny, přední díly [živůtku],[^1] pruhy {tablas} rukávů a límec; hned u zadní sukně vyjde podklín {recuchillo} zadního klínu a ze zbytků mezi díly drobné díly pro tento hábit čili mongil. Říká se mu také svrchní šat se sukní {ropa saya con halda}. Hedvábí spotřebuje podle valencijské vary čtrnáct var, podle aragonské vary šestnáct var a šestinu a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Text rozlišuje „delanteros“ (přední díly, zde patrně sukně) a „quartos delanteros“ (přední díly živůtku); doplněk v hranatých závorkách je výklad.

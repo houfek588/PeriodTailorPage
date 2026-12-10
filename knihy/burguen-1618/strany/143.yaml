@@ -1,0 +1,36 @@
+id: '143'
+list: '143'
+strana: recto
+sken: 205
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_205_obr_1_capote_gironado_ordinario.jpg
+  popis: |-
+    Dva střihové plány kapotu ze sukna širokého 2 vary: vlevo klínovaný kapot (gironado, spotřeba 2¼ vary) s předními díly, kápí, zadními klíny, rukávy a límci (písmena B, C, O, S, T), vpravo obyčejný kapot (spotřeba 1⅔ vary) s předními díly, kápí (morrión), rukávy, zadními díly a přířezy (B, C, O, S). Šifry v nákresu mj. m, mm, miii, qiii, qB, TT, Ta; šrafované plošky jsou odpad, pod plány měřítko tří var (C, B, A).
+- typ: nadpis
+  uroven: 2
+  de: Capote Gironado de paño. bbq | bb
+  cs: Klínovaný kapot {Capote Gironado} ze sukna (bbq = 2¼ vary | bb = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar este capote gironado de paño, que tenga de bara de Castilla dos baras y quarta, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros, capiron, y cuchillos traseros, y encima los cuchillos traseros, mangas, collares, y de las orillas salen los quartos traseros, y del medio recaudos para dicho capote. Lleua de paño de bara de Valencia dos baras y dos dedos: y de bara de Aragon dos baras y tercia: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto klínovaného kapotu ze sukna, na který je třeba podle kastilské vary dvě vary a čtvrt, je nutné rozprostřít sukno podélně; po naší levé ruce vycházejí přední díly, kápě {capiron} a zadní klíny, nad zadními klíny rukávy a límce {collares}, od okrajů látky zadní díly a ze středu drobné díly pro tento kapot. Sukna se spotřebuje podle valencijské vary dvě vary a dva prsty, podle aragonské vary dvě vary a třetina a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto střihu.
+- typ: nadpis
+  uroven: 2
+  de: Capote ordinario de paño btt. bb.
+  cs: Obyčejný kapot ze sukna (btt. = 1⅔ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar este capote ordinario de paño, que tenga de bara de Castilla bara y dos tercias, y de largo vna bara, es necessario tender el paño a lo largo, y de la parte de nuestra mano izquierda salen los quartos delanteros, y encima sale el morrion, y delas orillas salen las mangas, quartos traseros, y pieças; y del cabo del paño salen los collares. Lleua de bara de Valencia bara y media: y de Aragon dos baras menos quarta. Y saldra de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto obyčejného kapotu ze sukna, na který je třeba podle kastilské vary vara a dvě třetiny a který má na délku jednu varu, je nutné rozprostřít sukno podélně; po naší levé ruce vycházejí přední díly, nad nimi kápě {morrion},[^1] od okrajů látky rukávy, zadní díly a přířezy a z konce sukna límce. Podle valencijské vary je třeba půldruhé vary a podle aragonské dvě vary bez čtvrtiny.[^2] A vyjde to z uvedených var podle tohoto střihu.
+poznamky:
+- n: 1
+  text: |-
+    *Morrión* – vlastně přilba (morion); zde kápě kapotu, patrně podle tvaru.
+- n: 2
+  text: |-
+    Sloupec [2] neuvádí přepočet pro Katalánsko.

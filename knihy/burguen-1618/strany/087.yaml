@@ -1,0 +1,21 @@
+id: 087
+list: '87'
+strana: recto
+sken: 149
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa de paño de leuantar. ✠ bbbb. | bb.
+  cs: |-
+    Domácí župan {Ropa de leuantar} ze sukna (bbbb. = 4 vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_149_obr_1_ropa_pano_levantar.jpg
+  popis: |-
+    Střihový plán domácího županu na suknu šíře 2 vary rozprostřeném po délce (fol. 87): vlevo u přehybu přední díly a přední klíny, vpravo zadní díly, u okrajů zadní klíny, rukávy a límce; tečkované trojúhelníky s písmeny A a B, šrafované plochy jsou odpad. Šifry: BTT (1⅔ vary – délka županu), BM (1½ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary). Pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de paño de leuantar, que tenga de bara de Castilla quatro baras, y de largo bara y dos tercios, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda del lomo del paño salen los quartos delanteros, y cuchillos delanteros, y del cabo del paño a la parte de nuestra mano derecha salen los quartos traseros, y de las orillas salen cuchillos traseros, mangas, y collares, y de los medios recaudo de paño para dicha ropa. Lleua de paño de bara de Valencia tres baras y media y tres dedos: y de bara de Aragon quatro baras y quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto domácího županu ze sukna, na který je třeba po kastilské vaře čtyři vary a jenž má na délku varu a dvě třetiny, je nutné rozprostřít sukno po délce. Po naší levé ruce vycházejí z přehybu {lomo} sukna přední díly {quartos delanteros} a přední klíny {cuchillos}, z konce sukna po naší pravé ruce zadní díly {quartos traseros}, od okrajů {orillas} zadní klíny, rukávy a límce {collares} a ze zbytků uprostřed drobné díly a doplňky {recaudo} ze sukna pro tento župan. Podle valencijské vary je sukna třeba tři vary, půl a tři prsty, podle aragonské vary čtyři vary a čtvrt a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.

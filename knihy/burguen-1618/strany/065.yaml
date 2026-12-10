@@ -1,0 +1,21 @@
+id: '065'
+list: '65'
+strana: recto
+sken: 127
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Sotana de raxa. ✠ dbbbb | btt.
+  cs: |-
+    Sutana {Sotana} z raše {raxa} (dbbbb = 4 vary bez 1/12 | btt. = 1⅔ vary)
+- typ: obrazek
+  soubor: str_127_obr_1_sotana_raxa_65.jpg
+  popis: |-
+    Střihový plán sutany na raši šíře 1⅔ vary rozprostřené po délce (fol. 65): vlevo u přehybu přední díly, u okrajů zadní díly, pod nimi přední a zadní klíny, límce a rukávy; tečkované trojúhelníky s písmeny A a B, šrafované plochy jsou odpad. Šifry: SBB (1⅚ vary – délka sutany), qB (¾ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary). Pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar esta sotana de raxa, que tenga de bara de Castilla quatro baras menos dozauo, y de largo dos baras menos sesma, es necessario tender la raxa a lo largo, y del lomo de la parte de nuestra mano yzquierda salen los quartos delanteros, y encima de las orillas salen los quartos traseros, y debaxo los quartos traseros salen los cuchillos delanteros y traseros, collares y mangas, y de los medios recaudos para dicha sotana. Lleua de raxa de bara de Valencia tres baras y media y dozauo: y de bara de Aragon quatro baras y ochauo: y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení této sutany z raše, na kterou je třeba po kastilské vaře čtyři vary bez dvanáctiny a jež má na délku dvě vary bez šestiny, je nutné rozprostřít raš po délce. Z přehybu {lomo} po naší levé ruce vycházejí přední díly {quartos delanteros}, nad okraji {orillas} zadní díly {quartos traseros}, pod zadními díly přední a zadní klíny {cuchillos}, límce {collares} a rukávy a ze zbytků uprostřed drobné díly a doplňky {recaudos} pro tuto sutanu. Podle valencijské vary je raše třeba tři vary, půl a dvanáctinu, podle aragonské vary čtyři vary a osminu a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.

@@ -1,0 +1,20 @@
+id: '016'
+list: '16'
+strana: recto
+sken: 78
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo, o manteo de seda para Clerigo. ✠ sXvbb. | tt.
+  cs: Krátký plášť {Ferreruelo} nebo plášť {manteo} z hedvábí pro duchovního (sXvbb. = 16⅚ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_078_obr_1_manteo_seda_clerigo.jpg
+  popis: |-
+    Střihový plán pláště z hedvábí šíře ⅔ vary, hedvábí přeložené polovinou délky na druhou polovinu: zleva hlavní díl pláště složený z pruhů (A, B) s tečkovaně vyznačeným obloukem výkroje a šiframi OBB (1⅞ vary) a BOBB (2⅞ vary), malý půlkruhový límec, vpravo velké boční klíny, podklíny a přířezy (C, O, B, T). Pod plánem měřítko s písmeny C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo de seda que tenga de bara de Castilla diez y siete baras menos sesma, es necessario doblar la mitad de las baras encima de la otra mitad, y de la parte de nuestra mano yzquierda sale el arbol deste manteo, y debaxo salen las camas grandes, y debaxo las camas grandes salen las socamas, cuello y pieças. Tiene de seda de bara de Valencia quinze baras y sesma: y de bara de Aragon diez y siete baras y media: y de canas de Cataluña la metad menos de las baras de Aragon. Y aduierta el letor, como ya tengo dicho en otra parte, que dos baras de Aragon es vna cana de Cataluña, que es tanto vna cana de Cataluña como siete palmos de Valencia, y siete palmos de Valencia son al justo dos baras de Aragon. Y saldra por qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto pláště z hedvábí, na který je třeba po kastilské vaře sedmnáct var bez šestiny, je nutné přeložit polovinu délky na druhou polovinu. Na straně po naší levé ruce vyjde hlavní díl {arbol} pláště, pod ním velké boční klíny {camas} a pod velkými bočními klíny podklíny {socamas}, límec {cuello} a přířezy {pieças}. Podle valencijské vary je hedvábí {seda} třeba patnáct var a šestina, podle aragonské sedmnáct var a půl a podle katalánských can {canas} o polovinu méně než aragonských var. Ať čtenář pamatuje, jak jsem už jinde řekl, že dvě aragonské vary jsou jedna katalánská cana a že jedna katalánská cana je tolik co sedm valencijských dlaní {palmos} a sedm valencijských dlaní je přesně dvě aragonské vary. Podle téhož střihu {traça} to vyjde při kterékoli z uvedených var.

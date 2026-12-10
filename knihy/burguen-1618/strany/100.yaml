@@ -1,0 +1,24 @@
+id: '100'
+list: '96'
+strana: recto
+sken: 162
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Gauan de raxa. ✠ V. | btt.
+  cs: Plášť s kapucí {Gauan} z raše {raxa} (V. = 5 var | btt. = 1⅔ vary)[^1]
+- typ: obrazek
+  soubor: str_162_obr_1_gauan_raxa.jpg
+  popis: |-
+    Střihový plán pláště s kapucí z raše šíře 1⅔ vary (spotřeba 5 var). Vlevo přední a zadní díly (A, B) spojené k sobě, s tečkovanými liniemi a šifrou bm (1½ vary – délka pláště z textu), vpravo kápě a rukávy (T, O, bq, mbbb), na okrajích klíny; zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar este gauan de raxa, que tenga de bara de Castilla cinco baras, y de largo bara y media, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda sale la delantera, y debaxo la trasera pegada la vna con la otra, porque entiendo que està mejor que no diuidido; debaxo la trasera salen la capilla y mangas, y de las orillas salen los cuchillos, y de la despuntadura delantera sale el cuello, los ruedos delanteros y traseros son yguales, y es bien porque salen los calados parejos por todas partes. Lleua de raxa de bara de Valencia quatro baras media y tres dedos: y de bara de Aragon cinco baras y quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto pláště s kapucí z raše, na který je třeba po kastilské vaře pět var a který je dlouhý varu a půl, je nutné rozprostřít raš podélně. Na straně po naší levé ruce vyjde přední díl a pod ním zadní díl, spojené jeden s druhým, protože soudím, že je to lepší než rozdělené; pod zadním dílem vyjde kápě {capilla} a rukávy, od okrajů látky klíny a z předního odstřižku límec. Přední a zadní obvody {ruedos} jsou stejné, a to je dobře, protože prolamované zdobení {calados} pak vyjde všude stejnoměrně. Podle valencijské vary je raše třeba čtyři vary, půl a tři prsty, podle aragonské pět var a čtvrt a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba foliace: vytištěno 96 místo 100 (viz pozn. u id 099). Kustoda pod textem („Balan-“) neodpovídá následujícímu listu, ale až fol. 101 (id 105, Balandran de paño) – listy id 101–104 byly zřejmě do sazby vloženy dodatečně.

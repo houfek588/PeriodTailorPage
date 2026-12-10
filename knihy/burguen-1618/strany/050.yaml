@@ -1,0 +1,21 @@
+id: '050'
+list: '50'
+strana: recto
+sken: 112
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa y ropilla de paño. ✠ bbbbmd. | bb.
+  cs: |-
+    Plášť {Capa} a svrchní kabátec {ropilla} ze sukna (bbbbmd. = 4 7/12 vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_112_obr_1_capa_ropilla_pano_50.jpg
+  popis: |-
+    Střihový plán pláště s kápí a svrchního kabátce ze sukna širokého 2 vary (spotřeba 4 7/12 vary). Vlevo hlavní díl pláště s obloukem vyznačeným tečkovanou čarou (A), vpravo druhá polovina pláště a mezi nimi kápě a díly svrchního kabátce; pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská a aragonská, viz [[023|fol. 23]]) označené C, B, A. Šifry v nákresu: BQ (1¼ vary – délka pláště), S, QO, MIII, MI, O, OB, QB.
+- typ: odstavec
+  de: |-
+    Para cortar esta capa y ropilla de paño, que tenga de bara de Castilla quatro baras media y dozauo, y de largo bara y quarta, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol, y de la despuntadura delantera salen collares, y pieças de camas, y debaxo la trasera de la capa sale la capilla, haldas traseras y mangas, y espalda, y de las orillas salen las camas, quartos delanteros, y haldas delanteras, y de los medios recaudos para esta dicha ropilla. Lleua de paño de bara de Valencia quatro baras y ochauo: y de bara de Aragon cinco baras menos quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento plášť a svrchní kabátec ze sukna, na který jsou třeba čtyři a půl kastilské vary a dvanáctina, přičemž plášť má na délku varu a čtvrt, je nutné rozprostřít sukno podélně; po naší levé ruce vychází hlavní díl, z předního odstřižku vycházejí límce a přířezy bočních klínů {camas}, pod zadní částí pláště vychází kápě {capilla}, zadní šosy {haldas} a rukávy a zadní díl, od okrajů látky vycházejí boční klíny, přední díly a přední šosy a ze zbytků mezi díly drobné díly a doplňky pro tento svrchní kabátec. Sukna se spotřebuje valencijskou varou čtyři vary a osmina, aragonskou pět var bez čtvrti a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle téhož střihu.

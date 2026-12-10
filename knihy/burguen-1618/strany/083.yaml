@@ -1,0 +1,21 @@
+id: 083
+list: '83'
+strana: recto
+sken: 145
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo y sotana de vayeta para clerigo. ✠ Xbbbs. | bqo.
+  cs: |-
+    Plášť {Manteo} a sutana {sotana} z bajety {vayeta} pro duchovního (Xbbbs. = 13⅙ vary | bqo. = 1⅜ vary)
+- typ: obrazek
+  soubor: str_145_obr_1_manteo_sotana_vayeta.jpg
+  popis: |-
+    Střihový plán pláště a sutany pro duchovního na bajetě šíře 1⅜ vary (fol. 83): vlevo hlavní díl pláště a přední díly sutany stříhané ze zdvojené bajety, vpravo zadní díly sutany, límce, boční klíny pláště, rukávy a přední klíny; šrafované plochy jsou odpad. Šifry: SBB (1⅚ vary – délka sutany), SB (⅚ vary), BS (1⅙ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary); písmena A, B. Pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo y sotana de vayeta, que tenga de ancho la vayeta de bara de Castilla bara quarta y ochauo, y de vayeta de la misma bara treze baras y sesma, y de largo dos baras menos sesma, es necessario cortar el arbol de este manteo a vayeta doble, y los quartos delanteros de la sotana assi mismo, la demas vayeta se abrira a vayeta ancha, y se doblara la mitad de las baras sobre la otra mitad, y del cabo de la vayeta a la parte del lomo a la parte de nuestra mano drecha salen los quartos traseros de la sotana, cuello, y collares, y al lado de los quartos traseros salen las camas del manteo, mangas, y cuchillos delanteros. Ha me parecido poner esta traça en este libro por ser buena y extrauagante. Lleua de vayeta de bara de Valencia doze baras: y de bara de Aragon catorze baras menos ochauo: y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto pláště a sutany z bajety, kdy bajeta má na šířku po kastilské vaře varu, čtvrt a osminu, téže bajety je třeba podle téže vary třináct var a šestinu a délka je dvě vary bez šestiny, je nutné stříhat hlavní díl {arbol} tohoto pláště ze zdvojené bajety a stejně tak přední díly {quartos delanteros} sutany; ostatní bajeta se rozloží na plnou šíři a polovina var se přeloží přes druhou polovinu. Z konce bajety u přehybu {lomo} po naší pravé ruce vycházejí zadní díly {quartos traseros} sutany, límec {cuello} a límce {collares} a vedle zadních dílů boční klíny {camas} pláště, rukávy a přední klíny {cuchillos}. Uznal jsem za vhodné zařadit tento střih do této knihy, protože je dobrý a neobvyklý. Podle valencijské vary je bajety třeba dvanáct var, podle aragonské vary čtrnáct var bez osminy a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{WEB}}</title>
+{{SEO}}
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/tema.js"></script>
+</head>
+<body>
+<a class="preskocit" href="#obsah">Přeskočit na obsah</a>
+<header class="hlava"><div class="wrap hlava-in">
+  <a class="znak" href="index.html" title="{{WEB}} – úvodní stránka"><img src="assets/logo.png" alt="{{WEB}} – úvodní stránka" width="42" height="40"></a>
+  <a class="logo" href="index.html"><span class="jm">{{WEB}}</span><small>{{PODTITUL}}</small></a>
+  <nav class="menu">
+    <a href="index.html" class="on">Knihovna</a>
+    <a href="hledani.html">Hledání</a>
+    <a href="o-projektu.html">O projektu</a>
+  </nav>
+  <form class="hledat" action="hledani.html" role="search"><input type="search" name="q" placeholder="Hledat ve všech knihách…" aria-label="Hledat ve všech knihách"></form>
+  <nav class="socialni" aria-label="Sociální sítě">{{SOCIALNI}}</nav>
+  <button id="prepinac-tema" class="tl ikona" type="button" title="Světlý / tmavý režim" aria-label="Přepnout motiv">◐</button>
+</div></header>
+<main class="wrap clanek" id="obsah" tabindex="-1">
+  <h1>Knihovna</h1>
+  {{UVOD}}
+  {{AI_UPOZORNENI}}
+  <div class="razeni" role="group" aria-label="Řazení knih">
+    <span class="m">Řadit:</span>
+    <button class="tl" type="button" data-raz="rok" aria-pressed="true" title="Podle roku vydání, od nejstarší">Rok ↑</button>
+    <button class="tl" type="button" data-raz="-rok" aria-pressed="false" title="Podle roku vydání, od nejnovější">Rok ↓</button>
+    <button class="tl" type="button" data-raz="autor" aria-pressed="false" title="Podle příjmení autora, A–Z">Autor A–Z</button>
+    <button class="tl" type="button" data-raz="-autor" aria-pressed="false" title="Podle příjmení autora, Z–A">Autor Z–A</button>
+    <span class="m pocet-knih" id="pocet-knih"></span>
+  </div>
+  <div class="razeni filtry-knih" id="filtry-knih" role="group" aria-label="Filtr knih"></div>
+  <div class="dlazdice" id="knihy"></div>
+</main>
+<footer class="pata wrap">{{PATICKA}}</footer>
+<script src="assets/jadro.js"></script>
+<script>
+const KNIHY = /*KNIHY*/[];
+const {esc, stoleti, STAVY_KRATCE: STAVY} = window.JADRO;   // názvy stavů stran: jediný zdroj v jadro.js
+const rok = k => parseInt(String(k.rok).match(/\d{3,4}/) || 9999, 10);
+const podleNazvu = (a, b) => a.nazev.localeCompare(b.nazev, 'cs');
+const podleAutora = (a, b) => (a.autor_razeni || a.autor).localeCompare(b.autor_razeni || b.autor, 'cs') || rok(a) - rok(b);
+const RAZENI = {   // výchozí: podle roku od nejstarší
+  'rok': (a, b) => rok(a) - rok(b) || podleNazvu(a, b),
+  '-rok': (a, b) => rok(b) - rok(a) || podleNazvu(a, b),
+  'autor': podleAutora,               // podle příjmení autora (kniha.yaml → autor_razeni)
+  '-autor': (a, b) => podleAutora(b, a),
+};
+// stav v hashi (#jazyk=de&stoleti=16&raz=autor), aby šel výběr sdílet odkazem a přežil návrat z knihy
+const stav = {raz: 'rok', jazyk: 'vse', stoleti: 'vse'};
+new URLSearchParams(location.hash.slice(1)).forEach((v, k) => { if (k in stav) stav[k] = v; });
+if (!RAZENI[stav.raz]) stav.raz = 'rok';
+const pocetKnih = n => `${n} ${n === 1 ? 'kniha' : n >= 2 && n <= 4 ? 'knihy' : 'knih'}`;
+
+function vykresliFiltry() {   // filtry generované z dat: jazyky originálu a století knih (přibudou samy s novou knihou)
+  const jazyky = [...new Map(KNIHY.map(k => [k.jazyk, k.jazyk_nazev || k.jazyk])).entries()];
+  const stol = [...new Set(KNIHY.map(k => stoleti(k.rok)).filter(Boolean))].sort((a, b) => a - b);
+  const tl = (klic, hodnota, popis, titulek) => `<button class="tl" type="button" data-${klic}="${esc(hodnota)}" aria-pressed="${String(stav[klic]) === String(hodnota)}"${titulek ? ` title="${esc(titulek)}" aria-label="${esc(titulek)}"` : ''}>${esc(popis)}</button>`;
+  document.getElementById('filtry-knih').innerHTML =
+    (jazyky.length > 1 ? `<span class="m">Jazyk:</span>${tl('jazyk', 'vse', 'Vše')}${jazyky.map(([j, n]) => tl('jazyk', j, j.toUpperCase(), n)).join('')}` : '') +
+    (stol.length > 1 ? `<span class="m oddelit">Století:</span>${tl('stoleti', 'vse', 'Vše')}${stol.map(s => tl('stoleti', String(s), `${s}. stol.`)).join('')}` : '');
+}
+
+function vykresli() {
+  const vybrane = KNIHY.filter(k => (stav.jazyk === 'vse' || k.jazyk === stav.jazyk) && (stav.stoleti === 'vse' || String(stoleti(k.rok)) === stav.stoleti));
+  document.getElementById('knihy').innerHTML = [...vybrane].sort(RAZENI[stav.raz]).map(k => {
+    const hotovo = (k.stav.zkontrolovano||0) + (k.stav.prelozeno||0);
+    const rozpis = Object.entries(k.stav).map(([s,n])=>`${STAVY[s]||s} ${n}`).join(', ');
+    const stavText = hotovo === k.stran
+      ? `${k.stran} stran (${rozpis})`
+      : `${hotovo} z ${k.stran} stran přeloženo (${rozpis})`;
+    return `<a class="dl kniha" href="${esc(k.id)}/index.html"><span class="rok">${esc(k.rok)}</span><b>${esc(k.nazev)}</b>
+    <i class="de">${esc(k.nazev_orig)}</i><span>${esc(k.autor)}</span><p>${esc(k.popis)}</p>
+    <span class="m">${esc(stavText)} · <abbr title="${esc(k.jazyk_nazev || k.jazyk)}">${esc(k.jazyk.toUpperCase())}</abbr> · ověřeno člověkem ${Number(k.overeno || 0)}</span></a>`;
+  }).join('') || '<p class="prazdne">Výběru neodpovídá žádná kniha.</p>';
+  document.querySelectorAll('.razeni [data-raz]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.raz === stav.raz)));
+  vykresliFiltry();
+  document.getElementById('pocet-knih').textContent = vybrane.length === KNIHY.length ? pocetKnih(KNIHY.length) : `${vybrane.length} z ${pocetKnih(KNIHY.length)}`;
+  const p = new URLSearchParams();
+  Object.entries(stav).forEach(([k, v]) => { if (v !== (k === 'raz' ? 'rok' : 'vse')) p.set(k, v); });
+  history.replaceState(null, '', location.pathname + (p.toString() ? '#' + p : ''));
+}
+document.querySelector('main').addEventListener('click', e => {
+  const b = e.target.closest('[data-raz],[data-jazyk],[data-stoleti]');
+  if (!b) return;
+  for (const k of ['raz', 'jazyk', 'stoleti']) if (b.dataset[k] !== undefined) stav[k] = b.dataset[k];
+  vykresli();
+});
+vykresli();
+</script>
+</body>
+</html>

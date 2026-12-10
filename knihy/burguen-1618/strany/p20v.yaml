@@ -1,0 +1,81 @@
+id: p20v
+list: '[20] v'
+strana: verso
+sken: 48
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    6 Tienen seys baras de paño de seys quartas de ancho, tanto como nueue baras de otro paño, o tela de vna bara de marca.
+  cs: |-
+    6 Šest var sukna o šířce šesti čtvrtí vydá tolik jako devět var jiného sukna či látky o stanovené šířce jedné vary.
+- typ: odstavec
+  de: |-
+    7 Tienen siete baras de paño de seys quartas de ancho, tanto como diez baras y media de otra tela de vna bara de marca.
+  cs: |-
+    7 Sedm var sukna o šířce šesti čtvrtí vydá tolik jako deset a půl vary jiné látky o stanovené šířce jedné vary.
+- typ: odstavec
+  de: |-
+    8 Tienen ocho baras de paño de seys quartas de ancho, tanto como doze baras de otro paño de va bara de marca.
+  cs: |-
+    8 Osm var sukna o šířce šesti čtvrtí vydá tolik jako dvanáct var jiného sukna o stanovené šířce jedné vary.[^1]
+- typ: odstavec
+  de: |-
+    9 Tienen nueue baras de paño de seys quartas de ancho, tanto como treze baras y media de otra tela de vna bara de marca.
+  cs: |-
+    9 Devět var sukna o šířce šesti čtvrtí vydá tolik jako třináct a půl vary jiné látky o stanovené šířce jedné vary.
+- typ: odstavec
+  de: |-
+    10 Tienen diez baras de paño de seys quartas de ancho, tanto como quinze baras de otro paño de vna bara de marca.
+  cs: |-
+    10 Deset var sukna o šířce šesti čtvrtí vydá tolik jako patnáct var jiného sukna o stanovené šířce jedné vary.
+- typ: odstavec
+  de: |-
+    11 Tienen onze baras de paño de seys quartas de ancho, tanto como diez y seys baras y media de otra tela de vna bara de marca.
+  cs: |-
+    11 Jedenáct var sukna o šířce šesti čtvrtí vydá tolik jako šestnáct a půl vary jiné látky o stanovené šířce jedné vary.
+- typ: odstavec
+  de: |-
+    12 Tienen doze baras de paño de seys quartas de ancho, tanto como diez y ocho baras de otra tela que tenga vna bara de marca.
+  cs: |-
+    12 Dvanáct var sukna o šířce šesti čtvrtí vydá tolik jako osmnáct var jiné látky, která má stanovenou šířku jedné vary.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Tratado diez y seys de la reduccion del paño de seys quartas de ancho, en otra tela, o paño de tres quartas de marca.
+  cs: |-
+    Šestnácté pojednání o přepočtu sukna o šířce šesti čtvrtí na jinou látku či sukno o stanovené šířce tří čtvrtí.
+- typ: odstavec
+  de: |-
+    1/2 TIENE media bara de paño de seys quartas de ancho, tanto como vna bara de otra tela de tres quartas de marca.
+  cs: |-
+    1/2 PŮL vary sukna o šířce šesti čtvrtí vydá tolik jako jedna vara jiné látky o stanovené šířce tří čtvrtí.
+- typ: odstavec
+  de: |-
+    1 Tiene vna bara de paño de seys quartas de ancho, tanto como dos baras de otra tela de tres quartas de ancho de marca.
+  cs: |-
+    1 Jedna vara sukna o šířce šesti čtvrtí vydá tolik jako dvě vary jiné látky o stanovené šířce tří čtvrtí.
+- typ: odstavec
+  de: |-
+    1 1/2 Tiene bara y media de paño de seys quartas de ancho, tanto como tres baras de otra tela de tres quartas de marca.
+  cs: |-
+    1 1/2 Jedna a půl vary sukna o šířce šesti čtvrtí vydá tolik jako tři vary jiné látky o stanovené šířce tří čtvrtí.
+- typ: odstavec
+  de: |-
+    2 Tienen dos baras de paño de seys quartas de ancho, tanto como quatro baras de otra tela de tres quartas de marca.
+  cs: |-
+    2 Dvě vary sukna o šířce šesti čtvrtí vydají tolik jako čtyři vary jiné látky o stanovené šířce tří čtvrtí.
+- typ: odstavec
+  de: |-
+    3 Tienen tres baras de paño de seys quartas de ancho, tanto como seys baras de otra tela de tres quartas de marca.
+  cs: |-
+    3 Tři vary sukna o šířce šesti čtvrtí vydají tolik jako šest var jiné látky o stanovené šířce tří čtvrtí.
+- typ: odstavec
+  de: |-
+    4 Tienen quatro baras de paño de seys quartas de ancho, tanto como ocho baras de otra tela de tres quartas de marca.
+  cs: |-
+    4 Čtyři vary sukna o šířce šesti čtvrtí vydají tolik jako osm var jiné látky o stanovené šířce tří čtvrtí.
+poznamky:
+- n: 1
+  text: V tisku „va bara“ (místo „vna bara“).

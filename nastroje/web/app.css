@@ -1,0 +1,355 @@
+/* Edice Dobové krejčovství – společný styl. Barvami a písmy navazuje na web Fähnlein Rattenschwanz
+   (bílé pozadí, tmavě šedý text, červený akcent #ad0c0c, písma Montserrat/Open Sans/Josefin Sans). */
+@import url("fonts.css");
+:root{
+  --bg:#ffffff; --panel:#f6f6f6; --ink:#393939; --muted:#666666; --line:#e2e2e2; --accent:#ad0c0c; --link:#ad0c0c;
+  --de:#6d6d6d; --mark:#fbe1e1; --hover:rgba(173,12,12,.06); --pas:rgba(173,12,12,.8);
+  --st-zkontrolovano:#2e7d4f; --st-prelozeno:#6b8f3a; --st-castecne:#c08a1e; --st-chybi_preklad:#b3261e; --st-chybi_original:#8c8577;
+  --text:"Open Sans", "Segoe UI", Arial, sans-serif;
+  --head:Montserrat, "Segoe UI", Arial, sans-serif;
+  --jmeno:"Josefin Sans", Montserrat, "Segoe UI", Arial, sans-serif;
+  --orig:var(--text);
+  --serif:var(--text);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1a1a1a; --panel:#232323; --ink:#e6e6e6; --muted:#a8a8a8; --line:#363636; --accent:#e5534b; --link:#f07a73;
+  --de:#b5b5b5; --mark:#5a2a28; --hover:rgba(229,83,75,.1); --pas:rgba(173,12,12,.85);
+  --st-zkontrolovano:#6cc394; --st-prelozeno:#a7c46a; --st-castecne:#e0b24a; --st-chybi_preklad:#ef6b5f; --st-chybi_original:#8c8577;}}
+:root[data-theme="dark"]{
+  --bg:#1a1a1a; --panel:#232323; --ink:#e6e6e6; --muted:#a8a8a8; --line:#363636; --accent:#e5534b; --link:#f07a73;
+  --de:#b5b5b5; --mark:#5a2a28; --hover:rgba(229,83,75,.1); --pas:rgba(173,12,12,.85);
+  --st-zkontrolovano:#6cc394; --st-prelozeno:#a7c46a; --st-castecne:#e0b24a; --st-chybi_preklad:#ef6b5f; --st-chybi_original:#8c8577;}
+
+*{box-sizing:border-box}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--text)}
+a{color:var(--link)}
+h1,h2,h3,h4,.dl b{font-family:var(--head);font-weight:700}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+main.wrap{padding-bottom:60px;min-height:70vh}
+main:focus{outline:none}
+/* odkaz „Přeskočit na obsah“ – viditelný jen při fokusu z klávesnice */
+.preskocit{position:absolute;left:8px;top:-60px;z-index:100;padding:8px 14px;background:var(--bg);color:var(--link);border:2px solid var(--accent);border-radius:3px;font:700 14px var(--head);text-decoration:none}
+.preskocit:focus{top:8px}
+
+/* hlavička – lišta nahoře */
+.hlava{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.hlava-in{display:flex;gap:10px 14px;align-items:center;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.logo{color:var(--ink);text-decoration:none;line-height:1.25;display:flex;flex-direction:column;min-width:0}
+.logo .jm{font:700 17px/1.2 var(--jmeno);text-transform:uppercase;letter-spacing:-.02em;display:inline-flex;align-items:center;gap:10px}
+.logo .jm::before,.logo .jm::after{content:"";flex:none;width:25px;height:2px;background:var(--accent)}
+.logo small{display:block;font:400 13px/1.35 var(--text);letter-spacing:1px;color:var(--ink);margin-top:3px}
+.menu{display:flex;gap:2px 16px;flex-wrap:wrap}
+.menu a{padding:5px 0;color:var(--muted);text-decoration:none;font:700 15px var(--head)}
+.menu a:hover{color:var(--accent)} .menu a.on{color:var(--accent)}
+.hledat{flex:1;min-width:180px}
+.hledat input{width:100%;padding:7px 11px;font:14px var(--text);border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--ink)}
+.hledat input:focus{outline:none;border-color:var(--accent)}
+.tl{font:700 13px var(--head);padding:7px 12px;border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--ink);cursor:pointer}
+.tl:hover{border-color:var(--accent);color:var(--accent)} .tl[aria-pressed="true"],.tl[aria-current="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.tl.ikona{padding:6px 9px}
+.socialni{display:flex;gap:2px;align-items:center}
+.kniha-lista{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);background:var(--panel)}   /* lepkavá lišta konkrétní knihy */
+.kniha-lista-in{display:flex;gap:8px 14px;align-items:center;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.kniha-ovladani{display:contents}
+.mobil-jen{display:none}
+.kniha-nazev{display:flex;flex-direction:column;min-width:0;max-width:320px;color:var(--ink);text-decoration:none;line-height:1.2}
+.kniha-nazev b{font:700 15px var(--head);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kniha-nazev small{font-size:12px;color:var(--muted)}
+.kniha-nazev:hover b{color:var(--accent)}
+.kniha-lista-in>#prepinac-orig{order:5}
+body:has(.kniha-lista) .hlava{position:static}
+html:has(.kniha-lista){scroll-padding-top:66px}
+body:has(.kniha-lista) .sken-panel{top:66px}
+.socialni a{display:inline-flex;padding:5px;color:var(--muted);border-radius:3px}
+.socialni a:hover{color:var(--accent)}
+.socialni svg{width:18px;height:18px;fill:currentColor;opacity:.85}
+.pata{color:var(--muted);font-size:13px;padding-top:14px;padding-bottom:30px;border-top:1px solid var(--line)}
+.pata a{color:var(--muted)}
+.pata a:hover{color:var(--accent)}
+
+/* obecné */
+h1{font-size:31px;line-height:1.25;margin:22px 0 8px;color:var(--ink)}
+h1 .de, .podnadpis{display:block;font-size:16px;font-weight:normal;font-style:italic;color:var(--de);margin-top:4px}
+h2.sekce{font-size:20px;margin:34px 0 10px;color:var(--ink);border-bottom:2px solid var(--accent);padding-bottom:5px}
+.uvod{color:var(--muted);max-width:760px}
+.drobky{font-size:13px;color:var(--muted);margin:16px 0 0}
+.drobky a{color:var(--muted)}
+.m,.small{font-size:13px;color:var(--muted)}
+.de{font-style:italic;color:var(--de)}
+.prazdne{color:var(--muted);font-style:italic}
+.chip{display:inline-block;margin:3px 6px 3px 0;padding:5px 12px;border:1px solid var(--accent);border-radius:3px;font:700 13px var(--head);background:var(--panel);color:var(--ink);text-decoration:none}
+.chip:hover{background:var(--accent);color:#fff}
+.razeni{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:20px 0 -6px}   /* přepínač řazení knih v Knihovně */
+.razeni .m{margin-right:4px}
+.razeni .pocet-knih{margin:0 0 0 auto;white-space:nowrap}   /* počet knih vpravo */
+.dlazdice{display:grid;grid-template-columns:1fr;gap:14px;margin:20px 0}   /* knihy v rozcestníku pod sebou */
+.dl{display:block;padding:16px 18px;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:3px;background:var(--panel);color:var(--ink);text-decoration:none}
+.dl:hover{box-shadow:0 4px 14px rgba(0,0,0,.1)}
+.dl b{font-size:20px;display:block;line-height:1.25}
+.dl p{font-size:14px;margin:8px 0}
+.dl .rok{float:right;color:var(--accent);font-weight:bold}
+
+/* logo webu, úvodní stránky, O projektu */
+.znak{display:inline-flex;flex:none;line-height:0;border-radius:6px}
+.znak img{height:40px;width:auto;display:block}
+.znak:hover img{filter:brightness(1.1)}
+.znak:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.upozorneni{border-left:4px solid var(--st-castecne);background:var(--panel);padding:10px 14px;border-radius:0 6px 6px 0;max-width:820px}
+.upozorneni p{margin:.4em 0}
+.clanek{max-width:820px}
+.clanek p,.clanek li{max-width:760px}
+.clanek li{margin:4px 0}
+.clanek .dl p,.clanek p.upozorneni{max-width:none}   /* karty knih a upozornění v rozcestníku na celou šíři sloupce */
+.podpis{font-size:19px;font-style:italic;line-height:1.5}
+.podpis svg{width:.85em;height:.85em;fill:currentColor;vertical-align:-.08em;margin-right:.35em}
+.dar{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 16px 10px}
+.dar-qr{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}   /* QR kód a účet na střed */
+.dar figure{margin:6px 0}
+.dar figure img{width:200px;height:auto;display:block;margin:0 auto;background:#fff;border-radius:6px}
+.dar figcaption{font-size:13px;color:var(--muted);margin:4px auto 0;max-width:200px}
+a.tl{display:inline-block;text-decoration:none}
+.dl .de{display:block;margin:2px 0}
+
+/* úvodní strana knihy */
+.titul{display:grid;grid-template-columns:1fr 260px;gap:28px;align-items:start}
+.titul figure{margin:18px 0 0}
+.titul img{width:100%;border:1px solid var(--line);border-radius:4px;background:var(--panel)}
+.titul figcaption{font-size:12px;color:var(--muted)}
+.postup{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--line);margin:10px 0 4px;max-width:520px}
+.postup span{display:block;height:100%}
+.legenda{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted)}
+.tecka{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:baseline}
+.toc{list-style:none;padding:0;margin:0}
+.toc ul{list-style:none;margin:0;padding:0 0 0 22px;border-left:1px solid var(--line)}
+.toc li{margin:0}
+.toc a.pol{display:block;padding:5px 6px;border-radius:4px;color:var(--ink);text-decoration:none}
+.toc a.pol:hover{background:var(--hover)}
+.toc li>a.pol{padding-left:24px}  /* položky bez rozbalovače zarovnat s textem položek se šipkou */
+.toc .u1>a.pol,.toc .u1>details>summary>a.pol{font-weight:normal;font-size:18px}
+.toc .u1>a.pol,.toc .u1>details>summary{margin-top:10px}
+.toc .u3>a.pol,.toc .u3>details>summary>a.pol{font-size:15px}
+.toc .fol{float:right;font-size:12px;color:var(--muted);margin-left:10px;font-weight:normal}
+.toc details>summary{cursor:pointer;list-style:none;display:flex;align-items:baseline}
+.toc details>summary::-webkit-details-marker{display:none}
+.toc details>summary::before{content:"▸";flex:none;width:18px;text-align:center;color:var(--muted);transition:transform .15s}
+.toc details[open]>summary::before{transform:rotate(90deg)}
+.toc summary a.pol{flex:1;min-width:0}
+.toc a.pol.aktivni{background:var(--mark);color:var(--accent);font-weight:700}
+.sekce-radek{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:34px 0 10px;border-bottom:2px solid var(--accent);padding-bottom:5px}
+.sekce-radek .sekce{margin:0;border:0;padding:0}
+
+/* vysouvací obsah knihy (drawer) */
+.drawer-clona{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.4)}
+.drawer{position:fixed;top:0;left:0;bottom:0;z-index:130;width:min(380px,90vw);display:flex;flex-direction:column;background:var(--bg);color:var(--ink);border-right:1px solid var(--line);box-shadow:4px 0 24px rgba(0,0,0,.22)}
+.drawer[hidden],.drawer-clona[hidden]{display:none}
+.drawer-hlava{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--panel)}
+.drawer-hlava b{font:700 16px var(--head)}
+.drawer-akce{display:flex;gap:6px;align-items:center}
+.drawer-telo{flex:1;overflow:auto;padding:10px 14px 24px}
+body.drawer-otevren{overflow:hidden}
+
+/* čtení: zrcadlové zobrazení */
+.ctecka{margin-top:8px}
+.nav-ctecka{display:flex;justify-content:space-between;gap:10px;margin:18px 0;font-size:15px}
+.nav-ctecka a{max-width:48%;text-decoration:none;padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink)}
+.nav-ctecka a:hover{border-color:var(--accent)}
+.nav-ctecka .dalsi{margin-left:auto;text-align:right}
+.nav-ctecka small{display:block;color:var(--muted);font-size:12px}
+.zahlavi-sloupcu{display:grid;grid-template-columns:1fr 1fr;gap:34px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:10px}
+.radek{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:3px 0}
+.radek>.de{font-family:var(--orig);font-style:normal;font-size:15.5px;line-height:1.62}
+.radek>.de i{font-style:italic}
+.radek>div>p{margin:0 0 .6em}
+.radek>div>p:last-child{margin-bottom:0}
+.radek.odstavec,.radek.seznam,.radek.verse,.radek.tabulka{padding:6px 0}
+.radek .cs p, .radek .de p{text-indent:1.4em}
+.radek.c .cs>p:first-child, .radek.c .de>p:first-child{text-indent:0}
+.radek.nadpis{padding:16px 0 4px}
+.radek.nadpis h2,.radek.nadpis h3,.radek.nadpis h4{margin:0;line-height:1.3}
+.radek.nadpis h2{font-size:24px;color:var(--accent)}
+.radek.nadpis h3{font-size:20px}
+.radek.nadpis h4{font-size:17.5px}
+.radek.nadpis .de h2,.radek.nadpis .de h3,.radek.nadpis .de h4{color:var(--de);font-weight:normal}
+.radek ul{margin:0;padding-left:1.3em}
+.radek .verse{margin:0}
+.tab-wrap{overflow-x:auto;max-width:100%}
+.radek table{border-collapse:collapse;font-size:14.5px;width:100%}
+.radek td,.radek th{border-bottom:1px solid var(--line);padding:3px 6px;vertical-align:top;text-align:left}
+.radek.z{background:repeating-linear-gradient(45deg,transparent,transparent 8px,var(--hover) 8px,var(--hover) 9px)}
+.radek .chybi{color:var(--muted);font-style:italic;font-size:14px}
+.radek.obrazek{grid-template-columns:1fr}
+.radek.obrazek figure{margin:10px auto;text-align:center;max-width:520px}
+.radek.obrazek img{max-width:100%;max-height:75vh;width:auto;height:auto;border:1px solid var(--line);border-radius:4px;background:#fff}   /* vysoké úzké výřezy (sloupcové šiky) nesmí přerůst okno */
+.radek.obrazek a.obr-plne{display:inline-block;cursor:zoom-in}
+.radek.obrazek figcaption{font-size:14px;color:var(--muted)}
+.cil{animation:cil 2.4s ease-out}
+@keyframes cil{0%{background:var(--mark)}100%{background:transparent}}
+body.bez-orig .radek,body.bez-orig .zahlavi-sloupcu{grid-template-columns:1fr}
+body.bez-orig .radek>.de,body.bez-orig .zahlavi-sloupcu .de{display:none}
+body.bez-orig .ctecka{max-width:760px;margin-left:auto;margin-right:auto}
+
+/* předěl strany */
+.predel{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:14px 0 8px;padding:5px 10px;border-top:1px dashed var(--accent);border-bottom:1px dashed var(--line);font-size:13px;color:var(--muted);background:var(--panel)}
+.predel b{color:var(--ink);font-weight:normal}
+.predel .ik{font-size:15px}
+.predel a{color:var(--link)}
+.predel .stav{margin-left:auto}
+
+.ov{color:var(--st-zkontrolovano);font-weight:bold}
+.neov{color:var(--muted);font-style:italic}
+
+/* poznámky */
+sup.fn a{text-decoration:none;font-size:12px;padding:0 2px;color:var(--accent)}
+a.term{text-decoration:none;border-bottom:1px dotted var(--muted);font-style:italic;color:var(--de);font-size:.93em}
+a.term:hover{color:var(--link)}
+a.odkaz-str{color:var(--link);text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
+a.odkaz-str:hover{text-decoration-style:solid}
+#bublina img.nahled{display:block;max-width:100%;max-height:240px;margin:6px 0 2px;border:1px solid var(--line)}
+.poznamky{margin:8px 0 6px auto;padding:6px 0 4px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);max-width:calc(50% - 17px)}
+body.bez-orig .poznamky{max-width:none}
+.poznamky ol{margin:0;padding-left:1.4em}
+.poznamky li{margin:2px 0}
+.poznamky .nadp{font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+#bublina{position:absolute;z-index:200;max-width:360px;padding:10px 12px;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.22);font-size:14px;line-height:1.45}
+#bublina .bub-hlava{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:4px}
+#bublina .bub-hlava b{margin:0}
+#bublina .bub-zavrit{border:0;background:transparent;color:var(--muted);font-size:18px;line-height:1;padding:0 2px;cursor:pointer}
+#bublina .bub-zavrit:hover{color:var(--accent)}
+#bublina .bub-pata{margin-top:6px;padding-top:5px;border-top:1px solid var(--line);font-size:13px}
+#bublina a.bub-akce{color:var(--link);font-weight:600;text-decoration:none}
+#bublina a.bub-akce:hover{text-decoration:underline}
+
+/* strana */
+.strana-hlava{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px}
+.strana-hlava h1{margin-bottom:4px}
+.strana-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:26px}
+.sken-panel{position:sticky;top:66px;align-self:start}
+.sken-panel img{width:100%;border:1px solid var(--line);border-radius:4px;background:var(--panel);min-height:200px}
+.sken-panel .m a{color:var(--muted)}
+body.bez-sken .strana-layout{grid-template-columns:1fr}
+body.bez-sken .sken-panel{display:none}
+
+/* seznam stran */
+.mrizka{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:6px}
+.mrizka a{display:block;padding:6px 8px;border:1px solid var(--line);border-left:5px solid var(--c);border-radius:5px;background:var(--panel);color:var(--ink);text-decoration:none;font-size:14px}
+.mrizka a:hover{border-color:var(--accent)}
+.mrizka small{display:block;color:var(--muted);font-size:11px}
+
+/* rejstřík */
+.kat{margin-bottom:22px}
+.hesla{columns:3 220px;column-gap:24px}
+.hesla a{display:block;break-inside:avoid;padding:3px 0;color:var(--ink);text-decoration:none}
+.hesla a:hover{color:var(--link)}
+.hesla .n{color:var(--muted);font-size:12px}
+.filtr{width:100%;max-width:420px;padding:8px 10px;font:15px var(--serif);border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);margin:10px 0}
+.vyskyt{padding:8px 4px;border-bottom:1px solid var(--line)}
+.vyskyt .kontext mark,.vysledek mark{background:var(--mark);color:inherit;padding:0 1px}
+.vyskyt .m a{color:var(--muted)}
+.vysledek{display:block;padding:9px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.vysledek:hover{background:var(--hover)}
+.hledat-filtr{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.hledat-filtr .m{align-self:center;margin-right:2px}
+
+/* Hledání napříč knihovnou a společný glosář (hledani.html) + filtry knih v Knihovně */
+.hledani.clanek{max-width:1000px}
+.hledani-pole input{width:100%;padding:10px 14px;font:17px var(--serif);border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);margin:6px 0 4px}
+.hledani-pole input:focus{outline:none;border-color:var(--accent)}
+.hledani-filtry{margin:4px 0 6px}
+.hledani .kat h3.sekce{font-size:17px;margin:22px 0 8px;border-bottom-width:1px}
+.hledani .souhrn{margin-top:18px}
+.kniha-vysl h2.sekce a{color:inherit;text-decoration:none}
+.kniha-vysl h2.sekce a:hover{color:var(--link)}
+.kniha-vysl h2.sekce .m,.hledani h2.sekce .m{font:13px var(--text);font-weight:normal;margin-left:6px}
+.kniha-vysl .chip .m{font-weight:normal;margin-left:3px}
+.hledani .chip .m{color:inherit;opacity:.75}
+dl.tvary{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:6px 0 14px}
+dl.tvary dt{font-weight:700}
+dl.tvary dd{margin:0}
+.filtry-knih{margin-top:12px}
+.filtry-knih:empty{display:none}
+.filtry-knih .oddelit{margin-left:14px}
+
+/* PDF */
+.tisk-volby{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.tisk-volby fieldset{border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:10px 14px}
+.tisk-volby legend{color:var(--accent);padding:0 6px}
+.tisk-strom{max-height:55vh;overflow:auto;font-size:15px}
+.tisk-strom label{display:block;padding:2px 0}
+.tisk-strom .u2{padding-left:20px}.tisk-strom .u3{padding-left:40px;font-size:14px}
+.tl.velke{font-size:16px;padding:9px 18px;margin-top:12px}
+#tisk-vystup{display:none}
+
+/* okno „nahlásit chybu“ */
+dialog.hlaseni{width:min(520px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;padding:22px 24px 18px;
+  border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);box-shadow:0 12px 40px rgba(0,0,0,.35)}
+dialog.hlaseni::backdrop{background:rgba(0,0,0,.45)}
+.hlaseni h2{margin:0 0 4px;font:700 20px var(--head);color:var(--ink)}
+.hlaseni .m{color:var(--muted);font-size:13px;margin:0 0 12px;font-weight:400}
+.hlaseni label{display:block;margin:0 0 12px;font:700 13px var(--head)}
+.hlaseni input,.hlaseni textarea{display:block;width:100%;margin-top:4px;padding:8px 10px;font:15px/1.4 var(--text);
+  border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--ink)}
+.hlaseni textarea{resize:vertical;min-height:90px}
+.hlaseni input:focus,.hlaseni textarea:focus{outline:none;border-color:var(--accent)}
+.hlaseni input:disabled,.hlaseni textarea:disabled{opacity:.6}
+.hlaseni-stav{margin:0 0 10px;font-size:14px;min-height:1px}
+.hlaseni-stav.chyba{color:var(--accent)} .hlaseni-stav.ok{color:var(--st-zkontrolovano);font-weight:600}
+.hlaseni .hlaseni-gdpr{font-size:12px;margin-bottom:14px}
+.hlaseni .tlacitka{display:flex;justify-content:flex-end;gap:10px}
+.tl.hlavni{background:var(--accent);border-color:var(--accent);color:#fff}
+.tl.hlavni:hover{filter:brightness(1.1);color:#fff}
+.tl:disabled{opacity:.6;cursor:wait}
+
+/* ---------- úzké obrazovky */
+@media (max-width:820px){
+  body{font-size:16.5px}
+  html{scroll-padding-top:10px}
+  html:has(.kniha-lista){scroll-padding-top:58px}
+  .hlava{position:static}
+  .hlava-in>.znak{order:0}
+  .hlava-in>.logo{order:1;flex:1 1 0}
+  .hlava-in>.socialni{order:2}
+  .hlava-in>.menu{order:4;flex:1 0 100%}
+  .hlava-in>.hledat{order:5}
+  .hlava-in>span.hledat:empty{display:none}
+  #prepinac-tema{order:3}
+  .logo .jm{font-size:15px;gap:6px}
+  .logo .jm::before,.logo .jm::after{width:12px}
+  .menu a{padding:4px 7px}
+  /* kompaktní lepkavá lišta knihy na mobilu */
+  .kniha-lista-in{gap:6px 8px}
+  .kniha-nazev{flex:1 1 0;max-width:none}
+  .kniha-nazev small{display:none}
+  .kniha-lista-in>#prepinac-orig{order:2}
+  .mobil-jen{display:inline-flex;align-items:center;justify-content:center;order:3}
+  .kniha-ovladani{display:none;flex:1 0 100%;order:4;padding-top:6px;border-top:1px solid var(--line)}
+  .kniha-lista.rozbalena .kniha-ovladani{display:flex;flex-direction:column;gap:8px}
+  .titul{grid-template-columns:1fr}
+  .titul figure{max-width:260px}
+  .radek,.zahlavi-sloupcu{grid-template-columns:1fr;gap:4px}
+  .zahlavi-sloupcu{display:none}
+  .radek>.de{order:2;font-size:14.5px;padding-left:10px;border-left:2px solid var(--line)}
+  .radek>.cs{order:1}
+  .poznamky{max-width:none}
+  .strana-layout{grid-template-columns:1fr}
+  .sken-panel,body:has(.kniha-lista) .sken-panel{position:static;top:auto}
+  .tisk-volby{grid-template-columns:1fr}
+}
+
+/* ---------- tisk do PDF */
+@media print{
+  @page{size:A4;margin:16mm 14mm}
+  body{background:#fff;color:#000;font-size:10.5pt}
+  body.tiskne>*:not(#tisk-vystup){display:none !important}
+  body.tiskne #tisk-vystup{display:block}
+  .hlava,.kniha-lista,.pata,.nav-ctecka,.predel a,.sken-panel,.socialni,.drawer,.drawer-clona,#bublina,#prepinac-sken,dialog.hlaseni{display:none !important}
+  #tisk-vystup .radek{break-inside:avoid;gap:7mm}
+  #tisk-vystup .radek.nadpis{break-after:avoid}
+  #tisk-vystup .predel{background:none;border-color:#999;color:#444}
+  #tisk-vystup .u1-zacatek{break-before:page}
+  #tisk-vystup .tisk-titul{text-align:center;margin:30mm 0 12mm}
+  #tisk-vystup .tisk-titul h1{font-size:24pt}
+  a{color:#000;text-decoration:none}
+  a.term{border:0}
+  .radek>.de{color:#444}
+}

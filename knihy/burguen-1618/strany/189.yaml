@@ -1,0 +1,29 @@
+id: '189'
+list: '189'
+strana: recto
+sken: 251
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_251_obr_1_habitillo_predic_minimos.jpg
+  popis: |-
+    Dva střihové plány dětského hábitku z etamínu rozprostřeného naplocho (šíře 2 vary bez 3 prstů). Vlevo hábitek dominikánský: u přehybu přední díly a přiléhavé rukávy, uprostřed široké rukávy, u okrajů zadní díly a kápě. Vpravo hábitek minimitský: přední a zadní díly, nad nimi přiléhavé rukávy, kápě a široké rukávy. V dílech jsou šifry rozměrů a písmena ve fraktuře (mj. B, BIII, BO, T, S, m, c, o); šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: nadpis
+  uroven: 2
+  de: Habitillo de estameña para niño de la Orden de Predicadores. dbb. | iiibb.
+  cs: Hábitek {Habitillo} z etamínu pro chlapce z řádu kazatelů (dbb. = 2 vary bez 1/12 | iiibb. = 2 vary bez 3 prstů)
+- typ: odstavec
+  de: |-
+    Para cortar este habitillo de estameña, que tenga de bara de Castilla dos baras menos dozauo, y de largo bara y quarta, es necessario tender la estameña a lo largo, y de la parte de nuestra mano yzquierda del lomo de la estameña salen los quartos delanteros, y mangas justas; y de en medio de la estameña entre las mangas justas y la capilla, salen las mangas anchas, y de las orillas salen los quartos traseros, y capilla, y de los medios salen recaudos de estameña para dicho habitillo. Tiene de bara de Valencia dos baras menos quarta: y de bara de Aragon dos baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento hábitek z etamínu {estameña}, na nějž podle kastilské vary připadají dvě vary bez dvanáctiny a jehož délka je vara a čtvrt, je třeba rozprostřít etamín podélně. Po naší levé ruce z přehybu etamínu vyjdou přední díly a přiléhavé rukávy; ze středu etamínu mezi přiléhavými rukávy a kápí {capilla} vyjdou široké rukávy a od okrajů látky zadní díly a kápě; a ze zbytků mezi díly vyjdou drobné díly z etamínu pro tento hábitek. Podle valencijské vary má dvě vary bez čtvrti, podle aragonské vary dvě vary a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Habitillo de estameña para niño de la Orden de los Minimos. dbb. | iiibb.
+  cs: Hábitek z etamínu pro chlapce z řádu minimitů (dbb. = 2 vary bez 1/12 | iiibb. = 2 vary bez 3 prstů)
+- typ: odstavec
+  de: |-
+    Para cortar este habitillo de estameña, que tenga de bara de Castilla dos baras menos dozauo, y de largo bara y tres dedos, es necessario tender la estameña a lo largo, y de la parte de nuestra mano yzquierda salen los quartos delanteros, y traseros, y encima los delanteros salen las mangas justas del lomo de la estameña, capilla, y mangas anchas, como parece aqui figurado; y delos medios recaudo de estameña para dicho habitillo. Lleua de bara de Valencia dos baras menos quarta: y de Aragon dos baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Chceme-li ustřihnout tento hábitek z etamínu, na nějž podle kastilské vary připadají dvě vary bez dvanáctiny a jehož délka je vara a tři prsty, je třeba rozprostřít etamín podélně. Po naší levé ruce vyjdou přední a zadní díly, nad předními díly z přehybu etamínu přiléhavé rukávy, kápě a široké rukávy, jak je zde vyobrazeno; a ze zbytků mezi díly drobné díly z etamínu pro tento hábitek. Spotřebuje podle valencijské vary dvě vary bez čtvrti, podle aragonské vary dvě vary a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.

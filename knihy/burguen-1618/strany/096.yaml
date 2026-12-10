@@ -1,0 +1,20 @@
+id: 096
+list: '96'
+strana: recto
+sken: 158
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Media loba de seda para clerigo. ✠ Xbbbbo. | tt.
+  cs: Polotalár {Media loba} z hedvábí pro duchovního (Xbbbbo. = 14⅛ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_158_obr_1_media_loba_seda_clerigo.jpg
+  popis: |-
+    Střihový plán hedvábného polotaláru pro duchovního na látce šíře ⅔ vary přeložené napůl (spotřeba 14⅛ vary). Zleva přední díl (A), zadní díl (B) s límcem, velké klíny a podklíny (B, C), vpravo rukávy a drobné díly (A, C, SB, TT); zbytky šrafované. Šifra qbbii (1¾ vary a 2 prsty) odpovídá délce polotaláru z textu; další šifry rozměrů dílů (bmd, bb, tt). Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar esta media loba de seda, que tenga de bara de Castilla catorze baras y ochauo, y de largo dos baras y dos dedos menos quarta, es necessario doblar la mitad de las baras encima la otra mitad, y de la parte de nuestra mano yzquierda sale la delantera, y debaxo la delantera sale la trasera, y cuello dentro la sacadura de los lados, y debaxo la trasera salen los cuchillos grandes, traseros, y delanteros, y recuchillos de cuchillos grandes, y mangas: y de los medios salen recaudos para esta dicha media loba. Lleua de seda de bara de Valencia treze baras: y de Aragon quinze baras menos ochauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto polotaláru z hedvábí, na který je třeba po kastilské vaře čtrnáct var a osmina a který je dlouhý dvě vary a dva prsty bez čtvrtiny, je nutné přeložit polovinu délky na druhou polovinu. Na straně po naší levé ruce vyjde přední díl, pod předním dílem zadní díl a límec v bočním výkroji, pod zadním dílem velké klíny, zadní i přední, podklíny {recuchillos} velkých klínů a rukávy a ze zbytků mezi díly drobné díly pro tento polotalár. Podle valencijské vary je hedvábí třeba třináct var, podle aragonské patnáct var bez osminy a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

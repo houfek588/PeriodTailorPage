@@ -1,0 +1,29 @@
+id: '046'
+list: '46'
+strana: recto
+sken: 108
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_108_obr_1_capa_capilla_raxa_46.jpg
+  popis: |-
+    Dva střihové plány plášťů s kápí z raše široké 1⅔ vary vedle sebe. Vlevo [1] plášť ze 4 var: dvě poloviny pláště s obloukem vyznačeným tečkovanou čarou (A), vpravo kápě a klíny; šifry BT (1⅓ vary – délka pláště), QB, OB (?), DP (?). Vpravo [2] krátký plášť ze 3⅓ vary: šifry BO (vara a osmina – délka pláště), O, QB, C. Pod plánem je měřítko – tři vyobrazené vary (kastilská, valencijská a aragonská, viz [[023|fol. 23]]) označené C, B, A.
+- typ: nadpis
+  uroven: 2
+  de: Capa en capilla de raxa bbbb. | btt.
+  cs: Plášť {Capa} s kápí {capilla} z raše {raxa} (bbbb. = 4 vary | btt. = 1⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta capa en capilla de raxa, que tenga de bara Castellana quatro baras, y de largo bara y tercia, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda sale el arbol de la capa, y debaxo sale la capilla, camas, y pieças de camas: la capilla lleua vnas pieças debaxo, echarse han de los recaudos de la raxa que queda. Tiene de raxa de bara de Valencia tres baras y media y ochauo: y de Aragon quatro baras y sesma: y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento plášť s kápí z raše, na který jsou třeba čtyři kastilské vary a který má na délku varu a třetinu, je nutné rozprostřít raš podélně; po naší levé ruce vychází hlavní díl pláště a pod ním vychází kápě, boční klíny {camas} a přířezy bočních klínů. Kápě má vespod několik přířezů, ty se vezmou ze zbytků raše, která zůstane. Raše je valencijskou varou tři a půl vary a osmina, aragonskou čtyři vary a šestina a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle téhož střihu.
+- typ: nadpis
+  uroven: 2
+  de: Capa en capilla de raxa. bbbqd. | btt.
+  cs: Plášť s kápí z raše (bbbqd. = 3⅓ vary | btt. = 1⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta capa corta en capilla de raxa de tres baras quarta y dozauo de bara Castellana, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda sale el arbol de la capa, y debaxo sale la capilla, camas, y pieças de camas. Lleua de bara de Valencia tres baras y dozauo: y de bara de Aragon tres baras y media; y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Aby se ustřihl tento krátký plášť {capa corta} s kápí z raše ze tří kastilských var, čtvrti a dvanáctiny, je nutné rozprostřít raš podélně; po naší levé ruce vychází hlavní díl pláště a pod ním vychází kápě, boční klíny a přířezy bočních klínů. Spotřebuje se valencijskou varou tři vary a dvanáctina, aragonskou tři a půl vary a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle tohoto střihu.

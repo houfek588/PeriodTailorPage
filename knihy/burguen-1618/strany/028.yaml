@@ -1,0 +1,20 @@
+id: 028
+list: '28'
+strana: recto
+sken: 90
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo de lanilla. ✠ Vbb. | b.
+  cs: Krátký plášť {Ferreruelo} z vlněné látky {lanilla} (Vbb. = 7 var | b. = 1 vara)
+- typ: obrazek
+  soubor: str_090_obr_1_ferreruelo_lanilla_1.jpg
+  popis: |-
+    Střihový plán krátkého pláště z vlněné látky (lanilla) šíře 1 vara, látka rozložená nepřeložená: vlevo jedna polovina hlavního dílu (A), vpravo druhá (B), obě s tečkovaně vyznačenými oblouky a šiframi BqO (1⅜ vary, délka pláště); uprostřed boční klíny a poloviny límce (A, B, C, O), na konci přířezy a svrchní límec (O, T). Pod plánem měřítko s písmeny C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo de lanilla, que tenga de bara Castellana siete baras, y de largo bara quarta y ochauo, es necessario tender la lanilla a lo ancho, y a lo largo; y de la parte de nuestra mano yzquierda sale el vn medio arbol, y del otro cabo a la parte de la mano derecha sale el otro, y del medio salen las camas, y vn medio cuello, y de la parte de nuestra mano yzquierda sale el otro medio cuello, y sobrecuello, y de los cabos salen las pieças de las camas. Tiene de bara de Valencia seys baras quarta y ochauo: y de Aragon siete baras y tercia: y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště z vlněné látky, na který je třeba po kastilské vaře sedm var a který je dlouhý vara, čtvrtina a osmina, je nutné látku rozprostřít na šíři i na délku. Na straně po naší levé ruce vyjde jedna polovina hlavního dílu {arbol} a na druhém konci, po pravé ruce, druhá; z prostředka vyjdou boční klíny {camas} a polovina límce {cuello}, na straně po naší levé ruce druhá polovina límce a svrchní límec {sobrecuello} a z konců přířezy {pieças} bočních klínů. Podle valencijské vary je třeba šest var, čtvrtina a osmina, podle aragonské sedm var a třetina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.

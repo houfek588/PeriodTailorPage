@@ -1,0 +1,20 @@
+id: '140'
+list: '140'
+strana: recto
+sken: 202
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Adreço de seda de cauallo para justas ordinarias. qVbbbb. | tt.
+  cs: Hedvábný koňský postroj {Adreço} pro obyčejná klání (qVbbbb. = 8¾ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_202_obr_1_adrezo_caballo_justas_ord.jpg
+  popis: |-
+    Střihový plán hedvábného koňského postroje (čabraky) pro obyčejná klání na látce široké ⅔ vary (spotřeba 8¾ vary), látka přeložená napříč. Vlevo pokrývka zádě (B, a, C) se zubatými cípy, uprostřed pokrývka krku a náprsník s obloukovými cípy (T, m, C), vpravo velký půlkruhový spodní lem (m, a). Šifry v nákresu: iiiii(?), Bo, Bqo, Ba; šrafované plošky jsou odpad, pod plánem měřítko tří var (C, B, A).
+- typ: odstavec
+  de: |-
+    Para cortar este adreço de cauallo para justas ordinarias, que tenga de bara de Castilla nueue baras menos quarta, es necessario doblar la tela a lo ancho, midiendo la metad de las baras encima la otra metad, y de la parte de nuestra mano yzquierda salen las ancas del cauallo, y luego sale el pescuezo, y luego sale el petral y faldamentos. Ha se de aduertir, que para que este adreço salga bien, se cortara vn modelo de angeo, y se le prouara al cauallo, y cortarse ha por el mismo modelo; y en todas las puntas de este adreço se ha de echar vna borla, y en medio de la anca suele lleuar vn floron grande, el qual suelen hazer los bordadores que bordan el adreço, y este adreço se llama a la ligera, por razon que no lleua tanta largaria como el otro. Lleua de seda de bara de Valencia ocho baras: y de bara de Aragon nueue baras y quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto koňského postroje pro obyčejná klání, na který je třeba podle kastilské vary devět var bez čtvrtiny, je nutné přeložit látku napříč, polovinu var přes druhou polovinu; po naší levé ruce vychází pokrývka zádě {ancas} koně, pak pokrývka krku a pak náprsník {petral} a spodní lemy {faldamentos}. Je třeba upozornit, že aby se tento postroj zdařil, vystřihne se vzor {modelo} z plátna {angeo}, vyzkouší se na koni a postroj se vystřihne podle téhož vzoru. Na všechny cípy tohoto postroje se má dát střapec a uprostřed zádě bývá velká rozeta {floron}, kterou obvykle dělají vyšívači, kteří postroj vyšívají. Tento postroj se nazývá „nalehko“ {a la ligera}, protože není tak dlouhý jako předchozí. Hedvábí se spotřebuje podle valencijské vary osm var, podle aragonské vary devět var a čtvrt a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto téhož střihu.

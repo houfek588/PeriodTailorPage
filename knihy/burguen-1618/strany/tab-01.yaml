@@ -1,0 +1,66 @@
+id: tab-01
+list: tabule 1
+strana: recto
+sken: 300
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Examen hecho por mi Francisco de la Rocha Burguen, en presencia de los Veedores y examinadores de los oficios de Sastres, y Iubeteros de la Corte y Villa de Madrid.
+  cs: |-
+    Mistrovská zkouška {Examen}, kterou jsem já, Francisco de la Rocha Burguen, vykonal před ohledači {Veedores} a zkoušejícími {examinadores} řemesel krejčích a kabátečníků {Iubeteros} při dvoře a ve městě Madridu.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Manteo de paño, media loba con halda, y museta para Obispo al vso de Castilla. ✠ Xbbbm. | bb.
+  cs: |-
+    Plášť {Manteo} ze sukna, polotalár {media loba} s vlečkou {halda} a moceta {museta} pro biskupa podle kastilského zvyku (Xbbbm. = 13½ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_300_obr_1_manteo_medialoba_obispo.jpg
+  popis: |-
+    Střihový plán k 1. střihu: plášť (manteo), polotalár (media loba) s vlečkou a moceta pro biskupa ze sukna širokého 2 vary, rozprostřeného po délce (13½ vary). Vlevo plášť narýsovaný obráceně (velký oblouk vyznačený tečkami), dál boční klíny, polotalár s klíny, kápička, moceta a rukávy; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, B, C, qBB, BBBM, SBBB, BM, OB, qB, SBB, m, o; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo de paño, media loba, y museta Castellana para Obispo, que tengan de bara de Castilla treze baras y media, y de largo el manteo y media loba cada vno de por si dos baras menos quarta, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el manteo traçado al reues, y debaxo salen vna manga y cuello, y camas del manteo, y encima de las camas sale la media loba, y de los lados della salen los cuchillos delanteros, y cuello; y debaxo la media loba salen la capillica y museta, y la otra manga, y del cabo del paño de la parte de nuestra mano drecha de las orillas salen las camas de la media loba, y de los medios salen recaudos. Ha se de aduertir, que estas traças que son assi largas, son las que se me pidieron en mi examen en Madrid, y assi me ha parecido por ser cosa tan buena, y pedida por tan grandes oficiales, ponellas aqui. Y esta traça fue la primera que me pidio Pedro Gonçalez Veedor mayor de la Corte. Lleua de paño de bara de Valencia treze baras y tercia: y de Aragon catorze baras y sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto pláště ze sukna, polotaláru a kastilské mocety pro biskupa, na které je třeba po kastilské vaře třináct var a půl, přičemž plášť i polotalár mají na délku každý zvlášť dvě vary bez čtvrtiny, je nutné rozprostřít sukno po délce. Na straně po naší levé ruce vyjde plášť narýsovaný obráceně, pod ním vyjde jeden rukáv a límec {cuello} a boční klíny {camas} pláště a nad bočními klíny vyjde polotalár; po jeho stranách vyjdou přední klíny {cuchillos} a límec. Pod polotalárem vyjde kápička {capillica}, moceta a druhý rukáv, na konci sukna po naší pravé ruce vyjdou od okrajů {orillas} boční klíny polotaláru a ze zbytků mezi díly vyjdou drobné díly {recaudos}. Je třeba upozornit, že tyto takto dlouhé střihy jsou ty, které se ode mne žádaly při mé mistrovské zkoušce v Madridu; a protože jde o věc tak dobrou a žádanou tak velkými mistry, uznal jsem za dobré uvést je zde. A tento střih byl první, který ode mne žádal Pedro Gonçalez, vrchní ohledač dvora. Sukna se spotřebuje podle valencijské vary třináct var a třetina,[^1] podle aragonské čtrnáct var a šestina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Manteo y loba entera de paño para Clerigo. ✠ Xbbb. | bb.
+  cs: |-
+    Plášť a celý talár {loba} ze sukna pro duchovního (Xbbb. = 13 var | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_300_obr_2_manteo_loba_clerigo.jpg
+  popis: |-
+    Střihový plán ke 2. střihu: plášť (manteo) a celý talár (loba) pro duchovního ze sukna širokého 2 vary, rozprostřeného po délce (13 var). Vlevo hlavní díl pláště (oblouk vyznačený tečkami), uprostřed rukávy a límec taláru a boční klíny, vpravo talár. Písmena a šifry v nákresu mj. A, B, SBB, OB, tt, BB, OBB; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo y loba de paño, que tenga de bara de Castilla treze baras, y de largo entrambos cada vno de por si dos baras menos sesma, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol de este manteo, y debaxo salen las mangas de la loba y cuello, y del lomo salen las camas, y debaxo las camas del manteo; de las orillas salen las camas de la loba, y debaxo las camas de la loba sale el cuello del manteo, y debaxo sale la loba del otro cabo del paño a la parte de nuestra mano drecha. Esta otra traça me pidio en mi examen Francisco de Soria Sastre de la Reyna nuestra señora. Lleua de paño de bara de Valencia doze baras: y de bara de Aragon catorze baras menos sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto pláště a taláru ze sukna, na které je třeba po kastilské vaře třináct var, přičemž oba mají na délku každý zvlášť dvě vary bez šestiny, je nutné rozprostřít sukno po délce. Na straně po naší levé ruce vyjde hlavní díl {arbol} tohoto pláště, pod ním vyjdou rukávy taláru a límec, z přehybu {lomo} vyjdou boční klíny a pod nimi boční klíny pláště; od okrajů vyjdou boční klíny taláru, pod bočními klíny taláru vyjde límec pláště a pod ním vyjde talár na druhém konci sukna po naší pravé ruce. Tento další střih ode mne při mé zkoušce žádal Francisco de Soria, krejčí královny, naší paní. Sukna se spotřebuje podle valencijské vary dvanáct var, podle aragonské vary čtrnáct var bez šestiny a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo, ropilla, y calçon de paño. ✠ Vbm. | bb.
+  cs: |-
+    Krátký plášť {Ferreruelo}, svrchní kabátec {ropilla} a kalhoty ke kolenům {calçon} ze sukna (Vbm. = 6½ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_300_obr_3_ferreruelo_ropilla_calcon.jpg
+  popis: |-
+    Střihový plán ke 3. střihu: krátký plášť (ferreruelo), svrchní kabátec (ropilla) a kalhoty ke kolenům (calçon) ze sukna širokého 2 vary, rozprostřeného po délce (6½ vary). Vlevo hlavní díl krátkého pláště (oblouk vyznačený tečkami), kolem něj a vpravo šosy, boční klíny, přední a zadní díly, límce, rukávy a nohavice kalhot; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. T, BM, M, S, SB, qB; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo, ropilla, y calçon de paño, que tengan de bara de Castilla seys baras y media, y de largo bara y media, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbor de este ferreruelo, y debaxo del arbol salen las haldas traseras, camas de ferreruelo, quartos delanteros y traseros, cuello de ferreruelo, mangas, collares, y de las orillas salen los calçones del otro cabo del paño a la parte de nuestra mano drecha, y de los medios salen recaudos. Esta traça me pidio Alonso Izquierdo Veedor de la Villa de Madrid en mi examen. Lleua de paño de bara de Valencia seys baras: y de bara de Aragon siete baras menos ochauo. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště, svrchního kabátce a kalhot ke kolenům ze sukna, na které je třeba po kastilské vaře šest var a půl a na délku vara a půl, je nutné rozprostřít sukno po délce. Na straně po naší levé ruce vyjde hlavní díl {arbor}[^2] tohoto krátkého pláště a pod hlavním dílem vyjdou zadní šosy {haldas}, boční klíny krátkého pláště, přední a zadní díly, límec krátkého pláště, rukávy a límce {collares}; od okrajů vyjdou nohavice kalhot na druhém konci sukna po naší pravé ruce a ze zbytků mezi díly drobné díly. Tento střih ode mne při mé zkoušce žádal Alonso Izquierdo, ohledač města Madridu. Sukna se spotřebuje podle valencijské vary šest var a podle aragonské vary sedm var bez osminy.[^3] Podle téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tak i v tisku („treze baras y tercia“). Valencijská vara je delší než kastilská (12 valencijských = 13 kastilských, srov. 2. střih: 13 kastilských = 12 valencijských), 13½ kastilské vary by tedy odpovídalo asi 12½ valencijské; údaj je zřejmě chybný.
+- n: 2
+  text: |-
+    Tisk zde má „arbor“, hned dál a jinde „arbol“.
+- n: 3
+  text: |-
+    Přepočet pro Katalánsko tisk u tohoto střihu neuvádí.

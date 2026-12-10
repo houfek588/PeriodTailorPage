@@ -1,0 +1,41 @@
+id: '004'
+list: '4'
+strana: recto
+sken: 66
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_066_obr_1_ropilla_pano_3x.jpg
+  popis: |-
+    Střihové plány tří svrchních kabátců (ropilla) ze sukna šíře 2 vary, zleva se spotřebou 1⅛ vary, 1¼ vary a 1⅜ vary a 1 prst. Díly (přední a zadní díly, rukávy, šosy, límec) jsou světlé, odpad šrafovaný; v dílech jsou šifry měr (např. M, O, MIII, S, TT, qIII).
+- typ: nadpis
+  uroven: 2
+  de: Paño. ✠ bo. | bb.
+  cs: Sukno {Paño} (bo. = 1⅛ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta ropilla que tenga de paño de bara Castellana bara y ochauo, es necessario guiarse por la traça. Tiene de paño de bara de Valencia vna bara: y de Aragon bara y sesma. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto svrchního kabátce {ropilla}, na který je třeba po kastilské vaře vara a osmina sukna, je nutné řídit se střihem {traça}. Podle valencijské vary je sukna třeba jedna vara a podle aragonské vara a šestina. Podle tohoto střihu to vyjde při kterékoli z uvedených var.[^1]
+- typ: nadpis
+  uroven: 2
+  de: Paño. ✠ bq. | bb.
+  cs: Sukno (bq. = 1¼ vary | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta ropilla que tenga de paño por bara de Castilla bara y quarta, es necessario guiarse por la traça. Tiene de paño por bara de Valencia bara y ochauo: de Aragon bara quarta y dos dedos. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto svrchního kabátce, na který je třeba po kastilské vaře vara a čtvrtina sukna, je nutné řídit se střihem. Podle valencijské vary je sukna třeba vara a osmina, podle aragonské vara, čtvrtina a dva prsty. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Paño. ✠ bqoi. | bb.
+  cs: Sukno (bqoi. = 1⅜ vary a 1 prst | bb. = 2 vary)
+- typ: odstavec
+  de: |-
+    Para cortar esta ropilla que tenga por bara de Castilla bara quarta ochauo y vn dedo, es necessario guiarse por la traça. Tiene de paño de bara Valenciana bara quarta y dos dedos: de Aragon bara y media menos dos dedos. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto svrchního kabátce, na který je třeba po kastilské vaře vara, čtvrtina, osmina a jeden prst, je nutné řídit se střihem. Podle valencijské vary je sukna třeba vara, čtvrtina a dva prsty, podle aragonské vara a půl bez dvou prstů. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: Žádný ze tří sloupců na této straně neuvádí přepočet pro Katalánsko.

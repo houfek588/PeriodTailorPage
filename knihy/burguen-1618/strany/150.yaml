@@ -1,0 +1,20 @@
+id: '150'
+list: '150'
+strana: recto
+sken: 212
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Casulla de damasco, o brocado. ✠ Vm. | tt.
+  cs: Kasule {Casulla} z damašku nebo brokátu (Vm. = 5½ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_212_obr_1_casulla_damasco_brocado.jpg
+  popis: |-
+    Střihový plán kasule z damašku nebo brokátu na látce široké ⅔ vary (spotřeba 5½ vary), hedvábí v jedné vrstvě. Zleva jedna zadní polovina kasule, nad ní přední díly, druhý zadní díl a vpravo podélné pruhy na přední a zadní ozdobný pruh, štolu a manipul. Šifry v nákresu: BTT (1⅔ vary, délka), qoii, qqq, BBB, q; šrafované plošky jsou odpad, pod plánem měřítko tří var (C, B, A).
+- typ: odstavec
+  de: |-
+    Para cortar esta casulla de damasco, que tenga de bara de Castilla cinco baras y media, y de largo bara y dos tercias, es necessario tender el damasco a lo largo, y a lo ancho, y dela parte de nuestra mano yzquierda sale la vna mitad trasera de dicha casulla, y encima salen los quartos delanteros, y encima los quartos delanteros sale el otro quarto trasero, y encima el quarto trasero sale la senefa delantera, y senefa trasera, y estola y manipulo. Ha se de aduertir que va toda esta seda senzilla. Lleua de bara de Valencia cinco baras: y de bara de Aragon seys baras menos quarta: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení této kasule z damašku, na kterou je třeba podle kastilské vary pět a půl vary a která má na délku varu a dvě třetiny, je nutné rozprostřít damašek podélně i napříč; po naší levé ruce vychází jedna zadní polovina kasule, nad ní přední díly, nad předními díly druhý zadní díl a nad zadním dílem přední a zadní ozdobný pruh {senefa}, štola a manipul. Je třeba upozornit, že všechno toto hedvábí leží v jedné vrstvě. Podle valencijské vary je třeba pět var, podle aragonské vary šest var bez čtvrtiny a pro Katalánsko o polovinu méně než aragonských var. A vyjde to z kterékoli z uvedených var podle tohoto střihu.

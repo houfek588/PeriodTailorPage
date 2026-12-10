@@ -1,0 +1,57 @@
+id: tab-03
+list: tabule 3
+strana: recto
+sken: 304
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Manteo, sotana, y ropa de leuantar de lanilla para Clerigo. ✠ XXbbbbt. | b.
+  cs: |-
+    Plášť {Manteo}, sutana {sotana} a domácí župan {ropa de leuantar} z vlněné látky {lanilla} pro duchovního (XXbbbbt. = 24⅓ vary | b. = 1 vara)
+- typ: obrazek
+  soubor: str_304_obr_1_manteo_sotana_ropa_clerigo.jpg
+  popis: |-
+    Střihový plán k 1. střihu: plášť (manteo), sutana a domácí župan pro duchovního z vlněné látky (lanilla) široké 1 varu, přeložené napříč. Vlevo hlavní díl pláště (oblouk vyznačený tečkami), dál přední a zadní díly sutany a županu, klíny a rukávy; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, B, C, SBB, BO, BM, BqO, TT, S; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo, sotana, y ropa de leuantar de lanilla, que tengan de bara de Castilla veynte y cinco baras, y de largo manteo y sotana, cada vno de por si dos baras menos sesma, y la ropa bara y media, es necessario doblar la metad de las baras encima la otra metad a lo ancho, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo el arbol salen los quartos delanteros de sotana, y cuchillos delanteros, camas de manteo, quartos traseros de sotana, delanteros de ropa, y traseros; mangas largas, y mangas justas, y cuello de manteo, y de los medios recaudos de lanilla para dichas ropas. Esta traça me pidio Iuan Rodriguez en mi examen, tambien Veedor de la Villa de Madrid. Lleua de lanilla de bara de Valencia veynte y dos baras y tercia: y de bara de Aragon veynte y cinco y dos tercias: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto pláště, sutany a domácího županu z vlněné látky, na které je třeba po kastilské vaře dvacet pět var,[^1] přičemž plášť i sutana mají na délku každý zvlášť dvě vary bez šestiny a župan vara a půl, je nutné přeložit polovinu var přes druhou polovinu napříč. Na straně po naší levé ruce vyjde hlavní díl {arbol} a pod hlavním dílem vyjdou přední díly sutany a přední klíny {cuchillos}, boční klíny {camas} pláště, zadní díly sutany, přední a zadní díly županu, dlouhé a přiléhavé rukávy a límec {cuello} pláště a ze zbytků mezi díly drobné díly {recaudos} z vlněné látky pro uvedené oděvy. Tento střih ode mne při mé mistrovské zkoušce {examen} žádal Iuan Rodriguez, rovněž ohledač {Veedor} města Madridu. Vlněné látky se spotřebuje podle valencijské vary dvacet dvě vary a třetina, podle aragonské vary dvacet pět a dvě třetiny a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo, ropilla, y calçon de paño por otra traça. ✠ Vm. | bb.
+  cs: |-
+    Krátký plášť {Ferreruelo}, svrchní kabátec {ropilla} a kalhoty ke kolenům {calçon} ze sukna podle jiného střihu {traça} (Vm. = 5½ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_304_obr_2_ferreruelo_ropilla_calcon_2.jpg
+  popis: |-
+    Střihový plán ke 2. střihu: krátký plášť (ferreruelo), svrchní kabátec (ropilla) a kalhoty ke kolenům (calçon) ze sukna širokého 2 vary, rozprostřeného po délce (5½ vary). Nahoře hlavní díl krátkého pláště narýsovaný obráceně (oblouk vyznačený tečkami), pod ním a vpravo boční klíny, rukávy, přířezy, přední a zadní díly, nohavice kalhot, šosy a límce; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, C, TT, T, BqD, MIII, qB, SB, S, M; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo, ropilla, y calçon de paño, que tenga de bara de Castilla cinco baras y media, y de largo bara quarta y dozauo, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda traçado al reues, sale el arbol de este ferreruelo, y debaxo salen las camas, mangas, y pieças de camas, quartos delanteros y traseros, calçones, haldas delanteras y traseras, sobrecuello, y collares, y de la despuntadura trasera del ferreruelo sale el cuello. Esta traça me pidio en mi examen Mateo Puello Arias, Veedor de la Corte. Lleua de paño de bara de Valencia cinco baras y ochauo: y de bara de Aragon seys baras menos sesma: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště, svrchního kabátce a kalhot ke kolenům ze sukna, na které je třeba po kastilské vaře pět var a půl a na délku vara, čtvrtina a dvanáctina, je nutné rozprostřít sukno po délce. Na straně po naší levé ruce vyjde, narýsovaný obráceně, hlavní díl tohoto krátkého pláště a pod ním vyjdou boční klíny, rukávy a přířezy {pieças} bočních klínů, přední a zadní díly, nohavice kalhot, přední a zadní šosy {haldas}, svrchní límec {sobrecuello} a límce {collares} a ze zadního odstřižku {despuntadura} krátkého pláště vyjde límec. Tento střih ode mne při mé zkoušce žádal Mateo Puello Arias, ohledač dvora. Sukna se spotřebuje podle valencijské vary pět var a osmina, podle aragonské vary šest var bez šestiny a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo, gauan, calçon, y ropilla de paño. ✠ Xm. | bb.
+  cs: |-
+    Krátký plášť, plášť s kapucí {gauan}, kalhoty ke kolenům a svrchní kabátec ze sukna (Xm. = 10½ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_304_obr_3_ferreruelo_gauan_calcon_rop.jpg
+  popis: |-
+    Střihový plán ke 3. střihu: krátký plášť (ferreruelo), plášť s kapucí (gauan), kalhoty ke kolenům (calçon) a svrchní kabátec (ropilla) ze sukna širokého 2 vary, rozprostřeného po délce (10½ vary). Vlevo hlavní díl krátkého pláště (oblouk vyznačený tečkami), dál kápě, boční klíny, rukávy, přední a zadní díly, šosy a nohavice, vpravo plášť s kapucí; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, B, T, BM, MIII, Bt, Btt, BqO, qB, tt, SB, O, M; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo, gauan, calçon, y ropilla de paño, que tengan de bara de Castilla diez baras y media, y de largo el ferreruelo bara y media, y el gauan bara quarta y ochauo, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol del ferreruelo, y debaxo sale la capilla, camas de ferreruelo, mangas de gauan, y pieças, manga de ropilla, quartos delanteros, y traseros de ropilla, haldas delanteras, y traseras, calçones, collares, gauan, y pieças de gauan, y cuello de gauan; y de la despuntadura delantera del ferreruelo sale el cuello y pieças de las camas. Esta traça me pidio en mi examen de la Corte en Madrid, Pedro Gonçalez Veedor mayor. Lleua de paño de bara de Valencia diez baras menos ochauo: y de bara de Aragon onze baras y ochauo. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto krátkého pláště, pláště s kapucí, kalhot ke kolenům a svrchního kabátce ze sukna, na které je třeba po kastilské vaře deset var a půl, přičemž krátký plášť má na délku varu a půl a plášť s kapucí varu, čtvrtinu a osminu, je nutné rozprostřít sukno po délce. Na straně po naší levé ruce vyjde hlavní díl krátkého pláště a pod ním vyjde kápě {capilla}, boční klíny krátkého pláště, rukávy pláště s kapucí a přířezy, rukáv svrchního kabátce, přední a zadní díly svrchního kabátce, přední a zadní šosy, nohavice kalhot, límce, plášť s kapucí, přířezy pláště s kapucí a límec pláště s kapucí; z předního odstřižku krátkého pláště vyjde límec a přířezy bočních klínů. Tento střih ode mne při mé zkoušce u dvora v Madridu žádal Pedro Gonçalez, vrchní ohledač. Sukna se spotřebuje podle valencijské vary deset var bez osminy a podle aragonské vary jedenáct var a osmina.[^2] Podle téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tak v textu („veynte y cinco baras“); šifra v nadpisu XXbbbbt. však znamená 24⅓ vary. Valencijský přepočet (22⅓ vary) odpovídá spíš 24⅓ kastilské vary.
+- n: 2
+  text: |-
+    Přepočet pro Katalánsko tisk u tohoto střihu neuvádí.

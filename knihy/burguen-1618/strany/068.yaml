@@ -1,0 +1,20 @@
+id: 068
+list: '68'
+strana: recto
+sken: 130
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Sotana de seda para clerigo. ✠ X. | tt
+  cs: Sutana {Sotana} z hedvábí pro duchovního (X. = 10 var | tt = ⅔ vary)
+- typ: obrazek
+  soubor: str_130_obr_1_sotana_seda_clerigo_1.jpg
+  popis: |-
+    Střihový plán hedvábné sutany pro duchovního na hedvábí šíře ⅔ vary (fol. 68): vlevo přední díly, přední klíny a límce, nad nimi zadní díly a zadní klíny, vpravo rukávy; tečkované trojúhelníky s písmeny A, B, C, šrafované plochy jsou odpad. Šifry: SBB (1⅚ vary – délka sutany), BT (1⅓ vary), qB (¾ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary). Pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar esta sotana de seda, que tenga de bara de Castilla diez baras, y de largo dos baras menos sesma, es necessario trastocar la dicha seda porque si acaso fuere damasco, y cortalla algo mas larga que la medida, porque el damasco suele encogerse; y tambien aconsejo a los que cortaren ropas largas de clerigos, las dexen mas largas que cortas, porque no haziendolo assi las suelen hazer pagar a los sastres, o suelen tener pesar por ello: ansi se apuntara la vna seda encima de la otra, y de la parte de nuestra mano yzquierda salen los quartos delanteros, cuchillos delanteros, collares, y encima salen los quartos traseros, cuchillos traseros, y mangas al cabo de la seda a la parte de nuestra mano derecha, y de los medios salen recaudos para dicha sotana. Lleua de seda de bara de Valencia nueue baras y quarta: y de Aragon diez baras y media: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení této sutany z hedvábí, na kterou je třeba po kastilské vaře deset var a jež má na délku dvě vary bez šestiny, je nutné toto hedvábí obrátit {trastocar} pro případ, že by šlo o damašek, a nastřihnout ho o něco delší, než je míra, protože damašek se obvykle sráží. Také radím těm, kdo stříhají dlouhé šaty duchovních, aby je nechávali spíše delší než kratší, protože jinak je obvykle musí krejčí zaplatit anebo z toho mívají mrzutosti. Takto se jedna vrstva hedvábí přistehuje na druhou; po naší levé ruce vycházejí přední díly {quartos delanteros}, přední klíny {cuchillos} a límce {collares}, nad nimi zadní díly {quartos traseros}, zadní klíny a rukávy na konci hedvábí po naší pravé ruce a ze zbytků uprostřed drobné díly a doplňky {recaudos} pro tuto sutanu. Podle valencijské vary je hedvábí třeba devět var a čtvrt, podle aragonské deset var a půl a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.

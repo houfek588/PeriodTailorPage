@@ -1,0 +1,58 @@
+id: p09r
+list: '[9] r'
+strana: recto
+sken: 25
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Declaracion de la bara de medir.
+  cs: Výklad měrné vary.
+- typ: odstavec
+  de: |-
+    IVSTA cosa sera pues he de tratar de los anchos de paños y sedas, y reduccion dellos en este mi libro, diga primero lo que es la bara de medir, y su origen, sus partes, y numeros yguales y quebredos.
+  cs: |-
+    SLUŠÍ SE, když mám v této své knize pojednávat o šířkách suken a hedvábí a o jejich přepočtu, abych nejprve pověděl, co je to měrná vara {bara de medir}, jaký je její původ, jaké má části a celá čísla i zlomky.[^1]
+- typ: odstavec
+  de: |-
+    Entiendo que el principio de la bara, segun dizen los antiguos, se formò de la mano del hombre, porque en ella se cifra toda en quatro partes, que son quatro palmos. La mitad de la bara son dos palmos. La quarta parte de la bara es vn palmo. La ochena parte de la bara es ochauo, que es medio palmo. La mitad de medio palmo es deziseysauo. Tambien ay numeros quebrados, que son repartir la bara en tres partes, que cada vna se llama tercia. Tambien ay sesmas, que son cada vna la sexta parte de la bara. Ay dozauos, que son de doze partes de la bara la vna, y estos dozauos son cada vno de quatro dedos, en forma que reduzida en dedos, toda la bara de medir tiene quarenta y ocho dedos: de suerte que los palmos y dedos no se han de formar de mano muy grande, ni muy pequeña, sino de mano mediana.
+  cs: |-
+    Soudím, že vara podle slov starých vznikla z lidské ruky, neboť je v ní celá obsažena ve čtyřech částech, totiž ve čtyřech dlaních {palmos}. Polovina vary jsou dvě dlaně. Čtvrtina vary je jedna dlaň. Osmá část vary je osmina {ochauo}, což je půl dlaně. Polovina půl dlaně je šestnáctina {deziseysauo}. Jsou tu také zlomky, jež spočívají v rozdělení vary na tři části, z nichž každá se nazývá třetina {tercia}. Jsou také šestiny {sesmas}, z nichž každá je šestou částí vary. Jsou dvanáctiny {dozauos}, každá jednou z dvanácti částí vary, a každá tato dvanáctina má čtyři prsty {dedos}, takže převedena na prsty má celá měrná vara čtyřicet osm prstů; přičemž dlaně a prsty se nemají odvozovat od ruky příliš velké ani příliš malé, nýbrž podle ruky střední velikosti.
+- typ: odstavec
+  de: |-
+    Pues ya he dado a entender lo que es la bara, y sus partes, quiero declarar los caracteres, y señales con que significamos cada vna dellas.
+  cs: |-
+    Poněvadž jsem již objasnil, co je to vara a její části, chci nyní vyložit znaky a značky, jimiž každou z nich označujeme.
+- typ: odstavec
+  de: d. Con la d. señalamos el dozauo que son quatro dedos.
+  cs: d. Písmenem d. označujeme dvanáctinu, což jsou čtyři prsty.
+- typ: odstavec
+  de: iii. Con esto se señalan los tres dedos.
+  cs: iii. Tímto se označují tři prsty.
+- typ: odstavec
+  de: o. Con esto se señala el ochauo, que son seys dedos.
+  cs: o. Tímto se označuje osmina, což je šest prstů.
+- typ: odstavec
+  de: s. Con esto señalamos la sesma, que es ocho dedos.
+  cs: s. Tímto označujeme šestinu, což je osm prstů.
+- typ: odstavec
+  de: t. Con esto señalamos la tercia, que son diez y seys dedos.
+  cs: t. Tímto označujeme třetinu, což je šestnáct prstů.
+- typ: odstavec
+  de: q. Con esto señalamos la quarta, que es vn palmo que tiene doze dedos.
+  cs: q. Tímto označujeme čtvrtinu {quarta}, což je jedna dlaň, která má dvanáct prstů.
+- typ: odstavec
+  de: m. Con esto señalamos media bara, que son veynte y quatro dedos.
+  cs: m. Tímto označujeme půl vary, což je dvacet čtyři prstů.
+- typ: odstavec
+  de: |-
+    qqq. Con esto señalamos tres quartas, que es las tres partes de la bara.
+  cs: qqq. Tímto označujeme tři čtvrtiny, což jsou tři [čtvrtinové] části vary.
+- typ: odstavec
+  de: b. Con esto señalamos vna bara, que es toda la bara entera.
+  cs: b. Tímto označujeme jednu varu, což je celá vara.
+poznamky:
+- n: 1
+  text: |-
+    Tisk má chybně „quebredos“ za *quebrados* (zlomky); ponecháno.

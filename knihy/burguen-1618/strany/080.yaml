@@ -1,0 +1,24 @@
+id: 080
+list: '80'
+strana: recto
+sken: 142
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo y sotana de raxa para clerigo ✠ Xbm. | btt.
+  cs: |-
+    Plášť {Manteo} a sutana {sotana} z raše {raxa} pro duchovního (Xbm. = 11½ vary | btt. = 1⅔ vary)
+- typ: obrazek
+  soubor: str_142_obr_1_manteo_sotana_raxa.jpg
+  popis: |-
+    Střihový plán pláště a sutany pro duchovního na raši šíře 1⅔ vary (fol. 80): vlevo hlavní díl pláště (A) s přeloženým předním dílem, vpravo díly sutany, klíny, boční klíny a rukávy; šrafované plochy jsou odpad. Šifry: SBB (1⅚ vary – délka sutany), SB (⅚ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary); písmena A, B, C, E, T. Pod plánem měřítko, pod textem ozdobné vinětky.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo y sotana de raxa, que tenga de bara de Castilla onze baras y media, y de largo dos baras menos sesma, es necessario tender la raxa a lo largo, y redoblar la delantera del manteo encima la trasera, y de la parte de nuestra mano yzquierda sale el arbol de este manteo, y debaxo salen los quartos delanteros de la sotana, y collares, y encima los quartos delanteros salen las camas grandes del manteo, y y debaxo las camas salen los quartos traseros de la sotana, cuchillos traseros, y delanteros, camas pequeñas, mangas y cuello del manteo, y de los medios recaudos para dicha sotana. Lleua de raxa de bara de Valencia diez baras y quarta: y de bara de Aragon doze baras menos ochauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto pláště a sutany z raše, na které je třeba po kastilské vaře jedenáct var a půl a jež mají na délku dvě vary bez šestiny, je nutné rozprostřít raš po délce a přeložit přední díl pláště přes zadní. Po naší levé ruce vychází hlavní díl {arbol} tohoto pláště a pod ním přední díly {quartos delanteros} sutany a límce {collares}, nad předními díly velké boční klíny {camas} pláště,[^1] pod bočními klíny zadní díly {quartos traseros} sutany, zadní a přední klíny {cuchillos}, malé boční klíny, rukávy a límec {cuello} pláště a ze zbytků uprostřed drobné díly a doplňky {recaudos} pro tuto sutanu. Podle valencijské vary je raše třeba deset var a čtvrt, podle aragonské vary dvanáct var bez osminy a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto téhož střihu {traça} to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: Zdvojené „y y“ je v tisku (tisková chyba).

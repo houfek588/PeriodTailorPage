@@ -1,0 +1,24 @@
+id: '107'
+list: '103'
+strana: recto
+sken: 169
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Balandran de raxa ✠ Vbb. | btt.
+  cs: Balandrán {Balandran} z raše {raxa} (Vbb. = 7 var | btt. = 1⅔ vary)[^1]
+- typ: obrazek
+  soubor: str_169_obr_1_balandran_raxa.jpg
+  popis: |-
+    Střihový plán balandránu z raše šíře 1⅔ vary (spotřeba 7 var). Vlevo a vpravo poloviny hlavního dílu (A, B) s tečkovanými liniemi a šifrou bm (1½ vary – délka z textu), uprostřed přední klín, přední díly, kápě, límec a přířezy (bq, T, O, S, TT); zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, V, A.
+- typ: odstavec
+  de: |-
+    Para cortar este balandran de raxa, que tenga de bara de Castilla siete baras, y de largo bara y media, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda sale el arbol, y debaxo del arbol de las orillas salen los quartos delanteros, y debaxo salen el cuello y capilla, y del cabo de la raxa sale el cuchillo delantero, y de las orillas salen las camas, y de la despuntadura delantera del balandran salen las pieças de las camas; los quartos delanteros yran cosidos por dentro conforme los demas que ya tengo aduertido. Lleua de raxa de bara de Valencia seys baras quarta y dozauo : y de bara de Aragon siete baras quarta y ochauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto balandránu z raše, na který je třeba po kastilské vaře sedm var a který je dlouhý varu a půl, je nutné rozprostřít raš podélně. Na straně po naší levé ruce vyjde hlavní díl {arbol}, pod hlavním dílem u okrajů látky přední díly, pod nimi límec a kápě {capilla}, na konci raše přední klín, od okrajů látky boční klíny {camas} a z předního odstřižku balandránu přířezy bočních klínů. Přední díly se přišijí zevnitř stejně jako u ostatních, jak jsem už upozornil. Podle valencijské vary je raše třeba šest var, čtvrt a dvanáctina, podle aragonské sedm var, čtvrt a osmina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba foliace: vytištěno 103 místo 107 (viz pozn. u id 099).

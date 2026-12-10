@@ -1,0 +1,27 @@
+id: '101'
+list: '97'
+strana: recto
+sken: 163
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Gauan de seda. ✠ Xbb. | .tt
+  cs: Plášť s kapucí {Gauan} z hedvábí (Xbb. = 12 var | .tt = ⅔ vary)[^1]
+- typ: obrazek
+  soubor: str_163_obr_1_gauan_seda.jpg
+  popis: |-
+    Střihový plán pláště s kapucí z hedvábí šíře ⅔ vary (spotřeba 12 var), látka obrácená. Zleva přední díly (A) a límce, zadní díly (B), klíny a podklíny (C), vpravo kápě, rukávy a přířezy rukávů (e, T, BT, MS); zbytky šrafované. Šifry v nákresu jsou rozměry dílů (qbb, sb, bt, ms). Pod plánem měřítko – tři vyobrazené vary (C, V, A), o nichž mluví text (srov. [[023|fol. 23]]).
+- typ: odstavec
+  de: |-
+    Para cortar este gauan de seda, que tenga de bara de Castilla doze baras y de largo bara y media, es necessario trastrocar dicha seda, porque si acaso tuuiere flores, o fuere damasco, aduierto al lector que le corte algo mas largo dela medida, porque se suele encoger el damasco mas que otra seda; y dela parte de nuestra mano yzquierda salen los quartos delanteros, y collares, y encima salen los quartos traseros, cuchillos delanteros y traseros, y recuchillos, capilla, mangas, y pieças de mangas. El que quisiere saber quanto ruedo tiene, le mida con vn compas, pues que tiene tres baras en la traça, y assi sabra cada vno para su tierra lo que tendra de ruedo, y lo que tendra qualquier otra faycion o sacadura. Lleua de seda de bara de Valencia onze baras menos sesma: y de bara de Aragon doze baras y media, y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto pláště s kapucí z hedvábí, na který je třeba po kastilské vaře dvanáct var a který je dlouhý varu a půl, je nutné toto hedvábí obrátit {trastrocar}; kdyby totiž snad mělo květy nebo šlo o damašek, upozorňuji čtenáře, ať ho ustřihne o něco delší, než je míra, protože damašek se obvykle srazí víc než jiné hedvábí. Na straně po naší levé ruce vyjdou přední díly a límce a nad nimi zadní díly, přední a zadní klíny a podklíny {recuchillos}, kápě {capilla}, rukávy a přířezy rukávů. Kdo by chtěl vědět, jaký má [plášť] obvod {ruedo}, ať ho změří kružidlem, protože ve střihu jsou tři vary,[^2] a tak každý zjistí pro svou zemi, jaký bude mít obvod a jakýkoli jiný tvar či výkroj. Podle valencijské vary je hedvábí třeba jedenáct var bez šestiny, podle aragonské dvanáct var a půl a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba foliace: vytištěno 97 místo 101 (viz pozn. u id 099).
+- n: 2
+  text: |-
+    Míněna tři měřítka pod nákresem – kastilská, valencijská a aragonská vara (C, V, A); obvod lze kružidlem odměřit podle kterékoli z nich (srov. [[023|fol. 23]]).

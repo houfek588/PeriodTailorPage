@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+raw/
+
+# vygenerovaný web – sestavuje GitHub Actions (.github/workflows/pages.yml), lokálně: python -I nastroje/build.py
+docs/

@@ -1,0 +1,21 @@
+id: '032'
+list: '32'
+strana: recto
+sken: 94
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ferreruelo y ropilla de paño. ✠ V. | bb.
+  cs: |-
+    Krátký plášť {Ferreruelo} a svrchní kabátec {ropilla} ze sukna (V. = 5 var | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_094_obr_1_ferreruelo_ropilla_pano_32.jpg
+  popis: |-
+    Střihový plán krátkého pláště a svrchního kabátce ze sukna široké 2 vary (spotřeba 5 var). Vlevo hlavní díl pláště, jehož oblouk je vyznačen tečkovanou čarou, vpravo v mezerách díly svrchního kabátce (šosy, přední a zadní díly, rukávy, límce). Šifry v nákresu: DBM (1½ vary bez dvanáctiny – délka pláště), DM, MD, SS, TT, MI, O, S.
+- typ: odstavec
+  de: |-
+    Para cortar este ferreruelo y ropilla de paño que tenga de bara de Castilla cinco baras, y de largo el ferreruelo bara y media menos dozauo, es necessario tender el paño a lo largo; y de la parte de nuestra mano yzquierda sale el arbol del ferreruelo, y de abaxo haldas delanteras, quartos delanteros, collares, haldas traseras, cuello del ferreruelo, mangas y quartos traseros; y de la parte de nuestra mano yzquierda de las orillas salen las pieças de las camas. Lleua de paño de bara de Valencia quatro baras y media y dozauo: y de bara de Aragon cinco baras y quarta: y de Cataluña la mitad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Aby se ustřihl tento krátký plášť a svrchní kabátec ze sukna, na který je třeba pět kastilských var, přičemž krátký plášť má na délku půldruhé vary bez dvanáctiny, je nutné rozprostřít sukno podélně; po naší levé ruce vychází hlavní díl krátkého pláště a dole přední šosy {haldas}, přední díly, límce, zadní šosy, límec krátkého pláště, rukávy a zadní díly; a po naší levé ruce od okrajů látky vycházejí přířezy bočních klínů {camas}. Spotřebuje se čtyři a půl valencijské vary a dvanáctina sukna, pět a čtvrt aragonské vary a v Katalánsku o polovinu méně než aragonských var. A vyjde to z kterékoli z těchto var podle téhož střihu.

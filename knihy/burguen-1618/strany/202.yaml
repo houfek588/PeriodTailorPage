@@ -1,0 +1,20 @@
+id: '202'
+list: '202'
+strana: recto
+sken: 264
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Habito de sayal para frayle de la orden de S. Francisco. Vbmd. | b.
+  cs: Hábit {Habito} z hrubého sukna {sayal} pro bratra řádu sv. Františka (Vbmd. = 6½ a 1/12 vary | b. = 1 vara)
+- typ: obrazek
+  soubor: str_264_obr_1_habito_sayal_francisco.jpg
+  popis: |-
+    Střihový plán františkánského hábitu z hrubého sukna šíře 1 vara: vlevo z látky přeložené podélně hlavní díl s předním dílem přeloženým přes zadní (šifra BTTII = 1⅔ vary a 2 prsty, délka hábitu) a přední a zadní klíny, uprostřed rukávy, vpravo z oddělené části látky kápě a čapka. Další šifry a písmena ve fraktuře: B, SB, BS, T, m, a. Šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar este habito de sayal de la orden de San Francisco, que tenga de bara de Castilla seys baras media y dozauo, y de largo bara dos tercias y dos dedos, es necessario diuidir primero del sayal bara y media, de lo qual se cortara la capilla, y del restante del sayal se doblara a lo angosto la mitad sobre la otra mitad, y de la parte de nuestra mano yzquierda sale el arbol de este habito, redoblada la delantera encima de la trasera, y de la despuntadura delantera salen vnos cuchillos delanteros y traseros, y debaxo salen otros cuchillos grandes, delanteros, y traseros, y debaxo salen las mangas, y debaxo las mangas sale la capilla, o sayal abierto, y vn bonetillo que se parece aqui. Lleua de sayal de bara de Valencia seys baras : y de bara de Aragon siete baras menos dozauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento hábit z hrubého sukna řádu sv. Františka, na nějž podle kastilské vary připadá šest var, půl a dvanáctina a jehož délka je vara, dvě třetiny a dva prsty, je třeba nejprve od sukna oddělit varu a půl, z níž se ustřihne kápě {capilla}; zbytek sukna se přeloží podélně, polovina přes druhou polovinu. Po naší levé ruce vyjde hlavní díl {arbol} tohoto hábitu s předním dílem přeloženým přes zadní, z předního odstřižku {despuntadura} vyjdou jedny přední a zadní klíny, pod nimi další velké přední a zadní klíny, pod nimi rukávy a pod rukávy kápě čili rozložené sukno a čapka {bonetillo}, jak je zde vidět. Hrubého sukna spotřebuje podle valencijské vary šest var, podle aragonské vary sedm var bez dvanáctiny a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

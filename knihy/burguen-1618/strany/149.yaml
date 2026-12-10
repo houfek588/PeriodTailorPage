@@ -1,0 +1,24 @@
+id: '149'
+list: '149'
+strana: recto
+sken: 211
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Almaticas de Iglesia, de damasco, o brocado. ✠ sXbbb. | tt.
+  cs: Dalmatiky {Almaticas} z damašku nebo brokátu (sXbbb. = 12⅚ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_211_obr_1_almaticas_damasco_brocado.jpg
+  popis: |-
+    Střihový plán dvou dalmatik z damašku nebo brokátu na látce široké ⅔ vary (spotřeba 12⅚ vary). Pás hedvábí je svislými čarami rozdělen na úseky podle textu: šosy (m), hlavní díly (B, T), ozdobné pruhy (šifra Bt), rukávy (C, qB, m), límce, přířezy rukávů a vpravo zbytek vary rozdělený podélně na šest pruhů na manipuly a štoly (šifry qqq, BBB). Šrafované plošky jsou odpad, pod plánem měřítko tří var (C, B, A).
+- typ: odstavec
+  de: |-
+    Para cortar estas Almaticas de damasco, o brocado, que tengan de bara de Castilla doze baras menos sesma, y de largo bara media y quatro dedos, es necessario guiarse conforme se ve la traça, cortando y diuidiendo de la seda dos tercias primero, y despues para los haldones quatro medias baras, y despues quatro baras para los arboles, y despues dos baras y sesma para las gayas, y despues quatro medias baras y dos dedos en cada vna media bara para las quatro mangas, y despues vna tercia para los collares, y despues media bara senzilla para las quatro pieças de las mangas; y vna bara que sobra de seda senzilla menos dozauo, se hara seys partes a lo largo, y de alli se haran manipulos y estolas. Lleua de bara de Valencia onze baras y dos tercias: y de bara de Aragon treze baras y ochauo: y de Cataluña la metad menos de las baras de Aragon. Y saldran de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení těchto dalmatik z damašku nebo brokátu, na které je třeba podle kastilské vary dvanáct var bez šestiny[^1] a které mají na délku varu, půl a čtyři prsty, je nutné řídit se tím, co je vidět na střihu: nejprve se z hedvábí ustřihnou a oddělí dvě třetiny [vary], potom na šosy {haldones} čtyři půlvary, potom čtyři vary na hlavní díly {arboles}, potom dvě vary a šestina na ozdobné pruhy {gayas}, potom čtyři půlvary a ke každé půlvaře dva prsty na čtyři rukávy, potom třetina [vary] na límce {collares} a potom půl vary v jedné vrstvě na čtyři přířezy rukávů; zbývající vara hedvábí v jedné vrstvě bez dvanáctiny se rozdělí podélně na šest dílů a z nich se udělají manipuly a štoly. Podle valencijské vary je třeba jedenáct var a dvě třetiny, podle aragonské vary třináct var a osmina a pro Katalánsko o polovinu méně než aragonských var. A vyjdou z kterékoli z uvedených var podle tohoto téhož střihu.
+poznamky:
+- n: 1
+  text: |-
+    Šifra v nadpisu sXbbb. znamená 12⅚ vary (13 bez šestiny), text uvádí 11⅚ vary (*doze baras menos sesma*). Součet úseků vyjmenovaných v textu (asi 12¾ vary) i valencijská a aragonská spotřeba odpovídají spíše šifře; chyba je patrně v textu.

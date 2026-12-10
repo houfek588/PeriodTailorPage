@@ -1,0 +1,29 @@
+id: '166'
+list: '166'
+strana: recto
+sken: 228
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: str_228_obr_1_mantellina_rebozino.jpg
+  popis: |-
+    Dva střihové plány pláštíku (fol. 166), látka rozložená po délce: vlevo pláštík (mantellina, reboziño) z damašku nebo sametu, vpravo pláštík (mantillo) z hladkého hedvábí; tečkované oblouky vyznačují okraj, svislé tečkované čáry střed, šrafované plochy jsou odpad. V nákresech písmena a, c, o a šifra BQ (1¼ vary), pod plány měřítko.
+- typ: nadpis
+  uroven: 2
+  de: Mantellina, o reboziño de damasco o terciopelo. bbbq. | tt.
+  cs: Pláštík {Mantellina} neboli {reboziño} z damašku nebo sametu (bbbq. = 3¼ vary | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este reboziño de damasco, o terciopelo, que tenga de bara de Castilla tres baras y quarta, y de largo bara quarta y ochauo, es necessario tender dicha seda a lo largo, y guiarse conforme la traça, porque es impossible sacalla toda a flores a vna parte, sino es por esta traça: la parte yzquierda ha de yr flores arriba, por ocasion que se suele echar por debaxo el braço derecho la vna delantera, y assi es bien que vaya la parte yzquierda flores arriba. Lleua de seda de bara de Valencia tres baras: y de bara de Aragon tres baras y media menos tres dedos: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Ke střihu tohoto pláštíku z damašku nebo sametu, který má mít podle kastilské vary tři vary a čtvrt a na délku jednu varu, čtvrt a osminu, je třeba toto hedvábí rozložit po délce a řídit se střihem, protože jinak než tímto střihem nelze celý pláštík vykrojit tak, aby květy šly jedním směrem: levá část má jít květy vzhůru, protože jeden přední díl se obvykle přehazuje pod pravou paži, a proto je dobře, aby levá část šla květy vzhůru. Spotřebuje se podle valencijské vary tři vary hedvábí, podle aragonské vary tři a půl vary bez tří prstů a pro Katalánsko o polovinu méně než aragonských var. A vyjde při kterékoli z uvedených var podle tohoto téhož střihu.
+- typ: nadpis
+  uroven: 2
+  de: Otro reboziño, o mantillo de seda lisa. bbbq. | tt.
+  cs: Jiný pláštík {mantillo} z hladkého hedvábí (bbbq. = 3¼ vary | tt. = ⅔ vary)
+- typ: odstavec
+  de: |-
+    Para cortar este mantillo de seda lisa, que tenga de bara de Castilla tres baras y quarta, y de largo bara quarta y ochauo, es necessario tender la seda a lo largo, y de la parte de nuestra mano yzquierda sale el arbol con vna pieça de la cama, y del otro cabo a la parte de nuestra mano derecha sale la cama y la otra pieça. Tiene de seda de bara de Valencia tres baras: y de bara de Aragon tres baras y media menos tres dedos: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Ke střihu tohoto pláštíku z hladkého hedvábí, který má mít podle kastilské vary tři vary a čtvrt a na délku jednu varu, čtvrt a osminu, je třeba hedvábí rozložit po délce; po naší levé ruce vychází hlavní díl {arbol} s jedním přířezem bočního klínu {cama} a na druhém konci po naší pravé ruce boční klín a druhý přířez. Má podle valencijské vary tři vary hedvábí, podle aragonské vary tři a půl vary bez tří prstů a pro Katalánsko o polovinu méně než aragonských var. A vyjde při kterékoli z uvedených var podle tohoto téhož střihu.

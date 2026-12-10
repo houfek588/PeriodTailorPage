@@ -1,0 +1,20 @@
+id: '177'
+list: '177'
+strana: recto
+sken: 239
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa de chamelote para muger. ✠ dXb. | miii.
+  cs: Dámský svrchní šat {Ropa} z kamelotu {chamelote} (dXb. = 11 var bez 1/12 | miii. = ½ vary a 3 prsty)
+- typ: obrazek
+  soubor: str_239_obr_1_ropa_chamelote_muger.jpg
+  popis: |-
+    Střihový plán dámského svrchního šatu z kamelotu, látka přeložená (fol. 177): vlevo přední díly, límec a přední klíny, nad nimi zadní díly, zadní klíny, přířezy rukávů, rukávy a přířez zadního klínu; šrafované plochy jsou odpad. V nákresu písmena a, c a šifry délek SBB (1⅚ vary = délka šatu), B, BM, S, SS, o, q, qB, MIIII, pod plánem měřítko.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de chamelote, que tenga de bara Castellana onze baras menos dozauo, y de largo dos baras menos sesma, es necessario doblar la mitad de las baras encima la otra mitad, y de la parte de nuestra mano yzquierda salen los quartos delanteros, cuello, y cuchillos delanteros, y encima salen los quartos traseros, cuchillos traseros, pieças de mangas, y mangas, pieça de cuchillo trasero; y de los medios sale recaudo para dicho vestido. Lleua de chamelote de bara de Valencia diez baras: y de bara de Aragon onze baras y tercia: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Ke střihu tohoto svrchního šatu z kamelotu, který má mít podle kastilské vary jedenáct var bez dvanáctiny a na délku dvě vary bez šestiny, je třeba přeložit polovinu var na druhou polovinu; po naší levé ruce vycházejí přední díly, límec a přední klíny {cuchillos}, nad nimi zadní díly, zadní klíny, přířezy rukávů, rukávy a přířez zadního klínu; ze zbytků mezi díly vycházejí drobné díly {recaudo} pro tento oděv. Spotřebuje se podle valencijské vary deset var kamelotu, podle aragonské vary jedenáct var a třetina a pro Katalánsko o polovinu méně než aragonských var. A vyjde při kterékoli z uvedených var podle tohoto střihu.

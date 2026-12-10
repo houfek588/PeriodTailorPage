@@ -1,0 +1,20 @@
+id: '030'
+list: '30'
+strana: recto
+sken: 92
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo de Chamelote. ✠ XXS. | md.
+  cs: Plášť {Manteo} z kamelotu {Chamelote} (XXS. = 20⅙ vary | md. = ½ a 1/12 vary)
+- typ: obrazek
+  soubor: str_092_obr_1_manteo_chamelote_2.jpg
+  popis: |-
+    Střihový plán pláště (manteo) z kamelotu šíře ½ a 1/12 vary, látka přeložená polovinou délky na druhou polovinu: vlevo hlavní díl s předním dílem přeloženým na zadní (A) s tečkovaně vyznačenými oblouky a šifrou qBB (1¾ vary, délka pláště), dále velké a další boční klíny, podklíny a límec (A, B, C).
+- typ: odstavec
+  de: |-
+    Para cortar este manteo de chamelote que tenga de baras de Castilla veynte baras y sesma, y de largo dos baras menos quarta, es necessario doblar la mitad de las baras encima la otra mitad, y tendello a lo largo; y de la parte de nuestra mano yzquierda sale la delantera redoblada encima de la trasera, y de abaxo salen las camas grandes, y debaxo las camas grandes salen las otras, y debaxo dellas salen las socamas y cuello de dicho manteo. Lleua de chamelote de bara Valenciana deziocho baras y quarta: y de bara de Aragon veynte y vna: y de Cataluña la metad menos que las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto pláště z kamelotu, na který je třeba po kastilské vaře dvacet var a šestina a který je dlouhý dvě vary bez čtvrtiny, je nutné přeložit polovinu délky na druhou polovinu a rozprostřít jej po délce. Na straně po naší levé ruce vyjde přední díl přeložený na zadní, dole velké boční klíny {camas}, pod velkými bočními klíny další a pod nimi podklíny {socamas} a límec {cuello} pláště. Podle valencijské vary spotřebuje osmnáct var a čtvrtinu kamelotu, podle aragonské dvacet jedna var a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu {traça} to vyjde při kterékoli z uvedených var.

@@ -1,0 +1,24 @@
+id: '114'
+list: '114'
+strana: recto
+sken: 176
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capote de paño para Serrano, o Ganadero. bbbbqo | bb.
+  cs: Kapot {Capote} ze sukna pro horala neboli pastevce (bbbbqo = 4⅜ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_176_obr_1_capote_serrano_ganadero.jpg
+  popis: |-
+    Střihový plán kapotu pro horala neboli pastevce ze sukna šíře 2 vary (spotřeba 4⅜ vary). Vlevo přední a zadní díl (A, B, V) se šiframi bqs a ob, mezi nimi klín (qb), vpravo kápě, rukávy, límec a svrchní límec (B, TT, o); zbytky šrafované. Šifry v nákresu jsou rozměry dílů (délku kapotu text neuvádí). Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]), písmena zde nezřetelná.
+- typ: odstavec
+  de: |-
+    Para cortar este capote Serrano de paño, que tenga de bara de Castilla quatro baras quarta y ochauo, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale la delantera y trasera vna encima de otra, y de las orillas salen las nesgas, y debaxo sale la capilla y mangas, cuello, y sobrecuello de dicho capote; y en los medios queda paño para hazer vna caperuza, la qual no va señalada por euitar prolixidad, y ser tan facil y comun a todos. Tiene de paño de bara de Valencia quatro baras: y de bara de Aragon quatro baras media y ochauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto horalského kapotu ze sukna, na který jsou třeba po kastilské vaře čtyři vary, čtvrt a osmina, je nutné rozprostřít sukno podélně. Na straně po naší levé ruce vyjde přední a zadní díl jeden nad druhým, od okrajů látky klíny {nesgas} a pod nimi kápě {capilla} a rukávy, límec a svrchní límec {sobrecuello} zmíněného kapotu; ve zbytcích mezi díly zbude sukno na kapuci {caperuza},[^1] která není zakreslena, abych se vyhnul rozvláčnosti a protože je tak snadná a všem známá. Podle valencijské vary jsou sukna třeba čtyři vary, podle aragonské čtyři vary, půl a osmina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Caperuza – samostatná kapuce (čepice s cípem), běžná u venkovanů a pastýřů; liší se od kápě (capilla) přišité k plášti.

@@ -1,0 +1,20 @@
+id: '117'
+list: '117'
+strana: recto
+sken: 179
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa Romana de paño. ✠ tVbb. | bb.
+  cs: Římský šat {Ropa Romana} ze sukna (tVbb. = 6⅔ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_179_obr_1_ropa_romana_pano.jpg
+  popis: |-
+    Střihový plán římského šatu ze sukna šíře 2 vary (spotřeba 6⅔ vary). Zleva zadní díly (A) a přední díly (B) se šifrou qbb (1¾ vary – délka šatu z textu), vpravo rukávy (T, TT, bmo) a mezi díly klíny; svisle šifra bbm; zbytky šrafované. Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa Romana de paño, que tenga de bara de Castilla siete baras menos tercia, y de largo dos baras menos quarta, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda salen los quartos traseros, y encima salen los quartos delanteros, encima los quartos delanteros salen las mangas, y de las orillas salen los cuchillos traseros y delanteros, y de los medios salen recaudos de paño para forro del cuello o capilla. Lleua de paño de bara de Valencia seys baras: y de bara de Aragon siete baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto římského šatu ze sukna, na který je třeba po kastilské vaře sedm var bez třetiny a který je dlouhý dvě vary bez čtvrtiny, je nutné rozprostřít sukno podélně. Na straně po naší levé ruce vyjdou zadní díly, nad nimi přední díly, nad předními díly rukávy, od okrajů látky zadní a přední klíny a ze zbytků mezi díly drobné díly ze sukna na podšívku límce nebo kápě {capilla}. Podle valencijské vary je sukna třeba šest var, podle aragonské sedm var a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.

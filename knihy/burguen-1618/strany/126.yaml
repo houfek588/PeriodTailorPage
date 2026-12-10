@@ -1,0 +1,27 @@
+id: '126'
+list: '126'
+strana: recto
+sken: 188
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo y museta de paño para Obispo ✠ Vbbbs. | bb.
+  cs: Plášť {Manteo} a moceta {museta} ze sukna pro biskupa (Vbbbs. = 8⅙ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_188_obr_1_manteo_museta_obispo.jpg
+  popis: |-
+    Střihový plán biskupského pláště (manteo) a mocety ze sukna široké 2 vary (spotřeba 8⅙ vary). Vlevo přední díl pláště přeložený přes zadní díl (A) s tečkovanými liniemi obrysu, uprostřed vlečka s klíny (B, O), vpravo díly mocety a boční klíny pláště (C, O); šrafované plošky jsou odpad. V nákresu šifry SBB, qB, BT, TT, qiii, S. Pod plánem měřítko tří var (C, B, A).
+- typ: odstavec
+  de: |-
+    Para cortar este manteo de paño, y museta de Obispo, que tenga de bara de Castilla ocho baras y sesma, y de largo dos baras menos sesma, y de halda vna bara, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda se redoblara la delantera del manteo encima de la trasera, y demas de la largaria de la delantera se le dara de halda vna bara, debaxo la halda sale vna pieça del cuchillo de la cama, cuello, pieças de camas, haldones delanteros, y de las orillas traseras de museta, y camas de manteo, y de los medios recaudo de paño para esta dicha traça. Lleua de paño de bara de Valencia doze baras y media: y de bara de Aragon treze baras y media y dozauo: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto pláště ze sukna a biskupské mocety, na které je třeba podle kastilské vary osm var a šestinu, s délkou dvě vary bez šestiny a s vlečkou {halda} jedné vary, je nutné rozprostřít sukno podélně; po naší levé ruce se přední díl pláště přeloží přes zadní díl a nad délku předního dílu se přidá jedna vara na vlečku; pod vlečkou vychází přířez klínu boční části {cama}, límec, přířezy bočních klínů a přední šosy {haldones}, od okrajů látky zadní díly mocety a boční klíny pláště a ze zbytků mezi díly drobné díly ze sukna pro tento střih.[^1] Sukna se spotřebuje podle valencijské vary dvanáct a půl vary, podle aragonské vary třináct a půl vary a dvanáctina a pro Katalánsko o polovinu méně než aragonských var.[^2] A vyjde to z kterékoli z uvedených var podle tohoto střihu.
+poznamky:
+- n: 1
+  text: |-
+    „de las orillas traseras de museta“ chápeme jako „od okrajů [vycházejí] zadní díly mocety“ (obvyklá formule *de las orillas salen …*); méně pravděpodobné je čtení „od zadních okrajů“.
+- n: 2
+  text: |-
+    Valencijská (12½) a aragonská (13½ a 1/12) spotřeba neodpovídá kastilským 8⅙ varám ze šifry i z textu (jinde bývá valencijská spotřeba o něco menší a aragonská o něco větší než kastilská); patrně chyba předlohy.

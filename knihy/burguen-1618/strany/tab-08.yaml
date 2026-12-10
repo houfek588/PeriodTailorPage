@@ -1,0 +1,59 @@
+id: tab-08
+list: tabule 8
+strana: recto
+sken: 314
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Habito de seda de la orden de Santiago. ✠ XXbb. | tt.
+  cs: |-
+    Hábit {Habito} z hedvábí {seda} Řádu svatého Jakuba (XXbb. = 22 var | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_314_obr_1_habito_orden_santiago.jpg
+  popis: |-
+    Střihový plán k 1. střihu: řádový plášť (hábit) Řádu svatého Jakuba z hedvábí širokého ⅔ vary, přeloženého na polovinu (22 var). Vlevo hlavní díl s vlečkou, dál velké klíny a podklíny (lomené a obloukové čáry vyznačené tečkami); šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, B, C, D, a; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar este manto, o habito de seda de la orden de Santiago, que tenga de bara de Castilla veynte y dos baras, y de largo dos baras menos sesma, es necessario doblar la metad de las baras encima la otra metad; y de la parte de nuestra mano yzquierda sale el arbol de dicho habito con vna bara de falda; encima de la falda salen los cuchillos grandes, y del cabo de la seda a la parte de nuestra mano drecha salen los recuchillos, entre los recuchillos y cuchillos sale recaudo para el cuello de dicho habito; lleua vn cuello de dos dedos, como manteo de clerigo; a los collares yran pegados dos alamares entrambos hembras, de suerte que en cada costura del collar estè vno, y por dichos alamares yra passado vn cordon gordo de seda como el dedo de tres baras, el qual lleuara a los cabos dos borlas de seda, y en el cordon yra vn boton corredizo; ha de yr repulgado dicho habito. Aduierto que estos mantos de esta orden van cortados como vn manteo de Clerigo con falda. Esta traça me pidio en mi examen Pedro Gonçalez veedor mayor de la Corte. Lleua de seda de bara de Valencia veynte baras: y de bara de Aragon veynte y tres baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto pláště {manto} neboli hábitu z hedvábí Řádu svatého Jakuba, na který je třeba po kastilské vaře dvacet dvě vary a na délku dvě vary bez šestiny, je nutné přeložit polovinu var přes druhou polovinu. Na straně po naší levé ruce vyjde hlavní díl {arbol} tohoto hábitu s vlečkou {falda} dlouhou jednu varu; nad vlečkou vyjdou velké klíny {cuchillos} a na konci hedvábí po naší pravé ruce vyjdou podklíny {recuchillos}; mezi podklíny a klíny vyjde drobný díl {recaudo} na límec {cuello} tohoto hábitu. Hábit má límec široký dva prsty jako plášť {manteo} duchovního; k límcům budou přišity dvě šňůrové smyčky {alamares}, obě jako očka,[^1] tak aby na každém švu límce byla jedna, a těmito smyčkami bude provlečena silná hedvábná šňůra tlustá jako prst, dlouhá tři vary, která bude mít na koncích dva hedvábné střapce, a na šňůře bude posuvný knoflík; hábit má být obroubený. Upozorňuji, že pláště tohoto řádu se stříhají jako plášť duchovního s vlečkou. Tento střih ode mne při mé mistrovské zkoušce {examen} žádal Pedro Gonçalez, vrchní ohledač {veedor mayor} dvora. Hedvábí se spotřebuje podle valencijské vary dvacet var, podle aragonské vary dvacet tři vary a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Manteo y museta de seda para Obispo. ✠ XXVbbb. | tt.
+  cs: |-
+    Plášť a moceta {museta} z hedvábí pro biskupa (XXVbbb. = 28 var | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_314_obr_2_manteo_museta_obispo.jpg
+  popis: |-
+    Střihový plán ke 2. střihu: plášť (manteo) a moceta (museta) pro biskupa z hedvábí širokého ⅔ vary, přeloženého na polovinu (28 var). Vlevo přední díl pláště s vlečkou, dál velké a malé klíny (oblouky vyznačené tečkami), vpravo šosy a přířezy mocety, moceta a límec pláště; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, B, T, O, m, q, MO; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo y museta de seda para Obispo, que tenga de bara de Castilla veynte y ocho baras, y de largo dos baras menos sesma, es necessario doblar la mitad de la seda sobre la otra mitad, y redoblar dos baras menos sesma para dicha delantera: lleua de halda este manteo vna bara: encima la halda del manteo estan los cuchillos grandes, y encima dellos estan los pequeños, y encima de los cuchillos pequeños estan las haldas enteras de la museta, y pieças delanteras y traseras de la dicha museta, y al cabo de la seda a la parte de nuestra mano drecha està la museta y cuello del manteo. Esta traça me pidio en mi examen Iuan Alonso examinador de la Villa de Madrid. Lleua de seda de bara Valenciana veynte y cinco baras y media menos dozauo: y de bara de Aragon treynta baras: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto pláště a mocety z hedvábí pro biskupa, na které je třeba po kastilské vaře dvacet osm var a na délku dvě vary bez šestiny, je nutné přeložit polovinu hedvábí přes druhou polovinu a dvě vary bez šestiny přeložit ještě jednou na uvedený přední díl. Tento plášť má vlečku {halda} dlouhou jednu varu; nad vlečkou pláště jsou velké klíny, nad nimi malé a nad malými klíny jsou celé šosy {haldas} mocety a přední a zadní přířezy {pieças} mocety; na konci hedvábí po naší pravé ruce je moceta a límec pláště. Tento střih ode mne při mé zkoušce žádal Iuan Alonso, zkoušející {examinador} města Madridu. Hedvábí se spotřebuje podle valencijské vary dvacet pět var a půl bez dvanáctiny, podle aragonské vary třicet var a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+- typ: nadpis
+  uroven: 2
+  de: Habito de seda para Cauallero de la orden de Calatraua. ✠ tXV. | tt.
+  cs: |-
+    Hábit z hedvábí pro rytíře Řádu z Calatravy (tXV. = 14⅔ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_314_obr_3_habito_orden_calatrava.jpg
+  popis: |-
+    Střihový plán ke 3. střihu: řádový plášť (hábit) pro rytíře Řádu z Calatravy z hedvábí širokého ⅔ vary (14⅔ vary). Vlevo první pruh látky, přeložený, dál další pruhy v jedné vrstvě, z nichž se stříhají boční klíny; šrafované plošky jsou odpad. Písmena a šifry v nákresu mj. A, B, C, BBS, a; při dolním okraji stupnice měřítka.
+- typ: odstavec
+  de: |-
+    Para cortar este habito, o manto de seda para cauallero de la orden de Calatraua, que tenga de bara de Castilla quinze baras menos tercia, y de largo dos baras y sesma. Aduierto que estos mantos van cortados con el mismo orden que mantos de muger, y assi se entendera que esta seda està senzilla, excepto el primer paño del dicho manto, o habito que està doblado de la misma suerte que vn manto quando se corta. Y aduierto tambien que el paño primero tiene dos baras y sesma de largo por delante, y està doblado, y toda la demas seda de que se cortaran las camas està senzilla: encima del primer paño de este habito se cortara el segundo, y encima del segundo se cortara el tercero, y encima del tercero se cortara el quarto, con vna pieça pequeña que està al cabo de la seda: ha de lleuar en medio la delantera vn habito pequeño de la misma orden. Aduierto que estos habitos suelen ser blancos, y de ordinario de burato. Esta traca me pidio en mi examen Iuan Alonso examinador de la Villa de Madrid. Lleua de seda de bara de Valencia treze baras: y de bara de Aragon quinze baras y tercia: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto hábitu neboli pláště z hedvábí pro rytíře Řádu z Calatravy, na který je třeba po kastilské vaře patnáct var bez třetiny a na délku dvě vary a šestina. Upozorňuji, že tyto pláště se stříhají stejným způsobem jako ženské pláště, a proto se rozumí, že toto hedvábí je v jedné vrstvě, kromě prvního pruhu látky tohoto pláště neboli hábitu, který je přeložen tak, jako se překládá plášť, když se stříhá. A upozorňuji také, že první pruh má na délku vpředu dvě vary a šestinu a je přeložen, a všechno ostatní hedvábí, z něhož se budou stříhat boční klíny {camas}, je v jedné vrstvě: nad prvním pruhem tohoto hábitu se ustřihne druhý, nad druhým třetí a nad třetím čtvrtý s malým přířezem, který je na konci hedvábí. Uprostřed předního dílu má být malý řádový znak {habito} téhož řádu.[^2] Upozorňuji, že tyto hábity bývají bílé a obvykle z buratu {burato}. Tento střih[^3] ode mne při mé zkoušce žádal Iuan Alonso, zkoušející města Madridu. Hedvábí se spotřebuje podle valencijské vary třináct var, podle aragonské vary patnáct var a třetina a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Alamares entrambos hembras – obě smyčky „samičí“, tj. očka, kterými se provléká šňůra (bez knoflíku).
+- n: 2
+  text: |-
+    Habito pequeño – řádový kříž (u rytířských řádů zvaný „hábito“) našívaný na plášť.
+- n: 3
+  text: |-
+    V tisku jednou „traca“ bez cedilly.

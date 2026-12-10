@@ -1,0 +1,25 @@
+id: 019
+list: '19'
+strana: recto
+sken: 81
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo de raxa por otra traça. ✠ Vbbt. | btt.
+  cs: Plášť {Manteo} z raše {raxa} podle jiného střihu (Vbbt. = 7⅓ vary | btt. = 1⅔ vary)
+- typ: obrazek
+  soubor: str_081_obr_1_manteo_raxa_otra_traca.jpg
+  popis: |-
+    Střihový plán pláště (manteo) z raše šíře 1⅔ vary: vlevo hlavní díl pláště vystřižený z přeložené délky (A) se šifrou SBB (1⅚ vary) a přiloženým přířezem (C), vpravo látka rozevřená na celou šíři s jedním celým velkým bočním klínem (A) a druhým klínem s přířezem (A, C, TT). Pod plánem měřítko s písmeny.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo de raxa, que tenga de bara de Castilla siete baras y tercia, es necessario doblar el largo del manteo encima dela otra mitad, y cortarseha el arbol, y lo demas de la raxa se abrira a lo ancho, y sacarseha la vna cama entera, como parece aqui figurado, y la otra cama saldra con vna pieça que està arrimada al arbol del manteo. Y me parece a mi que es mejor cortar los manteos de raxa con esta pieça, porque no tienen socamas; guiarse han conforme està aqui traçado. Tiene de bara de Valencia seys baras menos quarta: y de bara de Aragon ocho baras menos quarta. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto pláště z raše, na který je třeba po kastilské vaře sedm var a třetina, je nutné přeložit délku pláště na druhou polovinu a vystřihne se hlavní díl {arbol}; zbytek raše se rozevře na šíři a vystřihne se jeden celý boční klín {cama}, jak je zde vyobrazeno, a druhý boční klín vyjde s přířezem {pieça}, který je přiložen k hlavnímu dílu pláště. Zdá se mi, že je lepší stříhat pláště z raše s tímto přířezem, protože pak nemají podklíny {socamas}; ať se řídí tím, jak je to zde narýsováno. Podle valencijské vary je třeba šest var bez čtvrtiny[^1] a podle aragonské osm var bez čtvrtiny.[^2] Podle téhož střihu {traça} to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: Tak v tisku; 7⅓ kastilské vary odpovídají asi 6¾ vary valencijské, takže jde nejspíš o tiskovou chybu za „siete baras menos quarta“ (sedm var bez čtvrtiny).
+- n: 2
+  text: Přepočet pro Katalánsko tu chybí.

@@ -1,0 +1,112 @@
+id: p27v
+list: '[27] v'
+strana: verso
+sken: 62
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: V
+  cs: V
+- typ: seznam
+  de:
+  - Vasquiña de paño para muger. 153
+  - Dos vasquiñas juntas de raxa. 154
+  - Vasquiña de raxa. 155
+  - Vasquiña de seda. 156
+  - Otra vasquiña de seda lisa. 157
+  - Vasquiña de damasco, o terciopelo. 158
+  - Vasquiña de lanilla. 159
+  - Vasquiña de chamelote. 160
+  - Vasquiña y ropa de raxa para muger. 174
+  - Vasquiña, y ropa de estameña de Reus. 176
+  - Vasquiña y ropa de damasco, o cosa que tenga flores. 178
+  - Vasquiña, y ropa de terciopelo para muger. 179
+  - Vaquero de raxa para muger. 180
+  - Vasquiña de seda para niña. 186
+  - Otra de lo mismo. 186
+  - Vasquiña, ropa, y manteo de seda lisa para niña. 187
+  - Vaquero de terciopelo para niño, o niña. 188
+  - Otro de lo mismo. 188
+  cs:
+  - Svrchní sukně {Vasquiña} ze sukna pro ženu. 153
+  - Dvě svrchní sukně stříhané spolu z raše {raxa}. 154
+  - Svrchní sukně z raše. 155
+  - Hedvábná svrchní sukně. 156
+  - Jiná svrchní sukně z hladkého hedvábí. 157
+  - Svrchní sukně z damašku nebo sametu. 158
+  - Svrchní sukně z vlněné látky {lanilla}. 159
+  - Svrchní sukně z kamelotu {chamelote}. 160
+  - Svrchní sukně a svrchní šat {ropa} z raše pro ženu. 174
+  - Svrchní sukně a svrchní šat z reuského etamínu {estameña}. 176
+  - Svrchní sukně a svrchní šat z damašku nebo jiné látky s květy. 178
+  - Svrchní sukně a svrchní šat ze sametu pro ženu. 179
+  - Přepásaný šat {Vaquero} z raše pro ženu. 180
+  - Hedvábná svrchní sukně pro dívku. 186
+  - Jiná z téhož. 186
+  - |-
+    Svrchní sukně, svrchní šat a spodní sukně {manteo} z hladkého hedvábí pro dívku. 187
+  - Sametový přepásaný šat pro chlapce nebo dívku. 188
+  - Jiný z téhož. 188
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Tabla de traças extrauagantes de vestidos, assi de hombres, como de mugeres.
+  cs: Rejstřík zvláštních střihů oděvů, jak mužských, tak ženských.
+- typ: seznam
+  de:
+  - IVbones y ropillas. 216
+  - Ropillas, ferreruelos, y manteos. 217
+  - Ferreruelos de paño, y manteos de raxa. 218
+  - Manteos, y ferreruelos de raxa. 219
+  - Manteos, y ferreruelos de seda. 220
+  - Ferreruelos, y ropillas de seda, de paño, y de raxa. 221
+  - Ferreruelos y ropillas de seda, y chamelote, y capas de paño. 222
+  - Capas de paño, de raxa, y de seda. 223
+  - |-
+    Capas, y ropillas de paño, y de raxa, Ferreruelos, ropillas, y balon de paño. 224
+  - |-
+    Ferreruelos, ropillas, y calçones de raxa, seda, y chamelote, y sotanilla de paño, y de raxa. 225
+  - Sotana de raxa, de seda, y chamelote, manteos, y sotanas. 226
+  - Manteos, y sotanas de paño. Ferreruelos, y sotanillas de paño. 227
+  - Otras diuersas traças de diferentes trages. 228
+  - Manteos, y ropas de leuantar, assi Españolas, como Turcas. 229
+  - Medias lobas, y gauanes, assi de paño, como de seda. 230
+  - Ferreruelos, y gauanes de diferentes trages. 231
+  - Otros trages de diferentes ropas para hombres. 232
+  - Diferentes trages assi para hombres, como para mugeres. 233
+  - Vasquiñas de mugeres, y manteos, o faldellines de mugeres. 234
+  - Vestidos para mugeres de diferentes cosas. 235
+  - Otros vestidos de mugeres, de diferentes cosas. 236
+  cs:
+  - Kabátce {Iubones} a svrchní kabátce {ropillas}. 216
+  - Svrchní kabátce, krátké pláště {ferreruelos} a pláště {manteos}. 217
+  - Krátké pláště ze sukna a pláště z raše. 218
+  - Pláště a krátké pláště z raše. 219
+  - Pláště a krátké pláště z hedvábí. 220
+  - Krátké pláště a svrchní kabátce z hedvábí, ze sukna a z raše. 221
+  - |-
+    Krátké pláště a svrchní kabátce z hedvábí a z kamelotu a pláště {capas} ze sukna. 222
+  - Pláště ze sukna, z raše a z hedvábí. 223
+  - |-
+    Pláště a svrchní kabátce ze sukna a z raše; krátké pláště, svrchní kabátce a nabírané kalhoty {balon} ze sukna. 224
+  - |-
+    Krátké pláště, svrchní kabátce a kalhoty ke kolenům {calçones} z raše, hedvábí a kamelotu a krátká sutana {sotanilla} ze sukna a z raše. 225
+  - Sutana z raše, z hedvábí a z kamelotu, pláště a sutany. 226
+  - Pláště a sutany ze sukna. Krátké pláště a krátké sutany ze sukna. 227
+  - Další rozmanité střihy různých oděvů {trages}. 228
+  - |-
+    Pláště a domácí župany {ropas de leuantar}, jak španělské, tak turecké. 229
+  - |-
+    Polotaláry {Medias lobas} a pláště s kapucí {gauanes}, jak ze sukna, tak z hedvábí. 230
+  - Krátké pláště a pláště s kapucí různých oděvů. 231
+  - Další oděvy z různých svrchních šatů {ropas} pro muže. 232
+  - Různé oděvy jak pro muže, tak pro ženy. 233
+  - |-
+    Svrchní sukně {Vasquiñas} pro ženy a spodní sukně {manteos, o faldellines} pro ženy. 234
+  - Oděvy pro ženy z různých látek. 235
+  - Další oděvy pro ženy z různých látek. 236
+- typ: odstavec
+  de: Fin de la Tabla.
+  cs: Konec rejstříku.

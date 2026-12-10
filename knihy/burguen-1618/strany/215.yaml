@@ -1,0 +1,28 @@
+id: '215'
+list: '215'
+strana: recto
+sken: 277
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Traças extrauagantes de vestidos, ansi de hombres, como de mugeres.
+  cs: Střihy mimo řadu {Traças extrauagantes} – oděvy jak mužské, tak ženské[^1]
+- typ: odstavec
+  de: |-
+    Traças de cortes, traçadas y experimentadas por mi, las quales no estan estampadas en moldes, solo van por escrito, y el numero de las baras de cada vestido, o traça, assi de Valencia, Castilla, Aragon, y Cataluña, puestas por sus caracteres daran a entender lo que son las letras, y lo que quieren dezir. La declaracion de los quales es lo primero que se sigue.
+  cs: |-
+    Střihy {Traças} oděvů, mnou narýsované a vyzkoušené, které nejsou otištěny v nákresech {moldes}, nýbrž jsou uvedeny jen písemně; a počet var pro každý oděv či střih, jak podle valencijské, tak kastilské, aragonské a katalánské vary, zapsaný jejich značkami {caracteres}, ukáže, co ta písmena jsou a co znamenají. Jejich výklad následuje hned na prvním místě.
+- typ: odstavec
+  de: |-
+    Donde se hallaren estas letras iibb. quiere dezir dos baras menos dos dedos. Donde se hallaren qqq. son tres quartas. Donde estan bbm. son dos baras y media. Donde se hallaren sbbb. quiere dezir tres baras menos sesma. Si hallares miiiii. quiere dezir media bara y cinco dedos. Y donde hallares bbq. quiere dezir dos baras y quarta. Donde hallares bbbbd. quiere dezir quatro baras y dozauo. Y si acaso hallares Vb. quiere dezir seys baras. Y si hallares Xb. quiere dezir onze baras. Y si hallares bX. es nueue baras. Y assi por los caracteres que hallares conforme el numero que lleuaren de letras delante, o detras de las bb. o de las XX. o de las VV. y otras que vuiere mas, o menos, lo entenderas por mas, o menos baras, quartas, tercias, dedos, sesmas, dozauos, deziseysauos, ochauos, o lo que fuere.
+  cs: |-
+    Kde se najdou tato písmena iibb., znamená to dvě vary bez dvou prstů. Kde se najde qqq., jsou to tři čtvrtě. Kde stojí bbm., jsou to dvě a půl vary. Kde se najde sbbb., znamená to tři vary bez šestiny. Najdeš-li miiiii., znamená to půl vary a pět prstů. A kde najdeš bbq., znamená to dvě vary a čtvrt. Kde najdeš bbbbd., znamená to čtyři vary a dvanáctinu. A najdeš-li snad Vb., znamená to šest var. A najdeš-li Xb., znamená to jedenáct var. A najdeš-li bX., je to devět var. A tak podle značek, které najdeš, podle počtu písmen, jež stojí před nebo za bb., XX., VV. a dalšími, ať jich je více, či méně, to pochopíš jako více či méně var, čtvrtí, třetin, prstů, šestin, dvanáctin, šestnáctin, osmin nebo čehokoli jiného.[^2]
+poznamky:
+- n: 1
+  text: |-
+    „Extrauagantes“ – střihy stojící mimo hlavní, vyobrazenou řadu knihy (fol. 1–213); jsou uvedeny jen slovně se šiframi spotřeby a hlavních rozměrů.
+- n: 2
+  text: |-
+    Pravidlo šifry: b = 1 vara, m = ½, q = ¼, t = ⅓, s = ⅙, o = ⅛, d = 1/12, i = 1 prst (1/48 vary), V = 5, X = 10 var; písmena stojící před písmenem nejvyšší hodnoty se odečítají, písmena za ním se přičítají (iibb. = 2 vary bez 2 prstů, bX. = 9 var, Xb. = 11 var).

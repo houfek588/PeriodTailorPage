@@ -1,0 +1,21 @@
+id: 089
+list: '89'
+strana: recto
+sken: 151
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa Española de damasco de leuantar. ✠ bXt. | tt.
+  cs: |-
+    Španělský domácí župan {Ropa Española … de leuantar} z damašku (bXt. = 9⅓ vary | tt. = ⅔ vary)
+- typ: obrazek
+  soubor: str_151_obr_1_ropa_espanola_damasco.jpg
+  popis: |-
+    Střihový plán španělského domácího županu na damašku šíře ⅔ vary přeloženém na polovinu (fol. 89): vlevo přední díly, přední klíny a rukávy, vpravo díly límce, zadní díly a zadní klíny; tečkované trojúhelníky s písmeny A a B, šrafované plochy jsou odpad. Šifry: BTT (1⅔ vary – délka županu), BT (1⅓ vary), BO (1⅛ vary), TT (⅔ vary), S (⅙ vary), O (⅛ vary). Pod plánem měřítko, pod textem ozdobné vinětky.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de damasco, que tenga de bara de Castilla nueue baras y tercia, y de largo bara y dos tercias, es necessario trastocar este dicho damasco, y metelle a flores si flores tuuiere, y doblar la mitad de las baras sobre la otra mitad, y apuntar la vna con la otra, y de la parte de nuestra mano yzquierda salen los quartos delanteros, cuchillos delanteros, y mangas, trasera de collar, quartos traseros, cuchillos traseros, y delanteros de collar, y de los medios salen recaudos para esta dicha ropa. Lleua de seda de bara de Valencia ocho baras media y dos dedos: y de Aragon diez baras menos tercia: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta traça.
+  cs: |-
+    Pro vystřižení tohoto damaškového županu, na který je třeba po kastilské vaře devět var a třetinu a jenž má na délku varu a dvě třetiny, je nutné tento damašek obrátit {trastocar}, srovnat ho podle květů, má-li květy, přeložit polovinu var přes druhou polovinu a obě vrstvy k sobě přistehovat. Po naší levé ruce vycházejí přední díly {quartos delanteros}, přední klíny {cuchillos} a rukávy, zadní díl límce {collar}, zadní díly {quartos traseros}, zadní klíny a přední díly límce a ze zbytků uprostřed drobné díly a doplňky {recaudos} pro tento župan. Podle valencijské vary je hedvábí třeba osm var, půl a dva prsty, podle aragonské deset var bez třetiny a pro Katalánsko o polovinu méně než aragonských var. A podle tohoto střihu {traça} to vyjde při kterékoli z uvedených var.

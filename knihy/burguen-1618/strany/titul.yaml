@@ -1,0 +1,42 @@
+id: titul
+list: '[1] r'
+strana: recto
+sken: 9
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: GEOMETRIA, Y TRAÇA PERTENECIENTE AL OFICIO DE SASTRES.
+  cs: GEOMETRIE A STŘIH PŘÍSLUŠEJÍCÍ K ŘEMESLU KREJČOVSKÉMU.[^1]
+- typ: odstavec
+  de: |-
+    Donde se contiene el modo y orden de cortar todo genero de vestidos Españoles, y algunos Franceses, y Turcos, sacandolos de qualquier ancharia de tela, assi por la bara de Castilla, como por la de Valencia, Aragon, y Cataluña.
+  cs: |-
+    Kde je obsažen způsob a postup, jak stříhat všechny druhy španělských oděvů a některé francouzské a turecké, a jak je vykrojit z látky jakékoli šíře, a to podle vary {bara} kastilské i podle valencijské, aragonské a katalánské.
+- typ: odstavec
+  de: |-
+    POR FRANCISCO DE LA ROCHA BVRGVEN, Frances, natural del Condado de Champaña, vezino y habitador de la Ciudad de Valencia de Aragon: Maestro examinado assi en ella, como en la Corte, y Villa de Madrid.
+  cs: |-
+    SEPSAL FRANCISCO DE LA ROCHA BURGUEN, Francouz, rodák z hrabství Champagne, měšťan a obyvatel města Valencie Aragonské, zkoušený mistr jak v tomto městě, tak u dvora a v městě Madridu.
+- typ: odstavec
+  de: |-
+    AL ILLVSTRISSIMO SEÑOR DON ANDRES Roig Cauallero del habito de nuestra Señora de Montesa, y San Iorge de Alfama, Comendador de Silla, del Consejo de su Magestad, y su Vicecanceller en los Reynos de la Corona de Aragon.
+  cs: |-
+    NEJJASNĚJŠÍMU PÁNU DONU ANDRÉSOVI ROIGOVI, rytíři řádu Panny Marie z Montesy a svatého Jiří z Alfamy, komturu ze Silly, členu Rady Jeho Veličenstva a jeho místokancléři v královstvích Aragonské koruny.
+- typ: obrazek
+  soubor: str_009_obr_1_erb_roig.jpg
+  popis: |-
+    Erb dona Andrése Roiga, jemuž je kniha věnována: štít v kartuši se svitky, nad ním koruna. Štít je polcený; v heraldicky pravé (levé) polovině, lemované kvádrovaným okrajem, je slunce s lidskou tváří a ruka držící jakousi hůl či žezlo, levá (pravá) polovina je dělená – nahoře věž a šikmé pruhy, dole strom pod třemi půlměsíci. Po stranách erbu je vysázeno „Año 1618.“ Na tyto figury (ruka, slunce, věž) naráží [[p05v|báseň Juana Baptisty Roiga]].
+- typ: odstavec
+  de: Año 1618.
+  cs: Léta 1618.
+- typ: odstavec
+  de: |-
+    Con priuilegio de Castilla, y Aragon. EN VALENCIA, Por Pedro Patricio Mey, junto a S. Martin. Acosta del mismo Autor.
+  cs: |-
+    S privilegiem kastilským a aragonským. VE VALENCII vytiskl Pedro Patricio Mey u kostela sv. Martina. Nákladem samého autora.
+poznamky:
+- n: 1
+  text: |-
+    Na titulním listu je vlevo dole razítko královské knihovny (BIBLIOTHECAE REGIAE, dnešní BnF) a pod rámečkem rukopisný vlastnický přípis licenciáta Diega de Colmenares.

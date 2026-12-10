@@ -1,0 +1,20 @@
+id: '207'
+list: '207'
+strana: recto
+sken: 269
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Tunicela de paño para frayle de la orden de S. Geronymo. bbbbt. | bb.
+  cs: Tunicela {Tunicela} ze sukna {paño} pro bratra řádu sv. Jeronýma (bbbbt. = 4⅓ vary | bb. = 2 vary)
+- typ: obrazek
+  soubor: str_269_obr_1_tunicela_geronymo.jpg
+  popis: |-
+    Střihový plán jeronymitské tunicely ze sukna šíře 2 vary rozprostřeného podélně: vlevo hlavní díl s klíny od okrajů (šifra BTT = 1⅔ vary, délka tunicely), vpravo rukávy. Další šifry ve fraktuře: BO, OB, S, ms; písmena a, B. Šrafované plošky jsou zbytky, pod plánem měřítko – tři vyobrazené vary (kastilská, valencijská, aragonská).
+- typ: odstavec
+  de: |-
+    Para cortar esta tunicela de paño para frayle Geronymo, que tenga de bara de Castilla quatro baras y tercia, y de largo bara y dos tercias, es necessario tender el paño a lo largo, y de la parte de nuestra mano yzquierda sale el arbol, y de las orillas salen los cuchillos, y debaxo del arbol salen las mangas, aquella buelta de la boca manga se ha de doblar toda azia dentro, de modo que la manga no viene a tener cuello. Lleua de paño de bara de Valencia quatro baras y dos dedos: y de bara de Aragon quatro baras y media: y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de las dichas baras por esta misma traça.
+  cs: |-
+    Chceme-li ustřihnout tuto tunicelu ze sukna pro jeronymitského bratra, na niž podle kastilské vary připadají čtyři vary a třetina a jejíž délka je vara a dvě třetiny, je třeba rozprostřít sukno podélně. Po naší levé ruce vyjde hlavní díl {arbol}, od okrajů klíny a pod hlavním dílem rukávy; onen přesah u ústí rukávu se celý zahne dovnitř, takže rukáv nemá žádný ohrnutý límec. Sukna spotřebuje podle valencijské vary čtyři vary a dva prsty, podle aragonské vary čtyři a půl vary a pro Katalánsko o polovinu méně než aragonských var. Podle téhož střihu to vyjde při kterékoli z uvedených var.

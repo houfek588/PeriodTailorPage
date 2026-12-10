@@ -1,0 +1,24 @@
+id: 095
+list: '95'
+strana: recto
+sken: 157
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Media loba de raxa para clerigo. ✠ Vbd. | btt.
+  cs: Polotalár {Media loba} z raše {raxa} pro duchovního (Vbd. = 6 1/12 vary | btt. = 1⅔ vary)
+- typ: obrazek
+  soubor: str_157_obr_1_media_loba_raxa_clerigo.jpg
+  popis: |-
+    Střihový plán polotaláru z raše pro duchovního na látce šíře 1⅔ vary (spotřeba 6 1/12 vary). Zleva zadní díl (A) s tečkovanou linií, rukáv (T), přední díl (B) a límec, vpravo klíny a podklíny (C, T, SB) a další díl (A); zbytky látky šrafované. Šifra qbbii (1¾ vary a 2 prsty) odpovídá délce polotaláru z textu; další šifry rozměrů dílů (sbbb, btt, sb). Pod plánem měřítko – tři vyobrazené vary (viz [[023|fol. 23]]) označené C, B, A.
+- typ: odstavec
+  de: |-
+    Para cortar esta media loba de raxa, que tenga de bara de Castilla seys baras y dozauo, y de largo dos baras y dos dedos menos quarta, es necessario tender la raxa a lo largo, y de la parte de nuestra mano yzquierda sale la trasera de esta media loba, y debaxo sale la delantera, y dentro los lados sale el cuello, y debaxo la delantera salen las mangas, y debaxo las mangas salen los cuchillos grandes de la trasera, y de las orillas salen los cuchillos delanteros, y recuchillos de la trasera; y de los medios salen recaudos para dicha media loba. Tiene de paño de bara de Valencia cinco baras y media : y de bara de Aragon seys baras quarta y ochauo : y de Cataluña la metad menos de las baras de Aragon. Y saldra de qualquiera de dichas baras por esta misma traça.
+  cs: |-
+    Pro vystřižení tohoto polotaláru z raše, na který je třeba po kastilské vaře šest var a dvanáctina a který je dlouhý dvě vary a dva prsty bez čtvrtiny, je nutné rozprostřít raš podélně. Na straně po naší levé ruce vyjde zadní díl tohoto polotaláru, pod ním přední díl, v bočních výkrojích límec, pod předním dílem rukávy, pod rukávy velké klíny zadního dílu, od okrajů látky přední klíny a podklíny {recuchillos} zadního dílu a ze zbytků mezi díly drobné díly pro tento polotalár. Podle valencijské vary je sukna[^1] třeba pět var a půl, podle aragonské šest var, čtvrt a osminu a pro Katalánsko o polovinu méně než aragonských var. Podle tohoto téhož střihu to vyjde při kterékoli z uvedených var.
+poznamky:
+- n: 1
+  text: |-
+    Tisk zde píše „Tiene de paño“ (sukna), ačkoli jde o střih z raše – patrně formule přenesená z předchozího listu.
