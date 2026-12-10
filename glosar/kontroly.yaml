@@ -2,7 +2,7 @@
 # Obecné (strukturální) kontroly glosáře platí vždy; tyto jen hlídají, aby se přijatá rozhodnutí nevrátila.
 
 # jazykové vrstvy glosar/jazyky/<jazyk>.yaml, které musí existovat a mít neprázdné `tvary`
-jazykove_vrstvy: [es]
+jazykove_vrstvy: [es, fr]
 
 # id hesla v glosar/zaklad.yaml → očekávané české heslo
 hesla: {}

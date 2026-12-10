@@ -1,0 +1,91 @@
+id: '015'
+list: '15'
+strana: recto
+sken: 21
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    transporter sur le sujet même ; c'est pourquoi on a dessiné les trois Figures A B C, Pl. 4, sur lesquelles les mesures sont marquées aux endroits où le Tailleur les prend.
+  cs: |-
+    přenést jej přímo na postavu; proto jsme nakreslili tři obrázky A, B, C na [[tab-04|tab. 4]], na nichž jsou míry vyznačeny v místech, kde je krejčí bere.
+- typ: nadpis
+  uroven: 3
+  de: Pl. 4, Fig. A, pour le justaucorps.
+  cs: Tab. 4, obr. A, pro justaucorps.
+- typ: seznam
+  de:
+  - a, Quarrure de derriere.
+  - bb, Quarrure de devant.
+  - cc, Grosseur du haut du corps.
+  - g, Grosseur du milieu du corps passant sous les bras.
+  - h, Grosseur du bas du corps.
+  - d, Grosseur du bras.
+  - ee, Longueur du bras jusqu'au coude.
+  - ff, Longueur de tout le bras.
+  - mm, Longueur de la taille.
+  - ii, Longueur jusqu'à la poche du justaucorps.
+  - l, Longueur du devant du justaucorps.
+  - p, Longueur du derriere du justaucorps.
+  cs:
+  - a, Šíře zad {Quarrure de derriere}.
+  - bb, Šíře předku.
+  - cc, Obvod horní části trupu.
+  - g, Obvod středu trupu, vedený pod pažemi.
+  - h, Obvod dolní části trupu.
+  - d, Obvod paže.
+  - ee, Délka paže k lokti.
+  - ff, Délka celé paže.
+  - mm, Délka do pasu {taille}.
+  - ii, Délka ke kapse justaucorpsu.
+  - l, Délka předního dílu justaucorpsu.
+  - p, Délka zadního dílu justaucorpsu.
+- typ: nadpis
+  uroven: 3
+  de: Fig. B, pour la veste.
+  cs: Obr. B, pro vestu {veste}.
+- typ: odstavec
+  de: |-
+    Les mesures se prennent comme pour le justaucorps, mais un peu plus justes pour la veste dans toutes ses proportions, c'est-à-dire qu'au justaucorps on ne porte la mesure que jusqu'au bout des boutonnieres en devant, & que les mêmes mesures doivent aller jusqu'au bord de la veste ; il ne reste plus qu'à prendre sa longueur jusqu'à la poche.
+  cs: |-
+    Míry se berou jako u justaucorpsu, u vesty však ve všech rozměrech o něco těsněji; to znamená, že u justaucorpsu se míra vpředu přikládá jen ke konci knoflíkových dírek, kdežto tytéž míry vesty musí sahat až k jejímu okraji. Zbývá už jen vzít její délku ke kapse.
+- typ: seznam
+  de:
+  - o, Longueur de la veste.
+  - n, Longueur jusqu'à la poche.
+  cs:
+  - o, Délka vesty.
+  - n, Délka ke kapse.
+- typ: nadpis
+  uroven: 3
+  de: Fig. C, pour la culotte.
+  cs: Obr. C, pro kalhoty ke kolenům {culotte}.
+- typ: seznam
+  de:
+  - q, Le tour de la ceinture.
+  - r, Le haut de la cuisse.
+  - s, Le milieu de la cuisse.
+  - t, La grosseur au genou.
+  - u, La longueur de la culotte.
+  cs:
+  - q, Obvod pasu.
+  - r, Horní část stehna.
+  - s, Půlka stehna.
+  - t, Obvod u kolena.
+  - u, Délka kalhot.
+- typ: nadpis
+  uroven: 1
+  de: CHAPITRE VIII. Tracer sur le Bureau.
+  cs: KAPITOLA VIII. Rozkreslování na stříhacím stole.
+- typ: odstavec
+  de: |-
+    Avant de décrire la maniere de tracer à la craie & de tailler tout vêtement, il est bon d'observer préalablement que parmi les étoffes qui servent à l'habillement, plusieurs étant de largeurs différentes, on pourroit être embarrassé de savoir la quantité d'aunes que l'on doit employer, si on n'avoit pas une regle générale de proportion de laquelle on puisse partir pour connoître ce qu'il faut d'étoffe de plus ou de moins sur la longueur, relativement à sa largeur. Cette regle est tirée du Livre de Benoît Boulay, dont il est parlé dans l'Avant-propos. Il dit que « s'il manque deux doigts ou environ, c'est-à-dire, un pouce & demi sur une aune de large, ce sera une diminution d'un demi quart sur trois aunes ; qu'ainsi si on a besoin de trois aunes de long sur une aune de large, & que l'étoffe ait un pouce & demi moins de l'aune sur sa largeur, on sera obligé de rapporter ce pouce & demi sur la longueur, & de prendre trois aunes demi quart de long ; enfin il faut ajouter en longueur ce qui manque en largeur. »
+  cs: |-
+    Než popíšeme, jak se každý oděv rozkresluje {tracer} křídou a stříhá, je dobré předem upozornit, že látky, z nichž se šijí oděvy, mají mnohdy různou šíři, a nebylo by snadné určit, kolik loktů {aunes} je jich třeba, kdybychom neměli obecné pravidlo úměrnosti, z něhož lze vyjít a zjistit, o kolik látky je třeba na délce přidat nebo ubrat podle její šíře. Toto pravidlo je převzato z knihy Benoîta Boulaye, o níž byla řeč v [[003|předmluvě]]. Boulay říká: „Chybějí-li asi dva prsty, to jest palec a půl, na šíři jednoho lokte, bude to úbytek půl čtvrti na třech loktech; potřebujeme-li tedy tři lokty délky při šíři jednoho lokte a látka je o palec a půl užší než loket, musíme ten palec a půl přenést na délku a vzít tři lokty a půl čtvrti délky; zkrátka je třeba přidat na délce, co chybí na šíři.“
+- typ: odstavec
+  de: |-
+    Le Tailleur étant muni de sa mesure & de l'étoffe qu'il va employer, il
+  cs: |-
+    Když má krejčí po ruce svou míru a látku, kterou bude zpracovávat,

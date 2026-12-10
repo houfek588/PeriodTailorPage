@@ -1,0 +1,95 @@
+id: 058
+list: '58'
+strana: verso
+sken: 64
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - d, Profil du dehors d'une culotte.
+  - 1, Le point devant.
+  - 2, Le point de côté.
+  - 3, L'arriere-point.
+  - 4, Le point lacé.
+  - 5, Le point à rabattre sur la main.
+  - 6, Le point à rabattre sous la main.
+  - 7, Le point à rentraire.
+  - 8, Le point croisé.
+  - r, Le point coulé.
+  - t, Le point de boutonniere.
+  - s, Le point de bride.
+  cs:
+  - d, Obrys vnější strany kalhot {culotte}.
+  - 1, Přední steh {point devant}.
+  - 2, Boční steh {point de côté}.
+  - 3, Zadní steh {arriere-point}.
+  - 4, Šněrovaný steh {point lacé}.
+  - 5, Přehýbací steh nad rukou {point à rabattre sur la main}.
+  - 6, Přehýbací steh pod rukou {point à rabattre sous la main}.
+  - 7, Zapošívací steh {point à rentraire}.
+  - 8, Křížový steh {point croisé}.
+  - r, Protahovaný steh {point coulé}.
+  - t, Dírkový steh {point de boutonniere}.
+  - s, Uzávěrkový steh {point de bride}.
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE VI.
+  cs: TABULE [[tab-06|VI]].
+- typ: odstavec
+  de: |-
+    La Vignette représente un Tailleur d'habits qui prend la mesure, un autre qui coupe un habit sur le bureau, quatre garçons qui cousent sur l'établi ; & un Boursier-Culottier qui frappe avec son maillet sur les coutures d'une culotte de peau posée sur sa buisse.
+  cs: |-
+    Viněta {Vignette} představuje pánského krejčího {Tailleur d'habits}, který bere míru, jiného, který na stříhacím stole {bureau} stříhá oblek {habit}, čtyři tovaryše {garçons}, kteří šijí na pracovním stole {établi}, a vačkáře-kalhotáře {Boursier-Culottier}, který paličkou tluče na švy kožených kalhot {culotte de peau} položených na podložce {buisse}.
+- typ: seznam
+  de:
+  - A, Le carreau.
+  - B, La craquette.
+  - C, Le billot.
+  - EE, Le patira.
+  - e, Le marquoir.
+  - g, Le couteau à baleine.
+  - h, Le poinçon.
+  - f, Le poussoir.
+  cs:
+  - A, Krejčovská žehlička {carreau}.
+  - B, Drážkovaná podložka {craquette}.
+  - C, Špalík {billot}.
+  - EE, Žehlicí podložka {patira}.
+  - e, Rýsovátko {marquoir}.
+  - g, Nůž na kostice {couteau à baleine}.
+  - h, Bodec {poinçon}.
+  - f, Zasouvadlo {poussoir}.
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE VII.
+  cs: TABULE [[tab-07|VII]].
+- typ: seznam
+  de:
+  - Fig. I. Justaucorps, veste & culotte tracés sur le drap.
+  - Fig. II. & 2eme II. Habit, veste & culotte sur le velours.
+  - Fig. III. Justaucorps seul sur le drap.
+  - Fig. IV. Veste seule, idem.
+  - Fig. V. Culotte seule, idem.
+  - Fig. VI. La mesure de l'habit complet.
+  cs:
+  - Obr. I. Justaucorps, vesta {veste} a kalhoty rozkreslené na suknu {drap}.
+  - Obr. II. a 2. II. Kabát, vesta a kalhoty na sametu {velours}.
+  - Obr. III. Samotný justaucorps na suknu.
+  - Obr. IV. Samotná vesta, rovněž na suknu.
+  - Obr. V. Samotné kalhoty, rovněž na suknu.
+  - Obr. VI. Míra úplného obleku {habit complet}.
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE VIII.
+  cs: TABULE [[tab-08|VIII]].
+- typ: seznam
+  de:
+  - Fig. I. Traces de la roquelaure sur le drap.
+  - Fig. II. Traces de la redingotte, idem.
+  - Fig. III. Traces de la soutane, idem.
+  cs:
+  - Obr. I. Rozkreslení {Traces} rokloru {roquelaure} na suknu.
+  - Obr. II. Rozkreslení redingotu {redingotte}, rovněž na suknu.
+  - Obr. III. Rozkreslení sutany {soutane}, rovněž na suknu.

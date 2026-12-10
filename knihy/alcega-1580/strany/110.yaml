@@ -1,0 +1,29 @@
+id: '110'
+list: '59'
+strana: recto
+sken: 110
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Manto de capitulo de seda para Comendadores de la orden de Calatraua. ✠ |xbbbm |tt|
+  cs: |-
+    Hedvábný kapitulní plášť {Manto de capitulo} pro komtury {Comendadores} řádu z Calatravy (xbbbm = 13 1/2 vary | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-110.jpg
+  popis: |-
+    Střihový plán hedvábného kapitulního pláště pro komtury řádu z Calatravy na rozkládacím listu; hedvábí široké 2/3 vary (spotřeba 13 1/2 vary) v jedné vrstvě. Vlevo první pruh látky (A, A), přeložený, se šiframi bb (2 vary, délka vpředu) a bbtt (2 2/3 vary, délka vzadu); dále druhý a třetí pruh (B, B), oddělené tečkovanými čarami, a vpravo čtvrtý pruh s obloukem obvodu a přiloženým přířezem; u spodního okraje dvě značky „ↄ“. Šrafované plošky jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este manto de capitulo para Comendadores de la orden de Calatraua, se entendera que estos mantos desta orden se cortan de la misma suerte, que vn manto de vna muger, y no tiene mas que vn manto, y ansi se entendera, que esta tela esta senzilla a vna hoja, excepto el primer paño del dicho manto que esta doblado de la misma manera que se dobla quando se corta vn manto de muger. Por tanto se a de aduertir, que el primer paño que esta en la parte de nuestra mano yzquierda, que tiene dos baras de largura por delante, esta doblado, y toda la demas seda de que se cortan las camas esta senzilla, por manera, que despues de auer cortado el primer paño del manto, se cortara el segundo paño, y luego se cortara el tercero paño, y en la parte de nuestra mano derecha, se cortara el quarto paño, el qual lleua vna pieça, y esta pieça sale arrimada a este paño postrero. Lleua de largo este manto per la delantera dos baras, y de largo por detras lleua dos baras y dos tercias. Y entran en este manto de seda treze baras y media, y si pareciere al official que este manto cortare que es corto, o tiene poca falda, lo hara a la voluntad del dueño para quien vuiere de ser, echandole mas largo, o corto, conforme se le pidan, porque aqui se pone solo la traça para dar a entender como se a de cortar, porque todos los mantos desta orden se cortan y hazen desta manera, excepto que vnos quieren mayor falda, y otros la quieren menor, por tanto se a de tomar el parecer del dueño, para quien vuiere de ser este manto, el qual a de yr apuntado por la delantera, y en medio. La delantera del pecho a de lleuar vn habito pegado de la misma orden. A se de entender, que estos mantos an de ser blancos, y de ordinario se suelen hazer de vn burato blanco.
+  cs: |-
+    Ke stříhání tohoto kapitulního pláště pro komtury řádu z Calatravy je třeba vědět, že pláště tohoto řádu se stříhají stejně jako ženský plášť {manto de … muger} a nejsou ničím jiným než takovým pláštěm. Proto je třeba rozumět, že tato látka leží rozložená v jedné vrstvě {senzilla a vna hoja}, kromě prvního pruhu {paño}[^1] pláště, který je přeložen stejně, jako se překládá při stříhání ženského pláště. Je tedy třeba upozornit, že první pruh, který leží po naší levé ruce a je vpředu dlouhý dvě vary, je přeložený, kdežto všechno ostatní hedvábí, z něhož se stříhají boční klíny {camas}, leží v jedné vrstvě. Když je tedy první pruh pláště ustřižen, ustřihne se druhý pruh, potom třetí a po naší pravé ruce čtvrtý pruh, který má přířez {pieça}; ten vychází přiložený k tomuto poslednímu pruhu. Plášť je vpředu[^2] dlouhý dvě vary a vzadu dvě vary a dvě třetiny. Na tento plášť padne třináct a půl vary hedvábí. Zdá-li se krejčímu {official}, který plášť stříhá, že je krátký nebo má malou vlečku {falda}, udělá jej podle přání nositele, pro něhož má být, delší nebo kratší, jak se po něm žádá; zde je totiž uveden jen střih, aby bylo vidět, jak se má stříhat. Všechny pláště tohoto řádu se stříhají a šijí tímto způsobem, jen někdo chce větší vlečku a jiný menší; proto se má vyžádat mínění nositele, pro něhož má plášť být. Vpředu a uprostřed má být sešitý stehy. Na prsou vpředu má mít přišitý odznak {habito} téhož řádu. Je třeba vědět, že tyto pláště mají být bílé a obvykle se dělají z bílého burátu {burato}.[^3]
+poznamky:
+- n: 1
+  text: „Paño“ zde neznamená sukno, nýbrž pruh látky v celé šíři (plášť se skládá ze čtyř pruhů hedvábí).
+- n: 2
+  text: V tisku „per la delantera“ místo „por la delantera“.
+- n: 3
+  text: Několik písmen v řádcích textu (de la, de aduertir, segundo, dos tercias, traça, apuntado) je skryto ve hřbetu rozkládacího listu; přepis je doplňuje podle smyslu.

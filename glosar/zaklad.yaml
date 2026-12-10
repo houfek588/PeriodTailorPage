@@ -1,6 +1,3 @@
-# Sdílený pojmový glosář (1. vrstva – viz GLOSAR.md).
-# Jazykové tvary originálu jsou v glosar/jazyky/<jazyk>.yaml, knižní specifika v knihy/<slug>/glosar.yaml.
-
 kategorie:
   odevy: Oděvy
   dily: Části oděvu
@@ -11,6 +8,15 @@ kategorie:
   osoby: Osoby
   mista: Místa a národy
 hesla:
+- id: abanillos
+  cs: prostřihávané proužky (abanillos)
+  kategorie: dily
+  pozn: |-
+    Abanillos – proužky (pruhy) látky na rukávech nebo ramenou, význam nejistý.
+- id: albornoz
+  cs: albornoz
+  kategorie: odevy
+  pozn: Albornoz – plášť s kápí maurského střihu (burnus).
 - id: anaskot
   cs: anaskot
   kategorie: latky
@@ -42,11 +48,48 @@ hesla:
   hledat:
   - \bbalandr\w*
   pozn: Balandrán – volný svrchní plášť s rukávy (např. duchovních).
+- id: barchet
+  cs: barchet
+  kategorie: latky
+  pozn: Futaine – barchet, lněno-bavlněná tkanina s počesaným rubem.
+- id: baret
+  cs: baret
+  kategorie: odevy
+- id: bazin
+  cs: bazin
+  kategorie: latky
+  pozn: Bazin – keprový barchet (bavlněná nebo lněno-bavlněná tkanina).
 - id: bocni-klin
   cs: boční klín
   kategorie: dily
   pozn: |-
     Cama – boční klín pláště nebo sukně (rozšíření do kruhu); odlišný od klínu (cuchillo).
+- id: bocni-steh
+  cs: boční steh
+  kategorie: strih
+  pozn: Point de côté – šikmý steh přes okraj (kap. VI, č. 2).
+- id: bodec
+  cs: bodec
+  kategorie: remeslo
+  pozn: Poinçon – bodec na propichování oček.
+- id: boky
+  cs: boky
+  kategorie: dily
+  pozn: Cadera – boky; u sukní „ancho de cadera“ = šíře v bocích.
+- id: bukram
+  cs: bukram
+  kategorie: latky
+  pozn: |-
+    Bougran – tužené plátno ze starých prostěradel nebo plachtoviny napuštěné klovatinou (Garsault, s. 24, pozn.).
+- id: burat
+  cs: burát
+  kategorie: latky
+  pozn: Burato – lehká vlněná nebo hedvábná tkanina (burát).
+- id: busk
+  cs: busk
+  kategorie: dily
+  pozn: |-
+    Busc – plochá výztuha (kostice, dřevo, kov) zasunutá vpředu do šněrovačky.
 - id: cana
   cs: cana
   kategorie: miry
@@ -54,11 +97,18 @@ hesla:
   - \bcan(a|y)\b
   pozn: |-
     Cana – katalánská délková míra; Burguen počítá pro Katalánsko polovinu aragonských var.
+- id: cepec
+  cs: čepec
+  kategorie: odevy
 - id: cesky-plast
   cs: český plášť
   kategorie: odevy
   pozn: |-
     Bohemio – krátký plášť s rukávy a límcem („český“), dvorská móda 16. stol.
+- id: cipy
+  cs: cípy
+  kategorie: dily
+  pozn: Chías – cípy (pruhy) na kápi smutečních a duchovních plášťů.
 - id: cordellate
   cs: cordellate
   kategorie: latky
@@ -77,6 +127,10 @@ hesla:
   kategorie: latky
   hledat:
   - \bdamaš\w*
+- id: dirkovy-steh
+  cs: dírkový steh
+  kategorie: strih
+  pozn: Point de boutonniere – obšívací steh knoflíkové dírky.
 - id: dlan
   cs: dlaň
   kategorie: miry
@@ -99,12 +153,27 @@ hesla:
   cs: dvanáctina
   kategorie: miry
   pozn: Dozavo – dvanáctina vary (4 prsty).
+- id: dvorsky-odev
+  cs: slavnostní dvorský oděv
+  kategorie: odevy
+  pozn: |-
+    Grand habit – slavnostní dvorský oděv dam (šněrovačka, sukně dvorských šatů s vlečkou).
 - id: etamin
   cs: etamín
   kategorie: latky
   hledat:
   - \betamín\w*
   pozn: Estameña – řídká vlněná tkanina z česané příze (řeholní oděvy).
+- id: frak
+  cs: frak
+  kategorie: odevy
+  pozn: |-
+    Fraque – lehký, přiléhavější kabát s malým límcem, novinka 18. stol. (předchůdce fraku).
+- id: galente
+  cs: kružidlový oblouk (galente)
+  kategorie: strih
+  pozn: |-
+    Galente – zaoblení (oblouk) dolního okraje či průkrčníku v Alcegových plánech; význam nejistý, u Burguena překládáno i „výstupek“.
 - id: galerilla
   cs: galerilla
   kategorie: odevy
@@ -114,11 +183,17 @@ hesla:
   kategorie: odevy
   hledat:
   - \bhábit\w*
+- id: hacek
+  cs: háček
+  kategorie: dily
 - id: hedvabi
   cs: hedvábí
   kategorie: latky
   hledat:
   - \bhedváb\w*
+- id: hladitko
+  cs: hladítko
+  kategorie: remeslo
 - id: hlavni-dil
   cs: hlavní díl
   kategorie: dily
@@ -132,6 +207,15 @@ hesla:
 - id: hrube-sukno
   cs: hrubé sukno (sayal)
   kategorie: latky
+- id: jedna-vrstva
+  cs: v jedné vrstvě
+  kategorie: strih
+  pozn: A vna hoja / senzilla – látka rozložená v jedné vrstvě (nepřeložená).
+- id: justaucorps
+  cs: justaucorps
+  kategorie: odevy
+  pozn: |-
+    Justaucorps – přiléhavý mužský kabát po kolena se šosy, kapsami s patkami a manžetami; hlavní díl úplného obleku (habit complet) 17.–18. stol. V češtině ponecháno (skloňuje se: justaucorpsu).
 - id: kabatec
   cs: kabátec
   kategorie: odevy
@@ -147,6 +231,17 @@ hesla:
   hledat:
   - \bkabátečník\w*
   pozn: Jubetero – řemeslník šijící kabátce (jubones).
+- id: kabatek-juste
+  cs: kabátek (juste)
+  kategorie: odevy
+  pozn: Juste – přiléhavý ženský kabátek s rukávy, nošený se sukní.
+- id: kabatek-sayuelo
+  cs: kabátek (sayuelo)
+  kategorie: odevy
+  pozn: Sayuelo – ženský (dívčí) kabátek k šatům.
+- id: kalhotar
+  cs: kalhotář
+  kategorie: remeslo
 - id: kalhoty-ke-kolenum
   cs: kalhoty ke kolenům
   kategorie: odevy
@@ -158,6 +253,15 @@ hesla:
   - \bkamelot\w*
   pozn: |-
     Chamelote – kamelot, tkanina z velbloudí nebo kozí srsti, často s hedvábím.
+- id: kamizola
+  cs: kamizola
+  kategorie: odevy
+  pozn: |-
+    Camisole, gilet – krátká vesta s rukávy nebo bez nich, nošená pod vestou nebo přes košili.
+- id: kanava
+  cs: kanava
+  kategorie: latky
+  pozn: Canevas – pevné režné plátno, podklad šněrovaček.
 - id: kape
   cs: kápě
   kategorie: odevy
@@ -169,6 +273,11 @@ hesla:
   kategorie: dily
   hledat:
   - \bkápičk\w*
+- id: kapitulni-plast
+  cs: kapitulní plášť
+  kategorie: odevy
+  pozn: |-
+    Manto de capitulo – plášť komturů rytířských řádů (sv. Jana, sv. Jakuba) nošený při kapitule a přijímání.
 - id: kapot
   cs: kapot
   kategorie: odevy
@@ -176,6 +285,10 @@ hesla:
   - \bkapot\w*
   pozn: |-
     Capote – plášť s kapucí, cestovní a do nečasu; capote de galera = galejní kapot.
+- id: kapsa
+  cs: kapsa
+  kategorie: dily
+  pozn: Poche – kapsa (pytlík z pevného plátna všitý pod patku).
 - id: kapuce
   cs: kapuce
   kategorie: odevy
@@ -204,13 +317,49 @@ hesla:
   kategorie: odevy
   pozn: |-
     Cuera – krátký kabátec nebo kazajka, původně kožená; u ženských šatů (saya) živůtek.
+- id: kersej
+  cs: kersej
+  kategorie: latky
+  pozn: Carisea – kersej, hrubší vlněná keprová látka (angl. kersey).
 - id: klin
   cs: klín
   kategorie: dily
   pozn: Cuchillo – klín (trojúhelníkový díl) rozšiřující plášť nebo sukni.
+- id: klin-pointe
+  cs: klín (pointe)
+  kategorie: dily
+  pozn: Pointe – klín vsazený do sukně šatů.
+- id: klinek
+  cs: podpažní klínek
+  kategorie: dily
+  pozn: Gousset – klínek v podpaží (u kalhot i kapsička na hodinky).
+- id: knoflikova-dirka
+  cs: knoflíková dírka
+  kategorie: dily
+- id: komtur
+  cs: komtur
+  kategorie: osoby
+- id: korzet
+  cs: korzet
+  kategorie: odevy
+  pozn: |-
+    Corset – lehčí živůtek bez kostic nebo s malým počtem kostic (srov. šněrovačka, corps).
+- id: kostice
+  cs: kostice
+  kategorie: dily
+  pozn: Baleine – kostice (velrybí kost) k vyztužení šněrovaček a sukní.
+- id: kozene-kalhoty
+  cs: kožené kalhoty
+  kategorie: odevy
+  pozn: |-
+    Culottes de peau – kalhoty z jelenice nebo jiné kůže, zhotovované vačkáři (boursiers-culottiers).
 - id: kozisek
   cs: kožíšek (pellico)
   kategorie: odevy
+- id: kratka-vesta
+  cs: krátká vesta (veston)
+  kategorie: odevy
+  pozn: Veston – moderní vesta s krátkými šosy.
 - id: kratky-plast
   cs: krátký plášť
   kategorie: odevy
@@ -229,6 +378,14 @@ hesla:
   kategorie: strih
   pozn: |-
     Xabón (jabón de sastre) – mastek („krejčovské mýdlo“) ke kreslení na látku.
+- id: krejcovska-zehlicka
+  cs: krejčovská žehlička
+  kategorie: remeslo
+  pozn: |-
+    Carreau – těžká železná krejčovská žehlička, na jednom konci hranatá, na druhém do špičky.
+- id: krizovy-steh
+  cs: křížový steh
+  kategorie: strih
 - id: kukla
   cs: kukla
   kategorie: odevy
@@ -241,9 +398,18 @@ hesla:
   kategorie: dily
   hledat:
   - \blemovk\w*
+- id: lemovka-krku
+  cs: lemovka krku
+  kategorie: dily
+  pozn: Bord de col – úzký proužek látky kolem výstřihu justaucorpsu.
 - id: limec
   cs: límec
   kategorie: dily
+- id: loket
+  cs: loket
+  kategorie: miry
+  pozn: |-
+    Aune – pařížský loket = 3 stopy 7 palců 10⅚ čárky ≈ 118,8 cm; dělí se na půl, třetiny, čtvrti, šestiny, osminy.
 - id: madrid
   cs: Madrid
   kategorie: mista
@@ -254,16 +420,31 @@ hesla:
   kategorie: odevy
   pozn: |-
     Manteo – 1. dlouhý plášť duchovních a studentů s úzkým límcem; 2. u žen spodní sukně (manteo rodado, jinde faldellín). Význam podle kontextu.
+- id: mantila
+  cs: mantila
+  kategorie: odevy
+  pozn: |-
+    Mantille – dvorský pláštík nošený k slavnostnímu dvorskému oděvu (grand habit).
 - id: manto
   cs: plášť (manto)
   kategorie: odevy
   pozn: |-
     Manto – dlouhý plášť, zejména řádový (rytířských řádů) nebo ženský přehoz.
+- id: manzeta
+  cs: manžeta
+  kategorie: dily
+  pozn: |-
+    Parement – manžeta (ohnutý konec rukávu justaucorpsu), skládá se z dílů (quartiers de parements).
 - id: maravedi
   cs: maravedí
   kategorie: miry
   hledat:
   - \bmaraved\w*
+- id: marlota
+  cs: marlota
+  kategorie: odevy
+  pozn: |-
+    Marlota – volný svrchní šat maurského původu, nošený při hře s rákosovými kopími (juego de cañas).
 - id: mistrovska-zkouska
   cs: mistrovská zkouška
   kategorie: remeslo
@@ -281,18 +462,78 @@ hesla:
   hledat:
   - \bmocet\w*
   pozn: Museta – krátká pelerínka přes ramena (biskupové, kanovníci).
+- id: modistka
+  cs: modistka
+  kategorie: remeslo
+  pozn: |-
+    Marchande de modes – obchodnice s módním zbožím (stuhy, krajky, pláštíky, čepce), původně manželky galanterníků.
 - id: nabirane-kalhoty
   cs: nabírané kalhoty
   kategorie: odevy
   pozn: Balones – krátké, silně vycpané a nabírané (balonové) kalhoty.
+- id: naprsnik
+  cs: náprsník (čabraku)
+  kategorie: dily
+- id: naramenice
+  cs: náramenice
+  kategorie: dily
+  pozn: |-
+    Épaulette – ramenní díl (pásek přes rameno) šněrovačky; u kabátu ramenní šev.
+- id: nastavek
+  cs: nástavek (chanteau)
+  kategorie: dily
+  pozn: |-
+    Chanteau – kus látky přišitý k dílu, kde šíře nebo délka látky nestačí (Garsault, s. 16, pozn.).
+- id: navlek-na-zerd
+  cs: návlek na žerď
+  kategorie: dily
 - id: nesga
   cs: klín (nesga)
   kategorie: dily
+- id: nit-k-niti
+  cs: nit k niti
+  kategorie: strih
+  pozn: |-
+    Hilo con hilo – švy sešívané rovným okrajem k rovnému (po niti); sesgo con hilo = šikmý okraj k rovnému.
+- id: nohama-k-hlave
+  cs: nohama k hlavě
+  kategorie: strih
+  pozn: |-
+    Pie a cabeça – dva díly položené proti sobě obráceně (horní konec jednoho u dolního konce druhého), aby se ušetřila látka.
+- id: nohavice
+  cs: nohavice
+  kategorie: odevy
+  pozn: |-
+    Chausses – nohavice (haut-de-chausses = horní, bas-de-chausses = dolní / punčochy).
+- id: oblek
+  cs: oblek
+  kategorie: odevy
+  pozn: Habit – mužský oblek, kabát (ne hábit).
 - id: obratit-latku
   cs: obrátit (látku)
   kategorie: strih
   pozn: |-
     Trastrocar – obrátit látku (díly kladené protisměrně), aby vzor nebo vlas šel u všech dílů stejně.
+- id: obrubky
+  cs: obrubky
+  kategorie: dily
+- id: obrucova-spodnice
+  cs: obručová spodnice
+  kategorie: odevy
+  pozn: Vertugadin – obručová spodnice 16.–17. stol.
+- id: obsivaci-steh
+  cs: obšívací steh
+  kategorie: strih
+- id: obsivka
+  cs: obšívka (zdobení)
+  kategorie: dily
+- id: ocko
+  cs: očko
+  kategorie: dily
+  pozn: Œillet – obšité očko pro tkanici šněrovačky.
+- id: ocko-zapinani
+  cs: očko šňůrového zapínání
+  kategorie: dily
 - id: odstrizek
   cs: odstřižek
   kategorie: strih
@@ -308,10 +549,48 @@ hesla:
 - id: okraj-latky
   cs: okraj látky
   kategorie: strih
+- id: okruzi
+  cs: okruží
+  kategorie: odevy
+  pozn: Fraise – naškrobené skládané okruží 16.–17. stol.
 - id: osmina
   cs: osmina
   kategorie: miry
   pozn: Ochavo – osmina vary (6 prstů).
+- id: padaci-klapka
+  cs: padací klapka
+  kategorie: dily
+  pozn: |-
+    Culotte à pont – kalhoty s přední padací klapkou (most) místo rozparku.
+- id: palec
+  cs: palec
+  kategorie: miry
+  pozn: Pouce – palec = 1/12 stopy ≈ 2,7 cm (pied de Roi = 32,48 cm).
+- id: palicka
+  cs: palička
+  kategorie: remeslo
+- id: panyr
+  cs: panýr
+  kategorie: odevy
+  pozn: Panier – vyztužená spodnice (koš) rozšiřující sukni do stran.
+- id: pasek
+  cs: pásek
+  kategorie: dily
+  pozn: Ceinture – pásek (pas) kalhot nebo sukně.
+- id: patka-kapsy
+  cs: patka (kapsy)
+  kategorie: dily
+  pozn: |-
+    Patte – patka (klopna) zakrývající otvor kapsy; u kalhot i zapínací lišta (culotte à patte).
+- id: peleriinka
+  cs: pelerínka
+  kategorie: dily
+  pozn: |-
+    Rotonne – široký límec (pelerínka) přes ramena pod vlastním límcem redingotu (Garsault s. 19, pozn.).
+- id: pelisa
+  cs: pelisa
+  kategorie: odevy
+  pozn: Pelisse – ženský pláštík s kapucí podšitý nebo lemovaný kožešinou.
 - id: plast
   cs: plášť
   kategorie: odevy
@@ -335,6 +614,18 @@ hesla:
   kategorie: odevy
   hledat:
   - \bpluviál\w*
+- id: po-vlasu
+  cs: po vlasu
+  kategorie: strih
+  pozn: |-
+    A pelo – všechny díly položené tak, aby vlas sukna (nebo vzor látky – labor) šel stejným směrem; pelo abaxo = vlasem dolů.
+- id: podehnuty-okraj
+  cs: podehnutý okraj
+  kategorie: dily
+- id: podkladovy-steh
+  cs: podkladový steh
+  kategorie: strih
+  pozn: Points coulés – podkladové stehy pod dírkovým stehem knoflíkové dírky.
 - id: podklin
   cs: podklín
   kategorie: dily
@@ -342,6 +633,23 @@ hesla:
   - \bpodklín\w*
   pozn: |-
     Recuchillo a socama – menší klín vsazený pod klín (cuchillo) nebo boční klín (cama); v textu je rozliší termín v závorce.
+- id: podlozka-buisse
+  cs: podložka (buisse)
+  kategorie: remeslo
+- id: podradne-dily
+  cs: podřadné díly
+  kategorie: dily
+  pozn: Défauts – záda a rukávy vesty z levnější látky, skryté pod kabátem.
+- id: podsivka
+  cs: podšívka
+  kategorie: dily
+  pozn: Doublure – podšívka; látky na podšívky Garsault vypočítává v kap. III.
+- id: pokryvka-krku
+  cs: pokrývka krku (čabraku)
+  kategorie: dily
+- id: pokryvka-zade
+  cs: pokrývka zádě (čabraku)
+  kategorie: dily
 - id: polotalar
   cs: polotalár
   kategorie: odevy
@@ -351,6 +659,13 @@ hesla:
   cs: koňský postroj (čabraka)
   kategorie: odevy
   pozn: Adreço de cauallo – hedvábný potah a výstroj koně pro turnaje a hry.
+- id: poteh
+  cs: potěh
+  kategorie: remeslo
+  pozn: Tire-pied – řemen, kterým si řemeslník přidržuje práci přes koleno.
+- id: pracovni-stul
+  cs: pracovní stůl (ponk)
+  kategorie: remeslo
 - id: prapor
   cs: prapor
   kategorie: odevy
@@ -359,6 +674,11 @@ hesla:
 - id: predni-dil
   cs: přední díl
   kategorie: dily
+- id: predni-steh
+  cs: přední steh
+  kategorie: strih
+  pozn: |-
+    Point devant – nejjednodušší steh, jehla jde střídavě nahoru a dolů (Garsault kap. VI, č. 1).
 - id: prehoz
   cs: přehoz (reboziño)
   kategorie: odevy
@@ -368,10 +688,21 @@ hesla:
   kategorie: strih
   hledat:
   - \bpřehyb\w*
+- id: prehybaci-steh
+  cs: přehýbací steh
+  kategorie: strih
+  pozn: |-
+    Point à rabattre (sur / sous la main) – přehnutí a přišití okraje (kap. VI, č. 5–6).
 - id: prepasany-sat
   cs: přepásaný šat
   kategorie: odevy
   pozn: Vaquero – dlouhý šat se šosy, u dětí a žen; přepásaný.
+- id: pridavny-klin
+  cs: přídavný klín
+  kategorie: dily
+- id: pridavny-prirez
+  cs: přídavný přířez
+  kategorie: dily
 - id: prirez
   cs: přířez
   kategorie: dily
@@ -384,10 +715,22 @@ hesla:
   - konšel
   pozn: |-
     Jurado – přísežný, člen městské rady (ve Valencii jurats, v Kastilii zástupci obce).
+- id: proti-vlasu
+  cs: proti vlasu
+  kategorie: strih
 - id: prst
   cs: prst
   kategorie: miry
   pozn: Dedo – prst, 1/48 vary.
+- id: prukrcnik
+  cs: průkrčník
+  kategorie: dily
+  pozn: |-
+    Cabeçon – průkrčník (výstřih u krku); u plášťů také úzký límec, obojek.
+- id: pruramek
+  cs: průramek
+  kategorie: dily
+  pozn: Emmanchure – otvor pro rukáv (podpaží).
 - id: prymky
   cs: prýmky
   kategorie: strih
@@ -401,6 +744,23 @@ hesla:
   cs: ramenní dílek
   kategorie: dily
   pozn: Ombrillos – ramenní dílky (výztuž či lemování ramene) řeholních šatů.
+- id: ramenni-kridelka
+  cs: ramenní křidélka
+  kategorie: dily
+  pozn: |-
+    Braones – vycpané nebo zdobené náramenní valy (křidélka) v horní části rukávu.
+- id: ramenni-prodlouzeni
+  cs: ramenní prodloužení
+  kategorie: dily
+  pozn: |-
+    Remonture – o kolik jsou přední díly šatů delší než zadní, aby přešly přes rameno (Garsault s. 48, pozn.).
+- id: ramenni-spoj
+  cs: ramenní spoj
+  kategorie: dily
+- id: ranni-kabatek
+  cs: ranní kabátek
+  kategorie: odevy
+  pozn: Manteau de lit – volný ženský kabátek do pasu nošený ráno a v domě.
 - id: ras
   cs: raš
   kategorie: latky
@@ -410,9 +770,32 @@ hesla:
   - raže
   pozn: |-
     Raxa – hustá vlněná tkanina (raš, z francouzského Arras), lehčí než sukno.
+- id: ratin
+  cs: ratin
+  kategorie: latky
+  pozn: Ratine – vlněné sukno s kudrnatým, česaným vlasem.
+- id: redingot
+  cs: redingot
+  kategorie: odevy
+  pozn: |-
+    Redingote – jezdecký kabát s dvojitým límcem (rotonne), z angl. riding coat.
 - id: rimsky-sat
   cs: římský šat
   kategorie: odevy
+- id: roklor
+  cs: roklor
+  kategorie: odevy
+  pozn: |-
+    Roquelaure – krátký plášť s límcem, zapínaný vpředu, pojmenovaný po vévodovi de Roquelaure.
+- id: rozkresleni
+  cs: rozkreslení
+  kategorie: strih
+  pozn: |-
+    Trace – rozkreslení dílů křídou na látce (tracer sur le bureau, kap. VIII).
+- id: rozparky
+  cs: rozparky
+  kategorie: dily
+  pozn: Maneras – rozparky (otvory pro paže) u plášťů duchovních.
 - id: ruedo
   cs: obvod (spodní lem)
   kategorie: dily
@@ -420,6 +803,14 @@ hesla:
 - id: rukav
   cs: rukáv
   kategorie: dily
+- id: rukavovy-volan
+  cs: rukávový volán
+  kategorie: dily
+  pozn: |-
+    Manchettes – volány (krajkové nebo z látky) na koncích rukávů; odlišuj od manžety (parement).
+- id: rysovatko
+  cs: rýsovátko
+  kategorie: remeslo
 - id: samet
   cs: samet
   kategorie: latky
@@ -431,6 +822,11 @@ hesla:
   hledat:
   - \bšarlat\w*
   pozn: Grana – sukno barvené červcem (šarlat), drahé červené sukno.
+- id: saty
+  cs: šaty
+  kategorie: odevy
+  pozn: |-
+    Robe – ženské šaty (živůtek se sukní, otevřené vpředu); u mužů v názvech robe de chambre, robe de Palais.
 - id: saty-saya
   cs: šaty (saya)
   kategorie: odevy
@@ -440,10 +836,22 @@ hesla:
   cs: kabát (sayo)
   kategorie: odevy
   pozn: Sayo – starší volný kabát se šosy, přes jubón.
+- id: serz
+  cs: serž
+  kategorie: latky
+  pozn: Serge – keprová vlněná tkanina (serž).
 - id: sestina
   cs: šestina
   kategorie: miry
   pozn: Sesma – šestina vary (8 prstů).
+- id: sidlo
+  cs: šídlo
+  kategorie: remeslo
+- id: sire-latky
+  cs: šíře (lez)
+  kategorie: dily
+  pozn: |-
+    Lez – jedna šíře (pruh) látky v celé její šíři; sukně a šaty se počítají na šíře.
 - id: siroke-kalhoty
   cs: široké kalhoty
   kategorie: odevy
@@ -453,9 +861,33 @@ hesla:
   kategorie: odevy
   hledat:
   - \bškapulíř\w*
+- id: skryty-steh
+  cs: skrytý steh
+  kategorie: strih
+  pozn: Point perdu – skrytý steh u lehkých hedvábných látek.
 - id: slavnostni-kape
   cs: kápě (capirón)
   kategorie: odevy
+- id: snerovacka
+  cs: šněrovačka
+  kategorie: odevy
+  pozn: |-
+    Corps (corps de robe) – tuhý, kosticemi vyztužený ženský nebo dětský živůtek šněrovaný vzadu či vpředu; korzet (corset) je lehčí druh. Pozor: „corps“ znamená i tělo.
+- id: snerovackar
+  cs: šněrovačkář
+  kategorie: remeslo
+  nepouzivat:
+  - korzetář
+  pozn: |-
+    Tailleur de corps (de femmes et enfants) – krejčí specializovaný na šněrovačky a živůtky.
+- id: snerovany-steh
+  cs: šněrovaný steh
+  kategorie: strih
+  pozn: |-
+    Point lacé – steh střídavě z obou stran švu jako šněrování (kap. VI, č. 4).
+- id: snurka-ganse
+  cs: šňůrka (ganse)
+  kategorie: dily
 - id: sos
   cs: šos
   kategorie: dily
@@ -463,6 +895,15 @@ hesla:
   - \bšos\w*
   pozn: |-
     Falda / halda – šos, dolní díl oděvu pod pasem; u obřadních a řeholních oděvů vlečka, u ženských šatů sukně (překlad podle souvislosti).
+- id: soudcovsky-talar
+  cs: soudcovský talár
+  kategorie: odevy
+  pozn: |-
+    Robe de Palais – dlouhý černý talár soudců a advokátů pařížského Paláce (parlamentu).
+- id: spalik
+  cs: špalík
+  kategorie: remeslo
+  pozn: Billot – dřevěný špalík, na kterém se švy rozklepávají a zplošťují.
 - id: spodni-sukne
   cs: spodní sukně
   kategorie: odevy
@@ -471,6 +912,10 @@ hesla:
   kategorie: miry
   pozn: |-
     „De marca“ – látka stanovené (předepsané, obvyklé) šíře; převodní tabulky přepočítávají délku mezi látkami různé šíře.
+- id: stopa
+  cs: stopa
+  kategorie: miry
+  pozn: Pied (de Roi) – pařížská královská stopa ≈ 32,48 cm = 12 palců.
 - id: strih
   cs: střih (střihový plán)
   kategorie: strih
@@ -478,6 +923,17 @@ hesla:
   - \bstřih\w*
   pozn: |-
     Traça – střih, nákres rozvržení dílů oděvu na látce; zároveň Burguenův název pro jednotlivé střihové plány.
+- id: strihaci-stul
+  cs: stříhací stůl
+  kategorie: remeslo
+  pozn: Bureau – velký stůl, na němž krejčí rozkresluje a stříhá.
+- id: sukne
+  cs: sukně
+  kategorie: odevy
+  pozn: Jupon – ženská sukně (spodní i viditelná pod otevřenými šaty).
+- id: sukne-dvorskych-sat
+  cs: sukně dvorských šatů
+  kategorie: odevy
 - id: sukno
   cs: sukno
   kategorie: latky
@@ -494,6 +950,11 @@ hesla:
   cs: krátká sutana
   kategorie: odevy
   pozn: Sotanilla – krátká sutana (studenti, ministranti).
+- id: svadlena
+  cs: švadlena
+  kategorie: remeslo
+  pozn: |-
+    Couturière – švadlena; od 1675 samostatný ženský cech oprávněný šít ženské a dětské oděvy.
 - id: svrchni-kabatec
   cs: svrchní kabátec
   kategorie: odevy
@@ -511,6 +972,10 @@ hesla:
   kategorie: odevy
   pozn: |-
     Basquiña (vasquiña) – svrchní sukně, nošená ženami při vycházení z domu.
+- id: svrchnik
+  cs: svrchník (surtout)
+  kategorie: odevy
+  pozn: Surtout – volný svrchní kabát střihu justaucorpsu, nošený přes oblek.
 - id: tablas
   cs: přeložky (tablas)
   kategorie: dily
@@ -530,6 +995,12 @@ hesla:
   cs: tělo (délka těla)
   kategorie: dily
   pozn: Talle – délka a díl těla (od ramen k pasu).
+- id: tkanice
+  cs: tkanice
+  kategorie: dily
+- id: tobolka
+  cs: tobolka
+  kategorie: odevy
 - id: tretina
   cs: třetina
   kategorie: miry
@@ -540,11 +1011,28 @@ hesla:
 - id: tunicela
   cs: tunicela
   kategorie: odevy
+- id: uplny-oblek
+  cs: úplný oblek
+  kategorie: odevy
+  pozn: |-
+    Habit complet – mužský oblek ze tří dílů: justaucorps, vesta a kalhoty (culotte), obvykle z téže látky.
 - id: uredni-plast
   cs: úřední plášť
   kategorie: odevy
   pozn: |-
     Garnacha – dlouhý svrchní šat s volnými rukávy, úřední oděv soudců a právníků (letrados).
+- id: usti-rukavu
+  cs: ústí rukávu
+  kategorie: dily
+- id: uzaverkovy-steh
+  cs: uzávěrkový steh
+  kategorie: strih
+  pozn: Point de bride – uzávěrka (bride) na konci dírky nebo rozparku.
+- id: vackar
+  cs: vačkář
+  kategorie: remeslo
+  pozn: |-
+    Boursier – vačkář (měšťák), cech zhotovující měšce, kožené kalhoty a rukavice.
 - id: valencie
   cs: Valencie
   kategorie: mista
@@ -559,24 +1047,94 @@ hesla:
   - loket
   pozn: |-
     Vara – délková míra; kastilská vara ≈ 83,6 cm, valencijská o dvanáctinu delší (12 valencijských = 13 kastilských), aragonská ≈ 77 cm. Dělí se na 4 dlaně (palmos) a 48 prstů.
+- id: vesta
+  cs: vesta
+  kategorie: odevy
+  pozn: |-
+    Veste – dlouhá vesta s rukávy nebo bez nich, nošená pod justaucorpsem; druhý díl úplného obleku.
+- id: volant
+  cs: volant
+  kategorie: odevy
+  pozn: Volant – lehký volný kabát bez podšívky (druh surtoutu).
+- id: vrubovana-podlozka
+  cs: vroubkovaná podložka
+  kategorie: remeslo
+- id: vsadka
+  cs: vsadka (cran)
+  kategorie: dily
+  pozn: |-
+    Cran – malý čtvercový kousek látky vsazený nahoře do zadního skladu justaucorpsu (Garsault, s. 16 a 24).
 - id: vykroj
   cs: výkroj
   kategorie: strih
+- id: vykroj-prukrcniku
+  cs: výkroj průkrčníku
+  kategorie: strih
+- id: vyztuzny-prouzek
+  cs: výztužný proužek (droit-fil)
+  kategorie: dily
+  pozn: |-
+    Droit-fil – proužek pevného plátna 1–2 palce široký, přišitý zevnitř podél okraje k zpevnění (Garsault, s. 23, pozn.).
 - id: zada
   cs: záda
   kategorie: dily
 - id: zadni-dil
   cs: zadní díl
   kategorie: dily
+- id: zadni-steh
+  cs: zadní steh
+  kategorie: strih
+  pozn: |-
+    Arriere-point – pevný steh, jehla se vrací za předchozí steh (kap. VI, č. 3).
+- id: zadovy-dilek
+  cs: zádový dílek
+  kategorie: dily
+- id: zahyb
+  cs: záhyb
+  kategorie: dily
+  pozn: |-
+    Pli – sklad (záhyb) na boku a vzadu justaucorpsu; demi-pli = poloviční záhyb.
+- id: zapinaci-vsadka
+  cs: zapínací vsadka
+  kategorie: dily
+  pozn: Compère – dva přední dílky šatů zapínané na knoflíky přes živůtek.
+- id: zaposivaci-steh
+  cs: zapošívací steh
+  kategorie: strih
+  pozn: |-
+    Point de rentraiture – neviditelný spojovací steh u sukna a pevných látek (kap. VI, č. 7).
 - id: zaragueles
   cs: zaragüelles
   kategorie: odevy
   pozn: |-
     Zaragüelles – široké řasené kalhoty (původně maurské), v 16.–17. stol. i plátěné spodky.
+- id: zasouvadlo
+  cs: zasouvadlo
+  kategorie: remeslo
+  pozn: Poussoir – nástroj k zasouvání kostic do kanálků šněrovačky.
 - id: zbrojni-rukav
   cs: zbrojní rukáv
   kategorie: dily
   pozn: Manga de armar – rukáv kabátce upravený k nošení pod zbrojí.
+- id: zbytky-mezi-dily
+  cs: zbytky mezi díly
+  kategorie: strih
+  pozn: |-
+    Medios – látka, která zbude mezi hlavními díly rozloženými na přehybu a okrajích; z ní se berou drobné díly (Alcega, Burguen).
+- id: zehlici-drevo
+  cs: žehlicí dřevo (passe-carreau)
+  kategorie: remeslo
+  pozn: Passe-carreau – dřevěná podložka (lišta) pod švy při žehlení.
+- id: zehlici-podlozka
+  cs: žehlicí podložka
+  kategorie: remeslo
+- id: zerd
+  cs: žerď
+  kategorie: dily
+- id: zivutek
+  cs: živůtek
+  kategorie: dily
+  pozn: Cuerpo baxo – živůtek ženských šatů.
 - id: zkousejici
   cs: zkoušející
   kategorie: remeslo

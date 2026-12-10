@@ -1,0 +1,27 @@
+id: 039
+list: '22'
+strana: recto
+sken: 39
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Iubon de seda para muger. ✠ bbm |tt|
+  cs: Dámský hedvábný kabátec {Iubon} (bbm = 2 1/2 vary | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-039.jpg
+  popis: |-
+    Střihový plán dámského hedvábného kabátce na hedvábí širokém 2/3 vary, přeloženém napůl (spotřeba 2 1/2 vary). Vlevo dva rukávy kladené nohama k hlavě (šifra QQQ s drobným znakem 1 – čtení nejisté; na koncích Q a kroužky o), vpravo přední díly a zadní díl stříhaný v přehybu, na pravém konci malý díl límce (S). Další šifry v nákresu (část otočená, čtení nejisté): QQQ, tt, Q, m, S; šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este jubon de seda para muger, sera necessario doblar la seda la mitad sobre la otra mitad, haziendo lomo por el vn cabo, y de la parte de nuestra mano derecha se cortara la espalda deste jubon del lomo de la seda, y luego sobre la espalda se cortaran los quartos delanteros por las orillas, y cortarse an luego las mangas pie a cabeça. Los collares salen arrimados sobre el cabeçon de la espalda, y de los medios salen faldillas, y abanillos, y los demas adreços necessarios a este jubon. A se de aduertir, que si le quisieren echar trançado el collar en la espalda a este jubon, assentara mejor, y es cosa muy vsada entre officiales platicos, por causa que no haga arrugas en la espalda, y lo tienen por mejor. Por tanto el que le quisiere echar trançado, lo podra hazer, y sacarle por la espalda vn poco, y tornarle a coser, y echarle por la costura la guarnicion, o pespunte que lleuare por las demas costuras, y si este jubon fuere pespuntado se cortara mas largo que la medida lo que le pareciere que a de encoger en el dicho pespunte.
+  cs: |-
+    Při stříhání tohoto dámského hedvábného kabátce bude třeba přeložit hedvábí polovinou na druhou polovinu, takže na jedné straně vznikne přehyb {lomo}; po naší pravé ruce se v přehybu hedvábí ustřihne zadní díl tohoto kabátce, potom nad zadním dílem podél okrajů látky {orillas} přední díly a hned nato rukávy nohama k hlavě {pie a cabeça}. Límce vyjdou přiložené nad průkrčníkem {cabeçon} zadního dílu a ze zbytků mezi díly {medios} vyjdou šosíky {faldillas}, okružíky {abanillos}[^1] a ostatní drobné díly potřebné pro tento kabátec. Je třeba upozornit, že bude-li mít tento kabátec límec na zádech přestřižený a znovu sešitý {trançado}[^2], bude lépe sedět; mezi zkušenými mistry je to velmi obvyklé, aby se na zádech netvořily vrásky, a mají to za lepší. Kdo tedy bude chtít límec takto přestřihnout, může to udělat, na zádech jej trochu ubrat, znovu sešít a po švu vést ozdobu {guarnicion} nebo prošití, jaké bude mít na ostatních švech. Bude-li tento kabátec prošívaný, ustřihne se nad míru delší o tolik, o kolik se podle uvážení prošitím srazí.
+poznamky:
+- n: 1
+  text: |-
+    Abanillo – podle dobových slovníků nabíraný (skládaný) lem či okružík kolem krku; zde drobný díl vycházející ze zbytků látky, přesný tvar nejistý.
+- n: 2
+  text: |-
+    Trançar / echar trançado – límec (průkrčník) se v zadní části přestřihne, trochu ubere a znovu sešije, aby na zádech hladce přiléhal; srov. s. [[040|22v]].

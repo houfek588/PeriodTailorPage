@@ -1,0 +1,50 @@
+id: '022'
+list: '22'
+strana: verso
+sken: 28
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: LE MANTEAU COURT D'ABBÉ.
+  cs: KRÁTKÝ PLÁŠŤ ABBÉ.
+- typ: odstavec
+  de: |-
+    Le Manteau court est une des marques distinctives des Abbés ; il se fait toujours en étoffe legere & étroite, d'environ une demi-aune, comme voile, étamine, &c. Il en faut quatre aunes & demie ; il doit dépasser la soutanelle d'environ deux pouces.
+  cs: |-
+    Krátký plášť {Manteau court} je jedním z rozlišovacích znaků abbé[^1]; dělá se vždy z lehké a úzké látky, široké asi půl lokte {aune}, jako je závojovina {voile}, etamín {étamine} ap. Je jí třeba čtyři a půl lokte; plášť má být asi o dva palce {pouces} delší než krátká sutana {soutanelle}.
+- typ: odstavec
+  de: La Fig. II représente la trace des pieces du manteau court.
+  cs: Obr. II [na [[tab-10|tab. 10]]] představuje rozkreslení {trace} dílů krátkého pláště.
+- typ: odstavec
+  de: |-
+    Commencez par prendre un centre A, duquel vous tracerez un demi-cercle avec la craie, dont le diametre soit une aune plus ou moins, suivant les tailles ; posez votre étoffe à un bout du demi-cercle, & l'étendez tout le long du diametre ; coupez-la en a & en b ; portez ce qui vous restera d'étoffe AA en CC ; accollez ce restant au premier lez ab, le dernier bout x dépassera les deux portions de cercle de la seconde coupe dd, suffisamment pour y trouver le chanteau e & le contre-chanteau f, qui doivent remplir le reste du demi-cercle marqué par une ligne ponctuée ; vous y trouverez aussi le collet g & sa doublure h ; tracez & coupez le petit demi-cercle d'un quart de diametre pour l'ouverture du col A.
+  cs: |-
+    Nejprve si určete střed A a z něj křídou narýsujte půlkruh o průměru zhruba jednoho lokte, podle postavy víc nebo míň; položte látku k jednomu konci půlkruhu a rozprostřete ji po celé délce průměru; ustřihněte ji v a a v b; zbytek látky AA přeneste do CC a přiložte ho k první šíři {lez} ab. Poslední konec x přesáhne oba oblouky druhého střihu dd natolik, že se z něj vystřihne nástavek {chanteau} e a protinástavek {contre-chanteau} f, které mají vyplnit zbytek půlkruhu vyznačeného tečkovanou čarou; najdete tam i límec {collet} g a jeho podšívku {doublure} h. Narýsujte a vystřihněte malý půlkruh o průměru čtvrt [lokte] pro výstřih u krku A.
+- typ: odstavec
+  de: La Fig. H de la Planche 4, représente un Abbé en manteau court.
+  cs: Obr. H na [[tab-04|tabuli 4]] představuje abbé v krátkém plášti.
+- typ: nadpis
+  uroven: 2
+  de: LE MANTEAU LONG ECCLÉSIASTIQUE.
+  cs: DLOUHÝ PLÁŠŤ DUCHOVNÍCH.
+- typ: odstavec
+  de: |-
+    Ce Manteau, qui, comme le précédent, n'occupe que le dos, est affecté aux seuls Ecclésiastiques dans les Ordres ; il est très-long & traîne à terre ; il se fait toujours en étoffe étroite & légere, de demi-aune de large ; il en faut neuf aunes.
+  cs: |-
+    Tento plášť {Manteau}, který stejně jako předchozí zakrývá jen záda, náleží pouze duchovním s vyšším svěcením; je velmi dlouhý a vleče se po zemi; dělá se vždy z úzké a lehké látky široké půl lokte; je jí třeba devět loktů.
+- typ: odstavec
+  de: |-
+    Le bureau du Tailleur est rarement assez grand pour pouvoir y tracer & tailler ce Manteau. On commencera à le tracer à la craie sur un plancher balayé & bien propre. La Planche 11, représente la trace du Manteau long.
+  cs: |-
+    Stříhací stůl {bureau} krejčího bývá zřídka dost velký, aby se na něm dal tento plášť rozkreslit a vystřihnout. Začne se proto rozkreslovat křídou {craie} na zametené a velmi čisté podlaze. [[tab-11|Tabule 11]] představuje rozkreslení dlouhého pláště.
+- typ: odstavec
+  de: |-
+    Prenez un centre comme à tous les manteaux ci-dessus, & faites un demi-cercle avec de la craie, dont le diametre aa soit de trois aunes (la circonférence de ce demi-cercle est ponctuée dans la figure) ; ensuite au-delà, en dehors, vis-à-vis de son centre, avancez une ligne droite qui ait un tiers d'aune de long, (cette ligne est aussi ponctuée en o) ; vous partirez de son extrémité pour tracer la courbe bbb, qui doit venir joindre en mourant les deux bouts du diametre aa ; cet allongement formera la queue traînante ; tracez le petit demi-cercle pour l'ouverture du col : cela fait, prenez vos neuf aunes d'étoffe, posez-en un bout à une extrémité du diametre aa, & l'étendez tout le long passant par le centre ; coupez votre étoffe en suivant les deux premieres courbures ; prenez le surplus A de l'étoffe, portez-le en A 2 ; couchez ce second lez le long du premier ; coupez celui-ci en B ; portez cette seconde coupe en B 2 ; coupez en C ; portez en C 2 le reste de l'étoffe, il en dépassera une portion M, où vous prendrez aisément de quoi faire un collet pareil au précédent.
+  cs: |-
+    Určete střed jako u všech předchozích plášťů a křídou narýsujte půlkruh o průměru aa tři lokte (obvod tohoto půlkruhu je na obrázku tečkovaný); potom za ním, vně, naproti středu, veďte přímku dlouhou třetinu {tiers} lokte (i tato čára je tečkovaná, v o). Od jejího konce narýsujte křivku bbb, která se má plynule vytrácet k oběma koncům průměru aa; toto prodloužení vytvoří vlečku. Narýsujte malý půlkruh pro výstřih u krku. Potom vezměte svých devět loktů látky, jeden konec položte na jeden konec průměru aa a látku rozprostřete po celé délce přes střed; ustřihněte ji podle prvních dvou oblouků; zbytek látky A přeneste do A 2 a položte tuto druhou šíři {lez} podél první; tu ustřihněte v B; tento druhý ustřižený kus přeneste do B 2; ustřihněte v C; zbytek látky přeneste do C 2 – přečnívá z něj část M, z níž snadno vystřihnete límec {collet} stejný jako u předchozího pláště.
+poznamky:
+- n: 1
+  text: |-
+    *Abbé* – ve Francii 18. stol. světský duchovní, často jen s nižším svěcením (vychovatel, literát, držitel obročí), nosící krátký plášť a krátkou sutanu; ne opat řádového kláštera.

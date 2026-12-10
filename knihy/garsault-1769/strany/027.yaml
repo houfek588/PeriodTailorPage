@@ -1,0 +1,50 @@
+id: '027'
+list: '27'
+strana: recto
+sken: 33
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    bougran vis-à-vis le haut de la poitrine & vers les clavicules, un petit plastron d'ouate. Il se trouve presque toujours un enfoncement en cet endroit, ce plastron est destiné à le remplir : on se sert aussi de cet expédient aux endroits où les défauts de conformation l'exigent ; c'est ce que les Tailleurs nomment la garniture ; on y ajoute quelquefois du crin, Voy. le Chap. 7. On ne travaille à poser la doublure que lorsque les poches ont été attachées & les derrieres assemblés ; vous la replirez en dedans de deux doigts le long de l'ouverture de derriere ; faites un pareil repli au devant qui porte les boutonnieres, depuis la patte jusqu'en bas, & à celui des boutons du haut en bas ; vous ferez à tous ces replis un second bâti qui prenne le bougran & la doublure ; après quoi vous renverserez la doublure pour coudre, & la rabattrez sur le bord de l'étoffe avec de la soie.
+  cs: |-
+    k bukramu {bougran} proti horní části prsou a ke klíčním kostem malou vatovou náprsní vycpávku {plastron d'ouate}. Na tomto místě bývá téměř vždy prohlubeň a vycpávka ji má vyplnit; téhož prostředku se užívá i na místech, kde to vyžadují vady postavy; tomu krejčí říkají výplň {garniture}; někdy se k ní přidávají žíně, viz kap. 7. Podšívka {doublure} se všívá teprve tehdy, když jsou přišity kapsy a sešity zadní díly. Podél zadního rozparku ji přehnete dovnitř na dva prsty; stejně ji přehněte na předním dílu s knoflíkovými dírkami od patky až dolů a na dílu s knoflíky shora dolů. Všechny tyto přehyby znovu přistehujete {bâti} tak, aby steh zachytil bukram i podšívku; potom podšívku k šití odklopíte a přehýbacím stehem ji hedvábím přišijete {rabattrez} k okraji vrchní látky.
+- typ: odstavec
+  de: |-
+    Nota. Qu'on a mis pendant quelque tems de la toile de crin entre la doublure & la basque du justaucorps, pour la maintenir bien tendue, ce qu'on nommoit un panier : quelques-uns veulent encore un demi-panier qui ne descend que jusqu'à la moitié de la basque. Comme la doublure aux manches & parements ne s'y met que quand ils sont prêts à la recevoir, on l'expliquera ci-dessous en parlant de ces pieces.
+  cs: |-
+    Poznámka. Nějaký čas se mezi podšívku a šos {basque} justaucorpsu vkládalo žíněné plátno {toile de crin}, aby šos držel pěkně napjatý; tomu se říkalo koš {panier}; někteří ještě chtějí poloviční koš {demi-panier}, který sahá jen do poloviny šosu. Protože se podšívka do rukávů a manžet dává teprve tehdy, když jsou na ni připraveny, vyložíme to níže, až budeme mluvit o těchto dílech.
+- typ: nadpis
+  uroven: 3
+  de: Monter.
+  cs: Sestavení.
+- typ: odstavec
+  de: |-
+    Avant de coudre les derrieres aux devants, commencez par les attacher l'un à l'autre avec trois épingles que vous placerez aux endroits où vous avez pris ci-devant la mesure ; puis présentant votre mesure au droit de chaque épingle, vous examinerez si elle s'y trouve juste, pour replier le dessus de l'étoffe en cas de besoin ; car il est à supposer que vous en avez plutôt laissé de surplus que de l'avoir taillé trop juste. Toutes ces précautions prises, cousez depuis l'aisselle, autrement l'emmanchure, jusqu'à l'endroit où commencent les plis de côté ; cousez ensuite l'épaulete, puis le bord de col : ces coutures se travaillent comme celles du dos ; pressez-les au carreau.
+  cs: |-
+    Než přišijete zadní díly k předním, nejprve je k sobě připíchněte třemi špendlíky v místech, kde jste dříve brali míru; potom ke každému špendlíku přiložte svou míru a přezkoušejte, zda sedí, abyste v případě potřeby mohli vrchní látku založit – lze totiž předpokládat, že jste spíš nechali přídavek, než abyste stříhali příliš těsně. Po všech těchto opatřeních sešijte [boční šev] od podpaží, jinak průramku {emmanchure}, až k místu, kde začínají boční záhyby {plis de côté}; potom sešijte ramenní šev {épaulete} a pak lemovku krku {bord de col}: tyto švy se šijí stejně jako šev na zádech; vyžehlete je krejčovskou žehličkou {carreau}.
+- typ: nadpis
+  uroven: 3
+  de: Le bord de col.
+  cs: Lemovka krku.
+- typ: odstavec
+  de: |-
+    On a déja dit que le bord de col est une bande étroite d'un pouce ou environ, que l'on prend dans les recoupes de l'étoffe ; il faut la tailler assez longue pour qu'elle fasse le tour du haut du justaucorps, & en diminuant un peu par les deux bouts ; cousez un côté de ce bord de col au justaucorps avec le point lacé ; ployez-le ensuite par la moitié sur sa longueur, pour y renfermer un droit-fil ; cousez le tout avec le point-devant.
+  cs: |-
+    Už bylo řečeno, že lemovka krku je úzký proužek široký asi palec {pouce}, který se vezme z odstřižků látky; musí se ustřihnout tak dlouhý, aby obešel horní okraj justaucorpsu, a k oběma koncům se trochu zužuje. Jednu stranu lemovky přišijte k justaucorpsu šněrovaným stehem {point lacé}; potom ji přeložte podélně napůl, aby se do ní uzavřel výztužný proužek {droit-fil}, a všechno sešijte předním stehem {point-devant}.
+- typ: odstavec
+  de: |-
+    Formez tous vos plis de côté, tant des devants A, que des derrieres B, Pl. 5, quatre plis devant, deux plis & demi-pli derriere ; pour le devant, pliez d'abord 1, relevez 2, pliez 3, relevez 4 ; pour le derriere, pliez 1, relevez 2, pliez 3, ce dernier se trouvera recouvert par le 4 du devant ; arrêtez ensemble les dos des plis en haut & en bas, en bas avec un ou deux points, en haut avec plusieurs points d'un gros fil en double.
+  cs: |-
+    Vytvarujte všechny boční záhyby, jak na předních dílech A, tak na zadních B, [[tab-05|tab. 5]]: čtyři záhyby vpředu, dva záhyby a poloviční záhyb {demi-pli} vzadu. Na předním dílu nejprve přehněte 1, obraťte nahoru 2, přehněte 3, obraťte nahoru 4; na zadním přehněte 1, obraťte nahoru 2, přehněte 3 – ten bude překryt záhybem 4 předního dílu. Hrany záhybů pak spolu nahoře i dole přichyťte, dole jedním nebo dvěma stehy, nahoře několika stehy silnou dvojitou nití.
+- typ: nadpis
+  uroven: 3
+  de: Les manches & parements
+  cs: Rukávy a manžety
+- typ: odstavec
+  de: |-
+    Formez vos manches, en joignant ensemble les deux quartiers de chacune par différents points de couture, la couture de devant à arriere-point, par-dessus
+  cs: |-
+    Rukávy {manches} vytvořte tak, že oba díly každého z nich spojíte různými stehy: přední šev zadním stehem {arriere-point}, přes který

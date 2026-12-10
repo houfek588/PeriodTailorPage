@@ -1,0 +1,85 @@
+id: '040'
+list: '40'
+strana: verso
+sken: 46
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Il se fait de deux especes de corps, le corps fermé & le corps ouvert : le corps fermé est celui dont les deux devants tiennent ensemble ; aux corps ouverts, ils sont séparés : aux corps fermés, on ne met qu'un busc en dedans ; on met aux corps ouverts, deux buscs, un à chaque devant.
+  cs: |-
+    Šněrovačky {corps} se dělají dvojího druhu, zavřené {corps fermé} a otevřené {corps ouvert}. Zavřená šněrovačka je ta, jejíž oba přední díly drží pohromadě; u otevřených šněrovaček jsou oddělené. Do zavřené šněrovačky se dává zevnitř jen jeden busk {busc}, do otevřené dva busky, do každého předního dílu jeden.
+- typ: odstavec
+  de: |-
+    Le corps couvert, c'est-à-dire, celui qu'on recouvre de quelque étoffe, peut être fermé ou ouvert, plein ou à demi-baleine ; il en est de même du corps piqué, qui est celui qu'on ne recouvre d'aucune étoffe, & dont la toile jaune fait le dessus ; alors toutes les piquures ou coutures qui enferment les baleines, sont apparentes, au lieu qu'elles sont cachées au corps couvert.
+  cs: |-
+    Potažená šněrovačka {corps couvert}, tj. ta, která se potahuje nějakou látkou, může být zavřená nebo otevřená, plně nebo napůl kosticovaná {à demi-baleine}; totéž platí o prošívané šněrovačce {corps piqué}, kterou nepotahuje žádná látka a jejíž vrchní vrstvu tvoří žluté plátno. Všechna prošití čili švy, které uzavírají kostice {baleines}, jsou pak vidět, kdežto u potažené šněrovačky jsou skryté.
+- typ: odstavec
+  de: |-
+    Les basques d'un corps sont de grandes entailles que l'on fait aux bas des derrieres, pour la liberté des hanches.
+  cs: |-
+    Šosy {basques} šněrovačky jsou velké zářezy, které se dělají dole na zadních dílech, aby měly boky volnost.
+- typ: seznam
+  de:
+  - |-
+    N°. 2, eee, les différentes directions des baleines qui s'observent dans un corps.
+  - Le N°. 3, est un corps à demi-baleine, autrement, corset baleiné.
+  - Le N°. 4, est un corps vu en entier par l'envers.
+  cs:
+  - Č. 2, eee, různé směry, jimiž kostice ve šněrovačce vedou.
+  - |-
+    Č. 3 je napůl kosticovaná šněrovačka, jinak též kosticovaný korzet {corset baleiné}.
+  - Č. 4 je celá šněrovačka viděná z rubu.
+- typ: odstavec
+  de: |-
+    La description qu'on va donner d'un corps couvert & ensuite d'un corps piqué, convient à tous les autres, de quelque espece qu'ils soient, quoique de formes différentes.
+  cs: |-
+    Popis potažené a potom prošívané šněrovačky, který nyní podáme, platí pro všechny ostatní, ať jsou jakéhokoli druhu, i když mají různý tvar.
+- typ: nadpis
+  uroven: 2
+  de: LE TRAVAIL.
+  cs: PRÁCE.
+- typ: nadpis
+  uroven: 2
+  de: Prendre la Mesure.
+  cs: Braní míry.
+- typ: odstavec
+  de: |-
+    La mesure se prend avec une bande de papier à laquelle on fait des hoches, comme il est dit du Tailleur d'habits ci-devant : on a marqué ici chaque mesure par des lignes doubles, Pl. 12, N°. 1.
+  cs: |-
+    Míra se bere proužkem papíru, do něhož se dělají zářezy {hoches}, jak bylo popsáno výše u krejčího obleků; každá míra je zde vyznačena dvojitými čarami, [[tab-12|tab. 12]], č. 1.
+- typ: seznam
+  de:
+  - aa, Mesure depuis le milieu du dos jusqu'au coin de l'emmanchure.
+  - |-
+    b, La quarrure du devant, depuis le haut du corps par-devant jusques contre le bras.
+  - |-
+    cc, La largeur depuis le milieu du haut du devant, jusqu'au milieu du haut du dos.
+  - dd, La largeur du bas de la taille.
+  - |-
+    ee, La longueur de la taille, depuis le haut du dos jusques sur la hanche.
+  - ff, La longueur du devant.
+  cs:
+  - aa, míra od středu zad k rohu průramku.
+  - |-
+    b, šíře předku {quarrure du devant}, od horního okraje šněrovačky vpředu až k paži.
+  - |-
+    cc, šíře od středu horního okraje předku ke středu horního okraje zad.
+  - dd, šíře živůtku {taille} dole.
+  - ee, délka živůtku od horního okraje zad až na bok.
+  - ff, délka předku.
+- typ: nadpis
+  uroven: 2
+  de: Le Corps couvert.
+  cs: Potažená šněrovačka.
+- typ: odstavec
+  de: |-
+    Le Tailleur doit avoir nombre de modeles ou patrons de papier, pris sur différentes grosseurs & grandeurs, pour le guider dans son travail.
+  cs: |-
+    Krejčí musí mít řadu papírových vzorů čili střihů {patrons}, sejmutých z různě silných a různě velkých postav, aby se jimi při práci řídil.
+- typ: odstavec
+  de: |-
+    Choisissez dans vos patrons celui qui approche le plus de votre mesure ; prenez suffisamment de bougran pour les pieces que vous allez construire ; mouillez-le légérement en secouant dessus vos doigts, que vous aurez trempés dans l'eau ; pliez-le en double ; passez-y le carreau chaud, dont l'effet sera d'unir & de coller les doubles ensemble ; posez votre patron dessus ; passez encore
+  cs: |-
+    Vyberte ze svých střihů ten, který se nejvíce blíží vaší míře; vezměte dost bukramu {bougran} na díly, které budete zhotovovat; lehce ho pokropte tak, že nad ním oklepete prsty namočené ve vodě; přeložte ho dvojmo; přejeďte po něm horkou krejčovskou žehličkou {carreau}, která obě vrstvy vyrovná a slepí k sobě; položte na něj svůj střih a přejeďte ještě

@@ -1,0 +1,64 @@
+id: '045'
+list: '45'
+strana: recto
+sken: 51
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    différences qui s'y trouvent, suffira pour les connoître ; c'est pourquoi on renvoye le Lecteur à la Planche 13 ; tous les corps qui y sont tracés, sont vus de profil, c'est-à-dire, par le côté.
+  cs: |-
+    rozdílů, které mezi nimi jsou; proto čtenáře odkazujeme na [[tab-13|tabuli 13]]. Všechny šněrovačky {corps}, které jsou na ní nakresleny, jsou viděny z profilu, tj. z boku.
+- typ: odstavec
+  de: |-
+    N°. VI, est un corps ouvert par les côtés, pour les femmes enceintes : ce corps n'a de différence, qu'en ce que le devant n'est joint au derriere que par un lacet qui passe dans deux rangs d'œillets a b ; la femme peut, par ce moyen, lâcher son corps par les côtés lorsqu'elle s'y trouve trop serrée : on ne coud qu'un petit espace c sous l'aisselle, de peur que le corps ne se dérange & ne se mette de travers.
+  cs: |-
+    Č. VI je šněrovačka otevřená na bocích, pro těhotné ženy. Od ostatních se liší jen tím, že přední díl je se zadním spojen pouze tkanicí {lacet}, která prochází dvěma řadami oček {œillets} a b; žena si tak může šněrovačku na bocích povolit, cítí-li se v ní příliš stažená. Sešije se jen malý úsek c pod podpažím, aby se šněrovačka neposunula a nezkřivila.
+- typ: odstavec
+  de: |-
+    N°. VII, est un corps pour les Dames qui montent à cheval, soit pour chasser ou autrement : il differe des autres en ce que le bas du devant est sans grandes basques, & arrondi depuis les petites basques jusqu'à la pointe en A, de peur que le bas du corps ne les gêne, attendu qu'elles sont naturellement pliées en avant sur leur selle ; de plus, le devant est ordinairement lacé B jusques vers le tiers C : on le fait très-mince de baleines.
+  cs: |-
+    Č. VII je šněrovačka pro dámy, které jezdí na koni, ať na hon, nebo jinak. Od ostatních se liší tím, že předek nemá dole velké šosy {basques} a je zaoblený od malých šosů až ke špičce v A, aby je spodek šněrovačky netlačil, neboť v sedle jsou přirozeně nakloněny dopředu; mimoto je předek obvykle šněrovaný, B, asi do třetiny, C. Dělá se s velmi tenkými kosticemi {baleines}.
+- typ: odstavec
+  de: |-
+    N°. VIII, est un corps de Cour ou de grand habit, qui ne sert qu'aux Dames de la Cour lorsqu'elles vont chez le Roi, chez la Reine, &c. On y remarquera que l'épaulette est couchée & dirigée en avant, parce que ce corps découvre les épaules ; il est toujours accompagné d'un bas de robe particulier, dont il sera fait mention ci-dessous. Cet habillement qui est assez ancien, s'est toujours conservé à la Cour. On voit Pl. 2, Fig. Z, une Dame vêtue avec cet habit.
+  cs: |-
+    Č. VIII je dvorská šněrovačka neboli šněrovačka ke slavnostnímu dvorskému oděvu {grand habit}, kterou nosí jen dvorní dámy, když jdou ke králi, ke královně atd. Všimněte si, že ramínko {épaulette} je položené a směřuje dopředu, protože tato šněrovačka nechává ramena odhalená. Vždy k ní patří zvláštní sukně dvorských šatů {bas de robe}, o níž bude řeč níže. Tento oděv, dosti starobylý, se u dvora stále zachovává. Na [[tab-02|tab. 2]], obr. Z je vidět dáma v tomto oděvu.
+- typ: odstavec
+  de: |-
+    N°. IX, est un corps de fille : il est pointu & sans grandes basques par-devant.
+  cs: 'Č. IX je dívčí šněrovačka: vpředu je špičatá a bez velkých šosů.'
+- typ: odstavec
+  de: |-
+    N°. X, est un corps de garçon : il est arrondi par le bas du devant, & n'a point de basques de côté.
+  cs: 'Č. X je chlapecká šněrovačka: předek je dole zaoblený a boční šosy nemá.'
+- typ: odstavec
+  de: |-
+    N°. XI, est un corps de garçon à sa premiere culotte : il se lace par-devant. L'épaulette est au devant, au contraire de toutes les autres ; il y a à la hanche une petite basque a, avec une boutonniere qui va rendre à un bouton, attaché à la ceinture de la culotte pour la soutenir.
+  cs: |-
+    Č. XI je šněrovačka chlapce, který dostal první kalhoty {culotte}[^1]: šněruje se vpředu. Ramínko je, na rozdíl od všech ostatních, na předním dílu; na boku je malý šos a s knoflíkovou dírkou, která se zapíná na knoflík přišitý na pásku kalhot, aby je držela.
+- typ: odstavec
+  de: |-
+    Dans la Pl. 3, Fig. A, est représentée une femme vue par-devant, avec un corps lacé d'un lacet à la Duchesse ; & Fig. B, une femme vue par-derriere, ayant son corps lacé du lacet ordinaire.
+  cs: |-
+    Na [[tab-03|tab. 3]], obr. A je žena zepředu ve šněrovačce sešněrované tkanicí à la Duchesse {lacet à la Duchesse}; na obr. B žena zezadu, jejíž šněrovačka je sešněrována obyčejnou tkanicí.
+- typ: odstavec
+  de: |-
+    Le Corps à l'Angloise est fermé du bas à cinq pouces ; puis ouvert jusqu'en haut, & lacé d'un petit lacet ou cordon insensiblement jusqu'à un pouce d'ouverture en haut, arrêté par une mince baleine en travers, récouverte derriere la fin du petit lacet.
+  cs: |-
+    Anglická šněrovačka {Corps à l'Angloise} je dole na pět palců zavřená, odtud až nahoru otevřená a sešněrovaná tenkou tkanicí nebo šňůrkou {cordon} tak, že se otvor postupně rozšiřuje až na palec nahoře; nahoře ji drží tenká příčná kostice, potažená, za níž končí tenká tkanice.
+- typ: nadpis
+  uroven: 2
+  de: Autres parties d'Habillement.
+  cs: Další součásti oděvu.
+- typ: odstavec
+  de: |-
+    On a dit au commencement, en parlant des divers ouvrages du Tailleur de Corps, qu'il lui étoit attribué de faire encore quelques pieces de vêtements qu'on a nommées dans la Liste qu'on en a donnée : on va les détailler ici, avec les éclaircissements nécessaires à leurs constructions ; ils sont représentés Pl. 14.
+  cs: |-
+    Na začátku, když byla řeč o různých výrobcích šněrovačkáře {Tailleur de Corps}, jsme uvedli, že mu přísluší zhotovovat ještě některé oděvy, vyjmenované v podaném seznamu; zde je podrobně popíšeme i s vysvětlivkami potřebnými k jejich zhotovení. Jsou vyobrazeny na [[tab-14|tab. 14]].
+poznamky:
+- n: 1
+  text: |-
+    Malí chlapci nosili šaty jako děvčata; první kalhoty (culotte) dostávali zhruba v pěti až sedmi letech.

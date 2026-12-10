@@ -1,0 +1,20 @@
+id: '075'
+list: '[40] r'
+strana: recto
+sken: 75
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Herreruelo de seda. ✠ SV |tt|
+  cs: Krátký plášť {Herreruelo} z hedvábí (SV = 4 5/6 vary | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-075.jpg
+  popis: |-
+    Střihový plán krátkého pláště z hedvábí širokého 2/3 vary, přeloženého napříč (spotřeba 5 var bez šestiny). Vlevo tělo pláště (A, A; tečkovaně výkroj průkrčníku, délka „ob“ = 7/8 vary), vpravo z rozložené látky dva celé boční klíny (A, A) a mezi nimi obdélníkový límec (S, t); šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este herreruelo de seda, sera necessario doblar la tela a lo ancho, poniendo la mitad de las baras sobre la otra mitad, y de la parte de nuestra mano yzquierda se cortara el herreruelo, y despues se desdoblara la seda que sobra, y se cortaran las camas enteras, sin pieça alguna, y en el medio sobra el cabeçon deste herreruelo, y todo adreço, y si le quisieren echar vna pieça en vna cama, le pueden echar mas largo por esta traça.
+  cs: |-
+    Při stříhání tohoto krátkého pláště z hedvábí bude nutné přeložit látku napříč a položit polovinu var na druhou polovinu. Po naší levé ruce se vystřihne krátký plášť, potom se zbylé hedvábí rozloží a vystřihnou se celé boční klíny bez jakéhokoli přířezu; uprostřed zbude límec {cabeçon} tohoto krátkého pláště a všechny drobné díly. Chtějí-li do jednoho bočního klínu vsadit přířez, mohou podle tohoto střihu udělat plášť delší.

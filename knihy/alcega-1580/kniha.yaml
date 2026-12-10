@@ -1,0 +1,91 @@
+id: alcega-1580
+nazev: Kniha o geometrii, praxi a střihu
+nazev_orig: Libro de geometria, practica y traça
+podtitul: 'El qual trata de lo tocante al officio de sastre para saber pedir el paño, seda o otra tela que sera menester para mucho genero de vestidos … y para saber como se an de cortar los tales vestidos, con otros muchos secretos y curiosidades tocantes a este arte.'
+autor: Juan de Alcega
+autor_razeni: 'Alcega, Juan de'
+autor_zivot: 'Juan (Joan) de Alcega, krejčí z Gipuzkoy (podle tradice z Hondarribie), činný v Madridu kolem roku 1580; jeho kniha je nejstarší tištěná střihová příručka.'
+vydani: 'Madrid, Guillermo Drouy, 1580 (2. vydání tamtéž 1589)'
+rok: 1580
+katalog: 'BNE R/7641 (exemplář bez titulního listu a prvních listů předsádky); další exempláře 1. a 2. vydání mj. Victoria and Albert Museum'
+rozsah: '[2], 102 listů s dřevořezovými střihovými plány; formát na šířku (apaisado)'
+jazyk: es          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ŠPANĚLSKÝ text a tvary
+jazyk_orig: raně novověká španělština (kastilština)
+popis: >-
+  Nejstarší tištěná krejčovská kniha: výklad kastilské vary a jejích dílů, 22 kapitol převodu spotřeby látky mezi
+  sukny a látkami různé šíře, šifra pro zápis délek, 135 střihových plánů (traças) mužských, ženských, duchovních,
+  řádových i dvorských oděvů – kabátců (jubón), svrchních kabátců (ropilla), plášťů, sutan a plášťů duchovních,
+  kapitulních plášťů rytířských řádů, sukní, obručových spodnic (verdugado), koňských čabraků a válečného praporu –
+  a závěrečné tabulky spotřeby látky podle délky oděvu a šíře látky.
+prekladatel: Transkripce a překlad s pomocí LLM (podklady autora projektu), revize AI 2026
+strankovani: folio
+strany_poznamka: >-
+  Exemplář BNE R/7641 začíná výkladem o kastilské vaře; titulní list, úřední listiny, věnování a předmluva v něm
+  chybějí. Edice čísluje strany podle digitalizace (001–190) a uvádí foliaci z tisku; čísla listů v hranatých
+  závorkách jsou dopočtená (v tisku chybí nebo nejsou čitelná). Foliace je v tisku na několika místech chybná
+  (fol. 30 po fol. 35, 70 místo 78, 85 a 94 v tabulkách) – edice uvádí číslo z tisku. Pět střihových plánů je na
+  rozkládacích listech (strany 96, 103, 110, 149 a 156). Snímky jsou v náhledu otočené do čtecí polohy.
+zdroj_textu: 'Španělský text je přepsán podle digitalizace Biblioteca Nacional de España (BNE Digital, dříve World Digital Library 7333);'
+
+sken:
+  instituce: Biblioteca Nacional de España
+  kratce: BNE
+  portal: bnedigital.bne.es
+  paticka: 'Sken: Biblioteca Nacional de España (BNE Digital)'
+  signatura: 'BNE, R/7641'
+  id: 78a8a5d5-1944-43dc-b1ff-0e614c20b81e
+  url_dilo: https://bnedigital.bne.es/bd/es/card?id=78a8a5d5-1944-43dc-b1ff-0e614c20b81e
+  # BNE Digital snímá dvojstrany (101 snímků: 1 deska, 2 = strana 1 vpravo, 3 = strany 2–3 …); rozkládací listy
+  # (strany 96, 103, 110, 149, 156) a prázdná strana před s. 173 mají snímek navíc – snímek = ⌊(sken + základ) / 2⌋,
+  # základ roste podle id_skoky (ověřeno porovnáním náhledů, 12/2026).
+  stran_na_snimek: 2
+  zaklad_id: 4
+  id_skoky: {97: 5, 104: 6, 111: 7, 150: 8, 157: 9, 174: 10}
+  url_strana: https://bnedigital.bne.es/bd/es/viewer?id=78a8a5d5-1944-43dc-b1ff-0e614c20b81e&page={erara_id}
+  # Náhledy lokální: stránky PDF leží na boku, uložené skeny jsou otočené do čtecí polohy, šířka 1000 px.
+  url_obrazek: obrazky/sken-{sken4}.jpg
+  licence: 'Volné dílo; digitalizace Biblioteca Nacional de España – užití s uvedením zdroje'
+  poznamka: 'Sken = strana PDF (190 stran) staženého z World Digital Library (wdl.7333) podle exempláře BNE R/7641. Náhledy skenů jsou zmenšené kopie uložené u edice (obrazky/sken-NNNN.jpg); výřezy střihových plánů obrazky/traca-NNN.jpg; obrázek pro sdílení obrazky/drevorez-1.jpg (střih ze strany 37).'
+
+predsadka: []
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je ŠPANĚLSKY (Madrid 1580). Pole `de` obsahuje španělský text. Sazba antikva / kurziva,
+  formát na šířku (sken je v náhledu otočený). Text přepisuj podle skenu: zachovej pravopis tisku (u/v, i/j, y, ç,
+  x, ss; vna, auer, baras, Iubon, raxa, traça), akcenty nedoplňuj, dlouhé ſ → s, zkratky s tildou rozepiš (q̃ → que,
+  cõ → con). Písmena doplněná na poškozených okrajích stran 1–3 jsou v hranatých závorkách [..]. Živá záhlaví,
+  kustody a signatury vynech.
+
+  ŠIFRA DÉLEK (výklad na s. 35–36): b = vara, m = půl vary, t = třetina, tt = dvě třetiny, Q = čtvrt, QQQ = tři
+  čtvrti, S = šestina, o = osmina, ooo = tři osminy, mo = pět osmin, d = dvanáctina, ij = dva prsty (vara = 48
+  prstů), V = pět var (Vb = 6, Vbb = 7, Vbbb = 8), x = deset var (bx = 9, xb = 11), X = deset (XXX = 30); znak vpředu
+  (vlevo od b) odečítá, vzadu přičítá (db = vara bez dvanáctiny, bm = vara a půl). V nadpisu střihu je za křížkem ✠
+  spotřeba látky, mezi svislicemi | | šíře látky (bb = 2 vary, tt = ⅔ vary, btt = 1⅔ vary). V `de` šifru ponech
+  přesně podle tisku; v `cs` ji ponech v závorce a uveď hodnotu („(bbbbtt = 4 2/3 vary | btt = 1 2/3 vary)“).
+  Přepočet šifry KONTROLUJ proti skenu – chyba v přepisu šifry je věcná chyba.
+
+  STRUKTURA: úroveň 1 = Declaracion del origen… de la bara (s. 1), Declaracion de los quebrados (s. 36), Declaracion
+  de lo que significan las tablas (s. 173); úroveň 2 = kapitoly převodu (Capitulo …), nadpisy jednotlivých střihů
+  (název oděvu + šifra), výklady za střihy (Declaracion para cortar…, s. 99, 104) a nadpisy tabulek (Tabla de …).
+  Převodní věty kapitol 1–22 („X baras de paño … es tanto como …“) jsou položky bloku `seznam`; závěrečné tabulky
+  jsou bloky `tabulka` (první řádek = záhlaví). Na střihové straně je pořadí bloků: nadpis střihu, vyobrazení
+  (výřez plánu), popis (odstavec). Jiné nadpisy NEVYMÝŠLEJ.
+
+  TERMINOLOGIE (závazná, sjednocená s Burguenem – glosar/zaklad.yaml + glosar/jazyky/es.yaml): bara = vara, palmo =
+  dlaň, dedo = prst, ancho / anchura = šíře, marca = (úřední) šíře látky, traça = střih (střihový plán), cortar =
+  stříhat, paño = sukno, seda = hedvábí, tela = látka, terciopelo = samet, damasco = damašek, raso = atlas, tafetan =
+  taft, raxa = raš (NE „raže“), angeo = plátno, grana = šarlat, jubon = kabátec, ropilla = svrchní kabátec, sayo =
+  kabát {sayo}, cuera = kazajka {cuera}, herreruelo / ferreruelo = krátký plášť, capa = plášť, capilla = kápě, gauan =
+  plášť s kapucí, capote = kapot, manteo = plášť {manteo} (duchovní; u žen spodní sukně), manto = plášť {manto}, loba
+  = talár, sotana = sutana, mongil = mnišský šat, habito = hábit, escapulario = škapulíř, balandran = balandrán, ropa
+  = svrchní šat, saya = šaty {saya}, vasquiña = svrchní sukně, faldellin = spodní sukně, verdugado = obručová
+  spodnice, espalda = záda (zadní díl), quarto delantero / trasero = přední / zadní díl, manga = rukáv, collar =
+  límec, falda / faldamento = šos (u dlouhých šatů vlečka), cama = boční klín, socama = podklín, cuchillo = klín,
+  ruedo = obvod (spodní lem), orilla = okraj látky, lomo = přehyb, medios = zbytky mezi díly, despuntadura =
+  odstřižek, pelo abaxo = vlasem dolů, pie a cabeça = nohama k hlavě. Dobová pojmenování oděvů uváděj při prvním
+  výskytu na straně v podobě z tisku ve složené závorce: „krátký plášť {herreruelo}“. Pro termíny, které glosář
+  nemá (carisea, marlota, albornoz, muceta, sayuelo, galente, braones, alamar, biso, verdugado…), drž v celé knize
+  jeden překlad a navrhni heslo ve zprávě.
+
+  VYOBRAZENÍ: výřezy střihových plánů jsou v obrazky/traca-NNN.jpg (NNN = strana PDF). `popis` má říct, které oděvy
+  a díly plán ukazuje (podle textu strany), a přepsat písmena a šifry v nákresu, pokud jsou čitelné.

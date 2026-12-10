@@ -1,0 +1,21 @@
+id: '060'
+list: '32'
+strana: verso
+sken: 60
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa y ropilla de raxa. ✠ bbbbtt |btt|
+  cs: |-
+    Plášť {Capa} a svrchní kabátec {ropilla} z raše {raxa} (bbbbtt = 4 2/3 vary | btt = 1 2/3 vary)
+- typ: obrazek
+  soubor: traca-060.jpg
+  popis: |-
+    Střihový plán pláště a svrchního kabátce na raši široké 1 2/3 vary (spotřeba 4 2/3 vary); přední polovina pláště je přeložená přes zadní. Vlevo díl pláště (šifra b = vara – délka pláště, na dvou stranách; v levém dolním rohu výkroj krku, písmena A), pod obloukem kápě (ttij = dvě třetiny a dva prsty, t, otočené Q), uprostřed přední díly a šosy (QQQ, mm, t, S, Q), vpravo zadní díl a rukáv svrchního kabátce (tt, mm, QQQ, Q). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este vestido de raxa se a de entender, que la delantera de la capa esta doblada sobre la trasera, y demas de los largos de la capa, salen por el lomo de la raxa, la capilla de la capa, y los quartos delanteros, y mangas de la ropilla, y por las orillas salen las camas, y faldamentos delanteros, y la espalda: y en los medios ay recado de ribete, y el demas adreço necessario para este vestido.
+  cs: |-
+    Při stříhání tohoto oděvu z raše je třeba rozumět, že přední díl pláště je přeložen přes zadní a že vedle délek pláště vychází v přehybu {lomo} raše kápě {capilla} pláště a přední díly a rukávy svrchního kabátce; od okrajů látky {orillas} vycházejí boční klíny {camas}, přední šosy {faldamentos} a zadní díl a ve zbytcích mezi díly {medios} je látka na lemovku {ribete} a ostatní drobné díly potřebné pro tento oděv.

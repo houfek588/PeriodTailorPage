@@ -154,11 +154,12 @@ const strop = (s, n) => s.length > n ? s.slice(0, n - 1) + '…' : s;
 // označení strany: foliace (fol. XII r) nebo stránkování (str. 12) podle kniha.yaml → strankovani
 const folio = p => !p.list ? p.id : (/^([IVXLC]+|\d+)$/.test(p.list) && M.strankovani !== 'strany') ? `fol. ${p.list} ${p.strana === 'verso' ? 'v' : 'r'}` : /^\d+$/.test(p.list) ? `str. ${p.list}` : p.list;
 const folioDlouze = p => !p.list ? p.id : (/^([IVXLC]+|\d+)$/.test(p.list) && M.strankovani !== 'strany') ? `list ${p.list}, ${p.strana === 'verso' ? 'rub (verso)' : 'líc (recto)'}` : /^\d+$/.test(p.list) ? `strana ${p.list}` : p.list;
-// id strany e-rara = základ + číslo skenu; `sken.id_skoky` ({sken: nový základ}) pro digitalizace, kde id stran nejsou souvislá
+// id strany e-rara = základ + číslo skenu; `sken.id_skoky` ({sken: nový základ}) pro digitalizace, kde id stran nejsou souvislá;
+// `sken.stran_na_snimek` (výchozí 1) pro portály, které snímají dvojstrany: id = ⌊(základ + sken) / stran_na_snimek⌋
 const eraraId = p => {
   let z = M.sken.zaklad_id || 0;
   for (const [k, v] of Object.entries(M.sken.id_skoky || {}).sort((a, b) => a[0] - b[0])) if (Number(p.sken) >= Number(k)) z = v;
-  return z + Number(p.sken);
+  return Math.floor((z + Number(p.sken)) / (M.sken.stran_na_snimek || 1));
 };
 // strana s polem sken_jinde (chybí v hlavním skenu) ukazuje sken jiného exempláře nebo vydání
 const skenPopis = p => p.sj ? esc(p.sj.popis) : `sken č. ${p.sken}`;

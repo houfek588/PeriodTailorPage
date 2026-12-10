@@ -1,0 +1,56 @@
+id: '042'
+list: '42'
+strana: verso
+sken: 48
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    bout qu'au milieu, a N°. 5, & N°. 4 aa, depuis le devant d'un bras jusqu'au devant de l'autre.
+  cs: |-
+    koncích než uprostřed, a, č. 5, a č. 4, aa, od přední strany jedné paže k přední straně druhé.
+- typ: odstavec
+  de: |-
+    Posez la bande d'œillets à chaque derriere B N°. 2, (cette bande d'œillets est une baleine plus forte que les autres) observant de laisser entre cette baleine & les autres, un espace suffisant pour y percer les œillets g avec le poinçon.
+  cs: |-
+    Ke každému zadnímu dílu B, č. 2, přiložte lištu pro očka {bande d'œillets} (je to kostice silnější než ostatní) a mezi ní a ostatními kosticemi ponechte dost místa, aby se tam dala bodcem {poinçon} propíchnout očka {œillets} g.
+- typ: odstavec
+  de: |-
+    Assemblez le corps en joignant les derrieres B aux devants A N°. 2 ; attachez les épaulettes a, & les goussets c ; percez les œillets g.
+  cs: |-
+    Sestavte šněrovačku {corps}: spojte zadní díly B s předními A, č. 2; připevněte ramínka {épaulettes} a a klínky {goussets} c; propíchněte očka g.
+- typ: odstavec
+  de: |-
+    Repassez par l'envers, avec le carreau chaud, tout le corps, tant pour le rendre uni, que pour parvenir, les baleines étant chaudes, à lui donner la forme & la rondeur qu'il doit avoir.
+  cs: |-
+    Celou šněrovačku přežehlete po rubu horkou krejčovskou žehličkou {carreau}, jednak aby byla hladká, jednak abyste jí, dokud jsou kostice teplé, dali tvar a zaoblení, které má mít.
+- typ: nadpis
+  uroven: 2
+  de: Essaier le Corps.
+  cs: Zkouška šněrovačky.
+- typ: odstavec
+  de: |-
+    Le Corps étant dans l'état où on vient de le laisser, le Tailleur doit l'essayer sur la personne pour laquelle il le construit ; car de cet essai dépend la réussite de l'ouvrage : en conséquence il le met en place ; alors il doit examiner avec une attention scrupuleuse toutes les parties de son corps, & voir l'effet qu'elles font, pour se mettre en état de remédier aux défauts dont il s'appercevra ; il doit de plus interroger, & demander si on ne se sent pas gênée, faire bien expliquer en quel endroit, marquer avec de la craie où il y a quelque chose à faire, marquer aussi le lieu des palerons ou épaules, se trouvant des personnes qui les ont placés plus haut que d'autres : il fait cette observation de la hauteur des épaules, pour pouvoir après l'essai y remédier, c'est-à-dire, renforcer cet endroit s'il le juge nécessaire ; il doit encore observer, sur-tout, si son corps est assez large, & enfin s'il a toute la grace qu'il peut avoir.
+  cs: |-
+    Když je šněrovačka ve stavu, v jakém jsme ji právě opustili, musí ji krejčí vyzkoušet na osobě, pro kterou ji zhotovuje, neboť na této zkoušce závisí zdar díla. Nasadí ji tedy a pak musí s úzkostlivou pozorností prohlédnout všechny části své šněrovačky a sledovat, jak padnou, aby mohl napravit vady, kterých si všimne. Dále se musí vyptat, zda se zákaznice necítí stísněná, nechat si dobře vysvětlit, na kterém místě, a křídou označit, kde je třeba něco upravit; označí také polohu lopatek {palerons} čili ramen, neboť některé osoby je mají výš než jiné. Výšku ramen si poznamenává proto, aby po zkoušce mohl zjednat nápravu, tj. toto místo zesílit, uzná-li to za nutné. Musí také sledovat především, zda je šněrovačka dost široká, a konečně zda má všechen půvab, jakého může dosáhnout.
+- typ: nadpis
+  uroven: 2
+  de: Ajuster le Corps.
+  cs: Přizpůsobení šněrovačky.
+- typ: odstavec
+  de: |-
+    Lorsque le corps est essayé, marquez les épaulettes, avant de les détacher du devant, pour pouvoir, lorsqu'il sera fini, les rattacher aux mêmes places.
+  cs: |-
+    Když je šněrovačka vyzkoušena, označte si ramínka dřív, než je od předku odpojíte, abyste je po dokončení mohli připojit na stejná místa.
+- typ: odstavec
+  de: |-
+    Désassemblez le corps par les côtés, pour vous mettre tout de suite à corriger les défauts que vous avez remarqués.
+  cs: |-
+    Rozpojte šněrovačku na bocích a hned se pusťte do opravy vad, kterých jste si všimli.
+- typ: odstavec
+  de: |-
+    [Planche 12.] Comme les goussets c N°. 2, n'avoient point de baleines lors de l'essai, vous y en mettrez ; si le dessous des bras b est trop haut, vous le rognerez ; vous en ferez autant, s'il le faut, par-devant ou par-derriere. Cette opération est ce que les Tailleurs appellent donner le coup de cizeau. Coupez un peu de la longueur des baleines par en haut, pour pouvoir les arrêter, afin qu'elles ne percent pas ; vous mettrez aussi des bouts de baleines dans toutes les basques, f & N°. 3 b.
+  cs: |-
+    [Tabule 12.] Protože klínky c, č. 2, neměly při zkoušce kostice {baleines}, vložte je do nich; je-li podpaží b příliš vysoko, seřízněte je; totéž udělejte, je-li třeba, vpředu nebo vzadu. Tomuto úkonu krejčí říkají „přistřihnout nůžkami“ {donner le coup de cizeau}. Kostice nahoře trochu zkraťte, abyste je mohli zajistit a aby neprorážely; do všech šosů {basques} vložte také kousky kostic, f, a č. 3, b.

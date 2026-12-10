@@ -1,0 +1,81 @@
+id: '039'
+list: '39'
+strana: recto
+sken: 45
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: INSTRUMENTS.
+  cs: NÁSTROJE.
+- typ: seznam
+  de:
+  - '[Planche 6.] Ciseaux de Tailleur.'
+  - Dé à coudre.
+  - Aiguilles.
+  - Couteau à baleine g.
+  - Poinçon h.
+  - Regle de bois.
+  - Poussoir f.
+  - Marquoir e.
+  - Carreau de Tailleur.
+  cs:
+  - '[Tabule 6.] Krejčovské nůžky.'
+  - Náprstek.
+  - Jehly.
+  - Nůž na kostice {Couteau à baleine} g.
+  - Bodec {Poinçon} h.
+  - Dřevěné pravítko.
+  - Zasouvadlo {Poussoir} f.
+  - Rýsovátko {Marquoir} e.
+  - Krejčovská žehlička {Carreau}.
+- typ: odstavec
+  de: |-
+    Le couteau à baleine est destiné à fendre la baleine, & à la réduire à la longueur & épaisseur nécessaire.
+  cs: |-
+    Nůž na kostice slouží k štípání kostice {baleine} a k jejímu upravení na potřebnou délku a tloušťku.
+- typ: odstavec
+  de: Le poinçon perce les trous pour les œillets.
+  cs: Bodcem se propichují otvory pro očka {œillets}.
+- typ: odstavec
+  de: |-
+    La regle de bois sert à conduire le marquoir pour tirer les lignes droites qui indiquent les coutures.
+  cs: |-
+    Dřevěné pravítko slouží k vedení rýsovátka, když se táhnou rovné čáry, které vyznačují švy.
+- typ: odstavec
+  de: Le poussoir sert à faire entrer la baleine entre deux coutures.
+  cs: Zasouvadlem se zasouvá kostice mezi dva švy.
+- typ: odstavec
+  de: |-
+    Nota. Que le poussoir & le marquoir sont souvent pris dans le même corps d'outil ; il ne s'agit que de fendre le haut du marquoir en deux pointes pour en faire un poussoir.
+  cs: |-
+    Poznámka: Zasouvadlo a rýsovátko bývají často jedním a týmž nástrojem; stačí rozštípnout horní konec rýsovátka na dva hroty, a je z něj zasouvadlo.
+- typ: nadpis
+  uroven: 2
+  de: Des différents Ouvrages du Tailleur de Corps.
+  cs: O různých výrobcích šněrovačkáře.
+- typ: odstavec
+  de: |-
+    Indépendamment de toutes les especes de corps & corsets, dont on va faire l'énumération, le Tailleur de corps fait aussi plusieurs vêtements qui y ont rapport ; il construit donc tous corps couverts, pleins & à demi-baleine, corps & corsets de toile ou de bazin sans baleine, des camisoles de nuit, des bas de robe de cour, de fausses robes pour les filles, des jaquettes pour les garçons, enfin tous les habillements d'enfants de fantaisie, comme habit de Hussard, de Matelot, &c.
+  cs: |-
+    Kromě všech druhů šněrovaček {corps} a korzetů {corsets}, které hned vyjmenujeme, zhotovuje šněrovačkář {Tailleur de corps} i několik oděvů, které s nimi souvisejí. Šije tedy všechny potažené šněrovačky, plně i napůl kosticované, šněrovačky a korzety z plátna nebo z bazinu {bazin} bez kostic, noční kamizoly {camisoles}, sukně dvorských šatů {bas de robe de cour}, nepravé šaty {fausses robes} pro děvčata, sukénky {jaquettes} pro chlapce, a konečně všechny fantazijní dětské obleky, jako je oblek husarský, námořnický atd.
+- typ: nadpis
+  uroven: 2
+  de: Du Corps en général.
+  cs: O šněrovačce obecně.
+- typ: odstavec
+  de: |-
+    Il paroît par les anciens vitraux & autres figures, que l'on n'a commencé à porter des corps en France, que vers le quatorzieme siécle, ce qui pourroit bien être l'époque de leur invention.
+  cs: |-
+    Ze starých vitráží a jiných vyobrazení se zdá, že se šněrovačky {corps} začaly ve Francii nosit teprve kolem čtrnáctého století, a to by mohla být i doba jejich vynálezu.
+- typ: odstavec
+  de: |-
+    [Planche 12.] On faisoit ci-devant les corps de dix piéces, en comptant les épaulettes pour deux piéces ; mais maintenant toute espece de corps ne se compose que de six pieces, en comptant de même les épaulettes ; ces six pieces sont deux devants AA, N°. 4, deux derrieres BB, & les deux épaulettes CC, & h, N°. 1, où on voit leurs coupes de h en e.
+  cs: |-
+    [Tabule 12.] Dříve se šněrovačky dělaly z deseti dílů, počítáme-li ramínka {épaulettes} za dva díly; nyní se však každý druh šněrovačky skládá jen ze šesti dílů, opět včetně ramínek. Těchto šest dílů tvoří dva přední díly AA, č. 4, dva zadní díly BB a dvě ramínka CC a h, č. 1, kde je vidět, jak se stříhají od h k e.
+- typ: odstavec
+  de: |-
+    Il faut pour un corps, taille ordinaire, une aune de canevas, trois quarts de toile jaune, demi-aune de bougran, autant de doublure qui est toile de Lyon ou futaine, demi-livre de baleine, une aune & demie de petit lacet, & neuf à dix aunes de lacet à la Duchesse, quand le corps est ouvert. Un corps est donc composé de canevas ou de toile jaune, qui font le dessus, du bougran dessous, de la baleine entre deux, & enfin de la toile de Lyon ou futaine : on recouvre le dessus de telle étoffe qu'on veut ; il s'en fait auxquels la toile jaune, dont on se sert alors, ne se recouvre point.
+  cs: |-
+    Na šněrovačku běžné velikosti je třeba loket {aune} kanavy {canevas}, tři čtvrtě lokte žlutého plátna, půl lokte bukramu {bougran}, stejně tolik podšívky, totiž lyonského plátna nebo barchetu {futaine}, půl libry kostic, loket a půl tenké tkanice {lacet} a devět až deset loktů tkanice à la Duchesse, je-li šněrovačka vpředu otevřená. Šněrovačka se tedy skládá z kanavy nebo žlutého plátna, které tvoří vrchní vrstvu, z bukramu vespod, z kostic mezi nimi a nakonec z lyonského plátna nebo barchetu. Vrch se potahuje libovolnou látkou; dělají se však i šněrovačky, u nichž se žluté plátno, které se pak použije, nepotahuje vůbec.

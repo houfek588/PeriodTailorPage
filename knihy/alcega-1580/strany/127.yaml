@@ -1,0 +1,23 @@
+id: '127'
+list: '67'
+strana: verso
+sken: 127
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Faldellin de paño angosto. ✠ bbm |bb|
+  cs: Spodní sukně {Faldellin} z úzkého sukna (bbm = 2 1/2 vary | bb = 2 vary)[^1]
+- typ: obrazek
+  soubor: traca-127.jpg
+  popis: |-
+    Střihový plán spodní sukně z úzkého sukna (spotřeba 2 1/2 vary). Vpravo tělo sukně (A) s čárkovaně vyznačeným obloukem obvodu (šifra bs = 1 1/6 vary, délka; dvakrát), vlevo boční klín (A) s malým přířezem na obvodu; nad ním zbylý kus na pás. Šrafované plošky jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este faldellin de paño sera necessario sacar de nuestra mano derecha el cuerpo del faldellin, y por el mismo lomo sale la cama con vna pieça pequeña, que lleua en el ruedo, y sobra vn pedaço de que se cortara la faxa, si quisieren echar vn ribete del mismo paño, se podra echar. Lleua de largo este faldellin bara y sesma, y va a todo ruedo, como parece por esta traça. Darse a el galente destos faldellines a vna tercia, y dos dedos encima de la cadera, ansi paraque salgan redondos, como para la cadera, que vaya bien cumplida.
+  cs: |-
+    Ke stříhání této spodní sukně ze sukna bude nutné vzít po naší pravé ruce tělo sukně a u téhož přehybu {lomo} vychází boční klín {cama} s malým přířezem {pieça} na obvodu {ruedo}. Zbude kus, z něhož se ustřihne pás {faxa}; chtějí-li dát lemovku {ribete} z téhož sukna, lze ji dát. Sukně je dlouhá varu a šestinu a má plný obvod, jak je vidět v tomto střihu. Kružidlový oblouk {galente} se u těchto sukní vede z bodu o třetinu [vary] a dva prsty nad boky {cadera}, jednak aby vyšly dokola, jednak aby byly v bocích dostatečně volné.
+poznamky:
+- n: 1
+  text: Šíře v nadpisu (bb = 2 vary) je stejná jako u běžného sukna, ačkoli jde o „úzké sukno“; text šíři neuvádí.

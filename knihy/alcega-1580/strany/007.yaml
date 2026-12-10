@@ -1,0 +1,59 @@
+id: '007'
+list: '6'
+strana: recto
+sken: 7
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - |-
+    Ocho baras de paño de dos baras de anchura, es tanto como nueue baras y dos tercias de otro paño de vna bara y dos tercias de marca.
+  - |-
+    Nueue baras de paño de dos baras de anchura, es tanto como onze baras menos sesma de otro paño, de bara y dos tercias de marca.
+  - |-
+    Diez baras de paño de dos baras de anchura, es tanto como doze baras de otro paño, o tela de vna bara y dos tercias de marca.
+  - |-
+    Onze baras de paño de dos baras de anchura, es tanto como treze baras y quarta de otro paño de bara y dos tercias de marca.
+  - |-
+    Doze baras de paño de dos baras de anchura, es tanto como catorze baras y media de otro paño, o tela de bara y dos tercias de marca.
+  cs:
+  - |-
+    Osm var sukna o šířce dvou var je tolik jako devět var a dvě třetiny jiného sukna o úřední šířce jedné vary a dvou třetin.
+  - |-
+    Devět var sukna o šířce dvou var je tolik jako jedenáct var bez šestiny jiného sukna o úřední šířce jedné vary a dvou třetin.
+  - |-
+    Deset var sukna o šířce dvou var je tolik jako dvanáct var jiného sukna nebo látky o úřední šířce jedné vary a dvou třetin.
+  - |-
+    Jedenáct var sukna o šířce dvou var je tolik jako třináct var a čtvrt jiného sukna o úřední šířce jedné vary a dvou třetin.
+  - |-
+    Dvanáct var sukna o šířce dvou var je tolik jako čtrnáct var a půl jiného sukna nebo látky o úřední šířce jedné vary a dvou třetin.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Capitulo. 3. trata como se reduzira qualquier paño de dos baras de anchura en otro qualquier paño, o tela de seys quartas de marca.
+  cs: |-
+    Kapitola 3. Pojednává o tom, jak se jakékoli sukno o šířce dvou var přepočítá na jakékoli jiné sukno nebo látku o úřední šířce šesti čtvrtí.
+- typ: seznam
+  de:
+  - |-
+    Media bara de paño de dos baras de anchura, es tanto como dos tercias de otro paño de seys quartas de marca.
+  - |-
+    Vna bara de paño de dos baras de anchura, es tanto como vna bara y dos tercias de otro paño, o tela de seys quartas de marca.
+  - |-
+    Bara y media de paño de dos baras de anchura, es tanto como dos baras de otro paño, o tela de seys, quartas de marca.
+  - |-
+    Dos baras de paño de dos baras de anchura, es tanto como dos baras y dos tercias de otro paño, o tela de seys quartas de marca.
+  cs:
+  - |-
+    Půl vary sukna o šířce dvou var je tolik jako dvě třetiny jiného sukna o úřední šířce šesti čtvrtí.
+  - |-
+    Jedna vara sukna o šířce dvou var je tolik jako jedna vara a dvě třetiny jiného sukna nebo látky o úřední šířce šesti čtvrtí.[^1]
+  - |-
+    Vara a půl sukna o šířce dvou var je tolik jako dvě vary jiného sukna nebo látky o úřední šířce šesti čtvrtí.
+  - |-
+    Dvě vary sukna o šířce dvou var jsou tolik jako dvě vary a dvě třetiny jiného sukna nebo látky o úřední šířce šesti čtvrtí.
+poznamky:
+- n: 1
+  text: |-
+    Možná tisková chyba: přepočet dává jednu varu a třetinu (1 × 4/3), ne „vna bara y dos tercias“.

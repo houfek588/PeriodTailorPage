@@ -1,0 +1,21 @@
+id: '061'
+list: '33'
+strana: recto
+sken: 61
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa y ropilla de paño. ✠ bbbo bb|
+  cs: |-
+    Plášť {Capa} a svrchní kabátec {ropilla} ze sukna (bbbo = 3 1/8 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-061.jpg
+  popis: |-
+    Střihový plán pláště a svrchního kabátce na suknu širokém 2 vary (spotřeba 3 1/8 vary). Vlevo velký půlkruh pláště v přehybu (šifra ob = vara bez osminy – délka pláště, na obou poloměrech a otočeně na svislé středové čáře; dole malý výkroj krku, t), v levém horním rohu kápě (tt, t, Q), vpravo díly svrchního kabátce – rukávy, zadní díl, přední díly a přední šosy z odstřižku (šifry mm, tt, QQQ, t, Q, S). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Del lomo del paño salen la capa, y capilla, y de las orillas salen las mangas, y espalda, y en los medios salen los quartos delanteros, y en la despuntadura de la capa se cortaran los faldamentos delanteros. A se de entender, que para que las despuntaduras sean mayores, se dexara sobrado dos dedos de paño, y con esto saldran los faldamentos delanteros mayores, puede yr todo este vestido mas cumplido, y la capilla sin pieça.
+  cs: |-
+    Z přehybu {lomo} sukna vychází plášť a kápě {capilla}, od okrajů látky {orillas} rukávy a zadní díl, ve zbytcích mezi díly {medios} přední díly a z odstřižku {despuntadura} pláště se ustřihnou přední šosy {faldamentos}. Je třeba rozumět, že aby byly odstřižky větší, nechají se navíc dva prsty sukna; tím vyjdou přední šosy větší. Celý tento oděv může být vydatnější a kápě bez přířezu {pieça}.

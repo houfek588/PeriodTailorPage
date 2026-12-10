@@ -1,0 +1,43 @@
+id: '054'
+list: '54'
+strana: verso
+sken: 60
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: DE LA MARCHANDE DE MODES
+  cs: O MODISTCE
+- typ: odstavec
+  de: |-
+    ON ne placeroit pas ici parmi les Arts qui travaillent aux vêtements, la Marchande de Modes, si ces femmes ne s'étoient mises en possession d'en construire quelques-uns, qui auroient dû naturellement être du district de la Couturiere : elles ne sont d'aucun corps de Métier, & ne travaillent qu'à l'ombre de leurs maris, qui, pour leur donner cette faculté, doivent être du corps des Marchands Merciers : elles appellent elles-mêmes ce qu'elles font un talent, & ce talent consiste principalement à monter & garnir les coëffures, les robes, les jupons, &c. c'est-à-dire, à y coudre & arranger suivant la mode journaliere les agréments que les Dames & elles imaginent perpétuellement, dont la plupart consistent en gazes, rubans, rézeaux, étoffes découpées, fourrures, &c. Mais elles construisent encore de véritables vêtements, comme le Mantelet, la Plisse, la Mantille de Cour. Ces pieces ont tant d'affinité avec l'Art de la Couturiere, qu'on n'a pas cru devoir en omettre la description à sa suite.
+  cs: |-
+    Modistku {Marchande de Modes} bychom tu mezi řemesly, která pracují na oděvech, neuváděli, kdyby si tyto ženy nepřisvojily zhotovování několika z nich, jež by přirozeně měla náležet švadleně: nepatří k žádnému cechu a pracují jen pod ochranou svých mužů, kteří, aby jim to umožnili, musejí být členy cechu galanterníků (*Marchands Merciers*): to, co dělají, samy nazývají „talentem“, a tento talent spočívá hlavně v tom, že sestavují a zdobí čepce a účesy, šaty, sukně atd., to jest přišívají na ně a podle módy každého dne upravují ozdoby, které si dámy i ony samy neustále vymýšlejí a které jsou většinou z gázy, stuh, síťoviny {rézeaux}, vystřihovaných látek, kožešin atd. Zhotovují však i skutečné oděvy, jako je pláštík {Mantelet}, pelisa {Plisse} a dvorská mantila {Mantille de Cour}. Tyto kusy mají k umění švadleny tak blízko, že jsme nepovažovali za správné vynechat jejich popis hned po něm.
+- typ: nadpis
+  uroven: 2
+  de: Le Mantelet & son Coqueluchon.
+  cs: Pláštík a jeho kapuce.
+- typ: odstavec
+  de: |-
+    Le Mantelet est un petit manteau de femmes, qu'elles mettent par-dessus la robe, principalement quand elles vont dehors : on y ajoute toujours un coqueluchon ; ce coqueluchon se taille à part, & s'attache ensuite au mantelet ; le tout se fait de taffetas qui a deux tiers de large, ou de satin qui a une demi-aune ; on double de la même étoffe.
+  cs: |-
+    Pláštík je malý ženský plášť {manteau}, který si ženy oblékají přes šaty, hlavně když jdou ven: vždy se k němu přidává kapuce {coqueluchon}; kapuce se stříhá zvlášť a pak se k pláštíku přišije; celek se dělá z taftu {taffetas} širokého dvě třetiny lokte nebo z atlasu {satin} širokého půl lokte; podšívá se touže látkou.
+- typ: odstavec
+  de: |-
+    [Planche 16.] Il faut pour un mantelet ordinaire avec son coqueluchon, pour le corps du mantelet, une aune & demie, qui étant rendoublée fera trois quarts de long pour chaque côté, depuis le haut du col b, Fig. II, jusqu'au bas de chaque pan c ; & pour le capuchon Fig. I, un tiers redoublé, ce qui fait deux tiers, & en tout deux aunes un tiers d'étoffe.
+  cs: |-
+    [Tabule [[tab-16|16]].] Na obyčejný pláštík s kapucí je třeba na tělo pláštíku loket a půl látky, která po přeložení dá na každou stranu délku tři čtvrtě lokte, od horního okraje u krku b, Obr. II, až po dolní konec každého cípu c; a na kapuci {capuchon}, Obr. I, třetina lokte zdvojená, což dělá dvě třetiny, celkem tedy dva lokty a třetina látky.[^1]
+- typ: odstavec
+  de: |-
+    On commence par couper les deux tiers pour le coqueluchon Fig. I, qu'on plie en deux sur la largeur de l'étoffe : on plie de même en deux le reste pour le mantelet Fig. II ; on taille le collet du mantelet comme on voit en bn, & ensuite l'échancrure des bras m, c'est-à-dire, ce qui doit passer en devant par-dessus les bras, qu'on nomme les pans du Mantelet : quant au coqueluchon Fig. I, qu'on aura plié de même en deux sur sa largeur, on en échancre un coin gh du côté du rendoublement, de quatre à cinq pouces en mourant ; le bout pointu h de cette fente sera le centre des plis en rond i, qu'on fera au surplus dudit rendoublement ; après quoi on la fermera par une couture, ce centre plissé se trouve placé au milieu du derriere de la tête.
+  cs: |-
+    Nejprve se ustřihnou dvě třetiny lokte na kapuci, Obr. I, a přeloží se napůl po šířce látky; stejně se napůl přeloží zbytek na pláštík, Obr. II; vystřihne se límec {collet} pláštíku, jak je vidět v bn, a potom výkroj pro paže m, to jest část, která má vpředu přecházet přes paže a které se říká cípy {pans} pláštíku: u kapuce, Obr. I, rovněž přeložené napůl po šířce, se na straně přehybu vykrojí roh gh, čtyři až pět palců dlouhý, do ztracena; špičatý konec h tohoto výkroje bude středem paprsčitých záhybů i, které se udělají ve zbývající části přehybu; potom se výkroj sešije švem a tento skládaný střed přijde doprostřed týla.
+- typ: odstavec
+  de: |-
+    Pour joindre le coqueluchon au mantelet, on commence par plisser le milieu
+  cs: Kapuce se s pláštíkem spojí tak, že se nejprve naskládá do záhybů střed
+poznamky:
+- n: 1
+  text: |-
+    Součet v tisku nesedí: 1½ lokte + ⅔ lokte = 2⅙ lokte, ne „deux aunes un tiers“ (2⅓).

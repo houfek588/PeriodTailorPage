@@ -1,0 +1,24 @@
+id: '151'
+list: '80'
+strana: recto
+sken: 151
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa de bayeta para niña. ✠ btt | bb |
+  cs: Svrchní šat {Ropa} z bajety {bayeta} pro dívku (btt = 1 2/3 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-151.jpg
+  popis: |-
+    Střih dívčího svrchního šatu z bajety široké dvě vary (spotřeba 1 2/3 vary). Nahoře v přehybu přední díly, dole u okrajů látky zadní díl (oba šifra bs = délka 1 1/6 vary, u spodního okraje svisle tt), obvody obou dílů leží u jednoho konce; uprostřed zadní a přední klíny B a A, tečkovaně vyznačené, s drobnými přířezy (p, o); vpravo velký oválný rukáv (tt = 2/3 vary). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de bayeta para vna nina, sera necessario cortar del lomo los quartos delanteros, y de la parte de las orillas la espalda, poniendo los ruedos de trasera y delantera juntos a vn cabo, y de la parte de nuestra mano derecha salen las mangas, y en los costados salen cuchillos traseros y delanteros, y en los medios quedan los demas recados necessarios a esta ropa. A se de aduertir, que esta ropa a de ser de paño frisado, o de raxa, o de cosa que no tenga pelo, porque si fuesse de paño, yrian los cuchillos a pospelo. Lleua de largo esta ropa vna bara y sesma, y de ruedo lleua diez palmos escasos por esta traça, y a necessidad se puede hazer esta ropa vn poco mas larga deste paño. Yra guarnecida de otra cosa, y si a de lleuar ribete de la misma bayeta se sacara lo demas necessario para el.
+  cs: |-
+    Chceme-li ustřihnout tento svrchní šat z bajety pro dívku, je třeba ustřihnout v přehybu {lomo} přední díly {quartos delanteros} a od okrajů látky {orillas} zadní díl {espalda}, přičemž se obvody {ruedos} zadního a předního dílu položí k jednomu konci. Na straně naší pravé ruky vycházejí rukávy, na bocích zadní a přední klíny {cuchillos} a ve zbytcích mezi díly {medios} zůstávají ostatní drobné díly potřebné k tomuto šatu. Je třeba upozornit, že tento šat má být z frýzu {paño frisado}, z raše {raxa} nebo z látky, která nemá vlas, protože kdyby byl ze sukna, šly by klíny proti vlasu {a pospelo}. Šat je dlouhý vara a šestina a v obvodu má podle tohoto střihu necelých deset dlaní {palmos}; v případě potřeby lze z tohoto sukna udělat šat o něco delší. Bude obšitý {guarnecida} jinou látkou; a má-li mít lemovku {ribete} ze stejné bajety, vezme se na ni ještě, co bude potřeba.[^1]
+poznamky:
+- n: 1
+  text: |-
+    V textu je vytištěno „nina“ bez tildy (v nadpisu „niña“).

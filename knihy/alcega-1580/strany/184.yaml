@@ -1,0 +1,151 @@
+id: '184'
+list: '94'
+strana: recto
+sken: 184
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Tabla de herreruelos y ropillas.
+  cs: Tabulka krátkých plášťů {herreruelos} a svrchních kabátců {ropillas}
+- typ: odstavec
+  de: |-
+    En estas casas de letras escolasticas hallaran todas las anchuras de las telas que quisieren buscar
+  cs: |-
+    V těchto políčkách psaných kurzívou najdete všechny šíře látek, které budete chtít vyhledat.
+- typ: tabulka
+  de:
+  - - Largo de erreruelo.
+    - largo de talle de quarto delantero
+    - Largo de manga.
+    - largo de faldamento
+    - Dos tercias
+    - tres quartas
+    - siete ochauas
+    - Vna bara
+    - bara y ochaua.
+    - bara y quarta.
+    - bara y tres ochauas
+    - bara y media
+    - bara y cinco ochaua
+    - bara y tres quartas.
+    - bara y siete ochaua
+    - dos baras.
+  - - Vna bara
+    - tres quartas.
+    - tres quartas
+    - Vna quarta
+    - nueue baras y tres quartas
+    - nueue baras
+    - siete baras y dos tercias
+    - seys baras y media.
+    - seys baras
+    - cinco baras e quarta
+    - cinco baras menos quarta.
+    - quatro baras y media.
+    - quatro baras y sesma.
+    - quatro baras y quarta
+    - tres baras e dos tercias
+    - tres baras e quarta.
+  - - bara y dozauo.
+    - tres quartas
+    - tres quartas
+    - Vna quarta
+    - onze baras.
+    - nueue baras y dos tercias.
+    - ocho baras y media
+    - siete baras y tercia
+    - seys baras e media.
+    - seys baras
+    - cinco baras e tercia.
+    - cinco baras
+    - quatro baras y media.
+    - quatro baras y sesma.
+    - quatro baras.
+    - tres baras y dos tercias.
+  - - bara y sesma.
+    - tres quartas
+    - tres quartas
+    - Vna tercia.
+    - doze baras
+    - diez baras y dos tercias.
+    - nueue baras e quarta
+    - ocho baras
+    - siete baras y quarta
+    - seys baras y media.
+    - seys baras meno sesma.
+    - cinco baras e tercia.
+    - cinco baras
+    - quatro baras e dos tercias
+    - quatro baras y tercia.
+    - quatro baras
+  cs:
+  - - Délka krátkého pláště
+    - Délka těla předního dílu
+    - Délka rukávu
+    - Délka šosů
+    - Dvě třetiny vary
+    - Tři čtvrtě vary
+    - Sedm osmin vary
+    - Jedna vara
+    - Vara a osmina
+    - Vara a čtvrt
+    - Vara a tři osminy
+    - Vara a půl
+    - Vara a pět osmin
+    - Vara a tři čtvrtě
+    - Vara a sedm osmin
+    - Dvě vary
+  - - jedna vara
+    - tři čtvrtě vary
+    - tři čtvrtě vary
+    - čtvrt vary
+    - devět var a tři čtvrtě
+    - devět var
+    - sedm var a dvě třetiny
+    - šest var a půl
+    - šest var
+    - pět var a čtvrt
+    - pět var bez čtvrti
+    - čtyři vary a půl
+    - čtyři vary a šestina
+    - čtyři vary a čtvrt[^1]
+    - tři vary a dvě třetiny
+    - tři vary a čtvrt
+  - - vara a dvanáctina
+    - tři čtvrtě vary
+    - tři čtvrtě vary
+    - čtvrt vary
+    - jedenáct var
+    - devět var a dvě třetiny
+    - osm var a půl
+    - sedm var a třetina
+    - šest var a půl
+    - šest var
+    - pět var a třetina
+    - pět var
+    - čtyři vary a půl
+    - čtyři vary a šestina
+    - čtyři vary
+    - tři vary a dvě třetiny
+  - - vara a šestina
+    - tři čtvrtě vary
+    - tři čtvrtě vary
+    - třetina vary
+    - dvanáct var
+    - deset var a dvě třetiny
+    - devět var a čtvrt
+    - osm var
+    - sedm var a čtvrt
+    - šest var a půl
+    - šest var bez šestiny
+    - pět var a třetina
+    - pět var
+    - čtyři vary a dvě třetiny
+    - čtyři vary a třetina
+    - čtyři vary
+poznamky:
+- n: 1
+  text: |-
+    Hodnota je vyšší než v sousedním užším sloupci (4 1/6 vary); patrně tisková chyba, snad za „quatro baras menos quarta“ (3 3/4 vary).

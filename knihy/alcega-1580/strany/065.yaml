@@ -1,0 +1,21 @@
+id: '065'
+list: '35'
+strana: recto
+sken: 65
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa y ropilla de paño. ✠ bbbbm |bb|
+  cs: |-
+    Plášť {Capa} a svrchní kabátec {ropilla} ze sukna (bbbbm = 4 1/2 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-065.jpg
+  popis: |-
+    Střihový plán pláště a svrchního kabátce na suknu širokém 2 vary (spotřeba 4 1/2 vary); přední polovina pláště je přeložená přes zadní. Vlevo díl pláště (šifra bs = bS, vara a šestina – délka pláště, na dvou stranách; v levém dolním rohu výkroj krku, t), nahoře boční klíny A oddělené tečkovanou čarou, pod obloukem kápě (tt, t, otočené Q) a rukávy (QQQ, t, tečkovaná čára), vpravo zadní díl, přední díly a malý díl S svrchního kabátce (QQQ, mm, tt, t, Q, S). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    La delantera desta capa esta doblada sobre la trasera, y salen por el lomo capilla, y espalda y de las orillas salen camas y mangas y en los medios sale lo demas para este vestido, y al cabo del paño sale vn pedaço grande para ribete, y el demas recado necessario a este vestido, como parece.
+  cs: |-
+    Přední díl tohoto pláště je přeložen přes zadní; v přehybu {lomo} vychází kápě {capilla} a zadní díl, od okrajů látky {orillas} boční klíny {camas} a rukávy, ve zbytcích mezi díly {medios} ostatní díly tohoto oděvu a na konci sukna velký kus na lemovku {ribete} a ostatní drobné díly {recado} potřebné k tomuto oděvu, jak je vidět.

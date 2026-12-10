@@ -1,0 +1,74 @@
+id: 049
+list: '49'
+strana: recto
+sken: 55
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Aunage de la Robe & Jupon taille ordinaire.
+  cs: Spotřeba látky {Aunage} na šaty a sukni běžné velikosti.
+- typ: odstavec
+  de: |-
+    La Couturiere n'emploie ordinairement que de l'étoffe étroite, c'est-à-dire, de demi-aune ou environ.
+  cs: |-
+    Švadlena používá obvykle jen úzkou látku, to jest širokou asi půl lokte {aune}.
+- typ: nadpis
+  uroven: 3
+  de: Pour la Robe.
+  cs: Na šaty {Robe}.
+- typ: seznam
+  de:
+  - Longueur, une aune un tiers.
+  - Largeur du derriere, deux aunes ou quatre lez assemblés.
+  - Largeur des deux devants, une aune ou deux lez.
+  - Largeur des deux pointes, un quart, qui est demi-quart pour chacune.
+  - Pour chacune des deux manches, un tiers en quarré.
+  - Pour les deux rangs de chaque manchette, trois quarts d'étoffe sur sa longueur.
+  cs:
+  - Délka loket a třetina.
+  - Šířka zadního dílu dva lokty neboli čtyři sešité šíře {lez}.
+  - Šířka obou předních dílů jeden loket neboli dvě šíře.
+  - Šířka obou klínů {pointes} čtvrt lokte, tj. půl čtvrti na každý.
+  - Na každý z obou rukávů třetina lokte do čtverce.
+  - Na obě řady každého rukávového volánu {manchette} tři čtvrtě lokte látky po délce.
+- typ: nadpis
+  uroven: 3
+  de: Pour le Jupon.
+  cs: Na sukni {Jupon}.
+- typ: seznam
+  de:
+  - Longueur, deux tiers.
+  - Largeur, deux aunes & demie, en cinq lez assemblés.
+  cs:
+  - Délka dvě třetiny lokte.
+  - Šířka dva a půl lokte, v pěti sešitých šířích.
+- typ: nadpis
+  uroven: 2
+  de: LE TRAVAIL DE LA COUTURIERE.
+  cs: PRÁCE ŠVADLENY.
+- typ: odstavec
+  de: |-
+    Comme la Robe & le Jupon, dont on vient de donner la mesure & l'aunage, sont les principaux objets du Travail de la Couturiere, on estime que cet Art sera suffisamment éclairci par le détail de leurs constructions, & en y ajoutant encore celles du Manteau-de-lit, & du Juste, à l'usage des femmes de la campagne.
+  cs: |-
+    Protože šaty a sukně, jejichž míru a spotřebu látky jsme právě uvedli, jsou hlavním předmětem práce švadleny, soudíme, že toto umění dostatečně objasní podrobný popis jejich zhotovení, k němuž připojíme ještě zhotovení ranního kabátku {Manteau-de-lit} a kabátku {Juste}, který nosí venkovské ženy.
+- typ: nadpis
+  uroven: 2
+  de: La Robe.
+  cs: Šaty.
+- typ: odstavec
+  de: |-
+    [Planche 15.] Coupez de longueur, suivant votre mesure, tous les lez qui doivent composer votre robe, savoir, les quatre lez AA du derriere, Fig. 1, & les deux lez, un pour chaque devant, B Fig. 2 ; ceux-ci doivent être coupés un peu plus longs de quelques pouces : pour la remonture & entournure, expliqués ci-dessus : taillez les manches o, Fig. 6, & les manchettes pp, fig. 5 ; taillez de même toute la doublure.
+  cs: |-
+    [Tabule [[tab-15|15]].] Podle své míry ustřihněte na délku všechny šíře, z nichž se mají šaty skládat, totiž čtyři šíře AA zadního dílu, Obr. 1, a dvě šíře, po jedné na každý přední díl, B Obr. 2; ty se musí ustřihnout o několik palců delší kvůli ramennímu prodloužení {remonture} a ramennímu spoji {entournure}, vysvětleným výše; nastříhejte rukávy o, Obr. 6, a rukávové volány {manchettes} pp, obr. 5; stejně tak nastříhejte celou podšívku.
+- typ: odstavec
+  de: |-
+    Assemblez les lez du derriere, en les cousant l'un à l'autre ; tout le derriere AA étant assemblé, pliez-le par la moitié sur sa largeur, & le dépliez tout de suite ; il restera sur l'étoffe une légére impression de ce pli, qui vous indiquera où vous devez commencer à couper les pointes cd, qui se prennent à chaque dernier lez ; vous taillerez ces pointes en montant & en biais, afin qu'elles ayent au bout d, un demi-quart de large.
+  cs: |-
+    Šíře zadního dílu sešijte k sobě; když je celý zadní díl AA sešitý, přeložte jej napůl po šířce a hned zase rozložte; na látce zůstane lehký otisk tohoto přehybu, který vám ukáže, kde máte začít stříhat klíny {pointes} cd, jež se berou z obou krajních šíří; klíny stříhejte šikmo směrem vzhůru, aby na konci d byly široké půl čtvrti lokte.
+- typ: odstavec
+  de: |-
+    Les pointes étant levées, vous taillerez les emmanchures e, & les tailles f, jusqu'aux hanches en suivant votre mesure ; vous laisserez le surplus g, en son entier, pour les plis & le tour de la robe ; vous taillerez de même les deux devants B.
+  cs: |-
+    Když jsou klíny odstřiženy, vystřihnete podle své míry průramky e a pas {tailles} f až k bokům; přebytek g ponecháte vcelku na záhyby a obvod šatů; stejně tak nastříháte oba přední díly B.

@@ -1,0 +1,97 @@
+id: '020'
+list: '20'
+strana: verso
+sken: 26
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: LA ROQUELAURE.
+  cs: ROKLOR {Roquelaure}.
+- typ: odstavec
+  de: |-
+    La Fig. 1 représente la trace des pieces de la Roquelaure, espece de manteau imaginé suivant l'apparence par quelqu'un de la maison. C'est un vêtement très-commode pour voyager à cheval ; on y met quelques boutons & boutonnieres vers le haut : elle se fait ordinairement de drap ; elle est ici de même largeur & aunage que la précédente.
+  cs: |-
+    Obr. 1 [na [[tab-08|tab. 8]]] představuje rozkreslení {trace} dílů rokloru, druhu pláště {manteau}, který podle všeho vymyslel někdo z rodu [Roquelaure]. Je to velmi pohodlný oděv na cesty na koni; nahoře se na něj dává několik knoflíků a knoflíkových dírek; šije se obvykle ze sukna {drap}; zde má stejnou šířku i spotřebu látky {aunage} jako předchozí [redingot].
+- typ: seznam
+  de:
+  - A, Les deux devants.
+  - B, Les deux derrieres.
+  - C, Les deux chanteaux de devant.
+  - D, Les deux chanteaux de derriere.
+  - E, Les deux pieces du colet.
+  cs:
+  - A, oba přední díly.
+  - B, oba zadní díly.
+  - C, oba přední nástavky {chanteaux}.
+  - D, oba zadní nástavky.
+  - E, oba díly límce {colet}.
+- typ: nadpis
+  uroven: 2
+  de: LA SOUTANELLE.
+  cs: KRÁTKÁ SUTANA {Soutanelle}.
+- typ: odstavec
+  de: |-
+    La Soutanelle est proprement le justaucorps des Ecclésiastiques ; elle se distingue du justaucorps laïque, en ce qu'elle n'est pas dégagée du bas, c'est-à-dire, qu'elle n'ouvre pas par devant en bas ni par derriere, qu'elle n'a aux côtés que quatre plis, point de demi-pli, qu'elle ne croise point & n'a point de pli par derriere, & qu'elle n'a que dix-huit ou vingt boutons plus petits que des boutons de veste.
+  cs: |-
+    Krátká sutana je vlastně justaucorps duchovních; od světského justaucorpsu se liší tím, že není dole volná, to jest neotvírá se dole vpředu ani vzadu, má po stranách jen čtyři záhyby {plis} a žádný poloviční záhyb {demi-pli}, nepřekládá se a vzadu nemá záhyb, a má jen osmnáct nebo dvacet knoflíků, menších než knoflíky na vestu.
+- typ: nadpis
+  uroven: 2
+  de: LA SOUTANNE.
+  cs: SUTANA {Soutanne}.
+- typ: odstavec
+  de: |-
+    La Fig. III, représente la trace des piéces de la Soutanne ; c'est la robe Ecclésiastique : elle prend la taille comme un justaucorps ; mais ensuite elle s'élargit, descend jusqu'aux pieds & touche à terre : elle se fait toujours de drap noir ; elle est prise ici en trois aunes de long d'un drap de quatre tiers de large.
+  cs: |-
+    Obr. III [na tab. 8] představuje rozkreslení dílů sutany; je to roucho duchovních: v pase přiléhá jako justaucorps, ale pak se rozšiřuje, sahá až k nohám a dotýká se země; šije se vždy z černého sukna; zde je vzata ze tří loktů {aunes} sukna o šířce čtyř třetin {tiers} lokte.
+- typ: seznam
+  de:
+  - AA, Les deux devants.
+  - BB, Les deux derrieres.
+  - CC, Les quatre quartiers de manches.
+  - DD, Les quatre quartiers de parements.
+  - E, Les deux chanteaux de devant.
+  - F, Les deux chanteaux de derriere.
+  - G, bandes pour border le tour du bas.
+  cs:
+  - AA, oba přední díly.
+  - BB, oba zadní díly.
+  - CC, čtyři díly rukávů.
+  - DD, čtyři díly manžet {parements}.
+  - E, oba přední nástavky.
+  - F, oba zadní nástavky.
+  - G, pruhy k olemování dolního okraje dokola.
+- typ: odstavec
+  de: La Fig. I, de la Pl. 4, représente un Prêtre en soutanne.
+  cs: Obr. I na [[tab-04|tab. 4]] představuje kněze v sutaně.
+- typ: nadpis
+  uroven: 2
+  de: LA ROBE DE PALAIS.
+  cs: SOUDCOVSKÝ TALÁR {Robe de Palais}.
+- typ: odstavec
+  de: |-
+    La Fig. I. de la Pl. 9, représente la trace des pieces de la robe de palais : cette Robe est particuliere aux gens de Justice, & ne leur sert que dans le tems de leurs fonctions ; elle doit traîner à terre par derriere ; il faut quatorze aunes d'étoffe étroite de demi-aune de large, pliée en double sur sa largeur ; n'ayant pu mettre la piece en entier dans la Planche, on l'y trouvera en deux parties.
+  cs: |-
+    Obr. I na [[tab-09|tab. 9]] představuje rozkreslení dílů soudcovského taláru. Tento talár je vlastní lidem od soudu a slouží jim jen při výkonu úřadu; vzadu se má vléci po zemi. Je třeba čtrnáct loktů úzké látky o šířce půl lokte, přeložené dvojmo po šířce; protože se celý kus nevešel na tabuli, je tam zobrazen ve dvou částech.
+- typ: seznam
+  de:
+  - A, Les deux devants.
+  - B, Les deux derrieres.
+  - C, Les deux chanteaux de devant.
+  - D, Les deux chanteaux de derriere.
+  - E, Les deux quartiers du dessous des manches.
+  - FG, Les quatre quartiers du dessus des manches. – Ces six quartiers font les deux manches entieres.
+  - HH, Les quatre bandes des plis des manches.
+  cs:
+  - A, oba přední díly.
+  - B, oba zadní díly.
+  - C, oba přední nástavky.
+  - D, oba zadní nástavky.
+  - E, oba spodní díly rukávů.
+  - FG, čtyři horní díly rukávů. – Těchto šest dílů tvoří oba celé rukávy.
+  - HH, čtyři pruhy pro záhyby rukávů.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Na tabuli 9, obr. I je navíc písmeno L (plocha mezi pruhy HH), které text nevykládá – patrně odpad.

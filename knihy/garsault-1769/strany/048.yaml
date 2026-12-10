@@ -1,0 +1,87 @@
+id: 048
+list: '48'
+strana: verso
+sken: 54
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: L'ART DE LA COUTURIERE.
+  cs: UMĚNÍ ŠVADLENY.
+- typ: odstavec
+  de: |-
+    AVANT l'année 1675, comme il a été dit dans l'Avant-Propos, les Tailleurs faisoient généralement tous habits d'hommes & de femmes ; mais dans cette année Louis XIV jugea à propos de donner à des femmes, le droit d'habiller leur sexe ; & depuis ce temps, les Tailleurs ne s'en mêlent plus. Il créa donc un Corps de Maîtrise, sous le titre de Maîtresses Couturieres ; il leur donna des Statuts, qui sont en petit nombre : par ces Statuts, elles peuvent faire Robes-de-chambres (de femmes), Jupes, Justaucorps, (c'est ce qu'on nomme à présent Juste), Hongrelines, (on n'en fait plus), Camisoles, Corps de jupes & autres ouvrages pour femmes, filles & enfants de l'un & de l'autre sexe, jusqu'à l'âge de huit ans : & ne pourront faire aucun habit d'homme, ni bas de robe & corps de robe.
+  cs: |-
+    Před rokem 1675, jak bylo řečeno v Předmluvě, šili krejčí {Tailleurs} zpravidla veškeré oděvy mužské i ženské; toho roku však Ludvík XIV. uznal za vhodné dát ženám právo odívat vlastní pohlaví, a od té doby se do toho krejčí již nepletou. Zřídil tedy mistrovský cech pod názvem mistrové švadleny (*Maîtresses Couturieres*) a dal mu stanovy, nevelkého rozsahu: podle těchto stanov smějí švadleny zhotovovat domácí župany {Robes-de-chambres} (dámské), sukně {Jupes}, justaucorpsy (tak se dnes říká kabátku {Juste}), uherské kabátky {Hongrelines} (ty se již nešijí), kamizoly {Camisoles}, živůtky k sukním {Corps de jupes} a jiné práce pro ženy, dívky a děti obojího pohlaví do osmi let věku; nesmějí však zhotovovat žádný mužský oděv ani sukně dvorských šatů {bas de robe} a šněrovačky k šatům {corps de robe}.
+- typ: odstavec
+  de: |-
+    Nota. Les Tailleurs de Corps, ci-devant, ont seuls le droit de faire les Corps & bas de robe, & ils partagent avec les Couturieres celui d'habiller les enfants jusqu'à huit ans.
+  cs: |-
+    Poznámka. Šněrovačkáři {Tailleurs de Corps}, o nichž byla řeč výše, mají jako jediní právo zhotovovat šněrovačky {Corps} a sukně dvorských šatů a se švadlenami sdílejí právo odívat děti do osmi let.
+- typ: odstavec
+  de: |-
+    La Couturiere n'a aucun instrument particulier. Un dez, des aiguilles, du fil, de la soie, des cizeaux, & un fer à repasser, leur suffisent pour opérer.
+  cs: |-
+    Švadlena {Couturiere} nemá žádný zvláštní nástroj. K práci jim stačí náprstek, jehly, nit, hedvábí, nůžky a žehlička.
+- typ: nadpis
+  uroven: 2
+  de: La Mesure.
+  cs: Míra.
+- typ: odstavec
+  de: |-
+    [Planche 14.] La Mesure se prend avec des bandes de papier, comme par les Tailleurs, en y faisant des hoches ; la suivante est celle de la robe & du jupon, qui est l'essentiel de la Couturiere, comme l'habit complet l'est du Tailleur d'habits.
+  cs: |-
+    [Tabule [[tab-14|14]].][^1] Míra se bere papírovými proužky jako u krejčích, a to tak, že se do nich dělají zářezy {hoches}; následuje míra šatů {robe} a sukně {jupon}, které jsou hlavním dílem švadleny, tak jako je úplný oblek {habit complet} hlavním dílem pánského krejčího.
+- typ: seznam
+  de:
+  - a, Largeur d'une agraffe à l'autre.
+  - b, Colet.
+  - c, Plis.
+  - d, Remonture & entournure (∗).
+  - e, Devant.
+  - f, Taille.
+  - g, Compere (si on en veut un).
+  - h, Manche.
+  - i, Dos.
+  - l, Grosseur du bas.
+  - m, Devant du jupon,
+  - n, Derriere du jupon.
+  - o, Côté du jupon.
+  - p, Biais de la robe (∗∗).
+  - q, Derriere sans la queue (∗∗∗).
+  - r, Devant jusqu'à terre.
+  cs:
+  - a, Šířka od jednoho háčku {agraffe} k druhému.
+  - b, Límec {Colet}.
+  - c, Záhyby.
+  - d, Ramenní prodloužení {Remonture} a ramenní spoj {entournure} (∗).
+  - e, Přední díl.
+  - f, Pas {Taille}.
+  - g, Zapínací vsadka {Compere} (je-li žádána).
+  - h, Rukáv.
+  - i, Záda.
+  - l, Obvod dole.
+  - m, Přední díl sukně,
+  - n, Zadní díl sukně.
+  - o, Bok sukně.
+  - p, Šikmý okraj šatů {Biais de la robe} (∗∗).
+  - q, Zadní díl bez vlečky {queue} (∗∗∗).
+  - r, Přední díl až k zemi.
+- typ: odstavec
+  de: |-
+    (∗) Par la Remonture & Entournure, on entend que les devants doivent être de quelques pouces plus longs que le derriere, afin que la remonture c'est-à-dire, ce que les Tailleurs appellent l'épaulette, puisse en enveloppant le dessus de l'épaule, se joindre à l'emmanchure ; ce qui se nomme alors l'entournure, laquelle étant en place, c'est-à-dire, jointe aux deux bouts du colet, le maintient au bas de la nuque du col.
+  cs: |-
+    (∗) Ramenním prodloužením a ramenním spojem se rozumí, že přední díly mají být o několik palců delší než zadní díl, aby se ramenní prodloužení, tj. to, čemu krejčí říkají náramenice {épaulette}, mohlo ovinout přes horní stranu ramene a připojit se k průramku {emmanchure}; tomu se pak říká ramenní spoj, a ten, když je na svém místě, tj. připojený k oběma koncům límce, drží límec dole na šíji.
+- typ: odstavec
+  de: (∗∗) Le biais de la robe, est l'endroit où on place les pointes.
+  cs: (∗∗) Šikmý okraj šatů je místo, kam se vsazují klíny {pointes}.
+- typ: odstavec
+  de: |-
+    (∗∗∗) Sans la queue. A l'égard de la queue, on la fait plus longue ou plus courte, suivant la volonté.
+  cs: |-
+    (∗∗∗) Bez vlečky. Vlečka se dělá delší nebo kratší podle přání.
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba marginálie: míra švadleny (svislý proužek s písmeny a–r, nápis „mesure“) je vyryta na tabuli 15, ne 14, viz [[tab-15|tabuli XV]] a výklad na s. 60 („Mesure.“).

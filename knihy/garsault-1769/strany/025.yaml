@@ -1,0 +1,43 @@
+id: '025'
+list: '25'
+strana: recto
+sken: 31
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de ce devant, depuis l'épaulette, où vous lui donnerez quatre doigts de large, taillez-le en élargissant de façon qu'il se trouve passer à deux doigts de l'emmenchure, depuis laquelle vous l'étrecirez en douceur jusques vers le lieu de la sept ou huitieme boutonniere, d'où il doit continuer jusqu'au bas un peu plus large que ne sera la longueur des boutonnieres que vous devez faire ; bâtissez-le en entier à l'envers de l'étoffe.
+  cs: |-
+    po tomto předním dílu. Od ramene {épaulette}, kde mu dáte šířku čtyř prstů, ho stříhejte rozšiřující se tak, aby procházel dva prsty od průramku {emmenchure}; odtud ho pozvolna zužujte přibližně k místu sedmé nebo osmé knoflíkové dírky {boutonniere} a odtamtud má pokračovat až dolů o něco širší, než bude délka knoflíkových dírek, které máte udělat. Celý ho přistehujte {bâtissez} na rub látky.
+- typ: odstavec
+  de: |-
+    Espacez & marquez les boutonnieres. Pour cette opération, prenez une carte à jouer (elles ont communément deux pouces de large) ; posez-la sur sa largeur à un travers de doigt du bord & à deux doigts du haut du devant ; marquez sur l'étoffe un point de craie au bout de ses deux carnes ; ôtez la carte ; blanchissez un fil, en le frottant de craie, vous l'appuyerez sur l'un des points blancs, & par une secousse que vous lui donnerez après l'avoir tendu, il marquera sur l'étoffe un trait blanc dont vous fixerez la longueur à l'autre bout par un coup de craie. Cette longueur qui désignera celle de la boutonniere, est communément entre deux pouces & deux pouces & demi pour le justaucorps, & un pouce & demi pour la veste ; continuez cette manœuvre, transportant toujours la carte en descendant jusqu'à environ deux doigts du bas.
+  cs: |-
+    Rozměřte a vyznačte knoflíkové dírky. K tomu si vezměte hrací kartu (bývají obvykle dva palce {pouces} široké); položte ji na šířku na prst od okraje a dva prsty od horního okraje předního dílu a u obou jejích hran {carnes} udělejte na látce křídou tečku; kartu odložte. Nit obělte tím, že ji natřete křídou {craie}, přitiskněte ji k jedné z bílých teček, napněte ji a cvrnkněte; vyznačí na látce bílou čáru, jejíž délku na druhém konci určíte čárkou křídy. Tato délka, která udává délku knoflíkové dírky, bývá u justaucorpsu obvykle dva až dva a půl palce a u vesty palec a půl. Tak pokračujte dál a kartu posouvejte stále níž až asi dva prsty od dolního okraje.
+- typ: odstavec
+  de: |-
+    Nota. Qu'il se fait des boutonnieres plus pressées que celles dont on vient de donner la mesure ; mais celle-ci est la plus usitée pour l'habit complet.
+  cs: |-
+    Poznámka. Dělají se i knoflíkové dírky hustší, než udává právě uvedená míra; tato je však u úplného obleku {habit complet} nejobvyklejší.
+- typ: odstavec
+  de: |-
+    Quand toutes les boutonnieres seront ainsi marquées, vous les travaillerez en faisant d'abord deux points coulés, un de chaque côté de la trace de craie ; vous fendrez ensuite celles que vous destinez à être boutonnées en devant aux deux tiers de leur longueur : le reste de la construction est expliqué Chap. 6, & dessiné au bas de la Planche 5.
+  cs: |-
+    Když jsou takto vyznačeny všechny knoflíkové dírky, vypracujete je tak, že nejprve uděláte dva podkladové stehy {points coulés}, po jednom na každé straně křídové čáry; potom ty, které se mají vpředu zapínat, rozstřihnete do dvou třetin jejich délky. Další postup je vysvětlen v kap. 6 a nakreslen dole na [[tab-05|tabuli 5]].
+- typ: odstavec
+  de: |-
+    Nota. Que les boutonnieres de fil d'or & d'argent ne se fendent qu'après qu'elles sont achevées.
+  cs: |-
+    Poznámka. Knoflíkové dírky ze zlaté a stříbrné nitě se rozstřihují teprve tehdy, když jsou hotové.
+- typ: odstavec
+  de: |-
+    Une boutonniere, pour être bien faite, doit être un peu relevée, saillante & égale par-tout. Pour la rendre telle, vous commencerez par repousser avec l'ongle les endroits que l'aiguille en cousant aura trop applatis ; vous la releverez encore, s'il le faut, en la pressant entre vos dents ; mais alors on doit leur interposer un petit morceau de quelque étoffe de soie, de peur que les dents seules y fassent trop d'impression ; ensuite vous ferez chauffer modérément le carreau & la craquette, & posant la boutonniere à l'endroit le long d'une de ses rainures, vous ferez couler la pointe du carreau à l'envers le long de cette rainure. Cette derniere façon relevera les petites inflexions, & corrigera les défauts des points qui se seroient dérangés. Enfin, & pour mettre la derniere main à cette opération, étendez le patira, posez dessus le devant, que vous venez de garnir de boutonnieres, l'envers de votre côté ; vous y passerez légérement le carreau ; c'est une espece de repassage qui déchiffonnera votre étoffe sans applatir les boutonnieres.
+  cs: |-
+    Dobře udělaná knoflíková dírka má být trochu vyvýšená, vystouplá a všude stejná. Abyste ji takovou udělali, nejprve nehtem vytlačte místa, která jehla při šití příliš zploštila; je-li třeba, zvedněte ji ještě stisknutím mezi zuby, ale mezi zuby a dírku je pak třeba vložit kousek nějaké hedvábné látky, aby samotné zuby nezanechaly příliš hluboký otisk. Potom mírně nahřejte krejčovskou žehličku {carreau} a drážkovanou podložku {craquette}, položte dírku lícem podél jedné z jejích drážek a z rubu veďte po této drážce špičku žehličky. Tím se vyrovnají drobné prohlubně a napraví vady stehů, které se snad posunuly. Nakonec, abyste práci dokončili, rozprostřete žehlicí podložku {patira}, položte na ni přední díl, který jste právě opatřili knoflíkovými dírkami, rubem k sobě, a lehce po něm přejeďte žehličkou; je to jakési žehlení, které látku vyrovná, aniž by knoflíkové dírky zploštilo.
+- typ: odstavec
+  de: |-
+    Quand tout ceci sera terminé, vous taillerez un second morceau de bougran pareil au haut du premier ; car celui-ci ne doit descendre qu'à la sept ou
+  cs: |-
+    Když je toto všechno hotovo, vystřihnete druhý kus bukramu {bougran}, stejný jako horní část prvního; tento druhý má totiž sahat jen k sedmé nebo

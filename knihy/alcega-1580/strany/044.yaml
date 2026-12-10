@@ -1,0 +1,20 @@
+id: '044'
+list: '[24] v'
+strana: verso
+sken: 44
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa sola de paño. ✠ bbbbm |bb|
+  cs: Samotný plášť {Capa} ze sukna (bbbbm = 4 1/2 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-044.jpg
+  popis: |-
+    Střihový plán pláště s kápí na suknu širokém 2 vary (spotřeba 4 1/2 vary); přední polovina pláště je přeložená přes zadní. Vlevo velký díl pláště (šifra bm = vara a půl – délka pláště, v levém dolním rohu malý výkroj krku), vpravo dole kápě (šifra ttij = dvě třetiny a dva prsty, dále t a dvakrát otočené Q), nahoře boční klíny A a B, uprostřed přířez B; tečkované čáry vpravo. Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    La delantera desta capa esta doblada sobre la trasera, y del lomo del paño sale la capa, y capilla, y vnas pieças que lleuan las camas, y por las orillas salen las camas para la capa. La capilla lleua vnas pieças, cumplirse an de las despuntaduras de la capa, o del paño que queda en los medios. Yra repulgada esta capa, y si le quisieren echar ribete, sera menester vna sesma mas para el. Lleua de paño esta capa quatro baras y media.
+  cs: |-
+    Přední díl tohoto pláště je přeložen přes zadní; z přehybu {lomo} sukna vychází plášť, kápě {capilla} a přířezy {pieças} bočních klínů {camas} a od okrajů látky {orillas} vycházejí boční klíny pláště. Kápě má přířezy, které se doplní z odstřižků {despuntaduras} pláště nebo ze sukna, jež zbude ve zbytcích mezi díly {medios}. Plášť bude mít podehnutý okraj {repulgada}; budou-li mu chtít dát lemovku {ribete}, bude na ně třeba o šestinu víc. Sukna se na tento plášť spotřebuje čtyři vary a půl.

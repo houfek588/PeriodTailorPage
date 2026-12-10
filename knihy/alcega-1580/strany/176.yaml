@@ -1,0 +1,151 @@
+id: '176'
+list: '85'
+strana: verso
+sken: 176
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Tabla de herreruelos y manteos de Clerigo.
+  cs: Tabulka krátkých plášťů {herreruelos} a plášťů duchovních {manteos}
+- typ: odstavec
+  de: |-
+    En estas casas de letras escolasticas hallaran todas las anchuras de telas que quisieren buscar.
+  cs: |-
+    V těchto políčkách psaných kurzívou najdete všechny šíře látek, které budete chtít vyhledat.
+- typ: tabulka
+  de:
+  - - Largo del erreruelo
+    - Media bara.
+    - Dos tercias.
+    - tres quartas.
+    - Siete ochauas.
+    - Vna bara.
+    - Bara y ochaua.
+    - Bara y quarta.
+    - bara y tres ochauas.
+    - bara y media.
+    - bara y cinco ochaua
+    - bara y tres quartas.
+    - bara y siete ochauas
+    - Dos baras.
+    - dos baras y ochaua.
+    - dos baras y quarta.
+  - - bara y dos tercias.
+    - veynte baras
+    - quinze baras.
+    - treze baras y tercia.
+    - onze baras y media.
+    - diez baras.
+    - nueue baras
+    - ocho baras.
+    - siete ba-baras y tercia.
+    - seys baras ras y dos tercias
+    - seys baras e quarta
+    - cinco baras y tres quartas.
+    - cinco baras e tercia.
+    - cinco baras
+    - cinco baras menos sesma.
+    - quatro baras y media.
+  - - bara y tres quartas.
+    - veynte y vna bara.
+    - quinze baras y tres quartas.
+    - catorze baras.
+    - Doze baras.
+    - diez baras e media.
+    - nueue baras y tercia
+    - ocho baras y media.
+    - siete baras y tres quartas.
+    - siete baras
+    - seys baras e media.
+    - seys baras
+    - cinco baras y tres quartas.
+    - cinco baras e quarta
+    - cinco baras.
+    - quatro baras y dos tercias.
+  - - bara y .5. sesmas.
+    - veynte y quatro baras.
+    - diez y ocho baras
+    - diez e seys baras
+    - catorze baras.
+    - doze baras.
+    - diez baras é dos tercias
+    - nueue baras y dos tercias.
+    - nueue baras menos quarta.
+    - ocho baras.
+    - siete baras e media.
+    - siete baras.
+    - seys baras y media.
+    - seys baras
+    - seys baras menos sesma.
+    - cinco baras y tercia.
+  cs:
+  - - Délka krátkého pláště
+    - Půl vary
+    - Dvě třetiny vary
+    - Tři čtvrtě vary
+    - Sedm osmin vary
+    - Jedna vara
+    - Vara a osmina
+    - Vara a čtvrt
+    - Vara a tři osminy
+    - Vara a půl
+    - Vara a pět osmin
+    - Vara a tři čtvrtě
+    - Vara a sedm osmin
+    - Dvě vary
+    - Dvě vary a osmina
+    - Dvě vary a čtvrt
+  - - vara a dvě třetiny
+    - dvacet var
+    - patnáct var
+    - třináct var a třetina
+    - jedenáct var a půl
+    - deset var
+    - devět var
+    - osm var
+    - sedm var a třetina[^1]
+    - šest var a dvě třetiny
+    - šest var a čtvrt
+    - pět var a tři čtvrtě
+    - pět var a třetina
+    - pět var
+    - pět var bez šestiny
+    - čtyři vary a půl
+  - - vara a tři čtvrtě
+    - jedenadvacet var
+    - patnáct var a tři čtvrtě
+    - čtrnáct var
+    - dvanáct var
+    - deset var a půl
+    - devět var a třetina
+    - osm var a půl
+    - sedm var a tři čtvrtě
+    - sedm var
+    - šest var a půl
+    - šest var
+    - pět var a tři čtvrtě
+    - pět var a čtvrt
+    - pět var
+    - čtyři vary a dvě třetiny
+  - - vara a pět šestin
+    - čtyřiadvacet var
+    - osmnáct var
+    - šestnáct var
+    - čtrnáct var
+    - dvanáct var
+    - deset var a dvě třetiny
+    - devět var a dvě třetiny
+    - devět var bez čtvrti
+    - osm var
+    - sedm var a půl
+    - sedm var
+    - šest var a půl
+    - šest var
+    - šest var bez šestiny
+    - pět var a třetina
+poznamky:
+- n: 1
+  text: |-
+    V tisku zdvojené slabiky „siete ba-baras“ a „seys baras ras“ (tiskové chyby na zlomu řádku).

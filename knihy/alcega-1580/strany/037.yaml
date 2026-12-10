@@ -1,0 +1,20 @@
+id: '037'
+list: '21'
+strana: recto
+sken: 37
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Iubon de seda con manga abierta. ✠ bbb |tt|
+  cs: Hedvábný kabátec {Iubon} s otevřeným rukávem (bbb = 3 vary | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-037.jpg
+  popis: |-
+    Střihový plán pánského hedvábného kabátce s otevřeným rukávem na hedvábí širokém 2/3 vary, přeloženém napůl (spotřeba 3 vary). Vlevo zadní díl stříhaný v přehybu, vedle něj přední díly podél okrajů látky, uprostřed a vpravo dva rukávy kladené nohama k hlavě (šifra sb = vara bez šestiny, na rukávech kroužky o), na pravém konci malý díl (límec, šifra S); šrafované plochy jsou odpad. Další šifry v nákresu (většinou otočené, čtení nejisté): tt, t, m, Q, QQQ, mm, S, písmeno A.
+- typ: odstavec
+  de: |-
+    Para cortar este jubon de seda para hombre, es necessario doblar la mitad sobre la otra mitad, haziendo lomo por la vna parte, y de la parte de nuestra mano yzquierda, se cortara la espalda deste jubon por el lomo, y luego por las orillas de la seda se cortaran los quartos delanteros, y sobre los quartos se cortaran las mangas pie a cabeça, y de la seda que queda de los largos, se echaran pieças en los quartos delanteros, y de la seda que resta, se cortaran collares, y de los medios salen los demas recados necessarios para este jubon. A se aduertir, que la manga que esta sobre el quarto delantero, tiene sisa, y seruira de las partes de a dentro, y si este jubon vuiere de yr pespuntado, se cortara mas largo que la medida, porque ay pespuntaderas, que encogen tres dedos de largo a vn jubon en el pespunte, y por tanto se terna esta aduertencia de cortarle mas largo lo que podra encoger en el pespunte.
+  cs: |-
+    Při stříhání tohoto pánského hedvábného kabátce je třeba přeložit [hedvábí] polovinou na druhou polovinu, takže na jedné straně vznikne přehyb {lomo}; po naší levé ruce se v přehybu ustřihne zadní díl tohoto kabátce, potom podél okrajů hedvábí {orillas} přední díly a nad předními díly rukávy, kladené nohama k hlavě {pie a cabeça}. Z hedvábí, které zbude z délek, se k předním dílům přidají přířezy {pieças}, ze zbývajícího hedvábí se ustřihnou límce a ze zbytků mezi díly {medios} vyjdou ostatní drobné díly {recados} potřebné pro tento kabátec. Je třeba upozornit, že rukáv, který leží nad předním dílem, má průramek {sisa} a poslouží na vnitřní díly. Má-li být tento kabátec prošívaný, ustřihne se delší, než je míra, neboť jsou prošívačky, které kabátec při prošívání zkrátí o tři prsty; proto je třeba pamatovat, že se má ustřihnout o tolik delší, o kolik se může prošitím srazit.

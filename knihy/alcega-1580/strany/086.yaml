@@ -1,0 +1,20 @@
+id: 086
+list: '45'
+strana: verso
+sken: 86
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo de paño para Clerigo. ✠ Vb |bb|
+  cs: Plášť {Manteo} ze sukna pro duchovního (Vb = 6 var | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-086.jpg
+  popis: |-
+    Střihový plán pláště duchovního ze sukna širokého 2 vary (spotřeba 6 var). Vlevo tělo pláště s předním dílem přeloženým přes zadní (A; tečkovaně výkroj průkrčníku, délka „sbb“ = 1 5/6 vary na dvou stranách), vpravo boční klín (A) s přířezy (B); šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Por el lomo del paño salen el manteo, y pieças de camas, y otras sobre pieças, y por las orillas salen las camas. Lleua de paño este manteo demas de los largos que entran en el cuerpo del dicho manteo, dos baras y mas vna tercia, que es por todo seys baras. Podra este manteo lleuar vn dedo mas de largo, o quedara paño para vn bonete. A se de aduertir, que siempre se an de dexar las camas destos manteos cumplidos.
+  cs: |-
+    U přehybu sukna vychází plášť, přířezy bočních klínů a další přídavné přířezy {sobre pieças} a u okrajů látky boční klíny. Na tento plášť se kromě délek, které jdou na tělo pláště, spotřebují dvě vary a k tomu třetina, celkem šest var. Plášť může být o prst delší, anebo zbude sukno na biret {bonete}. Je třeba upozornit, že boční klíny těchto plášťů se mají vždy nechávat v plné míře.

@@ -1,0 +1,20 @@
+id: '043'
+list: '[24] r'
+strana: recto
+sken: 43
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa sola de paño. ✠ bbbtt |bb|
+  cs: Samotný plášť {Capa} ze sukna (bbbtt = 3 2/3 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-043.jpg
+  popis: |-
+    Střihový plán pláště s kápí na suknu širokém 2 vary (spotřeba 3 2/3 vary); přední polovina pláště je přeložená přes zadní. Vlevo velký díl pláště (šifra bt = vara a třetina – délka pláště, v levém dolním rohu malý výkroj krku), vpravo dole kápě (šifra tt s otočeným ij = dvě třetiny a dva prsty, dále t a dvakrát otočené Q), nahoře a uprostřed boční klíny A a B s přířezem B; čárkovaná svislá čára vpravo nahoře. Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar esta capa de paño, se a de aduertir, que la delantera de la capa esta doblada sobre la trasera, y demas de los largos de la capa sale por el mismo lomo del paño la capilla, y por las orillas salen las camas, con vnas pieças, y estas pieças salen en los medios. Lleuan estas pieças vnas puntas, las quales podra el que esta capa cortare, echarlas debaxo de la capilla, y sino donde estan señaladas, porque a algunos les parecera muchas pieças en las camas, y ansi las echaran donde quisieren por esta traça. Lleua de largo esta capa bara y tercia, y la capilla dos tercias, como parece figurado.
+  cs: |-
+    Při stříhání tohoto pláště ze sukna je třeba upozornit, že přední díl pláště je přeložen přes zadní a že vedle délek pláště vychází v tomtéž přehybu {lomo} sukna kápě {capilla}; od okrajů látky {orillas} vycházejí boční klíny {camas} s přířezy {pieças} a tyto přířezy vycházejí ve zbytcích mezi díly {medios}. Přířezy mají cípy, které může ten, kdo bude plášť stříhat, umístit pod kápi, anebo tam, kde jsou vyznačeny; některým se totiž bude zdát, že je na bočních klínech přířezů mnoho, a tak je podle tohoto střihu umístí, kam budou chtít. Tento plášť je dlouhý varu a třetinu a kápě dvě třetiny, jak je vyobrazeno.

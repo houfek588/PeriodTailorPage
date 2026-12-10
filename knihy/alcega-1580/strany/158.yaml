@@ -1,0 +1,25 @@
+id: '158'
+list: '84'
+strana: recto
+sken: 158
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa de seda para muger. ✠ VbbbQ | tt |
+  cs: |-
+    Svrchní šat {Ropa} z hedvábí pro ženu (VbbbQ = 8 1/4 vary | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-158.jpg
+  popis: |-
+    Střih ženského svrchního šatu z hedvábí širokého dvě třetiny vary, rozstřiženého napůl a obráceného (spotřeba 8 1/4 vary). Vlevo přední díly a nohama k hlavě zadní díl (oba šifra btt = délka 1 2/3 vary, u obvodu svisle ob), oddělené šikmou čarou, s klíny A a B na koncích a drobnými přířezy (o, s, t). Vpravo rukáv (sb, u okraje ob) s pruhy na vnitřní straně (o, s, t, ɔ). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de ocho baras y vna quarta, sera necessario hender la seda por medio, de suerte que aya tanto en el vn cabo, como en el otro, y despues que se aya hendido, se trocara, boluiendo el vn pedaço de la seda al contrario del otro, porque no haga biso la seda, y luego se cortaran de la parte de nuestra mano yzquierda los quartos delanteros de la ropa, cortar se an tambien pie a cabeça la trasera desta ropa, con la delantera, como esta señalado, y de la parte de nuestra mano derecha en el cabo salen las mangas con sus tablas, y en los medios sale cabeçon, y el demas adreço de braones, y abanillos para esta ropa. Lleua de largo bara y dos tercias, y de ruedo lleua quinze palmos escasos, y de los costados de trasera y delantera salen cuchillos traseros y delanteros por esta traça. Entra de seda en esta ropa ocho baras y quarta, y no entra mas, porque la ropa es corta, y si esta ropa fuesse de demasco, sera menester vna tercia mas por causa de las labores.
+  cs: |-
+    Chceme-li ustřihnout tento svrchní šat z osmi a čtvrt vary, je třeba rozstřihnout hedvábí napůl, aby bylo na jednom konci tolik co na druhém, a po rozstřižení se obrátí {trocara}: jeden kus hedvábí se otočí proti druhému, aby hedvábí nehrálo odlesky {biso}.[^1] Potom se na straně naší levé ruky ustřihnou přední díly {quartos delanteros} šatu a nohama k hlavě {pie a cabeça} s předním dílem také zadní díl {trasera}, jak je vyznačeno; na straně naší pravé ruky na konci vycházejí rukávy s pruhy {tablas} a ze zbytků mezi díly {medios} průkrčník {cabeçon} a ostatní díly na ramenní křidélka {braones} a prostřihávané proužky {abanillos} k tomuto šatu. Šat je dlouhý vara a dvě třetiny a v obvodu {ruedo} má necelých patnáct dlaní {palmos}; z boků zadního a předního dílu vycházejí podle tohoto střihu zadní a přední klíny {cuchillos}. Hedvábí na tento šat padne osm a čtvrt vary a víc ne, protože šat je krátký; a kdyby byl z damašku, bylo by kvůli vzorům třeba o třetinu [vary] víc.
+poznamky:
+- n: 1
+  text: |-
+    Biso (viso) – odlesk, jiný lesk či odstín tkaniny, když díly neleží stejným směrem. V závěru je vytištěno „demasco“ za „damasco“.

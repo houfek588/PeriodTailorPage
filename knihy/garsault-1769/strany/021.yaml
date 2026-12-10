@@ -1,0 +1,92 @@
+id: '021'
+list: '21'
+strana: recto
+sken: 27
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: On trouvera dans le déchet de quoi faire le bord de col.
+  cs: Na lemovku krku {bord de col} se najde dost látky v odpadu.
+- typ: odstavec
+  de: |-
+    La Fig. G de la Pl. 4, représente un homme de Justice en robe de Palais.
+  cs: |-
+    Obr. G na [[tab-04|tab. 4]] představuje muže od soudu v soudcovském taláru {robe de Palais}.
+- typ: nadpis
+  uroven: 2
+  de: LA ROBE DE CHAMBRE.
+  cs: DOMÁCÍ ŽUPAN {Robe de chambre}.
+- typ: odstavec
+  de: |-
+    Elle se peut construire de deux manieres, ou à manches rapportées ou en chemise : on les a tracées ici toutes deux ; l'une & l'autre se fait en six aunes d'étoffe étroite.
+  cs: |-
+    Lze ho zhotovit dvojím způsobem: buď s přišitými rukávy {à manches rapportées}, nebo střihem košile {en chemise}; oba jsou zde rozkresleny; jeden i druhý se ušije ze šesti loktů {aunes} úzké látky.
+- typ: odstavec
+  de: |-
+    La Fig. II, représente la trace des pieces de la Robe de chambre à manches rapportées.
+  cs: |-
+    Obr. II [na [[tab-09|tab. 9]]] představuje rozkreslení dílů domácího županu s přišitými rukávy.
+- typ: seznam
+  de:
+  - a, Les deux devants.
+  - b, Les deux derrieres.
+  - cc, Les quatre quartiers de manches.
+  - dd, Les quatre quartiers de parements.
+  - e, Les deux chanteaux de derriere.
+  - f, Les deux chanteaux de devant.
+  - g, Le collet.
+  cs:
+  - a, oba přední díly.
+  - b, oba zadní díly.
+  - cc, čtyři díly rukávů.
+  - dd, čtyři díly manžet {parements}.
+  - e, oba zadní nástavky {chanteaux}.
+  - f, oba přední nástavky.
+  - g, límec {collet}.
+- typ: odstavec
+  de: |-
+    La Fig. III. représente la trace des pieces de la Robe de chambre en chemise.
+  cs: |-
+    Obr. III představuje rozkreslení dílů domácího županu střiženého jako košile.
+- typ: seznam
+  de:
+  - AA, Les deux devants.
+  - BB, Les deux derrieres.
+  - C, Les deux chanteaux de devant.
+  - D, Les deux chanteaux de derriere.
+  - E, Les deux moitiés de ceinture.
+  - "F, Les deux manches : la ligne ponctuée marque l'endroit où on les plie."
+  - G, Le collet.
+  - H, Les goussets.
+  cs:
+  - AA, oba přední díly.
+  - BB, oba zadní díly.
+  - C, oba přední nástavky.
+  - D, oba zadní nástavky.
+  - E, obě poloviny pásku {ceinture}.
+  - 'F, oba rukávy; tečkovaná čára vyznačuje místo, kde se přehýbají.'
+  - G, límec.
+  - H, podpažní klínky {goussets}.
+- typ: nadpis
+  uroven: 2
+  de: LE MANTEAU.
+  cs: PLÁŠŤ {Manteau}.
+- typ: odstavec
+  de: |-
+    [Planche 10.] La Fig. I, Planche 10, représente la trace des pieces du Manteau François : il est assez ancien parmi nous ; c'est peut-être la raison pour laquelle il a passé de mode, & en même temps celle qui l'y fera revenir ; car il est très-bon pour garantir du froid à pied & à cheval.
+  cs: |-
+    [Tabule 10.] Obr. I na [[tab-10|tabuli 10]] představuje rozkreslení dílů francouzského pláště. Je u nás dosti starý; snad proto vyšel z módy a z téhož důvodu se do ní zase vrátí, neboť velmi dobře chrání před zimou pěšky i na koni.
+- typ: odstavec
+  de: |-
+    Il se fait toujours, pour une taille ordinaire, dans quatre aunes de drap, communément de drap écarlate ; il dépassera le justaucorps de trois à quatre pouces. Pour le tracer, on ne redouble point le drap, on l'étend de toute sa largeur ; puis on prend deux centres aa, l'un d'un côté dans la seconde aune, l'autre de l'autre côté dans la troisieme aune ; de chaque centre tracez un demi-cercle, ces deux demi-cercles dont le diametre sera d'environ une aune un quart, doivent se rencontrer au milieu de l'étoffe en d ; coupez autour de chaque centre un petit demi-cercle d'un grand quart de diametre pour l'ouverture du col ; hh feront les deux moitiés du collet ou rotonne : on prendra dans le déchet deux morceaux suffisants pour doubler par devant un espace vers le haut.
+  cs: |-
+    Pro běžnou postavu se vždy dělá ze čtyř loktů sukna {drap}, obvykle šarlatového; bude o tři až čtyři palce {pouces} delší než justaucorps. Při rozkreslování se sukno nepřekládá, ale rozprostře se v celé šíři; pak se určí dva středy aa, jeden u jednoho okraje ve druhém lokti, druhý u protějšího okraje ve třetím lokti. Z každého středu narýsujte půlkruh; oba půlkruhy o průměru asi jeden a čtvrt lokte se mají uprostřed látky setkat v d. Kolem každého středu vystřihněte malý půlkruh o průměru dobré čtvrti [lokte] pro výstřih u krku; hh budou obě poloviny límce neboli pelerínky {rotonne}. Z odpadu se vezmou dva kusy dost velké na podšití kousku vpředu nahoře.
+- typ: odstavec
+  de: |-
+    Le déchet, il est vrai, est considérable dans un drap de quatre tiers ; mais dans un drap d'une aune on ne pourroit éviter les coutures, attendu qu'il faudroit prendre des chanteaux pour terminer les demi-cercles.
+  cs: |-
+    Odpad {déchet} je ovšem u sukna širokého čtyři třetiny lokte značný; u sukna širokého jeden loket by se však nedalo vyhnout švům, protože by bylo nutné přidat nástavky, aby se půlkruhy doplnily.
+- typ: odstavec
+  de: La Fig. PP, Pl. 3 représente un François enveloppé dans son manteau.
+  cs: Obr. PP na [[tab-03|tab. 3]] představuje Francouze zahaleného do pláště.

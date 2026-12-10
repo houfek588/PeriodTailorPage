@@ -1,0 +1,21 @@
+id: '066'
+list: '35'
+strana: verso
+sken: 66
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa y ropilla de paño. ✠ VQ |bb|
+  cs: |-
+    Plášť {Capa} a svrchní kabátec {ropilla} ze sukna (VQ = 5 1/4 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-066.jpg
+  popis: |-
+    Střihový plán pláště a svrchního kabátce na suknu širokém 2 vary (spotřeba 5 1/4 vary); přední polovina pláště je přeložená přes zadní. Vlevo díl pláště (šifra bt = vara a třetina – délka pláště, na dvou stranách; v levém dolním rohu výkroj krku), nahoře boční klíny A oddělené čárkovanou čarou, pod obloukem kápě (tt, t, otočené Q), vpravo zadní díl, šosy, rukávy a přední díly svrchního kabátce (tt, mm, QQQ, t, Q, S). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    En el cabo del paño queda vn dozauo para echar ribete en la ropilla, y en los medios queda mas, y la capa yra repulgada por esta traça.
+  cs: |-
+    Na konci sukna zbude dvanáctina [vary] na lemovku {ribete} svrchního kabátce a ve zbytcích mezi díly {medios} zbude ještě víc; plášť bude podle tohoto střihu mít podehnutý okraj {repulgada}.

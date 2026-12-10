@@ -1,0 +1,87 @@
+id: '057'
+list: '57'
+strana: recto
+sken: 63
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: EXPLICATION DES FIGURES.
+  cs: VÝKLAD OBRÁZKŮ.
+- typ: odstavec
+  de: |-
+    ON ne parlera point des deux premieres Planches, parce que le premier Chapitre en contient l'explication telle qu'on pourroit la mettre ici ; & comme ce seroit une répétition superflue, on commencera cette explication par la rangée du bas de la troisieme Planche, attendu qu'elle n'est pas comprise dans ledit Chapitre.
+  cs: |-
+    O prvních dvou tabulích zde mluvit nebudeme, protože jejich výklad, jak by ho bylo možno uvést zde, obsahuje již první kapitola; a protože by to bylo zbytečné opakování, začneme tento výklad dolní řadou třetí tabule, neboť ta v uvedené kapitole zahrnuta není.
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE III.
+  cs: TABULE [[tab-03|III]].
+- typ: seznam
+  de:
+  - A, Une femme en corps, vue par-devant.
+  - B, Une femme en corps, vue par-derriere.
+  - E, Une femme en juste.
+  - C, Une femme en robe, vue par-devant.
+  - D, Une femme en robe vue par-derriere.
+  cs:
+  - A, Žena ve šněrovačce {corps}, zepředu.
+  - B, Žena ve šněrovačce, zezadu.
+  - E, Žena v kabátku {juste}.
+  - C, Žena v šatech {robe}, zepředu.
+  - D, Žena v šatech, zezadu.
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE IV.
+  cs: TABULE [[tab-04|IV]].
+- typ: seznam
+  de:
+  - |-
+    A, Un homme sur lequel la mesure du justaucorps est tracée en lignes ponctuées ; cette Figure & les deux suivantes sont relatives au Chapitre VII de l'Art du Tailleur pour homme.
+  - B, La mesure de la veste.
+  - C, La mesure de la culotte.
+  - D, Un homme en redingotte.
+  - E, Un homme en habit complet.
+  - |-
+    F, Un homme en culotte à pont, ou à la bavaroise, relatif à l'article du Culottier.
+  - G, Un homme en robe de Palais.
+  - H, Un Abbé en manteau court.
+  - I, Un Ecclésiastique en soutane.
+  cs:
+  - |-
+    A, Muž, na němž je tečkovanými čarami vyznačena míra justaucorpsu; tento obrázek a dva následující se vztahují ke kapitole VII o umění pánského krejčího.
+  - B, Míra vesty {veste}.
+  - C, Míra kalhot {culotte}.
+  - D, Muž v redingotu {redingotte}.
+  - E, Muž v úplném obleku {habit complet}.
+  - |-
+    F, Muž v kalhotách s padacím mostem {culotte à pont} neboli bavorských {à la bavaroise}, k článku o kalhotáři {Culottier}.
+  - G, Muž v soudcovském taláru {robe de Palais}.
+  - H, Abbé v krátkém plášti {manteau court}.
+  - I, Duchovní v sutaně {soutane}.
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE V.
+  cs: TABULE [[tab-05|V]].
+- typ: seznam
+  de:
+  - A, Profil d'un devant de justaucorps.
+  - C, Manche.
+  - D, Parement.
+  - E, Patte.
+  - B, Profil d'un derriere de justaucorps.
+  - CC, Le cran.
+  - a, Profil d'un devant de veste.
+  - b, Profil d'un derriere de veste.
+  - c, Manche de veste.
+  cs:
+  - A, Obrys předního dílu justaucorpsu.
+  - C, Rukáv.
+  - D, Manžeta {Parement}.
+  - E, Patka {Patte}.
+  - B, Obrys zadního dílu justaucorpsu.
+  - CC, Vsadka {cran}.
+  - a, Obrys předního dílu vesty.
+  - b, Obrys zadního dílu vesty.
+  - c, Rukáv vesty.

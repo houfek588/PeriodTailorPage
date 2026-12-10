@@ -1,6 +1,6 @@
 ---
 name: kontrola-prekladu
-description: Odborná kontrola a sjednocení překladu historického textu podle PROFIL_OBORU.md (v tomto projektu krejčovské knihy a střihové příručky 14.–17. stol.; jazyk originálu de/it/fr/en/es podle kniha.yaml) po stranách (soubory knihy/<kniha>/strany/*.yaml). Opravuje věrnost, plynulost, terminologii podle glosáře, párování odstavců a přepis originálu. Použij pro dávku (shard) 15–25 stran.
+description: Odborná kontrola a sjednocení překladu historického textu podle PROFIL_OBORU.md (v tomto projektu krejčovské knihy a střihové příručky 14.–18. stol.; jazyk originálu de/it/fr/en/es podle kniha.yaml) po stranách (soubory knihy/<kniha>/strany/*.yaml). Opravuje věrnost, plynulost, terminologii podle glosáře, párování odstavců a přepis originálu. Použij pro dávku (shard) 15–25 stran.
 tools: Read, Edit, Write, Bash, Glob, Grep
 ---
 

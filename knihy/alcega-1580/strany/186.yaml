@@ -1,0 +1,150 @@
+id: '186'
+list: '98'
+strana: verso
+sken: 186
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Tabla de ropas Espanoles para leuantar.
+  cs: Tabulka španělských domácích županů {ropas Espanoles para leuantar}[^1]
+- typ: odstavec
+  de: |-
+    En estas casas de letras escolasticas hallaran todas las anchuras de telas que quisieren buscar.
+  cs: |-
+    V těchto políčkách psaných kurzívou najdete všechny šíře látek, které budete chtít vyhledat.
+- typ: tabulka
+  de:
+  - - Largo de [r]opa.
+    - largo de manga
+    - medida de ruedo.
+    - Dos tercias.
+    - tres quartas.
+    - Siete ochauas.
+    - Vna bara.
+    - Bara y ochaua.
+    - Bara y quarta.
+    - bara y tres ochauas.
+    - bara y media.
+    - bara y cinco ochaua
+    - bara y tres quartas.
+    - bara y siete ochauas
+    - Dos baras.
+    - dos baras y ochaua
+  - - bara y media.
+    - bara y quarta.
+    - quatro baras.
+    - nueue baras.
+    - ocho baras
+    - siete baras.
+    - seys baras
+    - cinco baras y tercia
+    - cinco baras menos sesma
+    - quatro baras y media
+    - quatro baras
+    - tres baras y tres quartas.
+    - tres baras y media.
+    - tres baras e vna quarta
+    - tres baras
+    - tres baras menos sesma
+  - - bara y dos tercias.
+    - bara y tercia.
+    - quatro baras.
+    - nueue baras y dos tercias
+    - ocho ba[ras] y dos tercias.
+    - siete baras y media.
+    - seys bara y media.
+    - cinco baras y dos tercias
+    - cinco baras y quarta
+    - quatro baras y tres quartas
+    - quatro baras y tercia.
+    - quatro baras
+    - tres baras y tres quartas
+    - tres baras e dos tercias
+    - tres baras y quarta
+    - tres baras y ochaua
+  - - bara y tres quartas.
+    - bara y media
+    - quatro baras y quar[ta]
+    - diez baras y media.
+    - nueue baras y tercia.
+    - ocho baras justas.
+    - siete baras
+    - seys baras é quarta
+    - cinco baras y dos tercias
+    - cinco baras y sesma.
+    - quatro baras y dos tercias.
+    - quatro baras y tercia
+    - quatro baras.
+    - tres baras y tres quartas
+    - tres baras e media.
+    - tres baras y tercia.
+  cs:
+  - - Délka šatu
+    - Délka rukávu
+    - Míra obvodu
+    - Dvě třetiny vary
+    - Tři čtvrtě vary
+    - Sedm osmin vary
+    - Jedna vara
+    - Vara a osmina
+    - Vara a čtvrt
+    - Vara a tři osminy
+    - Vara a půl
+    - Vara a pět osmin
+    - Vara a tři čtvrtě
+    - Vara a sedm osmin
+    - Dvě vary
+    - Dvě vary a osmina
+  - - vara a půl
+    - vara a čtvrt
+    - čtyři vary
+    - devět var
+    - osm var
+    - sedm var
+    - šest var
+    - pět var a třetina
+    - pět var bez šestiny
+    - čtyři vary a půl
+    - čtyři vary
+    - tři vary a tři čtvrtě
+    - tři vary a půl
+    - tři vary a čtvrt
+    - tři vary
+    - tři vary bez šestiny
+  - - vara a dvě třetiny
+    - vara a třetina
+    - čtyři vary
+    - devět var a dvě třetiny
+    - osm var a dvě třetiny
+    - sedm var a půl
+    - šest var a půl
+    - pět var a dvě třetiny
+    - pět var a čtvrt
+    - čtyři vary a tři čtvrtě
+    - čtyři vary a třetina
+    - čtyři vary
+    - tři vary a tři čtvrtě
+    - tři vary a dvě třetiny
+    - tři vary a čtvrt
+    - tři vary a osmina
+  - - vara a tři čtvrtě
+    - vara a půl
+    - čtyři vary a čtvrt
+    - deset var a půl
+    - devět var a třetina
+    - přesně osm var
+    - sedm var
+    - šest var a čtvrt
+    - pět var a dvě třetiny
+    - pět var a šestina
+    - čtyři vary a dvě třetiny
+    - čtyři vary a třetina
+    - čtyři vary
+    - tři vary a tři čtvrtě
+    - tři vary a půl
+    - tři vary a třetina
+poznamky:
+- n: 1
+  text: V tisku „Espanoles“ (bez tildy a v mužském rodě, správně „Españolas“).

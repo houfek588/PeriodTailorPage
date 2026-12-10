@@ -1,0 +1,63 @@
+id: '011'
+list: '11'
+strana: recto
+sken: 17
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    coutures tournantes, & le Passe-carreau à applatir pareillement les coutures droites & longues. On les pose sur ces instruments, & on les presse à l'envers avec le carreau ; il sert encore de la même façon à unir toutes les coutures des rabattements de la doublure avec le dessus. 3°. Le Patira sert à unir les galons après qu'ils sont cousus ; on met dessus l'étoffe galonnée, le galon en dessous, du papier entre le galon & le patira, & on presse le carreau à l'envers ; mais aux galons de livrée veloutés, on ne met point de papier, de peur de glacer le velours.
+  cs: |-
+    zakřivené švy a na žehlicím dřevě {Passe-carreau} obdobně švy rovné a dlouhé. Švy se na tyto nástroje položí a z rubu se přitlačí žehličkou {carreau}; žehlicí dřevo slouží týmž způsobem také k uhlazení všech švů, jimiž je přehnutá podšívka přišita k vrchní látce. 3°. Na žehlicí podušce {Patira} se uhlazují prýmky {galons}, když jsou našité: oprýmkovaná látka se na ni položí prýmkem dolů, mezi prýmek a podušku se vloží papír a z rubu se přitlačí žehličkou; u sametových livrejových prýmků se však papír nevkládá, aby se samet nezaleskl.
+- typ: odstavec
+  de: |-
+    Nota. Qu'aux draps seuls, afin de conserver leur lustre aux endroits des coutures, il faut, aussi-tôt qu'on a levé le carreau, appuyer son bras à plat sur la couture, & l'y laisser jusqu'à ce qu'elle soit refroidie, parce que la chaleur du carreau pompe une humidité enfermée dans l'apprêt du drap qu'on empêche par cet expédient de s'évaporer.
+  cs: |-
+    Poznámka. Jen u sukna {draps} je třeba, aby si v místech švů uchovalo lesk, hned po zvednutí žehličky přitisknout na šev naplocho paži a nechat ji tam, dokud šev nevychladne; teplo žehličky totiž vytahuje vlhkost uzavřenou v apretuře sukna,[^1] a tímto opatřením se jí zabrání vypařit se.
+- typ: odstavec
+  de: |-
+    Le Bureau : les Tailleurs nomment ainsi la table quelconque sur laquelle ils tracent & taillent leurs étoffes.
+  cs: |-
+    Stříhací stůl {Bureau}: tak krejčí nazývají jakýkoli stůl, na kterém své látky rozkreslují a stříhají.
+- typ: odstavec
+  de: |-
+    L'Etabli est la table sur laquelle ils cousent & travaillent assis à plat, les jambes croisées.
+  cs: |-
+    Krejčovský ponk {Etabli} je stůl, na kterém šijí a pracují vsedě se zkříženýma nohama.
+- typ: nadpis
+  uroven: 1
+  de: CHAPITRE VI. Des Points de Couture.
+  cs: KAPITOLA VI. O stezích.
+- typ: odstavec
+  de: |-
+    Comme la connoissance des différents points de couture est essentielle aux Tailleurs, on va tâcher de les détailler ici le plus intelligiblement qu'il sera possible, en les accompagnant de figures qui puissent aider à les faire comprendre. La figure de chacun est dessinée sur trois faces, au bas de la Pl. 5. l'une représente l'épaisseur des étoffes vues de face & un peu éloignées l'une de l'autre, pour faire appercevoir le chemin que le point parcourt ; l'autre fait voir l'apparence des points serrés du côté où l'on coud ; la troisiéme montre le même point vu par-dessous.
+  cs: |-
+    Protože znalost různých stehů {points de couture} je pro krejčí nezbytná, pokusíme se je zde popsat co nejsrozumitelněji a doprovodíme je obrázky, které pomohou je pochopit. Každý steh je nakreslen ze tří stran v dolní části [[tab-05|tab. 5]]: první obrázek ukazuje průřez látkami viděnými zpředu a trochu od sebe oddálenými, aby byla vidět cesta, kterou steh prochází; druhý ukazuje, jak vypadají utažené stehy ze strany, z níž se šije; třetí ukazuje týž steh zespodu.
+- typ: nadpis
+  uroven: 2
+  de: POINTS SIMPLES [Planche 5.]
+  cs: JEDNODUCHÉ STEHY [Tabule 5.]
+- typ: nadpis
+  uroven: 3
+  de: 1. Le point devant.
+  cs: 1. Přední steh {point devant}.
+- typ: odstavec
+  de: |-
+    Piquez les deux étoffes du haut en bas & du bas en haut toujours également sans vous arrêter, a dessus, b dessous.
+  cs: |-
+    Propichujte obě látky shora dolů a zdola nahoru, stále stejně a bez zastavení; a svrchu, b zespodu.
+- typ: nadpis
+  uroven: 3
+  de: 2. Le point de côté.
+  cs: 2. Boční steh {point de côté}.
+- typ: odstavec
+  de: |-
+    Après avoir piqué les deux étoffes de bas en haut, ramenez par dehors le fil en dessous ; continuez toujours de même ; quand le dessous dépasse, on pique au travers, c dessus, d dessous.
+  cs: |-
+    Když propíchnete obě látky zdola nahoru, veďte nit vně zpět dospodu a pokračujte stále stejně; přesahuje-li spodní látka, propichuje se skrz ni; c svrchu, d zespodu.
+poznamky:
+- n: 1
+  text: |-
+    V tisku „en ermée“ (vypadlé písmeno f); čteno „enfermée“.

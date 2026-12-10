@@ -1,0 +1,20 @@
+id: '073'
+list: '[39] r'
+strana: recto
+sken: 73
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Boemio de tafetan para hombre. ✠ Vbm |tt|
+  cs: Mužský český plášť {Boemio} z taftu (Vbm = 6 1/2 vary | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-073.jpg
+  popis: |-
+    Střihový plán mužského českého pláště z taftu širokého 2/3 vary, přeloženého napříč (spotřeba 6 1/2 vary). Vlevo zadní díl stříhaný do plného kruhu (A, délka „sb“ = 5/6 vary, dole a nahoře půlkruhový výkroj), uprostřed přední díly (ob = 7/8 vary; písmena a, B), vpravo boční klíny (A, ob) a obdélníkový límec (t, S). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este boemio de tafetan, se entendera, que la mitad de las baras esta sobre la otra mitad, y por la parte de nuestra mano yzquierda se cortara la trasera deste boemio a todo ruedo, como si fuesse de vn capote tudesco, y luego se cortaran los quartos delanteros, y de la seda que sobra a la mano derecha, se doblara, y dellos cortaran las camas enteras sin pieça, y enel medio sale cabeçon, y el demas adreço necessario para este boemio por esta traça.
+  cs: |-
+    Při stříhání tohoto českého pláště z taftu je třeba rozumět, že polovina var leží na druhé polovině. Po naší levé ruce se vystřihne zadní díl tohoto českého pláště do plného obvodu, jako by šlo o německý kapot {capote tudesco}, a hned nato se vystřihnou přední díly; hedvábí, které zbude po pravé ruce, se přeloží a z něho se vystřihnou celé boční klíny bez přířezů. Uprostřed vychází límec {cabeçon} a ostatní drobné díly potřebné pro tento český plášť podle tohoto střihu.

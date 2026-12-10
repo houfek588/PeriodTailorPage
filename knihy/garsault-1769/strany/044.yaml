@@ -1,0 +1,50 @@
+id: '044'
+list: '44'
+strana: verso
+sken: 50
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    couserez les devants aux derrieres, prenez les bouts des droit-fils des hanches dans la couture ; posez & cousez la couverture du dessus ; coupez & mettez la doublure ; attachez les épaulettes.
+  cs: |-
+    přišívat přední díly k zadním, zachyťte do švu konce výztužných proužků {droit-fils} v bocích; přiložte a přišijte vrchní potah; nastříhejte a vložte podšívku {doublure}; připevněte ramínka {épaulettes}.
+- typ: odstavec
+  de: |-
+    Mettez deux agraffes par-devant, & autant par-derriere, qui serviront à busquer les jupons, c'est-à-dire, à les tenir plus bas par-devant & par-derriere, que sur les côtés, afin de bien marquer la taille ; mettez aussi des aiguillettes ou cordons sur les côtés, pour y attacher le jupon ; posez le busc en sa place, & le corps est achevé.
+  cs: |-
+    Vpředu připevněte dva háčky {agraffes} a stejně tolik vzadu; poslouží k tomu, aby se sukně {jupons} držely dole {busquer}, tj. aby byly vpředu a vzadu níž než na bocích a pas tak dobře vynikl. Na boky připevněte také šňůrky s kovovými hroty {aiguillettes} nebo jiné šňůrky, na které se přiváže sukně; vsuňte busk {busc} na jeho místo, a šněrovačka {corps} je hotová.
+- typ: nadpis
+  uroven: 2
+  de: Le Corps ouvert.
+  cs: Otevřená šněrovačka.
+- typ: odstavec
+  de: |-
+    La description qu'on vient de donner, est celle d'un corps fermé par-devant, soit plein, soit à demi-baleine. Le corps ouvert par le devant se construit de la même maniere, excepté qu'au lieu de coudre les deux devants ensemble, on met à chacun sa bande d'œillets N°. 3, un rang d'œillets & un busc : les deux rangs d'œillets servent à lacer les deux devants ensemble, avec une ganse ou avec un lacet à la Duchesse, Pl. 14, aa N°. 12.
+  cs: |-
+    Právě podaný popis se týká šněrovačky vpředu zavřené, ať plně, nebo napůl kosticované. Šněrovačka vpředu otevřená se dělá stejně, jen se oba přední díly nesešívají, nýbrž každý dostane vlastní lištu pro očka {bande d'œillets}, č. 3, řadu oček {œillets} a busk. Oběma řadami oček se oba přední díly sešněrují kroucenou šňůrkou {ganse} nebo tkanicí à la Duchesse {lacet à la Duchesse}, [[tab-14|tab. 14]], aa, č. 12.
+- typ: nadpis
+  uroven: 2
+  de: Le Corps piqué.
+  cs: Prošívaná šněrovačka.
+- typ: odstavec
+  de: |-
+    Le corps piqué plein, N°. 2, ou à demi-baleine, N°. 3, comme tous les autres ci-dessus, se travaille à peu-près comme le corps couvert. Ces deux sortes de corps se piquent, il est vrai, de la même façon ; mais au corps couvert les piquures ne sont pas visibles, attendu que le canevas les couvre en premier, & l'étoffe de la couverture ensuite ; au lieu qu'au corps piqué, la piquure n'est pas recouverte, ce qui exige quelque différence dans la façon ; car à la place du canevas, qui au corps couvert sert de premiere couverture, on ne taille à celui-ci que la toile jaune qui doit seule le couvrir, & on la bâtit sur le bougran, observant de mettre un fort papier blanc entre deux, pour empêcher que la baleine, qui est noire, ne paroisse & ne se distingue au travers de l'étoffe du dessus, sur laquelle après avoir marqué les lignes des coutures, on les pique à point-arriere, comme à l'ordinaire, mais cependant le plus proprement & également qu'on peut. Il faut aussi, avant d'embaleiner, ratisser les baleines plus rondes, afin que leurs carnes ne coupent pas le dessus, & en même temps que tout l'ouvrage paroisse plus propre & plus fini.
+  cs: |-
+    Prošívaná šněrovačka {corps piqué}, plně kosticovaná, č. 2, nebo napůl kosticovaná {à demi-baleine}, č. 3, se stejně jako všechny ostatní výše uvedené zpracovává zhruba jako potažená šněrovačka {corps couvert}. Oba tyto druhy šněrovaček se sice prošívají stejně, ale u potažené šněrovačky prošití vidět není, protože je zakrývá nejprve kanava {canevas} a potom potahová látka, kdežto u prošívané šněrovačky prošití zakryto není, a to vyžaduje v práci určitý rozdíl. Místo kanavy, která u potažené šněrovačky slouží jako první potah, se u této nastříhá jen žluté plátno, které ji má jediné pokrývat, a přistehuje se na bukram {bougran}; mezi ně se vloží silný bílý papír, aby kostice {baleine}, která je černá, neprosvítala a nebyla vidět skrz vrchní látku. Na ní se pak vyznačí čáry švů a prošijí se zadním stehem {point-arriere} jako obvykle, ovšem co nejčistěji a nejrovnoměrněji. Před vyztužením je také třeba kostice oškrabat do kulata, aby jejich hrany {carnes} neprořízly vrchní látku a celá práce vypadala čistěji a úhledněji.
+- typ: odstavec
+  de: |-
+    On borde avec un ruban de soie tout le haut & le bas du corps ; à l'égard du procédé, on suit exactement pour le reste, celui qui est détaillé ci-dessus pour le corps couvert, on l'essaye, on l'ajuste, &c.
+  cs: |-
+    Celý horní a dolní okraj šněrovačky se olemuje hedvábnou stuhou; jinak se postupuje přesně tak, jak bylo výše podrobně popsáno u potažené šněrovačky: šněrovačka se vyzkouší, přizpůsobí atd.
+- typ: nadpis
+  uroven: 2
+  de: Les différents Corps en usage.
+  cs: Různé druhy šněrovaček, které se nosí.
+- typ: odstavec
+  de: |-
+    Après avoir expliqué ci-dessus la fabrique des Corps & Corsets, ou à demi-baleines, il ne reste plus, à cet égard, qu'à exposer toutes les especes qui sont actuellement usitées. La simple inspection, jointe à l'explication des petites
+  cs: |-
+    Když jsme výše vysvětlili výrobu šněrovaček {Corps} a korzetů {Corsets} čili napůl kosticovaných šněrovaček, zbývá v tomto ohledu už jen představit všechny druhy, které se dnes nosí. K jejich poznání postačí pouhý pohled spolu s vysvětlením drobných

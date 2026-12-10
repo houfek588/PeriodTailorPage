@@ -1,0 +1,60 @@
+id: '008'
+list: '6'
+strana: verso
+sken: 8
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - |-
+    Tres baras de paño de dos baras de anchura, es tanto como quatro baras de otro paño de seys quartas de marca.
+  - |-
+    Quatro baras de paño de dos baras de anchura, es tanto como cinco baras y vna tercia de otro paño de seys quartas de marca.
+  - |-
+    Cinco baras de paño de dos baras de anchura, es tanto como seys baras y dos tercias de otro paño de seys quartas de marca.
+  - |-
+    Seys baras de paño de dos baras de anchura, es tanto como ocho baras de otro paño de seys quartas de marca.
+  - |-
+    Siete baras de paño de ocho quartas de anchura, es tanto como nueue baras y tercia de otro paño de seys quartas de marca.
+  - |-
+    Ocho baras de paño de dos baras de anchura, es tanto diez baras y dos tercias de otro paño de seys quartas de marca.
+  - |-
+    Nueue baras de paño de dos baras de anchura, es tanto doze baras de otro paño de seys quartas de marca.
+  - |-
+    Diez baras de paño de dos baras de anchura, es tanto como treze baras y vna tercia de otro paño de seys quartas de marca.
+  - |-
+    Onze baras de paño de dos baras de anchura, es tanto como catorze baras y dos tercias de otro paño de seys quartas de anchura.
+  - |-
+    Doze baras de paño de dos baras de anchura, es tanto como diez y seys baras de otro paño de seys quartas de marca.
+  cs:
+  - |-
+    Tři vary sukna o šířce dvou var jsou tolik jako čtyři vary jiného sukna o úřední šířce šesti čtvrtí.
+  - |-
+    Čtyři vary sukna o šířce dvou var jsou tolik jako pět var a třetina jiného sukna o úřední šířce šesti čtvrtí.
+  - |-
+    Pět var sukna o šířce dvou var je tolik jako šest var a dvě třetiny jiného sukna o úřední šířce šesti čtvrtí.
+  - |-
+    Šest var sukna o šířce dvou var je tolik jako osm var jiného sukna o úřední šířce šesti čtvrtí.
+  - |-
+    Sedm var sukna o šířce osmi čtvrtí je tolik jako devět var a třetina jiného sukna o úřední šířce šesti čtvrtí.
+  - |-
+    Osm var sukna o šířce dvou var je tolik jako deset var a dvě třetiny jiného sukna o úřední šířce šesti čtvrtí.[^1]
+  - |-
+    Devět var sukna o šířce dvou var je tolik jako dvanáct var jiného sukna o úřední šířce šesti čtvrtí.[^1]
+  - |-
+    Deset var sukna o šířce dvou var je tolik jako třináct var a třetina jiného sukna o úřední šířce šesti čtvrtí.
+  - |-
+    Jedenáct var sukna o šířce dvou var je tolik jako čtrnáct var a dvě třetiny jiného sukna o šířce šesti čtvrtí.
+  - |-
+    Dvanáct var sukna o šířce dvou var je tolik jako šestnáct var jiného sukna o úřední šířce šesti čtvrtí.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Capitulo. 4. trata como se reduzira qualquier paño de dos baras de anchura en otro qualquier paño, o tela de vna bara y tercia de marca.
+  cs: |-
+    Kapitola 4. Pojednává o tom, jak se jakékoli sukno o šířce dvou var přepočítá na jakékoli jiné sukno nebo látku o úřední šířce jedné vary a třetiny.
+poznamky:
+- n: 1
+  text: |-
+    V tisku zde chybí „como“ („es tanto diez baras“, „es tanto doze baras“).

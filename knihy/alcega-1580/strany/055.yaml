@@ -1,0 +1,23 @@
+id: '055'
+list: '30'
+strana: recto
+sken: 55
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa y sayo de paño. ✠ Vbt |bb|
+  cs: Plášť {Capa} a kabát {sayo} ze sukna (Vbt = 6 1/3 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-055.jpg
+  popis: |-
+    Střihový plán pláště a kabátu na suknu širokém 2 vary (spotřeba 6 1/3 vary); přední polovina pláště je přeložená přes zadní. Vlevo díl pláště (šifra bm = vara a půl – délka pláště, na dvou stranách; tečkovaná čára a písmena A, tečkovaná svislá čára), pod obloukem kápě (tt, i, otočené Q) a zadní díl kabátu (mm, S, Q), vpravo přední díly, rukávy a vějířovité šosy kabátu (QQQ, mQ, bS, b, m, t, S). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    La delantera desta capa se a de entender, que esta doblada sobre la trasera, y demas de los largos de la capa salen por el lomo del paño capilla de capa, y la espalda del sayo, y mangas, y quartos delanteros, y por las orillas salen las camas de la capa, y faldamentos traseros y dolanteros, y de los medios salen recados necessarios por esta traça.
+  cs: |-
+    U tohoto pláště je třeba rozumět, že přední díl je přeložen přes zadní a že vedle délek pláště vychází v přehybu {lomo} sukna kápě {capilla} pláště, zadní díl kabátu, rukávy a přední díly; od okrajů látky {orillas} vycházejí boční klíny {camas} pláště a zadní i přední šosy {faldamentos}, ze zbytků mezi díly {medios} pak podle tohoto střihu potřebné drobné díly {recados}.[^1]
+poznamky:
+- n: 1
+  text: Tisková chyba „dolanteros“ místo „delanteros“.

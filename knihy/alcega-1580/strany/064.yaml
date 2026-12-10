@@ -1,0 +1,21 @@
+id: '064'
+list: '34'
+strana: verso
+sken: 64
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa y ropilla de paño. ✠ bbbtt bb|
+  cs: |-
+    Plášť {Capa} a svrchní kabátec {ropilla} ze sukna (bbbtt = 3 2/3 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-064.jpg
+  popis: |-
+    Střihový plán pláště a svrchního kabátce na suknu širokém 2 vary (spotřeba 3 2/3 vary). Vlevo velký půlkruh pláště v přehybu (šifra b = vara – délka pláště, na obou poloměrech a otočeně uprostřed; dole malý výkroj krku, t), v horních rozích boční klíny A, vedle pláště kápě (tt, t, otočené Q), vpravo přední díly, rukávy, šosy a zadní díl svrchního kabátce (mm, QQQ, sb, t, Q, S). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Por el lomo salen la capa y capilla y mangas, y por las orillas salen es[p]alda y [q]uartos y al cortar desta capa se a de dexar dos dedos de paño, para que las camas salgan cumplidas, y ansi se cumplira este vestido.
+  cs: |-
+    Z přehybu {lomo} vychází plášť, kápě {capilla} a rukávy, od okrajů látky {orillas} zadní díl a přední díly. Při stříhání tohoto pláště je třeba nechat dva prsty sukna, aby boční klíny {camas} vyšly celé; tak se tento oděv doplní.

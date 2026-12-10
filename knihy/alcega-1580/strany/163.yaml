@@ -1,0 +1,21 @@
+id: '163'
+list: '86'
+strana: verso
+sken: 163
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manto de anascote. ✠ Vbbt |bt
+  cs: |-
+    Plášť {Manto} z anaskotu {anascote} (Vbbt = 7 1/3 vary | bt = 1 1/3 vary)
+- typ: obrazek
+  soubor: traca-163.jpg
+  popis: |-
+    Střih pláště z anaskotu širokého vara a třetina, rozloženého v jedné vrstvě (spotřeba 7 1/3 vary). Vlevo tělo pláště A na přeložené délce (šifry bbs = délka vpředu 2 1/6 vary, svisle bbtt = délka vzadu 2 2/3 vary) s tečkovaně vyznačeným obloukem a s malým přířezem B, vpravo boční klín A a B, oddělený svislou tečkovanou čarou, s obloukem vykrojeným spodním okrajem. Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Este manto de anascote se cortara por la orden del passado, poniendo a vna hoja el anascote, como diximos en la traça passada, y doblarse los largos del manto, que entraran en el manto quatro baras y tercia, y de tres baras se cortara la cama. Lleua de largo por delante dos baras y sesma, y por detras lleua dos baras y dos tercias, y de capilla siete ochauas por esta traça.
+  cs: |-
+    Tento plášť z anaskotu se stříhá stejným postupem jako předchozí: anaskot se položí v jedné vrstvě {a vna hoja}, jak jsme řekli u předchozího střihu, a přeloží se na délku pláště, takže na plášť padnou čtyři vary a třetina; ze tří var se ustřihne boční klín {cama}. Plášť je podle tohoto střihu vpředu dlouhý dvě vary a šestinu, vzadu dvě vary a dvě třetiny a kápě {capilla} měří sedm osmin.

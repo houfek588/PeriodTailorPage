@@ -1,0 +1,21 @@
+id: '131'
+list: '69'
+strana: verso
+sken: 131
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Vasquina sola de seda para muger. ✠ Vbo |tt|
+  cs: |-
+    Samotná ženská svrchní sukně {Vasquina} z hedvábí (Vbo = 6 1/8 vary | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-131.jpg
+  popis: |-
+    Střihový plán samotné ženské svrchní sukně z hedvábí širokého 2/3 vary (spotřeba 6 1/8 vary), přeloženého napříč. Vlevo přední díl (A) a vpravo zadní díl (A), oba se šifrou bm (1 1/2 vary, délka), mezi nimi šikmo střižené zadní a přední klíny (B, B). Další šifry: sb, b, t, m. Šrafované plošky jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar esta vasquiña de seda, se doblara la tela a lo ancho, poniendo la mitad de las baras sobre la otra mitad a pelo y labor si fuere damasco, y de nuestra mano yzquierda se cortara la delantera desta vasquiña, y de nuestra mano derecha se cortara la trasera, y de los costados salen sus cuchillos traseros y delanteros. Lleua de largo esta vasquiña bara y media, y de ruedo quinze palmos,
+  cs: |-
+    Ke stříhání této svrchní sukně z hedvábí se látka přeloží napříč tak, že se polovina var položí na druhou polovinu, po vlasu a po vzoru, je-li to damašek. Po naší levé ruce se ustřihne přední díl {delantera} svrchní sukně a po naší pravé ruce zadní díl {trasera}; z boků vycházejí její zadní a přední klíny {cuchillos}. Sukně je dlouhá varu a půl a na obvodu {ruedo} má patnáct dlaní {palmos}.

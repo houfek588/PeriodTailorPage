@@ -1,0 +1,79 @@
+id: garsault-1769
+nazev: Umění krejčovské
+nazev_orig: Art du tailleur
+podtitul: "Contenant le tailleur d'habits d'hommes ; les culottes de peau ; le tailleur de corps de femmes & enfants ; la couturiere ; & la marchande de modes."
+autor: François-Alexandre-Pierre de Garsault
+autor_razeni: 'Garsault, François-Alexandre-Pierre de'
+autor_zivot: 'François-Alexandre-Pierre de Garsault (1693–1778), francouzský přírodovědec a autor technologických popisů řemesel; pro sbírku Akademie věd sepsal i Umění vlásenkářské, ševcovské a prádelnické.'
+vydani: 'Paříž, L. F. Delatour, 1769 (Descriptions des arts et métiers, faites ou approuvées par Messieurs de l’Académie royale des sciences)'
+rok: 1769
+katalog: 'BnF, Réserve des livres rares, V-3934 (2)'
+rozsah: '60 s., [1] s. obsahu, 16 mědirytinových tabulí; folio'
+jazyk: fr          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje FRANCOUZSKÝ text a tvary
+jazyk_orig: francouzština 18. století
+popis: >-
+  Garsaultův popis krejčovských řemesel pro encyklopedickou sbírku pařížské Akademie věd: přehled francouzského
+  odívání od Chlodvíka po 18. století, látky a jejich šíře, nástroje, stehy, braní míry papírovými proužky,
+  rozkreslení a stříhání úplného obleku (justaucorps, vesta, kalhoty), plášťů, talárů a županů, šití a sestavení
+  kabátu; dále kožené kalhoty, šněrovačkář (šněrovačky a korzety s kosticemi), švadlena (dámské šaty a sukně)
+  a modistka (pláštíky, pelisy, mantily). 16 mědirytinových tabulí.
+prekladatel: Transkripce a překlad s pomocí LLM (podklady autora projektu), revize AI 2026
+strankovani: strany
+strany_poznamka: >-
+  Edice čísluje strany podle tisku (s. 1 nemá vytištěné číslo). Za textem následuje nečíslovaný obsah a 16 tabulí;
+  v digitalizovaném exempláři je tabule 16 svázána před tabulí 15, edice zachovává pořadí svazku. Prázdné rubové
+  strany tabulí jsou vynechány.
+zdroj_textu: 'Francouzský text je přepsán podle digitalizace Bibliothèque nationale de France (Gallica);'
+
+sken:
+  instituce: Bibliothèque nationale de France
+  kratce: BnF
+  portal: gallica.bnf.fr
+  paticka: 'Sken: Bibliothèque nationale de France (Gallica)'
+  signatura: 'BnF, Réserve des livres rares, V-3934 (2)'
+  id: bpt6k1067622n
+  url_dilo: https://gallica.bnf.fr/ark:/12148/bpt6k1067622n
+  # Gallica nemá 2 průvodní listy ze začátku PDF: snímek f = strana PDF − 2 (titul PDF 5 = f3, tabule 15 PDF 99 = f97).
+  zaklad_id: -2
+  url_strana: https://gallica.bnf.fr/ark:/12148/bpt6k1067622n/f{erara_id}.item
+  # Náhledy lokální (Gallica IIIF bývá nespolehlivá, viz burguen-1618), delší strana 800 px.
+  url_obrazek: obrazky/sken-{sken4}.jpg
+  licence: 'Volné dílo; digitalizace BnF/Gallica – nekomerční užití volné s uvedením zdroje „Source gallica.bnf.fr / BnF“'
+  poznamka: 'Sken = strana PDF stažená z Gallica (103 stran: 1–2 průvodní listy Gallica, 3 deska, 5 titul, 7–66 s. 1–60, 67 obsah, 69–99 liché tabule). Náhledy skenů jsou zmenšené kopie uložené u edice (obrazky/sken-NNNN.jpg, 800 px); titulní list i jako obrazky/drevorez-1.jpg (obrázek pro sdílení).'
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je FRANCOUZSKY (Paříž 1769). Pole `de` obsahuje francouzský text. Zachovej pravopis tisku
+  (seroit, vêtemens, piece, quarré, entiérement, Coëffure, &; velká písmena u názvů oděvů a řemesel jako v tisku),
+  dlouhé ſ → s, akcenty nedoplňuj ani neodstraňuj. Živá záhlaví (ART DU TAILLEUR, &c.), čísla stran a kustody vynech.
+  Tiskové chyby (avoit, daus, endroitq ui) v `de` ponech a uveď v poznámce, nebo oprav a opravu uveď v poznámce.
+  Poznámky pod čarou tisku („(*) …“) jsou samostatné odstavce na konci strany v pořadí tisku.
+
+  STRUKTURA: úroveň 1 = titul, Avant-propos, kapitoly I–XI („CHAPITRE II. L'Art du Tailleur…“ jeden nadpis), Les
+  culottes de peau, Le tailleur de corps, L'art de la couturiere, La marchande de modes, Explication des figures,
+  obsah (Table) a jednotlivé tabule; úroveň 2 = články uvedené v obsahu (Idée générale de cet Art, Mesures en papier,
+  Le Justaucorps seul, La Roquelaure, Matériaux, La Mesure, Le Jupon…) a nadpisy v sazbě verzálkami (POUR LES DESSUS,
+  POINTS SIMPLES, PLANCHE III. v Explication); úroveň 3 = marginálie na okraji sazby (Les Boutonnieres., Boutons.,
+  Premier rang, Siecle 1300) a podnadpisy seznamů dílů (JUSTAUCORPS., VESTE., CULOTTE.). Odkaz na tabuli na okraji
+  („Planche 5.“) je v hranatých závorkách na začátku odstavce: „[Planche 5.] Le Cran…“ / „[Tabule 5.] Vsadka…“
+  (u nadpisu na konci). Hvězdičky poznámek pod čarou tisku se píší ∗: „(∗)“, „(∗∗)“. Výčty položek
+  (a, …; N°. 2, …; Fig. I. …) jsou bloky `seznam`.
+
+  TERMINOLOGIE (výchozí, viz glosář): habit complet = úplný oblek, justaucorps = justaucorps (skloňuj), veste =
+  vesta, culotte = kalhoty (ke kolenům), surtout = svrchník, fraque = frak, veston = krátká vesta, redingote =
+  redingot, roquelaure = roklor, soutane = sutana, soutanelle = krátká sutana, robe de Palais = soudcovský talár,
+  robe de chambre = domácí župan, camisole / gilet = kamizola, manteau = plášť; corps = šněrovačka, corset =
+  korzet, tailleur de corps = šněrovačkář (ne korzetář), couturiere = švadlena, marchande de modes = modistka,
+  robe = šaty, jupon = sukně, juste = kabátek (juste), manteau de lit = ranní kabátek, mantelet = pláštík,
+  pelisse = pelisa, coqueluchon = kapuce, mantille = mantila. Díly: devant / derriere = přední / zadní díl,
+  quartier de manche = díl rukávu, parement = manžeta, patte = patka, poche = kapsa, boutonniere = knoflíková dírka,
+  doublure = podšívka, chanteau = nástavek, cran = vsadka, droit-fil = výztužný proužek, colet = límec, basque =
+  šos, baleine = kostice, busc = busk. Látky: drap = sukno, velours = samet, toile = plátno, bougran = bukram,
+  futaine = barchet, serge = serž, ratine = ratin, taffetas = taft. Míry: aune = loket (pařížský, ≈ 118,8 cm),
+  pied = stopa, pouce = palec, ligne = čárka, quart / tiers = čtvrt / třetina (lokte). Nástroje: carreau = krejčovská
+  žehlička, passe-carreau = žehlicí dřevo, billot = špalík, bureau = stříhací stůl. Původní termín uváděj při
+  prvním výskytu na straně ve složené závorce v podobě z tisku: „vsadka {cran}“.
+
+  VYOBRAZENÍ: celé tabule jsou v obrazky/tabule-NN.jpg; `popis` má říct, co tabule ukazuje (obrázky A–O…), a přepsat
+  rytý nápis (Pl. I., De Garsault inv.). Výklad obrázků je v textu (kap. I a Explication des figures, s. 57–60).

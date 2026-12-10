@@ -1,0 +1,135 @@
+id: 008
+list: '8'
+strana: verso
+sken: 14
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: CHAPITRE III. Des Etoffes.
+  cs: KAPITOLA III. O látkách.
+- typ: odstavec
+  de: |-
+    Il se trouve tant d'étoffes de largeurs différentes dont on peut faire des habits, que ce seroit perdre l'objet de vue si on entreprenoit d'en faire ici la recherche & le détail ; il faut se restraindre à désigner les plus usitées & leurs différents aunages.
+  cs: |-
+    Látek různé šíře, z nichž lze šít oděvy, je tolik, že bychom ztratili cíl z očí, kdybychom se je zde pokusili všechny vyhledat a podrobně popsat; musíme se omezit na ty nejužívanější a na jejich různé šíře v loktech {aunages}.
+- typ: nadpis
+  uroven: 2
+  de: POUR LES DESSUS.
+  cs: NA SVRCHNÍ LÁTKU.
+- typ: nadpis
+  uroven: 3
+  de: Etoffes de Laine.
+  cs: Vlněné látky.
+- typ: odstavec
+  de: Les Draps sont d'une aune, de 5 quarts, de 4 tiers de large.
+  cs: Sukna {Draps} jsou široká jeden loket, 5 čtvrtí nebo 4 třetiny [lokte].
+- typ: odstavec
+  de: |-
+    Les Draps de Silésie, la Calmande, le Camelot, le Baracan, sont de deux tiers de large.
+  cs: |-
+    Slezská sukna, kalamank {Calmande}, kamelot {Camelot} a barakán {Baracan} jsou široké dvě třetiny.
+- typ: nadpis
+  uroven: 3
+  de: Etoffes de Soie, or & argent.
+  cs: Látky hedvábné, zlaté a stříbrné.
+- typ: odstavec
+  de: |-
+    Les Velours, les Moires, plusieurs Taffetas & autres étoffes de Soie, d'or & d'argent, ont près de demi-aune de large.
+  cs: |-
+    Samety {Velours}, moaré {Moires}, mnohé tafty {Taffetas} a jiné látky hedvábné, zlaté a stříbrné jsou široké skoro půl lokte.
+- typ: nadpis
+  uroven: 2
+  de: POUR LES DOUBLURES.
+  cs: NA PODŠÍVKY.
+- typ: nadpis
+  uroven: 3
+  de: Etoffes de Laine.
+  cs: Vlněné látky.
+- typ: odstavec
+  de: Les Toiles de Coton ont une demi-aune ou environ de large.
+  cs: Bavlněná plátna {Toiles de Coton} jsou široká půl lokte nebo přibližně tolik.
+- typ: odstavec
+  de: Le Raz-de-Castor, le Voile, la Serge ont une demi-aune de large.
+  cs: Raz de castor {Raz-de-Castor}, voál {Voile} a serž {Serge} jsou široké půl lokte.
+- typ: nadpis
+  uroven: 3
+  de: Etoffes de Soie.
+  cs: Hedvábné látky.
+- typ: odstavec
+  de: Les Taffetas pour doublure, ont deux tiers de large.
+  cs: Tafty na podšívku jsou široké dvě třetiny.
+- typ: odstavec
+  de: Les Serges de soie, le Raz-de-Saint-Cir, ont une demi-aune de large.
+  cs: Hedvábné serže a raz de Saint-Cyr {Raz-de-Saint-Cir} jsou široké půl lokte.
+- typ: nadpis
+  uroven: 2
+  de: TABLE DES AUNAGES
+  cs: TABULKA ŠÍŘÍ V LOKTECH
+- typ: odstavec
+  de: |-
+    Réduits en pieds & en parties de pieds & pouces, tirés du tarif du Tailleur, Par M. Rollin.
+  cs: |-
+    převedených na stopy a díly stop a palců, podle krejčovského sazebníku pana Rollina.
+- typ: tabulka
+  de:
+  - - Une Etoffe de 4 tiers
+    - fait 58 pouces
+    - ou 4 pieds 10 pouces 2/9.
+  - - Une Etoffe de 5 quarts
+    - fait 54 pouces
+    - ou 4 pieds 6 pouces 7/12.
+  - - Une Etoffe de 4 quarts
+    - fait 43 pouces
+    - ou 3 pieds 7 pouces 1/3.
+  - - Une Etoffe de 3 quarts
+    - fait 32 pouces
+    - ou 2 pieds 8 pouces 3/4.
+  - - Une Etoffe de 5 huitiemes
+    - fait 27 pouces
+    - ou 2 pieds 3 pouces 7/24.
+  - - Une Etoffe de demi-aune
+    - fait 21 pouces
+    - on 1 pied 9 pouces 5/6.
+  - - Une Etoffe de 5 douziemes
+    - fait 18 pouces
+    - ou 1 pied 6 pouces 7/36.
+  - - Une Etoffe de 7 seiziemes
+    - fait 19 pouces
+    - ou 1 pied 7 pouces 5/48.
+  cs:
+  - - Látka široká 4 třetiny [lokte]
+    - činí 58 palců
+    - neboli 4 stopy 10 palců 2/9.[^1]
+  - - Látka široká 5 čtvrtí
+    - činí 54 palců
+    - neboli 4 stopy 6 palců 7/12.
+  - - Látka široká 4 čtvrti
+    - činí 43 palců
+    - neboli 3 stopy 7 palců 1/3.[^2]
+  - - Látka široká 3 čtvrti
+    - činí 32 palců
+    - neboli 2 stopy 8 palců 3/4.
+  - - Látka široká 5 osmin
+    - činí 27 palců
+    - neboli 2 stopy 3 palce 7/24.
+  - - Látka široká půl lokte
+    - činí 21 palců
+    - neboli 1 stopu 9 palců 5/6.[^3]
+  - - Látka široká 5 dvanáctin
+    - činí 18 palců
+    - neboli 1 stopu 6 palců 7/36.
+  - - Látka široká 7 šestnáctin
+    - činí 19 palců
+    - neboli 1 stopu 7 palců 5/48.
+poznamky:
+- n: 1
+  text: |-
+    Zlomek platí pro obě vyjádření (58 2/9 palce = 4 stopy 10 2/9 palce). Rollin počítá loket za 43 2/3 palce; skutečný pařížský loket měří 43 palců 10 5/6 čárky (asi 43,9 palce).
+- n: 2
+  text: |-
+    Má být 2/3 (loket = 43 2/3 palce); ostatní řádky tomuto základu odpovídají přesně – tisková chyba.
+- n: 3
+  text: |-
+    V tisku převrácená litera „on“ místo „ou“.

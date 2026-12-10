@@ -1,0 +1,60 @@
+id: '010'
+list: '10'
+strana: verso
+sken: 16
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: CHAPITRE V. Instruments du Tailleur.
+  cs: KAPITOLA V. Nástroje krejčího.
+- typ: odstavec
+  de: |-
+    Comme toute la manufacture du Tailleur ne consiste qu'à tracer, couper & coudre, il n'auroit besoin que de craye, de cizeaux D, d'un dés à coudre, d'aiguilles, de fil & de soye, si ce n'étoit qu'en faisant ces opérations, il ne peut s'empêcher de corrompre & chiffonner un peu les endroits qu'il travaille ; c'est pourquoi afin de les remettre à l'uni, d'applatir ses coutures, & de remettre l'étoffe dans son premier lustre, il est obligé de faire une espece de repassage au moyen du petit nombre des instrumens suivants.
+  cs: |-
+    Protože celá práce krejčího spočívá jen v rozkreslování, stříhání a šití, nepotřeboval by nic než křídu {craye}, nůžky D, náprstek, jehly, nit a hedvábí, kdyby při těchto úkonech nemusel místa, na nichž pracuje, trochu pokřivit a zmačkat. Aby je znovu uhladil, zploštil své švy a vrátil látce původní lesk, musí ji jakýmsi způsobem vyžehlit, a k tomu slouží následujících několik nástrojů.
+- typ: odstavec
+  de: |-
+    [Planche 6.] A Le Carreau. C'est pour ainsi dire le seul instrument nécessaire ; les autres ne sont qu'auxiliaires : il est entiérement de fer, plus grand & du double plus épais qu'un fer à repasser ; il est quarré par un bout, & terminé en pointe par l'autre ; il a une poignée qui n'est point fermée pardevant.
+  cs: |-
+    [Tabule 6.] A Krejčovská žehlička {Carreau}. Je to takříkajíc jediný nezbytný nástroj, ostatní jsou jen pomocné. Je celá ze železa, větší a dvakrát tlustší než obyčejná žehlička; na jednom konci je hranatá, na druhém se zužuje do špičky; má rukojeť, která není vpředu uzavřená.
+- typ: odstavec
+  de: |-
+    Le Carreau s'employe toujours chaud ; on ne doit le chauffer que sur de la braise, prenant bien garde qu'il ne s'y trouve point de fumerons ; il ne faut pas le trop chauffer ; on essaye son dégré de chaleur en l'approchant de la joue, ou bien en le passant sur un morceau d'étoffe qu'il ne doit pas roussir lorsqu'il est au dégré convenable.
+  cs: |-
+    Žehlička se používá vždy horká; nahřívat se smí jen na žhavém uhlí a je třeba dobře dbát, aby v něm nebyly čadící uhlíky {fumerons}; nesmí se přehřát. Její teplota se zkouší tak, že se přiblíží k tváři, nebo se jí přejede po kousku látky, který se při správné teplotě nesmí připálit.
+- typ: odstavec
+  de: |-
+    Comme tous les Instruments suivants au nombre de quatre, sont destinés à aider le travail du carreau, leurs usages conjointement avec le sien va suivre leurs descriptions.
+  cs: |-
+    Protože všechny čtyři následující nástroje mají pomáhat při práci se žehličkou, popíšeme jejich použití spolu s jejím až po jejich popisu.
+- typ: odstavec
+  de: |-
+    La Craquette B est un instrument totalement de fer ; celui qui est représenté ici est quarré ; au milieu de chaque face est une rainure : on fait des craquettes en triangle ; à celles-là les rainures coulent le long de chaque angle : la craquette s'employe toujours chaude, mais moins que le carreau.
+  cs: |-
+    Drážkovaná podložka {Craquette} B je nástroj celý ze železa; ta, která je zde vyobrazena, je čtyřhranná a uprostřed každé stěny má drážku. Dělají se i trojhranné podložky; u nich vedou drážky podél každé hrany. Podložka se používá vždy horká, ale méně než žehlička.
+- typ: odstavec
+  de: |-
+    Le Billot C est un instrument de bois plein, de 4 pouces d'épaisseur, de 6 pouces de haut, & de 9 à 10 pouces de long.
+  cs: |-
+    Špalík {Billot} C je nástroj z plného dřeva, 4 palce silný, 6 palců vysoký a 9 až 10 palců dlouhý.
+- typ: odstavec
+  de: |-
+    Le Passe-carreau n'est différent du billot, que parce qu'il est du double plus long.
+  cs: |-
+    Žehlicí dřevo {Passe-carreau} se od špalíku liší jen tím, že je dvakrát delší.
+- typ: odstavec
+  de: |-
+    Le Patira EE est de laine ; c'est le Tailleur même qui le construit en cousant l'un à l'autre de grosses lisieres de drap, dont il forme un morceau quarré d'un pied & demi ou environ ; on peut en faire un sur le champ d'un morceau d'étoffe ; mais le meilleur est de lisieres.
+  cs: |-
+    Žehlicí podušku {Patira} EE z vlny si krejčí dělá sám: sešije k sobě silné okraje sukna {lisieres} a vytvoří z nich čtverec o straně asi půldruhé stopy. Narychlo ji lze udělat i z kusu látky, nejlepší je však z okrajů.
+- typ: nadpis
+  uroven: 2
+  de: Usage des Instruments.
+  cs: Použití nástrojů.
+- typ: odstavec
+  de: |-
+    1°. Le grand usage de la Craquette est pour les boutonnieres ; on les pose sur ses rainures, & pressant la pointe du carreau à l'envers de la boutonniere le long de son milieu, ses côtés s'unissent & se relevent. 2°. Le Billot sert à applatir les
+  cs: |-
+    1°. Drážkovaná podložka slouží hlavně ke knoflíkovým dírkám {boutonnieres}: položí se na její drážky, a když se špičkou žehličky přitlačí na rub dírky podél jejího středu, okraje dírky se srovnají a zvednou. 2°. Na špalíku se zplošťují

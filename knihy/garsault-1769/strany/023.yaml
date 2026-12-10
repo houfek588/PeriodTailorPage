@@ -1,0 +1,64 @@
+id: '023'
+list: '23'
+strana: recto
+sken: 29
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: LA CAMISOLE ou GILET.
+  cs: KAMIZOLA {Camisole} NEBOLI GILET {Gilet}.
+- typ: odstavec
+  de: |-
+    La camisole, autrement gilet, se met ou sur la peau ou par dessus la chemise : sur la peau, elle ne se fait qu'en flanelle ; si elle se met sur la chemise, on la fait en toutes étoffes chaudes & légeres. Elle se construit avec ou sans manches, & se taille à-peu-près comme une veste de laquelle on auroit supprimé les basques ; on taille le dos presque tout droit ; on ne la double point, on ajoute aux devants simplement deux bandes de la même étoffe, à cause des boutons & boutonnieres qui vont du haut en bas : on ne doit y mettre que des petits boutons plats.
+  cs: |-
+    Kamizola, jinak gilet, se nosí buď přímo na těle, nebo přes košili: na tělo se dělá jen z flanelu; nosí-li se přes košili, šije se z jakýchkoli teplých a lehkých látek. Dělá se s rukávy i bez nich a stříhá se zhruba jako vesta {veste}, které by se odebraly šosy {basques}; záda se stříhají téměř úplně rovně. Nepodšívá se, jen se na přední díly přidají dva pruhy z téže látky kvůli knoflíkům a knoflíkovým dírkám, které vedou shora až dolů; smějí se na ni dávat jen malé ploché knoflíky.
+- typ: nadpis
+  uroven: 1
+  de: CHAPITRE IX. Tailler, traiter & monter l'Habit complet.
+  cs: KAPITOLA IX. Stříhání, zpracování a sestavení úplného obleku.
+- typ: nadpis
+  uroven: 2
+  de: JUSTAUCORPS.
+  cs: JUSTAUCORPS.
+- typ: odstavec
+  de: |-
+    APRÈS avoir enseigné & démontré par Figures les traces des piéces de l'habit complet, suivies de celles des autres vêtements François compris dans ce Traité, on revient ici à son entiere construction, qui sera suivie de quelques circonstances particulieres attachées à celle des susdits habillements.
+  cs: |-
+    Když jsme na obrázcích vyložili a ukázali rozkreslení {traces} dílů úplného obleku {habit complet} a po nich i ostatních francouzských oděvů zahrnutých v tomto pojednání, vracíme se nyní k jeho úplnému zhotovení; po něm budou následovat některé zvláštnosti spojené se zhotovením výše uvedených oděvů.
+- typ: odstavec
+  de: |-
+    Tailler un vêtement quelconque, c'est en couper toutes les pieces après les avoir tracées sur l'étoffe ; ensuite de quoi il s'agit de les traiter à l'aiguille.
+  cs: |-
+    Stříhat {Tailler} jakýkoli oděv znamená vystřihnout všechny jeho díly poté, co byly rozkresleny na látce; potom je třeba je zpracovat jehlou.
+- typ: odstavec
+  de: |-
+    Traiter, signifie coudre à tout vêtement ce qui doit nécessairement y être ajouté.
+  cs: |-
+    Zpracovat {Traiter} znamená přišít ke každému oděvu všechno, co k němu nezbytně patří.
+- typ: odstavec
+  de: |-
+    Monter l'habit, est coudre en place les devants aux derrieres, les manches, la plissure : cette derniere façon est la plus difficile à bien exécuter ; c'est pourquoi lorsque le Maître n'y sçauroit vaquer, il en charge le plus habile de ses Garçons.
+  cs: |-
+    Sestavit {Monter} kabát znamená sešít na svá místa přední díly se zadními, rukávy a skládání záhybů {plissure}: tuto poslední práci je nejtěžší dobře provést; proto, nemůže-li se jí mistr věnovat sám, svěří ji nejzručnějšímu ze svých tovaryšů {Garçons}.
+- typ: odstavec
+  de: |-
+    Il a été déja dit au Chapitre second, qui traite de l'idée générale de l'Art du Tailleur, que l'habit complet, qui est justaucorps, veste & culotte, est le vêtement le plus compliqué, c'est-à-dire, que tous les principes y sont renfermés ; c'est pourquoi on le prend ici pour exemple, afin de détailler ces regles, & de les expliquer le mieux qu'il sera possible.
+  cs: |-
+    Již ve druhé kapitole, která podává obecnou představu o krejčovském umění, bylo řečeno, že úplný oblek, tj. justaucorps, vesta a kalhoty {culotte}, je nejsložitější oděv, to jest že obsahuje všechny zásady; proto ho zde bereme za příklad, abychom tato pravidla podrobně probrali a co nejlépe vysvětlili.
+- typ: odstavec
+  de: |-
+    Après que toutes les pieces du justaucorps, ainsi que celles de la veste & de la culotte, ont été tracées, commencez à tailler d'abord les derrieres, puis les devants, les manches, les chanteaux ; le surplus sera pour la ceinture de culotte, les pattes, &c.
+  cs: |-
+    Když jsou rozkresleny všechny díly justaucorpsu i vesty a kalhot, začněte stříhat nejprve zadní díly, pak přední díly, rukávy a nástavky {chanteaux}; zbytek bude na pásek {ceinture} kalhot, patky {pattes} atd.
+- typ: odstavec
+  de: |-
+    Les pieces étant taillées, la premiere chose que vous devez faire est de fortifier par des droit-fils (∗) le haut des plis de côté, tant des devants que des
+  cs: |-
+    Když jsou díly vystřiženy, musíte nejprve zpevnit výztužnými proužky {droit-fils} (∗) horní konce bočních záhybů {plis de côté}, a to jak na předních, tak na
+- typ: odstavec
+  de: |-
+    (∗) Ce qu'on nomme un droit-fil, est une bande de toile forte, large d'un à deux pouces, qu'on attache à l'envers de l'étoffe aux endroits qu'on veut fortifier.
+  cs: |-
+    (∗) Výztužný proužek je pruh pevného plátna {toile}, široký jeden až dva palce {pouces}, který se přišívá na rub látky v místech, jež se mají zpevnit.

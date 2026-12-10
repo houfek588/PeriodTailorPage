@@ -1,0 +1,23 @@
+id: 088
+list: '46'
+strana: verso
+sken: 88
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo de pano para Clerigo. ✠ Vbb |bb|
+  cs: Plášť {Manteo} ze sukna pro duchovního (Vbb = 7 var | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-088.jpg
+  popis: |-
+    Střihový plán pláště duchovního ze sukna širokého 2 vary (spotřeba 7 var). Vlevo tělo pláště s předním dílem přeloženým přes zadní (A; tečkovaně výkroj průkrčníku, délka „bb“ = 2 vary na dvou stranách), vpravo boční klín (A) s přířezy (B) a malými podklíny; šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo de paño se entendera que la delantera del manteo esta doblada sobre la trasera, y demas de los largos del manteo salen del lomo del paño las pieças que lleuan las camas, y mas vnas socamas pequeñas que lleuan las camas principales, las quales socamas salen del lomo del mismo paño, y por las orillas salen camas, y demas de los largos. Lleua de paño este manteo tres baras por esta traça, porque en el cuerpo del manteo entran quatro baras, y tres baras que digo, que lleua mas de los largos, que es todo siete baras, como parece figurado.
+  cs: |-
+    Při stříhání tohoto pláště ze sukna je třeba rozumět, že přední díl pláště je přeložen přes zadní díl. Kromě délek pláště vycházejí z přehybu sukna přířezy, které mají boční klíny, a k tomu malé podklíny {socamas} k hlavním bočním klínům; tyto podklíny vycházejí z přehybu téhož sukna. U okrajů látky vycházejí boční klíny. Kromě délek[^1] se na tento plášť podle tohoto střihu spotřebují tři vary sukna: na tělo pláště jdou čtyři vary a k tomu tři vary, které, jak říkám, jdou navíc k délkám; celkem sedm var, jak je vyobrazeno.
+poznamky:
+- n: 1
+  text: Tisk klade tečku až za „y demas de los largos“; smyslem slova patří k následující větě. V nadpisu „pano“ bez tildy.

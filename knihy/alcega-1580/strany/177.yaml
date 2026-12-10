@@ -1,0 +1,147 @@
+id: '177'
+list: '94'
+strana: recto
+sken: 177
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Tabla de herreruelos y manteos de Clerigos.
+  cs: Tabulka krátkých plášťů {herreruelos} a plášťů duchovních {manteos}
+- typ: odstavec
+  de: |-
+    En estas casas de letras escolasticas se hallaran todas las anchuras de qualquier tela.
+  cs: |-
+    V těchto políčkách psaných kurzívou se najdou všechny šíře jakékoli látky.
+- typ: tabulka
+  de:
+  - - Largo de manteos
+    - media bara.
+    - siete dozauos.
+    - dos tercias.
+    - tres quartas
+    - siete ochauas.
+    - Vna bara
+    - bara y ochaua.
+    - bara y quarta
+    - bara y tercia.
+    - bara y tres ochauas.
+    - bara y media
+    - bara y cinco ochaua
+    - bara y tres quartas.
+    - bara y siete ochaua
+    - dos baras.
+  - - bara y siete ochauas
+    - veynte e cinco baras.
+    - veynte y vna bara y media.
+    - diezenueue baras
+    - diezeseys baras e 2. tercias
+    - catorze baras y tercia.
+    - doze baras y media.
+    - onze baras y sesma.
+    - diez baras
+    - nueue baras e media.
+    - nueue baras e quarta
+    - ocho baras y tercia.
+    - siete baras y tres quartas.
+    - siete baras e quarta
+    - seys baras y tres quartas.
+    - seys baras y quarta.
+  - - Dos baras
+    - veynte y ocho baras.
+    - veynte y quatro baras
+    - veynte e vna baras.
+    - diezeocho baras e. 2. tercia
+    - diezeseys baras
+    - catorze baras
+    - doze baras y media.
+    - onze baras y quarta
+    - diez baras y media
+    - diez baras y vna quarta.
+    - nueue baras y tercia.
+    - ocho baras y dos tercias.
+    - ocho baras justas
+    - siete baras y media
+    - siete baras
+  - - Dos baras y dozauo.
+    - treynta baras.
+    - veynte e seys baras
+    - veynte y dos baras y media
+    - veynte baras.
+    - diezesiete baras y quarta
+    - quinze baras.
+    - treze baras y tercia.
+    - doze baras
+    - onze baras y quarta
+    - onze baras
+    - diez baras.
+    - nueue baras e tercia.
+    - ocho baras e dos tercias.
+    - ocho baras.
+    - siete baras e media.
+  cs:
+  - - Délka plášťů duchovních
+    - Půl vary
+    - Sedm dvanáctin vary
+    - Dvě třetiny vary
+    - Tři čtvrtě vary
+    - Sedm osmin vary
+    - Jedna vara
+    - Vara a osmina
+    - Vara a čtvrt
+    - Vara a třetina
+    - Vara a tři osminy
+    - Vara a půl
+    - Vara a pět osmin
+    - Vara a tři čtvrtě
+    - Vara a sedm osmin
+    - Dvě vary
+  - - vara a sedm osmin
+    - pětadvacet var
+    - jedenadvacet var a půl
+    - devatenáct var
+    - šestnáct var a dvě třetiny
+    - čtrnáct var a třetina
+    - dvanáct var a půl
+    - jedenáct var a šestina
+    - deset var
+    - devět var a půl
+    - devět var a čtvrt
+    - osm var a třetina
+    - sedm var a tři čtvrtě
+    - sedm var a čtvrt
+    - šest var a tři čtvrtě
+    - šest var a čtvrt
+  - - dvě vary
+    - osmadvacet var
+    - čtyřiadvacet var
+    - jedenadvacet var
+    - osmnáct var a dvě třetiny
+    - šestnáct var
+    - čtrnáct var
+    - dvanáct var a půl
+    - jedenáct var a čtvrt
+    - deset var a půl
+    - deset var a čtvrt
+    - devět var a třetina
+    - osm var a dvě třetiny
+    - přesně osm var
+    - sedm var a půl
+    - sedm var
+  - - dvě vary a dvanáctina
+    - třicet var
+    - šestadvacet var
+    - dvaadvacet var a půl
+    - dvacet var
+    - sedmnáct var a čtvrt
+    - patnáct var
+    - třináct var a třetina
+    - dvanáct var
+    - jedenáct var a čtvrt
+    - jedenáct var
+    - deset var
+    - devět var a třetina
+    - osm var a dvě třetiny
+    - osm var
+    - sedm var a půl

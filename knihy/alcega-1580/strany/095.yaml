@@ -1,0 +1,23 @@
+id: 095
+list: '50'
+strana: recto
+sken: 95
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manto y muceta de Obispo. ✠ Vbbb |bb|
+  cs: Plášť {Manto} a moceta {muceta} pro biskupa (Vbbb = 8 var | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-095.jpg
+  popis: |-
+    Střihový plán biskupského pláště a mocety ze sukna širokého 2 vary (spotřeba 8 var). Vlevo tělo pláště s předním dílem přeloženým přes zadní (B; čárkovaně výkroj průkrčníku, délka „bQQQĳ“ = 1 3/4 vary a dva prsty, šifra m u průkrčníku), za ní vlečka „b“ (1 vara); uprostřed boční klín (B, A), vpravo díly mocety (A, b, tt, S, t, Q) a přířezy bočních klínů. Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    La delantera de este manteo se a de entender, que esta doblada sobre la trasera, y lleua vna bara de falda, y la sacadura del cabeçon sera ygual en la delantera, como en la trasera, y sera justo a la medida del cuello, porque si se haze la sacadura mayor que la medida, tiene mal remedio. Las maneras deste manteo estan bien declaradas, y desta suerte vernan bien, y del lomo del paño salen allende los largos del manteo los faldamentos de la muceta, y pieças de camas, y por las orillas salen las camas del manteo, y el cuerpo de la muceta y pieças de camas, lo qual si no vuiere molde, se cortaran de la suerte que aqui esta señalada, por estar harto grande para quien quiera. El paño que queda en el lomo, se desdoblara, y dello se echaran las pieças de las camas, porque vayan enteras. Lleua de largo este manteo bara y tres quartas, y de falda vna bara.
+  cs: |-
+    U tohoto pláště {manteo}[^1] je třeba rozumět, že přední díl je přeložen přes zadní díl; plášť má vlečku {falda} jedné vary. Výkroj průkrčníku {sacadura del cabeçon} bude stejný na předním dílu jako na zadním, a to přesně podle míry krku, protože udělá-li se výkroj větší, než je míra, těžko se to napravuje. Rozparky {maneras} tohoto pláště jsou dobře vyznačeny a takto budou dobře sedět. Z přehybu sukna vycházejí kromě délek pláště šosy {faldamentos} mocety a přířezy bočních klínů a u okrajů látky boční klíny pláště, tělo mocety a přířezy bočních klínů; nemají-li šablonu {molde}, vystřihnou se tak, jak je zde vyznačeno, protože je to dost velké pro kohokoli. Sukno, které zbude u přehybu, se rozloží a vezmou se z něho přířezy bočních klínů, aby byly celé. Plášť je na délku vara a tři čtvrti a vlečka má jednu varu.
+poznamky:
+- n: 1
+  text: Nadpis má „Manto“, text pak mluví o „manteo“; jde o týž biskupský plášť.

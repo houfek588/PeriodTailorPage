@@ -1,0 +1,85 @@
+id: '006'
+list: '6'
+strana: verso
+sken: 12
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - |-
+    Fig. Q, un homme ; a Pourpoint boutonné ; bb petites Basques ; c Collet fraisé ; dd petit Manteau ; ee Gregues ; ff Bas-de-chausses ; g Toque à plumet ; hh Souliers découpés.
+  - |-
+    Fig. R, un homme ; aa Pourpoint à petites basques ; bb Manteau ; cc Manches tailladées ; dd Chausses ; e Fraise ; f Toque à forme élevée ornée de plumes.
+  - |-
+    Fig. S, une femme en corps de Robe ; a Fraise ; bb Panier ; cc Jupe ; dd Parements ; ee Manchettes ; f Toque.
+  cs:
+  - |-
+    Obr. Q, muž; a kabátec {Pourpoint} zapínaný na knoflíky; bb malé šosy {Basques}; c nařasený límec {Collet fraisé}; dd krátký plášť {Manteau}; ee široké kalhoty {Gregues}; ff punčochy {Bas-de-chausses}; g baret {Toque} s chocholem; hh vykrajované střevíce.
+  - |-
+    Obr. R, muž; aa kabátec s malými šosy; bb plášť; cc prostřihované rukávy {Manches tailladées}; dd nohavice {Chausses}; e okruží {Fraise}; f baret s vysokou hlavou zdobený pery.
+  - |-
+    Obr. S, žena v živůtku šatů {corps de Robe}; a okruží; bb panýr {Panier}; cc sukně {Jupe}; dd manžety {Parements}; ee manžetky {Manchettes}; f baret.
+- typ: nadpis
+  uroven: 3
+  de: SIECLE 1600
+  cs: STOLETÍ 1600
+- typ: seznam
+  de:
+  - |-
+    Fig. T, Henri IV, Roi de France ; aa Pourpoint à petites basques, bb Trousses ; cc Fraise ; dd Souliers à grandes pieces ; e Toque.
+  - |-
+    Fig. V, un homme ; aa Pourpoint à grandes basques & à manches ouvertes ; bb Culotte ; cc grand Rabat qui couvre les épaules ; d Bonnet à forme élevée ; ee Rosettes aux souliers.
+  - |-
+    Fig. X, une femme ; aa Corps de robe ; bb Manches ouvertes ; cc Vertugadin ; dd Collet monté ; e Bonnet ou Cornette à pointe rabattue ; ff Manchettes troussées.
+  - |-
+    Fig. Y, Louis XIV, Roi de France ; aa Pourpoint ; bb Rabat de dentelle à glands ; cc Chemise ; d Baudrier ; ee Gregues ; ff Perruque ; g Chapeau orné de plumes ; hh Souliers quarrés à talons hauts & à grandes rosettes.
+  - |-
+    Fig. Z. une femme ; a Corps de robe ; bb Bas de robbe ; c Jupe ; d Coëffure en cheveux terminée par des rangs de Rubans ; ee Collerette de dentelle. Cette mode excepté la coëffure, subsiste encore chez le Roi comme habit de cérémonie, sous le nom de Robe de Cour ou grand Habit : il est détaillé ci-après dans l'article du Tailleur de Corps.
+  cs:
+  - |-
+    Obr. T, Jindřich IV., král francouzský; aa kabátec s malými šosy, bb krátké nadýchané kalhoty {Trousses}; cc okruží; dd střevíce s velkými přeplátky {à grandes pieces}; e baret.
+  - |-
+    Obr. V, muž; aa kabátec s velkými šosy a rozparkovanými rukávy; bb kalhoty {Culotte}; cc velký překládaný límec {Rabat}, který zakrývá ramena; d čepice s vysokou hlavou {Bonnet}; ee růžice na střevících.
+  - |-
+    Obr. X, žena; aa živůtek šatů; bb rozparkované rukávy; cc obručová spodnice {Vertugadin}; dd vysoký vyztužený límec {Collet monté}; e čepec neboli korneta {Cornette} se sklopenou špičkou; ff vyhrnuté manžetky.
+  - |-
+    Obr. Y, Ludvík XIV., král francouzský; aa kabátec; bb krajkový překládaný límec se střapci; cc košile; d závěsník {Baudrier}; ee široké kalhoty; ff paruka; g klobouk zdobený pery; hh hranaté střevíce na vysokých podpatcích s velkými růžicemi.
+  - |-
+    Obr. Z, žena; a živůtek šatů; bb vlečná sukně šatů {Bas de robbe}; c sukně; d účes z vlastních vlasů {Coëffure en cheveux} zakončený řadami stuh; ee krajkový límeček {Collerette}. Tato móda se kromě účesu dosud udržuje u královského dvora jako obřadní oděv pod názvem dvorské šaty {Robe de Cour} neboli velký šat {grand Habit}; podrobně jej popíšeme dále ve stati o šněrovačkáři.
+- typ: nadpis
+  uroven: 3
+  de: SIECLE 1700.
+  cs: STOLETÍ 1700.
+- typ: seznam
+  de:
+  - |-
+    Fig. AA, une femme ; a Manteau troussé ; b Jupon ; c Coëffure haute à barbes ; dd Falbala.
+  - |-
+    Fig. BB, une femme ; a Coëffure haute à trois rangs ; bb Parements de la robe ; cc robe traînante ; d Jupon ; e Falbala.
+  cs:
+  - |-
+    Obr. AA, žena; a podkasaný svrchní šat {Manteau troussé}; b sukně {Jupon}; c vysoký čepec s krajkovými cípy {barbes}; dd volán {Falbala}.
+  - |-
+    Obr. BB, žena; a vysoký čepec o třech patrech; bb manžety šatů; cc šaty s vlečkou; d sukně; e volán.
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE III.
+  cs: TABULE III.
+- typ: odstavec
+  de: |-
+    Outre les Figures entieres de femmes répandues dans ces trois Planches, on en a trouvé, en parcourant les Siecles, plusieurs autres qui méritent d'être remarquées, & pour ne pas multiplier les Figures entieres, on en a formé un rang de Bustes dont le haut de cette planche est décoré : celui qui est marqué d'une croix est d'une femme du siecle 1300 ; toutes celles marquées d'un gros point sont de 1400 ; & les deux étoilées de 1500.
+  cs: |-
+    Kromě celých ženských postav rozmístěných na těchto třech tabulích jsme při procházení staletími našli několik dalších, které si zaslouží pozornost; abychom však nemnožili celé postavy, sestavili jsme z nich řadu bust, jež zdobí horní okraj této tabule: busta označená křížkem patří ženě ze století 1300, všechny označené velkou tečkou jsou ze století 1400 a obě označené hvězdičkou ze století 1500.
+- typ: odstavec
+  de: |-
+    Nota. On verra la Coëffure actuelle des femmes dans l'Art du Perruquier, dont l'impression est précédente à celui-ci.
+  cs: |-
+    Poznámka. Dnešní ženský účes lze vidět v *Umění vlásenkářském* (*L'Art du Perruquier*), které vyšlo tiskem před tímto spisem.
+- typ: seznam
+  de:
+  - |-
+    Fig. CC, un homme en Justaucorps, veste & culotte ; a Echarpe ; b Cravatte passée dans la boutonniere ; cc Perruque ; dd Chapeau orné d'un plumet ;
+  cs:
+  - |-
+    Obr. CC, muž v justaucorpsu, vestě {veste} a kalhotách {culotte}; a šerpa {Echarpe}; b nákrčník {Cravatte} provlečený knoflíkovou dírkou; cc paruka; dd klobouk zdobený chocholem;

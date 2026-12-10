@@ -1,0 +1,28 @@
+id: '037'
+list: '37'
+strana: recto
+sken: 43
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    quatre œillets à la ceinture par derriere, pour y passer une bande de peau, afin de serrer plus ou moins la culotte.
+  cs: |-
+    čtyři očka {œillets} vzadu na pásku {ceinture}, kterými se provlékne kožený proužek, aby se kalhoty {culotte} daly více či méně utáhnout.
+- typ: odstavec
+  de: |-
+    Aux peaux foibles, on ne pique que les côtés des cuisses ; & si la culotte est faite de deux peaux, on ne pique pareillement que la couture du fond qui joint les deux derrieres ensemble ; toutes les autres se font simples par dedans à point arriere.
+  cs: |-
+    U slabších kůží se prošívají jen boky nohavic; a jsou-li kalhoty ze dvou kůží, prošívá se rovněž jen šev sedu, který spojuje oba zadní díly; všechny ostatní švy se šijí jednoduše zevnitř zadním stehem.
+- typ: odstavec
+  de: |-
+    Le Chamoiseur fournit les peaux en jaune de chamois ; lorsqu'on veut qu'elles ayent d'autres couleurs, c'est au Peaussier à qui il faut s'adresser. La couleur actuellement la plus usitée, principalement pour les culottes bourgeoises, c'est-à-dire pour imiter les culottes de drap, est le noir ; cette couleur se fait avec une dissolution de bois d'Inde, & par-dessus de l'eau de rouille de fer. Comme ces culottes, quand elles sont neuves, copient parfaitement le drap, on ne leur fait aucune couture piquée, de peur qu'elles ne paroissent être de peau.
+  cs: |-
+    Zámišník {Chamoiseur} dodává kůže v zámišové žluti; chceme-li je mít v jiných barvách, je třeba se obrátit na barvíře kůží {Peaussier}. Nejobvyklejší barva je dnes, zejména u měšťanských kalhot, tj. u těch, které mají napodobovat kalhoty ze sukna, černá; dělá se roztokem kampeškového dřeva {bois d'Inde} a navrch rezavou vodou ze železa. Protože tyto kalhoty, dokud jsou nové, dokonale napodobují sukno, nedělají se na nich žádné prošívané švy, aby nebylo poznat, že jsou z kůže.
+- typ: odstavec
+  de: |-
+    En général, la culotte de peau est d'un excellent user, & quand la peau est bien choisie & bien conditionnée, on n'en voit, pour ainsi dire, pas la fin ; mais aucune n'est exempte, lorsqu'elle a été portée quelque tems, de s'engraisser & devenir glacée & luisante, ce qui lui donne un œil mal-propre, qui n'est pas supportable ; il s'agiroit de trouver le moyen de remédier à cet inconvénient ; ce seroit un service à rendre au Public, & peut-être à soi-même.
+  cs: |-
+    Kožené kalhoty {culotte de peau} jsou celkově velmi trvanlivé, a je-li kůže dobře vybraná a dobře vydělaná, nedají se takřka obnosit. Žádné se však po nějaké době nošení nevyhnou tomu, že se zamastí a jsou ohlazené a lesklé, což jim dodává špinavý vzhled, který je nesnesitelný. Bylo by třeba najít prostředek, jak tuto nepříjemnost odstranit; byla by to služba veřejnosti a snad i sobě samému.

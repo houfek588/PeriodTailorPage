@@ -1,0 +1,156 @@
+id: '181'
+list: '96'
+strana: recto
+sken: 181
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Tabla de çapas y sayos de qualquier tela.
+  cs: Tabulka plášťů {capas} a kabátů {sayos} z jakékoli látky[^1]
+- typ: odstavec
+  de: |-
+    En estas casas de letras escolasticas hallaran todas las anchuras de las telas que quisieren buscar
+  cs: |-
+    V těchto políčkách psaných kurzívou najdete všechny šíře látek, které budete chtít vyhledat.
+- typ: tabulka
+  de:
+  - - Largo de capa.
+    - largo de talle de sayo
+    - largo de manga.
+    - largo de faldamento
+    - ruedo de faldamen[to]
+    - Dos tercias
+    - tres quartas
+    - siete ochauas
+    - Vna bara
+    - bara y ochaua
+    - bara y quarta
+    - bara y tres ochauas
+    - bara y media
+    - bara y siete ochaua
+    - dos baras
+    - dos baras y ochaua
+  - - bara y quarta.
+    - tres quartas.
+    - tres quartas
+    - media bara
+    - 13. palmos.
+    - diez y seys baras
+    - catorze baras e tercia
+    - doze baras e quarta
+    - diez baras y dos tercias.
+    - nueue baras y media
+    - ocho baras y dos tercias
+    - siete baras y dos tercias
+    - siete baras y sesma
+    - cinco baras y tres quartas
+    - cinco baras y tercia.
+    - cinco baras.
+  - - bara y tercia.
+    - tres quartas
+    - tres quartas
+    - media bara
+    - 17. palmos
+    - diez y siete baras.
+    - quinze baras e tercia.
+    - tres baras e sesma.
+    - onze baras y media.
+    - diez baras e quarta
+    - nueue baras y sesma.
+    - ocho baras y tercia.
+    - siete baras y dos tercias.
+    - seys baras e sesma.
+    - cinco baras y tres quartas
+    - cinco baras y media
+  - - bara y media.
+    - tres quartas
+    - tres quartas
+    - media bara
+    - 18. palmos.
+    - dieze nueue baras.
+    - dieze siete baras.
+    - catorze baras y media
+    - doze baras y dos tercias
+    - onze baras e quarta
+    - diez baras y sesma.
+    - nueue baras y tercia
+    - ocho baras y media
+    - seys baras y tres quartas.
+    - seys baras y tercia
+    - seys baras
+  cs:
+  - - Délka pláště
+    - Délka těla kabátu
+    - Délka rukávu
+    - Délka šosů
+    - Obvod šosů
+    - Dvě třetiny vary
+    - Tři čtvrtě vary
+    - Sedm osmin vary
+    - Jedna vara
+    - Vara a osmina
+    - Vara a čtvrt
+    - Vara a tři osminy
+    - Vara a půl
+    - Vara a sedm osmin
+    - Dvě vary
+    - Dvě vary a osmina
+  - - vara a čtvrt
+    - tři čtvrtě vary
+    - tři čtvrtě vary
+    - půl vary
+    - třináct dlaní[^2]
+    - šestnáct var
+    - čtrnáct var a třetina
+    - dvanáct var a čtvrt
+    - deset var a dvě třetiny
+    - devět var a půl
+    - osm var a dvě třetiny
+    - sedm var a dvě třetiny
+    - sedm var a šestina
+    - pět var a tři čtvrtě
+    - pět var a třetina
+    - pět var
+  - - vara a třetina
+    - tři čtvrtě vary
+    - tři čtvrtě vary
+    - půl vary
+    - sedmnáct dlaní
+    - sedmnáct var
+    - patnáct var a třetina
+    - tři vary a šestina[^3]
+    - jedenáct var a půl
+    - deset var a čtvrt
+    - devět var a šestina
+    - osm var a třetina
+    - sedm var a dvě třetiny
+    - šest var a šestina
+    - pět var a tři čtvrtě
+    - pět var a půl
+  - - vara a půl
+    - tři čtvrtě vary
+    - tři čtvrtě vary
+    - půl vary
+    - osmnáct dlaní
+    - devatenáct var
+    - sedmnáct var
+    - čtrnáct var a půl
+    - dvanáct var a dvě třetiny
+    - jedenáct var a čtvrt
+    - deset var a šestina
+    - devět var a třetina
+    - osm var a půl
+    - šest var a tři čtvrtě
+    - šest var a třetina
+    - šest var
+poznamky:
+- n: 1
+  text: V tisku „çapas“ (tisková chyba za „capas“).
+- n: 2
+  text: |-
+    Číslice je poškozená, čtení 13 je nejisté (snad 18); v dalších řádcích je 17 a 18 dlaní.
+- n: 3
+  text: |-
+    Zjevná tisková chyba, patrně za „treze baras e sesma“ (13 1/6 vary); sousední hodnoty jsou 15 1/3 a 11 1/2 vary.

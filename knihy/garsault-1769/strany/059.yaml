@@ -1,0 +1,115 @@
+id: 059
+list: '59'
+strana: recto
+sken: 65
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE IX.
+  cs: TABULE [[tab-09|IX]].
+- typ: seznam
+  de:
+  - Fig. I. Traces de la robbe de Palais sur étoffe étroite.
+  - Fig. II. Traces de la robe de chambre à manches rapportées, idem.
+  - Fig. III. Traces de la robe de chambre en chemise, idem.
+  cs:
+  - Obr. I. Rozkreslení {Traces} soudcovského taláru {robbe de Palais} na úzké látce.
+  - |-
+    Obr. II. Rozkreslení domácího županu {robe de chambre} s přišitými rukávy {à manches rapportées}, rovněž na úzké látce.
+  - Obr. III. Rozkreslení domácího županu košilového střihu {en chemise}, rovněž na úzké látce.
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE X.
+  cs: TABULE [[tab-10|X]].
+- typ: seznam
+  de:
+  - Fig. I. Traces du manteau laïque sur le drap.
+  - Fig. II. Traces du manteau court d'Abbé sur étoffe étroite.
+  cs:
+  - Obr. I. Rozkreslení světského pláště {manteau laïque} na suknu {drap}.
+  - Obr. II. Rozkreslení krátkého pláště abbé {manteau court d'Abbé} na úzké látce.
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE XI.
+  cs: TABULE [[tab-11|XI]].
+- typ: odstavec
+  de: Traces du manteau long Ecclésiastique sur étoffe étroite.
+  cs: Rozkreslení dlouhého pláště duchovních {manteau long Ecclésiastique} na úzké látce.
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE XII.
+  cs: TABULE [[tab-12|XII]].
+- typ: seznam
+  de:
+  - 'Instrumens du Culottier : A, buisse : B, lissoir.'
+  - C, Culotte de peau.
+  - |-
+    N°. 1. La mesure prise par le Tailleur de corps, marquée par des lignes doubles sur un corps vu de profil.
+  - N°. 2. Profil d'un corps plein de baleines.
+  - N°. 3. Profil d'un corps à demi-baleine, ou corset baleiné.
+  - |-
+    N°. 4. Corps vu de face en-dedans pour montrer la disposition des baleines de dressage.
+  - |-
+    N°. 5. Profil d'un corps, vu en-dedans, pour voir la disposition des garnitures.
+  cs:
+  - 'Nástroje kalhotáře {Culottier}: A podložka {buisse}, B hladítko {lissoir}.'
+  - C, Kožené kalhoty {Culotte de peau}.
+  - |-
+    Č. 1. Míra, kterou bere šněrovačkář {Tailleur de corps}, vyznačená dvojitými čarami na šněrovačce {corps} viděné z boku.
+  - Č. 2. Obrys šněrovačky plně vyztužené kosticemi {baleines}.
+  - |-
+    Č. 3. Obrys šněrovačky napůl vyztužené kosticemi {à demi-baleine} neboli korzetu s kosticemi {corset baleiné}.
+  - |-
+    Č. 4. Šněrovačka zepředu, zevnitř, aby bylo vidět rozložení tvarovacích kostic {baleines de dressage}.
+  - |-
+    Č. 5. Obrys šněrovačky zevnitř, aby bylo vidět rozložení výztuh {garnitures}.
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE XIII.
+  cs: TABULE [[tab-13|XIII]].
+- typ: odstavec
+  de: |-
+    La Vignette représente un Tailleur de corps qui prend la mesure, un autre qui taille un corps de robbe ; une Couturiere qui déploye une étoffe, des filles qui assemblent & cousent diverses pieces.
+  cs: |-
+    Viněta {Vignette} představuje šněrovačkáře, který bere míru, jiného, který stříhá šněrovačku k šatům {corps de robbe}, švadlenu {Couturiere}, která rozkládá látku, a děvčata, která sestavují a sešívají různé díly.
+- typ: seznam
+  de:
+  - |-
+    N°. VI. Profil d'un corps ouvert par les côtés, pour les femmes enceintes.
+  - N°. VII. Profil d'un corps pour les Dames qui montent à cheval.
+  - N°. VIII. Profil d'un corps de Cour, ou de grand habit.
+  - N°. IX. Profil d'un corps de fille.
+  - N°. X. Profil d'un corps de garçon.
+  - N°. XI. Profil d'un corps de garçon, à sa premiere culotte.
+  cs:
+  - Č. VI. Obrys šněrovačky otevřené na bocích, pro těhotné ženy.
+  - Č. VII. Obrys šněrovačky pro dámy, které jezdí na koni.
+  - |-
+    Č. VIII. Obrys dvorské šněrovačky {corps de Cour} neboli šněrovačky ke slavnostnímu dvorskému oděvu {grand habit}.
+  - Č. IX. Obrys dívčí šněrovačky.
+  - Č. X. Obrys chlapecké šněrovačky.
+  - Č. XI. Obrys šněrovačky pro chlapce, který dostal první kalhoty {culotte}.
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE XIV.
+  cs: TABULE [[tab-14|XIV]].
+- typ: seznam
+  de:
+  - |-
+    N°. 12. Corps vu de face, ouvert par-devant, lacé d'un lacet à la Duchesse.
+  - N°. 13. Corset sans baleine, à deux buscs par-devant.
+  - N°. 14. Camisolle de nuit, sans busc.
+  - N°. 15. Jaquette ou fourreau pour les garçons.
+  - N°. 16. Fausse-robe pour les filles.
+  - N°. 17. Bas de robe de Cour ou de grand habit.
+  cs:
+  - |-
+    Č. 12. Šněrovačka zepředu, otevřená vpředu, šněrovaná šňůrkou {lacet} na způsob „à la Duchesse“.
+  - Č. 13. Korzet {Corset} bez kostic, se dvěma busky {buscs} vpředu.
+  - Č. 14. Noční kamizola {Camisolle de nuit} bez busku.
+  - Č. 15. Sukénka {Jaquette} neboli šatičky {fourreau} pro chlapce.
+  - Č. 16. Nepravé šaty {Fausse-robe} pro dívky.
+  - |-
+    Č. 17. Sukně dvorských šatů {Bas de robe de Cour} neboli slavnostního dvorského oděvu.

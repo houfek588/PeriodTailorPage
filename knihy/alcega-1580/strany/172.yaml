@@ -1,0 +1,24 @@
+id: '172'
+list: '91'
+strana: recto
+sken: 172
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Vandera de tafetan. ✠ XXXbbbb | tt |
+  cs: Prapor {Vandera} z taftu {tafetan} (XXXbbbb = 34 var | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-172.jpg
+  popis: |-
+    Vyobrazení hotového praporu: pole se šachovnicovým vzorem (šrafovaná a bílá pole), přes ně úhlopříčný burgundský kříž ze dvou ostrví se suky. Na okrajích je délka a šíře praporu vyznačena šiframi – podél delší strany b b b b m (4 1/2 vary), podél kratší b b b b (4 vary).
+- typ: odstavec
+  de: |-
+    YA hemos dicho en la plana de atras, como en el cabo de la hasta an de yr vnas borlas, y vn hierro hecho aposta, como hierro de lança pequeño, agora diremos de la manera que se a de poner la cruz, y los bastones. Lo primero, de las seys baras de tafetan, que quedo para la cruz, se a de sacar vna tira a la larga de vna ochaua de ancho, de que se haran los bastones, y luego se henderan las dichas seys baras de tafetan por medio, y se apuntaran por medio, haziendo vna cruz con este tafetan, que esta hendido, apuntandolo por medio, y luego se ilbanaran los quartos en la dicha cruz, los dos quartos compañeros en las partes de arriba, y los otros dos en los lados. Y antes que se cosgan estos paños en la cruz, se ilbanaran los bastones, porque an de yr pegados en la cruz, y despues se ilbanaran en la misma vandera, y se coseran, y despues de cosidos, se vaziaran, y coseran por el otro cabo, y ansi se abra acabado con la dicha vandera.
+  cs: |-
+    Již jsme řekli na předchozí straně, že na konci žerdi {hasta} mají být střapce {borlas} a zvlášť k tomu udělaný hrot, podobný hrotu malého kopí; nyní povíme, jak se má nasadit kříž a suky {bastones}. Nejprve se ze šesti var taftu, které zbyly na kříž, podél odstřihne pruh široký osminu [vary], z něhož se udělají suky; potom se těch šest var taftu rozstřihne podélně napůl a uprostřed se sestehuje {apuntaran}, takže se z rozstřiženého taftu sestehovaného uprostřed udělá kříž. Potom se ke kříži přistehují {ilbanaran} čtvrtiny {quartos} praporu: dvě párové {compañeros} čtvrtiny v horních částech a druhé dvě po stranách. A než se tyto díly ke kříži přišijí, přistehují se suky, protože mají být připevněny na kříži; potom se přistehují na samotný prapor a přišijí se, po přišití se [látka pod nimi] vystřihne {vaziaran} a sešije se z druhé strany. Tak bude prapor hotov.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Vaziar (vaciar) – vystřihnout látku pod našitým dílem, aby byl vzor stejný z obou stran praporu. „Cosgan“ je dobový tvar konjunktivu od „coser“ (šít).

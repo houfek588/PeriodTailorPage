@@ -1,0 +1,36 @@
+id: '070'
+list: '[37] v'
+strana: verso
+sken: 70
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropilla de paño. ✠ bm |bb|
+  cs: Svrchní kabátec {Ropilla} ze sukna (bm = 1 1/2 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-070-1.jpg
+  popis: |-
+    Střihový plán svrchního kabátce ze sukna širokého 2 vary (spotřeba 1 1/2 vary): u přehybu zadní díl a přední díly, u okrajů látky rukávy a přední šosy, mezi nimi drobné díly; šrafované plochy jsou odpad. V nákresu šifry QQQ, t, tt, ob, S, Qi, mĳ.
+- typ: odstavec
+  de: |-
+    Del lomo del paño sale la espalde y los quartos delanteros, y de las orillas salen las mangas y faldamentos de[l]anteros, y en los medios queda lo necessario para esta ropilla.
+  cs: |-
+    Z přehybu sukna vychází zadní díl a přední díly, od okrajů látky rukávy a přední šosy a ve zbytcích mezi díly zůstává vše potřebné pro tento svrchní kabátec.[^1]
+- typ: nadpis
+  uroven: 2
+  de: Ropilla de raxa. ✠ bm. |btt|
+  cs: Svrchní kabátec {Ropilla} z raše (bm = 1 1/2 vary | btt = 1 2/3 vary)
+- typ: obrazek
+  soubor: traca-070-2.jpg
+  popis: |-
+    Střihový plán svrchního kabátce z florentského raše širokého 1 2/3 vary (spotřeba 1 1/2 vary): u přehybu zadní díl a přední díly, u okrajů látky rukávy a přední šosy, ve zbytcích mezi díly drobné díly; šrafované plochy jsou odpad. V nákresu šifry QQQ, Q, t, S a další.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropilla de raxa de Florencia, se sacara por el lomo de la raxa la espalda, y quartos delanteros desta ropilla, y en las orillas salen las mangas y faldamentos delanteros, y en los medios quedan los demas adreços necessarios para esta ropilla.
+  cs: |-
+    Při stříhání tohoto svrchního kabátce z florentského raše {raxa de Florencia} se u přehybu raše vystřihne zadní díl a přední díly tohoto svrchního kabátce, u okrajů látky vycházejí rukávy a přední šosy a ve zbytcích mezi díly zůstávají ostatní drobné díly {adreços} potřebné pro tento svrchní kabátec.
+poznamky:
+- n: 1
+  text: V tisku chybně „espalde“ (za espalda) a „de ãteros“ s vynechaným „l“.

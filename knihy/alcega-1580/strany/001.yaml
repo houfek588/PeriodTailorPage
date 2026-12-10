@@ -1,0 +1,22 @@
+id: '001'
+list: '[3] r'
+strana: recto
+sken: 1
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Declaracion del origen y principio de la bara de me[dir, q]ue vsa[n] en estos Reynos de Castilla.
+  cs: |-
+    Výklad o původu a počátku měřicí vary, které se užívá v těchto královstvích Kastilie.
+- typ: odstavec
+  de: |-
+    TVVO origen y principio esta medida, que en Castilla llaman bara, con que se miden todos los paños, o sedas, y otras muchas cosas, de otra medida, que llaman dedo, que ansi como el principio de los pesos començo de vn grano de trigo, que es la pesa menor que los plateros tienen: ansi el principio de la medida sale de vna otra medida, que llaman dedo, que es el espacio que ocupan quatro granos de ceuada, puestos de lado. Y porque ay muchas differencias de ceuada, y podria vno tom[ar] la mas ancha, y otro entenderla mas angosta, notaras que la medida del pie Romano antiguo, de que vsauan los Romanos, que e[s a la] que estan reduzidas las mas medidas, es diez y seys tanto que esta raya que aqui esta señalada — Y a la quantidad desta r[aya lla]man dedo. Y ansi se sabra de que tamaño sera el grano de ceuada, principio de las medidas Romanas, y quantos dellos hazen [vn dedo,] y quantos dedos hazen vn pie Romano, el qual pie Romano es tanto como la tercia parte de la bara Castellana. Y esta bar[a de medir]
+  cs: |-
+    Tato míra, které se v Kastilii říká vara {bara} a jíž se měří všechna sukna, hedvábí i mnoho jiných věcí, má původ a počátek v jiné míře, zvané prst {dedo}. Neboť tak jako počátek vah vzešel od zrnka pšenice, což je nejmenší závaží, jaké mají zlatníci, tak i počátek délkové míry vychází z jiné míry, zvané prst, což je prostor, který zaujímají čtyři ječná zrna položená bokem vedle sebe. A protože je mnoho druhů ječmene a jeden by mohl vzít zrno nejširší a druhý mínit nejužší, věz, že míra staré římské stopy, jíž užívali Římané a na niž je převedena většina měr, je šestnáctkrát delší než tato čára, která je zde vyznačena — A velikosti této čáry se říká prst. Tak se bude vědět, jak velké má být ječné zrno, počátek římských měr, kolik zrn tvoří jeden prst a kolik prstů tvoří jednu římskou stopu; a tato římská stopa je rovna třetině kastilské vary. A tato měřicí vara
+- typ: obrazek
+  soubor: mira-001.jpg
+  popis: |-
+    Měřítko v textu: za slovy „esta raya que aqui esta señalada“ (tato čára, která je zde vyznačena) je vytištěna krátká vodorovná čára o délce jednoho prstu (dedo) – 1/16 římské stopy a 1/48 kastilské vary.

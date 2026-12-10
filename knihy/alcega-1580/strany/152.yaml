@@ -1,0 +1,26 @@
+id: '152'
+list: '80'
+strana: verso
+sken: 152
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa de pano para muger ✠ bbo | bb |
+  cs: Svrchní šat {Ropa} ze sukna pro ženu (bbo = 2 1/8 vary | bb = 2 vary)[^1]
+- typ: obrazek
+  soubor: traca-152.jpg
+  popis: |-
+    Střih ženského svrchního šatu ze sukna širokého dvě vary (spotřeba 2 1/8 vary). Nahoře v přehybu zadní díl (šifra bt = délka 1 1/3 vary), pod ním nohama k hlavě přední díly (bt), oddělené šikmou čarou; v rozích a mezi díly límce a drobné díly (značky Q, QQQ, s), vpravo rukáv (tt = 2/3 vary). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de paño, sera necessario cortar la espalda de la ropa por el lomo, y luego se cortaran los quartos delanteros pie a cabeça con la espalda, y en el cabo del paño hazia la parte de nuestra mano derecha salen las mangas, y en los medios salen los collares traseros y delanteros, y el demas adreço de braones, y abanillos necessarios a esta ropa. A se de entender, que esta ropa a de yr guarnecida de otra cosa. Lleua de largo bara y tercia, y de ruedo doze palmos, a necessidad se podra sacar vn poco mas larga esta ropa, como parece por esta traça presente, y el paño de que se a de hazer esta ropa, se aduertira que a de tener dos baras de anchura, como en el margen esta figurado.
+  cs: |-
+    Chceme-li ustřihnout tento svrchní šat ze sukna, je třeba ustřihnout zadní díl {espalda} šatu v přehybu {lomo} a potom přední díly {quartos delanteros} nohama k hlavě {pie a cabeça} se zadním dílem; na konci sukna směrem k naší pravé ruce vycházejí rukávy a ze zbytků mezi díly {medios} zadní a přední límce {collares} a ostatní potřebné díly na ramenní křidélka {braones} a prostřihávané proužky {abanillos} k tomuto šatu. Je třeba rozumět, že tento šat bude obšitý {guarnecida} jinou látkou. Je dlouhý vara a třetina a v obvodu {ruedo} má dvanáct dlaní {palmos}; v případě potřeby lze šat ustřihnout o něco delší, jak je vidět z tohoto střihu. A je třeba dbát na to, že sukno, z něhož se tento šat bude šít, má mít šíři dvě vary, jak je vyznačeno v záhlaví.[^2]
+poznamky:
+- n: 1
+  text: V nadpisu je vytištěno „pano“ bez tildy.
+- n: 2
+  text: |-
+    „En el margen“ – míněna šifra šíře látky |bb| v nadpisu střihu.

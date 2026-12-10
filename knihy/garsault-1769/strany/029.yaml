@@ -1,0 +1,50 @@
+id: 029
+list: '29'
+strana: recto
+sken: 35
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: ci-dessous, attendu qu'on ne la réserve pas toujours.
+  cs: níže, protože se nenechává vždycky.
+- typ: odstavec
+  de: |-
+    Ajoutez un droit fil à chaque portion de la ceinture, par-dessus lequel vous en remploierez le bord supérieur ; cousez la ceinture à la culotte à point lacé & à rabattre par-dessus, & à mesure que vous en coudrez chaque moitié, vous ferez faire quelques plis au haut de la culotte, qui seront rabattus sur la ceinture ; si elle est de drap, vous presserez les coutures au carreau ; mais aux étoffes de soie, vous rabattrez la couture sur la ceinture à point devant, & vous n'y passerez pas le carreau.
+  cs: |-
+    Ke každé části pásku {ceinture} přidejte výztužný proužek {droit fil} a přes něj zahněte {remploierez} horní okraj pásku. Pásek přišijte ke kalhotám {culotte} šněrovaným stehem {point lacé} a navrch přehýbacím stehem {à rabattre}; zatímco budete přišívat jednu polovinu po druhé, udělejte nahoře na kalhotách několik záhybů, které se přehnou na pásek. Jsou-li kalhoty ze sukna {drap}, vyžehlete švy krejčovskou žehličkou {carreau}; u hedvábných látek však šev přehněte na pásek a přišijte předním stehem {point devant} a žehličkou po něm nejezděte.
+- typ: nadpis
+  uroven: 3
+  de: A patte.
+  cs: S patkou.
+- typ: odstavec
+  de: |-
+    L'ouverture du devant d'une culotte a deux manieres de se fermer, l'une par une petite patte qu'on ajoute à gauche de l'ouverture, on lui fait deux boutonnieres, & elle se ferme par deux boutons ; l'autre maniere qui se nomme un pont ou une bavaroise, tient lieu de fermeture sans y ajouter de patte. La voici.
+  cs: |-
+    Přední otvor kalhot se zavírá dvojím způsobem: jednak malou patkou {patte}, která se přidá nalevo od otvoru, udělají se na ní dvě knoflíkové dírky {boutonnieres} a zapíná se na dva knoflíky; druhý způsob, kterému se říká padací klapka {pont} nebo *bavaroise*, otvor uzavírá, aniž by se přidávala patka. Zde je.
+- typ: nadpis
+  uroven: 3
+  de: A pont.
+  cs: S padací klapkou.
+- typ: odstavec
+  de: |-
+    En taillant la culotte, vous donnerez à chaque devant un coup de ciseau sur le devant de la cuisse du haut en bas, pour fendre cet endroit d'environ quatre pouces de long, & éloigné de trois pouces du milieu de la culotte, autrement de l'entre-jambe ; montez votre culotte à l'ordinaire ; mais en faisant la couture qui assemble les deux derrieres passant entre les cuisses, ne ménagez point d'ouverture par-devant, & cousez jusqu'en haut, ce qui vous donnera une piece de six pouces de large terminée par les deux coups de ciseau susdits, ayant la couture dont on vient de parler, à son milieu : cette piece tient toujours à la culotte par le bas des incisions, & c'est elle qui se nomme le pont : l'espace qu'elle abandonne forme un vuide qu'il faudra remplir par deux morceaux de votre étoffe, qui laisseront entre-eux une ouverture comme à la culotte ordinaire, à laquelle cependant vous n'ajouterez point de patte ; vous couserez ces deux morceaux à arriere-point, au côté de chaque devant que la piece du pont vient de quitter ; cousez à l'envers à chaque côté de cette piece du pont, depuis l'endroit où elle tient à la culotte jusqu'au haut, une petite patte pour fortifier ces côtés, & une petite ceinture en haut qui aille d'une patte à l'autre : on la nomme la troisieme ceinture ; cette troisieme ceinture doit avoir une boutonniere en biais à chaque bout, & un bouton attaché à la vraie ceinture de part & d'autre pour fermer le pont.
+  cs: |-
+    Při stříhání kalhot nastřihněte každý přední díl na přední straně stehna shora dolů, takže toto místo rozstřihnete asi na čtyři palce {pouces} délky, tři palce od středu kalhot, jinak řečeno od rozkroku. Kalhoty sestavte {montez} obvyklým způsobem, ale při šití švu, který spojuje oba zadní díly mezi stehny, nenechávejte vpředu žádný otvor a šijte až nahoru; tak dostanete díl šest palců široký, ohraničený oběma zmíněnými nástřihy, se zmíněným švem uprostřed. Tento díl zůstává s kalhotami spojen dole pod nástřihy a právě jemu se říká padací klapka. Místo, které uvolní, vytvoří mezeru, kterou bude třeba vyplnit dvěma kusy vaší látky; mezi nimi zůstane otvor jako u obyčejných kalhot, k němuž však nepřidáte patku. Tyto dva kusy přišijte zadním stehem {arriere-point} k okraji každého předního dílu, od něhož se díl klapky oddělil. Z rubu přišijte na obě strany klapky, od místa, kde je spojena s kalhotami, až nahoru, malou patku k zpevnění těchto okrajů a nahoru malý pásek, který povede od jedné patky ke druhé; říká se mu třetí pásek {troisieme ceinture}. Tento třetí pásek má mít na každém konci šikmou knoflíkovou dírku a na vlastním pásku {vraie ceinture} má být na obou stranách přišit knoflík, aby se klapka dala zapnout.
+- typ: odstavec
+  de: Attachez la vraie ceinture, à la culotte comme ci-dessus, &c.
+  cs: Vlastní pásek přišijte ke kalhotám jako výše atd.
+- typ: odstavec
+  de: |-
+    Les poches d'une culotte sont au nombre de quatre, & deux autres petites, qu'on nomme goussets. On peut faire ces poches & goussets de telle étoffe qu'on voudra ; mais elles se font plus communément de peau blanche de mouton ; alors c'est les Peaussiers qui les vendent aux Tailleurs, en morceaux tous taillés sans être cousus & formés en poches.
+  cs: |-
+    Kalhoty mají čtyři kapsy {poches} a k tomu dvě malé, kterým se říká kapsičky na hodinky {goussets}. Tyto kapsy a kapsičky lze udělat z jakékoli látky, nejčastěji se však dělají z bílé skopovice; v tom případě je krejčím prodávají jircháři (*Peaussiers*) v kusech už vystřižených, ale nesešitých a nezformovaných do kapes.
+- typ: odstavec
+  de: Les poches s'attachent avant les boutons & la doublure.
+  cs: Kapsy se přišívají před knoflíky a podšívkou.
+- typ: odstavec
+  de: |-
+    On double les culottes de peau de mouton chamoisée, de futaine, de toile, &c. On taille la doublure piece à piece, & on la traite comme toutes les autres
+  cs: |-
+    Kalhoty se podšívají semišovanou skopovicí, barchetem {futaine}, plátnem {toile} atd. Podšívka {doublure} se stříhá díl po dílu a zpracovává se stejně jako všechny ostatní

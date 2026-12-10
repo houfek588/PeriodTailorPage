@@ -1,0 +1,25 @@
+id: '146'
+list: '[77] r'
+strana: recto
+sken: 146
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Saya de seda para muger, y sayuelo. ✠ xbbQ |tt|
+  cs: |-
+    Šaty {Saya} z hedvábí pro ženu a kabátek {sayuelo} (xbbQ = 12 1/4 vary | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-146.jpg
+  popis: |-
+    Střih ženských šatů a kabátku z hedvábí širokého dvě třetiny vary, přeloženého napříč polovinou na polovinu (spotřeba 12 1/4 vary). Zleva přední díl A (šifra bm = délka 1 1/2 vary) s klínem A, zadní klíny B (m), zadní díl B s vlečkou (bb = 2 vary, u boku svisle bm) a vpravo ze zbývajících dvou a půl var přední díly kabátku a pruhy rukávů (značky ooo, ɔ) a rukáv (sb, t). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar esta saya de seda, sera necessario doblar la tela a lo ancho, poniendo la mitad de las baras sobre la otra mitad a pelo y labor si fuere damasco, y de nueue baras y tres quartas se cortara la falda, y en las dos baras y media que restan, se cortaran los quartos delanteros, y mangas, y la mitad de las tablas que lleuan las mangas, y la otra mitad de las tablas sale en el costado de la delantera de la saya, y en los medios salen cuchilillos traseros y delanteros, y espalda de quarta. Lleua de largo la delantera desta saya bara y media y la falda lleua de largo por detras dos baras. A se de aduertir, que quanto menos falda lleua vna saya, tanto mas llena requiere yr por el ruedo, dexandola llena de los cuchillos, y de todo. Las tablas, o pieças que lleuan las mangas, van hendidas por medio, lo qual de ordinario van trançadas todas las mangas de las sayas, y ansi por donde van hendidas las tablas, viene a yr trançada la manga.
+  cs: |-
+    Chceme-li ustřihnout tyto šaty z hedvábí, je třeba přeložit látku napříč, polovinu var na druhou polovinu, po vlasu, a jde-li o damašek, i podle vzoru {a pelo y labor}. Z devíti a tří čtvrtí vary se ustřihne sukně {falda} a ze zbývajících dvou a půl vary přední díly {quartos delanteros}, rukávy a polovina pruhů {tablas}, které k rukávům patří; druhá polovina pruhů vychází na boku předního dílu {delantera} šatů a ze zbytků mezi díly {medios} vycházejí zadní a přední klíny {cuchilillos} a zadní díl {espalda} [kabátku].[^1] Přední díl těchto šatů je dlouhý vara a půl a vlečka vzadu dvě vary. Je třeba upozornit, že čím kratší vlečku šaty mají, tím plnější musí být v obvodu {ruedo}, takže se jim ponechají plné klíny i všechno ostatní. Pruhy čili přířezy {pieças} rukávů se rozstřihnou uprostřed, neboť rukávy šatů bývají obvykle dělené {trançadas}; a tak tam, kde jsou pruhy rozstřižené, vychází rukáv dělený.
+poznamky:
+- n: 1
+  text: |-
+    Tiskové chyby: „cuchilillos“ za „cuchillos“; „espalda de quarta“ snad za „espalda de cuera“ (zadní díl živůtku, srov. s. 147–148).

@@ -1,0 +1,26 @@
+id: '135'
+list: '71'
+strana: verso
+sken: 135
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Vasquiña y cuerpo baxo de raxa para muger ✠ bb |BB|
+  cs: |-
+    Ženská svrchní sukně {Vasquiña} a živůtek {cuerpo baxo} z raše {raxa} (bb = 2 vary | BB = 2 vary)[^1]
+- typ: obrazek
+  soubor: traca-135.jpg
+  popis: |-
+    Střihový plán ženské svrchní sukně a živůtku z raše široké 2 vary (spotřeba 2 vary). Raš je přeložena z obou stran tak, že okraje látky se setkávají uprostřed – vyznačuje je vodorovná čára přes celý plán. Šikmá čára dělí přední díl sukně (vlevo; šifra bQ = 1 1/4 vary, délka; b) od zadního dílu (vpravo; A vzhůru nohama; bQ, bo = 1 1/8 vary); vlevo nahoře nad boky předního dílu zadní díl živůtku (t, mm, s, m), vpravo dole přední díl živůtku (t, s, oo, s). Šrafované plošky jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar esta vasquiña y cuerpo baxo de raxa, sera necessario desdoblar la tela a lo ancho, y luego se doblara de suerte que por el vn cabo, y por el otro aya lomo, y por medio del paño esten las orillas, de suerte que por medio deste paño por donde esta vna raya, estan las orillas del paño, y luego se cortara la delantera desta vasquina, y encima la cadera de la delantera sale la espalda del cuerpo baxo, y de nuestra mano derecha se cortara la trasera, y encima el quarto delantero. Y lleua esta vasquiña solos dos cuchillos, el vno en la delantera, y el otro en la trasera, y en los medios ay recado de ribete para esta vasquiña por esta traça, y si le quisieren echar otros dos cuchillos, se cortaran como los otros, y se coseran. Y ansi terna esta vasquiña quatro cuchillos. Lleua de largo esta vasquiña bara y quarta, y de ruedo llena catorze palmos, como parece figurado.
+  cs: |-
+    Ke stříhání této svrchní sukně a živůtku z raše bude nutné rozložit látku na celou šíři a potom ji přeložit tak, aby na jednom i druhém kraji byl přehyb {lomo} a okraje látky {orillas} byly uprostřed – uprostřed látky, kde je vyznačena čára, leží tedy okraje látky. Potom se ustřihne přední díl {delantera} svrchní sukně, nad boky {cadera} předního dílu vychází zadní díl {espalda} živůtku, po naší pravé ruce se ustřihne zadní díl {trasera} sukně a nad ním přední díl {quarto delantero} živůtku. Sukně má jen dva klíny {cuchillos}, jeden v předním dílu a druhý v zadním, a ve zbytcích mezi díly {medios} je podle tohoto střihu dost látky na lemovku {ribete} pro tuto sukni. Chtějí-li jí dát další dva klíny, ustřihnou se jako ty první a přišijí se; tak bude mít sukně čtyři klíny. Svrchní sukně je dlouhá varu a čtvrt a na obvodu {ruedo} má čtrnáct dlaní {palmos},[^2] jak je zakresleno.
+poznamky:
+- n: 1
+  text: Šifra šíře je v tisku vysázena velkými písmeny („BB“); patrně = bb (2 vary).
+- n: 2
+  text: V tisku „llena“ místo „lleua“.

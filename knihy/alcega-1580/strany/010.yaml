@@ -1,0 +1,47 @@
+id: '010'
+list: '7'
+strana: verso
+sken: 10
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - |-
+    Doze baras de paño de dos baras de anchura, es tanto como diez y ocho baras de otro paño, o tela que tenga bara y tercia de marca.
+  cs:
+  - |-
+    Dvanáct var sukna o šířce dvou var je tolik jako osmnáct var jiného sukna nebo látky o úřední šířce jedné vary a třetiny.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Capitulo. 5. trata como se reduzira qualquier paño de dos baras de anchura en otro paño, o tela de cinco quartas de marca.
+  cs: |-
+    Kapitola 5. Pojednává o tom, jak se jakékoli sukno o šířce dvou var přepočítá na jiné sukno nebo látku o úřední šířce pěti čtvrtí.
+- typ: seznam
+  de:
+  - |-
+    Media bara de paño de dos baras de anchura, es tanto como cinco sesmas de otro paño o tela que tenga cinco quartas de marca.
+  - |-
+    Vna bara de paño de dos baras de anchura, es tanto como vna bara y tres quintos de bara de otro paño, o tela que tenga cinco quartas de anchura. Y porque como hemos declarado, que en la bara de medir destos Reynos de Castilla no ay medida de quinto, haremos lo acostumbrado, sacando por cada quinto vna quarta, y ansi diremos que para vna bara de paño de dos baras de anchura, se sacara vna bara y dos tercias de otro paño de cinco quartas de marca.
+  - |-
+    Bara y media de paño de dos baras de anchura, es tanto como dos baras y media de otro paño que tenga cinco quartas de marca.
+  - |-
+    Dos baras de pano de dos baras de anchura, es tanto como tres baras y quarta de otro paño, o tela que tenga cinco quartas de marca.
+  - |-
+    Tres baras de paño de dos baras de anchura, es tanto como cinco baras menos sesma de otro paño que tenga cinco quartas de marca.
+  cs:
+  - |-
+    Půl vary sukna o šířce dvou var je tolik jako pět šestin jiného sukna nebo látky o úřední šířce pěti čtvrtí.
+  - |-
+    Jedna vara sukna o šířce dvou var je tolik jako jedna vara a tři pětiny vary jiného sukna nebo látky o šířce pěti čtvrtí. A protože, jak jsme vyložili, na měřicí vaře těchto kastilských království není míra pětiny, učiníme, jak je zvykem, a za každou pětinu vezmeme čtvrt; a tak řekneme, že na jednu varu sukna o šířce dvou var se vezme jedna vara a dvě třetiny jiného sukna o úřední šířce pěti čtvrtí.[^1]
+  - |-
+    Vara a půl sukna o šířce dvou var je tolik jako dvě vary a půl jiného sukna o úřední šířce pěti čtvrtí.
+  - |-
+    Dvě vary sukna o šířce dvou var jsou tolik jako tři vary a čtvrt jiného sukna nebo látky o úřední šířce pěti čtvrtí.
+  - |-
+    Tři vary sukna o šířce dvou var jsou tolik jako pět var bez šestiny jiného sukna o úřední šířce pěti čtvrtí.
+poznamky:
+- n: 1
+  text: |-
+    Náhradou pětin čtvrtěmi by vyšla vara a tři čtvrti; Alcega uvádí bližší hodnotu jedna vara a dvě třetiny (přesně 1 3/5 vary).

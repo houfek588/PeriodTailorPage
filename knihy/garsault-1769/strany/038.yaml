@@ -1,0 +1,59 @@
+id: '038'
+list: '38'
+strana: verso
+sken: 44
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: LE TAILLEUR DE CORPS DE FEMMES ET ENFANTS.
+  cs: ŠNĚROVAČKÁŘ {TAILLEUR DE CORPS} PRO ŽENY A DĚTI.
+- typ: odstavec
+  de: |-
+    On nomme Corps, un vêtement qui se pose immédiatement par-dessus la chemise, & qui embrasse seulement le tronc, depuis les épaules jusqu'aux hanches ; c'est, pour ainsi dire, une cuirasse civile ; car il ne doit pas plier, mais cependant avoir assez de liant pour se prêter aux mouvements du corps qu'il renferme, sans altérer sa forme, & en même tems le soutenir & l'empêcher de contracter de mauvaises situations, principalement dans l'enfance, âge foible & délicat, dans lequel les ressorts ne sont pas encore parvenus au dégré de force qu'ils auront par la suite : il s'applique encore à un objet aussi intéressant, celui de conserver la beauté de la taille des femmes, agrément qu'il joint à tous ceux qu'elles ont en partage.
+  cs: |-
+    Šněrovačkou {Corps} se nazývá oděv, který se obléká přímo na košili a obepíná jen trup od ramen po boky; je to takřka civilní kyrys. Nesmí se totiž ohýbat, a přece musí být natolik poddajná, aby vyhověla pohybům těla, které svírá, aniž by změnila svůj tvar; zároveň má tělo podpírat a bránit mu, aby si nezvyklo na špatné držení, zvláště v dětství, ve věku slabém a útlém, kdy pružné síly těla ještě nedosáhly té pevnosti, kterou nabudou později. Slouží také jinému, neméně důležitému účelu: zachovat krásu ženské postavy, a tak připojuje svůj půvab ke všem, jimiž jsou ženy obdařeny.
+- typ: odstavec
+  de: |-
+    Le Maître Tailleur, qui a choisi cette branche de son Art, se nomme Tailleur de Corps de robe & Corsets ; & quoique sa science soit moins étendue pour le travail, que celle du Tailleur pour homme, il a cependant plus d'instruments, & une manutention plus détaillée & plus savante, attendu que cet Art exige beaucoup de précaution, d'adresse & de précision.
+  cs: |-
+    Mistr krejčí, který si zvolil tento obor svého řemesla, se nazývá krejčí šněrovaček a korzetů (*Tailleur de Corps de robe & Corsets*). A ačkoli jeho umění zahrnuje méně druhů práce než umění pánského krejčího, má přece více nástrojů a podrobnější a důmyslnější pracovní postup, neboť toto řemeslo vyžaduje mnoho opatrnosti, obratnosti a přesnosti.
+- typ: nadpis
+  uroven: 2
+  de: MATÉRIAUX.
+  cs: MATERIÁLY.
+- typ: odstavec
+  de: |-
+    Baleine : ce qui se nomme ainsi, prenant le tout pour la partie, provient du plus énorme de tous les poissons connus, appellé la grande Baleine ; ce poisson se tient dans les mers du Nord, où on va le pêcher : les parties dont on se sert ici sont des lames dures, & cependant flexibles, attachées par des pellicules, l'une à côté de l'autre, le long des côtés de la machoire supérieure, qui pendent vers l'inférieure lorsque la baleine ouvre sa bouche, & qui se replient comme un éventail dans un canal creusé vers les bords de la machoire inférieure lorsqu'elle la ferme.
+  cs: |-
+    Kostice {Baleine}: to, čemu se tak říká (celek se tu jmenuje místo části)[^1], pochází z největší ze všech známých ryb, zvané velká velryba {la grande Baleine}; tato ryba žije v severních mořích, kam se na ni jezdí na lov. Části, jichž se zde užívá, jsou tvrdé, a přece ohebné pláty, připojené blankami jedna vedle druhé podél okrajů horní čelisti; když velryba otevře tlamu, visí dolů k dolní čelisti, a když ji zavře, skládají se jako vějíř do žlábku vyhloubeného podél okrajů dolní čelisti.
+- typ: odstavec
+  de: |-
+    Bougran ou Treillis : toile de chanvre gommée & calendrée. On prend communément, pour faire le bougran, de vieille toile de draps ou voiles ; quelquefois on en emploie de neuve ; c'est pourquoi il n'a aucune largeur déterminée, & il est plus gros ou plus fin suivant les toiles dont on s'est servi.
+  cs: |-
+    Bukram {Bougran} neboli hrubé plátno {Treillis}: konopné plátno napuštěné klovatinou a mandlované. K výrobě bukramu se obvykle bere staré plátno z prostěradel nebo plachet, někdy i nové; proto nemá žádnou stanovenou šíři a je hrubší nebo jemnější podle plátna, které se k němu použilo.
+- typ: odstavec
+  de: Canevas, est une toile forte, écrue de trois quarts de large.
+  cs: Kanava {Canevas} je pevné režné plátno široké tři čtvrtě [lokte].
+- typ: odstavec
+  de: |-
+    Toile jaune de Cholet en Anjou : elle est de lin & de deux tiers de large.
+  cs: 'Žluté plátno {Toile jaune} z Cholet v Anjou: je lněné a široké dvě třetiny [lokte].'
+- typ: odstavec
+  de: |-
+    Toile de Lyon blanche : elle se fabrique à Laval dans le Maine ; elle a trois quarts de large.
+  cs: |-
+    Bílé lyonské plátno {Toile de Lyon}: vyrábí se v Lavalu v kraji Maine; je široké tři čtvrtě [lokte].
+- typ: odstavec
+  de: Lacet de tresse de Soie.
+  cs: Tkanice {Lacet} z pletené hedvábné šňůrky.
+- typ: odstavec
+  de: |-
+    Lacet à la Duchesse : espece de galon fil & soie d'un demi-pouce de large.
+  cs: |-
+    Tkanice à la Duchesse {Lacet à la Duchesse}: druh prýmku z lněné nitě a hedvábí, široký půl palce.
+poznamky:
+- n: 1
+  text: |-
+    Tj. kostici se říká „baleine“ (velryba) podle celého zvířete. Velrybu Garsault ve shodě s dobovým územ řadí mezi ryby.

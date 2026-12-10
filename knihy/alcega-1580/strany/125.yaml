@@ -1,0 +1,23 @@
+id: '125'
+list: '66'
+strana: verso
+sken: 125
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo de paño para muger. ✠ bb |bb|
+  cs: Ženská spodní sukně {Manteo} ze sukna (bb = 2 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-125.jpg
+  popis: |-
+    Střihový plán ženské spodní sukně ze sukna širokého 2 vary (spotřeba 2 vary), sukno přeložené. Vpravo tělo sukně (A) s tečkovaně vyznačeným obloukem obvodu (šifra bs = 1 1/6 vary, délka; dvakrát), vlevo poloviny bočních klínů (A, B, B) oddělené tečkovanou čarou, s malým přířezem (mo). Šrafované plošky jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar vn faldellin de muger de dos baras de paño, y que el paño tenga dos baras de anchura, y el faldellin bara y sesma de largo, y que este a todo ruedo, se cortara del lomo del paño el cuerpo del faldellin, y de vna tercia y dos dedos mas alto, que la sacadura, de la cadera se dara el galente, ansi para la sacadura de la cadera, como para el galente del ruedo del faldellin, y ansi verna redondo. Y encima de la sacadura salen la mitad de las camas, y la otra mitad de lo que sobra de largo del paño con vna costura, y lleua vna pieça pequeña. A se de aduertir, quedando el galente a vna tercia y dos dedos, verna a tener bara y quarra de cadera este faldellin, que es lo que a menester, y de la despuntadura, y el paño que queda en los medios, se echara la faxa, el qual a de yr guarnecida de otra cosa, porque deste paño no abra recado para mas.
+  cs: |-
+    Má-li se ustřihnout ženská spodní sukně {faldellin} ze dvou var sukna, přičemž sukno je široké dvě vary a sukně má být dlouhá varu a šestinu a mít plný obvod {a todo ruedo}, ustřihne se tělo sukně od přehybu {lomo} sukna. Kružidlový oblouk {galente} se vede ze středu o třetinu [vary] a dva prsty výše, než je výkroj boků {sacadura de la cadera}, a to jak pro výkroj boků, tak pro oblouk obvodu {ruedo} sukně; tak vyjde dokola. Nad výkrojem vychází polovina bočních klínů {camas} a druhá polovina z toho, co zbude z délky sukna, s jedním švem a s malým přířezem {pieça}. Je třeba upozornit, že vede-li se oblouk z bodu o třetinu a dva prsty výše, bude mít sukně v bocích varu a čtvrt,[^1] což je tolik, kolik potřebuje. Z odstřižku {despuntadura} a ze sukna, které zbude mezi díly {medios}, se udělá pás {faxa}; sukně se obšije něčím jiným, protože z tohoto sukna na víc látky nezbude.
+poznamky:
+- n: 1
+  text: V tisku „quarra“ místo „quarta“.

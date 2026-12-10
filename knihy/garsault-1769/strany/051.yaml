@@ -1,0 +1,78 @@
+id: '051'
+list: '51'
+strana: recto
+sken: 57
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    monter jusqu'aux hanches, & l'ouverture de la poche, est formée par le côté de la pointe & du devant.
+  cs: |-
+    sahat až k bokům a otvor kapsy tvoří okraj klínu a předního dílu.
+- typ: odstavec
+  de: |-
+    Doublez les manches oo, Fig. 6; formez-les & les plissez à point-devant, pour les coudre ensuite à l'emmenchure, & à l'entournure, à arriere-point ; cousez les manchettes pp, Fig. 5, la plus étroite en dessus ; faites un rempli autour du bas de la robe, ainsi qu'à chaque côté de l'ouverture des poches ; cousez ces remplis ; bordez tout le bas d'un padou de la couleur du dessus.
+  cs: |-
+    Podšijte rukávy oo, Obr. 6; sešijte je a předním stehem {point-devant} naberte do záhybů, abyste je pak zadním stehem {arriere-point} všili do průramku a k ramennímu spoji {entournure}; přišijte rukávové volány {manchettes} pp, Obr. 5, užší navrch; udělejte záložku {rempli} kolem dolního okraje šatů i na obou stranách otvorů kapes; záložky přišijte; celý dolní okraj olemujte lemovací stužkou {padou} v barvě vrchní látky.
+- typ: odstavec
+  de: |-
+    Nota. Que la plus grande difficulté qui se rencontre, quand on a des étoffes à fleurs ou à compartiments, est de les bien appareiller & assortir réguliérement, en ménageant sur l'étoffe le plus qu'il est possible; c'est une affaire de génie & de talent.
+  cs: |-
+    Poznámka. Největší potíž nastává u látek květovaných nebo se vzorem v polích: jde o to, jak je dobře a pravidelně sesadit, aby vzor navazoval, a přitom co nejvíce šetřit látkou; to je věc důvtipu a nadání.
+- typ: odstavec
+  de: |-
+    Comme on porte à présent les robes ouvertes par-devant, on couvre la poitrine par une piece ou échelle de rubans, ou par un Compere : le compere est du district de la Couturiere ; la piece de rubans étant regardée comme garniture & ornement, est de celui de la Marchande de modes.
+  cs: |-
+    Protože se nyní šaty nosí vpředu otevřené, zakrývá se hruď náprsenkou {piece} neboli žebříčkem ze stuh {échelle de rubans}, anebo zapínací vsadkou {Compere}: zapínací vsadka náleží švadleně, kdežto náprsenka ze stuh, pokládaná za garnituru a ozdobu, náleží modistce {Marchande de modes}.
+- typ: nadpis
+  uroven: 3
+  de: Le Compere.
+  cs: Zapínací vsadka.
+- typ: odstavec
+  de: |-
+    Le compere, Pl. 15, est composé de deux devants, coupés l'un sur l'autre dans un quarré d'étoffe d'environ un tiers en tous sens, dont on taille un côté en biais ; on le double ; on fait le long du biais gauche un rang de boutonnieres, & un rang de petits boutons, à la piece droite ; on coud chaque devant du compere sous chacun des devants de la robe, de façon que les côtés biais puissent se boutonner sur la poitrine, depuis la gorge jusqu'à la taille.
+  cs: |-
+    Zapínací vsadka {compere}, [[tab-15|Tab. 15]], se skládá ze dvou předních dílů, vystřižených jeden na druhém ze čtverce látky asi třetinu lokte na každou stranu, jehož jedna strana se seřízne šikmo; vsadka se podšije; podél levého šikmého okraje se udělá řada knoflíkových dírek a na pravý díl řada drobných knoflíků; každý přední díl vsadky se přišije pod příslušný přední díl šatů tak, aby se šikmé okraje daly zapnout přes hruď od výstřihu až do pasu.
+- typ: nadpis
+  uroven: 3
+  de: Le Pet-en-l'air.
+  cs: Kabátek pet-en-l'air.
+- typ: odstavec
+  de: |-
+    On appelle Pet-en-l'air, le haut d'une robe ordinaire, dont la longueur ne descend qu'à un pied plus ou moins au-dessous de la taille, devant & derriere.
+  cs: |-
+    Kabátkem {Pet-en-l'air} se nazývá horní část obyčejných šatů, která vpředu i vzadu sahá jen asi stopu pod pas.
+- typ: nadpis
+  uroven: 2
+  de: Le Jupon.
+  cs: Sukně.
+- typ: odstavec
+  de: |-
+    Après avoir coupé quarrément & de longueur les cinq lez du jupon, les avoir assemblés, doublés, & glacé la doublure ; vous plisserez tout le haut, & vous le fermerez du haut en bas : il y a des jupons auxquels on ne laisse que l'ouverture des poches de chaque côté ; à d'autres, on en laisse une troisieme par-derriere : aux premiers, on attache des bouts de cordons ou de rubans de fil à une des ouvertures de côté, pour serrer le jupon ; aux derniers, on met communément les cordons à la fente de derriere : toutes ces ouvertures se bordent ; on borde aussi tout le haut & le bas du jupon, avec un padou de la couleur de l'étoffe.
+  cs: |-
+    Když jste pět šíří sukně {jupon} ustřihli rovně a na délku, sešili je, podšili a podšívku přichytili {glacé}, naberete celý horní okraj do záhybů a sukni sešijete odshora dolů: u některých sukní se nechávají jen otvory kapes po obou bocích, u jiných ještě třetí otvor vzadu; u prvních se k jednomu z bočních otvorů přišijí konce šňůrek nebo lněných stužek, jimiž se sukně stahuje, u druhých se šňůrky obvykle dávají k zadnímu rozparku: všechny tyto otvory se olemují; olemuje se také celý horní a dolní okraj sukně lemovací stužkou v barvě látky.
+- typ: nadpis
+  uroven: 2
+  de: Le Manteau-de-lit.
+  cs: Ranní kabátek.
+- typ: odstavec
+  de: Pour un manteau-de-lit taille ordinaire,
+  cs: 'Na ranní kabátek {manteau-de-lit} běžné velikosti:'
+- typ: seznam
+  de:
+  - Longueur, une demi-aune.
+  - Largueur, suivant la mesure.
+  - Longueur de la manche depuis le gousset, un tiers.
+  - |-
+    Largeur de la manche, un quart, venant à un pouce & demi de plus, en élargissant depuis le coude.
+  cs:
+  - Délka půl lokte.
+  - Šířka podle míry.[^1]
+  - Délka rukávu od podpažního klínku {gousset} třetina lokte.
+  - |-
+    Šířka rukávu čtvrt lokte, od lokte se rozšiřuje až o palec a půl víc.
+poznamky:
+- n: 1
+  text: Tisková chyba „Largueur“ místo „Largeur“.

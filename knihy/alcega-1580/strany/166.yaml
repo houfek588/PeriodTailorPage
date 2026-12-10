@@ -1,0 +1,24 @@
+id: '166'
+list: '[88] r'
+strana: recto
+sken: 166
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manto de seda para muger. ✠ xbbb | tt
+  cs: Plášť {Manto} z hedvábí pro ženu (xbbb = 13 var | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-166.jpg
+  popis: |-
+    Střih ženského pláště z hedvábí širokého dvě třetiny vary bez vzorového pláště: první pruh přeložený napříč, vlevo nahoře malý čtverec o straně čtvrt vary (Q) odměřený od přehybu, z jehož rohu vede tečkovaný oblouk (galente) k dolnímu okraji a dále tečkované čáry bočních klínů. Šifry: svisle bbm (2 1/2 vary), bQQQ, bo, bb (čtení u některých nejisté).
+- typ: odstavec
+  de: |-
+    Para cortar este manto de seda, sin otro manto se hara lo siguiente. Lo primero sera echar vn paño de la tela sobre la cabeça del dueño para quien fuere el dicho manto, y luego se señalara con vn xabon la largura que ha de lleuar, y despues de sabido el argor, se doblara sobre otro tanto, de suerte que el primer paño estè doblado, y toda la demas seda senzilla. Y despues de auer hecho lo que auemos dicho, se medira vna quarta por el lomo de la seda que està doblada a la parte de nuestra mano yzquierda, se señalara con vn xabon, y despues de auerse señalado la dicha quarta, se medira otra quarta fuera del dicho lomo en derecho, de la manera que està figurado en este manto, y desde alli se dara el galente para cortar este dicho manto. A se aduertir, que se a de dexar mas largo por detras, que lo que dize la medida del galente tres dedos, y con esto se podra cortar este manto sin otro manto, ni medida. Y por esta orden se cortaran los demas mantos de qualquier tela que sean.
+  cs: |-
+    Chceme-li ustřihnout tento plášť z hedvábí bez jiného [vzorového] pláště, postupuje se takto. Nejprve se přehodí jeden pruh {paño} látky přes hlavu osoby, pro kterou plášť bude, a krejčovskou křídou {xabon} se vyznačí délka, kterou má mít; když je délka známa, přeloží se [hedvábí] na stejnou délku, takže první pruh je přeložený a všechno ostatní hedvábí leží v jedné vrstvě {senzilla}. Když se tohle udělá, odměří se po přehybu {lomo} přeloženého hedvábí na straně naší levé ruky čtvrt [vary] a vyznačí se křídou; po vyznačení této čtvrti se odměří další čtvrt kolmo od přehybu, jak je to vyobrazeno na tomto plášti, a odtud se vede kružidlový oblouk {galente}, podle něhož se plášť ustřihne. Je třeba upozornit, že vzadu se má nechat o tři prsty delší, než udává míra oblouku; tak lze tento plášť ustřihnout bez jiného pláště i bez míry. A tímto postupem se stříhají i ostatní pláště z jakékoli látky.[^1]
+poznamky:
+- n: 1
+  text: |-
+    „El argor“ – v tisku za „el largor“ (délka).

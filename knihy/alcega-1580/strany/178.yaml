@@ -1,0 +1,154 @@
+id: '178'
+list: '94'
+strana: verso
+sken: 178
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Tabla de capas solas con capillas ordinarias.
+  cs: Tabulka samotných plášťů {capas} s obvyklými kápěmi {capillas}
+- typ: odstavec
+  de: |-
+    En estas casas de letras escolasticas hallaran todas las anchuras de telas que quisieren buscar.
+  cs: |-
+    V těchto políčkách psaných kurzívou najdete všechny šíře látek, které budete chtít vyhledat.
+- typ: tabulka
+  de:
+  - - '[L]argo de [c]apa.'
+    - Media bara
+    - siete dozauos
+    - dos tercias
+    - tres quartas
+    - siete ochauas.
+    - Vna bara
+    - bara y ochaua.
+    - bara y quarta
+    - bara y tres ochauas.
+    - bara y media
+    - bara y cinco ochaua
+    - bara y tres quartas.
+    - bara y siete ochaua
+    - dos baras.
+    - dos baras y ochaua.
+  - - Bara y sesma.
+    - Doze baras
+    - diez baras y tercia.
+    - nueue baras.
+    - ocho baras.
+    - siete baras
+    - seys baras.
+    - cinco baras y tercia.
+    - cinco baras menos sesma
+    - '[q]uatro baras y tercia.'
+    - quatro baras
+    - t[r]es baras y tres quartas.
+    - tres baras y media
+    - tres baras y quarta
+    - tres baras
+    - tres baras
+  - - '[B]ara y quarta.'
+    - Treze baras
+    - onze baras y sesma.
+    - diez baras.
+    - ocho baras y dos tercias.
+    - siete baras y media.
+    - seys baras y media
+    - seys baras menos tercia.
+    - cinco baras y quarta
+    - quatro baras y tres quartas.
+    - quatro baras y tercia.
+    - quatro baras.
+    - tres baras y tres quartas
+    - tres baras y media
+    - tres baras y quarta.
+    - tres baras y quarta
+  - - Bara y tercia
+    - Catorze baras y dos tercias
+    - diez baras y dos tercias.
+    - onze baras.
+    - nueue baras y dos tercias.
+    - ocho baras y tercia.
+    - siete ba-te baras y tercia
+    - seys baras y media.
+    - seys baras menos sesma.
+    - cinco baras y tercia.
+    - cinco baras menos sesma
+    - quatro baras y media
+    - quatro baras y sesma.
+    - quatro baras
+    - tres baras y dos tercias.
+    - tres bara dos tercias.
+  cs:
+  - - Délka pláště
+    - Půl vary
+    - Sedm dvanáctin vary
+    - Dvě třetiny vary
+    - Tři čtvrtě vary
+    - Sedm osmin vary
+    - Jedna vara
+    - Vara a osmina
+    - Vara a čtvrt
+    - Vara a tři osminy
+    - Vara a půl
+    - Vara a pět osmin
+    - Vara a tři čtvrtě
+    - Vara a sedm osmin
+    - Dvě vary
+    - Dvě vary a osmina
+  - - vara a šestina
+    - dvanáct var
+    - deset var a třetina
+    - devět var
+    - osm var
+    - sedm var
+    - šest var
+    - pět var a třetina
+    - pět var bez šestiny
+    - čtyři vary a třetina
+    - čtyři vary
+    - tři vary a tři čtvrtě
+    - tři vary a půl
+    - tři vary a čtvrt
+    - tři vary
+    - tři vary
+  - - vara a čtvrt
+    - třináct var
+    - jedenáct var a šestina
+    - deset var
+    - osm var a dvě třetiny
+    - sedm var a půl
+    - šest var a půl
+    - šest var bez třetiny
+    - pět var a čtvrt
+    - čtyři vary a tři čtvrtě
+    - čtyři vary a třetina
+    - čtyři vary
+    - tři vary a tři čtvrtě
+    - tři vary a půl
+    - tři vary a čtvrt
+    - tři vary a čtvrt
+  - - vara a třetina
+    - čtrnáct var a dvě třetiny
+    - deset var a dvě třetiny[^1]
+    - jedenáct var
+    - devět var a dvě třetiny
+    - osm var a třetina
+    - sedm var a třetina[^2]
+    - šest var a půl
+    - šest var bez šestiny
+    - pět var a třetina
+    - pět var bez šestiny
+    - čtyři vary a půl
+    - čtyři vary a šestina
+    - čtyři vary
+    - tři vary a dvě třetiny
+    - tři vary a dvě třetiny
+poznamky:
+- n: 1
+  text: |-
+    Hodnota je mezi sousedními (14 2/3 a 11 var) příliš nízká; patrně tisková chyba, snad za „doze baras y dos tercias“ (12 2/3 vary).
+- n: 2
+  text: |-
+    V tisku „siete ba-te baras y tercia“ a v posledním políčku řádku „tres bara dos tercias“ (tiskové chyby).

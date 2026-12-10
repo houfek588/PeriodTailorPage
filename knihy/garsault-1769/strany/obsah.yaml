@@ -1,0 +1,182 @@
+id: obsah
+list: obsah
+strana: recto
+sken: 67
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TABLE DES CHAPITRES ET ARTICLES DE L'ART DU TAILLEUR.
+  cs: OBSAH KAPITOL A ČLÁNKŮ UMĚNÍ KREJČOVSKÉHO.
+- typ: seznam
+  de:
+  - AVANT-PROPOS. — Page 1
+  - CHAPITRE PREMIER. De l'Habit François. — 4
+  - CHAP. II. L'Art du Tailleur d'Habits d'Homme. — 7
+  - Idée générale de cet Art. — Ibid.
+  - CHAP. III. Des Etoffes. — 8
+  - |-
+    Table des aunages, réduits en pieds & en parties de pieds & pouces, tirés du Tarif du Tailleur, par M. Rollin. — Ibid.
+  - CHAP. IV. Les Vêtements François compris dans ce Traité. — 9
+  - CHAP. V. Instruments du Tailleur. — 10
+  - Usage des Instruments. — Ibid.
+  - CHAP. VI. Des Points de Couture. — 11
+  - CHAP. VII. Prendre la Mesure. — 14
+  - Mesures en papier. — Ibid.
+  - CHAP. VIII. Tracer sur le Bureau. — 15
+  - |-
+    L'Habit complet en drap de quatre tiers de large, tracé dans trois aunes & demie de long. — 16
+  - |-
+    L'Habit complet en velours, ou autres étoffes étroites d'une demi-aune de large, tracé dans neuf aunes de long. — 17
+  - L'Habit complet séparé. — 18
+  - Le Justaucorps seul. — Ibid.
+  - La Veste seule. — Ibid.
+  - La Culotte seule. — Ibid.
+  - Le Surtout & le Volant. — Ibid.
+  - La Fraque & le Veston. — 19
+  - La Redingotte. — Ibid.
+  - La Roquelaure. — 20
+  - La Soutanelle. — Ibid.
+  - La Soutane. — Ibid.
+  - La Robe de Palais. — Ibid.
+  - La Robe de chambre. — 21
+  - Le Manteau. — Ibid.
+  - Le Manteau court d'Abbé. — 22
+  - Le Manteau long Ecclésiastique. — Ibid.
+  - La Camisole ou Gilet. — 23
+  - CHAP. IX. Tailler, traiter & monter l'Habit complet. — 23
+  - Justaucorps. — Ibid.
+  - Veste & Culotte. — 28
+  - CHAP. X. Des ornements & modes de l'Habit complet François. — 30
+  - |-
+    CHAP. XI. Quelques détails dans la monture des Vêtemeus, décrits au Chapitre huitieme. — 31
+  cs:
+  - PŘEDMLUVA. — Strana 1
+  - KAPITOLA PRVNÍ. O francouzském oděvu {Habit François}. — 4
+  - KAP. II. Umění krejčího mužských oděvů. — 7
+  - Obecná představa o tomto umění. — tamtéž
+  - KAP. III. O látkách. — 8
+  - |-
+    Tabulka spotřeby látek {aunages} převedené na stopy a díly stop a palců, převzatá z Krejčovského sazebníku pana Rollina. — tamtéž
+  - KAP. IV. Francouzské oděvy, o nichž pojednává tento spis. — 9
+  - KAP. V. Nástroje krejčího. — 10
+  - Použití nástrojů. — tamtéž
+  - KAP. VI. O stezích. — 11
+  - KAP. VII. Braní míry. — 14
+  - Papírové míry. — tamtéž
+  - KAP. VIII. Rozkreslení na stříhacím stole {Bureau}. — 15
+  - |-
+    Úplný oblek {Habit complet} ze sukna širokého čtyři třetiny lokte, rozkreslený na délce tří a půl lokte. — 16
+  - |-
+    Úplný oblek ze sametu nebo jiných úzkých látek širokých půl lokte, rozkreslený na délce devíti loktů. — 17
+  - Úplný oblek po částech. — 18
+  - Samotný justaucorps. — tamtéž
+  - Samotná vesta {Veste}. — tamtéž
+  - Samotné kalhoty {Culotte}. — tamtéž
+  - Svrchník {Surtout} a volant {Volant}. — tamtéž
+  - Frak {Fraque} a krátká vesta {Veston}. — 19
+  - Redingot {Redingotte}. — tamtéž
+  - Roklor {Roquelaure}. — 20
+  - Krátká sutana {Soutanelle}. — tamtéž
+  - Sutana {Soutane}. — tamtéž
+  - Soudcovský talár {Robe de Palais}. — tamtéž
+  - Domácí župan {Robe de chambre}. — 21
+  - Plášť {Manteau}. — tamtéž
+  - Krátký plášť abbé. — 22
+  - Dlouhý plášť duchovních. — tamtéž
+  - Kamizola {Camisole} neboli {Gilet}. — 23
+  - KAP. IX. Stříhání, zpracování a sestavení úplného obleku. — 23
+  - Justaucorps. — tamtéž
+  - Vesta a kalhoty. — 28
+  - KAP. X. O ozdobách a módách francouzského úplného obleku. — 30
+  - |-
+    KAP. XI. Několik podrobností o sestavování oděvů[^1] popsaných v kapitole osmé. — 31
+- typ: nadpis
+  uroven: 2
+  de: LES CULOTTES DE PEAU. — 34
+  cs: KOŽENÉ KALHOTY. — 34
+- typ: nadpis
+  uroven: 2
+  de: LE TAILLEUR DE CORPS DE FEMME ET ENFANTS. — 38
+  cs: ŠNĚROVAČKÁŘ PRO ŽENY A DĚTI. — 38
+- typ: seznam
+  de:
+  - Matériaux. — Ibid.
+  - Instruments. — 39
+  - Des différents Ouvrages du Tailleur de Corps. — Ibid.
+  - Du Corps en général. — Ibid.
+  - Prendre la mesure. — 40
+  - Le Corps couvert ouvert. — Ibid.
+  - Essayer le Corps. — 42
+  - Ajuster le Corps. — Ibib.
+  - Dresser le Corps. — 43
+  - Assembler & terminer le Corps. — Ibid.
+  - Le Corps ouvert. — 44
+  - Le Corps piqué. — Ibid.
+  - Les différents Corps en usage. — Ibid.
+  - Autres parties d'Habillement. — 45
+  cs:
+  - Materiály. — tamtéž
+  - Nástroje. — 39
+  - O různých výrobcích šněrovačkáře {Tailleur de Corps}. — tamtéž
+  - O šněrovačce {Corps} obecně. — tamtéž
+  - Braní míry. — 40
+  - Potažená otevřená šněrovačka {Corps couvert ouvert}. — tamtéž
+  - Zkouška šněrovačky. — 42
+  - Přizpůsobení šněrovačky. — tamtéž[^2]
+  - Vyrovnání šněrovačky. — 43
+  - Sestavení a dokončení šněrovačky. — tamtéž
+  - Otevřená šněrovačka {Corps ouvert}. — 44
+  - Prošívaná šněrovačka {Corps piqué}. — tamtéž
+  - Různé druhy šněrovaček, které se nosí. — tamtéž
+  - Další součásti oděvu. — 45
+- typ: nadpis
+  uroven: 2
+  de: L'ART DE LA COUTURIERE. — 48
+  cs: UMĚNÍ ŠVADLENY. — 48
+- typ: seznam
+  de:
+  - La Mesure. — Ibid.
+  - Aunage de la Robe & Jupon, taille ordinaire. — 49
+  - Le travail de la Couturiere. — Ibid.
+  - La Robe. — Ibid.
+  - Le Jupon. — 51
+  - Le Manteau de Lit. — Ibid.
+  - Le Juste. — 53
+  cs:
+  - Míra. — tamtéž
+  - Spotřeba látky na šaty {Robe} a sukni {Jupon}, běžná velikost. — 49
+  - Práce švadleny. — tamtéž
+  - Šaty. — tamtéž
+  - Sukně. — 51
+  - Ranní kabátek {Manteau de Lit}. — tamtéž
+  - Kabátek {Juste}. — 53
+- typ: nadpis
+  uroven: 2
+  de: LA MARCHANDE DE MODES. — 54
+  cs: MODISTKA. — 54
+- typ: seznam
+  de:
+  - Le Mantelet & son Coqueluchon. — Ibid.
+  - La Pellisse & son Coqueluchon. — 55
+  - La Mantille de Cour ou de grand habit. — Ibid.
+  cs:
+  - Pláštík {Mantelet} a jeho kapuce {Coqueluchon}. — tamtéž
+  - Pelisa {Pellisse} a její kapuce. — 55
+  - Dvorská mantila neboli mantila ke slavnostnímu dvorskému oděvu {grand habit}. — tamtéž
+- typ: nadpis
+  uroven: 2
+  de: Explication des Figures. — 57
+  cs: Výklad obrázků. — 57
+- typ: odstavec
+  de: Fin de la Table des Chapitres.
+  cs: Konec obsahu kapitol.
+- typ: odstavec
+  de: DE L'IMPRIMERIE DE L. F. DELATOUR.
+  cs: Z TISKÁRNY L. F. DELATOURA.
+poznamky:
+- n: 1
+  text: Tisková chyba „Vêtemeus“ místo „Vêtemens“ (obrácené n).
+- n: 2
+  text: Tisková chyba „Ibib.“ místo „Ibid.“.

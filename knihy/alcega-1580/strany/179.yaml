@@ -1,0 +1,147 @@
+id: '179'
+list: '[95] r'
+strana: recto
+sken: 179
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Tabla de capas solas con capillas ordinarias.
+  cs: Tabulka samotných plášťů {capas} s obvyklými kápěmi {capillas}
+- typ: odstavec
+  de: |-
+    En estas casas de letra escolastica se hallaran todas las anchuras de telas que quisieren buscar.
+  cs: |-
+    V těchto políčkách psaných kurzívou se najdou všechny šíře látek, které budete chtít vyhledat.
+- typ: tabulka
+  de:
+  - - Largo de capas
+    - Media bara.
+    - dos tercias
+    - tres quartas
+    - siete ochauas
+    - Vna bara
+    - bara y ochaua.
+    - bara y quarta
+    - bara y tres ochauas.
+    - bara y media.
+    - bara y cinco ochaua
+    - bara y tres quartas.
+    - bara y siete ochauas
+    - dos baras.
+    - dos baras y ochaua
+    - dos baras y quarta
+  - - bara y media
+    - diez y ocho baras
+    - treze baras y media
+    - doze baras.
+    - diez baras y tercia
+    - nueue baras
+    - ocho baras
+    - siete baras y quarta
+    - seys baras y media
+    - seys baras
+    - cinco baras y dos tercias
+    - cinco baras y sesma
+    - quatro baras y tres quartas
+    - quatro baras y media.
+    - quatro baras y tercia
+    - quatro baras
+  - - bara y dos tercias.
+    - veynte y vna bara
+    - quinze baras y tres quartas
+    - catorze baras
+    - doze baras.
+    - diez baras y media
+    - nueue baras y tercia.
+    - ocho baras y media.
+    - siete baras y tres quartas
+    - siete baras
+    - seys baras y media
+    - seys baras
+    - cinco baras y dos tercias
+    - cinco baras y quarta
+    - cinco baras
+    - quatro baras y dos tercias
+  - - bara y dos tercias y dos dedos
+    - veynte y dos baras.
+    - diez y seys baras y media
+    - quinze baras
+    - doze baras y dos tercias.
+    - onze baras.
+    - nueue baras y tres quartas
+    - nueue baras
+    - ocho baras
+    - siete baras y tercia.
+    - seys baras y tres quartas
+    - seys baras y tercia
+    - seys baras
+    - cinco baras y media
+    - cinco baras y quarta
+    - cinco baras.
+  cs:
+  - - Délka plášťů
+    - Půl vary
+    - Dvě třetiny vary
+    - Tři čtvrtě vary
+    - Sedm osmin vary
+    - Jedna vara
+    - Vara a osmina
+    - Vara a čtvrt
+    - Vara a tři osminy
+    - Vara a půl
+    - Vara a pět osmin
+    - Vara a tři čtvrtě
+    - Vara a sedm osmin
+    - Dvě vary
+    - Dvě vary a osmina
+    - Dvě vary a čtvrt
+  - - vara a půl
+    - osmnáct var
+    - třináct var a půl
+    - dvanáct var
+    - deset var a třetina
+    - devět var
+    - osm var
+    - sedm var a čtvrt
+    - šest var a půl
+    - šest var
+    - pět var a dvě třetiny
+    - pět var a šestina
+    - čtyři vary a tři čtvrtě
+    - čtyři vary a půl
+    - čtyři vary a třetina
+    - čtyři vary
+  - - vara a dvě třetiny
+    - jedenadvacet var
+    - patnáct var a tři čtvrtě
+    - čtrnáct var
+    - dvanáct var
+    - deset var a půl
+    - devět var a třetina
+    - osm var a půl
+    - sedm var a tři čtvrtě
+    - sedm var
+    - šest var a půl
+    - šest var
+    - pět var a dvě třetiny
+    - pět var a čtvrt
+    - pět var
+    - čtyři vary a dvě třetiny
+  - - vara a dvě třetiny a dva prsty
+    - dvaadvacet var
+    - šestnáct var a půl
+    - patnáct var
+    - dvanáct var a dvě třetiny
+    - jedenáct var
+    - devět var a tři čtvrtě
+    - devět var
+    - osm var
+    - sedm var a třetina
+    - šest var a tři čtvrtě
+    - šest var a třetina
+    - šest var
+    - pět var a půl
+    - pět var a čtvrt
+    - pět var

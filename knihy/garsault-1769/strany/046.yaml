@@ -1,0 +1,48 @@
+id: '046'
+list: '46'
+strana: verso
+sken: 52
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: '[Planche 14.] N°. 17, bas de robe de Cour.'
+  cs: '[Tabule 14.] Č. 17, sukně dvorských šatů {bas de robe de Cour}.'
+- typ: odstavec
+  de: |-
+    Elle se fait en étoffe étroite ; sa longueur, taille ordinaire, est de deux aunes & demie, & sa largeur de six lez, d'une étoffe de sept sixiemes : on commence par coudre tous les lez ensemble ; on plie ensuite le tout en deux sur sa longueur, & on coupe en biais, comme on voit depuis 1 jusqu'à 3.
+  cs: |-
+    Dělá se z úzké látky; u běžné postavy je dlouhá dva a půl lokte {aunes} a široká šest šíří {lez} látky o šíři sedm šestin [lokte][^1]. Nejprve se všechny šíře sešijí dohromady; celek se pak přeloží napůl po délce a šikmo se seřízne, jak je vidět od 1 do 3.
+- typ: odstavec
+  de: |-
+    On ne double point le bas de robe, à moins qu'il ne soit en étoffe brochée ; parce qu'alors on est obligé de cacher l'envers.
+  cs: |-
+    Sukně dvorských šatů se nepodšívá, leda by byla z brožované látky {étoffe brochée}, protože pak je třeba zakrýt rub.
+- typ: odstavec
+  de: |-
+    On plisse tout le haut depuis 1 jusqu'à 2 : tous ces plis rassemblés forment une portion de cercle ; sur chaque moitié, on borde tous les plis, & on y coud quatre ou cinq agraffes de distance en distance de chaque côté, ce qui fait une dixaine d'agraffes, qui doivent s'accrocher à de la gance, qu'on aura cousue au bas du corps ; on place deux boutons au second lez de chaque côté, à quelque distance l'un de l'autre, & une gance derriere chacun, à l'envers de l'étoffe ; on accompagne le bout de cette gance d'un gland, & lorsqu'on la boutonne, elle releve la portion d'étoffe qu'elle embrasse : la queue est traînante. Voyez Planche 2, Fig. Z.
+  cs: |-
+    Celý horní okraj od 1 do 2 se naskládá; všechny záhyby dohromady tvoří kruhovou výseč. Na každé polovině se všechny záhyby olemují a na každou stranu se v rozestupech přišijí čtyři nebo pět háčků {agraffes}, celkem asi deset; ty se zaháknou do šňůrky {gance}, přišité předtím na spodní okraj šněrovačky {corps}. Na druhou šíři na každé straně se kus od sebe přišijí dva knoflíky a za každý z nich na rub látky šňůrkové poutko; konec poutka se opatří střapcem, a když se poutko zapne, pozvedne část látky, kterou obepíná. Vlečka se táhne po zemi. Viz [[tab-02|tab. 2]], obr. Z.
+- typ: odstavec
+  de: N°. 13, Corset blanc sans baleine, & à deux buscs.
+  cs: |-
+    Č. 13, bílý korzet {Corset blanc} bez kostic a se dvěma busky {buscs}.
+- typ: odstavec
+  de: |-
+    Il se fait communément de bazin ou de toile ; on le double toujours : M, les devants ; N, les derrieres ; O, les manches.
+  cs: |-
+    Dělá se obvykle z bazinu {bazin} nebo z plátna a vždy se podšívá: M přední díly, N zadní díly, O rukávy.
+- typ: odstavec
+  de: |-
+    Pour le faire, après avoir coupé un modele en papier, juste aux mesures prises sur la personne, coupez la toile ou futaine qui doit servir de doublure, appliquez votre modele dessus, & l'y bâtissez, & remployez exactement ladite doublure juste à votre modele ; bâtissez aussi les remplis, de peur qu'ils ne se défassent ; ensuite vous assemblerez toutes les pieces de votre corset, & vous irez l'essayer sur la personne, comme on fait pour les corps, afin de rectifier ensuite les défauts, s'il y en a : cela fait, coupez des bandes de toile à droit-fil, que vous bâtirez sur la doublure en travers, après quoi vous les couserez très-drus ; ces droits-fils empêchent que le corset ne se déforme : ensuite, taillez le bazin ou la toile qui doit faire le dessus ; vous la bâtirez, le plus uniment qu'il sera possible, sur la doublure ; vous en remployérez les bords exactement à l'égal de la doublure ; vous les couserez ensemble ; puis vous passerez un second point tout autour, pour affermir l'ouvrage.
+  cs: |-
+    Při jeho zhotovení nejprve vystřihněte papírový střih přesně podle měr vzatých na osobě; pak nastříhejte plátno nebo barchet {futaine}, které má sloužit jako podšívka {doublure}, přiložte na ně střih, přistehujte ho a okraje podšívky přesně podle střihu založte; přistehujte i záložky, aby se nerozložily. Potom sestavte všechny díly korzetu a jděte ho vyzkoušet na osobu, jako se to dělá u šněrovaček, abyste pak opravili případné vady. Nato nastříhejte proužky plátna po niti {à droit-fil}, přistehujte je napříč na podšívku a pak je velmi hustě prošijte; tyto výztužné proužky {droits-fils} brání tomu, aby se korzet deformoval. Potom nastříhejte bazin nebo plátno, které má tvořit vrch; přistehujte je co nejhladčeji na podšívku, okraje založte přesně zarovno s podšívkou a sešijte je spolu; nakonec ještě celé dílo obšijte dokola druhou řadou stehů, aby se zpevnilo.
+- typ: odstavec
+  de: |-
+    Il se fait des corsets fermés par derriere ; à d'autres on y fait des œillets, & par devant on y fait des boutonnieres ou des œillets, ou bien, on y coud des rubans ; quant aux manches, ou on les coud, ou bien on y fait des œillets, tant aux manches, qu'à l'épaulette ; tous ces œillets, tant du devant que du derriere, sont marqués aaaaa : on passe sur les côtés une aiguillette c, qui sert à attacher les jupons, & en b une agraffe de chaque côté pour le même usage ; on met un busc à chaque devant ; pour cet effet, on coud au bord des devants du corset en dedans un ruban de fil par ces deux bords ; c'est ce qu'on nomme la poche du busc, au bas de laquelle on laisse une petite ouverture, par laquelle on le fait entrer.
+  cs: |-
+    Dělají se korzety vzadu zavřené; u jiných se vzadu dělají očka {œillets} a vpředu knoflíkové dírky nebo očka, anebo se tam přišijí stuhy. Rukávy se buď přišijí, nebo se na nich i na ramínku {épaulette} udělají očka; všechna tato očka vpředu i vzadu jsou označena aaaaa. Po stranách se provlékne šňůrka s kovovým hrotem {aiguillette} c, na kterou se přivazují sukně {jupons}, a v b je na každé straně háček k témuž účelu. Do každého předního dílu se dá busk; proto se zevnitř podél okraje předních dílů korzetu přišije po obou svých okrajích lněná stuha {ruban de fil}; říká se jí kapsa na busk {la poche du busc}; dole se v ní ponechá malý otvor, kterým se busk zasouvá.
+poznamky:
+- n: 1
+  text: |-
+    „Sept sixiemes“ (7/6 lokte, asi 139 cm) se nehodí k „úzké látce“; snad tisková chyba za „sept seiziemes“ (7/16 lokte, asi 52 cm).

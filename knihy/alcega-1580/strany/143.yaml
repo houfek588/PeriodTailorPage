@@ -1,0 +1,24 @@
+id: '143'
+list: '75'
+strana: verso
+sken: 143
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Saya de paño para muger. ✠ bbbbQ |bb|
+  cs: Šaty {Saya} ze sukna pro ženu (bbbbQ = 4 1/4 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-143.jpg
+  popis: |-
+    Střih ženských šatů ze sukna širokého dvě vary (spotřeba 4 1/4 vary). Vlevo v přehybu přední díl (šifra bm = délka 1 1/2 vary), vpravo zadní díl s kratší vlečkou (bb = 2 vary), mezi nimi kulatý rukáv (sb, po straně t) a klíny. V horních rozích přední díly kazajky, přířezy rukávů a drobné díly (značky ooo, Y, s, m, o); šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar esta saya de paño, sera necessario sacar por el lomo del paño la delantera y trasera de la saya, y en los medios salen las mangas, y los quartos delanteros de la cuera, y las tablas de las mangas, y cuchillos traseros, y en el costado de la falda sale la espalda para la cuera, y lleua de paño esta saya demas de los largos de trasera y delantera tres quartas: Por manere que lleua de largo la delantera bara y media, y la falda lleua de largo dos baras, que es por todo tres baras y media, y tres quartas que digo que lleua mas, que es todo quatro baras y quarta. A se de aduertir, que esta saya a de yr mas llena la falda que las de demas, por causa de que es mas corta de trasera, y quanto menos falda lleuare vna saya, en tal caso a de yr la tal falda mas llena, y ansi verna redonda.
+  cs: |-
+    Chceme-li ustřihnout tyto šaty ze sukna, je třeba vzít v přehybu {lomo} sukna přední {delantera} a zadní díl {trasera} šatů; ze zbytků mezi díly {medios} vycházejí rukávy, přední díly {quartos delanteros} kazajky {cuera}, pruhy rukávů {tablas} a zadní klíny {cuchillos}, a na boku vlečky {falda} vychází zadní díl {espalda} kazajky. Sukna padne na tyto šaty kromě délky zadního a předního dílu ještě tři čtvrti [vary]: přední díl je dlouhý vara a půl a vlečka dvě vary, to je dohromady tři a půl vary, a s oněmi třemi čtvrtěmi, které jsou podle mých slov třeba navíc, celkem čtyři vary a čtvrt. Je třeba upozornit, že vlečka těchto šatů musí být plnější než u ostatních, protože jsou vzadu kratší; čím kratší vlečku šaty mají, tím plnější musí ta vlečka být, a tak vyjde do kola.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Tiskové chyby: „Por manere“ za „Por manera“, „las de demas“ za „las demas“.

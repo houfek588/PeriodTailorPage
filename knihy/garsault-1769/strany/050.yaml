@@ -1,0 +1,61 @@
+id: '050'
+list: '50'
+strana: verso
+sken: 56
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    On vient de voir que les pointes n'ont en longueur, que la moitié de celle de la robe ; il faut ajouter, que l'on n'entend parler ici que d'une robe ronde & sans panier : car si c'en étoit une destinée à être mise par-dessus un panier, ces pointes ne se trouveroient pas assez longues, pour aller jusqu'aux hanches ; c'est pourquoi il faudroit les tailler à part dans un lez de surplus.
+  cs: |-
+    Právě jsme viděli, že klíny {pointes} mají na délku jen polovinu délky šatů; je třeba dodat, že se tu mluví jen o kulatých šatech {robe ronde} bez panýru {panier}: kdyby totiž šlo o šaty určené k nošení přes panýr, nebyly by tyto klíny dost dlouhé, aby dosáhly až k bokům, a proto by se musely nastříhat zvlášť z jedné šíře {lez} navíc.
+- typ: odstavec
+  de: |-
+    Glacez la doublure au-dessus. Glacer, est faire un bâtis général à points longs, qui soient environ à deux pouces les uns des autres, pour attacher bien uniment la doublure au-dessus ; ce bâtis est à demeure.
+  cs: |-
+    Přichyťte podšívku k vrchní látce {Glacez}. Přichytit {Glacer} znamená prostehovat celou plochu dlouhými stehy, vzdálenými od sebe asi dva palce, aby podšívka k vrchní látce hladce přilehla; toto stehování zůstává trvale.
+- typ: odstavec
+  de: |-
+    Faites un rang de bâtis, par l'endroit, au haut & au bas du derriere de la robe, pour les fixer ; vous ôterez ce bâtis, quand le collet & le bas seront achevés.
+  cs: |-
+    Po líci prošijte řadu stehů {bâtis} nahoře a dole na zadním dílu šatů, abyste obě vrstvy upevnili; toto stehování vypárejte, až budou límec a dolní okraj hotové.
+- typ: odstavec
+  de: |-
+    Formez les six plis du dos, espacés comme il est marqué Fig. 3, c'est-à-dire, un large au milieu de deux étroits : on voit en h, la moitié de la plissure du dos ; cousez les pointes cdcd, le long du dernier des plis de côté jusqu'en bas ; formez ensuite ces plis, au nombre de trois ou quatre, & les arrêtez aux hanches en mm, avec quelques points croisés. Voy. cette espece de point, Pl. 5. N°. 8.
+  cs: |-
+    Udělejte šest záhybů na zádech, rozložených tak, jak je vyznačeno na Obr. 3, to jest vždy jeden široký mezi dvěma úzkými: v h je vidět polovina zádového skladu; klíny cdcd přišijte podél posledního z bočních záhybů až dolů; potom udělejte tyto boční záhyby, v počtu tří nebo čtyř, a na bocích v mm je zachyťte několika křížovými stehy {points croisés}. Tento druh stehu viz [[tab-05|Tab. 5]], č. 8.
+- typ: odstavec
+  de: |-
+    Formez le pli de chaque devant qq, Fig. 4, jusqu'au haut de la remonture, & les plis de côté nn, fig. 3, au nombre de deux ou trois que vous arrêterez comme les précédents ; cousez le collet x, Fig. 3, qui doit avoir en dehors un doigt de large : il se fait toujours de l'étoffe du dessus ; redoublez-le & le cousez à l'envers.
+  cs: |-
+    Udělejte záhyb na každém předním dílu qq, Obr. 4, až nahoru k ramennímu prodloužení {remonture} a boční záhyby nn, obr. 3, dva nebo tři, které zachytíte jako předchozí; přišijte límec {collet} x, Obr. 3, který má být zvenčí na prst široký: dělá se vždy z vrchní látky; přeložte jej dvojitě a přišijte po rubu.
+- typ: odstavec
+  de: |-
+    Faites un arrêté, Fig. 3, ligne ponctuée, au travers des plis du dos, pour les maintenir en leurs places ; car on ne coud jamais ces plis l'un à l'autre : cet arrêté se fait à l'envers, à points croisés, à la distance d'un douze au-dessous du collet.
+  cs: |-
+    Napříč přes zádové záhyby udělejte příčné prošití {arrêté}, Obr. 3, tečkovaná čára, aby záhyby držely na svém místě, neboť se k sobě nikdy nesešívají: toto prošití se dělá po rubu křížovými stehy, jednu dvanáctinu {douze} lokte pod límcem.[^1]
+- typ: odstavec
+  de: |-
+    Placez l'entournure, c'est-à-dire, cousez la remonture 3, Fig. 4, à l'emmenchure l, fig. 3. joignant le colet par-derriere.
+  cs: |-
+    Udělejte ramenní spoj {entournure}, to jest přišijte ramenní prodloužení 3, Obr. 4, k průramku {emmenchure} l, obr. 3, vzadu u límce.
+- typ: odstavec
+  de: |-
+    Attachez la quarrure, qui est un morceau de toile ou de taffetas quarré long que l'on coud à l'envers, par-dessus la doublure : cette quarrure occupe tout l'espace des plis du dos, depuis le collet jusqu'à la taille ; on la fend ensuite, si l'on veut, par le milieu, depuis le bas vers le haut, & on y attache des rubans de fil ou des cordons, qui se nouent lorsqu'on veut se serrer.
+  cs: |-
+    Připevněte zádovou podložku {quarrure}, což je obdélníkový kus plátna nebo taftu, který se přišívá po rubu přes podšívku: zabírá celou plochu zádových záhybů od límce až do pasu; potom se podle přání uprostřed rozstřihne odspodu nahoru a přišijí se k ní lněné stužky nebo šňůrky, které se zavazují, když se nositelka chce stáhnout.
+- typ: odstavec
+  de: |-
+    Montez la robe, c'est-à-dire, cousez les deux devants au derriere, depuis l'emmenchure l, Fig. 3, jusqu'aux hanches mm, à point-arriere & devant, ce qui s'appelle coudre les tailles ; laissez une ouverture de huit pouces, entre les plis de côté nn, pour la poche ; puis vous reprendrez la couture, pour coudre les pointes au biais, c'est-à-dire, aux devants jusqu'en bas.
+  cs: |-
+    Sestavte šaty, to jest přišijte oba přední díly k zadnímu od průramku l, Obr. 3, až k bokům mm zadním a předním stehem, čemuž se říká sešít pas {coudre les tailles}; mezi bočními záhyby nn nechte pro kapsu otvor osm palců dlouhý; pak v šití pokračujte a přišijte klíny k šikmému okraji {biais}, to jest k předním dílům, až dolů.
+- typ: odstavec
+  de: |-
+    Nota. Que les plis de côté des robes rondes doivent être réunis au bas de l'ouverture de la poche, où commence la pointe en c ; au contraire des plis du justaucorps d'homme, qui vont jusqu'au bas ; mais qu'aux robes faites pour être sur un panier, il ne se fait point de plis de côté ; les pointes doivent
+  cs: |-
+    Poznámka. Boční záhyby kulatých šatů se musí sbíhat dole pod otvorem kapsy, kde v c začíná klín, na rozdíl od záhybů mužského justaucorpsu, které jdou až dolů; u šatů šitých na panýr se však boční záhyby nedělají vůbec; klíny musí
+poznamky:
+- n: 1
+  text: |-
+    *Un douze* = dvanáctina lokte (asi 10 cm), obdobně *un seize* (s. 55) = šestnáctina lokte.

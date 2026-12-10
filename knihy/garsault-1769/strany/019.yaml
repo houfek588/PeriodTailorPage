@@ -1,0 +1,85 @@
+id: 019
+list: '19'
+strana: recto
+sken: 25
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    devenu très-commun à la ville ; on le met par-dessus la veste, comme le véritable justaucorps, la seule différence entre eux, est que le justaucorps a des boutons & des boutonnieres du haut en bas, le long des devants, au lieu que celui-ci n'en a que jusqu'au niveau des pattes, & trois boutonnieres de chaque côté à l'ouverture de derriere ; on lui ajoute quelquefois un collet.
+  cs: |-
+    velmi rozšířil i ve městě; nosí se přes vestu jako pravý justaucorps. Jediný rozdíl mezi nimi je v tom, že justaucorps má knoflíky a knoflíkové dírky {boutonnieres} shora až dolů podél předních dílů, kdežto svrchník {surtout} je má jen po úroveň patek a po třech knoflíkových dírkách na každé straně zadního rozparku; někdy se k němu přidává límec {collet}.
+- typ: odstavec
+  de: |-
+    Le Volant est de même une espece de justaucorps ; mais les différences en sont plus grandes qu'au précédent : 1° il n'a ni boutons ni boutonnieres aux manches ; 2°. point de pattes ni poches ; 3°, il croise par derriere ; 4°, on lui met un colet avec un bouton & une boutonniere : il se met communément par-dessus le justaucorps.
+  cs: |-
+    Volant {Volant} je rovněž druh justaucorpsu, ale liší se od něj ještě víc než předchozí: 1. nemá na rukávech knoflíky ani knoflíkové dírky; 2. nemá patky ani kapsy; 3. vzadu se překládá přes sebe; 4. dává se mu límec s jedním knoflíkem a jednou knoflíkovou dírkou. Nosí se obvykle přes justaucorps.
+- typ: nadpis
+  uroven: 2
+  de: LA FRAQUE ET LE VESTON.
+  cs: FRAK {Fraque} A KRÁTKÁ VESTA {Veston}.
+- typ: odstavec
+  de: |-
+    La Fraque est aussi une espece de justaucorps imaginé depuis peu ; il a peu de plis, & n'a point de pattes.
+  cs: |-
+    Frak je rovněž druh justaucorpsu, vymyšlený teprve nedávno; má málo záhybů {plis} a nemá patky.
+- typ: odstavec
+  de: |-
+    Le Veston est une espece de veste de nouvelle datte ; il est à basques très-courtes, & il a de petites pattes, au haut desquelles est communément l'ouverture de la poche ; on s'en sert volontiers par-dessous la redingotte ci-après.
+  cs: |-
+    Krátká vesta je druh vesty nového data; má velmi krátké šosy {basques} a malé patky, nad nimiž bývá otvor kapsy; s oblibou se nosí pod redingotem, o němž bude řeč dále.
+- typ: nadpis
+  uroven: 2
+  de: LA REDINGOTTE.
+  cs: REDINGOT {Redingotte}.
+- typ: odstavec
+  de: |-
+    La Pl. 8. Fig. II. représente la trace des piéces de la Redingotte, vêtement qui n'est pas bien ancien en France ; il tire son origine d'Angleterre ; nous l'avons adopté, & il est maintenant très-commun parmi nous : l'expression Angloise que nous avons francisée, est Ridinchood, qui signifie habit ou manteau pour monter à cheval, dont nous avons formé le mot Redingotte. Cet habit est une espece de manteau à manches, garni de boutons & boutonnieres jusqu'à la ceinture.
+  cs: |-
+    [[tab-08|Tab. 8]], obr. II představuje rozkreslení {trace} dílů redingotu, oděvu, který ve Francii není příliš starý; pochází z Anglie, převzali jsme ho a dnes je u nás velmi rozšířený. Anglický výraz, který jsme pofrancouzštili, zní *Ridinchood* a znamená kabát nebo plášť k jízdě na koni; z něho jsme utvořili slovo *Redingotte*.[^1] Tento oděv je jakýsi plášť s rukávy, opatřený knoflíky a knoflíkovými dírkami až k pasu.
+- typ: odstavec
+  de: |-
+    On la construit de drap ou autre étoffe forte & de résistance ; on l'a tracée ici dans deux aunes & demie de drap de quatre tiers de large.
+  cs: |-
+    Šije se ze sukna {drap} nebo jiné silné a odolné látky; zde je rozkreslen do dvou a půl lokte {aunes} sukna o šířce čtyř třetin lokte.
+- typ: seznam
+  de:
+  - a, Les deux devants.
+  - b, Les deux derrieres.
+  - cc, Les quatre quartiers de manches.
+  - dd, Les quatre quartiers de parements.
+  - ff, Le parementage (∗).
+  - n, Le colet.
+  - m, La rotonne (∗∗).
+  cs:
+  - a, oba přední díly.
+  - b, oba zadní díly.
+  - cc, čtyři díly rukávů.
+  - dd, čtyři díly manžet {parements}.
+  - ff, podsádka {parementage} (∗).
+  - n, límec {colet}.
+  - m, pelerínka {rotonne} (∗∗).
+- typ: odstavec
+  de: |-
+    Le droit fil exprimé dans la note ci-dessous, dont il sera souvent question par la suite, est une bande de grosse toile qu'on place en certains endroits, entre l'étoffe & la doublure, pour leur donner de la fermeté.
+  cs: |-
+    Výztužný proužek {droit fil}, zmíněný v poznámce níže, o němž bude dále často řeč, je pruh hrubého plátna, který se na některých místech vkládá mezi vrchní látku a podšívku {doublure}, aby jim dodal pevnost.
+- typ: odstavec
+  de: Dans la Pl. 4. Fig. D, est représenté un François en redingotte.
+  cs: Na [[tab-04|tab. 4]], obr. D je vyobrazen Francouz v redingotu.
+- typ: odstavec
+  de: |-
+    (∗) Parementer. Le parementage est un morceau de l'étoffe du dessus, que l'on coud au lieu de doublure, un droit fil entre deux dans certains endroits, pour les fortifier, quand le reste n'est point doublé : il sert ici à border le bas de la redingotte qu'on ne double pas.
+  cs: |-
+    (∗) Podsadit {Parementer}. Podsádka je kus vrchní látky, který se na některých místech přišívá místo podšívky, s výztužným proužkem mezi oběma vrstvami, aby je zpevnil, když zbytek oděvu podšitý není; zde slouží k olemování dolního okraje redingotu, který se nepodšívá.
+- typ: odstavec
+  de: |-
+    (∗∗) La Rotonne est une espece de colet large tombant sur les épaules au dessous du véritable colet.
+  cs: |-
+    (∗∗) Pelerínka {Rotonne} je druh širokého límce, který splývá na ramena pod vlastním límcem.
+poznamky:
+- n: 1
+  text: |-
+    Garsaultova etymologie „Ridinchood“ je zkomolená; slovo pochází z angl. *riding coat*, jezdecký kabát.

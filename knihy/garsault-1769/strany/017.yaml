@@ -1,0 +1,108 @@
+id: '017'
+list: '17'
+strana: recto
+sken: 23
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: VESTE.
+  cs: VESTA.
+- typ: seznam
+  de:
+  - aa, Les deux devants.
+  - bb, Les deux derrieres.
+  - cc, Les quatre quartiers de manches.
+  - d, Les deux pattes.
+  cs:
+  - aa, oba přední díly.
+  - bb, oba zadní díly.
+  - cc, čtyři díly rukávů.
+  - d, obě patky.
+- typ: nadpis
+  uroven: 3
+  de: CULOTTE.
+  cs: KALHOTY.
+- typ: seznam
+  de:
+  - 1, Les deux devants.
+  - 2, Les deux derrieres.
+  - 3, Les deux pieces de la ceinture.
+  - 4, La petite patte de devant.
+  cs:
+  - 1, oba přední díly.
+  - 2, oba zadní díly.
+  - 3, oba díly pásku {ceinture}.
+  - 4, malá přední patka.
+- typ: odstavec
+  de: |-
+    On ajoute un bord de col de quatre à cinq lignes de large quand il est redoublé autour du haut du justaucorps & de la veste, pour les border & fortifier ; on ajoute aussi à la culotte une petite sous-patte pour border la poche en travers. Ces morceaux sont si peu de chose, qu'on ne les met pas ici en ligne de compte ; on les trouvera par-tout dans le déchet.
+  cs: |-
+    Kolem horního okraje justaucorpsu a vesty {veste} se přidává ještě lemovka krku {bord de col}, po přeložení široká čtyři až pět čárek {lignes}, aby je olemovala a zpevnila; ke kalhotám {culotte} se také přidává malá podpatka {sous-patte} k olemování příčné kapsy. Tyto kousky jsou tak nepatrné, že je zde nezapočítáváme; najdou se kdekoli v odpadu.
+- typ: odstavec
+  de: |-
+    Quand la culotte est à pont, c'est-à-dire, fermée par devant, on y ajoute trois pieces, pour l'intelligence desquelles voyez sa description à la fin du Chapitre neuvieme, celle de la culotte de peau, & la Pl. 4, Fig. F.
+  cs: |-
+    Mají-li kalhoty padací klapku {à pont}, tj. jsou-li vpředu zavřené, přidávají se k nim tři díly; k jejich pochopení viz popis těchto kalhot na konci deváté kapitoly, popis kožených kalhot a [[tab-04|tab. 4]], obr. F.
+- typ: odstavec
+  de: |-
+    Nota. Pour que la culotte n'ait ni trop, ni trop peu de fond, on prend un des devants taillés, on le pose sur les derrieres ; on prend un fil ou une ficelle, dont on met un bout à l'entre-jambe, comme centre ; on porte l'autre bout, ayant de la craye à la main, au côté où sera la poche en long ; alors la ficelle tendue, on trace avec la craie sur le derriere, une portion de cercle qui marquera la juste proportion du fond.
+  cs: |-
+    Poznámka. Aby kalhoty neměly ani příliš velký, ani příliš malý sed {fond}, vezme se jeden z vystřižených předních dílů a položí se na zadní díly; vezme se nit nebo provázek, jeden jeho konec se přiloží do rozkroku jako střed a druhý konec se s křídou v ruce přenese na bok, kde bude svislá kapsa {poche en long}; s napnutým provázkem se pak křídou narýsuje na zadní díl oblouk, který vyznačí správnou míru sedu.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    L'Habit complet en Velours, ou autres étoffes étroites, d'une demi-aune de large, tracé dans neuf aunes de long, Pl. 7, Fig. II. & deuxieme II.
+  cs: |-
+    Úplný oblek ze sametu nebo jiných úzkých látek o šířce půl lokte, rozkreslený na délku devíti loktů, tab. 7, obr. II a druhý obr. II.
+- typ: odstavec
+  de: |-
+    Ces deux Figures représentent une piece d'étoffe étroite de demi-aune de large & de neuf aunes de long ; on l'a séparée sur sa longueur, ce qui ne doit pas être ; mais on y a été contraint, parce quelle n'auroit pas pu tenir dans la Planche en un seul morceau : supposant donc qu'elle est de toute sa longueur pliée en deux.
+  cs: |-
+    Tyto dva obrázky představují kus {piece} úzké látky široký půl lokte a dlouhý devět loktů; na obrázku jsme ho po délce rozdělili, což by se nemělo, ale byli jsme k tomu nuceni, protože by se na tabuli v jednom kuse nevešel.[^1] Předpokládejme tedy, že je po celé délce přeložený napůl.
+- typ: nadpis
+  uroven: 3
+  de: JUSTAUCORPS.
+  cs: JUSTAUCORPS.
+- typ: seznam
+  de:
+  - aa, Les deux devants.
+  - bb, Les deux derrieres.
+  - cc, Les quatre quartiers de manches.
+  - dd, Les quatre quartiers de parements.
+  - e, Les deux pattes.
+  - f, Les deux chanteaux de devant.
+  - 'f:, Les deux chanteaux de derriere.'
+  - g, Les deux crans.
+  cs:
+  - aa, oba přední díly.
+  - bb, oba zadní díly.
+  - cc, čtyři díly rukávů.
+  - dd, čtyři díly manžet {parements}.
+  - e, obě patky {pattes}.
+  - f, oba přední nástavky {chanteaux}.
+  - 'f:, oba zadní nástavky.'
+  - g, obě vsadky {crans}.
+- typ: nadpis
+  uroven: 3
+  de: VESTE.
+  cs: VESTA.
+- typ: seznam
+  de:
+  - hh, Les deux devants.
+  - i, Les deux pattes.
+  - l, Les deux basques de derriere.
+  - mm, Les quatre bouts de manches en amadis.
+  cs:
+  - hh, oba přední díly.
+  - i, obě patky.
+  - l, oba zadní šosy {basques}.
+  - mm, čtyři těsné konce rukávů {en amadis}.[^2]
+poznamky:
+- n: 1
+  text: |-
+    „parce quelle“ – tisková chyba za „parce qu'elle“, v přepisu ponecháno.
+- n: 2
+  text: |-
+    Rukávy *en amadis*: těsné, zapínané konce rukávů vesty, které vyčnívaly zpod manžet justaucorpsu (podle rukávů v opeře *Amadis* J.-B. Lullyho, 1684).

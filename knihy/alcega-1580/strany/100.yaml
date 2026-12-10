@@ -1,0 +1,20 @@
+id: '100'
+list: '[53] r'
+strana: recto
+sken: 100
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo y sotana de paño ✠ bx |bb|
+  cs: Plášť {Manteo} a sutana {sotana} ze sukna (bx = 9 var | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-100.jpg
+  popis: |-
+    Střihový plán pláště duchovního a sutany ze sukna širokého 2 vary (spotřeba 9 var). Vlevo tělo pláště s předním dílem přeloženým pod zadní (A; tečkovaně výkroj průkrčníku, délka „bQQQ“ = 1 3/4 vary), uprostřed boční klín pláště (A, B) a pod ním přířezy (t, QQQ, S); vpravo díly sutany – zadní díl, přední díly, rukávy a límce (B, m, tt, t, QQQ, S, délky „bQQQ“, „bQ“, „bo“). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo y sotana de paño, se a de entender, que la delantera del manteo esta doblada debaxo la trasera, y demas de los largos del manteo sale por el lomo del paño las mangas de la sotana, y la espalda, y por las orillas salen los delanteros, y camas. Y entre la manga y los delanteros salen los collares. Y lleua de rueda esta sotana mas de diez y nueue palmos, y viene a pelo, y las camas enteras. A se de aduertir, que del paño que esta en el lomo encima la espalda, se desdoblara, y dello se echaran los cuchillos traseros, y antes que se haga la sacadura del cabeçon en el manteo se desdoblara, y porna la delantera encima, y la trasera debaxo, y ansi saldra todo pelo abaxo, y las camas del manteo salen enteras, como esta figurado por esta traça.
+  cs: |-
+    Při stříhání tohoto pláště a sutany ze sukna je třeba rozumět, že přední díl pláště je přeložen pod zadní díl. Kromě délek pláště vycházejí u přehybu sukna rukávy sutany a zadní díl a u okrajů látky přední díly a boční klíny. Mezi rukávem a předními díly vycházejí límce. Sutana má v obvodu {rueda} přes devatenáct dlaní {palmos}, jde po vlasu a boční klíny jsou celé. Je třeba upozornit, že sukno, které je u přehybu nad zadním dílem, se rozloží a udělají se z něho zadní klíny {cuchillos}; a dříve než se na plášti udělá výkroj průkrčníku {sacadura del cabeçon}, sukno se rozloží a přední díl se položí nahoru a zadní dolů. Tak vyjde všechno vlasem dolů a boční klíny pláště budou celé, jak je v tomto střihu vyobrazeno.

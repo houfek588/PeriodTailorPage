@@ -1,0 +1,20 @@
+id: '123'
+list: '65'
+strana: verso
+sken: 123
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Balandran de paño. ✠ Vtt |btt|
+  cs: Balandrán {Balandran} ze sukna (Vtt = 5 2/3 vary | btt = 1 2/3 vary)
+- typ: obrazek
+  soubor: traca-123.jpg
+  popis: |-
+    Střihový plán balandránu ze sukna širokého 1 2/3 vary (spotřeba 5 2/3 vary), sukno přeložené podélně. Krátký plášť s předním dílem přeloženým přes zadní (A, A; šifra bt = 1 1/3 vary, délka; třikrát), mezi nimi tečkovaně vyznačená kápě (s, Q, QQQ), u ní přední díly a jejich klíny (B), vpravo u okrajů látky boční klíny (B; m, sb). Další šifry: s, o. Šrafované plošky jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este balandran de paño, se a de entender, que la delantera del herreruelo esta doblada sobre la trasera, y demas de los largos del herreruelo sale por el lomo la capilla, y los quartos delanteros, y vnos cuchillos que lleuan los dichos quartos delanteros, y de la parte de las orillas salen las camas enteras. A se de aduertir, que los quartos delanteros se an de pegar en el herreruelo por los hombros y costados, y el herreruelo queda del mismo largor, que los quartos delanteros, y algunos dexan el herreruelo mas corto por los lados, que los quartos, lo qual se hara a la voluntad del dueño para quien vuiere de ser el dicho balandran, y de opinion de muchos es, que vaya el herreruelo, y los quartos delanteros de vna misma largura, como esta figurado por esta traça. Lleua de largo este balandran bara y tercia.
+  cs: |-
+    Ke stříhání tohoto balandránu ze sukna je třeba vědět, že přední díl {delantera} krátkého pláště {herreruelo} je přeložen přes zadní {trasera}. Kromě délek krátkého pláště vychází u přehybu {lomo} kápě {capilla}, přední díly {quartos delanteros} a klíny {cuchillos} těchto předních dílů a u okrajů látky {orillas} boční klíny {camas} vcelku. Je třeba upozornit, že přední díly se ke krátkému plášti přišijí v ramenou a po bocích a krátký plášť zůstane stejně dlouhý jako přední díly. Někteří nechávají krátký plášť po stranách kratší než přední díly; to se udělá podle přání nositele, pro něhož má balandrán být. Mnozí však soudí, že krátký plášť a přední díly mají být stejně dlouhé, jak je zakresleno v tomto střihu. Balandrán je dlouhý varu a třetinu.

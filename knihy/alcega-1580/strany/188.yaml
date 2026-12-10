@@ -1,0 +1,147 @@
+id: '188'
+list: '99'
+strana: verso
+sken: 188
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Tabla de faldellines de mugeres.
+  cs: Tabulka ženských spodních sukní {faldellines}
+- typ: odstavec
+  de: |-
+    En estas casas de letras escolasticas hallaran todas las anchuras de telas que quisieren buscar
+  cs: |-
+    V těchto políčkách psaných kurzívou najdete všechny šíře látek, které budete chtít vyhledat.
+- typ: tabulka
+  de:
+  - - Largo de faldellines.
+    - Ancho de cadera.
+    - medida de ruedo.
+    - dos tercias
+    - tres quartas
+    - siete ochauas
+    - Vna bara
+    - bara y ochaua.
+    - bara y quarta
+    - bara y tres ochauas.
+    - bara y media.
+    - bara y cinco ochaua
+    - bara y tres quartas.
+    - bara y siete ochauas
+    - dos baras.
+    - dos baras y ochaua
+  - - bara y sesma.
+    - bara y sesma.
+    - 4. baras y 3. quar.
+    - seys baras
+    - cinco baras e tercia.
+    - quatro baras e dos tercias
+    - quatro baras
+    - tres baras y dos tercias.
+    - tres baras e vna quarta.
+    - tres baras
+    - dos baras e dos tercias
+    - dos baras y media.
+    - dos baras e vna tercia.
+    - dos baras y sesma.
+    - dos baras
+    - dos baras menos ochaua.
+  - - bara y quarta
+    - bara y quarta.
+    - cinco baras y quarta.
+    - siete baras
+    - seys baras y tercia
+    - cinco baras y tercia.
+    - quatro baras y dos tercias
+    - quatro baras y quarta
+    - quatro baras menos ochaua.
+    - tres baras y media
+    - tres baras e vna sesma
+    - tres baras.
+    - dos baras y dos tercias.
+    - dos baras y media.
+    - dos baras y tercia
+    - dos baras y quarta
+  - - bara y tercia.
+    - bara y quarta
+    - 5. baras y 2. tercias.
+    - siete baras y media
+    - seys baras y dos tercias
+    - cinco baras y tres quartas
+    - cinco baras
+    - quatro baras y media.
+    - quatro baras.
+    - tres baras y tres quartas
+    - tres baras y tercia.
+    - tres baras y ochaua.
+    - tres baras menos sesma.
+    - dos baras y dos tercias.
+    - dos baras y media.
+    - dos baras y tercia.
+  cs:
+  - - Délka spodních sukní
+    - Šíře v bocích
+    - Míra obvodu
+    - Dvě třetiny vary
+    - Tři čtvrtě vary
+    - Sedm osmin vary
+    - Jedna vara
+    - Vara a osmina
+    - Vara a čtvrt
+    - Vara a tři osminy
+    - Vara a půl
+    - Vara a pět osmin
+    - Vara a tři čtvrtě
+    - Vara a sedm osmin
+    - Dvě vary
+    - Dvě vary a osmina
+  - - vara a šestina
+    - vara a šestina
+    - čtyři vary a tři čtvrtě
+    - šest var
+    - pět var a třetina
+    - čtyři vary a dvě třetiny
+    - čtyři vary
+    - tři vary a dvě třetiny
+    - tři vary a čtvrt
+    - tři vary
+    - dvě vary a dvě třetiny
+    - dvě vary a půl
+    - dvě vary a třetina
+    - dvě vary a šestina
+    - dvě vary
+    - dvě vary bez osminy
+  - - vara a čtvrt
+    - vara a čtvrt
+    - pět var a čtvrt
+    - sedm var
+    - šest var a třetina
+    - pět var a třetina
+    - čtyři vary a dvě třetiny
+    - čtyři vary a čtvrt
+    - čtyři vary bez osminy
+    - tři vary a půl
+    - tři vary a šestina
+    - tři vary
+    - dvě vary a dvě třetiny
+    - dvě vary a půl
+    - dvě vary a třetina
+    - dvě vary a čtvrt
+  - - vara a třetina
+    - vara a čtvrt
+    - pět var a dvě třetiny
+    - sedm var a půl
+    - šest var a dvě třetiny
+    - pět var a tři čtvrtě
+    - pět var
+    - čtyři vary a půl
+    - čtyři vary
+    - tři vary a tři čtvrtě
+    - tři vary a třetina
+    - tři vary a osmina
+    - tři vary bez šestiny
+    - dvě vary a dvě třetiny
+    - dvě vary a půl
+    - dvě vary a třetina

@@ -1,0 +1,23 @@
+id: '109'
+list: '58'
+strana: recto
+sken: 109
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa española de seda. ✠ bx |tt|
+  cs: Španělský svrchní šat {Ropa española} z hedvábí (bx = 9 var | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-109.jpg
+  popis: |-
+    Střihový plán španělského svrchního šatu z hedvábí širokého 2/3 vary (spotřeba 9 var), hedvábí přeložené napříč. Zleva přední díly (A, šifra btt = 1 2/3 vary, délka), rukávy (A, bt = 1 1/3 vary), zadní díl (B, btt) a klíny (B); malé dílky (o) jsou límce. Další šifry: b, m, s, t, tt, o. Šrafované plošky jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de seda es necessario doblar la seda a lo ancho poniendo la mitad de las baras sobre la otra mitad a pelo y labor si es damasco, y de la parte nuestra mano yzquierda se cortaran los quartos delanteros, y luego se cortaran las mangas, y encima dellas se cortara la espalda desta ropa, y en el costado de la espalda salen los cuchillos para la misma espalda, y encima de los quartos delanteros, y junto a las mangas salen los cuchillos que lleuan los delanteros, y debaxo destos cuchillos salen los collares. Puede esta ropa abotonarse hasta abaxo, y el collar desta ropa es alto, como parece. Y a se de aduertir, que si quisieren aforrar el cuello desta ropa de la misma seda, se sacara vna quarta mas para el aforro dicho. Y estas ropas requieren quedar anchas de todo, por causa de que de inuierno se suelen aforrar.
+  cs: |-
+    Ke stříhání tohoto svrchního šatu z hedvábí je nutné přeložit hedvábí napříč tak, že se polovina var položí na druhou polovinu, po vlasu a po vzoru, je-li to damašek. Po naší levé ruce[^1] se ustřihnou přední díly {quartos delanteros}, pak rukávy a nad nimi zadní díl {espalda} tohoto šatu; po boku zadního dílu vycházejí klíny {cuchillos} pro tentýž zadní díl, nad předními díly a vedle rukávů klíny, které patří k předním dílům, a pod těmito klíny límce. Tento šat se může zapínat na knoflíky až dolů a jeho límec je vysoký, jak je vidět. Je třeba upozornit, že chtějí-li límec tohoto šatu podšít týmž hedvábím, vezme se na tu podšívku o čtvrt [vary] víc. Takové šaty musí zůstat všude volné, protože se v zimě obvykle podšívají.
+poznamky:
+- n: 1
+  text: V tisku chybí „de“ („de la parte [de] nuestra mano“).

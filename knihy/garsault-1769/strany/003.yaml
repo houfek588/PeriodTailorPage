@@ -1,0 +1,38 @@
+id: '003'
+list: '3'
+strana: recto
+sken: 9
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    viendra l'Art du Tailleur d'habits d'homme, terminé par la façon de la Culotte de peau ; puis le Tailleur de Corps de femme & enfants ; ensuite l'Art de la Couturiere, & la Marchande de Modes pour la partie des vêtements qu'elle construit.
+  cs: |-
+    přijde umění krejčího mužských oděvů, zakončené zhotovením kožených kalhot {Culotte de peau}; po něm šněrovačkář {Tailleur de Corps} pro ženy a děti; dále umění švadleny {Couturiere} a modistka {Marchande de Modes}, pokud jde o tu část oděvů, kterou zhotovuje.
+- typ: odstavec
+  de: |-
+    On verra que non-seulement à cause de l'intime liaison que ces Arts ont naturellement ensemble en qualité de vêtemens, mais encore par le peu d'étendue de la plûpart, dont la partie plus considérable est celle du Tailleur, il convenoit mieux de les rassembler en un seul ouvrage, que d'en faire autant de petits Traités séparés.
+  cs: |-
+    Ukáže se, že nejen pro úzkou souvislost, kterou mají tato umění přirozeně mezi sebou jakožto umění oděvní, ale i pro malý rozsah většiny z nich – nejrozsáhlejší částí je umění krejčího – bylo lépe shrnout je do jediného díla, než z nich dělat tolik samostatných drobných pojednání.
+- typ: odstavec
+  de: |-
+    Pour parvenir à connoître mieux ce qui concerne les anciens habillements François, on a eu recours à M. Jolly, Bibliothécaire du Roi, Garde des Desseins de sa Bibliotheque de Paris, qui a eu la bonté d'en communiquer nombre de très-précieux sur cette matiere. Pour tout le reste on a consulté des Artistes versés & consommés dans leurs Arts. Le sieur Bertrand, Tailleur pour homme, rue Comtesse d'Artois ; le sieur Carlier, Boursier-Culottier, rue des Cordeliers, près la Fontaine ; le sieur Vacquert, Tailleur de Corps pour femmes & enfans, rue S. Honoré, vis-à-vis l'Opéra, chez un Chandelier, à côté de la tête noire ; Madame Luc, ci-devant Couturiere de Madame la Princesse de Carignan, rue Cassette, vis-à-vis la rue Carpentier ; Mademoiselle du Buquoy Marchande de Modes dans l'Abbaye S. Germain-des-Prés.
+  cs: |-
+    Abychom lépe poznali vše, co se týká starých francouzských oděvů, obrátili jsme se na pana Jollyho, královského knihovníka a strážce sbírky kreseb jeho pařížské knihovny, který byl tak laskav, že nám poskytl řadu velmi vzácných kreseb k této látce. Ve všem ostatním jsme se radili s mistry zběhlými a dokonale zkušenými ve svém umění. Jsou to: pan Bertrand, krejčí mužských oděvů, ulice Comtesse d'Artois; pan Carlier, vačkář-kalhotář, ulice des Cordeliers u kašny; pan Vacquert, šněrovačkář pro ženy a děti, ulice Saint-Honoré naproti Opeře, u svíčkaře vedle domu U Černé hlavy; paní Lucová, dříve švadlena Její Jasnosti kněžny de Carignan, ulice Cassette naproti ulici Carpentier; slečna du Buquoy, modistka v opatství Saint-Germain-des-Prés.
+- typ: odstavec
+  de: |-
+    On a peu profité d'ailleurs de quelques ouvrages qu'on a découverts, dont un imprimé en 1671 qui a pour titre : le Tailleur sincere, par Benoit Boulay, Maître Tailleur, au fauxbourg S. Germain, dédié à sa Communauté. Ce livre est composé d'un avis très-court qui renvoye le Lecteur à 50 planches en taille-douce qui contiennent 108 coupes d'habits pour tous états & conditions, jusqu'à un habit de pauvre, celui du Pape, du grand Turc, &c. le tout sans aucune explication. Les habits de son tems ne ressembloient pas à ceux du nôtre ; ainsi on ne peut tirer grand profit de ce livre ; on citera seulement dans l'article de la Coupe une remarque extraite de son avis qu'on a cru mériter quelque considération.
+  cs: |-
+    Jinak jsme jen málo vytěžili z několika spisů, které jsme objevili. Jeden z nich vyšel tiskem roku 1671 pod názvem *Le Tailleur sincere* (Poctivý krejčí); sepsal jej Benoît Boulay, mistr krejčí na předměstí Saint-Germain, a věnoval jej svému cechu. Kniha sestává z velmi krátkého úvodního slova, které čtenáře odkazuje na 50 mědirytinových tabulí se 108 střihy oděvů pro všechny stavy a postavení, až po oděv chudáka, papeže, tureckého sultána atd., vše bez jakéhokoli výkladu. Oděvy jeho doby se našim nepodobaly, a proto z této knihy nelze mnoho vytěžit; jen [[015|ve stati o stříhání]] uvedeme jednu poznámku z jeho úvodu, která se nám zdála hodna pozornosti.
+- typ: odstavec
+  de: |-
+    En 1720 un particulier nommé de Cay, présenta à l'Académie des Sciences de Paris, une nouvelle maniere de tailler un justaucorps qu'il avoit imaginé : son justaucorps n'étoit composé que de 6 piéces, au lieu de 22 dont il dit que les habits étoient composés de son tems. Cette invention a des inconvénients qui sont cause qu'elle n'a eu aucune suite : elle est insérée avec estampe dans le quatrieme tome des Machines de l'Académie.
+  cs: |-
+    Roku 1720 předložil jistý soukromník jménem de Cay pařížské Akademii věd nový způsob stříhání justaucorpsu, který vymyslel: jeho justaucorps se skládal jen ze 6 dílů místo z 22, z nichž se podle jeho slov skládaly kabáty jeho doby. Tento vynález má nedostatky, pro které se neujal; je otištěn i s rytinou ve čtvrtém svazku akademické sbírky *Machines* (Stroje).
+- typ: odstavec
+  de: |-
+    En 1734 parut un petit Livre sous le titre de Tarif des Marchands Frippiers-Tailleurs-Tapissiers, &c. propre à déterminer la quantité d'étoffe nécessaire pour en doubler ou en couvrir d'autres, par M. Rollin, Expert-Ecrivain-Juré. C'est une liste disposée en colonnes comme le Livre des Comptes faits de Barrême, avant laquelle on voit une Table qui peut servir à mesurer la largeur des étoffes avec le pied de Roi, dans le cas où on n'auroit point d'aune ; comme cette Table est courte, on la trouvera transcrite à l'article des Etoffes.
+  cs: |-
+    Roku 1734 vyšla knížka pod názvem *Tarif des Marchands Frippiers-Tailleurs-Tapissiers, &c.* (Sazebník pro obchodníky se starým šatstvem, krejčí, čalouníky atd.), určená ke stanovení množství látky potřebného k podšití nebo potažení jiných látek; sepsal ji pan Rollin, přísežný znalec písma a účtů. Je to seznam uspořádaný do sloupců jako Barrêmova kniha hotových výpočtů (*Livre des Comptes faits*); předchází mu tabulka, podle níž lze měřit šíři látek královskou stopou {pied de Roi}, nemáme-li po ruce loket {aune}. Protože je tato tabulka krátká, najde ji čtenář přepsanou [[008|ve stati o látkách]].

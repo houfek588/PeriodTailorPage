@@ -1,0 +1,21 @@
+id: 059
+list: '32'
+strana: recto
+sken: 59
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa y sayo de raxa. ✠ Vm. |btt|
+  cs: |-
+    Plášť {Capa} a kabát {sayo} z raše {raxa} (Vm. = 5 1/2 vary | btt = 1 2/3 vary)
+- typ: obrazek
+  soubor: traca-059.jpg
+  popis: |-
+    Střihový plán pláště a kabátu na raši široké 1 2/3 vary (spotřeba 5 1/2 vary); přední polovina pláště je přeložená přes zadní. Vlevo díl pláště (šifra bQ = vara a čtvrt – délka pláště, na dvou stranách; v levém dolním rohu výkroj krku, tečkovaná čára, písmena A a tečkovaná svislá čára), pod obloukem kápě (tt, t, otočené Q), zadní díl (mmQ, S) a rukáv (QQQ, mo, Q), vpravo přední díly a vějířovité šosy kabátu (QQQ, mm, Sb, t, S). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este sayo y capa de cinco baras y media, se entendera, que esta doblada la delantera de la capa sobre la trasera, y demas de los largos de la capa salen por el lomo desta raxa capilla de capa, y espalda, y mangas, y faldamentos delanteros, y de las orillas, salen camas, y quartos, y faldamentos traseros, y en los medios quedan recados para este vestido.
+  cs: |-
+    Při stříhání tohoto kabátu a pláště z pěti var a půl se rozumí, že přední díl pláště je přeložen přes zadní a že vedle délek pláště vychází v přehybu {lomo} tohoto raše kápě {capilla} pláště, zadní díl, rukávy a přední šosy {faldamentos}; od okrajů látky {orillas} vycházejí boční klíny {camas}, přední díly {quartos} a zadní šosy a ve zbytcích mezi díly {medios} zůstávají drobné díly {recados} pro tento oděv.

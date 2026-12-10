@@ -1,0 +1,100 @@
+id: 018
+list: '18'
+strana: verso
+sken: 24
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: CULOTTE.
+  cs: KALHOTY.
+- typ: seznam
+  de:
+  - n, Les deux devants.
+  - o, Les deux derrieres.
+  cs:
+  - n, oba přední díly.
+  - o, oba zadní díly.
+- typ: odstavec
+  de: |-
+    On ne voit point ici à la veste ni derrieres ni manches, parce qu'on ne fait presque jamais ces parties de la même étoffe du dessus, non-seulement au velours, mais aux étoffes d'or ou d'argent, & très-rarement à celles de soie. Au velours, parce qu'il feroit perpétuellement remonter l'habit ; aux étoffes d'or, d'argent & de soie, pour en épargner le prix, & attendu qu'il est inutile de les employer où elles ne se voyent point ; on met au dos & aux manches de toutes ces vestes quelque autre étoffe de moindre valeur, comme toile, futaine, bazin, &c. Ces vestes ont alors ce que les Tailleurs appellent les défauts ; on ajoute seulement des bouts de manches en amadis de l'étoffe du dessus, & les basques de derriere, parce que ces parties sont visibles.
+  cs: |-
+    U vesty {veste} tu nejsou zadní díly ani rukávy, protože tyto části se téměř nikdy nedělají z téže vrchní látky – nejen u sametu, ale ani u zlatohlavu či stříbrohlavu {étoffes d'or ou d'argent}, a jen velmi zřídka u hedvábných látek. U sametu proto, že by kabát po vestě neustále vyjížděl nahoru; u zlatých, stříbrných a hedvábných látek kvůli úspoře, a protože je zbytečné dávat je tam, kde nejsou vidět. Na záda a rukávy všech takových vest se dává nějaká jiná, levnější látka, jako plátno {toile}, barchet {futaine}, bazin {bazin} atd. Takové vesty mají potom to, čemu krejčí říkají podřadné díly {défauts}; z vrchní látky se přidávají jen těsné konce rukávů {en amadis} a zadní šosy, protože tyto části jsou vidět.
+- typ: nadpis
+  uroven: 2
+  de: L'Habit complet séparé. Planche 7, Figures III, IV & V.
+  cs: Úplný oblek po částech. Tabule 7, obrázky III, IV a V.
+- typ: odstavec
+  de: |-
+    Ces trois figures représentent en étoffes larges, les traces d'un justaucorps seul, d'une veste seule, & d'une culotte seule, en drap de quatre tiers ; le justaucorps est fait en deux aunes, la veste en une aune, la culotte en une demi aune.
+  cs: |-
+    Tyto tři obrázky představují v široké látce rozkreslení {traces} samotného justaucorpsu, samotné vesty a samotných kalhot {culotte} ze sukna o šířce čtyř třetin lokte; justaucorps se vejde do dvou loktů {aunes}, vesta do jednoho lokte, kalhoty do půl lokte.
+- typ: nadpis
+  uroven: 2
+  de: LE JUSTAUCORPS seul, Fig. III.
+  cs: SAMOTNÝ JUSTAUCORPS, obr. III.
+- typ: seznam
+  de:
+  - AA, Les deux devants.
+  - BB, Les deux derrieres.
+  - CC, Les quatre quartiers de manches.
+  - DD, Les quatre quartiers de parements.
+  - E, Les deux pattes.
+  - F, Les deux chanteaux de derriere.
+  - G, Les deux chanteaux de devant.
+  - H, Les deux crans.
+  cs:
+  - AA, oba přední díly.
+  - BB, oba zadní díly.
+  - CC, čtyři díly rukávů.
+  - DD, čtyři díly manžet {parements}.
+  - E, obě patky {pattes}.
+  - F, oba zadní nástavky {chanteaux}.
+  - G, oba přední nástavky.
+  - H, obě vsadky {crans}.
+- typ: nadpis
+  uroven: 2
+  de: LA VESTE seule, Fig. IV.
+  cs: SAMOTNÁ VESTA, obr. IV.
+- typ: seznam
+  de:
+  - a, Les deux devants.
+  - b, Les deux derrieres.
+  - c, Les quatre quartiers de manches.
+  - d, Les deux pattes.
+  cs:
+  - a, oba přední díly.
+  - b, oba zadní díly.
+  - c, čtyři díly rukávů.
+  - d, obě patky.
+- typ: nadpis
+  uroven: 2
+  de: LA CULOTTE seule, Fig. V.
+  cs: SAMOTNÉ KALHOTY, obr. V.
+- typ: seznam
+  de:
+  - 1, Les deux devants.
+  - 2, Les deux derrieres.
+  - 3, Les deux pieces de la ceinture.
+  cs:
+  - 1, oba přední díly.
+  - 2, oba zadní díly.
+  - 3, oba díly pásku {ceinture}.
+- typ: odstavec
+  de: |-
+    En velours ou étoffe étroite, pour le justaucorps, six aunes ; pour la veste, une aune, à cause des défauts. Voyez le titre Veste & culotte, ci-après. Pour la culotte, une aune & demie.
+  cs: |-
+    V sametu nebo jiné úzké látce: na justaucorps šest loktů; na vestu jeden loket, protože má podřadné díly (viz níže oddíl *Vesta a kalhoty*); na kalhoty loket a půl.
+- typ: odstavec
+  de: Dans la Pl. 4, Fig. E est représenté un François en habit complet.
+  cs: Na [[tab-04|tab. 4]], obr. E je vyobrazen Francouz v úplném obleku {habit complet}.
+- typ: nadpis
+  uroven: 2
+  de: LE SURTOUT ET LE VOLANT.
+  cs: SVRCHNÍK {Surtout} A VOLANT {Volant}.
+- typ: odstavec
+  de: |-
+    Le Surtout est proprement un justaucorps de campagne, qui cependant est
+  cs: |-
+    Svrchník je vlastně justaucorps na venkov, který se však

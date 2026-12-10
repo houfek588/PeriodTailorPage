@@ -1,0 +1,25 @@
+id: '141'
+list: '74'
+strana: verso
+sken: 141
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Saya y euera de paño con manga redonda. ✠ Vt |bb|
+  cs: |-
+    Šaty {Saya} a kazajka {cuera} ze sukna s kulatým rukávem (Vt = 5 1/3 vary | bb = 2 vary)[^1]
+- typ: obrazek
+  soubor: traca-141.jpg
+  popis: |-
+    Střih šatů a kazajky ze sukna širokého dvě vary (spotřeba 5 1/3 vary). Vlevo v přehybu přední díl šatů (šifra bm = délka 1 1/2 vary), vpravo zadní díl s vlečkou (bbb = 3 vary), oba s klíny A; mezi nimi kulatý rukáv (sb = 1 1/6 vary, po stranách t a m). V horních rozích drobné díly kazajky a přířezy rukávů (značky ooo, p, s, m), tečkovaná čára naznačuje horní okraj zadního dílu; šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar esta saya y cuera de paño, sera necessario sacar del lomo del paño la delantera y trasera desta saya, y en los medios salen las mangas, y los cuchillos de la falda, y los quartos delanteros de la cuera, y vnas pieças que lleuan las mangas, y en el costado de la falda, sale la espalda de la cuera, y va todo pelo abaxo. Lleua de paño esta saya los largos de trasera y delantera, y mas cinco sesmas, que es por todo cinco baras y tercia, como parece figurado en esta traça, y en los medios del paño ay el demas recado necessario.
+  cs: |-
+    Chceme-li ustřihnout tyto šaty a kazajku ze sukna, je třeba vzít v přehybu {lomo} sukna přední {delantera} a zadní díl {trasera} šatů; ze zbytků mezi díly {medios} vycházejí rukávy, klíny {cuchillos} sukně {falda}, přední díly {quartos delanteros} kazajky a přířezy {pieças} k rukávům, a na boku sukně vychází zadní díl {espalda} kazajky; všechno jde vlasem dolů {pelo abaxo}. Sukna padne na tyto šaty tolik, kolik měří délka zadního a předního dílu, a k tomu pět šestin [vary], celkem tedy pět var a třetina, jak je vyobrazeno v tomto střihu; a ve zbytcích sukna mezi díly jsou ostatní potřebné drobné díly.
+poznamky:
+- n: 1
+  text: |-
+    V nadpisu tisková chyba „euera“ za „cuera“.

@@ -1,0 +1,23 @@
+id: '051'
+list: '28'
+strana: recto
+sken: 51
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa y sayo de paño. bbbo |bb|
+  cs: Plášť {Capa} a kabát {sayo} ze sukna (bbbo = 3 1/8 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-051.jpg
+  popis: |-
+    Střihový plán pláště a kabátu na suknu širokém 2 vary (spotřeba 3 1/8 vary). Vlevo velký půlkruh pláště v přehybu (šifra sb = vara bez šestiny – délka pláště, dvakrát na poloměru a jednou otočeně uprostřed; dole malý půlkruhový výkroj krku, t), vpravo díly kabátu: zadní díl, rukávy, zadní a přední šosy, přední díly a límce (šifry QQQ, mm, tt, t, Q, S, čtení otočených nejisté). Nadpis je bez křížku; šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Del lomo del paño sale la capa, y capilla, y la espalda dal sayo, y por las orillas salen las mangas, y faldamentos traseros y delanteros, y en el medio salen los quartos delanteros y collares, y del paño que queda en los medios, y las despuntaduras se cumplira este vestido de ribete, y todo el demas recado necessario para esta vestido, como parece por este traça, lo qual va todo pelo abaxo.
+  cs: |-
+    Z přehybu {lomo} sukna vychází plášť, kápě {capilla} a zadní díl kabátu; od okrajů látky {orillas} vycházejí rukávy a zadní i přední šosy {faldamentos}, uprostřed vycházejí přední díly a límce. Ze sukna, které zbude ve zbytcích mezi díly {medios}, a z odstřižků {despuntaduras} se tento oděv doplní lemovkou {ribete} a všemi ostatními potřebnými drobnými díly, jak je vidět z tohoto střihu; vše jde vlasem dolů {pelo abaxo}.[^1]
+poznamky:
+- n: 1
+  text: Tiskové chyby „dal sayo“, „esta vestido“ a „este traça“ (místo „del“, „este“, „esta“).

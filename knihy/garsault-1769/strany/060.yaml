@@ -1,0 +1,72 @@
+id: '060'
+list: '60'
+strana: verso
+sken: 66
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE XV.
+  cs: TABULE [[tab-15|XV]].
+- typ: seznam
+  de:
+  - Fig. 1. Derriere de robe de femme coupé.
+  - Fig. 2. Devant de robe de femme coupé.
+  - Fig. 3. Derriere plissé.
+  - Fig. 4. Devant plissé.
+  - Fig. 5. Manchettes d'étoffe à deux rangs.
+  - Fig. 6. Manches.
+  - Compere.
+  - Fig. 7. Manteau de lit coupé.
+  - Fig. 8. Manteau de lit, vu par-dehors.
+  - Fig. 9. Manteau de lit, vu par-dedans.
+  - Fig. 10. Manche d'un derriere de manteau de lit avec sa remonture.
+  - Fig. 11. Un devant de manteau de lit avec ses plis.
+  - Fig. 12. Manteau de lit monté avec les manches en pagode.
+  - Mesure.
+  - Fig. 13. Devant d'un juste.
+  - Fig. 14. Derriere d'un juste.
+  cs:
+  - Obr. 1. Nastříhaný zadní díl ženských šatů {robe}.
+  - Obr. 2. Nastříhaný přední díl ženských šatů.
+  - Obr. 3. Zadní díl složený do záhybů.
+  - Obr. 4. Přední díl složený do záhybů.
+  - Obr. 5. Rukávové volány {Manchettes} z látky ve dvou řadách.
+  - Obr. 6. Rukávy.
+  - Zapínací vsadka {Compere}.
+  - Obr. 7. Nastříhaný ranní kabátek {Manteau de lit}.
+  - Obr. 8. Ranní kabátek zvenčí.
+  - Obr. 9. Ranní kabátek zevnitř.
+  - Obr. 10. Rukáv zadního dílu ranního kabátku s ramenním prodloužením {remonture}.[^1]
+  - Obr. 11. Přední díl ranního kabátku se záhyby.
+  - Obr. 12. Sestavený ranní kabátek s pagodovými rukávy {en pagode}.
+  - Míra {Mesure}.
+  - Obr. 13. Přední díl kabátku {juste}.
+  - Obr. 14. Zadní díl kabátku.
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE XVI.
+  cs: TABULE [[tab-16|XVI]].
+- typ: odstavec
+  de: |-
+    La Vignette représente la boutique de la Marchande de Modes, la maîtresse à son comptoir ; plusieurs filles travaillent à divers ouvrages de modes.
+  cs: |-
+    Viněta {Vignette} představuje krám modistky {Marchande de Modes} s majitelkou u pultu; několik děvčat pracuje na různém módním zboží.
+- typ: seznam
+  de:
+  - Fig. I. Coqueluchon du mantelet coupé.
+  - |-
+    Fig. II. Mantelet coupé. Dans cette même figure est la coupe de la mantille de Cour en lignes ponctuées.
+  - Fig. III. Pellisse coupée.
+  - Fig. IV. Coëffure en papillon sur une tête de carton.
+  cs:
+  - Obr. I. Nastříhaná kapuce {Coqueluchon} pláštíku {mantelet}.
+  - |-
+    Obr. II. Nastříhaný pláštík. Na témž obrázku je tečkovanými čarami vyznačen střih dvorské mantily {mantille de Cour}.
+  - Obr. III. Nastříhaná pelisa {Pellisse}.
+  - Obr. IV. Motýlí účes {Coëffure en papillon} na lepenkové hlavě.
+poznamky:
+- n: 1
+  text: |-
+    Na s. 52 je Obr. 10 popsán jako „un des devants, avec sa remonture“ (přední díl s ramenním prodloužením); na tabuli je vyryt díl s výběžkem d.

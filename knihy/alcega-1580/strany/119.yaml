@@ -1,0 +1,24 @@
+id: '119'
+list: '63'
+strana: verso
+sken: 119
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Fieltro de vna pieça con faldones. ✠ bbbbt |bt|
+  cs: |-
+    Plstěný plášť {Fieltro} z jednoho kusu se šosy {faldones} (bbbbt = 4 1/3 vary | bt = 1 1/3 vary)
+- typ: obrazek
+  soubor: traca-119.jpg
+  popis: |-
+    Střihový plán plstěného pláště z jednoho kusu plsti dlouhého 4 1/3 vary a širokého 1 1/3 vary, rozloženého v jedné vrstvě. Dva velké půlkruhové díly pláště (šifry b, t; po stranách btt = 1 2/3 vary) se švem vzadu, ve dvou protilehlých rozích čtvrtkruhové šosy (m), uprostřed mezi díly kápě s přířezy (t, tt, a, QQQ; čárkovaně vyznačená). Šrafované plošky jsou odpad.
+- typ: odstavec
+  de: |-
+    Cosa ordinaria es, que cada fieltro trae quatro baras y tercia, y tiene de ancho bara y tercia. Y para cortarse este fieltro sin pieças, ni camas, se a de desdoblar, y poner a vna hoja, y cortarlo todo senzillo, sacando de las dos esquinas contrarias los faldones, y y luego se cortara el fieltro con costura por detras, y en los medios ay capilla, y todo recado, y en la capilla lleua vnas pieças.
+  cs: |-
+    Obvykle má každý kus plsti {fieltro} čtyři vary a třetinu na délku a varu a třetinu na šířku. Má-li se tento plstěný plášť ustřihnout bez přířezů {pieças} a bez bočních klínů {camas}, plsť se rozloží do jedné vrstvy {a vna hoja} a stříhá se celá jednoduchá: ze dvou protilehlých rohů se vezmou šosy {faldones}[^1] a potom se ustřihne plášť se švem vzadu. Ve zbytcích mezi díly {medios} je kápě {capilla} a všechny drobné díly {recado}; kápě má přířezy.
+poznamky:
+- n: 1
+  text: V tisku je spojka „y“ zdvojená („los faldones, y / y luego“).

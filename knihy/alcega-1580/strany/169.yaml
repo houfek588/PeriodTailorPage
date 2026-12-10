@@ -1,0 +1,24 @@
+id: '169'
+list: '89'
+strana: verso
+sken: 169
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Vandera de guerra de tafetan. ✠ XXXbbbb |tt|
+  cs: Válečný prapor {Vandera} z taftu {tafetan} (XXXbbbb = 34 var | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-169.jpg
+  popis: |-
+    Nákres sešitého kusu praporu: tři pruhy taftu široké dvě třetiny vary (svisle tt) sešité podél, dohromady dvě vary široké (svisle bb), každý dlouhý bbt (2 1/3 vary); úhlopříčka od rohu k rohu ukazuje, kudy se složené kusy rozstřihnou na trojúhelníky.
+- typ: odstavec
+  de: |-
+    Para cortar esta vandera de treynta y quatro baras, a de lleuar quatro baras y dos tercias, de largo, y de ancho quatro baras y vna quarta. Lo primero se sacaran seys baras de tafetan colorado para la cruz, la qual a de ser colorada de fuerça, y anse de sacar las veynte y ocho baras que quedan, de las colores que el dueño dixere, y si las colores fueren quatro, sacaran siete baras de cada color. Y si las colores fueren tres, sacaran de la vna color las catorze baras, y de las otras dos colores a siete. Y luego se cortaran todos pedaços de a dos baras y vna quarta, demanera, que despues que estè todo hecho pedaços, se coseran de tres en tres los paños, haranse quatro pedaços grandes, y cada pedaço terna tres paños, de suerte que cada paño despues de cosido, terna dos baras de ancho, y dos baras y quarta de largo, y luego se pornan todos juntos el vno sobre otro, y de esquina a esquina se dara vn xabon, y se cortara como esta figurado, y luego se porna la vna mitad sobre la otra, que estè todo hilo con hilo, y traues con traues, y se apuntara muy bien, y en esta mitad debu[xa]ran qualquier obra que quisieren.
+  cs: |-
+    Chceme-li ustřihnout tento prapor ze třiceti čtyř var, musí mít na délku čtyři vary a dvě třetiny a na šířku čtyři vary a čtvrt. Nejprve se vezme šest var červeného taftu na kříž, který musí být nutně červený, a zbývajících osmadvacet var se vezme v barvách, jaké si objednavatel {dueño} určí: budou-li barvy čtyři, vezme se sedm var od každé barvy, budou-li tři, vezme se od jedné barvy čtrnáct var a od ostatních dvou po sedmi. Potom se všechno rozstříhá na kusy po dvou varách a čtvrti; když je všechno rozstříháno, sešijí se pruhy {paños} po třech, takže vzniknou čtyři velké kusy po třech pruzích a každý takový kus bude po sešití dvě vary široký a dvě vary a čtvrt dlouhý. Pak se všechny položí na sebe, od rohu k rohu se vede čára krejčovskou křídou {xabon} a rozstřihnou se, jak je vyobrazeno; potom se jedna polovina položí na druhou tak, aby všude ležela nit na niti {hilo con hilo} a příčná nit na příčné {traues con traues}, dobře se sestehují {apuntara} a na tuto polovinu se nakreslí jakýkoli vzor, jaký si přejí.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Poslední řádek je v exempláři při dolním okraji oříznut a je čten podle horních polovin písmen. V nákresu je u délky pruhů šifra bbt (2 1/3 vary, polovina délky praporu), v textu dvě vary a čtvrt.

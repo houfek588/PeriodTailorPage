@@ -1,0 +1,20 @@
+id: '041'
+list: '23'
+strana: recto
+sken: 41
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa de paño. ✠ bbb |bb|
+  cs: Plášť {Capa} ze sukna (bbb = 3 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-041.jpg
+  popis: |-
+    Střihový plán pláště s kápí na suknu širokém 2 vary (spotřeba 3 vary); přední polovina pláště je přeložená přes zadní. Vlevo velký díl pláště se šifrou bs (= bS, vara a šestina – délka pláště) na dvou stranách a malým výkrojem krku v levém dolním rohu; vpravo dole kápě (šifry ntt a otočené Q, čtení nejisté), nahoře a uprostřed boční klíny označené A a B a trojúhelníkový přířez B. Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    La delantera desta capa, se a de entender, que esta doblada sobre la trasera, y demas de los largos de la capa, sale la capilla por el lomo del paño, de suerte que salen por el lomo del paño cabalmente los largos de la capa y capilla, porque la capa lleua bara y sesma de largo, y entran en la capa sin capilla dos baras y tercia, y la capilla lleua dos tercias de largo, que es por todo tres baras de paño, y de las orillas salen las camas con sus pieças, y en el medio salen las pieças de las camas. A se de aduertir, que en esta capa no ay mas paño del que entra en los largos de la capa y capilla, y sera menester que midan bien el paño, porque si falta alguna cosa, no podra yr tan larga la capa. Y si el paño se mide en casa del mercader por pulgada, no se podra esta capa cortar tan larga, como esta figurado en esta traça.
+  cs: |-
+    U tohoto pláště je třeba rozumět, že přední díl je přeložen přes zadní a že vedle délek pláště vychází v přehybu {lomo} sukna kápě {capilla}. V přehybu tedy vyjdou přesně délky pláště i kápě: plášť je dlouhý varu a šestinu, na plášť bez kápě padnou dvě vary a třetina a kápě je dlouhá dvě třetiny, což je celkem tři vary sukna. Od okrajů látky {orillas} vycházejí boční klíny {camas} se svými přířezy {pieças} a uprostřed vycházejí přířezy bočních klínů. Je třeba upozornit, že u tohoto pláště není víc sukna, než kolik padne na délky pláště a kápě, a bude třeba sukno dobře přeměřit, protože kdyby něco chybělo, nemohl by být plášť tak dlouhý. A měří-li se sukno u kupce na palce {pulgada}, nebude možné tento plášť ustřihnout tak dlouhý, jak je vyobrazen na tomto střihu.

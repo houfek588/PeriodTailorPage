@@ -1,0 +1,44 @@
+id: '034'
+list: '34'
+strana: verso
+sken: 40
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: LES CULOTTES DE PEAU
+  cs: KOŽENÉ KALHOTY {CULOTTES DE PEAU}
+- typ: odstavec
+  de: |-
+    On a dit dans l'Avant-Propos les raisons qui ont déterminé à ajouter ici la façon des Culottes de peau ; on y renvoye le Lecteur.
+  cs: |-
+    Důvody, proč sem byla připojena výroba kožených kalhot, jsme uvedli v Předmluvě; tam čtenáře odkazujeme.
+- typ: odstavec
+  de: |-
+    Le Tailleur des culottes de peau (qui est du corps des Boursiers), s'y prend à peu-près de la même maniere pour la taille, que celui d'habits d'homme. Les différences se trouvent 1°. sur la matiere qu'il employe ; car il ne travaille que sur des peaux chamoisées de bouc, de chamois, de daim, d'ânon, de mouton, de cerf, d'élan, de renne, &c ; 2°. à l'égard des coutures, dont il fait plusieurs à la façon du Cordonnier, avec la soie de sanglier, l'alêne & le tirepied : tous ses instruments, outre ceux qu'on vient de nommer, consistent en fil, aiguilles, dé à coudre, une buisse A, un petit maillet, & un lissoir B, Pl. 12.
+  cs: |-
+    Krejčí kožených kalhot (patří k cechu vačkářů {Boursiers}) postupuje při stříhání zhruba stejně jako krejčí pánských obleků. Rozdíly jsou: 1. v materiálu, který používá, neboť zpracovává jen zámišované kůže {peaux chamoisées} z kozla, kamzíka, daňka, oslátka, skopce, jelena, losa, soba atd.; 2. ve švech, z nichž mnohé šije po ševcovsku kančí štětinou {soie de sanglier}, šídlem {alêne} a s potěhem {tirepied}. Kromě právě jmenovaných se celé jeho nářadí skládá z nití, jehel, náprstku, podložky {buisse} A, malé paličky {maillet} a hladítka {lissoir} B, [[tab-12|tab. 12]].
+- typ: odstavec
+  de: Il prend la mesure comme le Tailleur ci-dessus.
+  cs: Míru bere stejně jako výše popsaný krejčí.
+- typ: odstavec
+  de: |-
+    Quand la peau est assez grande, il fait la culotte d'une seule peau, & de deux quand elles sont trop petites : on a pris ici pour exemple une peau entiere ; les meilleures sont de daim.
+  cs: |-
+    Je-li kůže dost velká, ušije kalhoty {culotte} z jediné kůže, jsou-li kůže příliš malé, ze dvou; zde jsme za příklad vzali jednu celou kůži. Nejlepší jsou kůže daňčí {daim}.
+- typ: odstavec
+  de: |-
+    Prenez une peau entiere ; pliez-la du sens de sa longueur, non par la moitié, mais au tiers de sa largeur, la fleur en dehors ; pliez-la encore en deux de l'autre sens, c'est-à-dire, sur sa largeur, pour vous en indiquer le milieu ; dépliez ce second pli sur la ligne duquel vous fendrez le dessus jusqu'au premier pli en long, ce qui vous donnera une coupure d'environ six pouces ; prenez les deux bouts de toute la peau, & les amenez de votre côté, jusqu'à ce que le commencement de la fente susdite se soit ouvert de trois pouces, ce qui formera un vuide à angle aigu.
+  cs: |-
+    Vezměte celou kůži; přeložte ji po délce, ne napůl, nýbrž v třetině její šíře, lícem {fleur} ven; přeložte ji ještě napůl v druhém směru, tj. přes šíři, abyste si vyznačili její střed. Tento druhý přehyb rozložte a po jeho čáře rozřízněte horní vrstvu až k prvnímu, podélnému přehybu; vznikne vám zářez asi šest palců dlouhý. Uchopte oba konce celé kůže a přitahujte je k sobě, dokud se začátek zmíněného zářezu nerozevře na tři palce; tak vznikne výřez v ostrém úhlu.
+- typ: odstavec
+  de: |-
+    Taillez suivant votre mesure une des cuisses par dehors I, c'est-à-dire, du côté où la peau est séparée en deux, observant de laisser au bas de ladite cuisse une avance ou fausse patte II, longue de six pouces, pour l'usage qui sera expliqué ci-après ; on ne coupe rien au côté rendoublé III qui fait le dedans des cuisses : vous plierez ensuite une seconde fois par le milieu, rapportant la cuisse taillée sur l'autre, afin de les couper égales ; remettez votre peau toute étendue ; ensuite pour fixer la hauteur du fond de la culotte, vous prendrez votre mesure en papier, sur laquelle ayant trouvé celle qui marque la ceinture, vous plierez le papier en deux depuis cette marque, & vous le porterez ainsi plié, d'une part, à la pointe de la fente du milieu, & de l'autre, sur la peau qui doit faire votre fond de culotte, où vous ferez une marque, par laquelle vous passerez en taillant & arrondissant ledit fond.
+  cs: |-
+    Podle své míry ustřihněte jednu nohavici {cuisse} na vnější straně I, tj. na straně, kde je kůže rozdělena na dvě vrstvy, a dbejte, abyste dole na nohavici ponechali přesah neboli nepravou patku {fausse patte} II, šest palců dlouhou, k účelu, který bude vysvětlen níže; na přeložené straně III, která tvoří vnitřní stranu nohavic, se nestříhá nic. Potom kůži přeložte podruhé středem, přiložte ustřiženou nohavici na druhou a ustřihněte je stejně. Kůži opět celou rozprostřete. Abyste pak stanovili výšku sedu {fond} kalhot, vezměte svou papírovou míru, najděte na ní značku pásku, přeložte papír od této značky napůl a takto přeložený ho přiložte jedním koncem ke hrotu prostředního zářezu a druhým na kůži, která má tvořit sed kalhot; tam udělejte značku, kterou povedete střih, když budete sed vystřihovat a zaoblovat.
+- typ: odstavec
+  de: |-
+    [Figure C.] Cela fait, mettez-vous à couper toutes les pieces dans ce qui vous reste de peau, savoir, la ceinture de la culotte en deux morceaux bb ; les deux pattes des poches en travers de devant dd ; les deux petites pattes ee desdites poches ; les
+  cs: |-
+    [Obr. C.] Potom ze zbytku kůže nastříhejte všechny díly, totiž: pásek {ceinture} kalhot ze dvou kusů bb; dvě patky {pattes} předních příčných kapes dd; dvě malé patky ee týchž kapes;

@@ -1,0 +1,55 @@
+id: '047'
+list: '47'
+strana: recto
+sken: 53
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: N°. 14. Camisole.
+  cs: Č. 14. Kamizola {Camisole}.
+- typ: odstavec
+  de: |-
+    Elle se fait des mêmes étoffes que le corset ci-dessus, & se double de même : P, les devants ; Q, les derrieres ; R, les manches.
+  cs: |-
+    Dělá se ze stejných látek jako výše popsaný korzet {corset} a stejně se podšívá: P přední díly, Q zadní díly, R rukávy.
+- typ: odstavec
+  de: |-
+    Les Camisoles se font comme les corsets ; toute la différence consiste en ce que ne servant ordinairement que pour la nuit, elles doivent être plus larges & plus aisées ; on les ferme communément par-derriere, & elles se nouent par devant avec des rubans de fil ou de soie.
+  cs: |-
+    Kamizoly se dělají jako korzety; celý rozdíl je v tom, že slouží obvykle jen na noc, a proto musí být širší a pohodlnější. Obvykle se zavírají vzadu a vpředu se zavazují lněnými nebo hedvábnými stuhami.
+- typ: odstavec
+  de: |-
+    Pour un Corset ou une Camisole, taille moyenne, il faut une aune & demie de bazin étroit, ou la moitié de bazin d'Orléans, c'est-à-dire trois quarts, les manches comprises.
+  cs: |-
+    Na korzet nebo kamizolu střední velikosti je třeba loket {aune} a půl úzkého bazinu {bazin}, nebo polovina tolik orléanského bazinu, tj. tři čtvrtě [lokte], včetně rukávů.
+- typ: odstavec
+  de: N°. 15, fausse Robe pour les filles.
+  cs: Č. 15, nepravé šaty {fausse Robe} pro dívky.
+- typ: odstavec
+  de: |-
+    Elle se fait dans la largeur de sept lez, étoffe étroite ; on la fend par le milieu du derriere, au haut jusqu'en a, & par le côté pour fouiller dans les poches jusqu'en b ; on la plisse comme le bas de robe de Cour, N°. 17, & on la coud autour du bas du corps.
+  cs: |-
+    Dělají se v šíři sedmi šíří {lez} úzké látky; uprostřed zadního dílu se nahoře rozstřihnou až po a a na boku až po b, aby se dalo sáhnout do kapes; naskládají se jako sukně dvorských šatů {bas de robe de Cour}, č. 17, a přišijí se kolem spodního okraje šněrovačky {corps}.
+- typ: odstavec
+  de: N°. 16, Jaquette ou Fourreau pour les garçons.
+  cs: Č. 16, sukénka {Jaquette} neboli šatičky {Fourreau} pro chlapce.
+- typ: odstavec
+  de: |-
+    Il faut dix lez d'étoffe étroite pour faire une jaquette ou fourreau d'enfant ; on les assemble à part, deux pour chaque devant, & trois pour chaque derriere ; chacune de ces pieces se taille comme on voit dans les Fig. dudit N°. a est un devant ; b un derriere ; les lignes ponctuées sont les lez. Il ne s'agit plus que de plisser & monter la jaquette sur le corps exprimé Pl. 12 N°. 10 ; pour cet effet, cousez le premier pli du devant, qui doit occuper en haut toute la largeur du haut de la gorge, & être conduit en biais jusqu'à un pouce & demi de la pointe du corps ; continuez à coudre trois autres plis égaux & paralleles entre-eux : vous cesserez de coudre tous ces plis où le bas du corps cesse, & vous les laisserez vagues de-là au bas de la jaquette ; vous arrêterez ensemble sur la hanche deux plis, que vous laisserez également vagues jusqu'en bas ; vous ferez de même un large pli au derriere, sa plus grande largeur sera à l'épaulette ; vous cesserez de le coudre au haut de la basque de derriere ; puis vous ferez trois autres plis sur le corps, pareils aux précédents ; observant les mêmes circonstances ; plus deux plis vagues de la hanche en bas ; le large pli de derriere couvrira par son bord postérieur les œillets du corps du haut en bas.
+  cs: |-
+    Na dětskou sukénku neboli šatičky je třeba deset šíří úzké látky; sešijí se zvlášť, dvě na každý přední díl a tři na každý zadní. Každý z těchto dílů se stříhá, jak je vidět na obrázcích téhož čísla: a je přední díl, b zadní díl; tečkované čáry jsou šíře látky. Zbývá už jen sukénku naskládat a připojit {monter} na šněrovačku vyobrazenou na [[tab-12|tab. 12]], č. 10[^1]. Přišijte proto první záhyb předku, který má nahoře zaujímat celou šíři horní části výstřihu {gorge} a vést šikmo až půldruhého palce od špičky šněrovačky; pokračujte přišitím tří dalších záhybů, stejných a navzájem rovnoběžných. Všechny tyto záhyby přestaňte přišívat tam, kde končí spodek šněrovačky, a odtud až k dolnímu okraji sukénky je nechte volně splývat. Na boku spojte dva záhyby, které rovněž necháte volně splývat až dolů. Stejně udělejte vzadu široký záhyb, nejširší u ramínka {épaulette}; přestaňte ho přišívat u horního konce zadního šosu {basque}. Pak udělejte na šněrovačce tři další záhyby, podobné předchozím, se stejnými náležitostmi, a k tomu dva volné záhyby od boku dolů; široký zadní záhyb zakryje svým zadním okrajem očka {œillets} šněrovačky odshora dolů.
+- typ: odstavec
+  de: |-
+    Vous couvrirez l'épaulette d'un morceau d'étoffe ; vous couserez les derrieres aux devants de chaque côté, laissant aux hanches une ouverture pour la poche, entre les quatre plis d'en-bas ; vous couserez aussi le bas des deux derrieres ensemble.
+  cs: |-
+    Ramínko potáhněte kouskem látky; na obou stranách sešijte zadní díly s předními a v bocích mezi čtyřmi spodními záhyby ponechte otvor na kapsu; sešijte také spodní část obou zadních dílů.
+- typ: odstavec
+  de: |-
+    Pour ornement on galonne le grand pli du devant du haut en bas, tant sur le pli même que sur tout le devant, à compartiments de galons ; on borde le grand pli du dos tout autour jusqu'en bas ; on galonne de même les coutures des côtés, tout le bas de la jaquette, & tout le tour de la gorge ; on coud les manches c aux épaulettes.
+  cs: |-
+    Na ozdobu se velký přední záhyb odshora dolů oprýmkuje {galonne}, a to jak na samotném záhybu, tak na celém předku, do polí z prýmků; velký zadní záhyb se dokola až dolů olemuje; stejně se oprýmkují boční švy, celý dolní okraj sukénky a celý obvod výstřihu. Rukávy c se přišijí k ramínkům.
+poznamky:
+- n: 1
+  text: |-
+    [[tab-12|Tab. 12]] číslo 10 nemá; míněna je zřejmě chlapecká šněrovačka č. X na [[tab-13|tab. 13]] (tisková chyba).

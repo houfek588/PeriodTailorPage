@@ -1,0 +1,20 @@
+id: '101'
+list: '[53] v'
+strana: verso
+sken: 101
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo y sotana de paño. ✠ Vbbbt |bb|
+  cs: Plášť {Manteo} a sutana {sotana} ze sukna (Vbbbt = 8 1/3 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-101.jpg
+  popis: |-
+    Střihový plán pláště (manteo) a sutany ze sukna širokého 2 vary (spotřeba 8 1/3 vary), sukno přeložené podélně. Vlevo plášť s obloukem obvodu a tečkovanými pomocnými čarami, rozdělený písmeny A, B, A, B; plášť je zakreslen obráceně (přední díl leží pod zadním). Vpravo díly sutany – zadní a přední díly, boční klíny, rukávy a límce. Šifry v nákresu: btt (1 2/3 vary, délka; třikrát), bo (1 1/8 vary; dvakrát), tt, sb, t, ss, m. Šrafované plošky jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo y sotana de paño, se a de entender, que el manteo esta al reues, porque la delantera del manteo esta debaxo. y la trasera encima, y antes que se haga la sacadura al manteo, se boluera, poniendo la delantera encima, y por el mismo lomo sale la espalda y delanteros de la sotana, y por las orillas salen las camas, y mangas, y collares. Las camas lleuan vnas pieças hazia la parte de atras, las quales se echaran de vn pedaço de paño que esta en el lomo, y desdoblarse a para pieças. Pueden en esta sotana echarle mas ruedo, y sale todo pelo abaxo, y las pieças de las camas vienen atras. Lo qual se a de aduertir, que esta señalado el manteo al reues, y antes que se abra por delante, se boluera, y porna la delantera encima, y la trasera del dicho manteo debaxo, y ansi se podra abrir por delante, y verna todo pelo abaxo.
+  cs: |-
+    Ke stříhání tohoto pláště a sutany ze sukna je třeba vědět, že plášť leží obráceně, protože jeho přední díl je vespod a zadní díl navrchu; než se plášť vykrojí, obrátí se tak, aby přední díl ležel navrchu. U téhož přehybu {lomo} vychází zadní díl a přední díly sutany a u okrajů látky {orillas} boční klíny {camas}, rukávy a límce. Boční klíny mají směrem dozadu přířezy {pieças}, které se vezmou z kusu sukna ležícího v přehybu; ten se kvůli přířezům rozloží. Této sutaně lze dát větší obvod {ruedo}; vše vychází vlasem dolů a přířezy bočních klínů přijdou dozadu. Je tedy třeba upozornit, že plášť je zakreslen obráceně, a než se vpředu rozstřihne, obrátí se, přední díl se položí navrch a zadní díl téhož pláště dospod; tak jej bude možné vpředu rozstřihnout a vše vyjde vlasem dolů.

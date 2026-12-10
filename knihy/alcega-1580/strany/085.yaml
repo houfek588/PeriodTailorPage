@@ -1,0 +1,20 @@
+id: 085
+list: '45'
+strana: recto
+sken: 85
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manteo de paño para Clerigo. ✠ Vt |bb|
+  cs: Plášť {Manteo} ze sukna pro duchovního (Vt = 5 1/3 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-085.jpg
+  popis: |-
+    Střihový plán pláště duchovního ze sukna širokého 2 vary (spotřeba 5 1/3 vary). Vlevo tělo pláště s předním dílem přeloženým přes zadní (A; tečkovaně výkroj průkrčníku, délka „bQQQ“ = 1 3/4 vary na dvou stranách), vpravo boční klín (A) s přířezy (B); obloučky (ↄ) označují přídavné přířezy. Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este manteo de paño para Clerigo, se a de entender, que esta doblada la delantera del manteo sobre la trasera, y demas de los largos del manteo salen del lomo del paño pieças y sobrepieças; y por las orillas salen las camas. Lleua de paño este manteo los largos del manteo, que son tres baras y media, y esto es lo que entra en el cuerpo del manteo, y mas dos baras menos vna sesma, que es por todo cinco baras y vna tercia.
+  cs: |-
+    Při stříhání tohoto pláště ze sukna pro duchovního je třeba rozumět, že přední díl pláště je přeložen přes zadní díl. Kromě délek pláště vycházejí z přehybu sukna přířezy a přídavné přířezy {sobrepieças} a u okrajů látky boční klíny. Na tento plášť se spotřebují délky pláště, tj. tři vary a půl – tolik jde na tělo pláště –, a k tomu dvě vary bez šestiny, celkem pět var a třetina.

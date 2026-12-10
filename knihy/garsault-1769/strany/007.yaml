@@ -1,0 +1,44 @@
+id: '007'
+list: '7'
+strana: recto
+sken: 13
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - ee Bas roulés avec la culotte ; ff Souliers quarrés par le bout & à talons hauts.
+  - |-
+    Fig. DD, une femme en Manteau troussé & avec une coëffe & une écharpe ; a Coëffe ; bbb Echarpe ; cc Jupe garnie de falbalas ; d Éventail.
+  - Fig. EE, une femme ; aa Coëffure en papillon ; bb Panier.
+  - Fig. FF, un homme enveloppé dans un Manteau.
+  cs:
+  - ee punčochy vyhrnuté přes kalhoty {culotte}; ff střevíce s hranatou špičkou a vysokými podpatky.
+  - |-
+    Obr. DD, žena v podkasaném svrchním šatu {Manteau troussé}, s čepcem a šálou; a čepec {Coëffe}; bbb šála {Echarpe}; cc sukně {Jupe} zdobená volány {falbalas}; d vějíř.
+  - Obr. EE, žena; aa čepec motýlkového tvaru {Coëffure en papillon}; bb panýr {Panier}.
+  - Obr. FF, muž zahalený do pláště {Manteau}.
+- typ: odstavec
+  de: |-
+    Nota. Que le dernier rang de cette Planche est relatif au Tailleur de Corps, & à la Couturiere ci-après.
+  cs: |-
+    Poznámka. Poslední řada této tabule se vztahuje ke šněrovačkáři a ke švadleně, o nichž bude řeč dále.
+- typ: nadpis
+  uroven: 1
+  de: CHAPITRE II. L'Art du Tailleur d'Habits d'Homme.
+  cs: KAPITOLA II. Umění krejčího mužských oděvů.
+- typ: nadpis
+  uroven: 2
+  de: Idée générale de cet Art.
+  cs: Obecná představa o tomto umění.
+- typ: odstavec
+  de: |-
+    L'Ouvrier qui exerce cet Art, lequel consiste particuliérement à préserver le corps des injures de l'air, & par accessoire à le décorer suivant ses dégrés d'aisance, de dignité ou d'opulence : cet Ouvrier, dis-je, ne doit s'appliquer qu'à envelopper son modele animé, de façon qu'il puisse se mouvoir dans son enveloppe sans gêne & sans contrainte ; & de plus que son ouvrage soit accompagné de toute la grace dont il est susceptible, enfin qu'il en résulte un tout ensemble agréable aux yeux, & le plus avantageux qu'il est possible à celui pour lequel il est fait.
+  cs: |-
+    Řemeslník, který provozuje toto umění – a ono spočívá především v tom, chránit tělo před nepřízní povětří, a vedle toho je zdobit podle stupně zámožnosti, hodnosti nebo bohatství –, tento řemeslník, pravím, má dbát jen o to, aby svůj živý model zahalil tak, aby se v tomto obalu mohl pohybovat volně a bez omezení; a dále aby jeho dílo mělo všechen půvab, jehož je schopno, zkrátka aby z něho vzešel celek lahodící oku a co nejvýhodnější pro toho, pro koho je zhotoven.
+- typ: odstavec
+  de: |-
+    Ce n'est nullement les vêtements que cet Art a exécutés, & peut construire par la suite dans le monde habillé, qui font la science du Tailleur ; mais on doit être assuré que celui à qui les principes fondamentaux sont familiers, & qui de plus a le coup d'œil juste & gracieux, possede sans difficulté le moyen sûr de réussir ; il devient même un homme rare, si on y ajoute la probité. Ainsi que le vêtement soit plus ou moins serré, ample, plissé, &c. s'il connoît la bonne & vraie maniere de tailler, assembler, coudre & monter toutes les pieces d'un vêtement quelconque, il ne s'agit plus pour lui que de lui donner toute l'élégance dont il est susceptible en perdant préalablement le moins d'étoffe qu'il sera possible ; c'est dans cette derniere circonstance que gît le talent supérieur. Le Tailleur donc qui sçait exécuter avec précision, grace & épargne l'habit complet François, & on peut dire Européen, qui est le Justaucorps, la veste & la culotte, comme étant le vêtement le plus compliqué, parviendra sans peine à construire toutes autres especes d'habillements.
+  cs: |-
+    Vědění krejčího naprosto netvoří oděvy, které toto umění v oděném světě dosud zhotovilo a může zhotovit i nadále; lze však být jist, že kdo dobře zná základní zásady a má nadto přesné a vkusné oko, má bez potíží v rukou spolehlivý prostředek k úspěchu; přidá-li k tomu poctivost, stane se dokonce vzácným mužem. Ať je tedy oděv více či méně přiléhavý, volný, skládaný atd., zná-li krejčí správný a pravý způsob, jak všechny díly jakéhokoli oděvu stříhat, spojovat, šít a sestavovat, zbývá mu už jen dodat oděvu všechnu eleganci, jíž je schopen, a přitom předem promarnit co nejméně látky; právě v této poslední okolnosti spočívá vrcholné mistrovství. Krejčí tedy, který umí přesně, vkusně a úsporně zhotovit francouzský – a lze říci evropský – úplný oblek {habit complet}, totiž justaucorps, vestu {veste} a kalhoty ke kolenům, jakožto nejsložitější oděv, snadno dokáže zhotovit i všechny ostatní druhy oděvů.

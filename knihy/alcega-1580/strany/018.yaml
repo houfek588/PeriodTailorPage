@@ -1,0 +1,59 @@
+id: '018'
+list: '11'
+strana: verso
+sken: 18
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - |-
+    Siete baras de paño de siete quartas de anchura, es tanto como diez baras menos sesma de otro paño que tenga cinco quartas de marca.
+  - |-
+    Ocho baras de paño de siete quartas de anchura, es tanto como onze baras y quarta de otro paño que tenga cinco quartas de marca.
+  - |-
+    Nueue baras de paño de siete quartas de anchura, es tanto como doze baras y dos tercias de otro paño de cinco quartas de marca.
+  - |-
+    Diez baras de paño de siete quartas de anchura, es tanto como catorze baras de otro paño que tenga cinco quartas de marca.
+  - |-
+    Onze baras de paño de siete quartas de anchura, es tanto como quinze baras y media de otro paño que tenga cinco quartas de marca.
+  - |-
+    Doze baras de paño de siete quartas de anchura, es tanto como diez y siete baras menos sesma de otro paño de cinco quartas de marca.
+  cs:
+  - |-
+    Sedm var sukna o šířce sedmi čtvrtí je tolik jako deset var bez šestiny jiného sukna o úřední šířce pěti čtvrtí.
+  - |-
+    Osm var sukna o šířce sedmi čtvrtí je tolik jako jedenáct var a čtvrt jiného sukna o úřední šířce pěti čtvrtí.
+  - |-
+    Devět var sukna o šířce sedmi čtvrtí je tolik jako dvanáct var a dvě třetiny jiného sukna o úřední šířce pěti čtvrtí.
+  - |-
+    Deset var sukna o šířce sedmi čtvrtí je tolik jako čtrnáct var jiného sukna o úřední šířce pěti čtvrtí.
+  - |-
+    Jedenáct var sukna o šířce sedmi čtvrtí je tolik jako patnáct var a půl jiného sukna o úřední šířce pěti čtvrtí.
+  - |-
+    Dvanáct var sukna o šířce sedmi čtvrtí je tolik jako sedmnáct var bez šestiny jiného sukna o úřední šířce pěti čtvrtí.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAPITVLO. 11. TRATA COMO REDVZIRAN QVALQVIER PANO O TELA que tenga siete quartas de anchura, en otros paños, o telas que tengan quatro quartas de marca, o anchura.
+  cs: |-
+    Kapitola 11. Pojednává o tom, jak se přepočítá jakékoli sukno nebo látka, která má šířku sedm čtvrtí, na jiná sukna nebo látky, které mají úřední šířku neboli šířku čtyři čtvrti.
+- typ: seznam
+  de:
+  - |-
+    Media bara de paño de siete quartas de anchura, es tanto como siete ochauas de otro paño que tenga quatro quartas de marca.
+  - |-
+    Vna bara de paño que tenga siete quartas de anchura, es tanto como bara y tres quartas de otro paño o tela de quatro quartas de marca.
+  - |-
+    Bara y media de paño que tenga siete quartas de anchura, es tanto como dos baras y dos tercias de otro paño, de quatro quartas de marca.
+  - |-
+    Dos baras de paño de siete quartas de anchura, es tanto como tres baras y media de otro paño, o tela de quatro quartas de marca.
+  cs:
+  - |-
+    Půl vary sukna o šířce sedmi čtvrtí je tolik jako sedm osmin jiného sukna o úřední šířce čtyř čtvrtí.
+  - |-
+    Jedna vara sukna o šířce sedmi čtvrtí je tolik jako vara a tři čtvrti jiného sukna nebo látky o úřední šířce čtyř čtvrtí.
+  - |-
+    Vara a půl sukna o šířce sedmi čtvrtí je tolik jako dvě vary a dvě třetiny jiného sukna o úřední šířce čtyř čtvrtí.
+  - |-
+    Dvě vary sukna o šířce sedmi čtvrtí jsou tolik jako tři vary a půl jiného sukna nebo látky o úřední šířce čtyř čtvrtí.

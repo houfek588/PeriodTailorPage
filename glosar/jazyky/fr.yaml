@@ -1,6 +1,311 @@
-# Tvary originálu pro jazyk "fr" (2. vrstva – viz GLOSAR.md). Zatím prázdné – doplní se s první knihou v tomto jazyce.
+# Tvary originálu pro jazyk "fr" (2. vrstva – viz GLOSAR.md).
+# Každý klíč v `tvary` musí existovat v glosar/zaklad.yaml.
+# Normalizace build.norm_fr: bez diakritiky, u/v, i/j/y, zdvojená písmena; koncovky -s/-x (KONCOVKY_FR).
 
 bez_odkazu: []
 homonyma: {}
 k_rozhodnuti: {}
-tvary: {}
+tvary:
+  atlas:
+  - satin
+  barchet:
+  - futaine
+  baret:
+  - toque
+  bazin:
+  - bazin
+  - basin
+  bocni-steh:
+  - point de côté
+  bodec:
+  - poinçon
+  bukram:
+  - bougran
+  busk:
+  - busc
+  cepec:
+  - coëffe
+  - coiffe
+  - bonnet
+  damasek:
+  - damas
+  dirkovy-steh:
+  - point de boutonniere
+  - point de boutonnière
+  domaci-zupan:
+  - robe de chambre
+  dvorsky-odev:
+  - grand habit
+  etamin:
+  - étamine
+  frak:
+  - fraque
+  - frac
+  hacek:
+  - agraffe
+  - agrafe
+  hedvabi:
+  - soie
+  hladitko:
+  - lissoir
+  justaucorps:
+  - justaucorps
+  kabatec:
+  - pourpoint
+  kabatecnik:
+  - pourpointier
+  kabatek-juste:
+  - juste
+  kalhotar:
+  - culottier
+  kalhoty-ke-kolenum:
+  - culotte
+  kamelot:
+  - camelot
+  kamizola:
+  - camisole
+  - gilet
+  kanava:
+  - canevas
+  kapsa:
+  - poche
+  kapuce:
+  - coqueluchon
+  klin-pointe:
+  - pointe
+  klinek:
+  - gousset
+  - soufflet
+  knoflikova-dirka:
+  - boutonniere
+  - boutonnière
+  korzet:
+  - corset
+  kostice:
+  - baleine
+  kozene-kalhoty:
+  - culotte de peau
+  - culottes de peau
+  kratka-vesta:
+  - veston
+  krejci:
+  - tailleur
+  krejcovska-krida:
+  - craie
+  krejcovska-zehlicka:
+  - carreau
+  krizovy-steh:
+  - point croisé
+  lemovka-krku:
+  - bord de col
+  limec:
+  - colet
+  - collet
+  loket:
+  - aune
+  mantila:
+  - mantille
+  manzeta:
+  - parement
+  modistka:
+  - marchande de modes
+  - Marchandes de Modes
+  naramenice:
+  - épaulette
+  - épaulete
+  nastavek:
+  - chanteau
+  nohavice:
+  - chausses
+  oblek:
+  - habit
+  obrucova-spodnice:
+  - vertugadin
+  obsivaci-steh:
+  - surjet
+  ocko:
+  - œillet
+  - oeillet
+  odstrizek:
+  - déchet
+  - recoupe
+  okraj-latky:
+  - lisiere
+  - lisière
+  okruzi:
+  - fraise
+  padaci-klapka:
+  - pont
+  - à pont
+  palec:
+  - pouce
+  palicka:
+  - maillet
+  panyr:
+  - panier
+  pasek:
+  - ceinture
+  patka-kapsy:
+  - patte
+  peleriinka:
+  - rotonne
+  - rotonde
+  pelisa:
+  - pelisse
+  - plisse
+  - pellisse
+  plast:
+  - manteau
+  plastik:
+  - mantelet
+  platno:
+  - toile
+  podkladovy-steh:
+  - point coulé
+  podlozka-buisse:
+  - buisse
+  podradne-dily:
+  - défauts
+  podsivka:
+  - doublure
+  poteh:
+  - tire-pied
+  pracovni-stul:
+  - établi
+  predni-steh:
+  - point devant
+  - point-devant
+  prehybaci-steh:
+  - point à rabattre
+  - point à rabattre sur la main
+  - point à rabattre sous la main
+  pruramek:
+  - emmanchure
+  - emmenchure
+  prymky:
+  - galon
+  ramenni-prodlouzeni:
+  - remonture
+  ramenni-spoj:
+  - entournure
+  ranni-kabatek:
+  - manteau de lit
+  - manteau-de-lit
+  ratin:
+  - ratine
+  redingot:
+  - redingote
+  - redingotte
+  roklor:
+  - roquelaure
+  rozkresleni:
+  - trace
+  rukav:
+  - manche
+  rukavovy-volan:
+  - manchette
+  rysovatko:
+  - marquoir
+  samet:
+  - velours
+  saty:
+  - robe
+  serz:
+  - serge
+  sidlo:
+  - alêne
+  - alene
+  sire-latky:
+  - lez
+  - lé
+  skryty-steh:
+  - point perdu
+  snerovacka:
+  - corps
+  snerovackar:
+  - tailleur de corps
+  snerovany-steh:
+  - point lacé
+  snurka-ganse:
+  - ganse
+  sos:
+  - basque
+  soudcovsky-talar:
+  - robe de Palais
+  - robe de palais
+  - robbe de Palais
+  spalik:
+  - billot
+  stopa:
+  - pied
+  - pied de Roi
+  strihaci-stul:
+  - bureau
+  sukne:
+  - jupon
+  sukne-dvorskych-sat:
+  - bas de robe
+  - bas de robe de Cour
+  sukno:
+  - drap
+  sutana:
+  - soutane
+  - soutanne
+  sutanka:
+  - soutanelle
+  svadlena:
+  - couturiere
+  - couturière
+  svrchnik:
+  - surtout
+  taft:
+  - taffetas
+  talle:
+  - taille
+  tkanice:
+  - lacet
+  tobolka:
+  - escarcelle
+  tretina:
+  - tiers
+  uplny-oblek:
+  - habit complet
+  uzaverkovy-steh:
+  - point de bride
+  vackar:
+  - boursier
+  vesta:
+  - veste
+  volant:
+  - volant
+  vrubovana-podlozka:
+  - craquette
+  vsadka:
+  - cran
+  vyztuzny-prouzek:
+  - droit-fil
+  - droit fil
+  - droits-fils
+  zada:
+  - dos
+  zadni-steh:
+  - arriere-point
+  - point arriere
+  - point-arriere
+  - arrière-point
+  zahyb:
+  - pli
+  - demi-pli
+  zapinaci-vsadka:
+  - compere
+  - compère
+  zaposivaci-steh:
+  - point de rentraiture
+  - point à rentraire
+  - rentraiture
+  zasouvadlo:
+  - poussoir
+  zehlici-drevo:
+  - passe-carreau
+  zehlici-podlozka:
+  - patira

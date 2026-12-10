@@ -1,6 +1,6 @@
 # Dobové krejčovství – dvojjazyčné edice
 
-Digitální edice krejčovských knih a střihových příruček 14.–17. století – konstrukce kabátců (dubletů), nohavic,
+Digitální edice krejčovských knih a střihových příruček 14.–18. století – konstrukce kabátců (dubletů), nohavic,
 plášťů a dalších oděvů, spotřeba látek a dobové míry: originál (podle skenu tisku či rukopisu – španělsky, německy,
 italsky nebo francouzsky) a český překlad, čtené vedle sebe, s poznámkami překladatele, věcným rejstříkem, odkazy
 na skeny a exportem do PDF. Seznam knih a zdrojů: [KNIHY.md](KNIHY.md).

@@ -1,0 +1,25 @@
+id: '160'
+list: '85'
+strana: recto
+sken: 160
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa de seda para muger ✠ ix | tt |
+  cs: |-
+    Svrchní šat {Ropa} z hedvábí pro ženu (ix = 9 var | tt = 2/3 vary)[^1]
+- typ: obrazek
+  soubor: traca-160.jpg
+  popis: |-
+    Střih ženského svrchního šatu z hedvábí širokého dvě třetiny vary, přeloženého napříč (spotřeba 9 var). Vlevo přední díly a nohama k hlavě zadní díl (oba šifra bQQQ = délka 1 3/4 vary, u obvodu svisle b), oddělené šikmou čarou, s klíny A a B nad rameny dílů a drobnými přířezy (s, t). Vpravo rukáv (sb, u okraje b) s pruhy na vnitřní straně (o, s, t, ɔ). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de seda, es necessario doblar la tela a lo ancho, poniendo la mitad de las baras sobre la otra mitad, a pelo, y de la parte de nuestra mano yzquierda se cortaran los quartos delanteros desta ropa, y luego se cortara la trasera pie a cabeça con la delantera, y los cuchillos que lleuan los quartos delanteros, salen encima del hombro del dicho delantero. Y ansi mismo salen los cuchillos traseros sobre el hombro de los quartos traseros, y salen todos los dichos cuchillos a pelo, y en el cabo de la seda a la parte de nuestra mano derecha salen las mangas con sus tablas, las quales salen en los medios. Ansi mismo salen collares, y todo lo demas adreço necessario para esta ropa, la qual lleua de largo bara y tres quartas, y de ruedo lleua quatro baras poco mas o menos. Abra en esta seda aforro para el cabeçon, y abanillos, y el demas recado necessario.
+  cs: |-
+    Chceme-li ustřihnout tento svrchní šat z hedvábí, je třeba přeložit látku napříč, polovinu var na druhou polovinu, po vlasu {a pelo}; na straně naší levé ruky se ustřihnou přední díly {quartos delanteros} šatu a potom zadní díl {trasera} nohama k hlavě {pie a cabeça} s předním dílem. Klíny {cuchillos}, které patří k předním dílům, vycházejí nad ramenem předního dílu. Stejně tak vycházejí zadní klíny nad ramenem zadních dílů {quartos traseros} a všechny tyto klíny vycházejí po vlasu. Na konci hedvábí po naší pravé ruce vycházejí rukávy s pruhy {tablas}, které vycházejí ze zbytků mezi díly {medios}. Rovněž vycházejí límce {collares} a všechny ostatní drobné díly potřebné k tomuto šatu, který je dlouhý vara a tři čtvrti a v obvodu {ruedo} má asi čtyři vary. Z tohoto hedvábí bude i podšívka na průkrčník {cabeçon}, prostřihávané proužky {abanillos} a ostatní potřebné drobné díly.
+poznamky:
+- n: 1
+  text: |-
+    Šifra je vytištěna „ix“ (snad podle římské číslice IX) místo obvyklého „bx“ (vara před deseti = 9 var).

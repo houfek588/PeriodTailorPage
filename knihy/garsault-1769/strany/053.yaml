@@ -1,0 +1,39 @@
+id: '053'
+list: '53'
+strana: recto
+sken: 59
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Le Juste.
+  cs: Kabátek.
+- typ: odstavec
+  de: |-
+    Le Juste est proprement l'habit des femmes de la campagne ; aussi est-il le plus simple de tous.
+  cs: |-
+    Kabátek {Juste} je vlastně oděv venkovských žen, a proto je ze všech nejjednodušší.
+- typ: odstavec
+  de: Il faut deux aunes d'une étoffe de deux tiers de large, pour un Juste.
+  cs: Na jeden kabátek jsou třeba dva lokty {aunes} látky široké dvě třetiny lokte.
+- typ: odstavec
+  de: |-
+    Il se taille à peu-près comme une veste d'homme. Les Fig. 13, qui montrent les deux devants, & 14 les deux derrieres, le démontrent suffisamment. Le Juste n'a aucun pli ; ses basques ne s'assemblent point ; on ne coud les derrieres & les côtés que jusqu'aux tailles : les basques tant par-devant que par-derriere, finissent en pointe plus allongée par les côtés.
+  cs: |-
+    Stříhá se zhruba jako mužská vesta {veste}. Dostatečně to ukazují Obr. 13 s oběma předními díly a 14 s oběma zadními. Kabátek nemá žádné záhyby; jeho šosy {basques} se k sobě nesešívají; zadní díly a boky se sešívají jen po pas: šosy vpředu i vzadu končí do špičky, po stranách protaženější.
+- typ: odstavec
+  de: |-
+    On assemble, on pose la doublure, on la glace, &c. comme à tous les autres vêtements dont on vient de faire la description ; on borde tout le tour du Juste haut & bas, & toutes les basques, d'un ruban de soie, & on attache des cordons ou des rubans de fil par-devant pour le nouer.
+  cs: |-
+    Díly se sešijí, přiloží se podšívka, přichytí se {glace} atd. jako u všech ostatních právě popsaných oděvů; celý kabátek se nahoře i dole a na všech šosech dokola olemuje hedvábnou stuhou a vpředu se přišijí šňůrky nebo lněné stužky k zavazování.
+- typ: odstavec
+  de: |-
+    On coud les manches au Juste : il s'en fait de deux sortes ; celles qui sont marquées x sont toutes simples, & vont jusqu'au coude ; les autres marquées y sont plus courtes, mais on y ajoute un parement plissé z.
+  cs: |-
+    Ke kabátku se přišijí rukávy; dělají se dvojího druhu: rukávy označené x jsou zcela jednoduché a sahají po loket, druhé, označené y, jsou kratší, ale přidává se k nim skládaná manžeta {parement} z.
+- typ: odstavec
+  de: |-
+    On voit Pl. 3, trois figures qui regardent la Couturiere : la Fig. C, représente une femme en robe & en jupon, vue par-devant ; la Fig. D, la même, vue par-derriere ; & la Fig. E, une servante en Juste, vue par le côté ; ses basques sont toutes égales, pour faire voir que cette façon s'exécute aussi bien que celle de terminer le Juste comme un Manteau-de-lit, principalement dans les Villes.
+  cs: |-
+    Na [[tab-03|Tab. 3]] jsou tři postavy, které se týkají švadleny: Obr. C představuje ženu v šatech {robe} a sukni {jupon} zepředu, Obr. D tutéž zezadu a Obr. E služku v kabátku z boku; její šosy jsou všechny stejné, aby bylo vidět, že se toto provedení užívá stejně jako zakončení kabátku po způsobu ranního kabátku {Manteau-de-lit}, hlavně ve městech.

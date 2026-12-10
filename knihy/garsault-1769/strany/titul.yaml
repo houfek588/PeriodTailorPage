@@ -1,0 +1,28 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: ART DU TAILLEUR,
+  cs: UMĚNÍ KREJČOVSKÉ,
+- typ: odstavec
+  de: |-
+    CONTENANT LE TAILLEUR D'HABITS D'HOMMES ; les Culottes de Peau ; le Tailleur de Corps de Femmes & Enfants : la Couturiere ; & la Marchande de Modes.
+  cs: |-
+    OBSAHUJÍCÍ KREJČÍHO MUŽSKÝCH ODĚVŮ; kožené kalhoty; šněrovačkáře pro ženy a děti; švadlenu; a modistku.
+- typ: nadpis
+  uroven: 2
+  de: Par M. DE GARSAULT.
+  cs: Sepsal pan DE GARSAULT.
+- typ: nadpis
+  uroven: 2
+  de: M. DCC. LXIX.
+  cs: 1769.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Samostatně vydaný svazek sbírky *Descriptions des arts et métiers*, kterou vydávala pařížská Královská akademie věd.

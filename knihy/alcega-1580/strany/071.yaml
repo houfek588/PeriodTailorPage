@@ -1,0 +1,36 @@
+id: '071'
+list: '[38] r'
+strana: recto
+sken: 71
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Sayo de pano. ✠ bm |bb|
+  cs: Kabát {Sayo} ze sukna (bm = 1 1/2 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-071-1.jpg
+  popis: |-
+    Střihový plán kabátu ze sukna širokého 2 vary (spotřeba 1 1/2 vary): u přehybu přední díly a rukávy, u okrajů látky zadní a přední šosy, uprostřed zadní díl a límce; šrafované plochy jsou odpad. V nákresu písmena A a šifry QQQ, Q, t, S a další.
+- typ: odstavec
+  de: |-
+    Del lomo del paño salen los quartos delanteros, y mangas y por las orillas salen faldamentos traseros y delanteros, y en el medio sale la espalda, y y collares, y los demas adreços necessarios para este sayo.
+  cs: |-
+    Z přehybu sukna vycházejí přední díly a rukávy, od okrajů látky zadní a přední šosy a uprostřed zadní díl, límce a ostatní drobné díly {adreços} potřebné pro tento kabát.[^1]
+- typ: nadpis
+  uroven: 2
+  de: Ropilla de paño ✠ bQ |bb|
+  cs: Svrchní kabátec {Ropilla} ze sukna (bQ = 1 1/4 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-071-2.jpg
+  popis: |-
+    Střihový plán svrchního kabátce ze sukna širokého 2 vary (spotřeba 1 1/4 vary): u okrajů látky zadní díl a límce, u přehybu přední díly, uprostřed rukávy a přední šosy; šrafované plochy jsou odpad. V nákresu šifry QQQ, Q, t, tt, S, m.
+- typ: odstavec
+  de: |-
+    Por las orillas salen la espalda y collares, y enel lomo quartos delanteros, y enel medio las mangas, y faldamentos delanteros, y todo el demas adreço necessario para esta ropilla, y va toda pelo abaxo.
+  cs: |-
+    Od okrajů látky vychází zadní díl a límce, z přehybu přední díly a uprostřed rukávy, přední šosy a všechny ostatní drobné díly potřebné pro tento svrchní kabátec; celý jde vlasem dolů.
+poznamky:
+- n: 1
+  text: V nadpisu tisk „pano“ bez tildy, v textu zdvojené „y y“ na zlomu řádku.

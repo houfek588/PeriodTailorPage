@@ -1,0 +1,23 @@
+id: '050'
+list: '27'
+strana: verso
+sken: 50
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa sola de raxa. ✠ Vbt |btt|
+  cs: Samotný plášť {Capa} z raše {raxa} (Vbt = 6 1/3 vary | btt = 1 2/3 vary)
+- typ: obrazek
+  soubor: traca-050.jpg
+  popis: |-
+    Střihový plán pláště s kápí na raši široké 1 2/3 vary (spotřeba 6 1/3 vary); přední polovina pláště je přeložená přes zadní. Vlevo velký díl pláště (šifra btt = vara a dvě třetiny – délka pláště, na dvou stranách; v levém dolním rohu malý výkroj krku), vedle něj podklín B a kápě (šifra tt, dále t a otočené Q), vpravo velké boční klíny A a B oddělené čárkovanou čarou. Písmena A a B jsou vysázena vzhůru nohama; šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    La delantera desta capa se a de entender, que esta doblada sobre la trasera, y demas de los largos de la capa salen por el lomo de la raxa la capilla, y vnas socamas, que lleuan las camas, y por las orillas salen las camas. Las pieças que lleuan las camas se cumpliran de las despuntaduras de la capa. An se de señalar las camas vna tercia desuiadas del galente de la capa, porque la capilla salga con poca pieça. Y si esta capa vuiere de lleuar ribete, se sacara de la misma capa por el ruedo, o se sacara mas vna sesma para el dicho ribete.
+  cs: |-
+    U tohoto pláště je třeba rozumět, že přední díl je přeložen přes zadní a že vedle délek pláště vychází v přehybu {lomo} raše kápě {capilla} a podklíny {socamas} bočních klínů {camas}; od okrajů látky {orillas} vycházejí boční klíny. Přířezy {pieças} bočních klínů se doplní z odstřižků {despuntaduras} pláště. Boční klíny se mají vyznačit o třetinu [vary] odsunuté od výstupku {galente}[^1] pláště, aby kápě vyšla s malým přířezem. Má-li mít tento plášť lemovku {ribete}, vezme se z téhož pláště na obvodu {ruedo}, anebo se na ně vezme o šestinu víc.
+poznamky:
+- n: 1
+  text: Galente – význam nejistý, viz s. [[049|27r]].

@@ -1,0 +1,42 @@
+id: '033'
+list: '33'
+strana: recto
+sken: 39
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    égaux, proprement arrangés côte à côte, & profonds de deux lignes, on commence par coudre à l'envers, tout le long de ce qui sera plissé, une bande de gros drap noir ou des lanieres de l'étoffe même ; puis prenant trois fortes aiguilles, chacune enfilée d'un gros fil noir, on les enfoncera à distance égale l'une de l'autre au travers des plis à mesure qu'on les forme, faisant de tems en tems un nœud à chaque aiguillée ; on poursuit de cette maniere jusqu'au dernier pli, le accolant toujours l'un contre l'autre, ce qui fait une espece d'ornement à l'épaule ; on coud ensuite par l'envers cette manche à l'emmenchure ; puis on la rabat, on attache le bord de col.
+  cs: |-
+    stejné, úhledně srovnané jeden vedle druhého a hluboké dvě čárky, přišije se nejprve po rubu po celé délce místa, které se bude skládat, pruh hrubého černého sukna {drap} nebo proužky téže látky. Pak se vezmou tři silné jehly, každá navlečená silnou černou nití, a vpichují se ve stejných vzdálenostech od sebe skrz záhyby, jak se postupně tvoří, a na každé niti se čas od času udělá uzel. Tak se pokračuje až k poslednímu záhybu a záhyby se stále přikládají těsně k sobě[^1], takže na rameni vznikne jakási ozdoba. Potom se rukáv po rubu všije do průramku, šev se přehne a přišije a přišije se lem u krku.
+- typ: odstavec
+  de: |-
+    Au bas de la robe, on fait un rempli en dedans, que l'on bâtit à point tiré ; puis on rabat cette bordure par-dessus ; on ôte le bâtis.
+  cs: |-
+    Na dolním okraji taláru se udělá založení dovnitř, které se přistehuje stahovacím stehem {point tiré}; potom se tento lem přehne a shora přišije a stehování se vytáhne.
+- typ: odstavec
+  de: |-
+    On coud dans la quarrure du derriere deux lisieres en travers, à quatre pouces l'une de l'autre ; chaque bout de celle d'en-haut s'attache sur la couture des manches près de celle des épaulettes ; & celle de dessous où les plis des manches finissent.
+  cs: |-
+    Do šíře zad se napříč všijí dva pruhy okraje látky {lisieres} čtyři palce od sebe; oba konce horního se připevní ke švu rukávů poblíž ramenního švu, konce dolního tam, kde končí záhyby rukávů.
+- typ: odstavec
+  de: |-
+    Il faut à la robe de Palais six douzaines de boutons très-petits comme à la Soutanne ci-dessus.
+  cs: |-
+    Na soudcovský talár {robe de Palais} je třeba šest tuctů velmi malých knoflíků, stejně jako na výše popsanou sutanu {Soutanne}.
+- typ: odstavec
+  de: |-
+    La Robe de chambre, celle qui est à manches rapportées, se traite & se monte comme la soutanne ; on lui met un colet avec un bouton & une boutonniere ; & lorsqu'on met des boutons par-devant, ils ne vont que jusqu'à la ceinture ; on ajoute aux manches un petit parement.
+  cs: |-
+    Domácí župan {Robe de chambre} s přišívanými rukávy {à manches rapportées} se zpracovává a sestavuje jako sutana; dostane límec {colet} s knoflíkem a knoflíkovou dírkou; dávají-li se mu vpředu knoflíky, sahají jen k pasu; na rukávy se přidá malá manžeta {parement}.
+- typ: odstavec
+  de: |-
+    Celle qui est en chemise se monte comme la précédente : quant aux manches, on y ajoute ce qu'il faut d'étoffe pour terminer leurs longueurs ; on la coud à point arriere ; on place les goussets.
+  cs: |-
+    Župan střižený jako košile {en chemise} se sestavuje jako předchozí; k rukávům se přidá tolik látky, kolik je třeba k jejich plné délce; šije se zadním stehem {point arriere} a vsadí se podpažní klínky {goussets}.
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „le accolant“, správně „les accolant“ (tisková chyba).

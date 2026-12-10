@@ -1,0 +1,36 @@
+id: '004'
+list: '[4] v'
+strana: verso
+sken: 4
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Capitulo primero, trata como se reduzira qualquier paño de dos baras de anchura, en otro qualquier paño, o tela de siete quartas de marca
+  cs: |-
+    Kapitola první pojednává o tom, jak se jakékoli sukno o šířce dvou var přepočítá na jakékoli jiné sukno nebo látku o úřední šířce sedmi čtvrtí
+- typ: seznam
+  de:
+  - |-
+    Media bara de paño de dos baras de anchura, es tanto como siete dozauos de otro paño, o tela de siete quartas de marca.
+  - |-
+    Vna bara de paño de dos baras de anchura, es tanto como vna bara y vn septimo de bara de otro paño, o tela de siete quartas de marca. Y porque en la bara de medir no ay medida de septimo, como en la hoja de atras va declarado, se tomara por vn septimo vna sesma. A se de entender, que vna sesma es muy poca cosa mas que vn septimo, porque vn septimo es de siete partes de la bara la vna, y vna sesma de seys partes de la dicha bara la vna, y por tanto se tomara por vn septimo vna sesma. Y ansi diremos que por vna bara de paño de dos baras anchura, se sacara vna bara y sesma de otro paño de siete quartas de marca.
+  - |-
+    Bara y media de paño de dos baras de anchura, es tanto como vna bara y tres quartas de otro paño de siete quartas de marca.
+  - |-
+    Dos baras de paño de dos baras de anchura, es tanto como dos baras y vna tercia de otro paño que tenga siete quartas de marca.
+  - |-
+    Tres baras de paño de dos baras de anchura, es tanto como tres baras y media de otro paño que tenga siete quartas de marca.
+  cs:
+  - |-
+    Půl vary sukna o šířce dvou var je tolik jako sedm dvanáctin jiného sukna nebo látky o úřední šířce sedmi čtvrtí.
+  - |-
+    Jedna vara sukna o šířce dvou var je tolik jako jedna vara a jedna sedmina vary jiného sukna nebo látky o úřední šířce sedmi čtvrtí. A protože na měřicí vaře není míra sedminy, jak bylo vyloženo na předchozím listu, vezme se místo sedminy šestina. Je třeba rozumět, že šestina je jen o málo víc než sedmina, neboť sedmina je jeden ze sedmi dílů vary a šestina jeden ze šesti dílů téže vary; proto se místo sedminy vezme šestina. A tak řekneme, že za jednu varu sukna o šířce dvou var se vezme vara a šestina jiného sukna o úřední šířce sedmi čtvrtí.
+  - |-
+    Vara a půl sukna o šířce dvou var je tolik jako jedna vara a tři čtvrti jiného sukna o úřední šířce sedmi čtvrtí.
+  - |-
+    Dvě vary sukna o šířce dvou var jsou tolik jako dvě vary a třetina jiného sukna o úřední šířce sedmi čtvrtí.
+  - |-
+    Tři vary sukna o šířce dvou var jsou tolik jako tři vary a půl jiného sukna o úřední šířce sedmi čtvrtí.

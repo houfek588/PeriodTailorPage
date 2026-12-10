@@ -1,0 +1,71 @@
+id: '031'
+list: '31'
+strana: recto
+sken: 37
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    à cet égard, il se trouve des livrées toutes chargées de galon, d'autres qui n'ont qu'un simple bordé, &c.
+  cs: |-
+    v tomto ohledu: jsou livreje celé pošité prýmkem {galon}, jiné mají jen prosté lemování {bordé} atd.
+- typ: odstavec
+  de: |-
+    Les autres ornements inférieurs à ces premiers, sont les boutons d'argent, d'or, seuls ou avec les boutonnieres de même, du galon en boutonnieres, brandebourgs, boutonnieres de tresse avec ou sans franges, boutons en olive, ganses, &c.
+  cs: |-
+    Další ozdoby, méně nákladné než ty první, jsou stříbrné a zlaté knoflíky, buď samotné, nebo s knoflíkovými dírkami {boutonnieres} z téhož materiálu, prýmek v podobě knoflíkových dírek, brandenburky {brandebourgs}, knoflíkové dírky z pletené šňůrky {tresse} s třásněmi nebo bez nich, olivkové knoflíky {boutons en olive}, šňůrková poutka {ganses} atd.
+- typ: odstavec
+  de: |-
+    Les beaux habits sont les habits brodés, d'étoffe de soie, à fleurs d'or, d'argent, d'étoffe d'or, &c.
+  cs: |-
+    Skvostné obleky jsou obleky vyšívané, z hedvábné látky se zlatými nebo stříbrnými květy, ze zlatohlavu atd.
+- typ: odstavec
+  de: |-
+    Il y a déja long-temps qu'on n'a rien changé à l'essentiel de l'habit complet François ; les modes s'exercent seulement sur les accessoires, comme sur les boutons, les parements, les pattes, la taille, les plis, &c. Les boutons gros, petits, plats, élevés ; les parements ouverts, fermés, en bottes, en amadis, hauts, bas, amples, étroits ; les pattes en long, en travers, en biais, droites, contournées ; la taille haute, basse ; les basques longues, courtes, plus ou moins de plis, &c. &c. La mode d'attacher des jarretieres à la culotte pour la serrer sous le genou, n'est pas ancienne, précédemment on rouloit les bas avec la culotte sur le genou.
+  cs: |-
+    Na podstatě francouzského úplného obleku {habit complet} se už dlouho nic nezměnilo; móda se projevuje jen na doplňcích, jako jsou knoflíky, manžety {parements}, patky {pattes}, pas, záhyby atd. Knoflíky velké, malé, ploché, vypouklé; manžety otevřené, zavřené, holínkové {en bottes}, přiléhavé {en amadis}[^1], vysoké, nízké, široké, úzké; patky podélné, příčné, šikmé, rovné, vykrajované; pas vysoko, nízko; šosy {basques} dlouhé, krátké, s více či méně záhyby atd. atd. Móda připevňovat ke kalhotám {culotte} podvazky, jimiž se utahují pod kolenem, není stará; dříve se punčochy stáčely spolu s kalhotami přes koleno.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    CHAPITRE XI. Quelques détails dans la monture des Vêtemens, décrits au Chapitre huitieme.
+  cs: |-
+    KAPITOLA XI. Několik podrobností o sestavování oděvů popsaných v kapitole osmé.
+- typ: odstavec
+  de: |-
+    Ce dernier Chapitre est destiné à donner quelques particularités qui se rencontrent dans la monture des vêtements, dont on a donné la coupe ci-devant au Chapitre huitieme, à la suite de celle de l'habit complet, attendu qu'il s'y rencontre diverses pratiques qui peuvent devenir utiles pour l'éclaircissement de cet Art, dans les cas où l'on en auroit besoin.
+  cs: |-
+    Tato poslední kapitola má uvést některé zvláštnosti, s nimiž se setkáme při sestavování {monture} oděvů, jejichž střih byl podán výše v kapitole osmé po střihu úplného obleku; vyskytují se při nich totiž rozmanité postupy, které mohou posloužit k objasnění tohoto řemesla, kdyby toho bylo zapotřebí.
+- typ: odstavec
+  de: |-
+    On n'a rien de particulier à observer à l'égard du Surtout, du Volant, de la Soutanelle, de la Fraque & du Veston ; ce sont des especes de Justaucorps.
+  cs: |-
+    U svrchníku {Surtout}, volantu {Volant}, krátké sutany {Soutanelle}, fraku {Fraque} a krátké vesty {Veston} není třeba nic zvláštního poznamenávat; jsou to druhy justaucorpsu {Justaucorps}.
+- typ: odstavec
+  de: |-
+    La Redingotte a un collet comme le Surtout ; on plisse tout le derriere au bas de ce collet, en commençant les plis à un pouce du haut de l'épaulette de chaque côté ; & pour cacher ces plis, on coud par-dessus une rotonne, espece de collet large qui tombe sur le dos.
+  cs: |-
+    Redingot {Redingotte} má límec {collet} jako svrchník; celý zadní díl se pod tímto límcem naskládá, přičemž záhyby začínají na každé straně palec od horního konce náramenice {épaulette}; a aby se záhyby zakryly, našije se přes ně pelerínka {rotonne}, druh širokého límce, který splývá na záda.
+- typ: odstavec
+  de: |-
+    Les manches se font toujours en botte, chacune garnie de trois boutons & boutonnieres ; on les double de toile. Les devants, jusqu'à la ceinture, se doublent avec une bande de la même étoffe ou autre plus ou moins large.
+  cs: |-
+    Rukávy se dělají vždy s holínkovými manžetami {en botte}, každý se třemi knoflíky a knoflíkovými dírkami; podšívají se plátnem. Přední díly se až k pasu podšívají více či méně širokým pruhem téže nebo jiné látky.
+- typ: odstavec
+  de: |-
+    On ouvre des pattes en long aux côtés, prises dans les devants, avec trois boutons ; on y ajoute quelquefois des poches.
+  cs: |-
+    Na bocích se otevírají podélné patky, vykrojené z předních dílů, se třemi knoflíky; někdy se k nim přidávají i kapsy.
+- typ: odstavec
+  de: |-
+    L'ouverture de derriere ne doit monter qu'à la moitié de celle du justaucorps.
+  cs: Zadní rozparek má sahat jen do poloviny výšky rozparku justaucorpsu.
+- typ: odstavec
+  de: Le Manteau se monte en cousant les deux moitiés d'un côté seulement ;
+  cs: |-
+    Plášť {Manteau} se sestavuje tak, že se obě poloviny sešijí jen na jedné straně;
+poznamky:
+- n: 1
+  text: |-
+    Manžety „en amadis“ – úzký přiléhavý konec rukávu zapínaný na knoflíky; název podle kostýmu z Lullyho opery Amadis (1684).

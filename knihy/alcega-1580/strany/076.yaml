@@ -1,0 +1,23 @@
+id: '076'
+list: '[40] v'
+strana: verso
+sken: 76
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Herreruelo de seda. ✠ Vtt |tt|
+  cs: Krátký plášť {Herreruelo} z hedvábí (Vtt = 5 2/3 vary | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-076.jpg
+  popis: |-
+    Střihový plán krátkého pláště z hedvábí širokého 2/3 vary (spotřeba 5 2/3 vary). Vlevo tělo pláště z přeložené látky (A; tečkovaně výkroj průkrčníku, délka „b“ = 1 vara), vpravo z rozložené látky dva boční klíny (A) a jejich přířezy (B), mezi nimi obdélníkový límec (S, t) a malý dílek (S); šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este herreruelo de seda, se doblara la tela a lo ancho, poniendo la mitad de las baras sobre la otra mitad, y de quatro baras se cortara el herreruelo, y la seda que sobra, se desdoblara a vna hoja, y cortarse an las camas cada vna de por si, y ansi lleuar la vna cama vna pieça, y la otra cama yra entera, y en los medios desta seda, ay cabeçon, y el demas adreço para este herreruelo.
+  cs: |-
+    Při stříhání tohoto krátkého pláště z hedvábí se látka přeloží napříč a polovina var se položí na druhou polovinu; ze čtyř var se vystřihne krátký plášť. Zbylé hedvábí se rozloží na jednu vrstvu a boční klíny se vystřihnou každý zvlášť; jeden boční klín tak bude mít přířez a druhý bude celý. Ve zbytcích mezi díly tohoto hedvábí je límec {cabeçon} a ostatní drobné díly pro tento krátký plášť.[^1]
+poznamky:
+- n: 1
+  text: V tisku „lleuar“, zřejmě tisková chyba za „lleuara“.

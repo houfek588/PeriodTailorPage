@@ -1,0 +1,24 @@
+id: 058
+list: '31'
+strana: verso
+sken: 58
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa y ropilla de raxa. ✠ VQ |btt|
+  cs: |-
+    Plášť {Capa} a svrchní kabátec {ropilla} z raše {raxa} (VQ = 5 1/4 vary | btt = 1 2/3 vary)
+- typ: obrazek
+  soubor: traca-058.jpg
+  popis: |-
+    Střihový plán pláště a svrchního kabátce na raši široké 1 2/3 vary (spotřeba 5 1/4 vary); přední polovina pláště je přeložená přes zadní. Vlevo díl pláště (šifra bo = vara a osmina – délka pláště, na dvou stranách; v levém dolním rohu výkroj krku, tečkovaná čára, písmena A a čárkovaná svislá čára), pod obloukem kápě (tt, t, otočené Q) a rukáv (QQQ, mo, Q), vpravo zadní díl, šosy a přední díly svrchního kabátce (tt, mm, Sb, QQQ, t, Q, S). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    La delantera desta capa se a de entender, que esta doblada sobre la trasera, y por el lomo salen capa, y capilla, y mangas, y faldamentos, y quartos delanreros, y de las orillas salen camas, y espalda, y al cabo queda por el traues recado de raxa para este vestido, como parece.
+  cs: |-
+    U tohoto pláště je třeba rozumět, že přední díl je přeložen přes zadní; v přehybu {lomo} vychází plášť, kápě {capilla}, rukávy, šosy {faldamentos} a přední díly, od okrajů látky {orillas} boční klíny {camas} a zadní díl a na konci zbude napříč kus raše na drobné díly {recado} pro tento oděv, jak je vidět.[^1]
+poznamky:
+- n: 1
+  text: Tisková chyba „delāreros“ (= delanreros) místo „delanteros“.

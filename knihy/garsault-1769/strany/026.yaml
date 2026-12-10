@@ -1,0 +1,58 @@
+id: '026'
+list: '26'
+strana: verso
+sken: 32
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    huitieme boutonniere ; vous le couserez au premier ; vous ajouterez un droit-fil qui aille du haut en bas ; cousez le tout à surjet, prenant toujours le droit-fil tout le long des bords du bougran, observant de froncer le bord antérieur à l'endroit de la poitrine, pour faire prendre à l'habit le contour & arrondissement qu'il doit avoir en cet endroit.
+  cs: |-
+    osmé knoflíkové dírce; přišijete ho k prvnímu a přidáte výztužný proužek {droit-fil}, který povede shora dolů. Všechno sešijte obšívacím stehem {surjet}, přičemž po celé délce okrajů bukramu {bougran} zachycujte i výztužný proužek a přední okraj v místě prsou mírně nabírejte {froncer}, aby kabát dostal v tomto místě náležitý tvar a vyklenutí.
+- typ: nadpis
+  uroven: 3
+  de: Boutons.
+  cs: Knoflíky.
+- typ: odstavec
+  de: |-
+    Prenez votre autre devant, qui est le côté droit, auquel les boutons doivent être attachés ; placez les bougrans & le droit-fil comme à celui des boutonnieres ci-dessus ; puis joignez par un bâtis les deux devants ensemble, observant que chaque point du bâtis perce le devant du côté des boutons vis-à-vis de chaque boutonniere, afin que quand vous le couperez ensuite de place en place, il reste des bouts de fil qui vous indiquent le lieu des boutons.
+  cs: |-
+    Vezměte druhý přední díl, tj. pravou stranu, na kterou se mají přišít knoflíky; vložte do něj bukramy a výztužný proužek stejně jako u dílu s knoflíkovými dírkami {boutonnieres} výše. Potom oba přední díly sestehujte {bâtis} k sobě tak, aby každý steh stehování propíchl díl s knoflíky přesně naproti jedné knoflíkové dírce; až pak stehování na několika místech přestřihnete, zůstanou konce nití, které vám ukážou místa pro knoflíky.
+- typ: nadpis
+  uroven: 3
+  de: Les Pattes.
+  cs: Patky.
+- typ: odstavec
+  de: |-
+    Fendez l'ouverture des poches, dont vous avez ci-devant marqué la place avec de la craie suivant votre mesure ; marquez au-dessous de cette ouverture une ligne courbe BB, Pl. 5, Fig. A ; puis doublez les pattes, c'est-à-dire, cousez leur doublure : on suppose que vous y avez fait les boutonnieres au nombre de cinq à chacune E, Pl. 5 ; attachez-les le long de leur ouverture, les y cousant d'abord à l'envers avec du fil à point devant, puis par l'endroit avec le point de rentraiture ; posez la couture sur le passe-carreau, & pressez au carreau à l'envers. Ancisez, c'est le terme de l'art, c'est-à-dire, tailladez l'étoffe du dessus en petites lanieres paralleles, que vous arrêterez toutes à la ligne courbe dont on vient de parler, & ne la passant point ; pliez toutes ces lanieres en dedans sur l'envers.
+  cs: |-
+    Prořízněte otvory kapes {poches}, jejichž místo jste si předtím podle své míry vyznačili křídou; pod tímto otvorem vyznačte zakřivenou čáru BB, [[tab-05|tab. 5]], obr. A. Potom patky {pattes} podšijte, tj. přišijte k nim podšívku {doublure}; předpokládá se, že jste na každé už udělali pět knoflíkových dírek, E, tab. 5. Přišijte patky podél otvoru, nejprve z rubu nití předním stehem {point devant}, potom z líce zapošívacím stehem {point de rentraiture}; šev položte na žehlicí dřevo {passe-carreau} a z rubu ho vyžehlete krejčovskou žehličkou {carreau}. Nastřihejte {Ancisez} – tak zní odborný výraz –, tj. rozstříhejte vrchní látku na úzké rovnoběžné proužky, které všechny ukončíte u zmíněné zakřivené čáry a nepřesáhnete ji; všechny tyto proužky přehněte dovnitř na rub.
+- typ: nadpis
+  uroven: 3
+  de: Les Poches.
+  cs: Kapsy.
+- typ: odstavec
+  de: |-
+    Prenez la poche ; elle se fait d'un morceau de toile forte coupée en quarré long, qui redoublé & cousu par les deux côtés devient un petit sac quarré ; prenez donc la toile qui doit faire la poche ; tailladez un de ses bouts en lanieres, pareilles à celles que vous venez de faire à l'étoffe du dessus en portion de cercle ; prenez ensuite un morceau de doublure que vous couserez à l'autre bout de la poche d'une part, & d'autre part à la couture même de la patte, avec le point à rabattre. Les Tailleurs nomment ce morceau de doublure le parement de poche ; il ne s'agit plus que de coudre les deux côtés de votre poche pour la fermer ; ensuite vous ferez une bride aux deux côtés de chaque patte vers le haut.
+  cs: |-
+    Vezměte kapsu; dělá se z kusu pevného plátna {toile} ustřiženého do obdélníku, který se přeloží, sešije po obou stranách a vznikne z něj malý čtyřhranný pytlík. Vezměte tedy plátno na kapsu a jeden jeho konec rozstříhejte na proužky, podobné těm, které jste právě udělali do oblouku na vrchní látce. Potom vezměte kus podšívkové látky a přišijte ho přehýbacím stehem {point à rabattre} jednou stranou k druhému konci kapsy a druhou přímo ke švu patky. Krejčí tento kus podšívky nazývají podsádka kapsy {parement de poche}. Zbývá už jen sešít obě strany kapsy, aby se uzavřela; potom uděláte na obou stranách každé patky nahoře uzávěrku {bride}.
+- typ: nadpis
+  uroven: 3
+  de: Assembler les derrieres.
+  cs: Sešití zadních dílů.
+- typ: odstavec
+  de: |-
+    Après que les boutonnieres ont été pressées au carreau, & l'ouverture des derrieres ayant eu ses plis, assemblez les deux derrieres, d'abord à l'envers avec du fil, à arriere-point, puis à l'endroit par-dessus l'arriere point avec le point de rentraiture, c'est ce qui fait la couture du dos. On la commence par le bas, c'est-à-dire, au haut de l'ouverture de derriere, & on met un droit-fil en travers pour fortifier.
+  cs: |-
+    Když jsou knoflíkové dírky vyžehlené a zadní rozparek má své záhyby {plis}, sešijte oba zadní díly, nejprve z rubu nití zadním stehem {arriere-point}, potom z líce přes zadní steh zapošívacím stehem; tak vznikne šev na zádech. Začíná se dole, tj. nahoře u zadního rozparku, a pro zpevnění se napříč přiloží výztužný proužek.
+- typ: nadpis
+  uroven: 3
+  de: La Doublure.
+  cs: Podšívka.
+- typ: odstavec
+  de: |-
+    Il s'agit maintenant de la doublure qui a dû être taillée piece à piece ; elle doit toujours être un peu plus ample que l'étoffe du dessus ; mettez-la en place, & la bâtissez à grands points ; mais avant de doubler les devants, attachez au
+  cs: |-
+    Nyní přichází na řadu podšívka, která musela být vystřižena díl po dílu; má být vždy o něco volnější než vrchní látka. Položte ji na místo a přistehujte ji velkými stehy; ale než podšijete přední díly, připevněte

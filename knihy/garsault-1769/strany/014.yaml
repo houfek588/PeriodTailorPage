@@ -1,0 +1,88 @@
+id: '014'
+list: '14'
+strana: verso
+sken: 20
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: CHAPITRE VII. Prendre la Mesure.
+  cs: KAPITOLA VII. Braní míry.
+- typ: odstavec
+  de: Ici commence le travail du Tailleur.
+  cs: Zde začíná práce krejčího.
+- typ: odstavec
+  de: |-
+    L'habit complet consistant, comme on a déja dit, en justaucorps, veste & culotte, il est nécessaire que ces trois parties soient proportionées à celles du corps qu'elles doivent couvrir : il faut donc prendre les mesures de chacune sur la personne pour laquelle elles doivent être faites ; c'est la premiere opération du Tailleur ; elle s'exécute avec des bandes de papier larges d'un pouce & cousues bout à bout jusqu'à la longueur suffisante, ce qui s'appelle une mesure.
+  cs: |-
+    Protože se úplný oblek {habit complet}, jak již bylo řečeno, skládá z justaucorpsu, vesty {veste} a kalhot ke kolenům {culotte}, musí být tyto tři části úměrné částem těla, které mají zakrývat: je tedy třeba vzít míry každé z nich na osobě, pro niž se mají ušít. To je první úkon krejčího; provádí se papírovými proužky širokými jeden palec, sešitými konec ke konci do potřebné délky; tomu se říká míra {mesure}.
+- typ: odstavec
+  de: |-
+    On porte successivement cette mesure depuis le bout qu'on a déterminé être celui d'enhaut par une hoche qu'on a faite à son extrémité, aux endroits dont on doit connoître les dimensions, soit en longueur, soit en largeur ; on marque chacune sur la mesure par un ou deux petits coups de cizeau. Le Tailleur doit reconnoître par la suite toutes ces hoches & entailles ; un peu d'habitude y parvient aisément.
+  cs: |-
+    Tuto míru postupně přikládáme – od konce, který jsme zářezem na jeho kraji označili jako horní – na místa, jejichž rozměry potřebujeme znát, ať na délku, nebo na šířku; každý rozměr se na míře vyznačí jedním nebo dvěma malými nástřihy nůžek. Krejčí musí potom všechny tyto zářezy a nástřihy poznat; s trochou cviku to snadno dokáže.
+- typ: odstavec
+  de: |-
+    Dans le tems que le Tailleur prend la mesure, il doit encore observer ce qu'il ne peut marquer sur le papier ; c'est la structure du corps, comme les épaules hautes ou avalées, la rondeur & la tournure du ventre, la poitrine plate ou élevée, &c. afin de tailler en conséquence ; à l'égard des défauts de conformation, son Art est de les pallier par des garnitures, soit de toile, de laine, de coton, &c. pour les plus considérables, on taille au prorata une houette gommée, on l'ouvre en deux, & on la garnit de crin à matelas.
+  cs: |-
+    Když krejčí bere míru, musí si ještě všímat toho, co na papír zaznamenat nemůže, totiž stavby těla: zda jsou ramena vysoká, nebo svěšená, jak je břicho zakulacené a jaký má tvar, zda je hruď plochá, nebo vypouklá atd., aby podle toho stříhal. Vady postavy umí jeho umění zakrýt vycpávkami z plátna, vlny, bavlny atd.; u těch nejvýraznějších se úměrně ustřihne klihovaná vata {houette gommée},[^1] rozdělí se na dvě vrstvy a vycpe se matracovou žíní.
+- typ: nadpis
+  uroven: 2
+  de: Mesures en papier. Pl. 7, Fig. VI.
+  cs: Papírové míry. [[tab-07|Tab. 7]], obr. VI.
+- typ: seznam
+  de:
+  - a, Grosseur du bras.
+  - b, Quarrure du derriere.
+  - c, Quarrure du devant.
+  - d, Longueur jusqu'au coude.
+  - e, Longueur du bras.
+  - f, Grosseur du milieu du corps.
+  - g, Grosseur du haut.
+  - h, Grosseur du bas.
+  - i, Longueur de la taille.
+  - l, Hauteur de la poche de la veste.
+  - m, Hauteur de la poche de l'habit.
+  - n, Longueur de la veste.
+  - o, Longueur du derriere de l'habit.
+  - p, Longueur du devant de l'habit.
+  - q, Grosseur de la culotte au genou.
+  - r, Grosseur au milieu de la cuisse.
+  - s, Grosseur au haut de la cuisse.
+  - t, Grosseur de la ceinture.
+  - u, Longueur de la culotte.
+  cs:
+  - a, Obvod paže.
+  - b, Šíře zad {Quarrure du derriere}.
+  - c, Šíře předku.
+  - d, Délka k lokti.
+  - e, Délka paže.
+  - f, Obvod středu těla.
+  - g, Obvod nahoře.
+  - h, Obvod dole.
+  - i, Délka do pasu {taille}.
+  - l, Výška kapsy vesty.
+  - m, Výška kapsy kabátu {habit}.
+  - n, Délka vesty.
+  - o, Délka zadního dílu kabátu.
+  - p, Délka předního dílu kabátu.
+  - q, Obvod kalhot u kolena.
+  - r, Obvod v půli stehna.
+  - s, Obvod v horní části stehna.
+  - t, Obvod pasu.
+  - u, Délka kalhot.
+- typ: odstavec
+  de: |-
+    Nota. Que quoique toutes ces mesures se marquent toujours sur la même bande de papier, celles de la culotte seulement ont été mises dans la Planche sur une seconde bande pour éviter la confusion.
+  cs: |-
+    Poznámka. Ačkoli se všechny tyto míry vždy vyznačují na jediný papírový proužek, míry kalhot byly na tabuli kvůli přehlednosti zakresleny na druhý proužek.
+- typ: odstavec
+  de: |-
+    Il a paru convenable pour éclairer davantage cette opération, de la
+  cs: |-
+    Aby byl tento úkon ještě názornější, zdálo se vhodné
+poznamky:
+- n: 1
+  text: |-
+    *Houette* = *ouate*, vata; klihovaná (tužená) vata sloužila jako vycpávka.

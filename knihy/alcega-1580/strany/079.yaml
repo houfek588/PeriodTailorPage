@@ -1,0 +1,23 @@
+id: 079
+list: '42'
+strana: recto
+sken: 79
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Herreruelo de seda. ✠ Vbb |tt|
+  cs: Krátký plášť {Herreruelo} z hedvábí (Vbb = 7 var | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-079.jpg
+  popis: |-
+    Střihový plán krátkého pláště z hedvábí širokého 2/3 vary, přeloženého napříč (spotřeba 7 var). Vlevo tělo pláště (A) s půlkruhovým výkrojem průkrčníku a délkou „bo“ (1 1/8 vary), vpravo boční klíny (A) s přířezy (B); šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este herreruelo de seda, es necessario doblar la tela a lo ancho, poniendo la mitad de las baras sobre la otra mitad, y de la parte de nuestra mano yzquierda se cortara el herreruelo, y luego se cortaran las camas con vnas pieças, el cabeçon va al hilo, y el que le quisiere al traues, podra sacar desta seda a vna hoja vna sesma, y en los medios ay recado para este herreruelo, el qual lleua de largo bara y ochaua y entran en el siete baras de seda, y las camas lleuan vnas pieças. A se de aduertir, que en estos herreruelos de seda se cortaran las camas cumplidas, porque es mejor acortar vn poco las camas
+  cs: |-
+    Při stříhání tohoto krátkého pláště z hedvábí je nutné přeložit látku napříč a položit polovinu var na druhou polovinu. Po naší levé ruce se vystřihne krátký plášť a potom boční klíny s přířezy. Límec {cabeçon} jde po niti; kdo ho chce napříč, může na něj z tohoto hedvábí vzít v jedné vrstvě šestinu vary. Ve zbytcích mezi díly jsou drobné díly pro tento krátký plášť, který je na délku vara a osmina; spotřebuje se na něj sedm var hedvábí a boční klíny mají přířezy. Je třeba upozornit, že u těchto hedvábných krátkých plášťů se boční klíny mají stříhat v plné míře, protože je lepší boční klíny trochu zkrátit[^1]
+poznamky:
+- n: 1
+  text: Věta v tisku nekončí a na následující straně nepokračuje (text přerušen nad signaturou F 2).

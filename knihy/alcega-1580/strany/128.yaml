@@ -1,0 +1,23 @@
+id: '128'
+list: '68'
+strana: recto
+sken: 128
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Faldellin de seda para muger. ✠ Vb |tt|
+  cs: Ženská spodní sukně {Faldellin} z hedvábí (Vb = 6 var | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-128.jpg
+  popis: |-
+    Střihový plán ženské spodní sukně z hedvábí širokého 2/3 vary (spotřeba 6 var). Vpravo tělo sukně z tří var a šestiny přeložených napříč, s tečkovaně vyznačeným obloukem obvodu (A; šifra bs = 1 1/6 vary), vlevo přeložený boční klín (B, A) s tečkovaným obloukem a podklín s přířezem (B; bs, mo = 5/8 vary); značky „ↄ“. Některá písmena jsou vysázena vzhůru nohama. Šrafované plošky jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este faldellin de seda, sera necessario cortar el cuerpo del faldellin de tres baras y vna sesma, las quales tres baras y vna sesma se an de doblar a lo ancho poniendo la mitad sobre la otra mitad, y dello se cortara el cuerpo del faldellin entero por detras, y de la seda que resta, que está a la parte de la mano yzquierda, se echara la cama, la qual esta doblada la mitad sobre la otra mitad, de suerte que en la parte de la mano yzquierda està la cama entera, y en la despuntadura de la cama sale la socama, la qual lleua vna pieça, que sale de la cadera del manteo, de suerte que este manteo esta entero por detras, por auer lomo en la sobredicha trasera. Lleua de largo bara y quarta.
+  cs: |-
+    Ke stříhání této spodní sukně z hedvábí bude nutné ustřihnout tělo sukně ze tří var a šestiny; ty se přeloží napříč tak, že se polovina položí na druhou polovinu, a z toho se ustřihne tělo sukně vzadu vcelku. Ze zbylého hedvábí, které leží po levé ruce, se vezme boční klín {cama}; ten je přeložen polovinou na druhou polovinu, takže po levé ruce je boční klín vcelku. Z odstřižku {despuntadura} bočního klínu vychází podklín {socama} s přířezem {pieça}, který vychází z boků {cadera} spodní sukně {manteo}. Spodní sukně je tedy vzadu vcelku, protože na zadním dílu je přehyb {lomo}. Je dlouhá varu a čtvrt.[^1]
+poznamky:
+- n: 1
+  text: Nákres udává délku šifrou bs (1 1/6 vary), text varu a čtvrt.

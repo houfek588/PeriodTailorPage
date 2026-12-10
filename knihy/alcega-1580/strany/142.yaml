@@ -1,0 +1,23 @@
+id: '142'
+list: '75'
+strana: recto
+sken: 142
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Saya de pano para muger. ✠ bbbbQQQ |bb|
+  cs: Šaty {Saya} ze sukna pro ženu (bbbbQQQ = 4 3/4 vary | bb = 2 vary)[^1]
+- typ: obrazek
+  soubor: traca-142.jpg
+  popis: |-
+    Střih ženských šatů ze sukna širokého dvě vary (spotřeba 4 3/4 vary). Vlevo v přehybu přední díl (šifra bm = délka 1 1/2 vary), vpravo zadní díl s vlečkou (bbm = 2 1/2 vary; u boku svisle bbt), mezi nimi kulatý rukáv (sb, po stranách t a m) a zadní klíny A. V horních rozích drobné díly – přední díly kazajky, límce a přířezy (značky ooo, p, s, m); tečkovaná čára naznačuje okraj klínu, šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar esta saya de paño sera necessario cortar del lomo del paño la delantera y trasera desta saya, poniendo a la parte de nuestra mano yzquierda la delantera de la saya, y en la parte de nuestra mano derecha se cortara la falda, y en los medios salen las mangas, y quartos delanteros para la cuera, y los cuchillos traseros y collares, y los demas recados necessarios, y en el costado de la falda, sale la espalda para la cuera. Lleua de paño esta saya los largos de trasera y delantera, y mas tres quartas, que es por todo quatro baras y tres quartas, y lleua de largo esta saya por delante bara y media, y la falda dos baras y media.
+  cs: |-
+    Chceme-li ustřihnout tyto šaty ze sukna, je třeba ustřihnout v přehybu {lomo} sukna přední {delantera} a zadní díl {trasera} šatů: na stranu naší levé ruky se položí přední díl šatů a na straně naší pravé ruky se ustřihne vlečka {falda}; ze zbytků mezi díly {medios} vycházejí rukávy, přední díly {quartos delanteros} kazajky {cuera}, zadní klíny {cuchillos}, límce {collares} a ostatní potřebné drobné díly, a na boku vlečky vychází zadní díl {espalda} kazajky. Sukna padne na tyto šaty tolik, kolik měří délka zadního a předního dílu, a k tomu tři čtvrti [vary], celkem tedy čtyři vary a tři čtvrti. Šaty mají vpředu délku vara a půl a vlečka dvě vary a půl.
+poznamky:
+- n: 1
+  text: V nadpisu je vytištěno „pano“ bez tildy.

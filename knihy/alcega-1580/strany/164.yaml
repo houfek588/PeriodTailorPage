@@ -1,0 +1,24 @@
+id: '164'
+list: '[87] r'
+strana: recto
+sken: 164
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manto de carisea para muger. ✠ Vbb |bQ|
+  cs: Plášť {Manto} z karisey {carisea} pro ženu (Vbb = 7 var | bQ = 1 1/4 vary)
+- typ: obrazek
+  soubor: traca-164.jpg
+  popis: |-
+    Střih ženského pláště z karisey široké vara a čtvrt (spotřeba 7 var). Vlevo tělo pláště A z prvního pruhu (šifry bb = 2 vary, svisle bbm = 2 1/2 vary) s tečkovaně vyznačeným obloukem a s odstřiženým kusem B, vpravo boční klín A a B, rozdělený svislou čárkovanou čarou, s obloukem vykrojeným spodním okrajem. Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Despuntarse a el primer paño vna quart[a] y cose[r]se a l[a] carisea que resta en la cama, y luego se le redondara al dueño para quien fuere. A se de aduertir, que a la parte de la mano yzquierda, a de yr el pelo abaxo.
+  cs: |-
+    Z prvního pruhu {paño} se odstřihne {despuntarse} čtvrt [vary] a přišije se ke karisee, která zbývá v bočním klínu {cama}; potom se [obvod] zakulatí na osobě, pro kterou plášť bude. Je třeba upozornit, že na straně levé ruky musí jít vlas dolů {pelo abaxo}.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Písmena v hranatých závorkách jsou v tisku zakryta okrajem dřevořezu.

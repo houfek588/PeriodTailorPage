@@ -1,0 +1,80 @@
+id: 009
+list: '9'
+strana: recto
+sken: 15
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: CHAPITRE IV. Les Vêtements François compris dans ce Traité.
+  cs: KAPITOLA IV. Francouzské oděvy, o nichž pojednává tento spis.
+- typ: odstavec
+  de: |-
+    Le Justaucorps, la Veste & la Culotte composent ce qu'on nomme l'habit complet : on les voit détaillés Planche 5 & 7, & en place, Planche 4, Fig. E.
+  cs: |-
+    Justaucorps, vesta {Veste} a kalhoty ke kolenům {Culotte} tvoří to, čemu se říká úplný oblek {habit complet}: rozložené na díly je vidíme na [[tab-05|tabuli 5]] a [[tab-07|7]], oblečené na [[tab-04|tabuli 4]], obr. E.
+- typ: odstavec
+  de: Le Surtout qui est une espece de Justaucorps.
+  cs: Svrchník {Surtout}, což je druh justaucorpsu.
+- typ: odstavec
+  de: |-
+    Le Volant, autre espece destiné à mettre par-dessus le Justaucorps ordinaire ou par-dessus le Surtout.
+  cs: |-
+    Volant {Volant}, další druh, určený k nošení přes obyčejný justaucorps nebo přes svrchník.
+- typ: odstavec
+  de: La Fraque, espece de Justaucorps leger, nouvellement en usage.
+  cs: Frak {Fraque}, druh lehkého justaucorpsu, nově užívaný.
+- typ: odstavec
+  de: Le Veston, espece de Veste moderne à basques courtes.
+  cs: Krátká vesta {Veston}, druh moderní vesty s krátkými šosy.
+- typ: odstavec
+  de: |-
+    La Redingotte, espece de manteau pris des Anglois, qui le nomment Ridinchood, qui signifie habit pour monter à cheval, dont nous avons fait le mot Redingotte : on le voit détaillé Pl. 8, fig. FF ; & en place Pl. 4, fig. D.
+  cs: |-
+    Redingot {Redingotte}, druh pláště převzatý od Angličanů, kteří mu říkají *Ridinchood*,[^1] což znamená oděv k jízdě na koni; z toho jsme udělali slovo *redingotte*. Rozložený na díly je na [[tab-08|tab. 8]], obr. FF, oblečený na [[tab-04|tab. 4]], obr. D.
+- typ: odstavec
+  de: |-
+    Le Manteau : il se met par-dessus l'habit ; on le voit détaillé Pl. 10, fig. I ; & en place Pl. 3. fig. FF.
+  cs: |-
+    Plášť {Manteau}: nosí se přes oblek; rozložený na díly je na [[tab-10|tab. 10]], obr. I, oblečený na [[tab-03|tab. 3]], obr. FF.
+- typ: odstavec
+  de: La Roquelaure, espece de Manteau, Pl. 8, fig. I.
+  cs: Roklor {Roquelaure}, druh pláště, [[tab-08|tab. 8]], obr. I.
+- typ: odstavec
+  de: La Soutanelle, qui est le Justaucorps des Ecclésiastiques.
+  cs: Krátká sutana {Soutanelle}, což je justaucorps duchovních.
+- typ: odstavec
+  de: |-
+    Le Manteau court, espece de petit Manteau Ecclésiastique que les Abbés mettent par-dessus la Soutanelle ; on le voit détaillé Pl. 10, fig. II ; & en place Pl. 4, fig. H.
+  cs: |-
+    Krátký plášť {Manteau court}, druh malého duchovenského pláště, který abbé nosí přes krátkou sutanu; rozložený na díly je na [[tab-10|tab. 10]], obr. II, oblečený na [[tab-04|tab. 4]], obr. H.
+- typ: odstavec
+  de: |-
+    La Soutanne, espece de robe longue & traînante des Ecclésiastiques ; on la voit détaillée Pl. 8, fig. III ; & en place Pl. 4, fig. I.
+  cs: |-
+    Sutana {Soutanne}, druh dlouhého vlečného roucha duchovních; rozložená na díly je na [[tab-08|tab. 8]], obr. III, oblečená na [[tab-04|tab. 4]], obr. I.
+- typ: odstavec
+  de: |-
+    Le Manteau long, espece de manteau Ecclésiastique à queue traînante ; on le voit détaillé Pl. 11.
+  cs: |-
+    Dlouhý plášť {Manteau long}, druh duchovenského pláště s vlečkou; rozložený na díly je na [[tab-11|tab. 11]].
+- typ: odstavec
+  de: |-
+    La Robe de Palais, robe longue & traînante qui se met par-dessus le Justaucorps de tous les gens de Justice lors de leurs fonctions ; on la voit détaillée Pl. 9, fig. I ; & en place Pl. 4, fig. G.
+  cs: |-
+    Soudcovský talár {Robe de Palais}, dlouhé vlečné roucho, které si všichni soudní lidé oblékají při výkonu úřadu přes justaucorps; rozložený na díly je na [[tab-09|tab. 9]], obr. I, oblečený na [[tab-04|tab. 4]], obr. G.
+- typ: odstavec
+  de: |-
+    La Robe-de-Chambre, robe longue qu'on met en se levant & après s'être deshabillé ; on en voit de deux sortes détaillées Pl. 9, fig. II & III.
+  cs: |-
+    Domácí župan {Robe-de-Chambre}, dlouhé roucho, které se obléká po ranním vstání a po svlečení šatů; dva jeho druhy jsou rozložené na díly na [[tab-09|tab. 9]], obr. II a III.
+- typ: odstavec
+  de: |-
+    La Camisole est, pour ainsi dire, une Veste de dessous qu'on met souvent immédiatement sur la peau : il s'en fait à manches & sans manches ; cette derniere se nomme un gilet.
+  cs: |-
+    Kamizola {Camisole} je takříkajíc spodní vesta, která se často obléká přímo na tělo: šije se s rukávy i bez nich; kamizole bez rukávů se říká gilet {gilet}.
+poznamky:
+- n: 1
+  text: |-
+    Zkomolené anglické *riding coat* (jezdecký kabát).

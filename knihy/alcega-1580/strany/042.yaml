@@ -1,0 +1,20 @@
+id: '042'
+list: '23'
+strana: verso
+sken: 42
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa sola de paño. ✠ bbbQ |bb|
+  cs: Samotný plášť {Capa} ze sukna (bbbQ = 3 1/4 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-042.jpg
+  popis: |-
+    Střihový plán pláště s kápí na suknu širokém 2 vary (spotřeba 3 1/4 vary); přední polovina pláště je přeložená přes zadní. Vlevo velký díl pláště (šifra bQ = vara a čtvrt – délka pláště, v levém dolním rohu malý výkroj krku), vpravo dole kápě (šifra ttij = dvě třetiny a dva prsty, dále t a otočené Q), nahoře a uprostřed boční klíny A a B s přířezem B a tečkovanými čarami. Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    La delantera desta capa, se a de entender, que esta doblada sobre la trasera, y demas de los largos de la capa sale del lomo del paño la capilla de la capa, y viene al justo los largos de la capa y capilla, por razon de que en la capa sola entran dos baras y media y en la capilla entran dos tercias y dos dedos, que es por todo tres baras y quarta, y por la parte de las orillas salen camas, y debaxo de la capilla salen las pieças que lleuan las camas, y del paño que resta, se echaran las pieças de la capilla. Yra repulgada esta capa, y si le quisieren echar ribete, se sacara lo que fuere necessario para el. Lleua de largo esta capa bara y quarta, y la capilla lleua dos tercias y dos dedos, como parece figurado. Y entra de paño tres baras y vna quarta, y este paño a de tener de anchura dos baras cabales y si el paño fuere mas angosto, se sacara mas al respecto.
+  cs: |-
+    U tohoto pláště je třeba rozumět, že přední díl je přeložen přes zadní a že vedle délek pláště vychází z přehybu {lomo} sukna kápě {capilla} pláště. Délky pláště a kápě vycházejí právě akorát, neboť na samotný plášť padnou dvě vary a půl a na kápi dvě třetiny a dva prsty, což je celkem tři vary a čtvrt. Na straně okrajů látky {orillas} vycházejí boční klíny {camas}, pod kápí vycházejí přířezy {pieças} bočních klínů a ze zbývajícího sukna se přidají přířezy kápě. Plášť bude mít podehnutý okraj {repulgada}; budou-li mu chtít dát lemovku {ribete}, vezme se na ně, kolik bude třeba. Tento plášť je dlouhý varu a čtvrt a kápě dvě třetiny a dva prsty, jak je vyobrazeno. Sukna se spotřebuje tři vary a čtvrt a toto sukno musí být široké celé dvě vary; bude-li užší, vezme se ho poměrně více.

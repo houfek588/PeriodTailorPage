@@ -1,0 +1,22 @@
+id: '002'
+list: '[3] v'
+strana: verso
+sken: 2
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    [esta diuidida en d]ozauo, y [ochaua, y s]esma, y quarta, y tercia, y media bara: porque todos estos numeros desta bara, son numeros perfe[ctos … de] la dicha bara, porque en los dichos numeros se halla mitad y tercia entera, y en algunos mitad y quarta parte entera. Y [ansi] mismo no esta diuidida en quinto, ni septimo, ni en noueno, por tener numeros quebrados, y no tener mitad entera, y por esta bara que hemos declarado, estan gouernadas todas las traças de vestidos que en este libro se contienen, aprouechandome para lo sobredicho de la Geometria y Pitapie.
+  cs: |-
+    je rozdělena na dvanáctinu {dozauo}, osminu {ochaua}, šestinu {sesma}, čtvrt {quarta}, třetinu {tercia} a půl vary, protože všechna tato čísla této vary jsou dokonalá čísla […] řečené vary, neboť v těchto číslech je celá polovina i třetina a v některých celá polovina i čtvrtina. A rovněž není rozdělena na pětiny, sedminy ani devítiny, protože ty dávají zlomky a nemají celou polovinu. A podle této vary, kterou jsme vyložili, se řídí všechny střihy {traças} oděvů obsažené v této knize, přičemž jsem k tomu využil geometrie a měřítka {Pitapie}.[^1]
+- typ: odstavec
+  de: |-
+    YA que esta declarado el origen y principio de la bara de medir, que en estos Reynos de Castilla se vsa, es de saber, que todas las sedas que en los dichos Reynos se texen, tienen de anchura dos tercias, y los paños finos de Segouia, y de otras partes suelen tener de ordinario dos baras de marca, o anchura. Y ansi mismo ay otros muchos paños, y raxas, y otras muchas telas de diferentes anchos, y muchos officiales deste arte por no saber reduzir vnas baras de paño ancho, en otras de paños, o [otras tel]as angostas, se ha visto errarse en el pedir del paño, o seda, o otra tela de diferente ancho para las ropas que les son demanda[das, y al ti]empo del cortar, las tales ropas hallarse con falta, o demasia. Y por tanto por euitar este error, porne aqui vna declaracion, [para que co]n facilidad qualquier official deste arte sepa la reduccion sobredicha. Y porque la bara de medir destos Reynos de Castilla
+  cs: |-
+    Když jsme tedy vyložili původ a počátek měřicí vary, které se užívá v těchto královstvích Kastilie, je třeba vědět, že všechna hedvábí {sedas}, která se v řečených královstvích tkají, mají šířku dvě třetiny [vary] a jemná sukna {paños} ze Segovie i odjinud mívají obvykle úřední šířku {marca} neboli šířku dvě vary. Rovněž je mnoho jiných suken, rašů {raxas} a mnoha dalších látek {telas} různé šířky; a bylo vidět, že mnozí krejčí {officiales} tohoto řemesla, protože neumějí přepočítat vary širokého sukna na vary užších suken nebo jiných látek, chybují, když požadují sukno, hedvábí nebo jinou látku odlišné šířky na oděvy, které se u nich objednávají, a při stříhání pak u takových oděvů zjistí, že látka chybí nebo přebývá. Abych tedy této chybě předešel, podám zde výklad, aby každý krejčí tohoto řemesla snadno zvládl řečený přepočet. A protože měřicí vara těchto království Kastilie
+poznamky:
+- n: 1
+  text: |-
+    Pitipié (z franc. *petit pied*) – grafické měřítko vynášené na nákresu, podle něhož se zmenšený plán převádí na skutečné rozměry.

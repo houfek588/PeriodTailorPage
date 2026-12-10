@@ -1,0 +1,20 @@
+id: 080
+list: '42'
+strana: verso
+sken: 80
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Herreruelo de seda. ✠ VbbbQQQ |tt|
+  cs: Krátký plášť {Herreruelo} z hedvábí (VbbbQQQ = 8 3/4 vary | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-080.jpg
+  popis: |-
+    Střihový plán krátkého pláště z hedvábí širokého 2/3 vary, přeloženého napříč (spotřeba 8 3/4 vary). Vlevo tělo pláště (A; tečkovaně obrys, délka „bQ“ = 1 1/4 vary), uprostřed boční klín (A) a obdélníkový límec (S, t), vpravo přířezy bočních klínů (B); šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este herreruelo de seda, se doblara la tela a lo ancho, poniendo la mitad de las baras sobre la otra mitad, y de la parte de nuestra mano yzquierda se cortara el herreruelo, y de la seda que resta se cortaran las camas con vnas pieças pequeñas, que lleuan: y en los medios sale cabeçon, y el demas recado necessario para este herreruelo. Entran de seda en este herreruelo ocho baras y tres quartas, y de largo lleua vna bara y quarta. Las pieças de las camas salen en la parte de nuestra mano derecha donde estan figuradas. El aforro del cabeçon sera de otra cosa. Y si este herreruelo fuere de damasco, se trocara la seda y se porna a pelo y labor.
+  cs: |-
+    Při stříhání tohoto krátkého pláště z hedvábí se látka přeloží napříč a polovina var se položí na druhou polovinu. Po naší levé ruce se vystřihne krátký plášť a ze zbylého hedvábí boční klíny s malými přířezy, které mají; ve zbytcích mezi díly vychází límec {cabeçon} a ostatní potřebné drobné díly pro tento krátký plášť. Na tento krátký plášť se spotřebuje osm var a tři čtvrti hedvábí a na délku má varu a čtvrt. Přířezy bočních klínů vycházejí po naší pravé ruce, kde jsou vyobrazeny. Podšívka {aforro} límce bude z jiné látky. A bude-li tento krátký plášť z damašku, hedvábí se obrátí a položí po vlasu a po vzoru.

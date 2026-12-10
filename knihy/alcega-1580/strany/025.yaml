@@ -1,0 +1,55 @@
+id: '025'
+list: '15'
+strana: recto
+sken: 25
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - |-
+    Doze baras de paño de seys quartas de anchura es tanto como diez y ocho baras de otra tela que tenga vna bara de marca.
+  cs:
+  - |-
+    Dvanáct var sukna o šířce šesti čtvrtí je tolik jako osmnáct var jiné látky o úřední šířce jedné vary.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Capitulo. 16. trata como se reduziran qualesquier paño de seys quartas de anchura en otros paños, o telas de tres quartas de marca.
+  cs: |-
+    Kapitola 16. Pojednává o tom, jak se jakákoli sukna o šířce šesti čtvrtí přepočítají na jiná sukna nebo látky o úřední šířce tří čtvrtí.
+- typ: seznam
+  de:
+  - |-
+    Media bara de paño de seys quartas de anchura, es tanto como vna bara de tela que tenga tres quartas de marca.
+  - |-
+    Vna bara de paño de seys quartas de anchura, es tanto como dos baras de otra tela que tenga tres quartas de marca.
+  - |-
+    Bara y media de paño de seys quartas de anchura, es tanto como tres baras de otra tela que tenga tres quartas de marca.
+  - |-
+    Dos baras de paño de seys quartas de marca, es tanto [c]omo quatro baras de otra tela de tres quartas de marca.
+  - |-
+    Tres baras de paño de seys quartas de anchura, es tanto como seys baras de otra tela que tenga tres quartas de marca,
+  - |-
+    Quatro baras de paño de seys quartas de anchura, es tanto como ocho baras de otra tela que tenga tres quartas de marca.
+  - |-
+    Cinco baras de vn paño de seys quartas de anchura, es tanto como diez baras de otra tela de tres quartas de marca.
+  - |-
+    Seys baras de paño de seys quartas de anchura, es tanto como doze baras de otra tela de tres quartas de marca.
+  cs:
+  - |-
+    Půl vary sukna o šířce šesti čtvrtí je tolik jako jedna vara látky o úřední šířce tří čtvrtí.
+  - |-
+    Jedna vara sukna o šířce šesti čtvrtí je tolik jako dvě vary jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Vara a půl sukna o šířce šesti čtvrtí je tolik jako tři vary jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Dvě vary sukna o úřední šířce šesti čtvrtí jsou tolik jako čtyři vary jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Tři vary sukna o šířce šesti čtvrtí jsou tolik jako šest var jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Čtyři vary sukna o šířce šesti čtvrtí jsou tolik jako osm var jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Pět var sukna o šířce šesti čtvrtí je tolik jako deset var jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Šest var sukna o šířce šesti čtvrtí je tolik jako dvanáct var jiné látky o úřední šířce tří čtvrtí.

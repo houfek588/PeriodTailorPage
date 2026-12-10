@@ -1,0 +1,56 @@
+id: '032'
+list: '18'
+strana: verso
+sken: 32
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - |-
+    Tres baras de vna tela que tenga quatro quartas de anchura, es tanto como quatro baras de otra tela de tres quartas de marca.
+  - |-
+    Quatro baras de vna tela que tenga quatro quartas de anchura, es tanto como cinco baras y vna tercia de otra tela de tres quartas de marca
+  - |-
+    Cinco baras de vna tela de quatro quartas de anchura, es tanto como seys baras y dos tercias de otra tela de tres quartas de marca.
+  - |-
+    Seys baras de vna tela que tiene quatro quartas de anchura, es tanto como ocho baras de otra tela de tres quartas de marca:
+  - |-
+    Siete baras de vna tela que tiene quatro quartas de anchura, es tanto como nueue baras y vna tercia de otra tela de tres quartas de marca
+  - |-
+    Ocho baras de vna tela que tenga quatro quartas de anchura, es tanto como diez baras y dos tercias de otra tela de tres quartas de marca
+  - |-
+    Nueue baras de vna tela que tenga quatro quartas de anchura, es tanto como doze baras de otra tela de tres quartas de marca.
+  - |-
+    Diez baras de vna tela que tiene quatro quartas de anchura, es tanto como treze baras y vna tercia de otra tela de tres quartas de marca
+  - |-
+    Onze baras de vna tela que tenga quatro quartas de anchura, es tanto como catorze baras y dos tercias de otra tela de tres quartas de marca
+  - |-
+    Doze baras de vna tela que tenga quatro quartas de marca, es tanto como diez y seys baras de otra tela de tres quartas de anchura.
+  cs:
+  - |-
+    Tři vary látky o šířce čtyř čtvrtí jsou tolik jako čtyři vary jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Čtyři vary látky o šířce čtyř čtvrtí jsou tolik jako pět var a třetina jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Pět var látky o šířce čtyř čtvrtí je tolik jako šest var a dvě třetiny jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Šest var látky o šířce čtyř čtvrtí je tolik jako osm var jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Sedm var látky o šířce čtyř čtvrtí je tolik jako devět var a třetina jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Osm var látky o šířce čtyř čtvrtí je tolik jako deset var a dvě třetiny jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Devět var látky o šířce čtyř čtvrtí je tolik jako dvanáct var jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Deset var látky o šířce čtyř čtvrtí je tolik jako třináct var a třetina jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Jedenáct var látky o šířce čtyř čtvrtí je tolik jako čtrnáct var a dvě třetiny jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Dvanáct var látky o úřední šířce čtyř čtvrtí je tolik jako šestnáct var jiné látky o šířce tří čtvrtí.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Capitulo. 22. trata como se reduzira qualquier tela que tenga vna bara de marca, o anchura, en otras qualesquier telas, que tengan dos tercias de marca
+  cs: |-
+    Kapitola 22. Pojednává o tom, jak se jakákoli látka o úřední šířce neboli šířce jedné vary přepočítá na jakékoli jiné látky, které mají úřední šířku dvě třetiny

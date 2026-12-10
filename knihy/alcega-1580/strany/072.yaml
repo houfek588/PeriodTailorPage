@@ -1,0 +1,20 @@
+id: '072'
+list: '[38] v'
+strana: verso
+sken: 72
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Herreruelo y sayo de paño ✠ bbbt bb|
+  cs: Krátký plášť {Herreruelo} a kabát {sayo} ze sukna (bbbt = 3 1/3 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-072.jpg
+  popis: |-
+    Střihový plán krátkého pláště a kabátu ze sukna širokého 2 vary (spotřeba 3 1/3 vary). Vlevo krátký plášť s předním dílem přeloženým přes zadní (u hran písmena A, tečkovaně obrys průkrčníku), délka na dvou stranách „bĳ“ (vara a dva prsty; ligatura ĳ v dřevořezu připomíná η); vpravo podle textu rukávy a boční klíny pláště, zadní a přední šosy, zadní díl a přední díly kabátu. Šrafované plochy jsou odpad. V nákresu dále šifry sb, t, QQQ, Q, S, mĳ.
+- typ: odstavec
+  de: |-
+    Para cortar este herreruelo y sayo de paño de tres baras y tercia, se cortara del lomo del paño el herreruelo y mangas, y las camas que lleua en este herreruelo, y de las orillas salen los faldamentos traseros y delanteros, y la espalda del sayo, y en el medio salen los quartos delanteros, y los demas recados a este vestido necessarios. A se de aduertir, que esta la delantera del herreruelo doblada sobre la trasera, y puede este vestido salir cumplidamente deste paño.
+  cs: |-
+    Při stříhání tohoto krátkého pláště a kabátu ze sukna o třech varách a třetině se z přehybu sukna vystřihne krátký plášť, rukávy a boční klíny, které tento krátký plášť má; od okrajů látky vycházejí zadní a přední šosy a zadní díl kabátu a uprostřed přední díly a ostatní drobné díly {recados} potřebné k tomuto oděvu. Je třeba upozornit, že přední díl krátkého pláště je přeložen přes zadní díl a že tento oděv může z tohoto sukna vyjít v plné míře.

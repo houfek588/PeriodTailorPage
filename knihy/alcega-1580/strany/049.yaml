@@ -1,0 +1,24 @@
+id: 049
+list: '27'
+strana: recto
+sken: 49
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa de raxa. ✠ V.m. |btt.|
+  cs: Plášť {Capa} z raše {raxa} (V.m. = 5 1/2 vary | btt. = 1 2/3 vary)
+- typ: obrazek
+  soubor: traca-049.jpg
+  popis: |-
+    Střihový plán pláště s kápí na raši široké 1 2/3 vary (spotřeba 5 1/2 vary); přední polovina pláště je přeložená přes zadní. Vlevo velký díl pláště (šifra bm = vara a půl – délka pláště, na dvou stranách; v levém dolním rohu malý výkroj krku), vedle něj boční klín B a kápě (šifra tt, dále t a dvakrát otočené Q), vpravo velké boční klíny A a B oddělené tečkovanou čarou. Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar esta capa de cinco baras y media, se a de entender, que esta la delantera doblada sobre la trasera, y demas de los largos de la capa sale por el lomo la capilla, y por las orillas salen las camas, y vnas pieças que lleuan las camas, y de la parte del lomo sale para ribete, y el demas recado para esta capa. A se de aduertir que despues que este cortado el cuerpo de la capa, se an de señalar las camas vna tercia desuiadas del galente de la capa, y desta suerte sale la capilla con muy poca pieça. Lleua esta capa de raxa de Florencia de bara y dos tercias de ancho los largos de la capa, y mas dos baras y media, que es por todo cinco baras y media, como parece por esta traça.
+  cs: |-
+    Při stříhání tohoto pláště z pěti var a půl je třeba rozumět, že přední díl je přeložen přes zadní a že vedle délek pláště vychází v přehybu {lomo} kápě {capilla}; od okrajů látky {orillas} vycházejí boční klíny {camas} a přířezy {pieças} bočních klínů a na straně přehybu vychází látka na lemovku {ribete} a ostatní drobné díly {recado} pro tento plášť. Je třeba upozornit, že až bude tělo pláště ustřiženo, mají se boční klíny vyznačit o třetinu [vary] odsunuté od výstupku {galente}[^1] pláště; tak vyjde kápě jen s velmi malým přířezem. Na tento plášť je třeba florentského raše {raxa de Florencia} širokého varu a dvě třetiny na délky pláště a k tomu ještě dvě vary a půl, celkem pět var a půl, jak je vidět z tohoto střihu.
+poznamky:
+- n: 1
+  text: |-
+    Galente – význam nejistý; patrně roh nebo odsazení obrysu pláště, od něhož se odměřují boční klíny (srov. Burguen 1618, fol. 182–183).

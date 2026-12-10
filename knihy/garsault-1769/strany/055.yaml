@@ -1,0 +1,54 @@
+id: '055'
+list: '55'
+strana: recto
+sken: 61
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    du collet du mantelet oo, Fig. II, pour le réduire à la proportion du côté du coqueluchon au bout duquel on a fait l'échancrure ; ensuite on coud ce côté à la plissure du collet oo ; & continuant à coudre les deux derrieres, celui du mantelet & celui du coqueluchon, l'un à l'autre, on fronce à mesure celui du mantelet ; & afin que l'on puisse serrer plus ou moins ces deux piéces sur le col, on coud par l'envers tout autour une coulisse qui est un ruban qui forme un conduit, dans lequel on passe un cordon pour serrer plus ou moins le col du mantelet.
+  cs: |-
+    límce {collet} pláštíku {mantelet} oo, Obr. II, aby se zúžil na míru té strany kapuce {coqueluchon}, na jejímž konci se udělal výkroj; potom se tato strana přišije ke skladům límce oo, a jak se dál k sobě sešívají obě zadní strany, pláštíku i kapuce, zadní strana pláštíku se průběžně řasí; a aby se oba díly daly kolem krku více či méně stáhnout, přišije se po rubu dokola tunýlek {coulisse}, to jest stuha tvořící průvlak, kterým se protáhne šňůrka k většímu či menšímu stažení pláštíku u krku.
+- typ: odstavec
+  de: On borde le tout d'une dentelle noire.
+  cs: Celek se olemuje černou krajkou.
+- typ: odstavec
+  de: |-
+    Il se fait des mantelets en mousseline ; mais c'est l'affaire de la Lingere.
+  cs: |-
+    Dělají se i pláštíky z mušelínu, to je však věc švadleny bílého prádla {Lingere}.
+- typ: nadpis
+  uroven: 2
+  de: La Plisse & son coqueluchon.
+  cs: Pelisa a její kapuce.
+- typ: odstavec
+  de: |-
+    La Plisse est une autre espece de manteau, beaucoup plus ample que le mantelet ; elle se fait aussi en taffetas ou en satin.
+  cs: |-
+    Pelisa {Plisse} je jiný druh pláště, mnohem volnější než pláštík; dělá se rovněž z taftu nebo z atlasu.
+- typ: odstavec
+  de: |-
+    Il faut pour une plisse trois aunes & demie, distribuées en quatre lez égaux, mnop Fig. III, chacun de trois quarts de long : on commence par coudre mn ensemble sur leurs longueurs, ce qui joint les deux derrieres ; puis on les plie l'un sur l'autre pour lever à leurs extrémités deux pointes d'un coup de ciseau, comme à la Couturiere pour la robe ; on en fait autant des devants posés l'un sur l'autre ; les quatre pointes levées, on les coud ensemble deux à deux : ensuite joignant par une couture les devants aux derrieres, il se trouve nécessairement le long de la coupe des pointes un vuide en triangle qu'on remplit de chaque côté par les pointes qq ci-devant assemblées deux à deux, en les y cousant : ces opérations font faire au tout ensemble un arrondissement plus étroit en haut, plus étendu en bas ; on les unit tous les deux avec les ciseaux, donnant en même temps au haut de chaque devant la courbure rr ; on fendra vers le milieu des devants une ouverture ss de six à sept pouces, pour y passer les bras : on double la plisse de la même étoffe, ou d'une fourrure pour l'hiver.
+  cs: |-
+    Na pelisu jsou třeba tři a půl lokte, rozdělené na čtyři stejné šíře {lez} mnop, Obr. III, každá tři čtvrtě lokte dlouhá: nejprve se po délce sešijí mn, čímž se spojí oba zadní díly; pak se přeloží jeden na druhý a na jejich koncích se jedním střihem nůžek odstřihnou dva klíny {pointes}, jako to dělá švadlena u šatů; totéž se udělá s předními díly, položenými jeden na druhém; odstřižené čtyři klíny se sešijí po dvou: když se pak přední díly sešijí se zadními, vznikne podél řezu klínů nutně trojúhelníková mezera, která se na každé straně vyplní klíny qq, předtím sešitými po dvou, a to tak, že se do ní všijí: tím celek dostane zaoblený tvar, nahoře užší, dole širší; oba okraje se nůžkami zarovnají a zároveň se horní části každého předního dílu dá zakřivení rr; přibližně uprostřed předních dílů se prostřihne otvor ss na šest až sedm palců, kterým se prostrčí paže: pelisa se podšívá touže látkou, nebo na zimu kožešinou.
+- typ: odstavec
+  de: |-
+    Le coqueluchon se fabrique à part, sur un tiers en tout sens, taillé double comme le précédent ; & pour le joindre à la plisse, on la plissera en haut à un seize près des extrémités des devants, continuant jusqu'à un seize de la couture des derrieres, ce qui la rétrécira à la mesure du bas du coqueluchon que l'on doit ensuite y coudre : le reste comme au mantelet.
+  cs: |-
+    Kapuce se dělá zvlášť, ze čtverce o straně třetiny lokte, střižená dvojitě jako předchozí; aby se dala k pelise připojit, naskládá se pelisa nahoře do záhybů od jedné šestnáctiny {seize} lokte od konců předních dílů až po jednu šestnáctinu od švu zadních dílů, čímž se zúží na míru spodního okraje kapuce, která se k ní pak přišije: ostatní jako u pláštíku.
+- typ: nadpis
+  uroven: 2
+  de: La Mantille de Cour ou de grand habit.
+  cs: Dvorská mantila neboli mantila ke slavnostnímu dvorskému oděvu.
+- typ: odstavec
+  de: |-
+    Le grand habit de Cour consiste en un corps fermé, plein de baleines, & un bas de robe : le corps se couvre d'étoffe ; le bas de robe se fait des mêmes étoffes, ainsi que le jupon : le Tailleur de corps construit le corps & le bas de robe ; la Couturiere, le jupon ; & la Marchande de modes ajoute à tout l'habillement les pompons & agréments.
+  cs: |-
+    Slavnostní dvorský oděv {grand habit de Cour} se skládá ze zavřené šněrovačky {corps}, plně vyztužené kosticemi {baleines}, a ze sukně dvorských šatů {bas de robe}: šněrovačka se potahuje látkou; sukně dvorských šatů se dělá z téže látky jako spodní sukně {jupon}: šněrovačku a sukni dvorských šatů zhotovuje šněrovačkář {Tailleur de corps}, spodní sukni švadlena a modistka přidává k celému oděvu bambulky {pompons} a ozdoby.
+- typ: odstavec
+  de: |-
+    Le jour qu'une Dame est présentée au Roi, à la Reine, &c. le corps, le bas
+  cs: |-
+    V den, kdy je dáma představena králi, královně atd., musí být šněrovačka, sukně

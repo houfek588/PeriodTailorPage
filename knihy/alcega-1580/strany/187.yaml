@@ -1,0 +1,147 @@
+id: '187'
+list: '99'
+strana: recto
+sken: 187
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Tabla de ropas Romanas.
+  cs: Tabulka římských šatů {ropas Romanas}
+- typ: odstavec
+  de: |-
+    En estas casas de letras escolasticas hallaran todas las anchuras de telas que quisieren buscar
+  cs: |-
+    V těchto políčkách psaných kurzívou najdete všechny šíře látek, které budete chtít vyhledat.
+- typ: tabulka
+  de:
+  - - Largo de ropa Romana
+    - largo de manga
+    - medida de ruedo
+    - Dos tercias
+    - tres quartas
+    - siete ochauas
+    - Vna bara
+    - bara y ochaua
+    - bara y quarta
+    - bara y tres ochauas
+    - bara y media
+    - bara y cinco ochaua
+    - bara y tres quartas.
+    - bara y siete ochaua
+    - dos baras
+    - dos baras y ochaua
+  - - bara y media
+    - bara y tercia.
+    - cinco baras
+    - onze baras y quarta
+    - diez baras
+    - ocho baras y dos tercias
+    - siete baras y media
+    - seys baras y dos tercias
+    - seys baras.
+    - cinco baras y media
+    - cinco baras
+    - quatro baras y dos tercias
+    - quatro baras y tercia
+    - quatro baras
+    - quatro baras meno quarta
+    - tres baras y media
+  - - bara y dos tercias
+    - bara y media.
+    - cinco baras y quarta.
+    - doze baras
+    - diez baras y dos tercias
+    - nueue baras y sesma.
+    - ocho baras
+    - siete baras y sesma
+    - seys baras y media
+    - seys baras menos sesma
+    - cinco baras y tercia
+    - cinco baras
+    - quatro baras y tres quartas
+    - quatro baras y tercia.
+    - quatro baras.
+    - tres baras y tres quartas
+  - - bara y tres quartas
+    - bara y dos tercias.
+    - seys baras.
+    - catorze baras.
+    - doze baras.
+    - diez baras y siete ochauas
+    - nueue baras y media
+    - ocho baras y media
+    - siete baras y quarta
+    - siete baras
+    - seys baras y tercia
+    - cinco baras y dos tercias
+    - cinco baras y media
+    - cinco baras y sesma.
+    - quatro baras y tres quartas
+    - quatro baras y media.
+  cs:
+  - - Délka římského šatu
+    - Délka rukávu
+    - Míra obvodu
+    - Dvě třetiny vary
+    - Tři čtvrtě vary
+    - Sedm osmin vary
+    - Jedna vara
+    - Vara a osmina
+    - Vara a čtvrt
+    - Vara a tři osminy
+    - Vara a půl
+    - Vara a pět osmin
+    - Vara a tři čtvrtě
+    - Vara a sedm osmin
+    - Dvě vary
+    - Dvě vary a osmina
+  - - vara a půl
+    - vara a třetina
+    - pět var
+    - jedenáct var a čtvrt
+    - deset var
+    - osm var a dvě třetiny
+    - sedm var a půl
+    - šest var a dvě třetiny
+    - šest var
+    - pět var a půl
+    - pět var
+    - čtyři vary a dvě třetiny
+    - čtyři vary a třetina
+    - čtyři vary
+    - čtyři vary bez čtvrti
+    - tři vary a půl
+  - - vara a dvě třetiny
+    - vara a půl
+    - pět var a čtvrt
+    - dvanáct var
+    - deset var a dvě třetiny
+    - devět var a šestina
+    - osm var
+    - sedm var a šestina
+    - šest var a půl
+    - šest var bez šestiny
+    - pět var a třetina
+    - pět var
+    - čtyři vary a tři čtvrtě
+    - čtyři vary a třetina
+    - čtyři vary
+    - tři vary a tři čtvrtě
+  - - vara a tři čtvrtě
+    - vara a dvě třetiny
+    - šest var
+    - čtrnáct var
+    - dvanáct var
+    - deset var a sedm osmin
+    - devět var a půl
+    - osm var a půl
+    - sedm var a čtvrt
+    - sedm var
+    - šest var a třetina
+    - pět var a dvě třetiny
+    - pět var a půl
+    - pět var a šestina
+    - čtyři vary a tři čtvrtě
+    - čtyři vary a půl

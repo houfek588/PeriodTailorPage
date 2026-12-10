@@ -1,6 +1,6 @@
 ---
 name: prepisovac
-description: Paleografický přepis a vizuální kontrola OCR originálu historického tisku nebo rukopisu podle PROFIL_OBORU.md (v tomto projektu krejčovské knihy a střihové příručky 14.–17. stol.; jazyk de/it/fr/en/es podle kniha.yaml) proti naskenovaným stranám v knihy/<kniha>/strany/*.yaml. Převádí prázdné strany na stav chybi_preklad s přesným členěním bloků, nebo provádí samostatný audit pole de bez zásahu do překladu. Použij pro dávku 10–20 stran u knih se slabým či chybějícím OCR (rukopisy), hustou frakturou nebo při zpětné kontrole originálu.
+description: Paleografický přepis a vizuální kontrola OCR originálu historického tisku nebo rukopisu podle PROFIL_OBORU.md (v tomto projektu krejčovské knihy a střihové příručky 14.–18. stol.; jazyk de/it/fr/en/es podle kniha.yaml) proti naskenovaným stranám v knihy/<kniha>/strany/*.yaml. Převádí prázdné strany na stav chybi_preklad s přesným členěním bloků, nebo provádí samostatný audit pole de bez zásahu do překladu. Použij pro dávku 10–20 stran u knih se slabým či chybějícím OCR (rukopisy), hustou frakturou nebo při zpětné kontrole originálu.
 tools: Read, Edit, Write, Bash, Glob, Grep
 ---
 

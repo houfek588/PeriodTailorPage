@@ -1,0 +1,147 @@
+id: '190'
+list: '100'
+strana: verso
+sken: 190
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Tabla de vasquiñas para mugeres.
+  cs: Tabulka svrchních sukní {vasquiñas} pro ženy
+- typ: odstavec
+  de: |-
+    En estas casas de letras escolasticas hallaran todas las anchuras de las telas que quisieren buscar,
+  cs: |-
+    V těchto políčkách psaných kurzívou najdete všechny šíře látek, které budete chtít vyhledat.
+- typ: tabulka
+  de:
+  - - Largos de vasquiña
+    - medida de ruedo
+    - Media bara
+    - dos tercias.
+    - tres quartas
+    - siete ochauas
+    - Vna bara
+    - bara y ochaua
+    - bara y quarta
+    - bara y tres ochauas.
+    - bara y media.
+    - bara y cinco ochaua
+    - bara y tres quartas.
+    - bara y siete ochaua
+    - dos baras.
+    - dos y ochaua.
+  - - bara y quarta.
+    - tres baras y .3. quar.
+    - siete baras
+    - cinco baras y quarta
+    - quatro baras y dos tercias
+    - quatro baras
+    - tres baras e media
+    - tres baras e sesma
+    - dos baras e cinco sesmas
+    - dos baras e dos tercias
+    - dos baras e tercia
+    - dos baras y sesma.
+    - dos baras
+    - dos baras menos ochaua
+    - bara e tres quartas
+    - bara e dos tercias.
+  - - bara y tercia.
+    - tres baras y .3. quar.
+    - siete baras y media
+    - cinco baras y media
+    - cinco baras
+    - quatro baras y tercia
+    - tres baras e tres quartas
+    - tres baras e tercia
+    - tres baras
+    - dos baras e cinco sesmas
+    - dos baras e media
+    - dos baras y tercia.
+    - dos baras e sesma.
+    - dos baras justas
+    - bara y siete ochauas
+    - bara e tres quartas
+  - - bara y media.
+    - tres baras y .3. quar.
+    - ocho baras
+    - seys baras
+    - cinco baras e tercia
+    - quatro baras e dos tercia
+    - quatro baras
+    - tres baras y dos tercias
+    - tres baras e sesma.
+    - tres baras
+    - dos baras y dos tercias
+    - dos bara e media
+    - dos baras e tercia
+    - dos bara e sesma
+    - dos baras
+    - dos baras menos ochaua
+  cs:
+  - - Délky svrchní sukně
+    - Míra obvodu
+    - Půl vary
+    - Dvě třetiny vary
+    - Tři čtvrtě vary
+    - Sedm osmin vary
+    - Jedna vara
+    - Vara a osmina
+    - Vara a čtvrt
+    - Vara a tři osminy
+    - Vara a půl
+    - Vara a pět osmin
+    - Vara a tři čtvrtě
+    - Vara a sedm osmin
+    - Dvě vary
+    - Dvě [vary] a osmina
+  - - vara a čtvrt
+    - tři vary a tři čtvrtě
+    - sedm var
+    - pět var a čtvrt
+    - čtyři vary a dvě třetiny
+    - čtyři vary
+    - tři vary a půl
+    - tři vary a šestina
+    - dvě vary a pět šestin
+    - dvě vary a dvě třetiny
+    - dvě vary a třetina
+    - dvě vary a šestina
+    - dvě vary
+    - dvě vary bez osminy
+    - vara a tři čtvrtě
+    - vara a dvě třetiny
+  - - vara a třetina
+    - tři vary a tři čtvrtě
+    - sedm var a půl
+    - pět var a půl
+    - pět var
+    - čtyři vary a třetina
+    - tři vary a tři čtvrtě
+    - tři vary a třetina
+    - tři vary
+    - dvě vary a pět šestin
+    - dvě vary a půl
+    - dvě vary a třetina
+    - dvě vary a šestina
+    - přesně dvě vary
+    - vara a sedm osmin
+    - vara a tři čtvrtě
+  - - vara a půl
+    - tři vary a tři čtvrtě
+    - osm var
+    - šest var
+    - pět var a třetina
+    - čtyři vary a dvě třetiny
+    - čtyři vary
+    - tři vary a dvě třetiny
+    - tři vary a šestina
+    - tři vary
+    - dvě vary a dvě třetiny
+    - dvě vary a půl
+    - dvě vary a třetina
+    - dvě vary a šestina
+    - dvě vary
+    - dvě vary bez osminy

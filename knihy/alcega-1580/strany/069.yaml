@@ -1,0 +1,21 @@
+id: 069
+list: '[37] r'
+strana: recto
+sken: 69
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Herreruelo y ropilla de paño. ✠ bbbQQQ |bb|
+  cs: |-
+    Krátký plášť {Herreruelo} a svrchní kabátec {ropilla} ze sukna (bbbQQQ = 3 3/4 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-069.jpg
+  popis: |-
+    Střihový plán krátkého pláště a svrchního kabátce ze sukna širokého 2 vary (spotřeba 3 3/4 vary). Vlevo velký díl krátkého pláště, jehož přední díl je přeložen přes zadní (u hrany písmena A), s vykrojeným průkrčníkem a vyznačenou délkou „bo“ (1 1/8 vary); vpravo od něj podle textu zadní díl a přední díly svrchního kabátce, boční klíny pláště, rukávy kabátce a přední šosy. Šrafované plochy jsou odpad. V nákresu dále šifry sb, t, QQQ, S a mĳ (půl vary a dva prsty).
+- typ: odstavec
+  de: |-
+    Para cortar este herreruelo y ropilla, se entendera, que la delantera del herreruelo esta doblada sobre la trasera, y demas delos largos del herreruelo sale por el lomo del paño la espalda y quartos delanteros de la ropilla, y por las orillas salen las camas del herreruelo y mangas de ropilla, y en el medio salen faldamentos delanteros, y recado necessario para este vestido. El herreruelo yra repulgado, y la ropilla con ribete por esta traça.
+  cs: |-
+    Při stříhání tohoto krátkého pláště a svrchního kabátce je třeba rozumět, že přední díl krátkého pláště je přeložen přes zadní díl. Kromě délek krátkého pláště vychází u přehybu sukna zadní díl a přední díly svrchního kabátce, u okrajů látky boční klíny krátkého pláště a rukávy svrchního kabátce a uprostřed přední šosy a drobné díly {recado} potřebné k tomuto oděvu. Krátký plášť bude podle tohoto střihu podehnutý {repulgado} a svrchní kabátec s lemovkou {ribete}.

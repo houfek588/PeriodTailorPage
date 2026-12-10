@@ -1,0 +1,62 @@
+id: '036'
+list: '36'
+strana: verso
+sken: 42
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    l'alêne, est fait, on passe la soie droite la premiere, la gauche ensuite en-delà, & on tire droit sans observer aucun détour.
+  cs: |-
+    po šídle {alêne} hotov, protáhne se nejprve pravá štětina, potom levá na druhou stranu, a nit se utáhne rovně bez jakéhokoli překřížení.
+- typ: odstavec
+  de: |-
+    Voyez pour un plus grand éclaircissement l'Art du Cordonnier, où ces coutures sont décrites & très-détaillées : vous y connoîtrez aisément les différences de celles-ci aux siennes.
+  cs: |-
+    K bližšímu objasnění viz Umění ševcovské (*L'Art du Cordonnier*), kde jsou tyto švy popsány velmi podrobně; snadno tam poznáte, čím se tyto švy liší od ševcovských.
+- typ: odstavec
+  de: |-
+    La Buisse A, est un morceau de bois d'un pied de long, d'un pouce de haut par un bout, & de deux pouces par l'autre, arrondi d'un bout à l'autre sur la face supérieure. L'Ouvrier la place le long de sa cuisse gauche, le bout le plus bas de son côté, & l'arrête en place avec son tire-pied, ainsi que la peau qu'il veut coudre dessus.
+  cs: |-
+    Podložka {Buisse} A je kus dřeva stopu dlouhý, na jednom konci palec a na druhém dva palce vysoký, na horní ploše po celé délce zaoblený. Řemeslník si ji položí podél levého stehna nižším koncem k sobě a připevní ji potěhem {tire-pied} i s kůží, kterou na ní chce šít.
+- typ: odstavec
+  de: |-
+    Quand il a fait quelques coutures simples, la buisse lui sert à les applatir dessus à coups de son petit maillet.
+  cs: |-
+    Ušije-li několik jednoduchých švů, slouží mu podložka k tomu, aby je na ní údery malé paličky {maillet} zploštil.
+- typ: odstavec
+  de: |-
+    Les coutures piquées forment un petit rebord relevé des deux peaux qu'elles joignent ensemble ; pour unir ce rebord & le rendre bien égal par-tout, faites couler à plomb par-dessus le lissoir B, petit instrument de bois dur de quatre à cinq pouces de long, dans l'épaisseur d'un bout duquel est une petite fente ou rainure qui serre & égalise le haut du rebord.
+  cs: |-
+    Prošívané švy tvoří z obou kůží, které spojují, malou vyvýšenou obrubu. Abyste ji uhladili a všude dobře vyrovnali, přejíždějte po ní svisle hladítkem {lissoir} B. Je to malý nástroj z tvrdého dřeva, čtyři až pět palců dlouhý, který má na jednom konci v tloušťce malý zářez neboli drážku; ta obrubu nahoře stahuje a vyrovnává.
+- typ: odstavec
+  de: |-
+    Il y a des endroits dans la culotte où la couture piquée ne se fait qu'à fleur de peau ; entourez de coutures à point plat, en effleurant le cuir, tous les morceaux que vous avez ci-devant collés en dedans de la culotte ; joignez les côtés de cuisse par dehors, avec une couture piquée, prenant avec la couture le bas de la patte des poches en long ; doublez avec de la peau toutes les ceintures & pattes ; montez la ceinture de la culotte avec une couture piquée en dehors, plissant en même tems le haut du derriere de la culotte, & prenant dans la même couture le bas de la patte des poches en travers ; même couture piquée pour la ceinture du pont : ces deux pattes & le cœur du pont l. Les deux piéces du pont nn, sont les seules dont la couture piquée, qui les joint à la culotte par leurs côtés, se fait en dedans.
+  cs: |-
+    Na kalhotách {culotte} jsou místa, kde se prošívaný šev dělá jen po povrchu kůže {à fleur de peau}. Všechny kusy, které jste předtím nalepili zevnitř kalhot, obšijte plochým stehem, který kůži jen zlehka zachytí. Boky nohavic spojte zvenku prošívaným švem a do švu zachyťte dolní konec patky podélných kapes. Všechny pásky a patky podšijte kůží. Pásek kalhot přišijte prošívaným švem zvenku, přitom naskládejte horní okraj zadního dílu kalhot a do téhož švu zachyťte dolní okraj patky příčných kapes. Týž prošívaný šev se dělá u pásku padacího mostu {pont}, u jeho dvou patek a u srdce mostu l. Dva díly mostu nn[^1] jsou jediné, jejichž prošívaný šev, kterým se po stranách připojují ke kalhotám, se šije zevnitř.
+- typ: odstavec
+  de: |-
+    Les coutures piquées à fleur de peau, sont celles qui bordent le contour des pattes ; c'est une espece d'ornement.
+  cs: |-
+    Prošívané švy po povrchu kůže jsou ty, které lemují obrys patek; je to jakási ozdoba.
+- typ: odstavec
+  de: |-
+    Les pieces du pont hh, s'arrêtent en bas, au pont même en dedans, par une couture simple à fleur de peau : mêmes coutures pour les doublures & les droit-fils.
+  cs: |-
+    Díly mostu hh se dole připevní zevnitř k samotnému mostu jednoduchým švem po povrchu kůže; stejné švy se dělají u podšívek a výztužných proužků {droit-fils}.
+- typ: odstavec
+  de: |-
+    La fausse patte II, que vous avez réservée au bas des cuisses en taillant la culotte, sera garnie de cinq boutons ; vous en arrêterez le haut en dedans avec une simple couture, & vous borderez de peau le côté des boutonnieres.
+  cs: |-
+    Nepravá patka {fausse patte} II, kterou jste při stříhání kalhot ponechali dole na nohavicích, dostane pět knoflíků; její horní konec připevněte zevnitř jednoduchým švem a stranu s knoflíkovými dírkami olemujte kůží.
+- typ: odstavec
+  de: |-
+    Les boutons de ces culottes sont de bois recouverts de peau. Attachez tous les boutons, poches & goussets, savoir, deux gros boutons au-devant de la ceinture ; deux autres moindres plus reculés, l'un à droite, l'autre à gauche, pour boutonner le pont ; cinq à chaque bas de cuisse ; deux aux poches en long, deux aux poches en quarré, & deux goussets, le tout de peau ; faites
+  cs: |-
+    Knoflíky těchto kalhot jsou dřevěné, potažené kůží. Přišijte všechny knoflíky, kapsy a kapsičky {goussets}: dva velké knoflíky vpředu na pásek; dva další, menší, více do stran, jeden vpravo a druhý vlevo, na zapínání mostu; pět dole na každou nohavici; dva na podélné kapsy, dva na příčné kapsy {poches en quarré}; a dvě kapsičky, vše z kůže; udělejte
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „nn“; podle s. 35 a [[tab-12|tab. 12]], obr. C–D jsou však díly mostu označeny hh (nn jsou patky mostu). Zřejmě tisková chyba.

@@ -1,0 +1,24 @@
+id: 048
+list: '26'
+strana: verso
+sken: 48
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa sola de raxa. ✠ bbbb QQQ |btt|
+  cs: Samotný plášť {Capa} z raše {raxa} (bbbb QQQ = 4 3/4 vary | btt = 1 2/3 vary)
+- typ: obrazek
+  soubor: traca-048.jpg
+  popis: |-
+    Střihový plán pláště s kápí na raši široké 1 2/3 vary (spotřeba 4 3/4 vary); přední polovina pláště je přeložená přes zadní. Vlevo velký díl pláště (šifra bt = vara a třetina – délka pláště, na dvou stranách; v levém dolním rohu malý výkroj krku), uprostřed dole kápě (šifra tt, dále t a dvakrát otočené Q), nahoře přířez bočního klínu, vpravo boční klíny A a B oddělené tečkovanou čarou. Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    La delantera desta capa, se a de entender, que esta doblada sobre la trasera, y demas de los largos que lleua la capa, salen por el lomo la capilla, y vnas pieças que lleuan las camas, y por las orillas salen las camas. Y porque en raxa no ay pelo, ni prospelo, estan las pieças de las camas a prospelo, al que le pareciere, que es falta, puede desdoblar este pedaço de raxa que esta por el lomo, y echar estas pieças como quisiere, pues ay harto recado para ellas. Lleua esta capa de raxa de bara y dos tercias de ancho allende de lo largo del cuerpo de la capa, dos baras mas, que es por todo quatro baras y tres quartas, y en los medios queda recado de ribete, y lo demas necessario para esta capa.
+  cs: |-
+    U tohoto pláště je třeba rozumět, že přední díl je přeložen přes zadní a že vedle délek pláště vychází v přehybu {lomo} kápě {capilla} a přířezy {pieças} bočních klínů {camas}; od okrajů látky {orillas} vycházejí boční klíny. Protože raš nemá vlas ani protivlas {prospelo}, jsou přířezy bočních klínů položeny proti vlasu; komu by se to zdálo vadou, může tento kus raše, který leží v přehybu, rozložit a přířezy položit, jak bude chtít, neboť látky je na ně dost. Na tento plášť je třeba raše širokého varu a dvě třetiny, a to kromě délky těla pláště ještě dvě vary, celkem čtyři vary a tři čtvrti; ve zbytcích mezi díly {medios} zbude látka na lemovku {ribete} a na všechno ostatní potřebné pro tento plášť.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Podle nákresu (bt = vara a třetina) dávají dvě délky pláště 2 2/3 vary a s dvěma varami navíc 4 2/3 vary; tisk uvádí 4 3/4 vary.

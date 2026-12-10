@@ -6,6 +6,11 @@ bez_odkazu: []
 homonyma: {}
 k_rozhodnuti: {}
 tvary:
+  abanillos:
+  - abanillos
+  albornoz:
+  - albornoz
+  - albornozes
   anaskot:
   - anascote
   - anascotes
@@ -24,12 +29,22 @@ tvary:
   bocni-klin:
   - cama
   - camas
+  boky:
+  - cadera
+  - caderas
+  - sacadura de la cadera
+  burat:
+  - burato
   cana:
   - cana
   - canas
   cesky-plast:
   - bohemio
   - bohemios
+  - boemio
+  - Boemio
+  cipy:
+  - chias
   cordellate:
   - cordellate
   - cordellates
@@ -50,15 +65,22 @@ tvary:
   - ropa de leuantar
   - ropas de leuantar
   - ropa de levantar
+  - ropas Espanoles para leuantar
+  - ropa turca
   drobne-dily:
   - recaudo
   - recaudos
+  - recado
+  - recados
   dvanactina:
   - dozauo
   - dozauos
   etamin:
   - estameña
   - estameñas
+  galente:
+  - galente
+  - galentes
   galerilla:
   - galerilla
   - galerillas
@@ -78,6 +100,10 @@ tvary:
   hrube-sukno:
   - sayal
   - sayales
+  jedna-vrstva:
+  - a vna hoja
+  - senzilla
+  - senzillo
   kabatec:
   - jubon
   - jubones
@@ -88,6 +114,9 @@ tvary:
   - jubeteros
   - iubetero
   - iubeteros
+  kabatek-sayuelo:
+  - sayuelo
+  - sayuelos
   kalhoty-ke-kolenum:
   - calçon
   - calçones
@@ -102,10 +131,15 @@ tvary:
   kapicka:
   - capillica
   - capillicas
+  kapitulni-plast:
+  - manto de capitulo
+  - mantos de capitulo
   kapot:
   - capote de galera
   - capote
   - capotes
+  - capote tudesco
+  - tudesco
   kapuce:
   - caperuza
   - caperuzas
@@ -119,9 +153,15 @@ tvary:
   kazajka:
   - cuera
   - cueras
+  kersej:
+  - carisea
+  - cariseas
   klin:
   - cuchillo
   - cuchillos
+  komtur:
+  - comendador
+  - comendadores
   kozisek:
   - pellico
   - pellicos
@@ -165,6 +205,9 @@ tvary:
   - marauedi
   - marauedis
   - maravedi
+  marlota:
+  - marlota
+  - marlotas
   mistrovska-zkouska:
   - examen
   - examenes
@@ -177,17 +220,46 @@ tvary:
   moceta:
   - museta
   - musetas
+  - muceta
+  - mucetas
   nabirane-kalhoty:
   - balones
   - balon
+  naprsnik:
+  - pretal
+  - pretales
+  navlek-na-zerd:
+  - lancera
   nesga:
   - nesga
   - nesgas
+  nit-k-niti:
+  - hilo con hilo
+  - sesgo con hilo
+  - traues con traues
+  - orilla con orilla
+  nohama-k-hlave:
+  - pie a cabeça
+  - pie a cabeza
   obratit-latku:
   - trastrocar
   - trastocar
   - trastrocado
   - trastocara
+  obrubky:
+  - dobladillos
+  - dobladillo
+  obrucova-spodnice:
+  - verdugado
+  - verdugados
+  obsivka:
+  - guarnicion
+  - guarniciones
+  - guarnecida
+  - guarnecido
+  ocko-zapinani:
+  - alamar hembra
+  - alamares hembras
   odstrizek:
   - despuntadura
   - despuntaduras
@@ -225,20 +297,41 @@ tvary:
   pluvial:
   - capa de iglesia
   - capas de iglesia
+  po-vlasu:
+  - a pelo
+  - pelo abaxo
+  - pelo arriba
+  - a pelo y labor
+  podehnuty-okraj:
+  - repulgado
+  - repulgada
+  - repulgo
   podklin:
   - recuchillo
   - recuchillos
   - socama
   - socamas
+  podsivka:
+  - aforro
+  - aforros
+  pokryvka-krku:
+  - pescueço
+  pokryvka-zade:
+  - anca
+  - ancas
   polotalar:
   - media loba
   - medias lobas
   postroj:
   - adreço
   - adreços
+  - adreço de cauallo
+  - adreços de cauallo
   prapor:
   - bandera
   - banderas
+  - vandera
+  - vanderas
   predni-dil:
   - quarto delantero
   - quartos delanteros
@@ -253,6 +346,15 @@ tvary:
   prepasany-sat:
   - vaquero
   - vaqueros
+  pridavny-klin:
+  - sobrecuchillo
+  - sobrecuchillos
+  - sobre cuchillos
+  pridavny-prirez:
+  - sobre pieças
+  - sobrepieça
+  - sobrepieças
+  - sobre pieça
   prirez:
   - pieça
   - pieças
@@ -262,9 +364,20 @@ tvary:
   - iurados
   - jurado
   - jurados
+  proti-vlasu:
+  - a pospelo
+  - prospelo
+  - pospelo
   prst:
   - dedo
   - dedos
+  prukrcnik:
+  - cabeçon
+  - cabeçones
+  - cabezon
+  pruramek:
+  - sisa
+  - sisas
   prymky:
   - passamanos
   - passamano
@@ -275,12 +388,19 @@ tvary:
   ramenni-dilek:
   - ombrillo
   - ombrillos
+  ramenni-kridelka:
+  - braones
+  - brahones
+  - braon
   ras:
   - raxa
   - raxas
+  - raxa de Florencia
   rimsky-sat:
   - ropa romana
   - ropas romanas
+  rozparky:
+  - maneras
   ruedo:
   - ruedo
   - ruedos
@@ -322,6 +442,9 @@ tvary:
   - haldas
   - haldon
   - haldones
+  - faldamento
+  - faldamentos
+  - faldillas
   spodni-sukne:
   - faldellin
   - faldellines
@@ -349,13 +472,13 @@ tvary:
   svrchni-sat:
   - ropa
   - ropas
+  - ropa de letrado
   svrchni-sukne:
   - vasquiña
   - vasquiñas
   - basquiña
   - basquiñas
   tablas:
-  - tabla
   - tablas
   taft:
   - tafetan
@@ -378,6 +501,11 @@ tvary:
   uredni-plast:
   - garnacha
   - garnachas
+  usti-rukavu:
+  - boca manga
+  - bocamanga
+  - bocamangas
+  - boca mangas
   valencie:
   - Valencia
   vara:
@@ -388,6 +516,8 @@ tvary:
   vykroj:
   - sacadura
   - sacaduras
+  vykroj-prukrcniku:
+  - sacadura del cabeçon
   zada:
   - espalda
   - espaldas
@@ -396,12 +526,23 @@ tvary:
   - quartos traseros
   - trasera
   - traseras
+  zadovy-dilek:
+  - espaldilla
+  - espaldillas
   zaragueles:
   - çaragueles
   - zaragueles
   zbrojni-rukav:
   - manga de armar
   - mangas de armar
+  zbytky-mezi-dily:
+  - medios
+  zerd:
+  - hasta
+  - lança
+  zivutek:
+  - cuerpo baxo
+  - cuerpos baxos
   zkousejici:
   - examinador
   - examinadores

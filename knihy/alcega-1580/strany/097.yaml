@@ -1,0 +1,25 @@
+id: 097
+list: '51'
+strana: verso
+sken: 97
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Manto de capitulo para Comendadores de la orden de sant Ioan. ✠ bxm |tt|
+  cs: |-
+    Kapitulní plášť {Manto de capitulo} pro komtury {Comendadores} řádu svatého Jana (bxm = 9 1/2 vary | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-097.jpg
+  popis: |-
+    Střihový plán kapitulního pláště (spodního šatu s rukávy) pro komtury řádu svatého Jana z hedvábí širokého 2/3 vary, přeloženého napříč (spotřeba 9 1/2 vary). Vlevo přední díly a zadní díl položené nohama k hlavě (A, B; délky „bQQQ“ = 1 3/4 vary, „ob“ = 7/8 vary, šifry S a mĳ), mezi nimi klíny (B); vpravo dva rukávy (QQQ, m, tt). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este manto de capitulo de seda para Comendadores de la orden de sant Iuan, sera necessario doblar la tela a lo ancho, poniendo la mitad de las baras sobre la otra mitad, y de la parte de nuestra mano yzquierda se cortaran los quartos delanteros desta ropa, y luego se cortara la espalda, pie a cabeça con los delanteros, y de los costados salen cuchillos traseros y delanteros, y sobre el ruedo de los quartos traseros, viene la sisa de la vna manga, y en el cabo de la seda sale la otra manga. Lleuan las mangas los dos anchos de la seda por las boca mangas, y por la sisa lleua media bara doblada. El collar desta ropa sale de lo que sobra de la piel que se pone encima.
+  cs: |-
+    Při stříhání tohoto hedvábného kapitulního pláště pro komtury řádu svatého Jana bude nutné přeložit látku napříč a položit polovinu var na druhou polovinu. Po naší levé ruce se vystřihnou přední díly tohoto šatu {ropa} a potom zadní díl, nohama k hlavě {pie a cabeça} vůči předním dílům; z boků vycházejí zadní a přední klíny {cuchillos}. Nad obvodem zadních dílů leží průramek {sisa} jednoho rukávu a na konci hedvábí vychází druhý rukáv. Rukávy mají v ústí {boca mangas} obě šíře hedvábí a v průramku půl vary přeložené. Límec tohoto šatu vychází ze zbytku „kůže“ {piel}, která se obléká navrch.[^1]
+poznamky:
+- n: 1
+  text: „Kůže“ (piel de sant Ioan) je svrchní plášť, který se nosí přes tento šat; viz [[098|následující střih]] a [[099|výklad]].

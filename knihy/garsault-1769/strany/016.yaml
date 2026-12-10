@@ -1,0 +1,81 @@
+id: '016'
+list: '16'
+strana: verso
+sken: 22
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    commencera, si c'est du drap, par en arracher les lisieres; ensuite il l'étend sur le bureau, & le plie bien exactement en deux sur sa longueur; si c'est une étoffe étroite, il la plie en deux moitiés sur sa largeur; ainsi il a toujours l'étoffe double; il trace sur celle de dessus, & coupe toutes les deux du même coup de cizeau.
+  cs: |-
+    začne tím, že je-li to sukno, odtrhne z něj okraje látky {lisieres}; potom je rozprostře na stříhací stůl {bureau} a velmi přesně je přeloží napůl po délce; je-li to úzká látka, přeloží ji na dvě poloviny po šířce; látku má tedy vždy dvojitou, rozkresluje na horní vrstvu a jedním střihem nůžek stříhá obě zároveň.
+- typ: odstavec
+  de: |-
+    Il est bon qu'il ait plusieurs modeles en papier de différentes tailles & grosseurs, jusqu'à la hauteur de la patte seulement, ce qui l'aide beaucoup pour tracer le corps de l'habit : quand il en a choisi un qui aille à peu-près à sa mesure, il l'applique sur l'étoffe où il le trace légérement avec de la craie ; puis portant sa mesure à plat de place en place, & faisant une marque de craie à l'extrémité de chaque mesure, il dessine ensuite entiérement le corps, en passant sa craie par toutes les marques qu'il vient de faire : il aura aussi des modeles pour les manches, les parements & les devants de culotte ; mais il doit avant de faire cette opération, avoir combiné ses places pour toutes les piéces de l'habit, de façon qu'après qu'il les aura coupées, il se trouve le moins de déchet que faire se pourra : chacun a sa routine ; mais ceux qui demandent plus d'étoffe qu'il n'en faut à d'autres, ne sont pas les plus habiles à la taille ; ou bien, &c.
+  cs: |-
+    Je dobré, aby měl několik papírových šablon {modeles en papier} různých velikostí a obvodů, a to jen po výšku patky {patte}; velmi mu pomáhají rozkreslit tělo kabátu. Když si vybere šablonu, která zhruba odpovídá jeho míře, přiloží ji na látku a lehce ji obkreslí křídou {craie}; pak přikládá svou míru naplocho z místa na místo, na konci každé míry udělá křídou značku a potom celé tělo dokreslí tak, že vede křídu přes všechny značky, které právě udělal. Bude mít také šablony na rukávy, manžety {parements} a přední díly kalhot {culotte}. Než však k tomu přistoupí, musí si rozvrhnout místa pro všechny díly obleku tak, aby po jejich vystřižení zbylo co nejméně odpadu {déchet}. Každý má svůj zvyk; ale kdo potřebuje víc látky než jiní, nepatří k nejzručnějším střihačům; anebo atd.[^1]
+- typ: nadpis
+  uroven: 2
+  de: REMARQUES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: |-
+    Aux étoffes qui ont du poil, le sens de l'étoffe est du côté où le poil descend, il n'y a qu'aux velours où il doit être en haut ; comme aussi à toutes étoffes à figures il ne faut pas que le dessein soit renversé.
+  cs: |-
+    U látek s vlasem se látka klade po směru, kterým vlas splývá dolů; jen u sametu {velours} má vlas směřovat nahoru. Stejně tak u všech vzorovaných látek nesmí být vzor obrácený vzhůru nohama.
+- typ: odstavec
+  de: |-
+    Celles qu'on a choisies ici pour servir à la description des vêtements qui vont suivre, sont en étoffes larges, le drap de quatre tiers de largeur, & en étroites le velours de demi-aune ou environ.
+  cs: |-
+    Látky, které jsme zde zvolili k popisu následujících oděvů, jsou: z širokých látek sukno {drap} o šířce čtyř třetin {tiers} lokte, z úzkých samet o šířce zhruba půl lokte {aune}.
+- typ: odstavec
+  de: |-
+    Le Tailleur auquel on s'est adressé, a disposé ses traces comme elles sont représentées, Planches 7. 8. 9. 10. & 11.
+  cs: |-
+    Krejčí, na něhož jsme se obrátili, rozvrhl svá rozkreslení {traces} tak, jak jsou vyobrazena na tabulích [[tab-07|7]], [[tab-08|8]], [[tab-09|9]], [[tab-10|10]] a [[tab-11|11]].
+- typ: nadpis
+  uroven: 2
+  de: |-
+    L'Habit complet en drap de quatre tiers de large, tracé dans trois aunes & demi de long, Planche 7, Figure I.
+  cs: |-
+    Úplný oblek {Habit complet} ze sukna o šířce čtyř třetin lokte, rozkreslený na délku tří a půl lokte, tabule 7, obrázek I.
+- typ: nadpis
+  uroven: 3
+  de: JUSTAUCORPS.
+  cs: JUSTAUCORPS.
+- typ: seznam
+  de:
+  - AA, Les deux devants.
+  - BB, Les deux derrieres.
+  - CC, Les quatre quartiers de manches.
+  - DD, Les quatre quartiers de parements.
+  - E, Les deux pattes.
+  - F, Les chanteaux des deux devants (∗).
+  - G, Les deux crans (∗∗).
+  cs:
+  - AA, oba přední díly.
+  - BB, oba zadní díly.
+  - CC, čtyři díly rukávů {quartiers de manches}.
+  - DD, čtyři díly manžet.
+  - E, obě patky.
+  - F, nástavky {chanteaux} obou předních dílů (∗).
+  - G, obě vsadky {crans} (∗∗).
+- typ: odstavec
+  de: |-
+    (∗) Comme les termes de chanteau & de cran ne sont gueres connus que par les Tailleurs, on saura qu'ils appellent chanteau un morceau pris quelque part, comme en F, pour l'ajouter à une piece, qui, à cause de sa longueur ou largeur, n'a pu être prise toute entiere dans l'étoffe. Par exemple, comme l'étoffe qui doit faire les plis des devants AA, a cessé nécessairement au bord du drap en oo, sans avoir toute son étendue, on a tracé les chanteaux F, qui se couseront par la suite le long de oo, & termineront la piece.
+  cs: |-
+    (∗) Protože výrazy *chanteau* a *cran* znají sotva jen krejčí, budiž řečeno, že *chanteau* (nástavek) nazývají kus látky vzatý odjinud, jako v F, aby se přidal k dílu, který pro svou délku nebo šířku nemohl být z látky vystřižen celý. Například látka, z níž mají být záhyby {plis} předních dílů AA, nutně skončila na okraji sukna v oo, aniž by měla celý potřebný rozměr; proto se rozkreslily nástavky F, které se pak přišijí podél oo a díl doplní.
+- typ: odstavec
+  de: |-
+    (∗∗) Le cran est un petit morceau quarré qu'on ajoute au haut du pli de derriere du Justaucorps ; mais comme cette manœuvre demande un détail particulier, on la trouvera à l'endroit qui a pour titre les plis.
+  cs: |-
+    (∗∗) *Cran* (vsadka) je malý čtvercový kousek látky, který se přidává nahoře k zadnímu záhybu justaucorpsu; protože však tento úkon vyžaduje zvláštní výklad, najde ho čtenář na místě nadepsaném *záhyby*.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Nedořečené „ou bien, &c.“ naznačuje druhou možnost: krejčí, který žádá víc látky, než je třeba, si přebytek ponechá.
+- n: 2
+  text: |-
+    V tisku „à l'endroitq ui“ (tisková chyba za „à l'endroit qui“), v přepisu opraveno. Výklad o vsadce je v kap. IX na s. 24 (marginálie „Le cran“); nadpis „les plis“ v textu není.

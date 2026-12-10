@@ -1,6 +1,6 @@
 ---
 name: prekladatel
-description: Překlad dosud nepřeložených stran historického textu podle PROFIL_OBORU.md (v tomto projektu krejčovské knihy a střihové příručky 14.–17. stol.; jazyk originálu de/it/fr/en/es podle kniha.yaml) do češtiny přímo do datových souborů knihy/<kniha>/strany/*.yaml, včetně přepisu a očištění originálu z OCR, přepisu nebo skenu. Použij pro dávku (shard) 10–25 stran.
+description: Překlad dosud nepřeložených stran historického textu podle PROFIL_OBORU.md (v tomto projektu krejčovské knihy a střihové příručky 14.–18. stol.; jazyk originálu de/it/fr/en/es podle kniha.yaml) do češtiny přímo do datových souborů knihy/<kniha>/strany/*.yaml, včetně přepisu a očištění originálu z OCR, přepisu nebo skenu. Použij pro dávku (shard) 10–25 stran.
 tools: Read, Edit, Write, Bash, Glob, Grep
 ---
 

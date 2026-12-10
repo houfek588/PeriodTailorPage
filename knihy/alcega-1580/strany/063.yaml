@@ -1,0 +1,21 @@
+id: '063'
+list: '34'
+strana: recto
+sken: 63
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa y ropilla de paño. ✠ bbbS |bb|
+  cs: |-
+    Plášť {Capa} a svrchní kabátec {ropilla} ze sukna (bbbS = 3 1/6 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-063.jpg
+  popis: |-
+    Střihový plán pláště a svrchního kabátce na suknu širokém 2 vary (spotřeba 3 1/6 vary). Vlevo velký půlkruh pláště v přehybu (šifra sb = vara bez šestiny – délka pláště, na obou poloměrech a otočeně na svislé středové čáře; dole malý výkroj krku, t), vedle něj kápě (tt, t, otočené Q) a malý díl S, vpravo přední díly, rukávy a zadní díl svrchního kabátce (mm, QQQ, t, Q, S). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar esta capa y ropilla de paño, sera necessario sacar por el lomo del paño la capa, con su capilla, y los quartos delanteros, y por las orillas salen mangas, y espalda, y con las despuntaduras, y el paño que ay en los medios sera para ribete.
+  cs: |-
+    Při stříhání tohoto pláště a svrchního kabátce ze sukna bude třeba vzít z přehybu {lomo} sukna plášť s kápí {capilla} a přední díly; od okrajů látky {orillas} vycházejí rukávy a zadní díl a odstřižky {despuntaduras} se suknem, které je ve zbytcích mezi díly {medios}, budou na lemovku {ribete}.

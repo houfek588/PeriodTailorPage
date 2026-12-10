@@ -1,0 +1,113 @@
+id: '005'
+list: '5'
+strana: recto
+sken: 11
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - |-
+    Auteur de l'Histoire de France ; elle est factice étant composée parties par parties de plusieurs Auteurs anciens qu'il cite.
+  - |-
+    Fig. D, une femme en 1204 ; a Tunique ; b Robe ; c Manteau imitant celui de Clovis ; d espece de Coëffe ou Voile.
+  cs:
+  - |-
+    autora *Dějin Francie*; je smyšlené, neboť je po částech sestaveno podle několika starých autorů, které cituje.
+  - |-
+    Obr. D, žena v roce 1204; a tunika {Tunique}; b šaty {Robe}; c plášť {Manteau} napodobující Chlodvíkův; d jakýsi čepec {Coëffe} nebo závoj {Voile}.
+- typ: nadpis
+  uroven: 3
+  de: SECOND RANG.
+  cs: DRUHÁ ŘADA.
+- typ: seznam
+  de:
+  - |-
+    Fig. E, un homme en 1285 ; a a Robe à manches pleines ; b Escarcelle ; c c Chaperon ou Cappe ; d Bonnet.
+  - |-
+    Fig. F, Soldat en 1346, vers le tems de la derniere Croisade ; a Casque ; b b Cotte de mailles ; c la Croix sur la poitrine ; d Arme singuliere : elle a échappé aux recherches du Pere Daniel.
+  cs:
+  - |-
+    Obr. E, muž v roce 1285; a a roucho s plnými rukávy; b tobolka {Escarcelle}; c c kápě {Chaperon} neboli kukla {Cappe}; d čepice {Bonnet}.
+  - |-
+    Obr. F, voják v roce 1346, v době poslední křížové výpravy; a přilba; b b kroužková košile {Cotte de mailles}; c kříž na prsou; d zvláštní zbraň: unikla bádání otce Daniela.
+- typ: odstavec
+  de: |-
+    Nota. Que pour tout le reste des Figures, on n'indiquera plus que les siecles dans lesquels les changements sont arrivés.
+  cs: |-
+    Poznámka. U všech dalších vyobrazení uvedeme už jen století, v nichž ke změnám došlo.[^1]
+- typ: nadpis
+  uroven: 3
+  de: SIECLE 1300.
+  cs: STOLETÍ 1300.
+- typ: seznam
+  de:
+  - |-
+    Fig. G, une femme ; a Tunique ; b b Robe ; c Bonnet haut & pointu ; d Voile de gaze prenant de la pointe du bonnet & tombant jusqu'aux talons ; e Gaze accompagnant les côtés du visage ; f f Mitaines. Cet habillement pris à la suite des Croisades paroît avoir été fait à l'imitation de celui des femmes Turques.
+  - |-
+    Fig. H, un homme ; a a Tunique à larges manches ; b Escarcelle ; c c Manipules doubles ; d d Chaperon à longue queue.
+  - |-
+    Fig. I, une femme ; a Robe ; b b Surcotte ; c c Manipules simples en dehors.
+  cs:
+  - |-
+    Obr. G, žena; a tunika; b b šaty; c vysoký špičatý čepec {Bonnet}; d gázový závoj, který vychází ze špičky čepce a splývá až k patám; e gáza lemující obličej po stranách; f f rukavice bez prstů {Mitaines}. Tento oděv, převzatý po křížových výpravách, byl zřejmě zhotoven po vzoru oděvu tureckých žen.
+  - |-
+    Obr. H, muž; a a tunika se širokými rukávy; b tobolka; c c dvojité visuté pruhy u rukávů {Manipules};[^2] d d kápě s dlouhým cípem.
+  - |-
+    Obr. I, žena; a šaty; b b surkot {Surcotte}; c c jednoduché visuté pruhy u rukávů, splývající vně.
+- typ: nadpis
+  uroven: 3
+  de: SIECLE 1400.
+  cs: STOLETÍ 1400.
+- typ: seznam
+  de:
+  - |-
+    Fig. K, un homme ; a a Pourpoint plissé ; b Fichu ; c Toque ; d d Pantalon ; e petits Brodequins terminés par des Souliers pointus qu'on nommoit Souliers à la poulaine.
+  - |-
+    Fig. L, un homme ; a a Pourpoint avec un collet & plissé ; b b Manches pendantes du Pourpoint ouvertes au milieu pour passer les bras ; c le Poignard pendant à la ceinture par-devant ; d Bonnet plat ; e e Sabots pointus à la poulaine.
+  - |-
+    Fig. M, un homme ; a a Pourpoint long non plissé ayant un collet & à manches ordinaires ; b Escarcelle plissée ; c Toque ; d Bande venant de la Toque relevée sur l'épaule ; e Brodequins.
+  cs:
+  - |-
+    Obr. K, muž; a a skládaný kabátec {Pourpoint}; b šátek {Fichu}; c baret {Toque}; d d přiléhavé nohavice {Pantalon}; e malé polovysoké botky {Brodequins} zakončené špičatými střevíci, jimž se říkalo zobákovité střevíce {Souliers à la poulaine}.
+  - |-
+    Obr. L, muž; a a skládaný kabátec s límcem {collet}; b b visuté rukávy kabátce, uprostřed rozparkované, aby jimi šlo provléknout paže; c dýka visící vpředu u pasu; d plochá čepice {Bonnet}; e e špičaté zobákovité dřeváky {Sabots}.
+  - |-
+    Obr. M, muž; a a dlouhý neskládaný kabátec s límcem a obyčejnými rukávy; b skládaná tobolka {Escarcelle}; c baret; d pruh látky vycházející z baretu, přehozený přes rameno; e polovysoké boty.
+- typ: nadpis
+  uroven: 3
+  de: SIECLE 1500.
+  cs: STOLETÍ 1500.
+- typ: seznam
+  de:
+  - |-
+    Fig. N, un homme ; a Bonnet orné d'une plume par devant ; b Pourpoint par-dessus une Veste lacée ; c un Manteau long & traînant, à manches pendantes & ouvertes par-devant pour y passer les bras ; d un Pantalon ou chausses ; e des Bottes molles ou brodequins.
+  - |-
+    Fig. O, un homme ; a a Pourpoint à courtes basques ; b b petit Manteau ; c c Manches tailladées ; d d haut-de-Chausses ; e e Souliers tailladés ; f Toque avec une plume ; g petite Fraise.
+  cs:
+  - |-
+    Obr. N, muž; a čepice vpředu zdobená perem; b kabátec přes šněrovanou vestu {Veste}; c dlouhý vlečný plášť {Manteau} s visutými rukávy, vpředu rozparkovanými, aby jimi šlo provléknout paže; d přiléhavé nohavice neboli punčochové nohavice {chausses}; e měkké holínky neboli polovysoké boty.
+  - |-
+    Obr. O, muž; a a kabátec s krátkými šosy {basques}; b b krátký plášť; c c prostřihované rukávy {Manches tailladées}; d d pludry {haut-de-Chausses}; e e prostřihované střevíce; f baret s perem; g malé okruží {Fraise}.
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE II.
+  cs: TABULE II.
+- typ: seznam
+  de:
+  - |-
+    Fig. P, François I. Roi de France ; a a Pourpoint ; b b Manteau ; c c Manches tailladées ; d d Chausses ; e e Jarretieres ; f f Souliers de chambre tailladés ; g Toque avec plumet.
+  cs:
+  - |-
+    Obr. P, František I., král francouzský; a a kabátec; b b plášť; c c prostřihované rukávy; d d nohavice; e e podvazky {Jarretieres}; f f prostřihované domácí střevíce {Souliers de chambre};[^3] g baret s chocholem {plumet}.
+poznamky:
+- n: 1
+  text: |-
+    Garsault označuje století rokem, jímž začíná: „století 1300“ je 14. století, „1400“ 15. století atd.
+- n: 2
+  text: |-
+    *Manipules* – dlouhé úzké pruhy látky visící od loktů nebo z rukávů (angl. *tippets*), módní ve 14. století.
+- n: 3
+  text: |-
+    Široké prostřihované střevíce rané renesance („kravské tlamy“); autor je přirovnává k domácím střevícům.

@@ -1,0 +1,20 @@
+id: '053'
+list: '29'
+strana: recto
+sken: 53
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa y sayo de paño. ✠ bbbb |bb|
+  cs: Plášť {Capa} a kabát {sayo} ze sukna (bbbb = 4 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-053.jpg
+  popis: |-
+    Střihový plán pláště a kabátu na suknu širokém 2 vary (spotřeba 4 vary); přední polovina pláště je přeložená přes zadní. Vlevo díl pláště (šifra bo = vara a osmina – délka pláště, na dvou stranách; v levém dolním rohu výkroj krku, nahoře čárkovaná čára a písmena A), vedle něj kápě (tt, t, otočené Q) a zadní šosy kabátu, vpravo rukávy, zadní díl, přední díly, šosy a límce kabátu (šifry QQQ, mm, b, t, S, o, Q, čtení otočených nejisté). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    La delantera desta capa, se entendera, que esta doblada sobre la trasera, y demas de los largos de la capa salen por el lomo del paño la capilla, y los faldamentos traseros del sayo, y por las orillas salen las camas de la capa, y mangas, y espalda, y en el medio del paño salen los quartos delanteros y faldamentos, y en el cabo del paño salen los collares, y del paño que sobra en los medios, y las despuntaduras, se cumplira este vestido de recado.
+  cs: |-
+    U tohoto pláště se rozumí, že přední díl je přeložen přes zadní a že vedle délek pláště vychází v přehybu {lomo} sukna kápě {capilla} a zadní šosy {faldamentos} kabátu; od okrajů látky {orillas} vycházejí boční klíny {camas} pláště, rukávy a zadní díl, uprostřed sukna přední díly a šosy a na konci sukna límce. Ze sukna, které zbude ve zbytcích mezi díly {medios}, a z odstřižků {despuntaduras} se tento oděv doplní drobnými díly {recado}.

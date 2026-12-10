@@ -1,0 +1,64 @@
+id: '004'
+list: '4'
+strana: verso
+sken: 10
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: CHAPITRE PREMIER. De l'Habit François.
+  cs: KAPITOLA PRVNÍ. O francouzském oděvu.
+- typ: odstavec
+  de: |-
+    CE Chapitre est destiné à donner une explication abrégée des habits tant d'hommes que de femmes depuis Clovis jusqu'à présent, relative à 3. Planches qui représentent leurs variétés successives en 39 Figures ; mais il est bon d'avertir que les 4 premieres Figures de la premiere Planche sont tout ce qu'on a pu trouver à cet égard pendant les 9 premiers siecles de la Monarchie, c'est-à-dire, depuis l'année 480, tems où Clovis commença de régner, jusqu'à 1200 sous Philippe-Auguste. Peut-être n'y a-t-il point eu de variétés de mode dans ces tems éloignés parmi un peuple sauvage qui ne songeoit qu'à étendre ou à maintenir ses conquêtes, sans se piquer de transmettre à la postérité les effigies des hommes remarquables parmi eux, & conséquemment leurs vêtements. Il n'est pas même sûr que la Figure A de la premiere Planche, prise sur le tombeau de Clovis, n'ait pas été faite après coup.
+  cs: |-
+    Tato kapitola má podat stručný výklad mužských i ženských oděvů od Chlodvíka až po dnešek; vztahují se k ní 3 tabule, které na 39 vyobrazeních ukazují jejich postupné proměny. Je však dobré upozornit, že první 4 vyobrazení [[tab-01|první tabule]] jsou vše, co se v tomto ohledu podařilo nalézt z prvních 9 století monarchie,[^1] to jest od roku 480, kdy začal vládnout Chlodvík, do roku 1200 za Filipa Augusta. Snad v těch dávných dobách u divokého lidu, který myslel jen na to, jak rozšířit nebo udržet svá dobytí, a nezakládal si na tom, aby zanechal potomstvu podobizny svých význačných mužů, a tedy ani jejich oděvy, žádné proměny módy nebyly. Není dokonce ani jisté, zda vyobrazení A na první tabuli, převzaté z Chlodvíkova náhrobku, nevzniklo až dodatečně.
+- typ: odstavec
+  de: |-
+    La Figure B paroît moins équivoque, parce que son habillement approche beaucoup de celui du peuple Romain. La Figure C qui est celle d'un soldat, paroît encore hazardée ; il est à présumer que l'habit des soldats Francs tenoit beaucoup de celui des troupes Romaines. La Figure D est de 1204 : son vêtement, quoique ce soit celui d'une femme, approche si fort de celui de Clovis, que l'on seroit tenté de croire que les femmes n'avoient pas changé de mode depuis son regne jusqu'à celui de Philippe-Auguste.
+  cs: |-
+    Vyobrazení B se zdá méně pochybné, protože jeho oděv se velmi blíží oděvu římského lidu. Vyobrazení C, které představuje vojáka, působí ještě nejistě; lze předpokládat, že oděv franských vojáků měl mnoho společného s oděvem římských vojsk. Vyobrazení D pochází z roku 1204: jeho oděv, ačkoli je ženský, se tolik podobá Chlodvíkovu, že by člověk byl v pokušení věřit, že ženy od jeho vlády až do vlády Filipa Augusta módu nezměnily.
+- typ: odstavec
+  de: |-
+    Quoi qu'il en soit, on va procéder à l'explication de toutes les Figures des trois premieres planches.
+  cs: |-
+    Ať je tomu jakkoli, přistoupíme k výkladu všech vyobrazení na prvních třech tabulích.
+- typ: odstavec
+  de: |-
+    Parmi les nombreux Recueils qu'on a parcourus, on n'a exprimé que les variétés qui s'éloignent assez l'une de l'autre pour faire appercevoir des différences dignes d'être remarquées.
+  cs: |-
+    Z četných sbírek, které jsme prošli, jsme zobrazili jen ty podoby, které se od sebe liší natolik, že jsou patrné rozdíly hodné pozornosti.
+- typ: nadpis
+  uroven: 2
+  de: PLANCHE PREMIERE.
+  cs: TABULE PRVNÍ.
+- typ: nadpis
+  uroven: 3
+  de: PREMIER RANG.
+  cs: PRVNÍ ŘADA.
+- typ: seznam
+  de:
+  - |-
+    Fig. A, Clovis vêtu d'une longue Robe a, Toga, serrée par une ceinture b, Zona, de laquelle pend une bourse ou escarcelle c, Crumena scortea ; par-dessus la robe un manteau d, Lucerna, ouvert & attaché à chaque épaule avec un bouton ou une rosette. Les souliers ouverts sur le coudepied.
+  - |-
+    Fig. B, Habillement de la Nation imitant ceux des Romains. On apperçoit la tunique a, Tunica, par-dessus laquelle on voit le manteau à la Romaine appellé Chlamydes b b, dont le derriere & le devant se joignent sur l'épaule droite c, & laissent le bras droit libre ; d espece de brodequins.
+  - |-
+    Fig. C, un Soldat : cette figure est tirée de la Milice Françoise du Pere Daniel,
+  cs:
+  - |-
+    Obr. A, Chlodvík v dlouhém rouchu {Robe} a, *Toga*, přepásaném pasem b, *Zona*, na němž visí měšec neboli tobolka {escarcelle} c, *Crumena scortea*; přes roucho plášť {manteau} d, *Lucerna*,[^2] otevřený a na každém rameni sepnutý knoflíkem nebo růžicí. Střevíce otevřené na nártu.
+  - |-
+    Obr. B, Oděv národa napodobující oděv Římanů. Je vidět tunika {tunique} a, *Tunica*, a přes ni plášť po římském způsobu zvaný *Chlamydes* b b, jehož zadní a přední díl se spojují na pravém rameni c a nechávají pravou paži volnou; d jakési polovysoké boty {brodequins}.
+  - |-
+    Obr. C, Voják: toto vyobrazení je převzato z *Milice Françoise* (Francouzské vojsko) otce Daniela,[^3]
+poznamky:
+- n: 1
+  text: |-
+    Léta 480–1200 představují ve skutečnosti asi sedm století; „9“ je chyba autora nebo tisku.
+- n: 2
+  text: |-
+    Antický název pláště je *lacerna*; tvar „Lucerna“ je chyba tisku nebo předlohy.
+- n: 3
+  text: |-
+    Gabriel Daniel (1649–1728), jezuita a historik, autor *Histoire de France* a *Histoire de la milice françoise* (1721).

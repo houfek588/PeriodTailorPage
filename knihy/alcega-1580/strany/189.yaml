@@ -1,0 +1,154 @@
+id: '189'
+list: '100'
+strana: recto
+sken: 189
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Tabla de vasquiñas para mugeres.
+  cs: Tabulka svrchních sukní {vasquiñas} pro ženy
+- typ: odstavec
+  de: |-
+    En estas casas de letras escolasticas hallaran todas las anchuras de las telas que quisiere buscar,
+  cs: |-
+    V těchto políčkách psaných kurzívou najdete všechny šíře látek, které budete chtít vyhledat.
+- typ: tabulka
+  de:
+  - - Largos de vasquiña
+    - medida de ruedo
+    - Media bara
+    - dos tercias.
+    - tres quartas
+    - siete ochauas
+    - Vna bara
+    - bara y ochaua
+    - bara y quarta
+    - bara y tres ochauas.
+    - bara y media.
+    - bara y cinco ochaua
+    - bara y tres quartas.
+    - bara y siete ochaua
+    - dos baras.
+    - dos y ochaua.
+  - - bara menos sesma.
+    - dos baras y media
+    - tres baras e tercia
+    - dos baras e media
+    - dos baras y tercia.
+    - dos baras
+    - bara y dos tercias.
+    - bara y y dos tercias.
+    - bara y media
+    - bara y tercia.
+    - bara e sesma.
+    - bara y ochaua.
+    - vna bara.
+    - bara e dozauo
+    - cinco sesmas
+    - cinco sesmas.
+  - - Vna bara.
+    - dos baras y .2. tercia
+    - quatro baras
+    - tres baras
+    - dos baras e dos tercias
+    - dos baras y quarta.
+    - dos baras
+    - bara e cinco sesmas
+    - bara e dos tercias
+    - bara e media.
+    - bara e tercia.
+    - bara e quarta.
+    - bara e sesma.
+    - bara e ochaua.
+    - vna bara.
+    - vna bara,
+  - - bara y sesma.
+    - tres baras.
+    - seys baras
+    - quatro baras y media
+    - quatro baras
+    - tres baras e media
+    - tres baras
+    - dos baras y dos tercias
+    - dos baras e media
+    - dos baras y quarta.
+    - dos baras
+    - dos baras menos ochaua
+    - bara e tres quartas
+    - bara e dos tercias.
+    - bara e media
+    - bara e tercia,
+  cs:
+  - - Délky svrchní sukně
+    - Míra obvodu
+    - Půl vary
+    - Dvě třetiny vary
+    - Tři čtvrtě vary
+    - Sedm osmin vary
+    - Jedna vara
+    - Vara a osmina
+    - Vara a čtvrt
+    - Vara a tři osminy
+    - Vara a půl
+    - Vara a pět osmin
+    - Vara a tři čtvrtě
+    - Vara a sedm osmin
+    - Dvě vary
+    - Dvě [vary] a osmina
+  - - vara bez šestiny
+    - dvě vary a půl
+    - tři vary a třetina
+    - dvě vary a půl
+    - dvě vary a třetina
+    - dvě vary
+    - vara a dvě třetiny
+    - vara a dvě třetiny[^1]
+    - vara a půl
+    - vara a třetina
+    - vara a šestina
+    - vara a osmina
+    - jedna vara
+    - vara a dvanáctina[^2]
+    - pět šestin vary
+    - pět šestin vary
+  - - jedna vara
+    - dvě vary a dvě třetiny
+    - čtyři vary
+    - tři vary
+    - dvě vary a dvě třetiny
+    - dvě vary a čtvrt
+    - dvě vary
+    - vara a pět šestin
+    - vara a dvě třetiny
+    - vara a půl
+    - vara a třetina
+    - vara a čtvrt
+    - vara a šestina
+    - vara a osmina
+    - jedna vara
+    - jedna vara
+  - - vara a šestina
+    - tři vary
+    - šest var
+    - čtyři vary a půl
+    - čtyři vary
+    - tři vary a půl
+    - tři vary
+    - dvě vary a dvě třetiny
+    - dvě vary a půl
+    - dvě vary a čtvrt
+    - dvě vary
+    - dvě vary bez osminy
+    - vara a tři čtvrtě
+    - vara a dvě třetiny
+    - vara a půl
+    - vara a třetina
+poznamky:
+- n: 1
+  text: |-
+    V tisku zdvojené „y y“; hodnota je stejná jako v sousedním užším sloupci (1 2/3 vary).
+- n: 2
+  text: |-
+    Hodnota je vyšší než v sousedním užším sloupci (1 vara); patrně tisková chyba za „bara menos dozauo“ (11/12 vary).

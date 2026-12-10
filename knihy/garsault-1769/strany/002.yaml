@@ -1,0 +1,47 @@
+id: '002'
+list: '2'
+strana: verso
+sken: 8
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Vestes, par-dessus lesquelles on mettoit des manteaux plus ou moins longs : ces vestes se sont appellées des Pourpoints. En conséquence, sous ce dernier Roi, les ci-devant Tailleurs de Robes reçurent des Lettres Patentes & de nouveaux Statuts en 1323. sous le titre de Maîtres Tailleurs Pourpointiers.
+  cs: |-
+    vest {Vestes}, přes které se oblékaly více či méně dlouhé pláště: těmto vestám se začalo říkat kabátce {Pourpoints}. Proto za tohoto krále obdrželi dosavadní krejčí rouch roku 1323 výsadní listiny a nové stanovy pod názvem mistři krejčí kabátečníci (*Maîtres Tailleurs Pourpointiers*).
+- typ: odstavec
+  de: |-
+    On voit dans les Statuts des Cordonniers, la permission à eux accordée de faire les collets des Pourpoints : apparemment qu'au tems de cette permission, ces collets étoient de cuir.
+  cs: |-
+    Ve stanovách ševců nacházíme povolení, které jim bylo uděleno, zhotovovat límce {collets} kabátců: v době tohoto povolení byly tyto límce zřejmě kožené.
+- typ: odstavec
+  de: |-
+    Les Maîtres Pourpointiers ne vêtissoient que le corps proprement dit ; il y avoit d'autres Ouvriers qui construisoient l'habillement de la ceinture en bas, comme haut & bas de chausses, caleçons, &c. Ces derniers furent érigés en corps de Maîtrise en 1346 par Philippe VI, dit de Valois, sous le titre de Maîtres Chaussetiers : ils subsistent encore en partie sous celui de Boursiers Culottiers ; mais ceux-ci ne travaillent qu'en peaux chamoisées.
+  cs: |-
+    Mistři kabátečníci oblékali jen vlastní trup; jiní řemeslníci zhotovovali oděv od pasu dolů, jako horní a dolní nohavice {chausses}, spodky {caleçons} atd. Ty ustavil roku 1346 Filip VI. z Valois v mistrovský cech pod názvem mistři nohavičkáři (*Maîtres Chaussetiers*); zčásti trvají dodnes pod názvem vačkáři-kalhotáři (*Boursiers Culottiers*), ti však pracují jen se zámišovými kůžemi.
+- typ: odstavec
+  de: |-
+    Enfin ces différents Métiers furent heureusement réunis en un seul corps par Henri III en 1588, sous la dénomination de Maîtres Tailleurs d'Habits, avec pouvoir de faire tous vêtemens d'homme & de femme, sans aucune exception. Ceux-ci se sont volontairement partagés en deux branches, dont l'une s'adonnoit entiérement aux habits d'homme & de femme, l'autre à ne faire que les corps & corsets des femmes & enfans, avec quelques vêtemens qui s'y joignent. Cette seconde branche n'a subi aucun changement ; mais Louis XIV. dit le Grand, ayant jugé à propos d'ôter à la premiere la faculté de faire les habits de femmes, créa en 1675 un corps de Maîtrise féminin sous le titre de Maîtresses Couturieres, auxquelles il donna pouvoir de construire tous les vêtements de leur sexe.
+  cs: |-
+    Nakonec tato různá řemesla šťastně sloučil v jediný cech Jindřich III. roku 1588 pod označením mistři krejčí oděvů (*Maîtres Tailleurs d'Habits*) s právem zhotovovat všechny mužské i ženské oděvy bez jakékoli výjimky. Ti se dobrovolně rozdělili na dvě větve: jedna se věnovala výhradně mužským a ženským oděvům, druhá zhotovovala jen šněrovačky {corps} a korzety {corsets} pro ženy a děti a několik oděvů, které k nim patří. Tato druhá větev nedoznala žádné změny; Ludvík XIV. zvaný Veliký však uznal za vhodné odejmout první větvi právo šít ženské oděvy a roku 1675 zřídil ženský mistrovský cech pod názvem mistrové švadleny (*Maîtresses Couturieres*), jimž udělil právo zhotovovat všechny oděvy jejich pohlaví.
+- typ: odstavec
+  de: |-
+    L'ouvrier qui dans l'Art du Boursier s'est restraint à construire des culottes de peau, bas & gants, a tant d'affinité avec celui qui les fait de toutes autres especes d'étoffes, qu'il ne doit pas paroître déplacé d'en expliquer la manufacture à la suite de celle du Tailleur d'habits pour homme ; d'autant plus encore, que celui-ci concourt avec le premier, étant permis à tous les deux de faire bourses à cheveux & calottes.
+  cs: |-
+    Řemeslník, který se v rámci vačkářského řemesla omezil na zhotovování kožených kalhot {culottes de peau}, punčoch a rukavic, má tolik společného s tím, kdo je šije ze všech ostatních druhů látek, že se nebude zdát nepatřičné vyložit jeho práci hned po práci krejčího mužských oděvů; tím spíše, že krejčí má v této věci s vačkářem souběžné právo: oběma je dovoleno zhotovovat vlasové sáčky {bourses à cheveux}[^1] a čepičky {calottes}.
+- typ: odstavec
+  de: |-
+    Depuis plusieurs années quelques femmes de Marchands Merciers se sont donné le titre de Marchandes de Modes ; non seulement comme Mercieres elles vendent les rubans, gazes, rezeaux, & autres enjolivements qui servent à décorer les habits de femmes, mais elles deviennent les Ouvrieres de leurs marchandises, les attachent & ajustent ; de plus elles font certains vêtements que les femmes mettent par-dessus l'habit ordinaire, raison de les citer à la suite de l'Art de la Couturiere, pour expliquer la façon dont elles construisent ces derniers vêtements.
+  cs: |-
+    Již před několika lety si některé manželky galanterníků (*Marchands Merciers*) přisvojily titul modistek {Marchandes de Modes}. Jako galanternice nejen prodávají stuhy, gázy, síťky a jiné ozdoby, jimiž se zdobí ženské oděvy, ale své zboží také samy zpracovávají, připevňují a upravují; kromě toho zhotovují některé oděvy, které ženy nosí přes obvyklý šat. Proto je uvádíme hned po umění švadleny, abychom vyložili, jak tyto oděvy zhotovují.
+- typ: odstavec
+  de: |-
+    En conséquence de tout ce qui vient d'être dit, on commencera par une explication succinte, mais suffisante, des habillements François depuis Clovis jusqu'à notre tems : cette explication sera éclairée par plusieurs Figures. Ensuite
+  cs: |-
+    V souladu se vším, co bylo právě řečeno, začneme stručným, avšak dostatečným výkladem francouzského odívání od Chlodvíka až po naši dobu; tento výklad osvětlí několik vyobrazení. Potom
+poznamky:
+- n: 1
+  text: |-
+    *Bourse à cheveux* – sáček z černého taftu, do něhož se zastrkoval cop pánské paruky; *calotte* – malá přiléhavá čepička.

@@ -1,0 +1,84 @@
+id: '036'
+list: '[20] v'
+strana: verso
+sken: 36
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Declaracion de los quebrados de la bara de medir.
+  cs: |-
+    Výklad zlomků měřicí vary.[^1]
+- typ: tabulka
+  de:
+  - ["[Medida]", "[Señal]"]
+  - ["Por vna bara.", "b"]
+  - ["Por bara y media:", "bm"]
+  - ["Por bara y tercia.", "bt"]
+  - ["Por bara y quarta.", "bQ"]
+  - ["Por bara y sesma.", "bS"]
+  - ["Por bara y ochaua.", "bo"]
+  - ["Por bara y dozauo.", "bd"]
+  - ["Por bara y dos dedos.", "bij"]
+  - ["Por bara menos dozauo", "db"]
+  - ["Por bara menos ochaua.", "ob"]
+  - ["Por bara menos sesma.", "Sb"]
+  - ["Por tres quartas.", "QQQ"]
+  - ["Por dos tercias.", "tt"]
+  - ["Por cinco ochauas.", "mo"]
+  - ["Por media bara.", "m"]
+  - ["Por tres ochauas.", "ooo"]
+  - ["Por vna tercia.", "t"]
+  - ["Por vna quarta.", "Q"]
+  - ["Por vna sesma.", "S"]
+  - ["Por vna ochaua.", "o"]
+  - ["Por vn dozauo.", "d"]
+  - ["Por dos baras.", "bb"]
+  - ["Por tres baras.", "bbb"]
+  - ["Por quatro baras", "bbbb"]
+  - ["Por cinco baras,", "V"]
+  - ["Por seys baras.", "Vb"]
+  - ["Por siete baras.", "Vbb"]
+  - ["Por ocho baras.", "Vbbb"]
+  - ["Por nueue baras.", "bx"]
+  - ["Por diez baras.", "x"]
+  - ["Por onze baras.", "xb"]
+  cs:
+  - ["[Míra]", "[Značka]"]
+  - ["Za jednu varu", "b"]
+  - ["Za varu a půl", "bm"]
+  - ["Za varu a třetinu", "bt"]
+  - ["Za varu a čtvrt", "bQ"]
+  - ["Za varu a šestinu", "bS"]
+  - ["Za varu a osminu", "bo"]
+  - ["Za varu a dvanáctinu", "bd"]
+  - ["Za varu a dva prsty", "bij"]
+  - ["Za varu bez dvanáctiny", "db"]
+  - ["Za varu bez osminy", "ob"]
+  - ["Za varu bez šestiny", "Sb"]
+  - ["Za tři čtvrti", "QQQ"]
+  - ["Za dvě třetiny", "tt"]
+  - ["Za pět osmin", "mo"]
+  - ["Za půl vary", "m"]
+  - ["Za tři osminy", "ooo"]
+  - ["Za jednu třetinu", "t"]
+  - ["Za jednu čtvrt", "Q"]
+  - ["Za jednu šestinu", "S"]
+  - ["Za jednu osminu", "o"]
+  - ["Za jednu dvanáctinu", "d"]
+  - ["Za dvě vary", "bb"]
+  - ["Za tři vary", "bbb"]
+  - ["Za čtyři vary", "bbbb"]
+  - ["Za pět var", "V"]
+  - ["Za šest var", "Vb"]
+  - ["Za sedm var", "Vbb"]
+  - ["Za osm var", "Vbbb"]
+  - ["Za devět var", "bx"]
+  - ["Za deset var", "x"]
+  - ["Za jedenáct var", "xb"]
+poznamky:
+- n: 1
+  text: |-
+    V tisku je tabulka sázena ve třech dvojicích sloupců (míra – značka) bez záhlaví; edice ji uvádí v jednom sloupci a záhlaví doplňuje. Hodnoty šifer viz také výklad na předchozí straně.

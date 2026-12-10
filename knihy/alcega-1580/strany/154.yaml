@@ -1,0 +1,23 @@
+id: '154'
+list: '[81] v'
+strana: verso
+sken: 154
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa de paño para muger. bbb | bb |
+  cs: Svrchní šat {Ropa} ze sukna pro ženu (bbb = 3 vary | bb = 2 vary)[^1]
+- typ: obrazek
+  soubor: traca-154.jpg
+  popis: |-
+    Střih ženského svrchního šatu ze sukna širokého dvě vary (spotřeba 3 vary). Dole v přehybu přední díl, nahoře nohama k hlavě zadní díl, oba o délce btt (1 2/3 vary) a oddělené šikmou čarou; u obvodů svisle ob, při bocích drobné díly (s, t). Vpravo rukáv (sb, m, t). Šifry v nákresu jsou vytištěny převráceně.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de paño, sera necessario cortar de la parte de nuestra mano yzquierda por el lomo la delantera desta ropa, y del costado de la delantera se cortara la trasera pie a cabeça con la delantera, y de nuestra mano derecha salen las mangas pelo abaxo, y en los medios salen los collares, y tablas de mangas, y los demas recados necessarios para esta ropa. La espalda desta ropa va pelo arriba, y lleua de largo bara y dos tercias por esta traça
+  cs: |-
+    Chceme-li ustřihnout tento svrchní šat ze sukna, je třeba ustřihnout na straně naší levé ruky v přehybu {lomo} přední díl {delantera} šatu a od boku předního dílu se ustřihne zadní díl {trasera} nohama k hlavě {pie a cabeça} s předním dílem; po naší pravé ruce vycházejí rukávy vlasem dolů {pelo abaxo} a ze zbytků mezi díly {medios} límce {collares}, pruhy rukávů {tablas} a ostatní drobné díly potřebné k tomuto šatu. Zadní díl {espalda} šatu jde vlasem nahoru a podle tohoto střihu je šat dlouhý vara a dvě třetiny.
+poznamky:
+- n: 1
+  text: V nadpisu chybí křížek před šifrou spotřeby.

@@ -1,0 +1,46 @@
+id: '056'
+list: '56'
+strana: verso
+sken: 62
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de robe & le jupon, doivent être noirs ; mais tous les agréments sont en dentelle, en rezeau, &c. tout l'avant-bras, excepté le haut vers la pointe de l'épaule, où le noir de la manche du corps paroît, est entouré de deux manchettes de dentelle blanche, l'une au-dessus de l'autre jusqu'au coude. Voyez Planche 2 Fig. Z, f g. Plus, au-dessous de la manchette d'en-bas, on place un bracelet noir, formé de pompons h : plus, tout le tour du haut du corps se borde d'un tour de gorge de dentelle blanche e e, & par-dessus une palatine (∗) noire, étroite, ornée de pompons, qui descend du col & accompagne le devant du corps jusqu'à la ceinture : le jupon & le corps s'ornent de pompons; tous les pompons sont de rézeau, de dentelle, &c. d'or.
+  cs: |-
+    dvorských šatů {bas de robe} a spodní sukně {jupon} černé; všechny ozdoby jsou však z krajky, ze síťoviny {rezeau} atd.; celá paže {avant-bras}[^1], kromě horní části u ramenního hrbolu, kde je vidět černý rukáv šněrovačky {corps}, je obklopena dvěma rukávovými volány {manchettes} z bílé krajky, jedním nad druhým, až po loket. Viz [[tab-02|Tabule 2]], Obr. Z, f g. Pod dolní volán se dále dává černý náramek z bambulek {pompons} h; dále se celý horní okraj šněrovačky lemuje krajkovým lemem výstřihu {tour de gorge} z bílé krajky e e a přes něj úzkou černou palatinkou {palatine} (∗) zdobenou bambulkami, která splývá od krku a provází přední díl šněrovačky až k pasu: spodní sukně i šněrovačka se zdobí bambulkami; všechny bambulky jsou ze zlaté síťoviny, zlaté krajky atd.
+- typ: odstavec
+  de: |-
+    Le jour de la présentation passé, tout ce qui étoit noir se change en étoffes de couleurs ou d'or. Cet habit est ancien, & n'a pas changé jusqu'à présent pour les cérémonies de la Cour.
+  cs: |-
+    Po dni představení se vše, co bylo černé, vymění za látky barevné nebo zlaté. Tento oděv je starobylý a pro dvorské obřady se až dodnes nezměnil.
+- typ: odstavec
+  de: |-
+    Si la Dame qui doit être présentée se trouve hors d'état d'endurer le corps plein, alors il lui est permis de mettre un corset, & par-dessus une mantille, le bas de robe & le jupon ; & comme la mantille couvre l'avant-bras, on supprime la manchette d'en haut f, qui ne seroit pas visible.
+  cs: |-
+    Není-li dáma, která má být představena, s to snést plně vyztuženou šněrovačku {corps plein}, smí si obléci korzet {corset} a přes něj mantilu {mantille}, sukni dvorských šatů a spodní sukni; a protože mantila paži zakrývá, vynechává se horní volán f, který by nebyl vidět.
+- typ: odstavec
+  de: |-
+    C'est de cette mantille dont on va parler, attendu qu'elle est l'ouvrage de la Marchande de Modes. Ce vêtement est proprement une espece de mantelet, mais moins large, plus court par le dos, les pans un peu plus longs, & auquel on ne met jamais de coqueluchon : il s'en fait de toutes sortes d'étoffes légéres, comme gazes, rézeaux, dentelles, &c. il faut de ces étoffes une aune & demie. La coupe en est représentée en lignes ponctuées dans celle du mantelet, Pl. 16, Fig. II ; a, le dos ; d, le collet ; e, quelques plis vers l'épaule ; f, l'échancrure ; g, le bas : on attache au bas du dos dans le milieu en h, un ruban qui se noue par-devant.
+  cs: |-
+    O této mantile teď budeme mluvit, protože je dílem modistky {Marchande de Modes}. Tento oděv je vlastně jakýsi pláštík {mantelet}, ale užší, na zádech kratší, s o něco delšími cípy {pans} a nikdy se k němu nedává kapuce {coqueluchon}: dělá se ze všech druhů lehkých látek, jako je gáza, síťovina, krajka atd.; těchto látek je třeba loket a půl. Její střih je vyznačen tečkovanými čarami ve střihu pláštíku, [[tab-16|Tab. 16]], Obr. II: a záda; d límec {collet}; e několik záhybů u ramene; f výkroj; g dolní okraj: doprostřed dolního okraje zad se v h přišije stuha, která se zavazuje vpředu.
+- typ: odstavec
+  de: |-
+    La quatrieme Fig. de la Planche 16 n'est faite que pour indiquer comment les bonnets piqués s'arrêtent fermement sur la tête A, pour construire dessus l'édifice journalier de la coëffure, ce qui se fait par deux rubans quelconques, attachés avec une épingle à chaque oreille du bonnet ; on les fait croiser sous le menton de la tête en a, & on les noue derriere son col : la coëffure qui est représentée se nomme en papillon.
+  cs: |-
+    Čtvrtý obrázek na tabuli 16 má jen ukázat, jak se prošívané čepečky {bonnets piqués} pevně upevňují na hlavě A, aby se na nich dala vystavět každodenní stavba účesu {coëffure}; dělá se to dvěma libovolnými stuhami, připevněnými špendlíkem ke každému ušnímu cípu čepečku; stuhy se překříží pod bradou v a a zavážou se vzadu na krku: vyobrazený účes se nazývá motýlí {en papillon}.
+- typ: odstavec
+  de: |-
+    Comme la mantille n'est actuellement en usage que dans les cérémonies de la Cour, les Dames ont préféré quelques Marchandes de Modes adroites & intelligentes, parmi lesquelles Mademoiselle Alexandre, rue de la Monnoie, une des plus employées dans son talent, a bien voulu m'en expliquer toutes les circonstances que je viens de décrire.
+  cs: |-
+    Protože se mantila nyní nosí jen při dvorských obřadech, svěřují ji dámy několika obratným a znalým modistkám; jedna z nich, slečna Alexandre z ulice de la Monnoie, jedna z nejvyhledávanějších ve svém oboru, mi laskavě vysvětlila všechny podrobnosti, které jsem právě popsal.
+- typ: odstavec
+  de: |-
+    (∗) Elle n'est pas dans la figure ; elle a été ajoutée depuis ce temps.
+  cs: (∗) Na obrázku není; přibyla až později.
+poznamky:
+- n: 1
+  text: |-
+    *Avant-bras* (obvykle „předloktí“) zde podle souvislosti („kromě horní části u ramene … až po loket“) znamená paži od ramene k lokti.

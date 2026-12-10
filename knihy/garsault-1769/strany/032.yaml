@@ -1,0 +1,72 @@
+id: '032'
+list: '32'
+strana: verso
+sken: 38
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    cette couture sera celle du dos ; on la cesse pour laisser par derriere une ouverture pareille à celle du précédent.
+  cs: |-
+    tento šev bude zadním švem; nevede se až dolů, aby vzadu zůstal rozparek jako u předchozího oděvu.
+- typ: odstavec
+  de: |-
+    On plisse le tour du col, & par-dessus on met comme à la Redingotte le collet ou rotonne : on ne met point de doublure au manteau ; mais on ajoute en dedans, tout le long du devant, une bande de la même étoffe.
+  cs: |-
+    Okraj kolem krku se naskládá a přes něj se jako u redingotu {Redingotte} našije límec neboli pelerínka {rotonne}: plášť {manteau} se nepodšívá, ale zevnitř se po celé délce předního okraje přidá pruh téže látky.
+- typ: odstavec
+  de: |-
+    On n'y met point de boutons, mais seulement une grosse agraffe pour le fermer en haut.
+  cs: |-
+    Knoflíky se na něj nedávají, jen velký háček {agraffe}, kterým se nahoře zapíná.
+- typ: odstavec
+  de: |-
+    La Roquelaure. Elle se monte comme le manteau ; mais on y met quelques boutons en haut.
+  cs: |-
+    Roklor {Roquelaure}. Sestavuje se jako plášť, ale nahoře se na něj dá několik knoflíků.
+- typ: odstavec
+  de: |-
+    Le Manteau court d'Abbé. On le coud à l'envers à son collet sans le plisser, jusqu'à ce qu'on soit arrivé à l'échancrure dudit collet ; alors on le plisse autour de cette échancrure ; on borde les deux côtés par-dehors avec un large ruban de soie noire qu'on retourne d'équerre par le bas, jusqu'à la plissure sans aller plus loin.
+  cs: |-
+    Krátký abatský plášť. Přišívá se po rubu ke svému límci bez skládání, dokud se nedojde k výkroji límce; kolem tohoto výkroje se pak naskládá. Oba okraje se zvenku olemují širokou stuhou z černého hedvábí, která se dole zahne v pravém úhlu a vede až k záhybům, nikoli dál.
+- typ: odstavec
+  de: On ne double point ce manteau.
+  cs: Tento plášť se nepodšívá.
+- typ: odstavec
+  de: |-
+    Pour le faire tenir dans sa place, on coud tout le long de l'échancrure du collet en dessous, une jarretiere qu'on boucle par-devant ; ou bien on coupe deux jarretieres pour se servir de la boutonniere de chacune ; on en coud les bouts coupés à l'échancrure de part & d'autre ; on place un bouton sur le haut de chaque épaulette de l'habit auquel on boutonne les demi-jarretieres.
+  cs: |-
+    Aby držel na svém místě, přišije se zespodu po celé délce výkroje límce podvazek {jarretiere}, který se vpředu zapíná na přezku; anebo se rozstřihnou dva podvazky, aby se využila knoflíková dírka každého z nich: jejich ustřižené konce se přišijí k výkroji na obou stranách a navrch každé náramenice obleku se přišije knoflík, na nějž se tyto poloviční podvazky zapínají.
+- typ: odstavec
+  de: Ce manteau & le suivant ne couvrent que le dos.
+  cs: Tento a následující plášť zakrývají jen záda.
+- typ: odstavec
+  de: |-
+    Le Manteau long d'Ecclésiastique se monte en tout comme le manteau court.
+  cs: Dlouhý duchovní plášť se sestavuje ve všem jako krátký plášť.
+- typ: odstavec
+  de: |-
+    La Soutanne se monte comme le justaucorps, excepté qu'aux endroits où on met du bougran au justaucorps, on ne se sert que de treillis noir d'Allemagne, ou de toile noire.
+  cs: |-
+    Sutana {Soutanne} se sestavuje jako justaucorps, jen tam, kam se u justaucorpsu dává bukram {bougran}, se použije pouze černé německé hrubé plátno {treillis} nebo černé plátno.
+- typ: odstavec
+  de: |-
+    On laisse en cousant les derrieres aux devants une ouverture de chaque côté, vers les hanches, de six pouces de long, au-dessus de laquelle on attache une ganse dont le bout supérieur s'arrête sous le bras vers l'aisselle ; cette ganse est destinée à soutenir un ruban de soie noire, large de quatre doigts, qui sert de ceinture, & dont les deux bouts tombent de côté jusqu'au bas de la Soutanne.
+  cs: |-
+    Při sešívání zadních dílů s předními se na každé straně u boků ponechá otvor dlouhý šest palců; nad ním se připevní šňůrkové poutko {ganse}, jehož horní konec se zachytí pod paží u podpaží. Toto poutko nese stuhu z černého hedvábí širokou čtyři prsty, která slouží jako pás a jejíž oba konce splývají po boku až k dolnímu okraji sutany.
+- typ: odstavec
+  de: |-
+    On la boutonne du haut en bas avec six douzaines de très-petits boutons.
+  cs: Zapíná se odshora dolů na šest tuctů velmi malých knoflíků.
+- typ: odstavec
+  de: |-
+    La Robe de Palais se monte en commençant par joindre les devants aux derrieres, & afin qu'à l'épaulette le derriere se trouve égal au devant, on le plisse jusqu'à ce qu'il soit devenu de même largeur ; on attache ensuite une laniere de l'étoffe à l'envers du devant ; on retourne cette bande sous les plis cousus auxquels on la coud, & on la rabat ; on poursuit ensuite la jonction jusqu'en bas, laissant en chemin une ouverture vers la hanche pour passer la main ; on rabat cette couture.
+  cs: |-
+    Soudcovský talár {Robe de Palais} se sestavuje tak, že se nejprve spojí přední díly se zadními; a aby byl zadní díl na náramenici stejně široký jako přední, naskládá se, dokud nedosáhne téže šíře. Potom se k rubu předního dílu připevní proužek téže látky; tento pruh se přehne pod přišité záhyby, přišije se k nim a přehne a přišije {rabat}. Pak se ve spojování pokračuje až dolů a cestou se u boku ponechá otvor, kterým lze prostrčit ruku; i tento šev se přehne a přišije.
+- typ: odstavec
+  de: |-
+    La manche se traite à part ; elle est formée par trois largeurs de lez cousus ensemble ; on plisse les deux qui font le dehors ; le troisieme qui est le dessous, ne se plisse pas. Pour faire cette espece de plissure dont les plis doivent être
+  cs: |-
+    Rukáv se zpracovává zvlášť; tvoří ho tři šíře látky {lez} sešité dohromady; dvě, které tvoří vnější stranu, se naskládají, třetí, spodní, se neskládá. Aby se dosáhlo tohoto druhu skládání, jehož záhyby musí být

@@ -1,0 +1,51 @@
+id: '022'
+list: '13'
+strana: verso
+sken: 22
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - |-
+    Ocho baras de paño de siete quartas de anchura, es tanto como veynte y vna bara de otra tela de dos tercias de marca.
+  - |-
+    Nueue baras de paño de siete quartas de anchura, es tanto como veynte y tres baras y cinco ochauas de otra tela de dos tercias de marca.
+  - |-
+    Diez baras de paño que tenga siete quartas de anchura, es tanto como veynte y seys baras y quarta de otra tela de dos tercias de marc:
+  - |-
+    Onze baras de paño de siete quartas de anchura, es tanto como veynte y nueue baras menos ochaua de tela de dos tercias de marca.
+  - |-
+    Doze baras de paño de siete quartas de anchura, es tanto como treynta vna bara y media de otra tela de dos tercia de marca.
+  cs:
+  - |-
+    Osm var sukna o šířce sedmi čtvrtí je tolik jako jedenadvacet var jiné látky o úřední šířce dvou třetin.
+  - |-
+    Devět var sukna o šířce sedmi čtvrtí je tolik jako třiadvacet var a pět osmin jiné látky o úřední šířce dvou třetin.
+  - |-
+    Deset var sukna o šířce sedmi čtvrtí je tolik jako šestadvacet var a čtvrt jiné látky o úřední šířce dvou třetin.
+  - |-
+    Jedenáct var sukna o šířce sedmi čtvrtí je tolik jako devětadvacet var bez osminy látky o úřední šířce dvou třetin.
+  - |-
+    Dvanáct var sukna o šířce sedmi čtvrtí je tolik jako jednatřicet var a půl jiné látky o úřední šířce dvou třetin.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Capitulo. 14. trata como se reduzira qualquier paño de seys quartas de marca anchura en otros paños o telas que tengan cinco quartas de marca.
+  cs: |-
+    Kapitola 14. Pojednává o tom, jak se jakékoli sukno o úřední šířce šesti čtvrtí přepočítá na jiná sukna nebo látky, které mají úřední šířku pět čtvrtí.
+- typ: seznam
+  de:
+  - |-
+    Vna bara de paño de seys quartas de anchura, es tanto como vna bara y vn quinto de bara de otro paño, o tela de cinco quartas de marca. Y porque en la bara de medir no ay medida de quinto, se sacara por vn quinto vna quarta, y ansi se sacara vna bara y vna quarta del paño de cinco quartas por la bara de paño que tenia seys quartas de anchura.
+  - |-
+    Bara y media de paño que tenga seys quartas de anchura es tanto como vna bara y cinco sesmas de otro paño de cinco quartas de marca
+  - |-
+    Dos baras de paño de seys quartas de anchura, es tanto como dos baas y media de otra tela que tenga cinco quartas de marca.
+  cs:
+  - |-
+    Jedna vara sukna o šířce šesti čtvrtí je tolik jako jedna vara a jedna pětina vary jiného sukna nebo látky o úřední šířce pěti čtvrtí. A protože na měřicí vaře není míra pětiny, vezme se místo pětiny čtvrt; a tak se za varu sukna, které mělo šířku šest čtvrtí, vezme jedna vara a čtvrt sukna o šířce pěti čtvrtí.
+  - |-
+    Vara a půl sukna o šířce šesti čtvrtí je tolik jako jedna vara a pět šestin jiného sukna o úřední šířce pěti čtvrtí.
+  - |-
+    Dvě vary sukna o šířce šesti čtvrtí jsou tolik jako dvě vary a půl jiné látky o úřední šířce pěti čtvrtí.

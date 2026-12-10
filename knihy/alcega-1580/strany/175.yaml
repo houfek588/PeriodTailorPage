@@ -1,0 +1,147 @@
+id: '175'
+list: '85'
+strana: recto
+sken: 175
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 'Tabla de herreruelos y manteos de Clerigos:'
+  cs: Tabulka krátkých plášťů {herreruelos} a plášťů duchovních {manteos}
+- typ: odstavec
+  de: |-
+    En estas casas de letras escolasticas hallaran todas las anchuras de telas que quisieren buscar.
+  cs: |-
+    V těchto políčkách psaných kurzívou najdete všechny šíře látek, které budete chtít vyhledat.
+- typ: tabulka
+  de:
+  - - Largo del erreruelo
+    - Media bara.
+    - Dos tercias.
+    - tres quartas.
+    - Siete ochauas.
+    - Vna bara.
+    - Bara y ochaua.
+    - Bara y quarta.
+    - bara y tres ochauas.
+    - bara y media.
+    - bara y cinco ochaua
+    - bara y tres quartas.
+    - bara y siete ochauas
+    - Dos baras.
+    - dos baras y ochaua.
+    - dos baras y quarta.
+  - - Bara y quarta.
+    - Doze baras.
+    - nueue baras.
+    - ocho baras.
+    - siete baras.
+    - seys baras.
+    - cinco baras y media.
+    - quatro baras y cinco sesmas.
+    - quatro baras y tres ochauas.
+    - quatro baras.
+    - quatro baras menos tercia
+    - tres baras y media.
+    - tres baras y quarta.
+    - tres baras.
+    - dos baras y cinco sesmas.
+    - dos baras y dos tercias.
+  - - bara y tercia.
+    - catorze baras.
+    - diez baras y media.
+    - nueue baras y tercia
+    - ocho baras.
+    - siete baras.
+    - seys baras y ochaua
+    - cinco baras y dos tercias
+    - cinco baras y ochaua.
+    - quatro baras y dos tercias.
+    - quatro baras y tercia
+    - quatro baras
+    - tres baras y tres quartas.
+    - tres baras y media.
+    - tres baras y tercia.
+    - tres baras y sesma.
+  - - bara y media.
+    - diez y siete baras y dos tercias
+    - treze baras
+    - onze baras y dos tercias.
+    - diez baras
+    - ocho baras y dos tercias.
+    - ocho baras menos sesma.
+    - siete baras
+    - seys baras y media.
+    - seys baras menos sesma.
+    - cinco baras y media.
+    - cinco baras.
+    - quatro baras y dos tercias.
+    - quatro baras y tercia.
+    - quatro baras y sesma.
+    - quatro baras
+  cs:
+  - - Délka krátkého pláště
+    - Půl vary
+    - Dvě třetiny vary
+    - Tři čtvrtě vary
+    - Sedm osmin vary
+    - Jedna vara
+    - Vara a osmina
+    - Vara a čtvrt
+    - Vara a tři osminy
+    - Vara a půl
+    - Vara a pět osmin
+    - Vara a tři čtvrtě
+    - Vara a sedm osmin
+    - Dvě vary
+    - Dvě vary a osmina
+    - Dvě vary a čtvrt
+  - - vara a čtvrt
+    - dvanáct var
+    - devět var
+    - osm var
+    - sedm var
+    - šest var
+    - pět var a půl
+    - čtyři vary a pět šestin
+    - čtyři vary a tři osminy
+    - čtyři vary
+    - čtyři vary bez třetiny
+    - tři vary a půl
+    - tři vary a čtvrt
+    - tři vary
+    - dvě vary a pět šestin
+    - dvě vary a dvě třetiny
+  - - vara a třetina
+    - čtrnáct var
+    - deset var a půl
+    - devět var a třetina
+    - osm var
+    - sedm var
+    - šest var a osmina
+    - pět var a dvě třetiny
+    - pět var a osmina
+    - čtyři vary a dvě třetiny
+    - čtyři vary a třetina
+    - čtyři vary
+    - tři vary a tři čtvrtě
+    - tři vary a půl
+    - tři vary a třetina
+    - tři vary a šestina
+  - - vara a půl
+    - sedmnáct var a dvě třetiny
+    - třináct var
+    - jedenáct var a dvě třetiny
+    - deset var
+    - osm var a dvě třetiny
+    - osm var bez šestiny
+    - sedm var
+    - šest var a půl
+    - šest var bez šestiny
+    - pět var a půl
+    - pět var
+    - čtyři vary a dvě třetiny
+    - čtyři vary a třetina
+    - čtyři vary a šestina
+    - čtyři vary

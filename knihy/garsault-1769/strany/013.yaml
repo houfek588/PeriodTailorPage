@@ -1,0 +1,49 @@
+id: '013'
+list: '13'
+strana: recto
+sken: 19
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Le point perdu.
+  cs: Skrytý steh {point perdu}.
+- typ: odstavec
+  de: |-
+    Suivez le même procédé qu'on vient de donner pour rentraire ; vous ferez ici le point arriere, qu'à peine doit-on appercevoir ; c'est ce qu'on nomme dans ce cas le point perdu.
+  cs: |-
+    Postupujte stejně, jak bylo právě popsáno u zapošívání {rentraire}; zde však budete šít zadním stehem {point arriere}, který má být sotva vidět; v tomto případě se mu říká skrytý steh.
+- typ: odstavec
+  de: |-
+    Nota. Que le point de rentraiture est celui qu'on fait aux draps, à la ratine & autres étoffes qui ont de la consistance ; & qu'aux étoffes de soie légeres, comme la lustrine, le camelot de soie, &c. on se sert du point perdu.
+  cs: |-
+    Poznámka. Zapošívacím stehem {point de rentraiture} se šije sukno {draps}, ratin {ratine} a jiné pevné látky, kdežto u lehkých hedvábných látek, jako je lustrin {lustrine}, hedvábný kamelot {camelot de soie} atd., se užívá skrytého stehu.
+- typ: odstavec
+  de: |-
+    Le numéro 8 est relatif à la Couturiere ; on y renverra quand on traitera son Art ci-après.
+  cs: |-
+    Číslo 8 se týká švadleny; odkážeme na ně, až budeme dále pojednávat o jejím umění.
+- typ: nadpis
+  uroven: 3
+  de: Les points qui forment les boutonnieres.
+  cs: Stehy, jimiž se zhotovují knoflíkové dírky.
+- typ: odstavec
+  de: |-
+    Toute boutonniere n'est pas construite par le Tailleur : il s'en fait de diverses façons, soit en galon, en broderie, &c. qu'il ne fait qu'espacer & coudre ; mais quand il les forme lui-même il se sert de trois sortes de points : d'abord il trace sa boutonniere avec deux points longs & paralleles r, qu'il nomme points coulés ; ces deux points dessinent, pour ainsi dire, la boutonniere, & c'est leur disposition qu'il appelle la passe : il enferme la passe d'un bout à l'autre dans ce qu'il nomme le point de boutonniere, & finit par faire les deux brides, une à chaque bout, par trois petits points coulés près-à-près qu'il enferme ensuite daus une rangée de points noués.
+  cs: |-
+    Ne každou knoflíkovou dírku {boutonniere} zhotovuje krejčí: dělají se různými způsoby, z prýmku, vyšíváním atd., a krejčí je jen rozmístí a přišije. Když je však dělá sám, používá tři druhy stehů. Nejprve dírku vyznačí dvěma dlouhými rovnoběžnými stehy r, kterým říká podkladové stehy {points coulés}; tyto dva stehy dírku takříkajíc zakreslí a jejich rozložení nazývá podklad {passe}. Podklad pak od jednoho konce k druhému obšije stehem, kterému říká dírkový steh {point de boutonniere}, a nakonec udělá dvě uzávěrky {brides}, na každém konci jednu, ze tří malých podkladových stehů těsně vedle sebe, které pak obšije řadou uzlíkových stehů {points noués}.[^1]
+- typ: odstavec
+  de: |-
+    Le point de boutonniere t, se pique de dessus en dessous, le long de la passe, se releve ensuite un peu en arriere & d'équerre à la passe ; l'aiguille ayant repercé en dessus, on la fait entrer, avant de serrer, dans l'espece d'anneau que la premiere piquûre a formé le long de la passe, ce qui fait un nœud qui prend la passe en se serrant ; on continue ainsi jusqu'à ce que toute une passe soit couverte de nœuds ; on les travaille ainsi toutes deux ; il ne s'agit plus que de faire une bride à chaque bout.
+  cs: |-
+    Dírkový steh t se zapichuje svrchu dolů podél podkladu, pak se jehla vytáhne o kousek vzad, kolmo k podkladu; když jehla znovu pronikne nahoru, provlékne se před utažením jakýmsi očkem, které první vpich vytvořil podél podkladu, a tak vznikne uzlík, který se při utažení stáhne kolem podkladu. Takto se pokračuje, dokud není celý jeden podklad pokryt uzlíky; stejně se obšijí oba. Pak už zbývá jen udělat na každém konci uzávěrku.
+- typ: odstavec
+  de: |-
+    Pour faire la bride, on commence par trois petits points coulés près-à-près du sens des points de boutonniere ; puis on les enveloppe avec le point de bride qui est une espece de point noué tel qu'on peut le comprendre par la figure S ; ce point n'entre pas dans l'étoffe, il ne prend que les trois points coulés.
+  cs: |-
+    Uzávěrka se začíná třemi malými podkladovými stehy těsně vedle sebe ve směru dírkových stehů; ty se pak obšijí uzávěrkovým stehem {point de bride}, což je druh uzlíkového stehu, jak lze pochopit z obrázku S; tento steh nevchází do látky, zachycuje jen ony tři podkladové stehy.
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba „daus“ místo „dans“.

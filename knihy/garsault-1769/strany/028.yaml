@@ -1,0 +1,57 @@
+id: 028
+list: '28'
+strana: verso
+sken: 34
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    lequel sera fait le point de rentraiture, & celle de dessous le bras à point lacé ; cousez de la même maniere les deux quartiers de parement ; joignez le parement à la manche par un surjet ; pressez les coutures au carreau à l'envers sur le passe-carreau que vous ferez entrer dans la manche.
+  cs: |-
+    se udělá zapošívací steh {point de rentraiture}, a šev pod paží šněrovaným stehem {point lacé}; stejně sešijte oba díly manžety {parement}; manžetu připojte k rukávu obšívacím stehem {surjet}; švy vyžehlete krejčovskou žehličkou {carreau} z rubu na žehlicím dřevě {passe-carreau}, které zasunete do rukávu.
+- typ: odstavec
+  de: |-
+    Pour mettre la doublure aux manches après l'avoir cousue à part, elle a la figure d'un long sac ouvert par les deux bouts, la manche & le parement, comme il vient d'être dit, sont à l'envers ; on pose la doublure à plat sur la manche aux coutures de laquelle on la fauxfile, ce qui forme alors comme deux tuyaux l'un sur l'autre ; alors passant sa main les doigts étendus dans le conduit de la doublure, on les sort à l'autre bout ; & en saisissant le dessus de la manche & le tirant à soi dans le même temps qu'on le pousse de l'autre main, il s'étend par-dessus la doublure & la renferme.
+  cs: |-
+    Podšívka {doublure} se do rukávů vkládá takto: když je zvlášť sešitá, má tvar dlouhého pytle otevřeného na obou koncích; rukáv i manžeta jsou, jak bylo právě řečeno, obráceny naruby. Podšívka se položí naplocho na rukáv a přistehuje {fauxfile} se k jeho švům, takže vzniknou jakoby dvě trubice ležící na sobě. Pak se ruka s nataženými prsty prostrčí dutinou podšívky, až prsty vyjdou druhým koncem; uchopí se jimi vrchní látka rukávu a táhne se k sobě, zatímco se druhou rukou posunuje, až se přetáhne přes podšívku a uzavře ji v sobě.
+- typ: odstavec
+  de: |-
+    Faites les boutonnieres au parement au nombre de cinq ; attachez y autant de boutons ; bâtissez ensuite à grands points sa doublure à l'étoffe du dessus ; cousez chaque manche à son emmanchure à arriere-point, & par-dessus le point de rentraiture ; pressez au carreau toutes ces coutures.
+  cs: |-
+    Udělejte na manžetě pět knoflíkových dírek a přišijte na ni stejný počet knoflíků; potom velkými stehy přistehujte {bâtissez} její podšívku k vrchní látce. Každý rukáv všijte do jeho průramku {emmanchure} zadním stehem {arriere-point} a přes něj zapošívacím stehem; všechny tyto švy vyžehlete krejčovskou žehličkou.
+- typ: odstavec
+  de: Il faut quatre douzaines de boutons pour un Justaucorps.
+  cs: Na jeden justaucorps jsou třeba čtyři tucty knoflíků.
+- typ: nadpis
+  uroven: 2
+  de: VESTE ET CULOTTE.
+  cs: VESTA A KALHOTY.
+- typ: nadpis
+  uroven: 3
+  de: La Veste.
+  cs: Vesta.
+- typ: nadpis
+  uroven: 3
+  de: Comment on taille les Défauts, & comment on les finit.
+  cs: Jak se stříhají a dokončují podřadné díly.
+- typ: odstavec
+  de: |-
+    Pour la Veste, on suit entiérement le procédé qui vient d'être expliqué pour le Justaucorps, avec cette différence qu'on ne met point aux devants de double bougran, que le seul qu'on met ne monte pas jusqu'à l'épaulette, & qu'il ne se fait pas de renflement sur la poitrine ; d'ailleurs on a de moins les parements & les plis, & en étoffe étroite les manches & le dos, qu'on nomme les défauts, qu'on remplit par une étoffe de moindre valeur. Voy. Chap. 8, au titre de l'Habit complet en velours, &c. Ces défauts se taillent & s'achevent comme au Justaucorps.
+  cs: |-
+    U vesty {Veste} se postupuje úplně stejně, jak bylo právě vyloženo u justaucorpsu, jen s tím rozdílem, že se do předních dílů nedává dvojitý bukram {bougran}, že jediný vkládaný bukram nesahá až k rameni a že se na prsou nedělá vyklenutí. Mimoto odpadají manžety a záhyby a u úzkých látek i rukávy a záda, kterým se říká podřadné díly {défauts} a které se dělají z levnější látky (viz kap. 8, oddíl *Úplný oblek ze sametu* atd.). Tyto podřadné díly se stříhají a dokončují stejně jako u justaucorpsu.
+- typ: nadpis
+  uroven: 3
+  de: La Culotte.
+  cs: Kalhoty.
+- typ: odstavec
+  de: |-
+    Pour faire la Culotte, commencez par parementer, (Voy. Art. de la Redingotte, ci-devant,) les ouvertures d'en-bas, côté des boutonnieres u, c'est-à-dire, du côté des genoux, ainsi que le haut des poches en travers 1, Pl. 5, Fig. d, dont l'ouverture doit couler tout le long de la ceinture ; faites tout de suite les boutonnieres x, au nombre de cinq.
+  cs: |-
+    Při šití kalhot {Culotte} začněte tím, že podsadíte {parementer} (viz výše oddíl o redingotu) dolní rozparky na straně knoflíkových dírek u, tj. u kolen, a také horní okraj příčných kapes {poches en travers} 1, [[tab-05|tab. 5]], obr. d, jejichž otvor má vést po celé délce pásku {ceinture}; hned udělejte knoflíkové dírky x, pět [na každé nohavici].
+- typ: odstavec
+  de: |-
+    Assemblez & cousez les deux devants aux deux derrieres, tant en dedans, c'est-à-dire, entre les cuisses, qu'en dehors aux côtés : la couture des côtés commencera au dessus de l'ouverture du bas des cuisses, & cessera pour celle de la poche en long y, qui doit avoir sept pouces. La couture se fait, si c'est du drap, à point lacé ; mais aux étoffes de soie, vous ferez d'abord à l'envers un arriere-point, que vous rabattrez en dehors à point perdu. Faites de même la couture de l'entre-jambe, qui joint les deux derrieres, elle doit aussi laisser en haut par derriere une ouverture de trois pouces, à laquelle les deux bouts de la ceinture doivent se terminer, & une autre par devant, dont on parlera
+  cs: |-
+    Spojte a sešijte oba přední díly s oběma zadními, jak uvnitř, tj. mezi stehny, tak zvenku po stranách: boční šev začne nad dolním rozparkem nohavice a přeruší se u otvoru svislé kapsy {poche en long} y, který má mít sedm palců {pouces}. U sukna {drap} se šev šije šněrovaným stehem {point lacé}; u hedvábných látek však nejprve uděláte z rubu zadní steh {arriere-point} a ten pak zvenku přehnete a přišijete {rabattrez} skrytým stehem {point perdu}. Stejně udělejte šev v rozkroku {entre-jambe}, který spojuje oba zadní díly; i ten má nahoře vzadu ponechat otvor tři palce dlouhý, u něhož mají končit oba konce pásku, a další otvor vpředu, o němž bude řeč

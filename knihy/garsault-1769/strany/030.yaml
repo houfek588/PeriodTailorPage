@@ -1,0 +1,57 @@
+id: '030'
+list: '30'
+strana: verso
+sken: 36
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    doublures ci-dessus, c'est-à-dire, qu'on suit le même procédé qu'à celle de l'habit.
+  cs: |-
+    podšívky výše, tj. postupuje se stejně jako u podšívky kabátu.
+- typ: odstavec
+  de: |-
+    Attachez les jarretieres & boucles au bas de la culotte en Z, attachez aussi un bout de jarretiere d'une part & une boucle de l'autre, par derriere, aux deux moitiés de ceinture, pour serrer plus ou moins la culotte.
+  cs: |-
+    Ke spodnímu okraji kalhot {culotte} přišijte v Z podvazky {jarretieres} a přezky; vzadu na obě poloviny pásku {ceinture} přišijte také na jednu stranu kus podvazkového pásku a na druhou přezku, aby se kalhoty daly víc nebo méně utáhnout.
+- typ: odstavec
+  de: |-
+    La culotte ordinaire a seize boutonnieres & autant de boutons ; savoir, deux boutons de justaucorps & deux boutonnieres à la ceinture par-devant, dix petits boutons de veste, cinq à chaque bas de culotte, deux à la patte de devant, deux aux poches en travers, un à chacune ; la culotte à pont a deux boutons & boutonnieres de plus, les boutonnieres sont à la troisieme ceinture & les boutons à la vraie ceinture.
+  cs: |-
+    Obyčejné kalhoty mají šestnáct knoflíkových dírek {boutonnieres} a stejně knoflíků, totiž: dva knoflíky velikosti justaucorpsových a dvě knoflíkové dírky vpředu na pásku; deset malých knoflíků velikosti vestových, pět dole na každé nohavici; dva na přední patce {patte}; dva na příčných kapsách, na každé jeden. Kalhoty s padací klapkou {à pont} mají o dva knoflíky a dvě knoflíkové dírky víc; dírky jsou na třetím pásku a knoflíky na vlastním pásku.
+- typ: odstavec
+  de: |-
+    Quand les culottes sont taillées, on les donne communément à coudre & à achever à des femmes, que pour cette raison on appelle Ouvrieres en culotte ou Culottieres.
+  cs: |-
+    Vystřižené kalhoty se obvykle dávají ušít a dokončit ženám, kterým se proto říká kalhotářky (*Ouvrieres en culotte* neboli *Culottieres*).
+- typ: odstavec
+  de: |-
+    Il faut quatre douzaines de boutons de veste, pour veste & culotte : ces boutons sont ordinairement de moitié plus petits que ceux du justaucorps.
+  cs: |-
+    Na vestu {veste} a kalhoty jsou třeba čtyři tucty vestových knoflíků; tyto knoflíky bývají obvykle o polovinu menší než knoflíky na justaucorps.
+- typ: nadpis
+  uroven: 1
+  de: CHAPITRE X. Des ornements & modes de l'Habit complet François.
+  cs: KAPITOLA X. O ozdobách a módách francouzského úplného obleku.
+- typ: odstavec
+  de: |-
+    ON est aussi bien couvert & préservé de l'air avec un habit simple & uni, qu'avec celui qui sera chamarré d'or & d'argent ; cependant plus ou moins d'ornement n'y sont pas inutiles lorsqu'ils servent à distinguer les états & conditions. Le galon d'or & d'argent est celui qu'on employe le plus communément ; on le distribue de diverses manieres ; les plus ordinaires sont un simple bordé, ou bien un bordé & un galon, ce qu'on appelle à la Bourgogne.
+  cs: |-
+    V prostém a hladkém obleku {habit} je člověk stejně dobře zakryt a chráněn před povětřím jako v obleku bohatě pošitém zlatem a stříbrem; větší či menší ozdoba však není zbytečná, slouží-li k rozlišení stavů a postavení. Nejčastěji se užívá zlatý a stříbrný prýmek {galon}; rozmisťuje se různě, nejobvyklejší je prostý lemovací prýmek {bordé}, nebo lemovací prýmek spolu s prýmkem, čemuž se říká po burgundsku {à la Bourgogne}.
+- typ: odstavec
+  de: |-
+    Pour galonner un justaucorps, taille ordinaire, d'un simple bord plus ou moins large, mettant deux galons aux parements, il entre neuf aunes de galon ; pour la veste, cinq aunes : on ne met pas de galon à la culotte.
+  cs: |-
+    Na oprýmkování justaucorpsu pro běžnou postavu prostým, více či méně širokým lemem, se dvěma prýmky na manžetách {parements}, se spotřebuje devět loktů {aunes} prýmku; na vestu pět loktů; na kalhoty se prýmek nedává.
+- typ: odstavec
+  de: |-
+    Pour galonner un justaucorps à la Bourgogne, c'est-à-dire, avec bordé & galon, il faut six aunes & demie de bordé & onze aunes de grand galon ; pour la veste, trois aunes & demie de bordé & quatre aunes de grand galon ; & si on vouloit du galon sur toutes les coutures ou tailles du justaucorps, il faudra quatre aunes & demie de grand galon de plus. On met alors trois galons aux plis, savoir un le long du dos du dernier pli du devant, un au dernier pli du derriere ; c'est ce qui s'appelle les quilles ; le troisieme est toujours un morceau du bordé qui se met au milieu le long du demi-pli, auquel on donne la forme d'une patte chantournée en long.
+  cs: |-
+    Na oprýmkování justaucorpsu po burgundsku, tj. lemovacím prýmkem a prýmkem, je třeba šest a půl lokte lemovacího prýmku a jedenáct loktů širokého prýmku {grand galon}; na vestu tři a půl lokte lemovacího a čtyři lokte širokého prýmku. Kdyby se chtěl prýmek na všech švech nebo dělicích liniích {tailles} justaucorpsu, bude třeba ještě čtyři a půl lokte širokého prýmku navíc. Na záhyby {plis} se pak dávají tři prýmky: jeden podél hrany posledního předního záhybu a jeden na poslední zadní záhyb – těm se říká kuželky {quilles}; třetí je vždy kus lemovacího prýmku, který se klade doprostřed podél polovičního záhybu {demi-pli} a dává se mu tvar podélně vykrajované patky.
+- typ: odstavec
+  de: |-
+    On ne parlera point ici de l'aunage des galons de livrée ; il n'y a aucune régle
+  cs: |-
+    O spotřebě prýmků na livreje {galons de livrée} zde mluvit nebudeme; neexistuje žádné pravidlo

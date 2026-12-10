@@ -1,0 +1,23 @@
+id: '045'
+list: '25'
+strana: recto
+sken: 45
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Capa sola de paño. ✠ VQ |bb|
+  cs: Samotný plášť {Capa} ze sukna (VQ = 5 1/4 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-045.jpg
+  popis: |-
+    Střihový plán pláště s kápí na suknu širokém 2 vary (spotřeba 5 1/4 vary); přední polovina pláště je přeložená přes zadní. Vlevo velký díl pláště (šifra btt = vara a dvě třetiny – délka pláště, v levém dolním rohu malý výkroj krku), uprostřed dole kápě (šifra ttij = dvě třetiny a dva prsty, dále t a dvakrát otočené Q), nahoře a vpravo boční klíny A a B oddělené tečkovanou svislou čarou, s čárkovanou čarou podél oblouku. Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    La delantera desta capa se entendera, que esta doblada sobre la trasera, y del lomo sale la capila, y pieças para las camas. El paño de que se an de echar las pieças, se a de desdoblar, para que las pieças vayan enteras, de las orillas salen las camas.
+  cs: |-
+    U tohoto pláště se rozumí, že přední díl je přeložen přes zadní; z přehybu {lomo} vychází kápě {capila}[^1] a přířezy {pieças} pro boční klíny {camas}. Sukno, z něhož se mají přířezy stříhat, se musí rozložit, aby přířezy byly celé; od okrajů látky {orillas} vycházejí boční klíny.
+poznamky:
+- n: 1
+  text: Tisková chyba „capila“ místo „capilla“.

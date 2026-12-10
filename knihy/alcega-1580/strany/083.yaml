@@ -1,0 +1,20 @@
+id: 083
+list: '[44] r'
+strana: recto
+sken: 83
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Herreruelo de paño. ✠ bbbbt |bb|
+  cs: Krátký plášť {Herreruelo} ze sukna (bbbbt = 4 1/3 vary | bb = 2 vary)
+- typ: obrazek
+  soubor: traca-083.jpg
+  popis: |-
+    Střihový plán krátkého pláště ze sukna širokého 2 vary (spotřeba 4 1/3 vary). Vlevo tělo pláště s předním dílem přeloženým přes zadní (A; čárkovaně výkroj průkrčníku, délka „bm“ = 1 1/2 vary na dvou stranách), vpravo boční klín (A) s přířezy (B) a dva obdélníkové díly límce (S, t); šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este herreruelo de quatro baras y vna tercia de paño, y que el paño tenga dos baras de anchura, se entendera que la delantera del herreruelo esta doblada sobre la trasera, y demas de los largos del herreruelo, salen por el lomo del paño vnas pieças que lleuan las camas, y el collar del herreruelo, y por las orillas salen las camas por esta traça. A se de aduertir, que el paño de que se a de hazer este herreruelo, a de tener dos baras de anchura, podrase aforrar el collar con el mismo paño si lo quisieren.
+  cs: |-
+    Při stříhání tohoto krátkého pláště ze čtyř var a třetiny sukna, které má mít šíři dvě vary, je třeba rozumět, že přední díl krátkého pláště je přeložen přes zadní díl. Kromě délek krátkého pláště vycházejí u přehybu sukna přířezy, které mají boční klíny, a límec krátkého pláště a u okrajů látky podle tohoto střihu boční klíny. Je třeba upozornit, že sukno, z něhož se má tento krátký plášť udělat, musí mít šíři dvě vary; límec lze, budou-li chtít, podšít týmž suknem.

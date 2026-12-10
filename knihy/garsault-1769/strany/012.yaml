@@ -1,0 +1,65 @@
+id: '012'
+list: '12'
+strana: verso
+sken: 18
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: 3. L'arriere-point ou point-arriere.
+  cs: 3. Zadní steh {arriere-point} neboli {point-arriere}.
+- typ: odstavec
+  de: |-
+    Les deux étoffes piquées de bas en haut, repiquez de haut en bas, au milieu du point en arriere, & toujours ainsi d'un seul coup de main sans changer l'aiguille de situation & sans vous arrêter, e dessus, f dessous.
+  cs: |-
+    Když jste obě látky propíchli zdola nahoru, propíchněte je znovu shora dolů, a to vzad, doprostřed stehu; a tak stále jedním pohybem ruky, aniž byste měnili polohu jehly a zastavovali se; e svrchu, f zespodu.
+- typ: nadpis
+  uroven: 3
+  de: 4. Le point lacé.
+  cs: 4. Šněrovaný steh {point lacé}.
+- typ: odstavec
+  de: |-
+    Il se travaille comme le point-arriere, excepté qu'il se fait en deux temps ; quand vous êtes revenu en haut, vous serrez le point ; puis retournant l'aiguille la pointe en bas vous repiquez en arriere comme au précédent ; celui-ci est le plus solide des points simples, g dessus, h dessous.
+  cs: |-
+    Šije se jako zadní steh, jen se dělá ve dvou dobách: když se vrátíte nahoru, steh utáhnete; pak obrátíte jehlu špičkou dolů a zapíchnete ji vzad jako u předchozího stehu. Je to nejpevnější z jednoduchých stehů; g svrchu, h zespodu.
+- typ: nadpis
+  uroven: 2
+  de: POINTS A RABATTRE ET DE RENTRAITURE.
+  cs: PŘEHÝBACÍ A ZAPOŠÍVACÍ STEHY.
+- typ: odstavec
+  de: |-
+    On appelle points à rabattre & de rentraiture, ceux dont on se sert quand après avoit joint deux étoffes ensemble par leurs bords à l'envers avec un point simple, & les avoir retournés à l'endroit tout le long de ladite couture, on s'en sert pour serrer les deux retours l'un contre l'autre ; ce qui rend la jonction des pieces extrêmement solide.
+  cs: |-
+    Přehýbacími stehy {points à rabattre} a zapošívacími stehy {rentraiture} se nazývají ty, jichž se užívá, když se dvě látky nejprve sešijí[^1] po rubu za okraje jednoduchým stehem, obrátí se po celé délce švu na líc a oba přehnuté okraje se pak těmito stehy přitáhnou k sobě; spojení dílů je tak mimořádně pevné.
+- typ: nadpis
+  uroven: 3
+  de: 5. Le point à rabattre sur la main.
+  cs: 5. Přehýbací steh nad rukou {point à rabattre sur la main}.
+- typ: odstavec
+  de: |-
+    Piquez de haut en bas, puis de bas en haut, toujours en avant, les points près à près, & à égale distance, i dessus, m dessous.
+  cs: |-
+    Propichujte shora dolů, pak zdola nahoru, stále vpřed, stehy těsně vedle sebe a ve stejných rozestupech; i svrchu, m zespodu.
+- typ: nadpis
+  uroven: 3
+  de: 6. Le point à rabattre sous la main.
+  cs: 6. Přehýbací steh pod rukou {point à rabattre sous la main}.
+- typ: odstavec
+  de: |-
+    Il se fait comme le précédent, excepté qu'ayant percé l'étoffe supérieure, vous allez par dehors piquer l'étoffe inférieure au travers ; puis vous les percez toutes deux en remontant : on se sert de ce point pour coudre la doublure au-dessus quand il la dépasse : k dessus, n dessous.
+  cs: |-
+    Dělá se jako předchozí, jen když propíchnete horní látku, vedete jehlu vně a propíchnete skrz spodní látku; pak cestou nahoru propíchnete obě. Tímto stehem se přišívá podšívka k vrchní látce, když ji vrchní látka přesahuje; k svrchu, n zespodu.
+- typ: nadpis
+  uroven: 3
+  de: 7. Le point à rentraire.
+  cs: 7. Zapošívací steh {point à rentraire}.
+- typ: odstavec
+  de: |-
+    Ce point s'exécute comme le point à rabattre sur la main ; mais il se fait en deux temps comme le point lacé en retournant l'aiguille ; avant d'employer celui-ci on coud, comme il est dit ci-dessus, les deux envers avec quelqu'un des points simples ; puis on retourne la piéce à l'endroit, & tirant de chaque main pour découvrir où est la couture, on serre avec ce point les deux retours l'un près de l'autre : les points doivent être très-courts & prendre très-peu d'étoffe pour s'y confondre, de façon qu'à peine puisse-t-on les appercevoir ; l dessus, o dessous.
+  cs: |-
+    Tento steh se šije jako přehýbací steh nad rukou, dělá se však ve dvou dobách, s obracením jehly, jako šněrovaný steh. Než se ho použije, sešijí se, jak bylo řečeno výše, oba ruby některým z jednoduchých stehů; potom se díl obrátí na líc, oběma rukama se roztáhne, aby se odkrylo místo švu, a oba přehnuté okraje se tímto stehem přitáhnou těsně k sobě. Stehy musí být velmi krátké a zachycovat jen velmi málo látky, aby v ní zanikly a byly sotva vidět; l svrchu, o zespodu.
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba „avoit“ místo „avoir“.

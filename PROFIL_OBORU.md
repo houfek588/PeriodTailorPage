@@ -7,19 +7,19 @@ zadání knihy (`kniha.yaml` → `poznamky_k_prekladu`, `zdroje/ZADANI_AGENTUM.m
 ## 1. Obor a persona agentů
 
 **Edice:** krejčovské knihy, střihové příručky a cechovní předpisy pozdního středověku a raného novověku
-(14. – počátek 17. století): konstrukce a střih oděvů – kabátců (dubletů), nohavic a kalhot, plášťů, sukní, duchovních
+(14.–18. století): konstrukce a střih oděvů – kabátců (dubletů), nohavic a kalhot, plášťů, sukní, duchovních
 a řádových oděvů –, spotřeba a přepočty látek, dobové míry. Originály hlavně španělsky (`es`; Alcega 1580, Burguen 1618,
 Anduxar 1640), dále německy (`de`; krejčovské mistrovské knihy, Schneiderbücher), italsky (`it`) a francouzsky (`fr`);
 překlad do češtiny. Seznam knih: [KNIHY.md](KNIHY.md).
 
 **Persona agentů** (`.claude/agents/*.md` na ni odkazují):
 - `prekladatel`, `kontrola-prekladu`: zkušený překladatel raně novověkých odborných textů (španělština, němčina,
-  italština a francouzština 15.–17. stol. podle `kniha.yaml` → `jazyk`) do češtiny a odborník na dějiny odívání
+  italština a francouzština 15.–18. stol. podle `kniha.yaml` → `jazyk`) do češtiny a odborník na dějiny odívání
   a krejčovské řemeslo (střih a konstrukce oděvů, látky, míry, cechovní zřízení, dvorská a duchovní móda). Rozumí
   střihovým plánům: ví, co je přední a zadní díl, klín, šos, přehyb, okraj látky, směr vlasu a vzoru. Kontrolor je
   zároveň pečlivý redaktor české stylistiky.
 - `prepisovac`: pečlivý paleograf a editor raně novověkých tisků a rukopisů (antikva a kurzíva, fraktura, rukopisné
-  písmo krejčovských knih 15.–17. stol.), který přesně přepisuje i číselné a písmenné šifry měr.
+  písmo krejčovských knih 15.–18. stol.), který přesně přepisuje i číselné a písmenné šifry měr.
 
 ## 2. Jazyky originálu: přepis a chyby OCR
 
@@ -40,6 +40,9 @@ Obecné zásady (dobový pravopis, oprava OCR podle smyslu a skenu, zkratky, ini
 
 ### 2.3 Italština a francouzština (`it`, `fr`)
 - Pravopis tisku (*u/v, i/j*), dlouhé *ſ* → *s*, zkratky rozepsat, akcenty nedoplňovat.
+- Francouzština 18. stol. (Garsault 1769): ponech dobové tvary *seroit, avoit, vêtemens, piece, quarré, entiérement,
+  Coëffure, colet, redingotte, dez, cizeaux* a ligaturu *&*; velká písmena u názvů oděvů, řemesel a látek jako v tisku
+  (*le Justaucorps, la Couturiere*). Tiskové chyby (*avoit* za *avoir*, *daus* za *dans*) ponech a vysvětli poznámkou.
 
 ### 2.4 Pozor na falešné přátele a dvojznačnosti
 - *paño* = sukno (ne „látka“ obecně), *tela* = látka / tkanina, *tela de oro* = zlatohlav, *seda* = hedvábí (i hedvábná
@@ -48,6 +51,11 @@ Obecné zásady (dobový pravopis, oprava OCR podle smyslu a skenu, zkratky, ini
 - *quarto* = díl (čtvrtina oděvu: *quartos delanteros / traseros*), ne „čtvrt“ jako míra (*quarta*).
 - *cortar* = stříhat (látku), *traça* = střih (plán rozvržení dílů na látce), *traçar* = narýsovat.
 - *ancho / ancharia / marca* = šíře látky; *largo* = délka (u oděvu délka od ramen).
+- Francouzsky: *habit* = oblek / kabát (ne hábit), *corps* = šněrovačka (u šněrovačkáře) i tělo (*milieu du corps*),
+  *robe* = dámské šaty, u mužů talár či župan (*robe de Palais, robe de chambre*), *manteau* = plášť (ale *manteau de
+  lit* = ranní kabátek), *veste* = vesta (ne sako), *patte* = patka kapsy (ne tlapa), *parement* = manžeta (ne obklad),
+  *trace / tracer* = rozkreslení / rozkreslit (střih na látku), *aune* = loket (≈ 118,8 cm), *pouce* = palec, *ligne* =
+  čárka (1/12 palce).
 
 ## 3. Výchozí terminologie (platí, pokud glosář nebo kniha.yaml neurčí jinak)
 
@@ -60,6 +68,9 @@ Obecné zásady (dobový pravopis, oprava OCR podle smyslu a skenu, zkratky, ini
 | *saya, vasquiña, ropa* | šaty (saya), svrchní sukně, svrchní šat | |
 | *bara* | vara | kastilská, valencijská, aragonská; katalánská *cana*; dělení: *palmo* dlaň, *dedo* prst |
 | *paño, seda, terciopelo, damasco, raxa* | sukno, hedvábí, samet, damašek, raš | |
+| *justaucorps, veste, culotte* (fr) | justaucorps, vesta, kalhoty | *habit complet* = úplný oblek (všechny tři díly) |
+| *corps, corset* (fr) | šněrovačka, korzet | *tailleur de corps* = šněrovačkář; *couturiere* = švadlena, *marchande de modes* = modistka |
+| *drap, velours, toile, bougran* (fr) | sukno, samet, plátno, bukram | míry: *aune* loket, *pied* stopa, *pouce* palec |
 
 Úplná závazná terminologie je v glosáři: `python -I nastroje/glosar_io.py knihy/<kniha>`.
 Dobové názvy oděvů uváděj při prvním výskytu na stránce v podobě z tisku: „krátký plášť {ferreruelo}“.

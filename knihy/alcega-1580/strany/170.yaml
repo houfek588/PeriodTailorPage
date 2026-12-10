@@ -1,0 +1,24 @@
+id: '170'
+list: '90'
+strana: recto
+sken: 170
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Vandera de guerra de tafetan. ✠ XXXbbbb | tt
+  cs: Válečný prapor {Vandera} z taftu {tafetan} (XXXbbbb = 34 var | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-170.jpg
+  popis: |-
+    Nákres rohu praporu přeloženého po úhlopříčce: pravoúhlý trojúhelník (jedna osmina praporu) se šachovnicovým vzorem, v němž šrafovaná a bílá pole střídavě vyznačují dílky obou barev.
+- typ: odstavec
+  de: |-
+    En la plana que queda atras hemos dicho, que despues que todos los paños esten cosidos y apuntados sobre los otros, y que despues se de de esquina a esquina vn xabon, y por alli se corte, y despues se ponga la vna mitad sobre la otra, y se apunte muy bien. Pues pongamos por caso, que esta esquina que esta en esta plana, esta doblada como hemos dicho, y en esta esquina haremos la obra que el dueno quisiere, y se señalara con vn xabon y se cortaran todos estos quartos, que estan el vno sobre lo otro, los quales son ocho, y despues que este cortado antes que se desapunte, se encerara todo junto, y despues de encerado se desapuntara, y casaran las labores vnas con otras, porque despues de cortado, no se podra errar. Apuntarse an primero que se cosga, y luego se coseran a dos costuras, y despues que todos los ocho quartos esten cosidos, haran la obra que en este quarteron debuxaren, como parece. Luego se coseran los quarterones de dos en dos, los quatro se coseran por el hilo, y los otros quatro por el traues. Y ansi mismo haran toda la obra entera, despues de cosidos estos dichos quartos. A se de aduertir, que de cada siete baras sob[ra …]
+  cs: |-
+    Na předchozí straně jsme řekli, že když jsou všechny pruhy {paños} sešité a sestehované jeden na druhém, vede se od rohu k rohu čára krejčovskou křídou {xabon}, podle ní se rozstřihnou, potom se jedna polovina položí na druhou a dobře se sestehuje. Dejme tedy tomu, že tento roh, který je na této straně, je přeložený, jak jsme řekli; v tomto rohu uděláme vzor {obra}, jaký si objednavatel přeje, vyznačí se křídou a rozstřihnou se všechny tyto díly {quartos}, které leží jeden na druhém a je jich osm. Když je to rozstřiženo, a dříve než se stehy vytáhnou, všechno se spolu navoskuje {encerara}; po navoskování se stehy vytáhnou a vzory se sesadí jeden s druhým, protože po rozstřižení se už nelze splést. Než se díly sešijí, nejdřív se sestehují a potom se sešijí dvojím švem; a když je všech osm dílů sešito, vznikne vzor, který na tuto čtvrtinu {quarteron} nakreslili, jak je vidět. Potom se čtvrtiny sešijí po dvou: čtyři se sešijí po niti {hilo} a další čtyři napříč {traues}. A stejně se udělá celý vzor, když jsou ty díly sešité. Je třeba upozornit, že z každých sedmi var zbý[vá …][^1]
+poznamky:
+- n: 1
+  text: |-
+    Konec věty je v exempláři při dolním okraji oříznut. Ze sedmi var rozstříhaných na kusy po 2 1/4 vary zbývá čtvrt vary; čtyři takové čtvrti jsou látka na návlek na žerď (s. 171). V textu je vytištěno „dueno“ bez tildy.

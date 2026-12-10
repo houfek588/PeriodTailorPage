@@ -1,0 +1,25 @@
+id: '150'
+list: '79'
+strana: verso
+sken: 150
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Verdugado de seda para muger. ✠ Vb |tt|
+  cs: |-
+    Obručová spodnice {Verdugado} z hedvábí pro ženu (Vb = 6 var | tt = 2/3 vary)
+- typ: obrazek
+  soubor: traca-150.jpg
+  popis: |-
+    Střih obručové spodnice z hedvábí širokého dvě třetiny vary (spotřeba 6 var); dřevořez je vytištěn vzhůru nohama (písmena a šifry jsou převrácené). Vlevo z přeloženého hedvábí přední díl A a zadní díl B (oba šifra bm = délka 1 1/2 vary, u boků svisle sb, t), vpravo z rozloženého a znovu přeloženého hedvábí klíny A a B kladené nohama k hlavě, oddělené úhlopříčkou (u okraje svisle QQQ). Šrafované plochy jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este verdugado de seda, sera necessario doblar la tela la mitad sobre la otra mitad, haziendo lomo por la vna parte, y del lado de nuestra mano yzquierda se cortara la delantera deste verdugado, y luego se cortara la trasera, todo a seda doblada, y la seda que resta, se desdoblara a lo ancho, poniendo la mitad de las baras sobre la otra mitad, y cortarse an los cuchillos pie a cabeça. A se de aduertir, que los cuchillos delanteros an de yr hilo con hilo, y los cuchillos traseros an de yr sesgo con hilo, y ansi no abra en los costados deste verdugado sesgo ninguno, ni dara de si por nigun cabo. Y la delantera deste verdugado lleua mas ruedo que la trasera, y de la seda que sobra se podra echar vn ruedo. Lleua de largo este verdugado bara y media, y de ruedo poco mas de treze palmos, lo qual me parece que es bastante este ruedo para este verdugado, y si le quisieren echar mas ruedo, se puede echar por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tuto obručovou spodnici z hedvábí, je třeba přeložit látku polovinou na druhou polovinu, aby na jedné straně vznikl přehyb {lomo}, a na straně naší levé ruky se ustřihne přední díl {delantera} spodnice a potom zadní díl {trasera}, obojí z přeloženého hedvábí. Zbylé hedvábí se rozloží {desdoblara} a přeloží napříč, polovinu var na druhou polovinu, a klíny {cuchillos} se stříhají nohama k hlavě {pie a cabeça}. Je třeba upozornit, že přední klíny se mají sešít nit k niti {hilo con hilo} a zadní klíny šikmým okrajem k niti {sesgo con hilo}; tak nebude na bocích spodnice žádný šikmý okraj a nikde se nevytáhne. Přední díl spodnice má větší obvod {ruedo} než zadní a ze zbylého hedvábí lze přidat spodní lem. Spodnice je dlouhá vara a půl a v obvodu má něco přes třináct dlaní {palmos}, což se mi pro tuto spodnici zdá dost; a kdyby jí chtěli dát větší obvod, lze to podle tohoto střihu udělat.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba „nigun“ za „ningun“.

@@ -1,0 +1,19 @@
+id: '173'
+list: '92'
+strana: recto
+sken: 173
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Declaracion de lo que significan las tablas siguientes.
+  cs: Výklad, co znamenají následující tabulky
+- typ: odstavec
+  de: |-
+    YA que en la segunda parte deste libro se an puesto por traça muchos generos de vestidos, resta agora declarar lo que significa la tercera parte del dicho libro, que son las tablas siguientes. Para declaracion de lo qual se a de entender, que en la primera carrera de quadrados donde esta escripto de letra escolastica, se hallaran todas las anchuras de los paños y sedas, y otras qualesquier telas, que quisieren buscar: Por manera, que esta primera carrera de quadrados, que esta escripta de letra escolastica, no sirue de otra cosa, sino de saber la anchura de qualquier tela, mas que en la postrera carrera de casas, que esta atrauessada en la parte de nuestra mano yzquierda, que tambien esta escripta de letra escolastica, significa el largor de las ropas, que se contiene en las dichas tablas, y lasde demas carreras de quadrados, que estan en las dichas tablas, siruen para declarar el paño, o seda, o otra qualquier tela que sera menester para qualquier ropa, contenida en las dichas tablas. Y para mas declaracion, hallaremos que en la primera hoja destas tablas trata de herreruelos y manteos de Clerigos, y en la primera carrera de quadrados, que estan atrauessadas en la parte de nuestra mano yzquierda, donde estan las larguras destos herreruelos y manteos de Clerigos, hallaremos en la primera casa, que dize el nombre del herreruelo, y en la segunda casa dize bara y quarta que es el largo del dicho herreruelo, y en la tercera casa dize, bara y tercia, y en la quarta dize bara y media. Y en la plana siguiente en la primera casa dize el nombre del herreruelo, y en la segunda dize bara y dos tercias, y en la tercera bara y tres quartas. Lo qual es todo la largura de los herreruelos, o manteos, que
+  cs: |-
+    Protože v druhé části této knihy bylo ve střizích {traça} předvedeno mnoho druhů oděvů, zbývá nyní vyložit, co znamená třetí část řečené knihy, totiž následující tabulky. K jejich pochopení je třeba vědět, že v první řadě políček, kde je psáno kurzívou, se najdou všechny šíře suken, hedvábí i jakýchkoli jiných látek, které kdo bude chtít vyhledat. Tato první řada políček psaná kurzívou tedy neslouží k ničemu jinému než ke zjištění šíře jakékoli látky; naproti tomu krajní řada políček, která vede napříč po naší levé ruce a je rovněž psána kurzívou, udává délku oděvů obsažených v řečených tabulkách, a ostatní řady políček v řečených tabulkách[^1] slouží k určení, kolik sukna, hedvábí nebo jakékoli jiné látky bude zapotřebí na kterýkoli oděv obsažený v řečených tabulkách. Pro názornější výklad: na prvním listu těchto tabulek se pojednává o krátkých pláštích {herreruelos} a pláštích duchovních {manteos}, a v první řadě políček, která vede napříč po naší levé ruce a kde jsou délky těchto krátkých plášťů a plášťů duchovních, najdeme v prvním políčku název krátkého pláště, ve druhém políčku stojí „vara a čtvrt“, což je délka řečeného krátkého pláště, ve třetím políčku „vara a třetina“ a ve čtvrtém „vara a půl“. Na následující straně pak stojí v prvním políčku název krátkého pláště, ve druhém „vara a dvě třetiny“ a ve třetím „vara a tři čtvrtě“. To vše jsou délky krátkých plášťů či plášťů duchovních, které
+poznamky:
+- n: 1
+  text: V tisku „lasde demas“ (tisková chyba za „las demas“).

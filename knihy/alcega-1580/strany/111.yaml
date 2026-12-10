@@ -1,0 +1,23 @@
+id: '111'
+list: '59'
+strana: verso
+sken: 111
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Ropa Romana de seda.. ✠ xbbt |tt|
+  cs: Římský šat {Ropa Romana} z hedvábí (xbbt = 12 1/3 vary | tt = 2/3 vary)[^1]
+- typ: obrazek
+  soubor: traca-111.jpg
+  popis: |-
+    Střihový plán římského šatu z hedvábí širokého 2/3 vary (spotřeba 12 1/3 vary), hedvábí přeložené napříč. Zleva přední díly (A, šifra bQQQ = 1 3/4 vary, délka), zadní díl položený nohama k hlavě (B, bQQQ) s kápí, rukávy (A, bm = 1 1/2 vary, t, tt) a vpravo zadní klíny (B, c, c). Další šifry: b, m, s, o, QQQ. Šrafované plošky jsou odpad.
+- typ: odstavec
+  de: |-
+    Para cortar esta ropa de seda es, necessario doblar la tela a lo ancho, poniendo la mitad de las baras sobre la otra mitad, y de la parte de nuestra mano yzquierda se cortaran los quartos delanteros, y encima de los delanteros salen pie a cabeça la espalda desta ropa, y sobre la espalda salen las mangas, y sobre las mangas salen los cuchillos traseros. Los cuchillos delanteros salen pegados con las bocamangas. Y demas de lo dicho se a de aduertir, que de ordinario las capillas y bueltas destas ropas van enforradas en tela differente, y si se vuiere de aforrar en la misma tela, se sacara lo que fuere necessario demas de lo que se saca para la dicha ropa, porque en la tela con que esta señalada esta ropa, no ay aforro para la capilla. A se de aduertir, que la capilla desta ropa puede salir entera de la misma espalda, y si la quisieren echar postiza la podran trançar como esta figurado, porque es opinion de muchos que vaya trancada, porque dizen que assiente mejor. Podra el que esta ropa cortare hazer lo sobre dicho, pues lo podra hazer de la vna manera, y de la otra, como esta figurado por esta traça.
+  cs: |-
+    Ke stříhání tohoto šatu z hedvábí je nutné přeložit látku napříč tak, že se polovina var položí na druhou polovinu. Po naší levé ruce se ustřihnou přední díly {quartos delanteros}, nad předními díly vychází nohama k hlavě {pie a cabeça} zadní díl {espalda} tohoto šatu, nad zadním dílem rukávy a nad rukávy zadní klíny {cuchillos}. Přední klíny vycházejí hned u ústí rukávů {bocamangas}. Kromě toho je třeba upozornit, že kápě {capillas} a obložení {bueltas} těchto šatů se obvykle podšívají jinou látkou; mají-li se podšít touž látkou, vezme se, co bude potřeba, navíc k tomu, co se bere na samotný šat, neboť v látce, na níž je tento šat zakreslen, podšívka kápě není. Je třeba upozornit, že kápě tohoto šatu může vyjít vcelku se zadním dílem; chtějí-li ji však nasadit zvlášť {postiza}, mohou ji rozdělit švem {trançar}, jak je zakresleno, neboť mnozí soudí, že má být dělená, protože prý lépe sedí. Kdo bude tento šat stříhat, může to udělat, jak bylo řečeno, jedním i druhým způsobem, jak je zakresleno v tomto střihu.
+poznamky:
+- n: 1
+  text: Druhý znak šifry je v tisku poškozený; čtení „xbbt“ je pravděpodobné, ale ne zcela jisté.

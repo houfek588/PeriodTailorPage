@@ -1,0 +1,20 @@
+id: '162'
+list: '86'
+strana: recto
+sken: 162
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Manto de anascote. ✠ Vbb |bt|
+  cs: Plášť {Manto} z anaskotu {anascote} (Vbb = 7 var | bt = 1 1/3 vary)
+- typ: obrazek
+  soubor: traca-162.jpg
+  popis: |-
+    Střih pláště z anaskotu širokého vara a třetina, rozloženého v jedné vrstvě (spotřeba 7 var). Vlevo tělo pláště A na přeložené délce (šifry bb = 2 vary, svisle bbm = 2 1/2 vary) s tečkovaně vyznačeným obloukem, vpravo boční klín A s malým přířezem, oddělený svislou čárkovanou čarou, a obloukem vykrojený spodní okraj. Šrafovaná plocha je odpad.
+- typ: odstavec
+  de: |-
+    Para cortar este manto de anascote sera necessario desdoblar la tela a lo ancho, que estè senzillo, y luego se doblaran los largos del manto, y de quatro baras de anascote se cortara el cuerpo del manto, y de tres baras que restan, se cortara la cama con vna pieça pequeña, y sobraran dos pedaços de anascote, el vn pedaço sera mayor que el otro y pegarse an las cintas a bara menos sesma por esta traça.
+  cs: |-
+    Chceme-li ustřihnout tento plášť z anaskotu, je třeba rozložit {desdoblar} látku na celou šíři, aby ležela v jedné vrstvě {senzillo}, a potom se přeloží na délku pláště. Ze čtyř var anaskotu se ustřihne tělo pláště a ze zbývajících tří var boční klín {cama} s malým přířezem {pieça}; zbudou dva kusy anaskotu, jeden větší než druhý. Stuhy {cintas} se podle tohoto střihu přišijí ve výšce vary bez šestiny.

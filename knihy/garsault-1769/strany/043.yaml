@@ -1,0 +1,40 @@
+id: '043'
+list: '43'
+strana: recto
+sken: 49
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Dresser le Corps.
+  cs: Vyrovnání šněrovačky.
+- typ: odstavec
+  de: |-
+    Dressez le corps N°. 4 par l'envers, c'est-à-dire, cousez à demeure, à point croisé (ce point est expliqué dans l'Art de la Couturiere ci-après) la baleine que vous avez attachée avant l'essai ; mettez-en une seconde a N°. 5 ; au même endroit, si vous le jugez à propos, mettez-en encore une ou deux bb, qui aillent jusques sous les bras, & au-dessous une ou deux c, qui soient courtes, pour soutenir le milieu ; on les voit toutes en entier N°. 4 ; mettez des droits-fils aux endroits qui fatiguent davantage, comme en d, N°. 5, afin que le corps ne se déforme pas ; bordez le haut du devant avec une petite bande de bougran fin.
+  cs: |-
+    Vyrovnejte {Dressez} šněrovačku {corps}, č. 4, po rubu, tj. křížovým stehem {point croisé} (ten je vysvětlen dále v Umění švadleny) napevno přišijte kostici {baleine}, kterou jste připevnili před zkouškou; přidejte druhou, a, č. 5; na totéž místo přidejte, uznáte-li to za vhodné, ještě jednu nebo dvě, bb, které vedou až pod paže, a pod ně jednu nebo dvě krátké, c, které podpírají střed; celé jsou všechny vidět na č. 4. Na místa, která jsou nejvíce namáhána, jako v d, č. 5, přišijte výztužné proužky {droits-fils}, aby se šněrovačka nedeformovala; horní okraj předku olemujte úzkým proužkem jemného bukramu {bougran}.
+- typ: odstavec
+  de: |-
+    Coupez en biais une bande de toile eee, N°. 5, que vous couserez tout autour des hanches, au-dessus des basques marquées h, pour marquer ce qui s'appelle le défaut du Corps, & le fortifier. Cette toile doit être taillée de façon que son fil ne soit en biais que sur le haut des hanches, à l'endroit où se trouve chaque gousset c N°. 2, afin de pouvoir prêter, & leur laisser du jeu ; mais sur le devant, elle doit être à droit-fil, pour empêcher que le corps ne se lâche en cette partie.
+  cs: |-
+    Ušikmo ustřihněte pruh plátna eee, č. 5, a přišijte ho kolem boků nad šosy {basques} označenými h, abyste vyznačili to, čemu se říká zúžení šněrovačky {le défaut du Corps}, a zpevnili je. Plátno musí být střiženo tak, aby jeho nit šla šikmo jen přes horní část boků, kde je každý klínek {gousset} c, č. 2, aby mohlo povolit a dát bokům volnost; vpředu však musí být střiženo po niti {à droit-fil}, aby šněrovačka v této části nepovolila.
+- typ: odstavec
+  de: |-
+    Remplissez de papier l'espace en long, où les œillets étoient percés lors de l'essai, pour la rendre ferme ; vous percerez ensuite les œillets au travers du papier ; cousez une ou deux baleines de travers ff, N°. 5, qui aillent de l'épaulette aux palerons ; vous les placerez de maniere qu'elles puissent servir à les contenir & les applatir le plus qu'il sera possible ; égalisez les creux entre toutes les baleines de travers, dont on a parlé, avec du papier, ou pour plus de solidité, avec du bougran, observant de le bien étager, afin que l'épaisseur se perde insensiblement ; garnissez de même un espace gggg, N°. 5 le long de la bande d'œillets, & vous couvrirez cette garniture d'un morceau de bougran que vous couserez bien ferme, passant dans toutes les lignes entre les baleines ; passez ensuite des points de fil autour du haut des derrieres, pour en serrer & affermir tous les bords.
+  cs: |-
+    Podélný pruh, kde byla při zkoušce propíchnuta očka {œillets}, vyplňte papírem, aby byl pevný; očka pak propíchněte skrz papír. Přišijte jednu nebo dvě příčné kostice ff, č. 5, které vedou od ramínka {épaulette} k lopatkám {palerons}; umístěte je tak, aby lopatky co nejvíce přidržovaly a zplošťovaly. Prohlubně mezi všemi zmíněnými příčnými kosticemi vyrovnejte papírem, nebo pro větší pevnost bukramem, a dbejte, abyste ho dobře odstupňovali, aby se tloušťka nenápadně ztrácela. Stejně vyplňte prostor gggg, č. 5, podél lišty pro očka {bande d'œillets} a tuto výplň překryjte kusem bukramu, který velmi pevně přišijete; stehy přitom veďte ve všech řadách mezi kosticemi. Potom obšijte nití horní okraj zadních dílů, aby se všechny okraje stáhly a zpevnily.
+- typ: odstavec
+  de: |-
+    Mouillez l'envers de vos pieces, pour les repasser avec le carreau bien chaud, afin de bien égaliser tout l'ouvrage, prenant garde de brûler la baleine. Cette manœuvre, si elle est bien conduite, donnera à chaque piece la forme & la tournure qu'elle doit avoir.
+  cs: |-
+    Navlhčete rub dílů a přežehlete je dobře rozpálenou krejčovskou žehličkou {carreau}, aby se celá práce dobře vyrovnala; dejte přitom pozor, abyste kostici nespálili. Je-li tento úkon dobře proveden, dá každému dílu tvar a prohnutí, které má mít.
+- typ: nadpis
+  uroven: 2
+  de: Assembler & terminer le Corps.
+  cs: Sestavení a dokončení šněrovačky.
+- typ: odstavec
+  de: |-
+    Taillez l'étoffe qui doit faire la couverture du corps, soit toile ou autre étoffe ; assemblez & cousez à demeure toutes les pieces ; achevez les œillets du derriere ; cousez à l'envers au milieu du devant une bande de toile du haut en bas, pour y placer le busc ; elle se nomme la poche du busc ; & par la même couture, vous pincerez le bas du corps pour lui donner de la grace : quand vous
+  cs: |-
+    Nastříhejte látku, která má šněrovačku potahovat, ať plátno, nebo jinou látku; sestavte a napevno sešijte všechny díly; dokončete očka vzadu; po rubu uprostřed předku přišijte odshora dolů pruh plátna, do něhož se vloží busk {busc}; říká se mu kapsa na busk {la poche du busc}. Týmž švem šněrovačku dole zúžíte, aby měla půvab. Až budete

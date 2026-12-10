@@ -1,0 +1,35 @@
+id: '001'
+list: '[1]'
+strana: recto
+sken: 7
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: L'ART DU TAILLEUR,
+  cs: UMĚNÍ KREJČOVSKÉ,
+- typ: odstavec
+  de: |-
+    CONTENANT LE TAILLEUR D'HABITS D'HOMMES ; les Culottes de Peau ; le Tailleur de Corps de Femmes & Enfants : la Couturiere ; & la Marchande de Modes.
+  cs: |-
+    OBSAHUJÍCÍ KREJČÍHO MUŽSKÝCH ODĚVŮ; kožené kalhoty; šněrovačkáře pro ženy a děti; švadlenu; a modistku.
+- typ: nadpis
+  uroven: 1
+  de: AVANT-PROPOS.
+  cs: PŘEDMLUVA.
+- typ: odstavec
+  de: |-
+    L'ART de se vêtir, dont l'origine est de toute antiquité, est certainement un des plus essentiels au genre humain ; aussi en est-on pleinement convaincu : c'est pourquoi en essayant de le décrire ici, il seroit superflu de commencer par s'étendre sur son utilité & ses avantages ; on dira seulement que le but des Nations a d'abord été de dérober à la vue l'entiere nudité, & en même temps de garantir le corps des attaques de l'air ; & que de la nécessité de se couvrir, on est parvenu à la grace des vêtements sous des formes différentes, à la distinction des Peuples, & parmi chacun, à celle des différents états & conditions, ce qui a donné lieu à la parure & à la magnificence, principalement chez les Nations policées.
+  cs: |-
+    Umění odívat se, jehož původ sahá do nejdávnějšího starověku, patří zajisté k nejpotřebnějším uměním lidského rodu; o tom jsou ostatně všichni plně přesvědčeni. Pokoušíme-li se je zde popsat, bylo by proto zbytečné začínat obšírným výkladem o jeho užitečnosti a výhodách. Řekněme jen, že národy nejprve usilovaly o to, aby skryly před zraky úplnou nahotu a zároveň chránily tělo před nepřízní povětří; a že od nutnosti zahalit se dospěly k půvabu oděvů v rozličných podobách, k odlišení národů a v každém z nich i k odlišení různých stavů a postavení, z čehož vzešla okázalost a nádhera, zvláště u národů vzdělaných.
+- typ: odstavec
+  de: |-
+    Comme ce Traité est entrepris par un François, sous les auspices de l'Académie des Sciences de Paris, il croit devoir donner ici par préférence l'idée des habillements de sa Nation, tant anciens que modernes : notre goût naturel sur cet article est reconnu dans tout le continent ; & si l'Art du Tailleur François, ainsi que ceux qu'on y a joints, sont bien conduits, on ose se flatter que leur description acquerra le mérite que lui aura donné la Nation même.
+  cs: |-
+    Protože se tohoto pojednání ujal Francouz pod záštitou pařížské Akademie věd, považuje za správné podat zde přednostně představu o oděvech svého národa, starých i nových: náš přirozený vkus v této věci je uznáván na celém kontinentu; a budou-li umění francouzského krejčího i umění k němu připojená dobře vyložena, smíme doufat, že jejich popis nabude ceny, jakou mu dodá sám národ.
+- typ: odstavec
+  de: |-
+    Dans les commencements de la Monarchie, les Ouvriers qui faisoient l'habillement se nommoient Tailleurs de Robes, attendu qu'à l'exemple des Romains, nos vêtemens étoient des robes plus ou moins longues. Ces Ouvriers furent érigés en corps de Communauté sous ce titre par Philippe IV. dit le Bel, qui leur donna des Statuts en 1293. Dans l'intervalle de ce temps, jusqu'au regne de Charles IV, succéderent insensiblement aux robes plusieurs especes de
+  cs: |-
+    V počátcích monarchie se řemeslníci, kteří zhotovovali oděv, nazývali krejčí rouch (*Tailleurs de Robes*), neboť po vzoru Římanů byly naše oděvy více či méně dlouhá roucha {robes}. Tyto řemeslníky ustavil pod tímto názvem v cechovní pospolitost Filip IV. zvaný Sličný, který jim roku 1293 udělil stanovy. V době od té doby až do vlády Karla IV. vystřídalo roucha postupně několik druhů

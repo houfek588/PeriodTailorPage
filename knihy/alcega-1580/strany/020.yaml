@@ -1,0 +1,69 @@
+id: '020'
+list: '12'
+strana: verso
+sken: 20
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - |-
+    Media bara de paño de siete quartas de anchura, es tanto como bara y sesma de otro paño que tenga tres quartas de marca.
+  - |-
+    Vna bara de paño que tenga siete quartas de anchura, es tanto como dos baras y tercia de otro paño o tela de tres quartas de marca.
+  - |-
+    Bara y media de paño que tenga siete quartas de anchura, es tanto como tres baras y tercia de otro paño, o tela de tres quartas de marca.
+  - |-
+    Dos baras de paño de siete quartas de anchura, es tanto como quatro baras y dos tercias de otro paño, o tela de tres quartas de marca.
+  - |-
+    Tres baras de paño de siete quartas de anchura, es tanto como siete baras de otro paño, o tela que tenga tres quartas de marca.
+  - |-
+    Quatro baras de paño de siete quartas de anchura, es tanto como nueue baras y tercia de otra tela que tenga tres quartas de marca.
+  - |-
+    Cinco baras de paño de siete quartas de anchura, es tanto como onze baras y dos tercias de otra tela que tenga tres quartas de marca.
+  - |-
+    Seys baras de paño, que tenga siete quartas de anchura, es tanto como catorze baras de otro paño, que tenga quatro quartas de marca.
+  - |-
+    Siete baras de paño de siete quartas de anchura, es tanto como diez y seys baras y tercia de otro paño que tenga tres quartas de marca.
+  - |-
+    Ocho baras de paño de siete quartas de anchura, es tanto como diez y ocho baras y dos tercias de otra tela que tenga tres quartas de marca.
+  - |-
+    Nueue baras de paño de siete quartas de anchura, es tanto como veynte y vna bara de otra tela que tenga tres quartas de marca.
+  - |-
+    Diez baras de paño de siete quartas de anchura, es tanto como veynte y tres baras y tercia de otra tela que tenga tres quartas de marca.
+  - |-
+    Onze baras de paño de siete quartas de anchura, es tanco como veynte y cinco baras y dos tercias de otra tela de tres quartas de marca.
+  cs:
+  - |-
+    Půl vary sukna o šířce sedmi čtvrtí je tolik jako vara a šestina jiného sukna o úřední šířce tří čtvrtí.
+  - |-
+    Jedna vara sukna o šířce sedmi čtvrtí je tolik jako dvě vary a třetina jiného sukna nebo látky o úřední šířce tří čtvrtí.
+  - |-
+    Vara a půl sukna o šířce sedmi čtvrtí je tolik jako tři vary a třetina jiného sukna nebo látky o úřední šířce tří čtvrtí.[^1]
+  - |-
+    Dvě vary sukna o šířce sedmi čtvrtí jsou tolik jako čtyři vary a dvě třetiny jiného sukna nebo látky o úřední šířce tří čtvrtí.
+  - |-
+    Tři vary sukna o šířce sedmi čtvrtí jsou tolik jako sedm var jiného sukna nebo látky o úřední šířce tří čtvrtí.
+  - |-
+    Čtyři vary sukna o šířce sedmi čtvrtí jsou tolik jako devět var a třetina jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Pět var sukna o šířce sedmi čtvrtí je tolik jako jedenáct var a dvě třetiny jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Šest var sukna o šířce sedmi čtvrtí je tolik jako čtrnáct var jiného sukna o úřední šířce čtyř čtvrtí.[^2]
+  - |-
+    Sedm var sukna o šířce sedmi čtvrtí je tolik jako šestnáct var a třetina jiného sukna o úřední šířce tří čtvrtí.
+  - |-
+    Osm var sukna o šířce sedmi čtvrtí je tolik jako osmnáct var a dvě třetiny jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Devět var sukna o šířce sedmi čtvrtí je tolik jako jedenadvacet var jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Deset var sukna o šířce sedmi čtvrtí je tolik jako třiadvacet var a třetina jiné látky o úřední šířce tří čtvrtí.
+  - |-
+    Jedenáct var sukna o šířce sedmi čtvrtí je tolik jako pětadvacet var a dvě třetiny jiné látky o úřední šířce tří čtvrtí.
+poznamky:
+- n: 1
+  text: |-
+    Možná tisková chyba: přepočet dává tři vary a půl (1,5 × 7/3), ne „tres baras y tercia“.
+- n: 2
+  text: |-
+    Tisková chyba v šíři: má být „tres quartas“ (tři čtvrti) jako v ostatních položkách kapitoly; uvedených čtrnáct var odpovídá šíři tří čtvrtí.
