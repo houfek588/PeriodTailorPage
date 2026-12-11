@@ -1,0 +1,118 @@
+id: '210'
+list: '210'
+strana: verso
+sken: 245
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Règlemens pour la Communauté des Mégissiers à Paris.
+  cs: (a) Řády pro cech jirchářů v Paříži.
+- typ: odstavec
+  de: CHARLES VI. à Paris, en Mai 1407.
+  cs: Karel VI. V Paříži, v květnu 1407.
+- typ: odstavec
+  de: |-
+    CHARLES, par la grace de Dieu, Roy de France. Savoir faisons à tous presens & avenir, à Nous avoir esté exposé de la partie de la plus grant & saine partie des (b) Mesgissiers de nostre bonne Ville de Paris; c'est assavoir, Pierre du Vivier, Jehan Courtois, Jehan Corele, Jehan Rouart, Thomas Du Han, Jehan Durant, Pierre Du Luat, Jehan Bourgot, Jehan Hatin, Pierre de Caen, Michiel Drouart, Philippot Thion, Jaquet de Bonieres, Michaut Granchier, Jehan Chiefdeville dit Noël, Hebert Landry, & Guillaume Lesclanger, disans que n'agueres en la presence de nostre Procureur ou Chastellet de Paris, & pour obvier à pluseurs fraudes, mauvaistiez & decepcions qui de jour en jour estoient commises en ycellui mestier à Paris par pluseurs dudit mestier, ou prejudice de Nous & de la chose publique; ilz d'un commun accord, avoient advisé ensemble pluseurs poins & articles qui leur sembloient estre prouffitables & neccessaires à estre gardez & observez par tous ceulx dudit mestier, & à estre joints à l'ancien ᵃ Registre d'icellui, pource que ou temps present les fraudes que l'en commet en icelluy, se font plus soubtillement & ᵇ cautement, & si sont les ouvriers d'icellui plus soubtilz & malicieux qu'ilz n'estoient au temps dudit ancien Registre, duquel l'en dit la teneur estre tele.
+  cs: |-
+    Karel, z Boží milosti král Francie. Oznamujeme všem přítomným i budoucím, že nám větší a rozumnější část (b) jirchářů {Mesgissiers} našeho dobrého města Paříže, totiž Pierre du Vivier, Jehan Courtois, Jehan Corele, Jehan Rouart, Thomas Du Han, Jehan Durant, Pierre Du Luat, Jehan Bourgot, Jehan Hatin, Pierre de Caen, Michiel Drouart, Philippot Thion, Jaquet de Bonieres, Michaut Granchier, Jehan Chiefdeville řečený Noël, Hebert Landry a Guillaume Lesclanger, přednesla, že nedávno v přítomnosti našeho prokurátora {Procureur} v pařížském Châteletu, aby se zabránilo mnohým podvodům, zlovolnostem a klamům, jichž se v tomto řemesle {mestier} v Paříži den ode dne dopouštěli mnozí z tohoto řemesla k újmě nás i obecného blaha, společně a jednomyslně uvážili a navrhli mnohé body a články {articles}, které se jim zdály prospěšné a nutné, aby je zachovávali a dodržovali všichni z tohoto řemesla a aby byly připojeny k jeho starému ᵃ řádu; neboť v nynější době se podvody, jichž se lidé v řemesle dopouštějí, provádějí rafinovaněji a ᵇ lstivěji a jeho řemeslníci {ouvriers} jsou prohnanější a zlomyslnější, než byli za časů řečeného starého řádu, jehož znění je prý toto:
+- typ: odstavec
+  de: |-
+    (1) Premierement. Quiconques vouldra estre Mesgissier à Paris & ᶜ lever son mestier faire le pourra, ᵈ mais qu'il soit trouvé souffisant & convenable ad ce faire, & pour tel tesmoingné & approuvé par les Gardes & Jurez dudit mestier, & qu'il achatte ycellui mestier en la maniere anciennement acoustumée.
+  cs: |-
+    (1) Předně. Kdokoli bude chtít být v Paříži jirchářem {Mesgissier} a ᶜ otevřít své řemeslo, může tak učinit, ᵈ pokud bude shledán způsobilým {souffisant} a vhodným k tomu, pokud ho za takového uznají a schválí strážci {Gardes} a přísežní {Jurez} řečeného řemesla a pokud si toto řemeslo koupí způsobem odedávna obvyklým.[^1]
+- typ: odstavec
+  de: |-
+    (2) Item. Que les Mesgissiers de Paris pourront avoir tant d'aprentiz, & à telz termes & pour telz pris que bon leur semblera.
+  cs: |-
+    (2) Item. Pařížští jircháři mohou mít tolik učňů {aprentiz}, na tak dlouhou dobu a za takovou cenu, jak uznají za dobré.
+- typ: odstavec
+  de: |-
+    (3) Item. Que nul dudit mestier ne mette hors aucune chose appartenans à ycellui mestier, aux jours de Dimenches ne aux grans Festes solenneles, se ce n'est à sa fenestre, si hault que un homme n'y puisse attaindre de sa main, ᵉ sur paine de forfaire les denrées, & paieroit l'amende de quarante solz au Roy, & quatre solz aux Gardes dudit mestier, pour le mestier garder.
+  cs: |-
+    (3) Item. Nikdo z řečeného řemesla ať v neděli ani o velkých slavných svátcích nevystavuje nic, co k tomuto řemeslu patří, leda ve svém okně, a to tak vysoko, aby na to člověk nedosáhl rukou, ᵉ pod trestem propadnutí zboží {denrées}; a zaplatil by pokutu {amende} čtyřicet sou {solz} králi a čtyři sou strážcům řečeného řemesla za dohled nad řemeslem.
+- typ: odstavec
+  de: |-
+    (4) Item. Que nul n'achatte en la Ville & Banlieuë de Paris, en boucherie ne ailleurs, peaulx sur bestes vives, ne peaulx sur bestes mortes, s'ilz ne les voient avant, sur paine de dix solz d'amende pour chascun cent qu'il achettera, & de plus plus, & de moins moins, & au dessoubz ᶠ au fuer l'emplage; les trois pars au Roy, & l'autre quart aux Gardes du mestier.
+  cs: |-
+    (4) Item. Nikdo ať ve městě a předměstském okrsku {Banlieuë} Paříže, na jatkách ani jinde, nekupuje kůže {peaulx} na živých zvířatech ani kůže na zvířatech mrtvých, pokud je předem neuvidí, pod pokutou deseti sou za každou stovku, kterou koupí, za víc více, za méně méně a pod sto ᶠ v poměru k nákupu; tři díly králi a zbývající čtvrtina strážcům řemesla.
+- typ: odstavec
+  de: |-
+    (5) Item. Que nul dudit mestier ne face depuis Pasques jusques à la mi-aoust que une (c) laine nouvelle & le bastart, sur paine de vint solz Parisis d'amende, dont le Roy aura les trois pars, & les Gardes dudit mestier, la quarte partie.
+  cs: |-
+    (5) Item. Nikdo z řečeného řemesla ať od Velikonoc do poloviny srpna nezpracovává [vlnu] jinak než jako jedinou (c) novou vlnu {laine nouvelle} a bastart {bastart}, pod pokutou dvaceti pařížských sou {solz Parisis}, z níž král dostane tři díly a strážci řečeného řemesla čtvrtý díl.
+- typ: odstavec
+  de: ᵃ Voy. ci-dessus p. 206. note marg. (a).
+  cs: ᵃ Viz výše s. 206, marginální poznámku (a).
+- typ: odstavec
+  de: ᵇ avec plus de précaution & d'adresse.
+  cs: ᵇ s větší opatrností a obratností [cautement].
+- typ: odstavec
+  de: |-
+    Il y a à la marge du Registre, vis-à-vis de cet article, ces mots: L'ancien Registre.
+  cs: |-
+    Na okraji registru stojí naproti tomuto článku slova: L'ancien Registre [Starý řád].
+- typ: odstavec
+  de: ᶜ c'est-à-dire, travailler de ce métier.
+  cs: ᶜ to jest provozovat toto řemeslo [lever son mestier].
+- typ: odstavec
+  de: ᵈ pourvû.
+  cs: ᵈ za předpokladu, že [mais que].
+- typ: odstavec
+  de: ᵉ sur peine de confiscation.
+  cs: ᵉ pod trestem zabavení [sur paine de forfaire].
+- typ: odstavec
+  de: |-
+    ᶠ Je crois que cela signifie: à proportion des peaux qu'il aura achetées.
+  cs: |-
+    ᶠ Myslím, že to znamená: úměrně kožím, které nakoupí [au fuer l'emplage].
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: |-
+    (a) Livre rouge vieil du Châtelet de Paris, fol. 11. vingt 18. verso. [238.]
+  cs: |-
+    (a) Livre rouge vieil du Châtelet de Paris, fol. 11. vingt 18. verso. [238.][^2]
+- typ: odstavec
+  de: |-
+    Avant ces Lettres, il y a: Ordonnance des Megissiers de la Ville de Paris.
+  cs: |-
+    Před touto listinou je [nadpis]: Ordonnance des Megissiers de la Ville de Paris [Nařízení jirchářů města Paříže].
+- typ: odstavec
+  de: |-
+    Au commencement de cette Pièce, à la marge extérieure, on lit ce qui suit, dont les mots mis entre deux crochets ont été emportés par la reliure, & sont suppléés: Nouvelle Ordonnance. [Elle] est pareillement enregistrée [Libro] secundo, f.° 11.ᶜ vij.
+  cs: |-
+    Na začátku této listiny se na vnějším okraji čte následující (slova v hranatých závorkách odnesla vazba a jsou doplněna): Nouvelle Ordonnance. [Elle] est pareillement enregistrée [Libro] secundo, f.° 11.ᶜ vij. [Nové nařízení. Je rovněž zapsáno v druhé knize, fol. 207.][^2]
+- typ: odstavec
+  de: |-
+    Item. Y a autre Registre passé l'onziesme d'Aoust mil CCCC XXVIII. enregistré [ou] Papier noir sur le ... V. fueillet.
+  cs: |-
+    Item. Y a autre Registre passé l'onziesme d'Aoust mil CCCC XXVIII. enregistré [ou] Papier noir sur le … V. fueillet. [Dále. Je tu jiný řád, schválený jedenáctého srpna 1428, zapsaný v Papier noir na … 5. listu.]
+- typ: odstavec
+  de: |-
+    Un Maître Mégissier que j'ai consulté, m'a donné quelques éclaircissemens qui se trouvent dans les notes à la fin desquelles il y a une M.
+  cs: |-
+    Jeden jirchářský mistr {Maître Mégissier}, s nímž jsem se radil, mi poskytl některá vysvětlení; jsou v poznámkách, na jejichž konci stojí písmeno M.
+- typ: odstavec
+  de: |-
+    (b) Megissiers.] Voy. le 6.ᵉ Vol. de ce Recueil p. 119. note (a). Voy. aussi le Dictionnaire du Commerce par Savary, au mot Megissier. Ils font aussi le commerce de laines qu'ils tirent des peaux de moutons qu'ils achettent pour préparer.
+  cs: |-
+    (b) Megissiers [jircháři].] Viz 6. svazek této sbírky, s. 119, pozn. (a). Viz také Dictionnaire du Commerce od Savaryho, heslo Megissier. Jircháři obchodují také s vlnou, kterou získávají z ovčích kůží, jež kupují k vydělání.
+- typ: odstavec
+  de: |-
+    (c) Laine nouvelle & le Bastart.] Le Bastard est la pointe de la laine que l'on coupe d'abord pour rendre le reste égal & uni. On le nomme aussi le Jart. La Laine nouvelle est le total de la laine que l'on tire de la toison après que le bastard en a été ôté; & il est défendu par cet article de séparer pendant le temps qui y est fixé, les différentes sortes de laines de ce total, & de mettre à part les plus fines & les plus grossières. M.
+  cs: |-
+    (c) Laine nouvelle & le Bastart [nová vlna a bastart].] Bastart jsou špičky vlny, které se nejprve odstřihnou, aby byl zbytek stejnoměrný a hladký. Říká se mu také jart {Jart}.[^3] Nová vlna je veškerá vlna, která se získá z rouna {toison} poté, co se z něj odstraní bastart; a tento článek zakazuje po dobu v něm stanovenou oddělovat z tohoto celku různé druhy vlny a dávat stranou nejjemnější a nejhrubší. M.
+poznamky:
+- n: 1
+  text: |-
+    „Koupit řemeslo“ (acheter le mestier): v Paříži se u řady řemesel právo řemeslo samostatně provozovat kupovalo od krále (případně od královského úředníka, jemuž král řemeslo přidělil) za stanovený poplatek. Nové články na [[212|s. 212]] (čl. 5) stanoví vstupní poplatek šest pařížských liber, napůl králi a napůl bratrstvu.
+- n: 2
+  text: |-
+    Foliace registrů je psána po dvacítkách: „fol. 11. vingt 18.“ = onze-vingt-dix-huit, tj. fol. 238 (11 × 20 + 18), jak editor uvádí v hranaté závorce. „f.° 11.ᶜ vij“ v marginální poznámce registru je zřejmě „ii.ᶜ vij“ (deux cens sept), tj. fol. 207; tisk sází římské „ii“ jako arabské „11“.
+- n: 3
+  text: |-
+    Jart (jarre) jsou tuhé, hrubé a lesklé chlupy (pesíky) ve vlně, které se nedají dobře spřádat ani barvit. „Bastart“ (bastard) je tu tedy podřadná vlna ze špiček rouna; srov. poznámky editora k čl. 7 a 9 na [[211|s. 211]].

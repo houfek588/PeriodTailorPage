@@ -1,0 +1,68 @@
+id: '574'
+list: '574'
+strana: verso
+sken: 590
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    jurez espingliers le nombre de trois jurez des dites deux communautés, et à l'avenir il n'y aura qu'un juré eguillier.
+  cs: |-
+    přísežnými {jurez} špendlíkáři {espingliers} tvořil počet tří přísežných obou řečených cechů {communautés}, a napříště bude jen jeden přísežný jehlář {eguillier}.
+- typ: odstavec
+  de: |-
+    Que les anciens de chacune communauté sont et seront à l'avenir anciens des deux communautés et auront pareil droit les uns que les autres.
+  cs: |-
+    Že starší {anciens} každého z cechů jsou a napříště budou staršími obou cechů a budou mít jedni stejné právo jako druzí.
+- typ: odstavec
+  de: |-
+    Que les comptes seront à l'avenir rendus par les jurez sortans de charge en la manière ordinaire, en presence des anciens des dites communautés.
+  cs: |-
+    Že účty budou napříště skládat přísežní odstupující z úřadu obvyklým způsobem v přítomnosti starších obou řečených cechů.
+- typ: odstavec
+  de: |-
+    Que les dites communautés, attendu qu'elles n'en composeront plus à l'avenir qu'une, mettront tous leurs ornemens de confrairie, statuts, titres et pappiers ensemblement.
+  cs: |-
+    Že řečené cechy, jelikož budou napříště tvořit jen jeden cech, složí dohromady všechny ozdoby svých bratrstev {ornemens de confrairie}[^1], stanovy {statuts}, listiny a písemnosti.
+- typ: odstavec
+  de: |-
+    A tous ceux qui ces presentes lettres verront, Charles Denis de Bullion, garde de la prevosté de Paris..... Nous avons les parties renvoyées à se pourvoir pardevers le Roy pour obtenir des lettres patentes d'union de leurs deux communautez, et cependant ordonnons que ledit acte dudit jour, premier octobre dernier, sera executé selon sa forme et teneur. En tesmoin de ce nous avons fait sceller ces presentes. Ce fut fait et ordonné par nous, juge susdit, ledit jour 20e decembre mil six cens quatre vingt quinze (1).
+  cs: |-
+    Všem, kdo tento list uvidí, Charles Denis de Bullion, správce pařížského prévôtství {garde de la prevosté de Paris}… Odkázali jsme strany, aby se obrátily na krále a vyžádaly si patentní listinu {lettres patentes} o spojení svých dvou cechů, a mezitím nařizujeme, aby řečená listina z řečeného dne, prvního října minulého, byla provedena podle své formy a znění. Na svědectví toho jsme dali tento list zpečetit. Učiněno a nařízeno námi, výše řečeným soudcem, řečeného dne 20. prosince tisícího šestistého devadesátého pátého (1).
+- typ: odstavec
+  de: |-
+    (1) 1698, 23 mai. — Sentence de police faisant défenses aux marchands forains de vendre des épingles dans les hôtelleries et de les déposer à la chambre des merciers et épingliers. (Coll. Lamoignon, t. XX, fol. 101.)
+  cs: |-
+    (1) 1698, 23. května. — Policejní rozhodnutí {sentence de police}, které zakazuje přespolním kupcům {marchands forains} prodávat špendlíky {épingles} v hostincích a [ukládá jim] skládat je v komoře kramářů a špendlíkářů {chambre des merciers et épingliers}[^2]. (Coll. Lamoignon, t. XX, fol. 101.)
+- typ: odstavec
+  de: |-
+    1699, 14 août. — Sentence de police sur la saisie d'un paquet de quatre cents épingles entre les mains de Vincent Nau, maître grenetier à Paris: «Faisons deffenses aux autres maistres d'acheter des epingles qu'elles ne soient marquées de la marque des maistres, et à tous epingliers d'en vendre qu'elles ne soient marquées sur les paquets, à peine de confiscation et d'amende, et sera la presente sentence inserée dans le registre de la communauté desdits epingliers.» (Coll. Lamoignon, t. XX, fol. 628.)
+  cs: |-
+    1699, 14. srpna. — Policejní rozhodnutí o zabavení {saisie} balíčku čtyř set špendlíků v rukou Vincenta Naua, mistra obchodníka se zrním {grenetier} v Paříži: „Zakazujeme ostatním mistrům kupovat špendlíky, nejsou-li označeny značkou {marque} mistrů, a všem špendlíkářům prodávat je, nejsou-li označeny na balíčcích, pod trestem zabavení {confiscation} a pokuty {amende}; a toto rozhodnutí bude zapsáno do knihy řečeného cechu špendlíkářů.“ (Coll. Lamoignon, t. XX, fol. 628.)
+- typ: odstavec
+  de: |-
+    1704, 11 avril. — Sentence de police entre épingliers et gainiers: «Avons maintenu les epingliers en la possession et jouissance de vendre et debiter de petits estuis, en papier ou en étoffe, à mettre des eguilles, qui ne sont point faits conformement à l'art des gaisniers.» (Coll. Lamoignon, t. XXI, fol. 656.)
+  cs: |-
+    1704, 11. dubna. — Policejní rozhodnutí ve sporu mezi špendlíkáři a pouzdraři {gainiers}: „Zachovali jsme špendlíkáře v držbě a užívání práva prodávat a rozprodávat malá pouzdra {estuis} z papíru nebo z látky na ukládání jehel {eguilles}, která nejsou zhotovena podle umění pouzdrařů.“ (Coll. Lamoignon, t. XXI, fol. 656.)
+- typ: odstavec
+  de: |-
+    1706, 19 février. — Sentence de police interdisant aux forains la vente des épingles sans qu'elles soient visitées par les jurés épingliers. (Ibidem, t. XXIII, fol. 168.)
+  cs: |-
+    1706, 19. února. — Policejní rozhodnutí, které přespolním {forains} zakazuje prodávat špendlíky, dokud je neprohlédnou {visitées} přísežní špendlíkáři. (Ibidem, t. XXIII, fol. 168.)
+- typ: odstavec
+  de: |-
+    1745, 30 janvier. — Arrêt du Parlement en faveur des boucliers contre la communauté des épingliers: «Entre Jacques Philippe Boucard, Jacques Vallogne et Georges Ignace Pasquin, tous trois au nom et comme jurés en charge de la communauté des maitres epingliers-eguillers-alleniers et faiseurs de burins à Paris..... et Jean Genisson, Pierre Vincent Guyot et J.-B. Rousseau, ouvriers en boucles et chappes de boucles. Ordonne que les effets et outils saisis sur les boucliers leur seront rendus et restitués.» (AD, XI, 18, p. 94.)
+  cs: |-
+    1745, 30. ledna. — Nález parlamentu {arrêt du Parlement} ve prospěch přezkařů {boucliers} proti cechu špendlíkářů: „Ve sporu mezi Jacquesem Philippem Boucardem, Jacquesem Vallognem a Georgesem Ignacem Pasquinem, všemi třemi jménem a v postavení úřadujících přísežných cechu mistrů špendlíkářů, jehlářů a šídlářů {epingliers-eguillers-alleniers} a výrobců rydel {faiseurs de burins} v Paříži… a Jeanem Genissonem, Pierrem Vincentem Guyotem a J.-B. Rousseauem, dělníky vyrábějícími přezky {ouvriers en boucles} a rámečky přezek {chappes de boucles}. [Soud] nařizuje, aby věci a nástroje zabavené přezkařům jim byly vráceny a navráceny.“ (AD, XI, 18, p. 94.)
+- typ: odstavec
+  de: |-
+    1749, 25 juin. — Arrêt du Conseil portant règlement pour l'administration des deniers des épingliers et reddition des comptes de jurande. (Coll. Lamoignon, t. XXXIX, fol. 50.)
+  cs: |-
+    1749, 25. června. — Nález královské rady {arrêt du Conseil}, kterým se vydává řád pro správu peněz špendlíkářů a pro skládání účtů přísežného úřadu {jurande}. (Coll. Lamoignon, t. XXXIX, fol. 50.)
+poznamky:
+- n: 1
+  text: Ornemens de confrairie – liturgické a slavnostní předměty bratrstva (korouhev, svícny, roucha, oltářní výzdoba), užívané při bohoslužbách a průvodech.
+- n: 2
+  text: Regest je dvojznačný („faisant défenses … de vendre … et de les déposer“); podle smyslu (přespolní zboží se mělo prohlížet ve společné komoře kramářů a špendlíkářů) jde o povinnost špendlíky v komoře složit, ne o zákaz.

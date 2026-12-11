@@ -1,0 +1,81 @@
+id: '560'
+list: '560'
+strana: verso
+sken: 576
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    agreables..... Donné à Paris, ou mois de mars, l'an de grace mil cinq cens cinquante six et de nostre regne le dixiesme.
+  cs: |-
+    přijatelné… Dáno v Paříži v měsíci březnu léta Páně tisícího pětistého padesátého šestého, našeho panování desátého.[^1]
+- typ: odstavec
+  de: |-
+    1. Que oudit mestier seront reçeus toutes personnes qui ne seront notés de note infamante, pourveu qu'ils aient esté apprentifs de ce mestier, soit à Paris ou ailleurs, par l'espace de quatre ans entiers et qu'il apparoisse à l'apprentissage tant par brevet que autrement dueument.
+  cs: |-
+    1. Aby do řečeného řemesla {mestier} byly přijímány všechny osoby, které nejsou poznamenány bezectností {note infamante}, pokud se v tomto řemesle učily {apprentifs}, ať v Paříži, nebo jinde, po dobu celých čtyř let a pokud se učení {apprentissage} náležitě prokáže, ať učební smlouvou {brevet}, nebo jinak.
+- typ: odstavec
+  de: |-
+    2. Que chacun maistre dudit mestier paiera, à sa reception, au Roy vingt sols parisis et aux jurez pareille somme, pour leurs peines et vacations d'avoir assisté à veoir faire le chef d'oeuvre de celui qui sera reçeu, et n'en pourront exiger d'avantage, sur peine d'estre privez de l'estat (1).
+  cs: |-
+    2. Aby každý mistr {maistre} řečeného řemesla zaplatil při svém přijetí králi dvacet sou pařížských {sols parisis} a přísežným {jurez} stejnou částku za jejich námahu a čas, který vynaložili, když byli přítomni zhotovování mistrovského kusu {chef d'oeuvre} toho, kdo bude přijat; a víc požadovat nesmějí pod trestem ztráty řemesla {estat} (1).
+- typ: odstavec
+  de: |-
+    13. Seront oudit mestier esleuz deux jurez maistres dudit mestier, à l'election et nomination des autres maistres de l'estat qui s'assembleront à ceste fin une fois l'an, pardevant le procureur du Roy, pour eslire par chacun an ung juré dudit estat, lesquels jurez exerceront ledit estat de jurés deux ans entiers. Fait à Paris, le xxxe jour de janvier, l'an mil cinq cens cinquante six (2).
+  cs: |-
+    13. V řečeném řemesle budou zvoleni dva přísežní mistři {jurez maistres} řečeného řemesla, a to volbou a jmenováním ostatních mistrů řemesla, kteří se za tím účelem sejdou jednou do roka před královským prokurátorem {procureur du Roy}, aby každý rok zvolili jednoho přísežného řečeného řemesla; tito přísežní budou řečený přísežný úřad vykonávat celé dva roky. Dáno v Paříži třicátého dne měsíce ledna léta tisícího pětistého padesátého šestého (2).
+- typ: odstavec
+  de: '(1) Objet des articles non transcrits :'
+  cs: '(1) Obsah nepřepsaných článků:'
+- typ: odstavec
+  de: 3. Chaque maître aura sa marque déposée au Châtelet et inscrite sur la table de plomb.
+  cs: 3. Každý mistr bude mít svou značku {marque} uloženou v Châteletu a zapsanou na olověné desce.
+- typ: odstavec
+  de: 4. Ces marques ne pourront être prêtées ni contrefaites par d'autres ouvriers.
+  cs: 4. Tyto značky se nesmějí půjčovat a jiní dělníci {ouvriers} je nesmějí napodobovat.
+- typ: odstavec
+  de: 5. Les ouvrages seront faits de bon acier trempé.
+  cs: 5. Výrobky budou z dobré kalené oceli.
+- typ: odstavec
+  de: 6. Un seul apprenti par atelier et pour un engagement de quatre ans.
+  cs: 6. Jen jeden učeň {apprenti} na dílnu, a to se závazkem na čtyři roky.
+- typ: odstavec
+  de: 7. Les veuves conserveront le métier pendant toute la durée de leur veuvage.
+  cs: 7. Vdovy si podrží řemeslo {métier} po celou dobu svého vdovství.
+- typ: odstavec
+  de: 8. Les compagnons qu'elles épouseraient seront maîtres sans chef-d'œuvre.
+  cs: 8. Tovaryši {compagnons}, které by si vzaly, se stanou mistry bez mistrovského kusu.
+- typ: odstavec
+  de: 9. Les fils de maîtres seront admis sur simple expérience.
+  cs: 9. Synové mistrů budou přijímáni po pouhé zkoušce {expérience}.
+- typ: odstavec
+  de: 10. Visites des jurés tous les quinze jours.
+  cs: 10. Prohlídky {visites} přísežných každých patnáct dní.
+- typ: odstavec
+  de: 11. Visite des objets arrivés dans les six heures.
+  cs: 11. Prohlídka dovezeného zboží do šesti hodin.
+- typ: odstavec
+  de: 12. Permission du prévôt pour s'assembler.
+  cs: 12. Ke shromáždění je třeba povolení prévôta {prévôt}.
+- typ: odstavec
+  de: |-
+    (2) 1559, 29 janvier. — Sentence du Châtelet sur le chef-d'œuvre et l'élection des jurés de faiseurs d'alènes : «Ordonnons que tous ceux dudit mestier feront chef-d'œuvre; et icellui fait et parfait, seront tenus de rapporter et eslire les jurez dudit mestier, comme les autres maistres jurez des autres mestiers de ceste dite ville ont accoustumé faire. (Coll. Lamoignon, t. VII, fol. 719; d'après le 2e cahier neuf, Y 85, fol. 127.)
+  cs: |-
+    (2) 1559, 29. ledna. — Rozhodnutí {sentence} Châteletu o mistrovském kusu a o volbě přísežných výrobců šídel {faiseurs d'alènes}: „Nařizujeme, aby všichni z řečeného řemesla dělali mistrovský kus; a až jej zhotoví a dokončí, budou povinni navrhovat a volit přísežné řečeného řemesla, jak to obvykle činí ostatní přísežní mistři jiných řemesel tohoto řečeného města.[^2] (Coll. Lamoignon, t. VII, fol. 719; podle 2e cahier neuf, Y 85, fol. 127.)
+- typ: odstavec
+  de: '1576, 10 mars. — Arrêt concernant encore la même élection des jurés :'
+  cs: '1576, 10. března. — Nález {arrêt} týkající se opět téže volby přísežných:'
+- typ: odstavec
+  de: |-
+    «Ordonne que la forme ancienne ordonnée et prescrite par les statuts dudit mestier d'alesnier et eguilletier, pour et en l'eslection des maistres jurez d'icelluy mestier, sera gardée et observée, et suivant icelle seront lesdits maistres jurez alesniers et esguilletiers eslus à la pluralité et plus grand nombre des voix, sans acception de personne, ainsy qu'il a esté cy-devant ordonné, tant pour le regard des maistres jurés bonnetiers, patissiers, que autres maistres de cestedite Ville de Paris..... (Coll. Lamoignon, t. VIII, fol. 924; d'après Livre noir neuf, Y 6⁶, fol. 290.)
+  cs: |-
+    „Nařizuje, aby se zachovávala a dodržovala stará forma, nařízená a předepsaná stanovami {statuts} řečeného řemesla šídlářského a jehlářského {alesnier et eguilletier}[^3] pro volbu přísežných mistrů tohoto řemesla, a aby podle ní byli řečení přísežní mistři šídláři a jehláři voleni většinou a největším počtem hlasů, bez ohledu na osobu, jak bylo již dříve nařízeno jak pro přísežné mistry čepičáře {bonnetiers} a paštikáře {patissiers}, tak pro jiné mistry tohoto řečeného města Paříže… (Coll. Lamoignon, t. VIII, fol. 924; podle Livre noir neuf, Y 6⁶, fol. 290.)
+poznamky:
+- n: 1
+  text: Březen 1556 podle tehdejšího počítání let od Velikonoc odpovídá březnu 1557 dnešního počítání (odtud datum v nadpisu listiny II); stejně tak 30. leden 1556 v čl. 13 je 30. leden 1557. Desátý rok panování Jindřicha II. běžel od 31. března 1556 do 30. března 1557.
+- n: 2
+  text: V tisku zde chybí uzavírací uvozovka citátu (stejně jako u následujícího nálezu z roku 1576); překlad to zachovává. „Rapporter et eslire les jurez“ – patrně „navrhnout (předložit jména) a zvolit přísežné“.
+- n: 3
+  text: Eguilletier / esguilletiers zde podle souvislosti (stanovy šídlářů a jehlářů z roku 1557) označuje jehláře (aiguilliers), nikoli tkaničkáře (aiguilletiers); obě slova se v dobových textech pletla.

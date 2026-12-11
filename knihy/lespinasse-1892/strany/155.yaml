@@ -1,0 +1,46 @@
+id: '155'
+list: '155'
+strana: recto
+sken: 167
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ouvrages aucunes femmes et filles estrangeres, mais pourront seulement employer à faire leur travail les femmes et filles de maistres, suivant et conformement à la sentence de reglement de nostre lieutenant civil du vingt neufviesme novembre mil six cens quarante deux, confirmée par arrest de nostre Cour de Parlement du neufviesme janvier mil six cens quarante trois, et à peine contre les contrevenans de confiscation de leurs ouvrages et de quarante huit livres parisis d'amende.
+  cs: |-
+    výrobcích {ouvrages} žádné cizí ženy a dívky, nýbrž smějí ke své práci zaměstnávat jen manželky a dcery mistrů {maistres}, podle a v souladu s rozhodnutím o řádu {sentence de reglement} našeho civilního lieutenanta {lieutenant civil} z dvacátého devátého listopadu tisícího šestistého čtyřicátého druhého, potvrzeným nálezem {arrest} našeho parlamentního soudu {Cour de Parlement} z devátého ledna tisícího šestistého čtyřicátého třetího, a to pod trestem zabavení {confiscation} jejich výrobků a pokuty {amende} čtyřiceti osmi pařížských liber {livres parisis} pro ty, kdo to poruší.
+- typ: odstavec
+  de: |-
+    13. Ne pourront les maistres dudit mestier prendre à leur service, ny donner à travailler à un compagnon de dehors, si auparavant il ne fait apparoir de son brevet d'apprentissage passé et executé en l'une des villes du royaulme. Et s'il se presente un compagnon qui ait fait son apprentissage chez un maistre de la ville de Paris, il sera preferé au compagnon de dehors, pourveu qu'il se contente du mesme sallaire offert au compagnon de dehors, suivant l'article vingt quatre desdites anciennes ordonnances (1), et ledit compagnon, soit de la ville ou de dehors, qui sera mis au service d'un maistre ne pourra se retirer dudit service qu'il n'ait averti son maistre un mois auparavant que se retirer; et les maistres dudit mestier ne pourront donner à travailler à un compagnon qui sortira du service d'un autre maistre qu'auparavant il n'ait esté en personne scavoir du maistre s'il est content dudit compagnon, ne pouvant l'employer que sur son congé ou ordonnance du juge.
+  cs: |-
+    13. Mistři řečeného řemesla {mestier} nebudou smět vzít do služby ani dát práci přespolnímu tovaryši {compagnon de dehors}, neprokáže-li předem svou učební smlouvu {brevet d'apprentissage} uzavřenou a splněnou v některém z měst království. A přihlásí-li se tovaryš, který se vyučil {fait son apprentissage} u mistra města Paříže, bude mít přednost před přespolním tovaryšem, pokud se spokojí s toutéž mzdou {sallaire}, jaká byla nabídnuta přespolnímu tovaryši, podle článku dvacátého čtvrtého řečených starých nařízení {anciennes ordonnances} (1); a řečený tovaryš, ať z města, nebo přespolní, který vstoupí do služby k mistrovi, nebude smět z řečené služby odejít, dokud to svému mistrovi neohlásí měsíc před odchodem; a mistři řečeného řemesla nebudou smět dát práci tovaryši, který odejde ze služby u jiného mistra, dokud se předtím osobně nedozvědí od toho mistra, zda je s řečeným tovaryšem spokojen; zaměstnat ho mohou jen s jeho propuštěním {congé} nebo na nařízení soudce.
+- typ: odstavec
+  de: |-
+    14. Si aucuns maistres des fauxbourgs se presentent pour estre reçeus en la maitrise de la ville, en vertu des edits des Roys nos predecesseurs, donnés en faveur des Suisses, et après avoir exercé la maitrise des fauxbourgs à boutique ouverte, trois ans entiers, ils seront tenus, auparavant qu'estre reçeus en ladite maitrise de la ville, faire l'experience qui leur sera ordonnée par lesdits jurés, en la presence de douze anciens bacheliers de jurande dudit mestier.
+  cs: |-
+    14. Přihlásí-li se někteří mistři z předměstí, aby byli přijati k mistrovskému právu {maitrise} města na základě ediktů {edits} králů, našich předchůdců, vydaných ve prospěch Švýcarů[^1], a poté, co celé tři roky vykonávali mistrovské právo na předměstí s otevřeným krámem {à boutique ouverte}, budou povinni, než budou přijati k řečenému mistrovskému právu města, vykonat zkoušku {experience}, kterou jim řečení přísežní {jurés} zadají, za přítomnosti dvanácti starších bakalářů přísežného úřadu {anciens bacheliers de jurande} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    15. Si un maitre dudit mestier reçeu par nostre procureur au Chastellet de Paris prend une lettre de privillege pour s'exempter desdites visitations des jurés, des charges et devoirs des autres maitres et de la juridiction ordinaire, il ne pourra faire aucun apprentif, tant et si longuement qu'il gardera son privilege et se servira d'iceluy; que si lorsque ledit maistre aura fait signiffier aux jurés sa lettre de privilege, il se trouve qu'il ait un apprentif, il sera tenu, aussitot le cas arrivé, mettre le brevet d'apprentissage ès mains desdits jurés, pour le transporter à un maitre avec lequel il parachevra son apprentissage.
+  cs: |-
+    15. Jestliže mistr řečeného řemesla, přijatý naším prokurátorem {procureur} v pařížském Châteletu, získá výsadní listinu {lettre de privillege}[^2], aby se vyňal z řečených prohlídek {visitations} přísežných, z povinností a závazků ostatních mistrů a z řádné soudní pravomoci {juridiction ordinaire}, nebude smět vyučit žádného učně {apprentif}, dokud bude svou výsadu držet a jí užívat; a ukáže-li se, že má učně v době, kdy řečený mistr dá přísežným oznámit svou výsadní listinu, bude povinen, jakmile se tak stane, vložit učební smlouvu do rukou řečených přísežných, aby ji převedli na mistra, u něhož [učeň] dokončí své učení {apprentissage}.
+- typ: odstavec
+  de: |-
+    16. Ceux qui aspireront à la maitrise, en vertu de nos lettres de don ou des princes auxquels le pouvoir en est par nous conceddé, seront tenus auparavant qu'estre reçeus maistres faire une experience telle qu'elle leur sera ordonnée par lesdits jurés, sans aucuns frais, sinon les frais ordinaires et accoutumés; et sera la lettre prealablement communiquée auxdits jurés qui la communiqueront ensuite
+  cs: |-
+    16. Ti, kdo se budou ucházet o mistrovské právo na základě našich darovacích listin {lettres de don}[^3] nebo listin knížat, jimž jsme k tomu udělili pravomoc, budou povinni, než budou přijati za mistry, vykonat zkoušku, jakou jim řečení přísežní zadají, bez jakýchkoli poplatků kromě řádných a obvyklých; a listina bude předem předložena řečeným přísežným, kteří ji pak předloží
+- typ: odstavec
+  de: (1) Voyez Statuts de 1559, art. 24.
+  cs: (1) Viz stanovy {statuts} z roku 1559, čl. 24.
+poznamky:
+- n: 1
+  text: |-
+    Švýcaři ve službách francouzské koruny (zejména gardy) měli podle královských ediktů výsadu provozovat řemeslo v Paříži a na předměstích bez obvyklých cechovních podmínek; článek upravuje, za jakých podmínek mohou mistři z předměstí (ať tímto, či jiným způsobem) přejít k mistrovskému právu ve městě.
+- n: 2
+  text: |-
+    Výsadní listina (lettre de privilège) – listina, kterou král nebo dvůr udělovali tzv. privilegovaným řemeslníkům (např. dvorským dodavatelům); ti nepodléhali cechovním prohlídkám ani pravomoci přísežných.
+- n: 3
+  text: |-
+    Lettres de don (lettres de maîtrise) – listiny, jimiž král při zvláštních příležitostech (nástup na trůn, sňatek, narození následníka) nebo příslušníci královské rodiny jmenovali mistry bez učení a mistrovského kusu; cechy se je snažily omezit, mimo jiné povinnou zkouškou.

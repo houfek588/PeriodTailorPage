@@ -1,0 +1,123 @@
+id: '719'
+list: '719'
+strana: recto
+sken: 735
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    statuts et reglemens de leurs arts, homologuez et confirmez par lettres patentes des Roys nos precedesseurs..... et par jugemens et sentences du 20 may 1622, 6 aoust 1625, 3 juillet 1627, il auroit esté ordonné qu'ils seroient joints, unis et incorporés ensemble pour ne composer qu'un corps et une communauté..... lesdits nouveaux statuts et règlemens approuvons pour estre gardés et observés.
+  cs: |-
+    stanovy {statuts} a řády {reglemens} svých umění, schválené a potvrzené patentními listinami {lettres patentes} králů, našich předchůdců….., a rozsudky a rozhodnutími {sentences} z 20. května 1622, 6. srpna 1625 [a] 3. července 1627 bylo nařízeno, aby byli spojeni, sjednoceni a sloučeni dohromady a tvořili jen jeden sbor {corps} a jeden cech {communauté}….. řečené nové stanovy a řády schvalujeme, aby byly zachovávány a dodržovány.
+- typ: odstavec
+  de: |-
+    Donné à Paris, au mois de juillet, l'an de grace mil six cens trente six et de nostre regne le 27e.
+  cs: |-
+    Dáno v Paříži v měsíci červenci léta milosti tisícího šestistého třicátého šestého, našeho panování dvacátého sedmého.
+- typ: nadpis
+  uroven: 2
+  de: XIV. 1719, mars.
+  cs: XIV. 1719, březen.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Louis XIV confirmant les statuts, en 44 articles, et l'incorporation des tapissiers de haute et basse lisse, sarrasinois dits « de rentraitures », avec les courtepointiers, couverturiers, coutiers et nôtrés.
+  cs: |-
+    Patentní listina Ludvíka XIV.[^1] potvrzující stanovy o 44 článcích a sloučení čalouníků {tapissiers} – tkalců vysokého a nízkého stavu {haute et basse lisse} [a] tkalců sarazénských koberců {sarrasinois}, zvaných „zapošívači“ {de rentraitures} – s prošívači přikrývek {courtepointiers}, pokrývkáři {couverturiers}, výrobci sypkovin {coutiers} a tkalci nostrez {nôtrés}.
+- typ: odstavec
+  de: Statuts de 1740, in-fol., p. 6; de 1756, p. 140.
+  cs: Statuts de 1740, in-fol., p. 6; de 1756, p. 140.
+- typ: odstavec
+  de: 1. Un seul apprenti pour six ans chez chaque maître.
+  cs: |-
+    1. U každého mistra {maître} [smí být] jen jeden učeň {apprenti} na šest let.
+- typ: odstavec
+  de: 2. Les six ans d'apprentissage ne seront jamais rachetés.
+  cs: 2. Šest let učení {apprentissage} nesmí být nikdy vykoupeno.
+- typ: odstavec
+  de: |-
+    3. Le brevet sera passé devant notaire, enregistré au bureau, puis le temps des six ans commencera à courir.
+  cs: |-
+    3. Učební smlouva {brevet} bude uzavřena před notářem [a] zapsána v úřadovně {bureau} [cechu]; teprve potom začne běžet doba šesti let.
+- typ: odstavec
+  de: |-
+    4. Après les six ans, il faudra encore trois ans de travail comme compagnon.
+  cs: |-
+    4. Po šesti letech bude třeba ještě tři roky pracovat jako tovaryš {compagnon}.
+- typ: odstavec
+  de: |-
+    5. Les enfants des apprentis ne seront pas considérés comme fils de maîtres.
+  cs: 5. Děti učňů nebudou považovány za syny mistrů.
+- typ: odstavec
+  de: 6. Défense de prendre apprenti sous le nom d'un autre maître.
+  cs: 6. Zákaz přijímat učně na jméno jiného mistra.
+- typ: odstavec
+  de: |-
+    7. Les fils de maîtres ne tiendront pas boutique avant l'âge de 20 ans.
+  cs: 7. Synové mistrů nesmějí vést krám {boutique} před dovršením 20 let.
+- typ: odstavec
+  de: |-
+    8. Les enfants nés avant la maîtrise de leur père devront faire le chef-d'œuvre.
+  cs: |-
+    8. Děti narozené před tím, než jejich otec získal mistrovské právo {maîtrise}, musejí zhotovit mistrovský kus {chef-d'œuvre}.
+- typ: odstavec
+  de: |-
+    9-10. Défense aux maîtres de louer leur maîtrise; aux veuves, de louer leur privilège;
+  cs: |-
+    9–10. Zákaz mistrům pronajímat své mistrovské právo [a] vdovám pronajímat své výsadní právo {privilège};
+- typ: odstavec
+  de: 11. De s'associer avec d'autres que des maîtres tapissiers.
+  cs: 11. [Zákaz] spolčovat se s jinými než s mistry čalouníky.
+- typ: odstavec
+  de: |-
+    12-13. Défense aux compagnons de province de travailler sans lettres des gardes; aux maîtres, de les employer.
+  cs: |-
+    12–13. Zákaz tovaryšům z venkova {de province} pracovat bez listu od strážců {gardes} [a] mistrům je zaměstnávat.
+- typ: odstavec
+  de: |-
+    14. Défense aux tapissiers d'Aubusson de vendre d'autres tapisseries que celles de leurs fabriques.
+  cs: |-
+    14. Zákaz čalouníkům z Aubussonu prodávat jiné tapiserie {tapisseries} než ty, které pocházejí z jejich dílen {fabriques}.
+- typ: odstavec
+  de: |-
+    15. On n'emploiera que du grand teint pour la teinture des tapisseries.
+  cs: |-
+    15. K barvení tapiserií se bude užívat jen stálého barvení {grand teint}[^2].
+- typ: odstavec
+  de: 16. Élection, chaque année, de trois des douze petits jurés.
+  cs: 16. Každoroční volba tří z dvanácti malých přísežných {petits jurés}.
+- typ: odstavec
+  de: |-
+    17. Chaque garde présentera la liste de son corps, soit 3 haute-lissiers, 6 courtepointiers, 3 couverturiers.
+  cs: |-
+    17. Každý strážce {garde} předloží seznam [kandidátů] svého sboru {corps}, totiž 3 tkalce vysokého stavu {haute-lissiers}, 6 prošívačů přikrývek [a] 3 pokrývkáře.
+- typ: odstavec
+  de: 18. Les douze petits jurés resteront en fonction pendant deux ans.
+  cs: 18. Dvanáct malých přísežných zůstane v úřadu dva roky.
+- typ: odstavec
+  de: |-
+    pardevant le procureur du Roi en la manière accoustumée, sanz que les petits jurez puissent aller en visite chez les maistres de la communauté ny ceux des autres communautés, mais seulement saisir chez les colporteurs, chambrelans et autres personnes sans qualité. » (Collection Lamoignon, t. XXV, fol. 136. — Recueil des tapissiers, p. 194.)
+  cs: |-
+    před královským prokurátorem {procureur du Roi} obvyklým způsobem, aniž by malí přísežní {petits jurez} směli chodit na prohlídky k mistrům cechu ani k mistrům jiných cechů; smějí jen zabavovat [zboží] u podomních obchodníků {colporteurs}, fušerů {chambrelans}[^3] a jiných osob bez kvalifikace {sans qualité}.“ (Collection Lamoignon, t. XXV, fol. 136. — Recueil des tapissiers, p. 194.)[^4]
+- typ: odstavec
+  de: |-
+    1718, 5 février. — Arrêt du Parlement ordonnant aux tapissiers de faire marquer et visiter les tapisseries de haute et basse lisse, de Bergame et de point de Hongrie, et de payer les droits dus à la communauté. (Recueil de 1740, p. 27.)
+  cs: |-
+    1718, 5. února. — Nález parlamentu {arrêt du Parlement}, který čalouníkům nařizuje dávat označit a prohlédnout tapiserie vysokého a nízkého stavu, bergamské {de Bergame} a vyšívané maďarským stehem {de point de Hongrie}[^5] a platit poplatky {droits} náležející cechu. (Recueil de 1740, p. 27.)
+poznamky:
+- n: 1
+  text: |-
+    Tak v tisku. V březnu 1719 vládl Ludvík XV. (Ludvík XIV. zemřel 1. září 1715); jde o chybu předlohy, správně má být Ludvík XV.
+- n: 2
+  text: |-
+    Grand teint (bon teint) – „velké“, tj. stálé barvení kvalitními barvivy (mořena, indigo, košenila ap.), odolné vůči světlu a praní; protikladem je „malé“ barvení (petit teint) méně stálými barvivy. Barvíři se podle toho dělili na barvíře „velkého“ a „malého“ barvení.
+- n: 3
+  text: |-
+    Chambrelan – nepovolený řemeslník, který bez mistrovského práva pracoval potají ve svém pokoji (chambre) a obcházel tak cechovní předpisy; český fušer.
+- n: 4
+  text: |-
+    Tento a následující odstavec jsou pokračováním soupisu aktů v poznámce pod čarou (1) ze s. 716–718 (dokončení policejního rozhodnutí z 9. srpna 1712 o volbě malých přísežných); sazba je ve dvou sloupcích. Hlavní text nahoře je závěr patentní listiny z července 1636 (listina XIII) a začátek listiny XIV (výtah stanov z roku 1719), který pokračuje na s. 720.
+- n: 5
+  text: |-
+    Point de Hongrie (maďarský steh, též florentinský steh, bargello) – vyšívání vlnou na kanavě svislými stehy různé délky, které tvoří lomené, plamenovité vzory; užívalo se ho zejména na potahy nábytku a čalounění. O bergamské tapiserii viz s. 712.

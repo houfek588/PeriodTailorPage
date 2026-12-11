@@ -1,0 +1,33 @@
+id: '092'
+list: '092'
+strana: verso
+sken: 127
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    aucunement sur ce partie contre lesdiz exposans ou aucuns d'eulx, sur ces choses ne aucunes d'icelles. Et afin que ce soit ferme & estable chose à tousjours, Nous avons fait mectre nostre Seel à ces présentes: sauf en autres choses nostre droit, & l'autruy en toutes.
+  cs: |-
+    v této věci nijak nestavěli jako strana proti uvedeným předkladatelům {exposans} nebo některým z nich, ať v těchto věcech, nebo v kterékoli z nich. A aby to bylo pevné a stálé navždy, dali jsme k této listině připojit svou pečeť, s výhradou našeho práva v jiných věcech a práva kohokoli jiného ve všech.
+- typ: odstavec
+  de: |-
+    Donné à Paris, ou mois d'Aoust, l'an de grace mil CCCC & cinq, & de nostre ᵃ le XXV.ᵉ
+  cs: |-
+    Dáno v Paříži v měsíci srpnu léta Páně 1405, našeho ᵃ [kralování] 25.
+- typ: odstavec
+  de: Ainsi signé. Par le Roy, en son Conseil. NEAUVILLE. (c)
+  cs: Tak podepsáno. Z rozkazu krále, v jeho radě. NEAUVILLE. (c)
+- typ: odstavec
+  de: ᵃ Regne. 2.ᵉ & 3.ᵉ copies.
+  cs: ᵃ Regne [kralování; slovo v tisku chybí] – 2. a 3. opis.
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: |-
+    (c) Dans le Registre intitulé, Livre jaune petit du Châtelet de Paris, on trouve la suite d'autres Lettres, datées aussi du mois d'Août 1405. & signées aussi Neauville: mais cette suite n'est autre chose que celle des Lettres de Charles VII. du mois d'Octobre 1441. qui vidiment & confirment celles de Charles VI. Cette fin des Lettres de Charles VII. avec la véritable date, suit immédiatement dans le Registre cette première suite mal datée de 1405. Cette faute ne se trouve point dans le Registre des Bannières.
+  cs: |-
+    (c) V registru nazvaném Livre jaune petit du Châtelet de Paris následuje závěr jiné listiny, datovaný rovněž v měsíci srpnu 1405 a podepsaný rovněž Neauvillem; tento závěr však není nic jiného než závěr listiny Karla VII. z měsíce října 1441, která listinu Karla VI. pojímá do vidimusu {vidiment} a potvrzuje. Tento závěr listiny Karla VII. se skutečným datem následuje v registru bezprostředně za oním prvním závěrem, chybně datovaným rokem 1405. V Registre des Bannières se tato chyba nevyskytuje.

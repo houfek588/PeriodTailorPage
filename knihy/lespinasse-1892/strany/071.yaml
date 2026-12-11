@@ -1,0 +1,41 @@
+id: '071'
+list: '71'
+strana: recto
+sken: 83
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    lesdites vingt-quatre heures, après qu'ils en auront esté advertiz, pourront les marchands par la permission de nostre prevost de Paris ycelle faire visiter par deux bacheliers du mestier qui en feront pareille visitation, essay et rapport que lesdits jurez, et si payeront les jurez les domaiges et interets soufferts par les marchands, par faute d'avoir fait la visitation dedanz ledit temps, s'ils n'avoient legitime empeschement, duquel il fust aparu à nostredit prevost.
+  cs: |-
+    řečených dvaceti čtyř hodin poté, co o tom byli zpraveni, mohou kupci se svolením našeho pařížského prévôta {prevost de Paris} dát je prohlédnout dvěma bakalářům {bacheliers} řemesla {mestier}, kteří provedou stejnou prohlídku {visitation}, zkoušku ryzosti {essay} a hlášení jako řečení přísežní {jurez}; a přísežní pak zaplatí škody a ztráty, které kupci utrpěli tím, že prohlídka nebyla v řečené lhůtě vykonána, ledaže by měli zákonnou překážku, která by byla našemu řečenému prévôtovi prokázána.
+- typ: odstavec
+  de: |-
+    6. Ne pourront aussy les merciers et aultres marchands demeurans et tenans boutique en ceste ville de Paris et faulxbourgs d'ycelle, en boutique ou en chambre, vendre or et argent traict, tant fin que faulx, fillé et non fillé, qu'ils auront achaté ailleurs et hors ceste dicte ville, que premièrement il n'ait esté veu et visité, et d'icelluy fait essay par lesdits jurez et par eulx marqué des marques dudit mestier, c'est assavoir l'or et l'argent fin de la bonne marque, et le faulx de la faulse marque, sur les peines susdites, nonobstant les ordonnances et aultres privilleiges quelconques que pourront alleguer lesdits merciers et aultres marchands avoir obtenus de nous et de nos predecesseurs, et le droit de justice que pourroient pretendre quelconques aultres hauts justiciers, dedans les fins et limites de leurs territoires, soit de la ville, faulxbourgs ou banlieue d'ycelle, auxquels nous avons desrogé et desrogeons par l'effet de ces presentes, pour les faultes et abbuz qui s'y peuvent commettre en consequence de la matière.
+  cs: |-
+    6. Rovněž kramáři {merciers} a jiní kupci, kteří bydlí a mají krám {boutique} v tomto městě Paříži a na jeho předměstích, ať v krámě, nebo v soukromé světnici {en chambre}, nesmějí prodávat tažené zlato a stříbro {or et argent traict}, ryzí i nepravé, předené i nepředené {fillé et non fillé}, které nakoupili jinde a mimo toto řečené město, dokud nebude nejprve řečenými přísežnými shlédnuto a prohlédnuto, podrobeno zkoušce ryzosti a jimi označeno značkami řečeného řemesla, totiž ryzí zlato a stříbro dobrou značkou {bonne marque} a nepravé nepravou značkou {faulse marque}, pod výše uvedenými tresty; a to bez ohledu na nařízení {ordonnances} a jakékoli jiné výsady {privilleiges}, o nichž by řečení kramáři a jiní kupci mohli tvrdit, že je obdrželi od nás a od našich předchůdců, a na soudní pravomoc {droit de justice}, kterou by si mohli nárokovat jacíkoli jiní nositelé vrchní soudní moci {hauts justiciers} v hranicích a mezích svých území, ať ve městě, na předměstích, nebo v předměstském okrsku {banlieue} [Paříže]; to vše jsme zrušili a účinkem této listiny rušíme kvůli chybám a zlořádům {abbuz}, které se v této věci mohou páchat.[^1]
+- typ: odstavec
+  de: |-
+    7. Et quand à l'or et l'argent qu'ils auroient achapté en ceste ville, soit des maistres ou aultres marchands, ne le pourront revendre, s'il n'est marqué desdictes marques, sur les peines susdites.
+  cs: |-
+    7. A pokud jde o zlato a stříbro, které by koupili v tomto městě, ať od mistrů {maistres}, nebo od jiných kupců, nesmějí je dále prodávat, není-li označeno řečenými značkami, pod výše uvedenými tresty.
+- typ: odstavec
+  de: |-
+    8. Et pour eviter qu'il ne se fasse tromperie oudit mestier et que personne n'y soit deçeu, auront les maistres dudit mestier chascun leurs marques separées, desquelles ils marqueront leurs ouvraiges, lesquels ils ne pourront vendre qu'ils ne soient marqués de leurs marques et qu'ils ne l'ayent faict contre-marquer par lesdiz jurez desdictes marques communes du mestier, par la forme dessusdite, sur lesdites peines. Lesquelles marques de maistres du mestier seront mises en ung grand coffre commung, duquel les jurez auront une clef et nostre procureur l'autre, pour à ycelles avoir recours quand besoing sera.
+  cs: |-
+    8. A aby se v řečeném řemesle nepáchal podvod a nikdo nebyl oklamán, bude mít každý z mistrů řečeného řemesla svou vlastní značku, kterou bude označovat své výrobky {ouvraiges}; ty nesmějí prodávat, dokud nebudou označeny jejich značkami a dokud je nedají řečeným přísežným kontrolně označit {contre-marquer} řečenými společnými značkami řemesla výše uvedeným způsobem, pod řečenými tresty. Tyto značky mistrů řemesla budou uloženy ve velké společné truhle, od níž budou mít jeden klíč přísežní a druhý náš prokurátor {procureur}, aby je bylo možné v případě potřeby nahlédnout [a porovnat].
+- typ: odstavec
+  de: |-
+    9. Et pour les causes susdites y aura oudit mestier deux marques, qui seront et demoureront entre les mains desdiz jurés, qui seront toutes differentes; et de l'une d'icelles qui sera appellée la bonne marque sera marqué tout l'or et l'argent traict fin, fillé et non fillé, qui sera fait ou admené, debité et vendu en ceste ville de Paris. Et de l'autre qui sera appellée la faulse marque, sera marqué tout l'or et l'argent faulx traict, fillé et non fillé, qui sera aussi faict, admené et estendu en cestedite ville, pour eviter auxdictes fraudes et abbuz.
+  cs: |-
+    9. A z výše uvedených důvodů budou v řečeném řemesle dvě značky, které budou a zůstanou v rukou řečených přísežných a budou od sebe zcela odlišné; jednou z nich, která se bude nazývat dobrá značka, bude označováno všechno ryzí tažené zlato a stříbro, předené i nepředené, které bude v tomto městě Paříži vyrobeno nebo do něj přivezeno, rozprodáváno a prodáno. A druhou, která se bude nazývat nepravá značka, bude označováno všechno nepravé tažené zlato a stříbro, předené i nepředené, které bude v tomto řečeném městě rovněž vyrobeno, do něj přivezeno a uváděno do oběhu {estendu}, aby se předešlo řečeným podvodům a zlořádům.
+- typ: odstavec
+  de: |-
+    10. Et pour ce que ledit or et argent, tant fillé que non fillé, tant fin que faulx, se vend ordinairement en bobines, seront lesdits maistres et autres qui en vendront en bobines, en ladicte ville et faulxbourgs, tenus de marquer sur icelles
+  cs: |-
+    10. A protože se řečené zlato a stříbro, předené i nepředené, ryzí i nepravé, obvykle prodává na cívkách {bobines}, budou řečení mistři a jiní, kdo je budou na cívkách prodávat v řečeném městě a na předměstích, povinni vyznačit na
+poznamky:
+- n: 1
+  text: Ustanovení míří hlavně na kramáře (merciers), kteří se odvolávali na své výsady k obchodu se vším zbožím, a na pány s vlastní soudní pravomocí (hauts justiciers – např. církevní instituce s územím v Paříži a okolí), u nichž mohli řemeslníci a kupci unikat dozoru cechu. Král tyto výsady pro obchod se zlatou a stříbrnou nití výslovně ruší (desroger).

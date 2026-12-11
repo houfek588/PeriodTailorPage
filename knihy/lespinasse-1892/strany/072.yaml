@@ -1,0 +1,58 @@
+id: '072'
+list: '72'
+strana: verso
+sken: 84
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    bobines le poix du bois, pour plus facilement congnoistre la deduction qui se devra faire sur ledit or et argent, sur peine de dix livres parisis d'amende et confiscation de la marchandise.
+  cs: |-
+    těchto cívkách {bobines} váhu dřeva, aby se snáze poznalo, kolik je třeba od řečeného zlata a stříbra odečíst, pod pokutou {amende} deseti pařížských liber {livres parisis} a zabavení {confiscation} zboží.
+- typ: odstavec
+  de: |-
+    11. Et pour ce qu'il se trouve plusieurs marchans et aultres besongnans dudit mestier, qui exposent en vente dudit or et argent qui n'est pareil dedanz que dehors, et dedans faulx et desloyal et pardessus couvert d'or et d'argent fin, est prohibé et deffendu à tous ouvriers dudit mestier et tous aultres marchands, de quelque qualité et condition qu'ils soient, de ne faire ou faire faire, vendre ou faire vendre or et argent traict fillé et non fillé, s'il n'est du tout fin ou du tout faulx, et pareil dedanz que dehors, et non meslé de fines et fausses matières, et aussy de ne vendre le faulx or et argent pour le fin, sur peine de confiscation desdictes denrées et d'amende arbitraire.
+  cs: |-
+    11. A protože se najde mnoho kupců a jiných, kdo v řečeném řemesle {mestier} pracují, kteří vystavují na prodej takové zlato a stříbro, jež není uvnitř stejné jako navrchu, nýbrž je uvnitř nepravé a nepoctivé a navrchu pokryté ryzím zlatem a stříbrem, zakazuje se a zapovídá všem dělníkům {ouvriers} řečeného řemesla a všem jiným kupcům, ať jsou jakéhokoli postavení a stavu, vyrábět nebo dávat vyrábět, prodávat nebo dávat prodávat tažené zlato a stříbro {or et argent traict}, předené i nepředené, není-li zcela ryzí, nebo zcela nepravé a uvnitř stejné jako navrchu a nesmíšené z ryzích a nepravých látek; a rovněž prodávat nepravé zlato a stříbro za ryzí, pod trestem zabavení řečeného zboží a pokuty podle uvážení {amende arbitraire}.
+- typ: odstavec
+  de: |-
+    12. Et pour eviter à toutes frauldes et abbuz qui se pourroient commectre auxdits ouvraiges, et que les ouvriers saichent à quel titre ils devront besongner, ne pourront lesdits maistres en or et argent traict fin, fillé et non fillé, employer aultre or et argent que le plus fin, c'est assavoir l'or à vingt quatre karats, et l'argent à onze deniers vingt deux grains fin (1), aultrement dit de la couppelle (2), sur pareilles peynes que dessus; et à ceste fin seront lesdits jurez tenus de faire essay sommairement de toutes les marchandises qu'ils visiteront, tant des maistres de ceste ville que des marchands forains, et de marquer celles qu'ils trouveront revenir à ce tiltre de la bonne marque; et des aultres qui ne reviendront audit tiltre et qui auroient esté faites ou exposées pour bonnes et fines, en faire rapport en la chambre dudit procureur du Roy, pour après estre ordonné de la confiscation et peine contre les delinquans, ainsi que dessus est dict.
+  cs: |-
+    12. A aby se předešlo všem podvodům a zlořádům, které by se při řečených výrobcích mohly páchat, a aby dělníci věděli, v jaké ryzosti {titre} mají pracovat, nesmějí řečení mistři {maistres} [pracující] s ryzím taženým zlatem a stříbrem, předeným i nepředeným, užívat jiného zlata a stříbra než toho nejryzejšího, totiž zlata o dvaceti čtyřech karátech {karats} a stříbra o ryzosti jedenácti denárů {deniers} a dvaceti dvou grénů {grains} (1), jinak řečeno kupelového {de la couppelle} (2), pod stejnými tresty jako výše; a k tomu účelu budou řečení přísežní {jurez} povinni provést zběžnou zkoušku ryzosti {essay} všeho zboží, které budou prohlížet, jak mistrů tohoto města, tak přespolních kupců {marchands forains}, a to, které shledají odpovídajícím této ryzosti, označit dobrou značkou {bonne marque}; a o ostatním, které řečené ryzosti neodpovídá a bylo by zhotoveno nebo vystaveno [na prodej] jako dobré a ryzí, podat hlášení v komoře řečeného královského prokurátora {procureur du Roy}, aby pak bylo rozhodnuto o zabavení a trestu proti provinilcům, jak je řečeno výše.[^1]
+- typ: odstavec
+  de: |-
+    13. Et pour ces causes est très expressement inhibé et deffendu auxdiz jurés de ne marquer aulcunes marchandises dudit estat, soit qu'elles ayent esté faictes en ceste ville ou qu'elles ayent esté apportées de dehors par marchands forains, pour fines et de la bonne marque, si elles ne reviennent à ce tiltre, sous peyne de privation de leurs statuz et amende arbitraire.
+  cs: |-
+    13. A z těchto důvodů se řečeným přísežným co nejvýslovněji zakazuje a zapovídá označovat jako ryzí a dobrou značkou jakékoli zboží řečeného řemesla {estat}, ať bylo zhotoveno v tomto městě, nebo přivezeno zvenčí přespolními kupci, neodpovídá-li této ryzosti, pod trestem ztráty jejich úřadu[^2] a pokuty podle uvážení.
+- typ: odstavec
+  de: |-
+    14. Quiconque vouldra estre reçeu et passer maistre oudit mestier, estre le pourra s'il est idoyne et sufisant, et pour congnoistre de sa sufisance sera tenu de faire chef-d'œuvre, tel qu'il lui sera ordonné par lesdits jurez, et si sera par eulx (3) examiné sur les matières, façons, allois et autres choses concernant ledit mestier.
+  cs: |-
+    14. Kdokoli bude chtít být přijat a stát se mistrem v řečeném řemesle, bude jím moci být, je-li schopný a způsobilý {sufisant}; a aby se poznala jeho způsobilost, bude povinen zhotovit mistrovský kus {chef-d'œuvre}, jaký mu řečení přísežní uloží, a bude jimi (3) též zkoušen z materiálů, způsobů zpracování {façons}, slitin {allois} a jiných věcí týkajících se řečeného řemesla.
+- typ: odstavec
+  de: |-
+    15. Et ou par l'examen et chef-d'œuvre il se trouve sufisant, sera par lesdiz jurez rapporté dedanz vingt-quatre heures après, par devant nostredit procureur
+  cs: |-
+    15. A shledá-li se na základě zkoušky a mistrovského kusu způsobilým, oznámí to řečení přísežní do dvaceti čtyř hodin našemu řečenému prokurátorovi
+- typ: odstavec
+  de: |-
+    (1) L'or à vingt-quatre carats a un quart de carat de remède et l'argent à douze deniers a quatre grains de remède. Cet article 12 forme les articles 13 et 14 de 1557.
+  cs: |-
+    (1) Zlato o dvaceti čtyřech karátech má přípustnou odchylku {remède} čtvrt karátu a stříbro o dvanácti denárech přípustnou odchylku čtyř grénů. Tento článek 12 tvoří v textu z roku 1557 články 13 a 14.
+- typ: odstavec
+  de: (2) La coupelle et le touchau sont les deux procédés pour éprouver l'or fin.
+  cs: (2) Kupelace {coupelle} a zkouška prubířskými jehlami {touchau} jsou dva způsoby, jimiž se zkouší ryzí zlato.[^3]
+- typ: odstavec
+  de: |-
+    (3) «Par ladite Cour» (art. 16 de 1557). Ces articles 14 et 15 forment le seul article 16 de 1557.
+  cs: |-
+    (3) „Par ladite Cour“ (řečeným soudem) (čl. 16 z roku 1557). Tyto články 14 a 15 tvoří v textu z roku 1557 jediný článek 16.
+poznamky:
+- n: 1
+  text: Ryzost stříbra 11 denárů 22 grénů znamená 286/288 čistého stříbra (12 denárů po 24 grénech = 288 grénů), tedy asi 993 tisícin; podle pozn. (1) editora leží v povolené odchylce od ryzího stříbra (12 denárů). Ryzost zlata 24 karátů je čisté zlato. Kupelové stříbro (argent de coupelle) je stříbro přečištěné kupelací, tj. tavením s olovem v kostní kupele, při němž se neušlechtilé kovy oxidují a odstraní.
+- n: 2
+  text: V originále „privation de leurs statuz“; slovo statuz (jinde „stanovy“) zde podle smyslu znamená postavení či úřad (estats) přísežných, nikoli stanovy.
+- n: 3
+  text: Touchau (toucheau) – sada prubířských jehel ze slitin o známé ryzosti; jejich čárka na prubířském kameni se porovnávala s čárkou zkoušeného kovu. Kupelace byla přesná, ale ničila vzorek, zkouška na kameni byla rychlá a nedestruktivní.

@@ -1,0 +1,66 @@
+id: '165'
+list: '165'
+strana: recto
+sken: 177
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    restreintes. Les procédés d'exécution, malgré les styles de chaque époque, n'ont guère varié, et les quelques détails techniques donnés en 1292 et 1316 s'accordent avec ceux de 1551 et de 1704, beaucoup plus développés.
+  cs: |-
+    nejužších. Pracovní postupy se navzdory stylům jednotlivých dob téměř neměnily a několik technických podrobností uvedených v letech 1292 a 1316 se shoduje s mnohem podrobnějšími údaji z let 1551 a 1704.
+- typ: odstavec
+  de: |-
+    Le chef-d'œuvre consistait dans le principe en une broderie d'or nué d'un personnage entier, ce qui demandait deux mois de travail et une dépense considérable. Le travail est limité à trois semaines en 1551; puis dans les statuts de 1648 il est réduit par raison d'économie à une tête en or nué, «un pourtraict a faire en huict jours», à la condition de payer un droit de 100 livres à la boîte et de laisser le chef-d'œuvre ou une somme de 15 livres à la confrérie. L'expérience pour les fils de maîtres se bornait à l'exécution de quatre fleurs de lis en or de Milan.
+  cs: |-
+    Mistrovský kus {chef-d'œuvre} spočíval původně ve výšivce celé postavy ve stínovaném zlatě {or nué}, což vyžadovalo dva měsíce práce a značný náklad. Roku 1551 je práce omezena na tři týdny; stanovy {statuts} z roku 1648 ji pak z úsporných důvodů zmenšují na hlavu ve stínovaném zlatě, „portrét, který se má zhotovit za osm dní“, pod podmínkou, že [uchazeč] zaplatí do pokladnice {boîte} poplatek 100 liber {livres} a mistrovský kus nebo částku 15 liber přenechá bratrstvu {confrérie}. Zkouška {expérience} pro syny mistrů se omezovala na zhotovení čtyř lilií z milánského zlata.
+- typ: odstavec
+  de: |-
+    Les statuts de 1704 réduisent le nombre des maîtres brodeurs à deux cents; c'est à peu près celui des noms déjà cités en 1292. Les brodeurs agissaient ainsi sous l'empire de la même idée de revenir à leur nombre ancien que nous avons déjà remarquée chez les orfèvres (1) : excellent moyen de conserver une bonne organisation intérieure et les traditions d'un art. L'extension nécessaire se produisait à volonté par le nombre illimité des compagnons et ouvriers travaillant chez les maîtres. Pour garantir le métier contre l'envahissement, la restriction de la maîtrise suffisait.
+  cs: |-
+    Stanovy z roku 1704 omezují počet mistrů {maîtres} vyšívačů {brodeurs} na dvě stě; to je přibližně počet jmen uvedených již roku 1292. Vyšívači tak jednali pod vlivem téže myšlenky návratu k dávnému počtu, jakou jsme již zaznamenali u zlatníků {orfèvres} (1): byl to vynikající prostředek, jak zachovat dobrou vnitřní organizaci a tradice umění. Potřebné rozšíření se dalo podle libosti zajistit neomezeným počtem tovaryšů {compagnons} a dělníků {ouvriers} pracujících u mistrů. K ochraně řemesla {métier} před přívalem nových mistrů stačilo omezit přístup k mistrovskému právu {maîtrise}.
+- typ: odstavec
+  de: |-
+    Ils furent peu chargés par les unions d'offices. Nous les voyons obtenir celle des jurés pour 7,000 livres et celle des inspecteurs en 1745 pour même somme. Ils durent aussi payer les autres, mais toutefois sans contracter d'emprunt; ils vendirent leur argenterie à la Monnaie et élevèrent les droits de maîtrise.
+  cs: |-
+    Připojováním úřadů {unions d'offices}[^1] byli zatíženi jen málo. Vidíme, že získali připojení úřadů přísežných {jurés} za 7 000 liber a roku 1745 úřadů inspektorů za stejnou částku. Museli zaplatit i za ostatní [úřady], avšak aniž by si vypůjčili; prodali své [cechovní] stříbro mincovně {Monnaie} a zvýšili poplatky za mistrovské právo.
+- typ: odstavec
+  de: |-
+    En 1776, leur communauté fut réunie à celle des passementiers-boutonniers avec un prix de maîtrise porté à 400 livres. Ils s'unirent enfin en 1784 aux tissutiers-rubaniers, entrant ainsi dans les Six Corps et centralisant dans un seul métier les ouvriers qui travaillaient l'or et la soie. Le préambule des lettres de Louis XVI, empreint du cachet de son époque, expose ces mêmes idées de concentration et d'agglomération de communautés qui dominaient depuis Turgot et dans lesquelles entraient les ouvriers, sans se douter, comme toujours, de leur influence néfaste sur l'avenir du système de l'association ouvrière.
+  cs: |-
+    Roku 1776 byl jejich cech {communauté} spojen s cechem prýmkařů-knoflíkářů {passementiers-boutonniers} a cena mistrovského práva byla zvýšena na 400 liber. Konečně se roku 1784 spojili se stužkaři {tissutiers-rubaniers}, čímž vstoupili mezi Šest sborů {Six Corps} a soustředili do jediného řemesla všechny dělníky {ouvriers}, kteří zpracovávali zlato a hedvábí. Úvod listiny {lettres} Ludvíka XVI., nesoucí pečeť své doby, vykládá tytéž myšlenky soustřeďování a slučování cechů, které převládaly od dob Turgota[^2] a k nimž se přidávali i dělníci, aniž by – jako vždy – tušili jejich zhoubný vliv na budoucnost systému řemeslnických sdružení.
+- typ: odstavec
+  de: |-
+    Les principales publications des statuts des brodeurs eurent lieu en 1719 et 1743 (2); il y avait encore diverses collections d'imprimés reliées sans pagination (3). Le jeton portant les armoiries du métier (4) fut frappé à l'occasion des statuts de 1704.
+  cs: |-
+    Hlavní vydání stanov vyšívačů vyšla v letech 1719 a 1743 (2); existovaly ještě různé sbírky tisků svázané bez stránkování (3). Žeton {jeton} s erbem řemesla (4) byl ražen u příležitosti stanov z roku 1704.
+- typ: odstavec
+  de: Cabinet de France et Collections de la Ville.
+  cs: Cabinet de France a sbírky města [Paříže].[^3]
+- typ: odstavec
+  de: |-
+    (1) Voyez ci-dessus, p. 38, dans la sentence de 1632, les moyens énergiques adoptés par les orfèvres pour revenir à leur nombre régulier de 300 maîtres dans Paris.
+  cs: |-
+    (1) Viz výše, s. 38, v rozhodnutí {sentence} z roku 1632, rázné prostředky, které zlatníci přijali, aby se vrátili ke svému řádnému počtu 300 mistrů v Paříži.
+- typ: odstavec
+  de: (2) Statuts des maîtres brodeurs, in-8°, Paris, Cuissard, 1719; — Paris, Josse, 1743.
+  cs: (2) Statuts des maîtres brodeurs, in-8°, Paris, Cuissard, 1719; — Paris, Josse, 1743.
+- typ: odstavec
+  de: (3) Entre autres dans la collection Rondonneau (Arch. nat., AD, XI, 14).
+  cs: (3) Mimo jiné ve sbírce Rondonneau (Arch. nat., AD, XI, 14).
+- typ: odstavec
+  de: |-
+    (4) Forgeais, dans ses nombreuses attributions fantaisistes, croit pouvoir rapporter aux brodeurs un plomb représentant d'un côté saint Louis sur un semis de fleurs de lis et un revers de même semis avec un pal fleurdelisé. La présence des trois fleurs de lis dans les armoiries des brodeurs ne saurait autoriser à leur appliquer tous les plombs qui en contiennent.
+  cs: |-
+    (4) Forgeais se ve svých četných fantastických připisováních domnívá, že může vyšívačům přisoudit olověnou známku {plomb}[^4], která na jedné straně představuje svatého Ludvíka na poli posetém liliemi a na rubu totéž posetí s liliovým kůlem {pal fleurdelisé}. Výskyt tří lilií v erbu vyšívačů však neopravňuje k tomu, aby se jim připisovaly všechny olověné známky, na nichž lilie jsou.
+poznamky:
+- n: 1
+  text: Union d'offices – připojení (vykoupení) prodejných úřadů, které koruna z fiskálních důvodů zřizovala (přísežní, inspektoři přísežných, revizoři účtů aj.), k cechu za zaplacení stanovené částky; cech si na ni často musel vypůjčit a splácel ji ze zvýšených poplatků.
+- n: 2
+  text: Anne Robert Jacques Turgot, generální kontrolor financí Ludvíka XVI., zrušil ediktem z února 1776 pařížské cechy; po jeho pádu byly cechy ediktem ze srpna 1776 obnoveny, ale v menším počtu a sloučené do větších celků.
+- n: 3
+  text: Mezi posledním odstavcem a poznámkami pod čarou je v tisku vyobrazen žeton cechu z roku 1704 (lícem a rubem; v edici bez samostatného výřezu). Líc – oválný štít s erbem cechu (břevno, nad ním dvě lilie, pod ním jedna) v rozvilinové kartuši, opis MARCHANDS BRODEURS CHASUBLIERS („kupci vyšívači a výrobci kasulí“). Rub – slunce s lidskou tváří vysílající paprsky nad zahradou s květinovými záhony, opis SANS VOUS IE NE PUIS VIVRE („Bez vás nemohu žít“), v exergu letopočet 1704. Popisek „Cabinet de France“ označuje mincovní kabinet Národní knihovny.
+- n: 4
+  text: Arthur Forgeais (1822–1878) vydal soubor olověných známek a odznaků (plombs historiés) nalezených v Seině v Paříži a připisoval je často bez dostatečných důvodů jednotlivým cechům a bratrstvům.

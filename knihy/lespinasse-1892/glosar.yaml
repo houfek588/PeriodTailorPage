@@ -1,0 +1,66 @@
+# Knižní výjimky glosáře – Lespinasse, Les métiers et corporations de la ville de Paris II (1892).
+# Přepisy sdílených hesel platí jen pro tuto knihu (viz nastroje/glosar_io.py, vrstva 3).
+hesla:
+- id: kabatecnik
+  cs: kabátcář
+  hledat:
+  - \bkabátcář\w*
+  pozn: Pourpointier, doubletier – pařížský řemeslník šijící kabátce (pourpoints, doublets), od roku 1655 spojený s krejčími.
+- id: cepec
+  tvary: [coëffe, coiffe]
+  nahradit_tvary: true
+- id: cepice
+  cs: čepice
+  kategorie: odevy
+  tvary: [bonnet, bonnets]
+  pozn: Bonnet – pletená nebo valchovaná čepice; bonnetier = čepičář (pletař čepic a punčoch).
+- id: pasek
+  vynechat: true
+- id: opasek
+  cs: opasek
+  kategorie: dily
+  tvary: [ceinture, ceintures, saincture, sainctures]
+  pozn: Ceinture – opasek (pás) z kůže, látky nebo kovu; ceinturier = výrobce opasků.
+- id: saty
+  vynechat: true
+- id: roucho
+  tvary: [robe, robbe]
+- id: galanternik
+  cs: kramář
+  hledat:
+  - \bkramář\w*
+  tvary: [mercier, merciers, mercerot, marchans merciers, marchands merciers, marchand mercier]
+  nahradit_tvary: true
+  pozn: Mercier – pařížský kramář, obchodník s hedvábím, suknem, prýmky, galanterií a drobným zbožím; jeden ze Šesti sborů kupců.
+- id: kramarstvi
+  tvary: [mercerie, Corps de la mercerie, corps de la mercerie]
+# Rozhodnutí po překladu (2026-12-11): gardes = strážci (jurés = přísežní), bureau = úřadovna, poinçon = razidlo,
+# bourre = cupanina (u čalouníků; bourre de soie = hedvábný odpad).
+- id: prisezni
+  tvary: [juré, jurez, jurés, jurée, jurées, maistres jurez, maîtres jurés, maistre juré, jurés-gardes, gardes jurés]
+  nahradit_tvary: true
+- id: strazce
+  tvary: [garde, gardes, maistres et gardes, maîtres et gardes, maistres gardes, grand garde, grand-garde, gardes en charge, jurez et gardes, maistres jurez et gardes, gardes et jurez, jurés et gardes, maistres et gardes en charge]
+- id: strihaci-stul
+  vynechat: true
+- id: uradovna
+  tvary: [bureau, bureaux]
+- id: bodec
+  vynechat: true
+- id: razidlo
+  tvary: [poinçon, poinçons, poinsson]
+- id: hedvabny-odpad
+  tvary: [bourre de soie]
+  nahradit_tvary: true
+- id: cupanina
+  tvary: [bourre]
+- id: prymkar
+  tvary: [passementiers-boutonniers, passementier-boutonnier]
+- id: vysivac
+  tvary: [brodeurs-chasubliers, brodeur-chasublier]
+- id: tkanicar
+  tvary: [ferreurs d'aiguillettes, ferreur d'aiguillette]
+- id: tahac-zlata
+  tvary: [tireurs d'or]
+- id: tkanice
+  tvary: [esguillette, esguillettes]

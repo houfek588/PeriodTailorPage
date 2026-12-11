@@ -1,0 +1,45 @@
+id: '179'
+list: '179'
+strana: recto
+sken: 191
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    leur chef-d'œuvre à la confrairie, si mieux n'aiment pour icelluy chef-d'œuvre payer la somme de quinze livres (1).
+  cs: |-
+    ponechají svůj mistrovský kus {chef-d'œuvre} bratrstvu {confrairie}, nechtějí-li raději místo tohoto mistrovského kusu zaplatit částku patnácti liber {livres} (1).
+- typ: odstavec
+  de: |-
+    20. Item, lesdits maistres brodeurs chasubliers pourront enrichir toutes sortes de toille d'or et d'argent, velour plain, satin et autres estoffes, de toutes sortes de broderies. Et outre pourront couper et decoupper, egratigner, cizeler et razer toutes sortes de veloux et satin et tirer sur lesdits draps de soye, repincer, bouillonner, gauffrer et imprimer, à peyne contre chacun des contrevenans de soixante quinze livres d'amende (2).
+  cs: |-
+    20. Dále, uvedení mistři vyšívači a výrobci kasulí {maistres brodeurs chasubliers} smějí zdobit všemi druhy výšivek {broderies} všechny druhy zlatého a stříbrného plátna {toille d'or et d'argent}, hladkého sametu {velour plain}, atlasu {satin} a jiných látek {estoffes}. A kromě toho smějí stříhat a vystřihovat {decoupper}, rozrývat {egratigner}, cizelovat {cizeler}[^1] a stříhat vlas {razer} u všech druhů sametu a atlasu, vytahovat [nitě] {tirer} na těchto hedvábných látkách {draps de soye}, zaštipovat {repincer}, nabírat {bouillonner}, gaufrovat {gauffrer} a potiskovat {imprimer}, pod trestem pokuty {amende} sedmdesáti pěti liber pro každého, kdo by se proti tomu provinil (2).
+- typ: odstavec
+  de: |-
+    25. Item, que doresnavant les maistres de confrairie desdits brodeurs chasubliers rendront leurs comptes huictaine après leur sortie de ladite confrairie, pour le plus tard, pour eviter les incommoditez qui se pourroient ensuivre; et se rendront lesdits comptes en presence des maistres de ladite communaulté, qui seront mandés pour cet effect par le clerc d'icelle communaulté. Et pour entretenir le service qui se faict en ladite confrairie, chaque maistre sera tenu payer seize sols en deux fois; savoir huict sols à la S. Clair et huict sols à la purification de la Vierge (3).
+  cs: |-
+    25. Dále, napříště budou mistři bratrstva {maistres de confrairie} uvedených vyšívačů a výrobců kasulí skládat své účty nejpozději týden po svém odchodu [z úřadu] v bratrstvu, aby se předešlo nepříjemnostem, které by z toho mohly vzejít; a tyto účty budou skládat v přítomnosti mistrů uvedeného cechu {communaulté}, které k tomu svolá písař {clerc} cechu. A na udržování bohoslužby, která se v bratrstvu koná, bude každý mistr povinen platit šestnáct sou {sols} ve dvou splátkách, totiž osm sou na svátek sv. Clair[^2] a osm sou na svátek Očišťování Panny Marie (3).
+- typ: odstavec
+  de: |-
+    (1) 5. Tant que le nombre des maîtres ne sera pas réduit à deux cents pour Paris et les faubourgs, on ne prendra pas d'apprenti. Ensuite on n'en aura un que tous les dix ans. 6. Un maître ne pourra obliger qu'un seul fils ou fille de maître. 7. Défense de faire travailler hors de la maison. 8. Une veuve remariée à un brodeur ne pourra faire instruire ses enfants dans le métier. 9. Les veuves conserveront le métier, sauf second mariage en dehors. (Conf. art. 25 de 1551.) 10. Les compagnons étrangers ne travailleront que sur présentation de leur brevet d'apprentissage de six ans. 11. Défense aux maîtres et maîtresses de montrer les points de broderie dans les couvents ou maisons bourgeoises. 12. L'étranger, pour être reçu brodeur, devra être naturalisé. 13. Les veuves ne pourront que faire achever le service d'un apprenti. 14. Défense aux maîtres de s'associer avec un compagnon dans leur atelier; 15. De mettre le compagnon au travail sans certificat de sortie de chez un maître. 16. Les maîtres installés en lieux privilégiés seront déchus de la maîtrise. 17. Toutes marchandises foraines seront visitées par les jurés avant leur vente. 18. Les tailleurs, selliers, tapissiers n'auront pas le droit de faire de broderie. 19. Les brodeurs pourront vendre toutes sortes d'étoffes.
+  cs: |-
+    (1) 5. Dokud počet mistrů neklesne na dvě stě pro Paříž a předměstí, nebude se přijímat žádný učeň {apprenti}. Potom se smí mít jeden [učeň] jen jednou za deset let. 6. Mistr smí zavázat [do učení] jen jednoho syna nebo dceru mistra. 7. Zákaz dávat práci mimo dům. 8. Vdova, která se znovu provdá za vyšívače, nesmí dát své děti vyučit řemeslu {métier}. 9. Vdovy si ponechají řemeslo, pokud se znovu neprovdají mimo [řemeslo]. (Srov. čl. 25 z roku 1551.) 10. Cizí tovaryši {compagnons} budou pracovat jen po předložení své učební smlouvy {brevet d'apprentissage} na šest let. 11. Mistrům a mistryním {maîtresses} se zakazuje učit vyšívačským stehům v klášterech nebo v měšťanských domech. 12. Cizinec, aby mohl být přijat za vyšívače, musí být naturalizován. 13. Vdovy smějí jen nechat dokončit službu učně. 14. Mistrům se zakazuje spolčovat se ve své dílně s tovaryšem; 15. zaměstnat tovaryše bez osvědčení o odchodu od [předchozího] mistra. 16. Mistři usazení na privilegovaných místech {lieux privilégiés}[^3] ztrácejí mistrovské právo {maîtrise}. 17. Veškeré přespolní zboží {marchandises foraines} prohlédnou přísežní {jurés} před jeho prodejem. 18. Krejčí {tailleurs}, sedláři {selliers} a čalouníci {tapissiers} nemají právo vyšívat. 19. Vyšívači smějí prodávat všechny druhy látek {étoffes}.
+- typ: odstavec
+  de: |-
+    (2) 21. Il sera établi deux jurés chaque année le 3 février. 22. Il faudra dix ans de maîtrise pour être admis à la jurande. 23. Les jurés rendront leurs comptes dans la quinzaine de leur sortie de charge. 24. Chômage des dimanches et fêtes.
+  cs: |-
+    (2) 21. Každý rok 3. února budou ustanoveni dva přísežní. 22. K přijetí do přísežného úřadu {jurande} bude třeba deseti let mistrovství. 23. Přísežní složí účty do čtrnácti dnů po odchodu z úřadu. 24. Svěcení nedělí a svátků.
+- typ: odstavec
+  de: |-
+    (3) 26. Les affaires devront être traitées en présence de trente maîtres pour être exécutées. 27. Les statuts seront imprimés et adressés gratis à chaque maître. Les compagnons passés maîtres payeront l'exemplaire trois livres. 28. L'inventaire et le registre des titres sera fait et déposé dans le coffre à deux clefs de la communauté. 29. Tous les maîtres devront donner leur approbation pour les procès à engager. 30. Les maîtres des faubourgs seront reçus en présence d'un juré de Paris. 31 à 55. Qualité des ouvrages. D'après les statuts de 1567, reproduits en 1704 et donnés ci-dessous in-extenso. 56. Les maîtres qui ne payeront pas les droits ne seront pas mandés aux assemblées. 57. Les maîtres assemblés chez Pierre Boucher,
+  cs: |-
+    (3) 26. Záležitosti musejí být projednány v přítomnosti třiceti mistrů, aby mohly být provedeny. 27. Stanovy {statuts} budou vytištěny a zaslány zdarma každému mistru. Tovaryši, kteří se stanou mistry, zaplatí za výtisk tři libry. 28. Soupis a rejstřík {registre} listin bude pořízen a uložen v truhle cechu {communauté} na dva klíče. 29. K zahájení soudních sporů musejí dát souhlas všichni mistři. 30. Mistři z předměstí budou přijímáni v přítomnosti jednoho pařížského přísežného. 31 až 55. Jakost děl. Podle stanov z roku 1567, převzatých roku 1704 a otištěných níže v plném znění (in-extenso). 56. Mistři, kteří nezaplatí poplatky, nebudou zváni na shromáždění. 57. Mistři shromáždění u Pierra Bouchera,
+poznamky:
+- n: 1
+  text: Cizeler – „cizelovat“ samet, tj. vytvářet v něm vzor stříháním nebo vytahováním části vlasu (ciselé = samet s vzorem z řezaného a neřezaného vlasu); razer – stříhat (holit) vlas sametu; bouillonner – nabírat látku do buchtiček (bouillons); imprimer – potiskovat nebo vtlačovat vzor.
+- n: 2
+  text: Saint Clair (lat. Clarus) – světec, kterého si pařížští vyšívači zvolili za patrona (podle stanov z roku 1704 „saint Clair leur patron“); nezaměňovat se sv. Klárou (sainte Claire).
+- n: 3
+  text: Lieux privilégiés – místa vyňatá z pravomoci cechů a prévôta (např. ohrady klášterů a kapitul, Temple, předměstí Saint-Antoine), kde mohli řemeslníci pracovat bez mistrovského práva; mistr, který se tam přestěhoval, unikal cechovnímu dohledu.

@@ -62,6 +62,10 @@ hesla:
   hledat:
   - \bbalandr\w*
   pozn: Balandrán – volný svrchní plášť s rukávy (např. duchovních).
+- id: baldachyn
+  cs: baldachýn
+  kategorie: dily
+  pozn: Pavillon – závěs nad lůžkem zavěšený z jednoho bodu (stanového tvaru).
 - id: barchet
   cs: barchet
   kategorie: latky
@@ -113,11 +117,25 @@ hesla:
   cs: boucassin (druh bukramu)
   kategorie: latky
   pozn: Boucassin – naklížené, kalandrované a barvené plátno, druh bukramu.
+- id: boujon
+  cs: boujon (úřední míra a cejch sukna)
+  kategorie: miry
+  pozn: |-
+    Boujon – úřední míra (měřidlo) pro sukno a plátno a značka (cejch) přitištěná na zkontrolované kusy; boujonneur = úředník, který sukno měřil a značil. „Ville, Banlieue & Boujon“ = město, předměstský okrsek a obvod, kde platí tato míra.
 - id: bratrstvo
   cs: bratrstvo
   kategorie: remeslo
   pozn: |-
     Confrérie – náboženské bratrstvo řemesla s patronem, kaplí a pokladnou.
+- id: brusic-nuzek
+  cs: brusič postřihačských nůžek
+  kategorie: remeslo
+  pozn: |-
+    Esmouleur de grandes forces – brusič velkých nůžek, jimiž postřihači stříhali vlas sukna; v Paříži samostatný cech (stanovy 1407).
+- id: bujon
+  cs: bujon
+  kategorie: latky
+  pozn: Bouillon – silnější lesklá spirála z kovového drátku (výšivky).
 - id: bukram
   cs: bukram
   kategorie: latky
@@ -164,6 +182,10 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Laneur – česal vlas sukna bodlákem (štětkou z bodláků) před postřihováním.
+- id: cesana-vlna
+  cs: česaná vlna (estain)
+  kategorie: latky
+  pozn: Estain (estaim) – dlouhá česaná vlna (česanka) na osnovu.
 - id: cesky-plast
   cs: český plášť
   kategorie: odevy
@@ -178,6 +200,14 @@ hesla:
   cs: cípy
   kategorie: dily
   pozn: Chías – cípy (pruhy) na kápi smutečních a duchovních plášťů.
+- id: civilni-lieutenant
+  cs: civilní lieutenant
+  kategorie: osoby
+  pozn: |-
+    Lieutenant civil – soudce pařížského Châteletu pro civilní věci, zástupce prévôta; odlišit od policejního lieutenanta (od 1667).
+- id: civka
+  cs: cívka
+  kategorie: remeslo
 - id: clanek
   cs: článek
   kategorie: remeslo
@@ -195,6 +225,13 @@ hesla:
   cs: čtvrt (vary)
   kategorie: miry
   pozn: 'Quarta – čtvrtina vary = dlaň (12 prstů); pozor: quarto = díl oděvu.'
+- id: cupanina
+  cs: cupanina (vycpávková srst)
+  kategorie: latky
+  hledat:
+  - \bcupanin\w*
+  pozn: |-
+    Bourre – srst, chlupy a odpadní vlna užívané jako vycpávka (čalouníci, sedláři); odlišit od hedvábného odpadu (bourre de soie).
 - id: dalmatika
   cs: dalmatika
   kategorie: odevy
@@ -205,6 +242,15 @@ hesla:
   kategorie: latky
   hledat:
   - \bdamaš\w*
+- id: dan
+  cs: daň (imposition)
+  kategorie: remeslo
+  pozn: Imposition – daň z prodeje, typicky 12 denárů z libry.
+- id: davky
+  cs: dávky (aides)
+  kategorie: remeslo
+  pozn: |-
+    Aides – královské nepřímé daně z prodeje zboží (zavedené na válku), vybírané nájemci; spravovali je volení úředníci (Esleuz) a generální radové pro dávky.
 - id: deklarace
   cs: královská deklarace
   kategorie: remeslo
@@ -251,12 +297,18 @@ hesla:
   kategorie: odevy
   pozn: |-
     Grand habit – slavnostní dvorský oděv dam (šněrovačka, sukně dvorských šatů s vlečkou).
+- id: edikt
+  cs: edikt
+  kategorie: remeslo
 - id: etamin
   cs: etamín
   kategorie: latky
   hledat:
   - \betamín\w*
   pozn: Estameña – řídká vlněná tkanina z česané příze (řeholní oděvy).
+- id: filozel
+  cs: filozel (floretové hedvábí)
+  kategorie: latky
 - id: floret
   cs: floret (hedvábný odpad)
   kategorie: latky
@@ -265,6 +317,15 @@ hesla:
   kategorie: odevy
   pozn: |-
     Fraque – lehký, přiléhavější kabát s malým límcem, novinka 18. stol. (předchůdce fraku).
+- id: frank
+  cs: frank
+  kategorie: miry
+  pozn: |-
+    Franc – zlatá mince (frank) Jana II. a Karla V., v hodnotě 1 libry tourské.
+- id: frize
+  cs: frizé
+  kategorie: latky
+  pozn: Frison – kadeřavá (zkrucovaná) zlatá či stříbrná nit.
 - id: galanternik
   cs: galanterník (kramář)
   kategorie: remeslo
@@ -279,6 +340,11 @@ hesla:
   cs: galerilla
   kategorie: odevy
   pozn: Galerilla – krátký ženský svrchní šat; přesný význam nejistý.
+- id: gimpa
+  cs: gimpa (opředená šňůrka)
+  kategorie: latky
+  pozn: |-
+    Guipure – šňůrka opředená hedvábím nebo kovovou nití; také krajka z ní.
 - id: habit
   cs: hábit
   kategorie: odevy
@@ -302,6 +368,11 @@ hesla:
   kategorie: latky
   pozn: |-
     Bourre de soie – odpad z hedvábí, nekvalitní hedvábí; zakázaná vycpávka.
+- id: hladic
+  cs: hladič (sukna)
+  kategorie: remeslo
+  pozn: |-
+    Licheur – řemeslník, který sukno hladil a lisoval (kalandroval) po postřihu.
 - id: hladitko
   cs: hladítko
   kategorie: remeslo
@@ -315,11 +386,19 @@ hesla:
   kategorie: odevy
   pozn: |-
     Haut de chausses – horní část nohavic (od pasu ke kolenům), později samostatné krátké kalhoty.
+- id: hostinsky
+  cs: hostinský
+  kategorie: remeslo
 - id: hra-s-rakosy
   cs: hra s rákosovými kopími
   kategorie: remeslo
   pozn: |-
     Juego de cañas – jezdecká hra (turnaj) s rákosovými oštěpy maurského původu; pro ni se šily zvláštní šaty a čabraky.
+- id: hrivna
+  cs: hřivna (marc)
+  kategorie: miry
+  pozn: |-
+    Marc – hřivna, váhová jednotka (pařížská hřivna ≈ 245 g) pro drahé kovy; marc d'argent = hřivna stříbra.
 - id: hrube-sukno
   cs: hrubé sukno (sayal)
   kategorie: latky
@@ -334,6 +413,32 @@ hesla:
   cs: v jedné vrstvě
   kategorie: strih
   pozn: A vna hoja / senzilla – látka rozložená v jedné vrstvě (nepřeložená).
+- id: jehla
+  cs: jehla
+  kategorie: strih
+- id: jehlar
+  cs: jehlář
+  kategorie: remeslo
+  pozn: |-
+    Aiguillier – výrobce jehel; v Paříži spolu s šídláři (aiguilliers-aléniers).
+- id: jehlar-sidlar
+  cs: jehlář a šídlář
+  kategorie: remeslo
+- id: jircha
+  cs: jircha (bíle vydělaná kůže)
+  kategorie: latky
+  pozn: |-
+    Cuir de megis – kůže vydělaná na bílo kamencem a solí (jirchářsky), měkká a světlá; na rukavice, podšívky a kalhoty.
+- id: jirchar
+  cs: jirchář (mégissier)
+  kategorie: remeslo
+  pozn: |-
+    Mégissier – jirchář, vydělával ovčí, jehněčí a kozí kůže na bílo (kamencem); z kůží zároveň získával vlnu.
+- id: jircharstvi
+  cs: jirchářství
+  kategorie: remeslo
+  pozn: |-
+    Mégisserie – jirchářské řemeslo; v Paříži podle něj quai de la Mégisserie.
 - id: jupka
   cs: jupka (gipon)
   kategorie: odevy
@@ -399,6 +504,15 @@ hesla:
   cs: kanava
   kategorie: latky
   pozn: Canevas – pevné režné plátno, podklad šněrovaček.
+- id: kancelar-soudu
+  cs: soudní kancelář
+  kategorie: remeslo
+  pozn: Greffe – kancelář soudu, kde se vedly a ukládaly zápisy.
+- id: kanetila
+  cs: kanetila
+  kategorie: latky
+  pozn: |-
+    Cannetille – spirálově vinutý zlatý či stříbrný drátek na výšivky a prýmky.
 - id: kape
   cs: kápě
   kategorie: odevy
@@ -430,6 +544,15 @@ hesla:
   cs: kapuce
   kategorie: odevy
   pozn: Caperuza – samostatná kapuce (odlišná od kápě pláště, capilla).
+- id: kartisana
+  cs: kartisána
+  kategorie: latky
+  pozn: |-
+    Cartisane – pergamenová nebo kartonová destička ovinutá hedvábím či kovovou nití (vyšívání, prýmky).
+- id: kastelanie
+  cs: kastelánie
+  kategorie: mista
+  pozn: Chastellenie – správní a soudní obvod hradu (kastelána).
 - id: kastilie
   cs: Kastilie
   kategorie: mista
@@ -449,6 +572,9 @@ hesla:
   - \bkatalán\w*
   nepouzivat:
   - Katalánie
+- id: kauce
+  cs: kauce (záruka)
+  kategorie: remeslo
 - id: kazajka
   cs: kazajka (cuera)
   kategorie: odevy
@@ -458,6 +584,9 @@ hesla:
   cs: kersej
   kategorie: latky
   pozn: Carisea – kersej, hrubší vlněná keprová látka (angl. kersey).
+- id: klenotnik
+  cs: klenotník
+  kategorie: remeslo
 - id: klin
   cs: klín
   kategorie: dily
@@ -473,9 +602,28 @@ hesla:
 - id: klobucnik
   cs: kloboučník
   kategorie: remeslo
+- id: knoflik
+  cs: knoflík
+  kategorie: dily
+- id: knoflikar
+  cs: knoflíkář
+  kategorie: remeslo
+  pozn: Boutonnier – výrobce knoflíků (z nití, hedvábí, zlata, kovu).
 - id: knoflikova-dirka
   cs: knoflíková dírka
   kategorie: dily
+- id: koberec
+  cs: koberec
+  kategorie: latky
+- id: kolovrat
+  cs: kolovrat
+  kategorie: strih
+  pozn: Rouet – kolovrat na předení příze.
+- id: komnatni-souprava
+  cs: komnatní souprava
+  kategorie: dily
+  pozn: |-
+    Chambre – úplná souprava textilního vybavení komnaty (nebesa, závěsy, přikrývka, potahy).
 - id: komtur
   cs: komtur
   kategorie: osoby
@@ -483,6 +631,10 @@ hesla:
   cs: konšel
   kategorie: remeslo
   pozn: Eschevin – člen městské rady; v bratrstvech i jeho správce.
+- id: kontrapecet
+  cs: kontrapečeť
+  kategorie: remeslo
+  pozn: Contre-séel – menší pečeť přitištěná na rub velké pečeti.
 - id: korouhev
   cs: korouhev (cechovní)
   kategorie: remeslo
@@ -497,10 +649,21 @@ hesla:
   cs: kostice
   kategorie: dily
   pozn: Baleine – kostice (velrybí kost) k vyztužení šněrovaček a sukní.
+- id: kotec
+  cs: kotec (prodejní stánek)
+  kategorie: mista
+  pozn: Loge – dřevěný prodejní stánek (kotec) na jarmarku nebo v tržnici.
+- id: kotlar
+  cs: kotlář
+  kategorie: remeslo
 - id: koudel
   cs: koudel
   kategorie: latky
   pozn: Estoupes – koudel, odpad lnu a konopí; zakázaná vycpávka kabátců.
+- id: kozeluh
+  cs: koželuh
+  kategorie: remeslo
+  pozn: Tanneur – koželuh, vydělával hovězí a jiné silné kůže tříslem.
 - id: kozene-kalhoty
   cs: kožené kalhoty
   kategorie: odevy
@@ -517,6 +680,17 @@ hesla:
   kategorie: osoby
 - id: kram
   cs: krám (stánek)
+  kategorie: remeslo
+- id: kram-obchod
+  cs: krám (obchod)
+  kategorie: remeslo
+- id: kramarstvi
+  cs: kramářství (mercerie)
+  kategorie: remeslo
+  pozn: |-
+    Mercerie – obchod kramářů: hedvábné a vlněné zboží, prýmky, galanterie, drobné kovové zboží; jeden z Šesti sborů.
+- id: krame
+  cs: kramářské zboží
   kategorie: remeslo
 - id: kratka-vesta
   cs: krátká vesta (veston)
@@ -632,9 +806,17 @@ hesla:
   kategorie: odevy
   pozn: |-
     Marlota – volný svrchní šat maurského původu, nošený při hře s rákosovými kopími (juego de cañas).
+- id: matrace
+  cs: matrace
+  kategorie: dily
 - id: mesec
   cs: měšec
   kategorie: dily
+- id: mincovni-dvur
+  cs: mincovní dvůr (soud)
+  kategorie: remeslo
+  pozn: |-
+    Cour des monnaies – nejvyšší soud pro mince a drahé kovy, dohlížel na zlatníky a tahače zlata.
 - id: mistr
   cs: mistr
   kategorie: remeslo
@@ -673,6 +855,9 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Marchande de modes – obchodnice s módním zbožím (stuhy, krajky, pláštíky, čepce), původně manželky galanterníků.
+- id: mosaz
+  cs: mosaz
+  kategorie: latky
 - id: mykac
   cs: mykač
   kategorie: remeslo
@@ -708,6 +893,9 @@ hesla:
 - id: narizeni
   cs: nařízení
   kategorie: remeslo
+- id: narovnani
+  cs: narovnání (smír)
+  kategorie: remeslo
 - id: nastavek
   cs: nástavek (chanteau)
   kategorie: dily
@@ -716,6 +904,10 @@ hesla:
 - id: navlek-na-zerd
   cs: návlek na žerď
   kategorie: dily
+- id: nebesa
+  cs: nebesa (lůžka)
+  kategorie: dily
+  pozn: Ciel – vodorovná látková střecha nad lůžkem.
 - id: nesga
   cs: klín (nesga)
   kategorie: dily
@@ -746,6 +938,10 @@ hesla:
 - id: nohavickar
   cs: nohavičkář
   kategorie: remeslo
+- id: nuzky
+  cs: nůžky
+  kategorie: strih
+  pozn: Ciseaux – nůžky s čepem (krejčovské, kramářské zboží).
 - id: obchodnice-platnem
   cs: obchodnice s plátnem
   kategorie: remeslo
@@ -811,10 +1007,21 @@ hesla:
   cs: okruží
   kategorie: odevy
   pozn: Fraise – naškrobené skládané okruží 16.–17. stol.
+- id: ornatnik
+  cs: výrobce kasulí (chasublier)
+  kategorie: remeslo
+  hledat:
+  - \bvýrobc\w* kasulí
+  pozn: |-
+    Chasublier – výrobce mešních rouch (kasulí); v Paříži spolu s vyšívači (brodeurs-chasubliers).
 - id: osmina
   cs: osmina
   kategorie: miry
   pozn: Ochavo – osmina vary (6 prstů).
+- id: osnova
+  cs: osnova
+  kategorie: strih
+  pozn: Chaenne (chaîne) – podélné nitě tkaniny napjaté na stavu.
 - id: pacholek
   cs: pacholek (tovaryš)
   kategorie: remeslo
@@ -839,6 +1046,11 @@ hesla:
   cs: panýr
   kategorie: odevy
   pozn: Panier – vyztužená spodnice (koš) rozšiřující sukni do stran.
+- id: paprsek
+  cs: paprsek (tkalcovský)
+  kategorie: strih
+  pozn: |-
+    Roes (ros) – tkalcovský paprsek (hřeben), jímž prochází osnova a jímž se přirážel útek; v sv. VIII Secousse jsou paprsky i lames.
 - id: pasek
   cs: pásek
   kategorie: dily
@@ -866,6 +1078,10 @@ hesla:
 - id: peric
   cs: péřník (péřnice)
   kategorie: remeslo
+- id: perina
+  cs: peřina (cíchy)
+  kategorie: dily
+  pozn: Coute (coite) – peřina, plněný vak na lůžko.
 - id: pisar
   cs: písař
   kategorie: osoby
@@ -949,9 +1165,22 @@ hesla:
   cs: popelčina (menu vair)
   kategorie: latky
   pozn: Menu vair – kožešina ze zimních hřbetů veverek (popelic), šedobílá.
+- id: poplatky
+  cs: poplatky
+  kategorie: remeslo
+- id: porta
+  cs: porta (svazek nití osnovy)
+  kategorie: remeslo
+  pozn: |-
+    Portée – svazek (obvykle 80) nití osnovy; počet port udává hustotu látky.
 - id: postrihac
   cs: postřihač (sukna)
   kategorie: remeslo
+- id: postrihacske-nuzky
+  cs: postřihačské nůžky (forces)
+  kategorie: strih
+  pozn: |-
+    Forces – velké pérové nůžky bez čepu, jimiž postřihač stříhal vlas sukna; ciseaux jsou naproti tomu nůžky s čepem.
 - id: postroj
   cs: koňský postroj (čabraka)
   kategorie: odevy
@@ -963,6 +1192,10 @@ hesla:
 - id: pracovni-stul
   cs: pracovní stůl (ponk)
   kategorie: remeslo
+- id: pradlena
+  cs: přadlena, přadlák
+  kategorie: osoby
+  pozn: Filleresse / filleur – přadlena, přadlák (vlny, hedvábí).
 - id: prapor
   cs: prapor
   kategorie: odevy
@@ -971,6 +1204,9 @@ hesla:
 - id: pravo-remesla
   cs: právo řemesla (franchise)
   kategorie: remeslo
+- id: predmesti
+  cs: předměstí
+  kategorie: mista
 - id: predni-dil
   cs: přední díl
   kategorie: dily
@@ -1025,6 +1261,9 @@ hesla:
 - id: pridavny-prirez
   cs: přídavný přířez
   kategorie: dily
+- id: prikryvka
+  cs: přikrývka
+  kategorie: dily
 - id: prirez
   cs: přířez
   kategorie: dily
@@ -1048,6 +1287,14 @@ hesla:
 - id: prohlidka
   cs: prohlídka
   kategorie: remeslo
+- id: prosivac-prikryvek
+  cs: prošívač přikrývek
+  kategorie: remeslo
+  pozn: |-
+    Courtepointier / contrepointier – výrobce prošívaných přikrývek (courtepointes), od 1636 v cechu čalouníků.
+- id: prosivana-prikryvka
+  cs: prošívaná přikrývka
+  kategorie: dily
 - id: proti-vlasu
   cs: proti vlasu
   kategorie: strih
@@ -1122,6 +1369,13 @@ hesla:
   cs: ratin
   kategorie: latky
   pozn: Ratine – vlněné sukno s kudrnatým, česaným vlasem.
+- id: razidlo
+  cs: razidlo (puncovní značka)
+  kategorie: remeslo
+  hledat:
+  - \brazidl\w*
+  pozn: |-
+    Poinçon – razidlo mistra nebo cechu, kterým se značilo zboží; také otisk (punc).
 - id: redingot
   cs: redingot
   kategorie: odevy
@@ -1144,6 +1398,9 @@ hesla:
   cs: řemínek
   kategorie: dily
   pozn: Lanière – kožený řemínek k připnutí nohavic ke kabátci.
+- id: retizkar
+  cs: řetízkář
+  kategorie: remeslo
 - id: rimsky-sat
   cs: římský šat
   kategorie: odevy
@@ -1157,6 +1414,10 @@ hesla:
   kategorie: odevy
   pozn: |-
     Robe – ve středověkých stanovách dlouhý svrchní oděv mužů i žen (roucho); krejčí se zprvu nazývali tailleurs de robes.
+- id: rouno
+  cs: rouno
+  kategorie: latky
+  pozn: Toison – vlna ostříhaná z jedné ovce v celku.
 - id: rozhodnuti
   cs: rozhodnutí (rozsudek)
   kategorie: remeslo
@@ -1187,6 +1448,10 @@ hesla:
 - id: rysovatko
   cs: rýsovátko
   kategorie: remeslo
+- id: sajeta
+  cs: sajeta
+  kategorie: latky
+  pozn: Sayette – lehká vlněná (česaná) tkanina či příze.
 - id: samet
   cs: samet
   kategorie: latky
@@ -1215,6 +1480,9 @@ hesla:
   cs: kabát (sayo)
   kategorie: odevy
   pozn: Sayo – starší volný kabát se šosy, přes jubón.
+- id: sedlar
+  cs: sedlář
+  kategorie: remeslo
 - id: serz
   cs: serž
   kategorie: latky
@@ -1257,6 +1525,12 @@ hesla:
 - id: slavnostni-kape
   cs: kápě (capirón)
   kategorie: odevy
+- id: slevac
+  cs: slévač
+  kategorie: remeslo
+- id: sluzebnik
+  cs: služebník (čeledín)
+  kategorie: remeslo
 - id: snerovacka
   cs: šněrovačka
   kategorie: odevy
@@ -1278,6 +1552,9 @@ hesla:
   cs: snovat (osnovu)
   kategorie: strih
   pozn: Ourdir – navinout a připravit nitě osnovy před tkaním.
+- id: snura
+  cs: šňůra
+  kategorie: dily
 - id: snurka-ganse
   cs: šňůrka (ganse)
   kategorie: dily
@@ -1302,6 +1579,15 @@ hesla:
   kategorie: odevy
   pozn: |-
     Robe de Palais – dlouhý černý talár soudců a advokátů pařížského Paláce (parlamentu).
+- id: soudni-pecet
+  cs: soudní pečeť (séel aux causes)
+  kategorie: remeslo
+  pozn: |-
+    Séel aux causes – pečeť bailliage nebo prévôtství pro soudní a správní listiny.
+- id: soudni-sluha
+  cs: soudní sluha
+  kategorie: remeslo
+  pozn: Sergent – soudní sluha, vykonavatel soudních příkazů.
 - id: soudni-urednik
   cs: soudní úředník
   kategorie: remeslo
@@ -1319,6 +1605,17 @@ hesla:
   cs: špalík
   kategorie: remeslo
   pozn: Billot – dřevěný špalík, na kterém se švy rozklepávají a zplošťují.
+- id: spendlik
+  cs: špendlík
+  kategorie: strih
+- id: spendlikar
+  cs: špendlíkář
+  kategorie: remeslo
+  pozn: Épinglier – výrobce špendlíků z mosazného drátu.
+- id: spital
+  cs: špitál
+  kategorie: mista
+  pozn: Hospital – špitál, útulek pro chudé, nemocné a poutníky.
 - id: spodni-sukne
   cs: spodní sukně
   kategorie: odevy
@@ -1328,6 +1625,9 @@ hesla:
 - id: spravce-prevotstvi
   cs: správce pařížského prévôtství
   kategorie: osoby
+- id: stan
+  cs: stan
+  kategorie: dily
 - id: stanovena-sire
   cs: stanovená šíře
   kategorie: miry
@@ -1343,6 +1643,16 @@ hesla:
 - id: starsi-mistri
   cs: starší (mistři)
   kategorie: remeslo
+- id: stav-remesla
+  cs: stav (řemesla, obchodu)
+  kategorie: remeslo
+  pozn: |-
+    Estat – stav, řemeslo či obchod jako stavovská příslušnost („mistr řečeného stavu“).
+- id: stinovane-zlato
+  cs: stínované zlato (or nué)
+  kategorie: remeslo
+  pozn: |-
+    Or nué – vyšívací technika: zlaté nitě přešívané barevným hedvábím, takže vznikají stínované obrazy.
 - id: stopa
   cs: stopa
   kategorie: miry
@@ -1352,6 +1662,9 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Garde – strážce řemesla, volený dozorce cechu (v Normandii a Pikardii obvyklý název přísežných mistrů).
+- id: stribrohlav
+  cs: stříbrohlav
+  kategorie: latky
 - id: strih
   cs: střih (střihový plán)
   kategorie: strih
@@ -1421,6 +1734,11 @@ hesla:
   cs: svrchník (surtout)
   kategorie: odevy
   pozn: Surtout – volný svrchní kabát střihu justaucorpsu, nošený přes oblek.
+- id: sypkovina
+  cs: sypkovina (cvilink)
+  kategorie: latky
+  pozn: |-
+    Coutil – hustá keprová lněná nebo konopná tkanina na peřiny, matrace a podšívky.
 - id: tablas
   cs: přeložky (tablas)
   kategorie: dily
@@ -1429,6 +1747,11 @@ hesla:
   kategorie: latky
   hledat:
   - \btaft\w*
+- id: tahac-zlata
+  cs: tahač zlata (zlatého drátu)
+  kategorie: remeslo
+  pozn: |-
+    Tireur d'or – řemeslník, který táhl zlatý a stříbrný drát (or trait) pro zlaté nitě, výšivky a prýmky.
 - id: talar
   cs: talár
   kategorie: odevy
@@ -1440,16 +1763,44 @@ hesla:
   cs: tělo (délka těla)
   kategorie: dily
   pozn: Talle – délka a díl těla (od ramen k pasu).
+- id: tapiserie
+  cs: tapiserie
+  kategorie: latky
 - id: tasnar
   cs: tašnář
   kategorie: remeslo
 - id: tkadlec
   cs: tkadlec
   kategorie: remeslo
+- id: tkadlec-nostrez
+  cs: tkadlec nostrez
+  kategorie: remeslo
+  pozn: |-
+    Tapissier nostré – tkadlec drobných vlněných koberců a pokrývek („našinského“ díla).
 - id: tkadlec-platna
   cs: tkadlec plátna
   kategorie: remeslo
   pozn: Tisserand en linge – tkadlec lněného a konopného plátna (Rouen 1398).
+- id: tkadlec-sarazenskych-kobercu
+  cs: tkadlec sarazénských koberců
+  kategorie: remeslo
+  pozn: |-
+    Tapissier sarrasinois – tkadlec vlasových koberců „sarazénského“ (orientálního) typu.
+- id: tkadlec-vysokeho-stavu
+  cs: tkadlec vysokého stavu
+  kategorie: remeslo
+  pozn: |-
+    Tapissier de haute lisse – tkadlec tapisérií na vertikálním (vysokém) stavu.
+- id: tkadlec-zlatohlavu
+  cs: tkadlec zlatohlavu (a hedvábných látek)
+  kategorie: remeslo
+  pozn: |-
+    Ouvrier en draps d'or, d'argent et de soie – tkadlec zlatohlavu, stříbrohlavu a hedvábných látek (později velká hedvábnická obec).
+- id: tkanicar
+  cs: tkaničkář (okovávač tkanic)
+  kategorie: remeslo
+  pozn: |-
+    Aiguilletier – výrobce tkanic (aiguillettes) s kovovými hroty (ferrets).
 - id: tkanice
   cs: tkanice
   kategorie: dily
@@ -1511,6 +1862,13 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Office – královský prodejný úřad; v 17.–18. stol. stát vytvářel úřady přísežných a cechy je vykupovaly.
+- id: uradovna
+  cs: úřadovna (cechu)
+  kategorie: remeslo
+  hledat:
+  - \búřadovn\w*
+  pozn: |-
+    Bureau – cechovní úřadovna, kde zasedali strážci a kam se přinášelo zboží k prohlídce.
 - id: uredni-plast
   cs: úřední plášť
   kategorie: odevy
@@ -1519,10 +1877,18 @@ hesla:
 - id: usti-rukavu
   cs: ústí rukávu
   kategorie: dily
+- id: uvitaci-poplatek
+  cs: uvítací poplatek (bienvenue)
+  kategorie: remeslo
+  pozn: |-
+    Bienvenue – poplatek nebo útrata, kterou platil nový tovaryš či mistr při vstupu do řemesla; v Paříži 1406 převeden na bratrstvo krejčovských tovaryšů.
 - id: uzaverkovy-steh
   cs: uzávěrkový steh
   kategorie: strih
   pozn: Point de bride – uzávěrka (bride) na konci dírky nebo rozparku.
+- id: uzlova-snura
+  cs: uzlová šňůra
+  kategorie: dily
 - id: vackar
   cs: vačkář
   kategorie: remeslo
@@ -1545,6 +1911,11 @@ hesla:
   - loket
   pozn: |-
     Vara – délková míra; kastilská vara ≈ 83,6 cm, valencijská o dvanáctinu delší (12 valencijských = 13 kastilských), aragonská ≈ 77 cm. Dělí se na 4 dlaně (palmos) a 48 prstů.
+- id: velkoobchodnik
+  cs: velkoobchodník
+  kategorie: remeslo
+  pozn: |-
+    Grossier – velkoobchodník; v Paříži spolu s kramáři a klenotníky v sboru mercerie.
 - id: vesta
   cs: vesta
   kategorie: odevy
@@ -1567,6 +1938,11 @@ hesla:
   cs: volant
   kategorie: odevy
   pozn: Volant – lehký volný kabát bez podšívky (druh surtoutu).
+- id: voyer
+  cs: voyer (správce cest)
+  kategorie: osoby
+  pozn: |-
+    Voyer – městský nebo královský úředník pro cesty, ulice a stavby na nich (krámy, přístřešky).
 - id: vrubovana-podlozka
   cs: vroubkovaná podložka
   kategorie: remeslo
@@ -1575,6 +1951,11 @@ hesla:
   kategorie: dily
   pozn: |-
     Cran – malý čtvercový kousek látky vsazený nahoře do zadního skladu justaucorpsu (Garsault, s. 16 a 24).
+- id: vycpavana-prikryvka
+  cs: vycpávaná přikrývka (loudier)
+  kategorie: dily
+  pozn: |-
+    Loudier – hrubě vycpaná prošívaná přikrývka nebo podložka na lůžko, předchůdce matrace.
 - id: vykroj
   cs: výkroj
   kategorie: strih
@@ -1587,11 +1968,28 @@ hesla:
 - id: vyrobce-opasku
   cs: výrobce opasků
   kategorie: remeslo
+- id: vyrobce-sypkovin
+  cs: výrobce sypkovin
+  kategorie: remeslo
+  pozn: Coutier – tkadlec sypkovin (coutil) na peřiny a matrace.
+- id: vysivac
+  cs: vyšívač
+  kategorie: remeslo
+  pozn: |-
+    Brodeur – vyšívač (zlatem, hedvábím); v Paříži spolu s výrobci ornátů (brodeurs-chasubliers).
+- id: vysivka
+  cs: výšivka
+  kategorie: strih
 - id: vyztuzny-prouzek
   cs: výztužný proužek (droit-fil)
   kategorie: dily
   pozn: |-
     Droit-fil – proužek pevného plátna 1–2 palce široký, přišitý zevnitř podél okraje k zpevnění (Garsault, s. 23, pozn.).
+- id: zaalpsky
+  cs: zaalpský (kupec)
+  kategorie: osoby
+  pozn: |-
+    Oultremontains – kupci „zpoza hor“, tj. z Itálie (Lombardi, Janované, Florenťané) v Paříži.
 - id: zabaveni
   cs: zabavení
   kategorie: remeslo
@@ -1614,6 +2012,10 @@ hesla:
   kategorie: dily
   pozn: |-
     Pli – sklad (záhyb) na boku a vzadu justaucorpsu; demi-pli = poloviční záhyb.
+- id: zalud
+  cs: žalud (střapec)
+  kategorie: dily
+  pozn: Gland – střapec ve tvaru žaludu (prýmkařská ozdoba).
 - id: zapinaci-vsadka
   cs: zapínací vsadka
   kategorie: dily
@@ -1623,6 +2025,10 @@ hesla:
   kategorie: strih
   pozn: |-
     Point de rentraiture – neviditelný spojovací steh u sukna a pevných látek (kap. VI, č. 7).
+- id: zaposivani
+  cs: zapošívání (tapiserie)
+  kategorie: remeslo
+  pozn: Rentraiture – neviditelné sešívání a opravy tapisérií.
 - id: zaragueles
   cs: zaragüelles
   kategorie: odevy
@@ -1637,6 +2043,9 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Lieutenant – zástupce bailliho, prévôta nebo vikomta (14.–15. stol.); odlišit od policejního lieutenanta 17.–18. stol.
+- id: zaves
+  cs: závěs (lůžka)
+  kategorie: dily
 - id: zbrojni-rukav
   cs: zbrojní rukáv
   kategorie: dily
@@ -1673,12 +2082,26 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Expérience – menší zkouška (pro syny mistrů či vdovy) místo mistrovského kusu.
+- id: zlatnik
+  cs: zlatník
+  kategorie: remeslo
 - id: zlatohlav
   cs: zlatohlav
   kategorie: latky
   hledat:
   - \bzlatohlav\w*
+- id: zlatotepec
+  cs: zlatotepec
+  kategorie: remeslo
+- id: znacka
+  cs: značka (zboží)
+  kategorie: remeslo
+  pozn: Marque – značka, kterou mistr nebo cech označoval zboží.
 - id: zpusobily
   cs: způsobilý (souffisant)
   kategorie: remeslo
   pozn: Souffisant – schopný, způsobilý (k mistrovství), i dostatečný.
+- id: zvonovy-zaves
+  cs: zvonový závěs
+  kategorie: dily
+  pozn: Épervier – zvonovitý závěs nad lůžkem.

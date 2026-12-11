@@ -1,0 +1,103 @@
+id: '035'
+list: '035'
+strana: recto
+sken: 70
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vendre, à peine de perdre les Chausses & d'être ᵃ arses, & de LX. Sols d'amende, à payer comme dessus.
+  cs: |-
+    prodej, pod trestem ztráty nohavic {Chausses}, které budou ᵃ spáleny {arses}, a pokuty {amende} 60 sou {Sols}, splatné jako výše.
+- typ: odstavec
+  de: |-
+    (8) Item. Nul ne pourra faire Chausses de drap ᵇ à retraire, à peine de X. Sols d'amende.
+  cs: |-
+    (8) Item. Nikdo nesmí zhotovovat nohavice ze sukna {drap}, ᵇ které se ještě srazí {à retraire}[^1], pod pokutou 10 sou.
+- typ: odstavec
+  de: |-
+    (9) Item. Nul ne pourra mettre au talon de la Chausse, autre drap que du drap mesmes ou pareil, ou s'il n'est aussi bon ou meilleur; & que ledit talon ne passe point l'assiète de l'avant-pié, à peine de cinq Sols.
+  cs: |-
+    (9) Item. Nikdo nesmí dávat na patu {talon} nohavice jiné sukno než totéž nebo stejné, leda by bylo stejně dobré nebo lepší; a pata nesmí přesahovat místo, kde je nasazena přední část chodidla {l'assiète de l'avant-pié}[^2], pod pokutou pěti sou.
+- typ: odstavec
+  de: |-
+    (10) Item. Nul ne pourra faire Chausses qui soient vuides dedens jambes, par tele manière que on n'y puisse bien atouchier du long du premier doit, à peine de V. Sols, ou autrement les Chausses seront rongnées & mises à point par les Jurez.
+  cs: |-
+    (10) Item. Nikdo nesmí zhotovovat nohavice, které by byly v nohách tak volné {vuides}, že by se [k noze] nedalo pohodlně dosáhnout ani na délku prvního prstu[^3], pod pokutou 5 sou; jinak budou nohavice přísežnými {Jurez} zastřiženy {rongnées} a upraveny.
+- typ: odstavec
+  de: |-
+    (11) Item. Nul dudit mestier ne empile aucune Chausses garnies à sa fenestre ne en Hales ne à la Foire Saint Martin, avec autres Chausses, pour plusieurs fraudes qui y sont, à peine de dix Sols.
+  cs: |-
+    (11) Item. Nikdo z uvedeného řemesla {mestier} nesmí skládat na sebe {empile} žádné opatřené {garnies} nohavice spolu s jinými nohavicemi ve svém okně {fenestre}[^4] ani v tržnici {Hales} ani na jarmarku sv. Martina {Foire Saint Martin}, kvůli mnoha podvodům, k nimž přitom dochází, pod pokutou deseti sou.
+- typ: odstavec
+  de: |-
+    (12) Item. Nul ne vende Chausses, s'ilz ne sont cousues à deux coustures ou reprises, à peine de V. Sols.
+  cs: |-
+    (12) Item. Nikdo nesmí prodávat nohavice, nejsou-li sešité dvěma švy {coustures} neboli dvakrát prošité {reprises}[^5], pod pokutou 5 sou.
+- typ: odstavec
+  de: |-
+    (13) Item. Nul ne vende Chausses neuves, se il n'est du mestier, à peine de dix Sols pour chascune paire, à payer comme dessus; c'est assavoir, moitié à Justice, & moitié aus Jurez dudit mestier, dont il y aura chascun an deux pour garder & visiter les choses dessus dictes, & lesquelz seront creus par Serment de leur rapport.
+  cs: |-
+    (13) Item. Nikdo nesmí prodávat nové nohavice, není-li z řemesla, pod pokutou deseti sou za každý pár, splatnou jako výše, totiž polovinu soudu {Justice} a polovinu přísežným uvedeného řemesla. Těch bude každý rok po dvou, aby na výše uvedené věci dohlíželi a prohlíželi {visiter} je, a jejich hlášení se bude věřit na jejich přísahu {Serment}.
+- typ: odstavec
+  de: |-
+    Savoir faisons que veu & oy la volunté & bon propos, ensemble la requeste desdis Chassetiers, eu sur ce conseil & deliberation à plusieurs saiges, nous à faveur du bien commun, en tant que à nous touche, leur avons donné & donnons congié & licence de user de leurdit mestier, soubz les condicions & par la maniere avant dicte, & aux Jurez presens & avenir, povoir de faire les visitacions & rappors, & tout ce qui appartient audit Office, moyennant que eulx tous jurerent & promistrent chascun en droit soy, tenir, enteriner & accomplir les choses dessus dictes sans enfraindre ou aller contre par eulx ne par autres ou temps avenir, aus paines avant dictes; à quoy ilz soubzmistrent eulx & leurs biens, ensemble leurs successeurs ouvriers dudit mestier, en tant & pour tant que faire le pevent par raison. En tesmoings de ce, Nous avons mis à ces Lettres le Seel aux causes & Contre-seel de nostre dicte Commune de Pontoise, l'an de grace mil CCC quatre-vins & dix-neuf, le venredy huit jours ou mois d'Aoust.
+  cs: |-
+    Oznamujeme, že poté, co jsme viděli a vyslechli vůli a dobrý úmysl i žádost uvedených nohavičkářů {Chassetiers} a měli jsme o tom radu a poradu s mnoha moudrými muži, dali jsme jim a dáváme pro obecné dobro, pokud se nás to týká, svolení a povolení provozovat své řemeslo za podmínek a způsobem výše uvedeným, a přísežným, nynějším i budoucím, moc konat prohlídky {visitacions} a podávat hlášení i vše ostatní, co náleží k uvedenému úřadu {Office}; a to pod podmínkou, že všichni přísahali a slíbili, každý sám za sebe, že výše uvedené věci budou zachovávat, plnit a dodržovat bez porušení a nebudou proti nim jednat sami ani skrze jiné v budoucnu, pod výše uvedenými tresty. Tomu podrobili sebe i svůj majetek a spolu s tím i své nástupce, řemeslníky {ouvriers} uvedeného řemesla, nakolik a pokud to mohou podle práva učinit. Na svědectví toho jsme k této listině {Lettres} připojili soudní pečeť {Seel aux causes}[^6] a kontrapečeť {Contre-seel} naší uvedené obce {Commune} Pontoise, léta Páně 1399, v pátek 8. dne měsíce srpna.
+- typ: nadpis
+  uroven: 3
+  de: Suite des Lettres de Charles VI.
+  cs: Pokračování listiny Karla VI.
+- typ: odstavec
+  de: |-
+    Lesquelles Lettres dessus transcriptes & tout le contenu en ycelles, Nous avons fermes, estables & agreables, icelles louons, ratiffions, approuvons, & par ces presentes de nostre grace especial & auctorité Royal, confermons. Si donnons en Mandement aux Bailli de Senliz, au Prevost de Pontoise, & à tous nos autres Justiciers ou à leurs Lieuxtenans, presens & avenir, & à chascun d'eulx, si comme à lui appartendra, que de nostre presente grace & confirmacion facent, seuffrent & laissent les Chaussetiers dudit lieu de Pontoise, nommez esdictes Lettres, & leurs successeurs ouvriers dudit mestier, joïr & user plainement & paisiblement, sans les empescher ne souffrir estre travaillez, molestez ou empeschez au contraire en aucune maniere. Et que ce soit ferme chose & estable à tousjours, Nous avons fait mettre à ces presentes notre Seel: ᶜ sauz en autres choses nostre droit & l'autruy en toutes.
+  cs: |-
+    Tuto výše opsanou listinu a vše, co je v ní obsaženo, máme za pevnou, stálou a milou, chválíme ji, stvrzujeme, schvalujeme a touto listinou z naší zvláštní milosti a královské autority potvrzujeme. Přikazujeme proto baillimu {Bailli} v Senlis, prévôtovi {Prevost} v Pontoise a všem našim ostatním soudním úředníkům {Justiciers} nebo jejich zástupcům {Lieuxtenans}, nynějším i budoucím, a každému z nich, jak mu to přísluší, aby nohavičkáře {Chaussetiers} z uvedeného místa Pontoise, jmenované v uvedené listině, a jejich nástupce, řemeslníky uvedeného řemesla, nechali a dopustili plně a pokojně užívat této naší milosti a potvrzení, aniž by jim v tom bránili nebo dopustili, aby byli proti tomu jakkoli obtěžováni, sužováni nebo omezováni. A aby to bylo pevné a stálé navždy, dali jsme k této listině připojit svou pečeť {Seel}, ᶜ s výhradou našeho práva v jiných věcech a práva kohokoli jiného ve všech.
+- typ: odstavec
+  de: |-
+    Donné à Paris, ou mois de Novembre, l'an de grace mil quatre cens & quatre, & de nostre Regne le XXV.ᵉ
+  cs: |-
+    Dáno v Paříži v měsíci listopadu léta Páně 1404, našeho kralování 25.
+- typ: odstavec
+  de: Par le Roy, à la relacion du Conseil. CAMUS.
+  cs: Z rozkazu krále, na zprávu rady. CAMUS.
+- typ: odstavec
+  de: ᵃ brûlées.
+  cs: ᵃ spáleny [arses].
+- typ: odstavec
+  de: ᵇ Voy. la note (d) de la p. 508. du 8ᵉ. vol. de ce Rec.
+  cs: ᵇ Viz pozn. (d) na s. 508 8. svazku této sbírky.
+- typ: odstavec
+  de: ᶜ corr. sauf.
+  cs: ᶜ oprav na sauf [s výhradou; místo sauz].
+poznamky:
+- n: 1
+  text: |-
+    *Drap à retraire* – sukno, které ještě nebylo namočeno a sraženo (*mouillé & retrait*), takže by se hotové
+    nohavice při nošení a praní srazily. Glosa odkazuje na Secoussovu poznámku (d) ke stanovám postřihačů sukna v Rouenu
+    z dubna 1402 (Secousse 1750, s. 508), kde je *retraiz* vyloženo podle Du Moulina „à ce qu'ils ne se puissent plus restraindre“
+    (aby se sukno už nesráželo).
+- n: 2
+  text: |-
+    Nohavice (*chausses*) 14.–15. století měly často chodidlo; pata (*talon*) byla samostatný díl, který podle tohoto
+    článku nesměl zasahovat přes šev, jímž se nasazovala přední část chodidla (*avant-pié*). Doslova „nepřesahovala
+    usazení přednoží“.
+- n: 3
+  text: |-
+    Výklad nejistý. Doslova „aby nebyly prázdné uvnitř nohou tak, že by se tam nedalo dobře dotknout po délce prvního
+    prstu“; smysl je patrně ten, že nohavice musí přiléhat a mezera mezi látkou a nohou nesmí být větší než délka
+    ukazováčku. Jinak je přísežní zúží (*rongnées & mises à point*).
+- n: 4
+  text: |-
+    *Fenestre* – okno krámu s výkladní deskou, na níž řemeslník vystavoval a prodával zboží. Zákaz skládat hotové
+    nohavice na sebe s jinými měl zabránit tomu, aby se mezi dobré zboží přimíchávalo horší.
+- n: 5
+  text: |-
+    *Cousues à deux coustures ou reprises* – nejspíš „sešité dvojím švem, tj. přešité“; *reprise* je zde druhé prošití
+    švu pro pevnost. Výklad není zcela jistý.
+- n: 6
+  text: |-
+    *Seel aux causes* – „pečeť pro soudní věci“, menší úřední pečeť obce (zde Pontoise), jíž se pečetily soudní
+    a správní listiny, na rozdíl od velké pečeti obce.

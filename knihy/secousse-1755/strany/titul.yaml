@@ -1,0 +1,55 @@
+id: titul
+list: titul
+strana: recto
+sken: 6
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: ORDONNANCES DES ROIS DE FRANCE DE LA TROISIE'ME RACE;
+  cs: NAŘÍZENÍ FRANCOUZSKÝCH KRÁLŮ TŘETÍHO RODU;
+- typ: odstavec
+  de: RECUEILLIES PAR ORDRE CHRONOLOGIQUE.
+  cs: SEBRANÁ V ČASOVÉM POŘADÍ.[^1]
+- typ: odstavec
+  de: NEUVIE'ME VOLUME,
+  cs: SVAZEK DEVÁTÝ,
+- typ: odstavec
+  de: |-
+    Contenant les Ordonnances de Charles VI, données depuis le commencement de l'année 1404, jusqu'à la fin de l'année 1411.
+  cs: |-
+    obsahující nařízení Karla VI. vydaná od počátku roku 1404 do konce roku 1411.
+- typ: odstavec
+  de: |-
+    Par feu M.r SECOUSSE ancien Avocat au Parlement, & Pensionnaire de l'Académie Royale des Inscriptions & Belles-Lettres.
+  cs: |-
+    Vydal zesnulý pan SECOUSSE, bývalý advokát při parlamentu a pensionnaire Královské akademie nápisů a krásné literatury.[^2]
+- typ: odstavec
+  de: Avec une Préface, & l'Eloge de M.r SECOUSSE,
+  cs: S předmluvou a s chvalořečí na pana SECOUSSE,[^3]
+- typ: odstavec
+  de: |-
+    Par M. DE VILEVAULT, Conseiller à la Cour des Aides, chargé par le Roi de la continuation de ce Recueil.
+  cs: |-
+    od pana DE VILEVAULT, rady při Dvoře pro dávky {Cour des Aides}, pověřeného králem pokračováním této sbírky.[^4]
+- typ: odstavec
+  de: A PARIS, DE L'IMPRIMERIE ROYALE. M. DCCLV.
+  cs: V PAŘÍŽI, V KRÁLOVSKÉ TISKÁRNĚ. 1755.
+poznamky:
+- n: 1
+  text: |-
+    „Třetí rod“ (*troisième race*) jsou Kapetovci – po Merovejcích a Karlovcích třetí dynastie francouzských králů.
+    Pod titulem je mědiryt s erbem francouzských králů (tři lilie pod korunou, obtočené řetězy řádů sv. Michala
+    a sv. Ducha) a u slov „Neuvième volume“ razítko daru Bibliothèque nationale (DON …).
+- n: 2
+  text: |-
+    *Pensionnaire* – řádný (placený) člen Académie royale des inscriptions et belles-lettres, nejvyšší třída členů
+    akademie. „Feu“ (zesnulý): Secousse zemřel v březnu 1754, svazek vyšel až po jeho smrti.
+- n: 3
+  text: |-
+    *Éloge* – akademická chvalořeč (nekrolog) na zemřelého člena akademie.
+- n: 4
+  text: |-
+    Louis-Guillaume de Vilevault (Villevault), rada pařížské *Cour des aides* (nejvyššího soudu pro věci daní a dávek),
+    převzal po Secoussovi vydávání sbírky Ordonnances (sv. IX–XIV, část s Bréquignym).

@@ -1,0 +1,77 @@
+id: '266'
+list: '266'
+strana: verso
+sken: 280
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: VII. 1567, février.
+  cs: VII. 1567, únor.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Charles IX confirmant 13 articles de statuts pour les merciers, relatifs à l'apprentissage, au commerce des forains, aux courtiers et aux assemblées.
+  cs: |-
+    Patentní listina Karla IX. potvrzující 13 článků stanov pro kramáře, které se týkají učení {apprentissage}, obchodu přespolních {forains}, dohodců {courtiers} a shromáždění.
+- typ: odstavec
+  de: |-
+    Ordonn., 3e vol. de Charles IX, X1a 8626, fol. 417. — Bannières, 7e vol., Y 12, fol. 157. Coll. Lamoignon, t. VIII, fol. 393. — Coll. Delamare, fr. 21796, fol. 86 impr. Statuts des merciers de 1727, in-4°, p. 23.
+  cs: |-
+    Ordonn., 3e vol. de Charles IX, X1a 8626, fol. 417. — Bannières, 7e vol., Y 12, fol. 157. Coll. Lamoignon, t. VIII, fol. 393. — Coll. Delamare, fr. 21796, fol. 86 impr. Statuts des merciers de 1727, in-4°, p. 23.
+- typ: odstavec
+  de: 'Charles, par la grace de Dieu, Roy de France ..... Voulons et nous plaist :'
+  cs: 'Karel, z Boží milosti král Francie … Chceme a je nám libo:'
+- typ: odstavec
+  de: |-
+    1 (1). Que lesdits gardes de ladite marchandise de grosserie, mercerie et jouaillerie dessusdits ne pourront donner lettres de maistrise en cedict estat, synon à ceux qui auront fidellement servy trois ans entiers ung bourgeois de nostredite Ville de Paris, maistre dudit estat, et aux fils desdits maistres, sur peyne de nullité desdites lettres et d'amende arbitraire.
+  cs: |-
+    1 (1). Aby řečení strážci {gardes} řečeného obchodu velkoobchodního, kramářského a klenotnického {marchandise de grosserie, mercerie et jouaillerie} výše uvedení nesměli vydávat mistrovské listy {lettres de maistrise} v tomto stavu {estat} nikomu jinému než těm, kdo věrně sloužili celé tři roky některému měšťanovi našeho řečeného Města Paříže, mistrovi {maistre} řečeného stavu, a synům řečených mistrů, a to pod trestem neplatnosti řečených listů a pokuty podle uvážení {amende arbitraire}.
+- typ: odstavec
+  de: |-
+    2. Sera ausdits bourgeois maistres dudit estat, et non à aultres, permis de vendre et distribuer en ycelle toutes sortes et especes de marchandises non prohibées par les anciens statuts.
+  cs: |-
+    2. Řečeným měšťanům, mistrům řečeného stavu, a nikomu jinému, bude dovoleno prodávat a rozprodávat v tomto [Městě] všechny druhy a sorty zboží, které nejsou zakázány starými stanovami {statuts}.
+- typ: odstavec
+  de: |-
+    3. Et sera deffendu aux forains et autres bourgeois de vendre, synon au temps ordinaire des foires qui sont celles de Sainct Denys, Sainct Germain et du Landy.
+  cs: |-
+    3. A přespolním {forains} a jiným měšťanům se zakazuje prodávat jinak než v obvyklé době jarmarků {foires}, totiž jarmarku u Saint-Denis, u Saint-Germain a jarmarku Lendit {Landy}[^1].
+- typ: odstavec
+  de: |-
+    4. Il sera loisible à iceulx forains d'amener toutes sortes de marchandises concernant ledit estat, à la charge touteffois d'estre visitées (2).
+  cs: |-
+    4. Těmto přespolním bude dovoleno přivážet všechny druhy zboží náležejícího k řečenému stavu, ovšem pod podmínkou, že bude prohlédnuto {visitées} (2).
+- typ: odstavec
+  de: |-
+    7. Qu'en cet estat et communaulté de grossier, mercier, jouaillier, sera estably un lieu public pour la reception, conservation, visitation et restitution desdites marchandises.
+  cs: |-
+    7. Aby v tomto stavu a cechu {communaulté} velkoobchodníků, kramářů a klenotníků {grossier, mercier, jouaillier} bylo zřízeno veřejné místo pro přijímání, úschovu, prohlídku a vydávání řečeného zboží.
+- typ: odstavec
+  de: |-
+    8. Que toutes les deffences cy-dessus seront toujours publiées et reiterées aux temps des foires, en la Ville et sur les ports, afin que les voituriers n'en puissent pretendre cause d'ignorance.
+  cs: |-
+    8. Aby všechny výše uvedené zákazy byly vždy v době jarmarků {foires} vyhlašovány a opakovány ve Městě a v přístavech, aby se povozníci {voituriers} nemohli vymlouvat na neznalost.
+- typ: odstavec
+  de: |-
+    9. Ne pourront lesdits gardes permettre à aucun desdits estrangers faire en nostredite Ville de Paris estat de courratier, ny recevoir en ceste charge aultres que ceux qu'ils connoistront pour gens de bien et suffisans pour respondre des faultes et larrecins, si aucuns sont commis.
+  cs: |-
+    9. Řečení strážci {gardes} nesmějí žádnému z řečených cizinců dovolit, aby v našem řečeném Městě Paříži vykonával stav dohodce {estat de courratier}, ani do tohoto úřadu přijímat jiné než ty, o nichž budou vědět, že jsou to poctiví lidé, dostatečně zámožní {suffisans}, aby ručili za provinění a krádeže, pokud by k nějakým došlo.
+- typ: odstavec
+  de: |-
+    10. Ne pourront aussy lesdits courratiers faire en leur nom, ny pour autruy, aucun estat de marchandise, si celuy pour lequel ils vendront n'est bourgeois et maistre dudit estat, et ce pour eviter aux abbus et monopolles qu'ils pourront faire et commectre avec les estrangers.
+  cs: |-
+    10. Řečení dohodci {courratiers} také nesmějí provozovat žádný obchod svým jménem ani pro jiného, není-li ten, pro něhož budou prodávat, měšťanem a mistrem řečeného stavu, a to proto, aby se předešlo zlořádům a monopolním úmluvám {monopolles}, jichž by se mohli s cizinci dopouštět a dopustit.
+- typ: odstavec
+  de: |-
+    (1) Ces 13 articles n'ont que la portée d'une ordonnance spéciale et ne forment pas de vrais statuts.
+  cs: |-
+    (1) Těchto 13 článků má jen dosah zvláštního nařízení {ordonnance} a netvoří skutečné stanovy {statuts}.
+- typ: odstavec
+  de: |-
+    (2) 5. Droit de garde de ces marchandises. 6. Vente en gros pendant les foires et huit jours après (art. 20 et 21 de 1613).
+  cs: |-
+    (2) 5. Poplatek za úschovu tohoto zboží. 6. Prodej ve velkém během jarmarků a osm dní po nich (čl. 20 a 21 z roku 1613).
+poznamky:
+- n: 1
+  text: Tři velké jarmarky v okolí Paříže – jarmark u opatství Saint-Denis (v říjnu, o svátku sv. Diviše), jarmark Saint-Germain (na předměstí Saint-Germain-des-Prés, od února) a Lendit (Landit, Landy), konaný v červnu na pláni mezi Paříží a Saint-Denis.

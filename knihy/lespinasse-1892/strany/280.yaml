@@ -1,0 +1,54 @@
+id: '280'
+list: '280'
+strana: verso
+sken: 294
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de contravention auxdits habitans de nostreditte Ville de Paris, marchans merciers ou autres, et de saine qualité des marchandises vendues par quelques particuliers, mesme merciers, grossiers et jouailliers, soit en consequence d'association avec forains et estrangers, ou par commission, non seulement les contrevenans soient declarez decheus de laditte maistrise, mais encore les marchandises qui seront saisies, confisquées avec condamnation d'amende, ainsy qu'il est porté par lesdits statuts et reglemens, avec le droit dudit denier par livre payé auxdits maistres et gardes, du prix de toutes les marchandises qui auront esté vendues, sous pretexte d'association ou commission. Et quant à ceste fin desdits statuts et reglemens, nous leur permettons encore par ces presentes qu'ils puissent proceder, par voie de saisie sur les livres de ceux, lesquels se trouveront en contravention, pour les examiner et connoistre ce qu'ils en auront vendu, et servir à la liquidation dudit droit de denier pour livre desdites marchandises vendues en consequence d'association ou commission..... Donné à Paris, le premier jour de may, l'an de grace mil six cens cinquante trois.
+  cs: |-
+    přestupku [ze strany] řečených obyvatel našeho řečeného Města Paříže, kupců kramářů či jiných, a ve věci řádné jakosti[^1] zboží prodávaného některými jednotlivci, a to i kramáři, velkoobchodníky {grossiers} a klenotníky {jouailliers}, ať na základě společenství {association} s přespolními {forains} a cizinci, nebo v komisi {par commission}, byli přestupníci nejen prohlášeni za zbavené řečeného mistrovského práva {maistrise}, ale aby i zabavené zboží propadlo a [přestupníci] byli odsouzeni k pokutě {amende}, jak stanoví řečené stanovy a řády, a k zaplacení poplatku řečeného denáru z libry {denier par livre} řečeným mistrům a strážcům z ceny všeho zboží, které bylo prodáno pod záminkou společenství nebo komise. A k tomuto účelu řečených stanov a řádů jim touto listinou dále dovolujeme, aby mohli přistoupit k zabavení obchodních knih těch, kdo budou shledáni v přestupku, aby je prozkoumali a zjistili, co prodali, a aby [knihy] posloužily k vyúčtování řečeného poplatku denáru z libry ze zboží prodaného na základě společenství nebo komise… Dáno v Paříži prvního dne května léta Páně tisícího šestistého padesátého třetího.
+- typ: nadpis
+  uroven: 2
+  de: XIII. 1691, 27 mars.
+  cs: XIII. 1691, 27. března.
+- typ: odstavec
+  de: |-
+    Déclaration du Roi portant union au Corps des marchands merciers, des offices de gardes créés par l'édit du même mois (1).
+  cs: |-
+    Královská deklarace {Déclaration du Roi}, kterou se ke sboru kupců kramářů {Corps des marchands merciers} připojují úřady strážců {offices de gardes} zřízené ediktem {édit} z téhož měsíce (1).
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 31e vol. de Louis XIV, X1a 8685, fol. 135. — Coll. Lamoignon, t. XVIII, fol. 38. Coll. Delamare, fr. 21796, fol. 127 impr. — Saint-Joanny, Délibération des merciers, p. 172.
+  cs: |-
+    Arch. nat., Ordonn., 31e vol. de Louis XIV, X1a 8685, fol. 135. — Coll. Lamoignon, t. XVIII, fol. 38. Coll. Delamare, fr. 21796, fol. 127 impr. — Saint-Joanny, Délibération des merciers, p. 172.
+- typ: odstavec
+  de: |-
+    Louys, par la grace de Dieu, Roy de France et de Navarre, à tous ceux qui ces presentes lettres verront, salut. Les gardes Corps et communauté des marchands
+  cs: |-
+    Ludvík, z Boží milosti král Francie a Navarry, všem, kdo tento list uvidí, pozdrav. Strážci {gardes}, sbor {Corps} a cech {communauté} kupců
+- typ: odstavec
+  de: |-
+    (1) 1691, 22 juin. — Arrêt autorisant les cardeurs à prendre la qualité de drapiers drapants, à la charge de ne vendre qu'en gros et non en détail les draps et étoffes de laines qu'ils auront fabriqués, suivant les offres portées par leur requête du 13 juillet 1690. Ils feront visiter par les merciers leurs marchandises à leur arrivée dans Paris. (Statuts des merciers de 1727, p. 119.)
+  cs: |-
+    (1) 1691, 22. června. — Nález, který mykačům {cardeurs} povoluje užívat titulu soukeníků-výrobců {drapiers drapants}[^2] s podmínkou, že sukna {draps} a vlněné látky, které vyrobí, budou prodávat jen ve velkém, a ne v malém, podle nabídky uvedené v jejich žádosti z 13. července 1690. Své zboží musejí po příchodu do Paříže dát prohlédnout kramářům. (Statuts des merciers de 1727, p. 119.)
+- typ: odstavec
+  de: |-
+    1691, 5 octobre. — Arrêt du Conseil privé du Roi qui ordonne qu'à l'avenir « aucunes contraintes ne pourront estre exercées contre les maistres et gardes du Corps des marchands merciers de cette Ville de Paris pour raison de leurs visites. » (Statuts de 1727, p. 98.)
+  cs: |-
+    1691, 5. října. — Nález královské tajné rady {Conseil privé du Roi}, který nařizuje, že napříště „nesmí být proti mistrům a strážcům sboru kupců kramářů tohoto Města Paříže kvůli jejich prohlídkám {visites} uplatňována žádná donucovací opatření {contraintes}“. (Statuts de 1727, p. 98.)
+- typ: odstavec
+  de: |-
+    1692, 7 février. — Arrêt du Parlement pour les merciers contre les gantiers et éventaillistes : « La Cour..... ayant egard à l'intervention des merciers a mis et met les appelations au neant..... permet aux gantiers de preparer les cuirs, papiers et taffetas des eventails, pour iceux preparés estre par eux donné à tel des maistres eventaillistes qu'ils voudront choisir pour les mouler, enjoliver et marquer, pour ensuite estre par eux vendus et debités; leur fait deffenses d'en vendre d'autres que ceux dont ils auront preparé les peaux, papiers et taffetas, et qu'ils auront fait mouler, enjoliver et marquer par lesdits maistres eventaillistes, à peine de confiscation et de dix livres d'amende. Et pour l'execution du present arrest, permet ausdits jurez eventaillistes de faire la visite des maisons et boutiques
+  cs: |-
+    1692, 7. února. — Nález parlamentu ve prospěch kramářů proti rukavičkářům {gantiers} a vějířníkům {éventaillistes}: „Soudní dvůr… s ohledem na vstup kramářů do řízení {intervention} zrušil a ruší odvolání…; povoluje rukavičkářům připravovat kůže, papíry a tafty {taffetas} na vějíře, aby je takto připravené předávali tomu z mistrů vějířníků, kterého si zvolí, aby je tvaroval {mouler}[^3], vyzdobil a označil, a aby je pak sami prodávali a odbývali; zakazuje jim prodávat jiné vějíře než ty, k nimž sami připravili kůže, papíry a tafty a které dali řečeným mistrům vějířníkům tvarovat, vyzdobit a označit, pod trestem zabavení {confiscation} a pokuty deseti liber. A k provedení tohoto nálezu dovoluje řečeným přísežným {jurez} vějířníkům konat prohlídku domů a krámů
+poznamky:
+- n: 1
+  text: „Et de saine qualité des marchandises“ – v tisku tak; smysl je zřejmě „a [v případě přestupku] co do řádné jakosti zboží“. Překlad zachovává nejednoznačnost předlohy.
+- n: 2
+  text: Drapiers drapants – soukeníci, kteří sukno sami vyráběli (dávali tkát a upravovat), na rozdíl od soukeníků-kupců (marchands drapiers), jednoho ze Šesti sborů.
+- n: 3
+  text: Mouler – vylisovat list vějíře ve formě do pravidelných sklad; tuto práci si vyhrazovali mistři vějířníci (éventaillistes).

@@ -1,0 +1,73 @@
+id: '293'
+list: '293'
+strana: recto
+sken: 307
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    marchandise de vendre ou acheter soye, ni extraire soye par eux ou personnes interposées.
+  cs: |-
+    kupectví prodejem či nákupem hedvábí {soye} ani hedvábí vynášet, ať sami, nebo prostřednictvím jiných osob.
+- typ: odstavec
+  de: |-
+    27. Les compagnons forains venant travailler en cette Ville donneront dix sols à la boëte.
+  cs: |-
+    27. Přespolní {forains} tovaryši {compagnons}, kteří přijdou pracovat do tohoto Města, dají deset sou {sols} do pokladnice {boëte}.
+- typ: odstavec
+  de: |-
+    28. Les apprentifs s'obligeant donneront vingt sols à la boëte.
+  cs: |-
+    28. Učni {apprentifs}, kteří se zavazují [do učení], dají dvacet sou do pokladnice.
+- typ: odstavec
+  de: |-
+    29. Item, les fils de maistres dudit art ayant fait apprentissage seront exempts de tous frais et chef d'œuvre.
+  cs: |-
+    29. Dále, mistrovští synové řečeného umění, kteří prošli učením {apprentissage}, budou osvobozeni ode všech poplatků i od mistrovského kusu {chef d'œuvre}.
+- typ: odstavec
+  de: |-
+    30. Item, les filles de maistres exempteront un compagnon des frais, mais non de chef d'euvre.
+  cs: |-
+    30. Dále, mistrovské dcery osvobodí tovaryše [s nímž se provdají] od poplatků, nikoli však od mistrovského kusu.
+- typ: odstavec
+  de: |-
+    31. Les veufves desdits maistres pourront faire travailler en leur propre nom sans affranchir personne.
+  cs: |-
+    31. Vdovy po řečených mistrech {maistres} budou smět dávat pracovat svým vlastním jménem, aniž by [sňatkem] komukoli zjednaly právo řemesla {affranchir}.
+- typ: odstavec
+  de: |-
+    32. Que tous ceux qui pourroient pretendre à maistrise dudit art cy après, seront tenus faire chef d'œuvre et experience, quelques lettres qu'ils pourroient obtenir, et pour quelque cause et occasion que ce soit.
+  cs: |-
+    32. Že všichni, kdo by se napříště mohli ucházet o mistrovské právo {maistrise} v řečeném umění, budou povinni zhotovit mistrovský kus a vykonat zkoušku {experience}, ať by získali jakoukoli listinu {lettres}, a to z jakékoli příčiny a důvodu.
+- typ: odstavec
+  de: |-
+    33. Deffense soit faite à tous taverniers, hostelliers, boulangers, revendeurs et autres personnes, de quelque qualité et condition qu'ils soyent, de n'achepter ni prendre pour gage ni assurances, soye creue, teinte ou autre, et leur soit enjoinct, si lesdites soyes leur sont presentées à vendre ou pour gages, de s'en saisir et les porter aux jurés et gardes dudit art, si faire le peuvent, sinon les denoncer et nommer ceux qui les auront presentées, et l'empeschement pour lequel ils n'auront pu d'icelles se saisir, sur peine tant contre les vendeurs que achepteurs d'estre punis comme receleurs et larons.
+  cs: |-
+    33. Budiž zakázáno všem krčmářům, hostinským, pekařům, překupníkům a jiným osobám jakéhokoli stavu a postavení kupovat či brát do zástavy nebo jako jistotu hedvábí surové {soye creue}, barvené či jiné; a budiž jim přikázáno, bude-li jim řečené hedvábí nabídnuto ke koupi nebo do zástavy, aby se ho zmocnili a donesli je přísežným a strážcům {jurés et gardes} řečeného umění, mohou-li tak učinit, a jinak aby udali a jmenovali ty, kdo jim je nabídli, a [uvedli] překážku, pro kterou se ho nemohli zmocnit; jinak budou prodávající i kupující potrestáni jako přechovávači a zloději.
+- typ: odstavec
+  de: |-
+    34. Item, chacun maistre dudit art tiendra un tableau pendu et affiché en la bouticque ou sera ladite manufacture, auquel seront escrits les statuts et ordonnances, afin qu'aucuns desdits maistres ni ouvriers n'en pretendent cause d'ignorance.
+  cs: |-
+    34. Dále, každý mistr řečeného umění bude mít v krámě {bouticque}, kde se bude nacházet řečená manufaktura, zavěšenou a vyvěšenou tabuli, na níž budou napsány stanovy {statuts} a nařízení {ordonnances}, aby se žádný z řečených mistrů ani dělníků {ouvriers} nemohl vymlouvat na jejich neznalost.
+- typ: odstavec
+  de: |-
+    35. Que les jurés et gardes dudit art, deux fois le mois, s'assembleront aux jours des festes, au lieu qui sera ordonné pour ouïr les denonciations, plaintes et querelles qui leur seront faictes par lesdits maistres et ouvriers touchant ledit art, pour y estre par eux ou par autres à leur requeste et poursuite pourveu comme il apartiendra.
+  cs: |-
+    35. Že přísežní a strážci řečeného umění se budou dvakrát do měsíce ve sváteční dny scházet na místě, které bude určeno, aby vyslechli udání, stížnosti a spory, které jim řečení mistři a dělníci předloží ve věcech řečeného umění, a aby v nich sami, nebo jinými na svou žádost a své stíhání, učinili náležitá opatření.
+- typ: odstavec
+  de: |-
+    36. De toutes les amendes et confiscations adjugées pour lesdites fautes et contraventions à ceste ordonnance, la tierce partie sera appliquée au Roy, l'autre tiers aux pauvres et l'autre aux jurés et gardes.
+  cs: |-
+    36. Ze všech pokut {amendes} a zabavení {confiscations} přisouzených za řečená provinění a přestupky proti tomuto nařízení připadne třetí díl králi, další třetina chudým a zbývající přísežným a strážcům.
+- typ: odstavec
+  de: |-
+    37. Et encore que, par l'edit du Roy (1), ceux qui ont travaillé par l'espace du temps porté par ledit edit ne soient tenus qu'à prendre un certificat desdits sieurs entrepreneurs, neantmoins, attendu le parfait establissement dudit Corps, lesdits ouvriers à present maistres en vertu desdits certificats seront tenus se
+  cs: |-
+    37. A ačkoli podle královského ediktu {edit du Roy} (1) ti, kdo pracovali po dobu stanovenou řečeným ediktem, jsou povinni jen opatřit si osvědčení od řečených pánů podnikatelů, přesto vzhledem k dokonalému ustavení řečeného sboru {Corps} budou řečení dělníci, nyní mistři na základě řečených osvědčení, povinni
+- typ: odstavec
+  de: |-
+    (1) Édit d'août 1603, mentionné ci-dessus en note.
+  cs: |-
+    (1) Edikt ze srpna 1603, zmíněný výše v poznámce.

@@ -1,0 +1,62 @@
+id: '707'
+list: '707'
+strana: recto
+sken: 723
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    8. Que nul ne pourra rentraire serges, tappis ne couvertures, qu'ils ne soient ourdis, ourditure contre ourditure, layne contre layne, et que nul ne pourra mectre fil sur layne en l'ourditure, sur peine de huit livres parisis d'amende à appliquer comme dessus.
+  cs: |-
+    8. Aby nikdo nesměl zapošívat {rentraire} serže {serges}, koberce {tappis} ani přikrývky {couvertures}, pokud nejsou snovány {ourdis} osnova proti osnově, vlna proti vlně, a aby nikdo nesměl do osnovy {ourditure} klást nit {fil} na vlnu {layne}, pod pokutou {amende} osmi pařížských liber {livres parisis} připadající jako výše.
+- typ: odstavec
+  de: |-
+    9. Nul ne pourra rentraire tapis velus, qu'ils ne soient nouez et souldez comme il appartient, et ouvrez de coulleur sertissable et telles qu'il appartient, sur les peines que dessus.
+  cs: |-
+    9. Nikdo nesmí zapošívat vlasové koberce {tapis velus}, pokud nejsou zauzlovány a spojeny, jak náleží, a provedeny v ladící barvě {coulleur sertissable}[^1], a to takové, jaká náleží, pod výše uvedenými tresty.
+- typ: odstavec
+  de: |-
+    10. Semblablement, que nul ne pourra faire, en ladite Ville et banlieue de Paris, contrepointes blanches de linge empezé ne moullé en croix, et de celluy qui fera le contraire sera l'œuvre bruslé et consommé comme faulce, et si sera tenu paier huit livres parisis d'amende à appliquer comme dessus.
+  cs: |-
+    10. Rovněž aby nikdo nesměl v řečeném městě a v pařížském předměstském okrsku {banlieue} zhotovovat bílé prošívané přikrývky {contrepointes} ze škrobeného plátna {linge empezé} ani namáčeného v křídě {moullé en croix}[^2]; a kdo bude jednat proti tomu, tomu bude výrobek spálen a zničen jako falešný a bude ještě povinen zaplatit pokutu osmi pařížských liber připadající jako výše.
+- typ: odstavec
+  de: |-
+    11. Item, nul ne pourra faire contrepointes qu'elles ne soyent remplies de bourelaunisse au rebours et sans mectre aulcun latreton ny tondisse, et qu'elle ne soit bien arçonnée et necte; et sy c'est drap de soye, sera picquée de soye, comme il appartient, sur peine de huit livres parisis d'amende à applicquer comme dessus.
+  cs: |-
+    11. Dále nikdo nesmí zhotovovat prošívané přikrývky, pokud nejsou vyplněny vlněnou cupaninou z počesávání proti vlasu {bourelaunisse au rebours} bez přimíšení jakéhokoli odpadu z valchy {latreton} nebo postřižků {tondisse}[^3] a pokud [výplň] není dobře načechraná lukem {arçonnée} a čistá; a je-li to hedvábná látka {drap de soye}, bude prošita hedvábím {soye}, jak náleží, pod pokutou osmi pařížských liber připadající jako výše.
+- typ: odstavec
+  de: |-
+    12. Que nul ne pourra faire loudiers emplis d'estouppes, de bourre tontisse, de pelet ne gratinne, pour vendre, ne autres ouvrages, et sera l'œuvre de celluy qui fera le contraire bruslé et consommé, et sy sera tenu paier huit livres parisis d'amende à applicquer comme dessus.
+  cs: |-
+    12. Aby nikdo nesměl na prodej zhotovovat vycpávané přikrývky {loudiers} ani jiné výrobky vyplněné koudelí {estouppes}, postřižkovou cupaninou {bourre tontisse}, chlupy {pelet} nebo škrabkami {gratinne}; a kdo bude jednat proti tomu, tomu bude výrobek spálen a zničen a bude ještě povinen zaplatit pokutu osmi pařížských liber připadající jako výše.
+- typ: odstavec
+  de: |-
+    13. Que nul ne pourra mectre en œuvre bourre avec cotton en quelqu'ouvrage que ce soyt, sur les mesmes peines que dessus.
+  cs: |-
+    13. Aby nikdo nesměl v jakémkoli výrobku zpracovávat cupaninu {bourre} spolu s bavlnou {cotton}, pod týmiž tresty jako výše.
+- typ: odstavec
+  de: |-
+    14. Tous marchans forains, de quelque estat qu'ils soient, qui admeneront en ceste Ville de Paris contrepointes, loudiers, matelas, chambres, pièces de tapisserie, pavillons, bourres et autres ouvrages, ne les pourront exposer en vente qu'elles ne soient premièrement veues et visitées par lesdiz jurez, à sçavoir si elles sont bonnes, loyalles et marchandes, affin que personne ne soyt deçeu et abbusé, et icelles marquées de la marque dudit mestier, sur les mesmes peines que dessus.
+  cs: |-
+    14. Všichni přespolní kupci {marchans forains}, ať jsou jakéhokoli stavu, kteří přivezou do tohoto města Paříže prošívané přikrývky, vycpávané přikrývky, matrace {matelas}, komnatní soupravy {chambres}, kusy tapiserií {pièces de tapisserie}, baldachýny {pavillons}, cupaninu a jiné výrobky, je nesmějí vystavovat na prodej, dokud nebudou nejprve prohlédnuty a přezkoumány řečenými přísežnými {jurez}, totiž zda jsou dobré, poctivé a prodejné, aby nikdo nebyl oklamán a podveden, a dokud nebudou označeny značkou {marque} řečeného řemesla {mestier}, pod týmiž tresty jako výše.
+- typ: odstavec
+  de: |-
+    15. Sera deffendu à tous marchans forains et autres de porter ne contreporter aucunes tapisseries, contrepointes, matelas, loudiers, pavillons, ciels ne custodes, ne autre chose concernant ledit mestier par la Ville et faulxbourgs d'icelle, mais bien les pourront vendre en leurs logis, après la visitation par lesditz jurez faicte, et marqués comme dessus; et si sera tenu payer pour chacun sceau douze deniers, et ce sur peine de huit livres parisis d'amende à appliquer comme dessus.
+  cs: |-
+    15. Bude zakázáno všem přespolním kupcům i jiným roznášet nebo podomně nabízet {porter ne contreporter} po městě a jeho předměstích {faulxbourgs} jakékoli tapiserie, prošívané přikrývky, matrace, vycpávané přikrývky, baldachýny, nebesa {ciels} nebo záclony lůžek {custodes} či jinou věc týkající se řečeného řemesla; smějí je však prodávat ve svých příbytcích, když je řečení přísežní prohlédnou {visitation} a označí jako výše; a [kupec] bude povinen zaplatit za každou pečeť {sceau} dvanáct denárů {deniers}, a to pod pokutou osmi pařížských liber připadající jako výše.
+- typ: odstavec
+  de: |-
+    16. Et ordonne que oudit mestier y aura quatre jurez, dont deux d'iceulx changeront par chascun an et en seront mis deux autres en leur lieu, qui seront, pour ce faire, esleus par la communaulté desdits maistres et jurez, auxquels ils feront faire le serement solennel, requis et accoustumé, de bien fidellement observer, garder et entretenir lesdites ordonnances; et lesquels seront tenus de se transporter ez maisons et hostels desdiz ouvriers pour veoir et visiter leur besongne et marchandise,
+  cs: |-
+    16. A nařizuje se, aby v řečeném řemesle byli čtyři přísežní, z nichž se dva každý rok vymění a na jejich místo budou dosazeni dva jiní, které k tomu zvolí cech {communaulté} řečených mistrů {maistres} a přísežných a jimž dají složit slavnostní přísahu, požadovanou a obvyklou, že budou řečená nařízení {ordonnances} věrně dodržovat, zachovávat a udržovat; a tito [přísežní] budou povinni chodit do domů a příbytků řečených dělníků {ouvriers} prohlížet a zkoumat jejich práci a zboží,
+poznamky:
+- n: 1
+  text: |-
+    „Coulleur sertissable“ – výraz je nejasný; nejspíš zkomolené „assortissable“ (barva, kterou lze sladit s původní), srov. „couleurs sortissables“ ve stanovách z roku 1456 (čl. 14, s. 699) a čl. 10 stanov z roku 1636 (s. 711), podle něhož se při zapošívání mají barvy „sladit co nejblíže“ (assortira … au plus proche).
+- n: 2
+  text: |-
+    „En croix“ je zde patrně zkomolené „en croye“ (v křídě), jak má týž článek stanov z roku 1456 (čl. 16, s. 699). Smysl zákazu „linge empezé ne moullé en croix“ není zcela jasný. Škrobení nebo namáčení mohlo zakrýt řídké či nekvalitní prošití bílé přikrývky; obdobný zákaz opakuje čl. 26 stanov z roku 1636 (s. 713) pro bílé vlněné přikrývky „škrobené ani namáčené“.
+- n: 3
+  text: |-
+    Bourre lanisse (zde v tisku „bourelaunisse“) – vlněná cupanina, krátká vlákna, která odpadají při počesávání sukna; „au rebours“ snad znamená počesávání proti vlasu. Latreton (patrně tisková podoba za „laveton“, srov. čl. 27 a 29 stanov z roku 1636) a tondisse (tontisse) – podřadný odpad z valchování a postřihování sukna, který se jako výplň zakazoval. Arçonner – načechrat vlnu chvějící se tětivou luku (arçon). V čl. 12 je pelet srst (chlupy) zvířat a gratinne nejspíš vyškrabaný odpad; obojí jen odhad.

@@ -1,0 +1,61 @@
+id: '168'
+list: '168'
+strana: verso
+sken: 180
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Étienne Chevalier, Jean Daubent, Nicolas de Losanne et sa femme, Girart du Mail et sa femme, Jaques le Broudeur et sa femme, Pierre du Mail et sa femme, Étienne de Ruilly et sa femme, Jehan de Serisy et sa femme, Jehan Le Fournier et sa femme, etc. (1), tous ouvriers et ouvrières du mestier de brouderie en la ville de Paris; lesquiex jurerent et promistrent de leur bonne volenté a tenir fermement et garder sans enfraindre les ordenances faites de par eulz pour le proffist commun dudist mestier de brouderie et des appartenances d'icelui, si comme il disent, en la manière qui s'ensuit :
+  cs: |-
+    Étienne Chevalier, Jean Daubent, Nicolas de Losanne a jeho žena, Girart du Mail a jeho žena, Jaques le Broudeur a jeho žena, Pierre du Mail a jeho žena, Étienne de Ruilly a jeho žena, Jehan de Serisy a jeho žena, Jehan Le Fournier a jeho žena atd. (1), všichni dělníci a dělnice {ouvriers et ouvrières} vyšívačského řemesla {mestier de brouderie} ve městě Paříži; ti přísahali a slíbili ze své dobré vůle pevně dodržovat a neporušeně zachovávat nařízení {ordenances}, která, jak pravili, sami vydali pro společný prospěch řečeného vyšívačského řemesla a toho, co k němu náleží, a to takto:
+- typ: odstavec
+  de: |-
+    1. Premierement que nuls ne nules broudeur ne brouderesse ne puisse commencier son mestier a soy ne en son hostel, se il n'a esté huit ans apprentis a Paris, ou ailleurs, et se il ne sçet faire son chief-d'œuvre tout prest et seu par les maistres dou mestier, pour ce que nuls ne nule ne puet estre entroduit en l'art du mestier souffisamment en moins de huit ans.
+  cs: |-
+    1. Předně, aby žádný vyšívač ani vyšívačka nesměl začít provozovat své řemeslo na vlastní účet ani ve svém domě {hostel}, nebyl-li osm let učněm {apprentis} v Paříži nebo jinde a neumí-li zhotovit svůj mistrovský kus {chief-d'œuvre} zcela hotový a mistry {maistres} řemesla uznaný, protože nikdo, muž ani žena, nemůže být do umění řemesla dostatečně uveden za méně než osm let.
+- typ: odstavec
+  de: |-
+    2. Item, que nuls ne nulle ne puisse commencier son mestier, se il ne l'achate xv sols au Roy, et v sols aus necessitez dou mestier, pour savoir ceus qui en sont et ceulx qui ne sont mie.
+  cs: |-
+    2. Item, aby nikdo, muž ani žena, nesměl začít provozovat své řemeslo, nekoupí-li si je za 15 sou {sols} [placených] králi a 5 sou na potřeby {necessitez} řemesla, aby se vědělo, kdo k němu patří a kdo ne.
+- typ: odstavec
+  de: |-
+    3. Item, que nuls ne nulle ne puist prendre que un apprentis ou apprentice, pour ce que il n'est ouvrier ne ouvriere qui n'ait assez a faire a entroduire en un ou une ou metier de brouderie, durant le terme qui s'ensuit : c'est assavoir que nuls ne nule ne puist prendre apprentis ne apprentice, a moins de huit anz.
+  cs: |-
+    3. Item, aby nikdo, muž ani žena, nesměl přijmout víc než jednoho učně nebo učnici {apprentice}, protože není dělníka ani dělnice, kteří by neměli dost práce s uvedením jednoho učně nebo jedné učnice do vyšívačského řemesla během doby, jež následuje: totiž aby nikdo, muž ani žena, nesměl přijmout učně ani učnici na méně než osm let.
+- typ: odstavec
+  de: |-
+    4. Item, se aucuns ou aucunes se boutoient ou dit mestier, et il n'en sceussent souffisamment, comme dit est, que il en feussent eschiz et boutés hors dou dit mestier.
+  cs: |-
+    4. Item, kdyby se někdo, muž nebo žena, vetřel do řečeného řemesla a neuměl ho dostatečně, jak bylo řečeno, aby z řečeného řemesla byl vyloučen a vypuzen.
+- typ: odstavec
+  de: |-
+    5. Item, se il avenoit que aucuns ou aucunes prissent plus d'un apprentis ou d'une apprentice, que le seurplus lui soit hosté et mis en la garde dou mestier; et si l'assigneroient ailleurs ou dit mestier, afin que l'aprentis ou l'apprentice ne perdist son temps.
+  cs: |-
+    5. Item, kdyby se stalo, že by někdo, muž nebo žena, přijal víc než jednoho učně nebo učnici, aby mu byl ten nadbytečný odňat a svěřen do péče [strážců] řemesla; ti ho pak umístí jinam v řečeném řemesle, aby učeň nebo učnice neztratili svůj čas.
+- typ: odstavec
+  de: |-
+    6. Item, se il avenoit que aucuns ou aucunes feussent trouvés en ces forfaiz, il devroient xl sols d'amende pour chacuns forfait, xxx sols au Roy et x sols aus necessitez dudit mestier.
+  cs: |-
+    6. Item, kdyby se stalo, že by byl někdo, muž nebo žena, přistižen při těchto přestupcích {forfaiz}, zaplatí za každý přestupek 40 sou pokuty {amende}, 30 sou králi a 10 sou na potřeby řečeného řemesla.
+- typ: odstavec
+  de: |-
+    7. Item, que nuls ne nulles ne puist ouvrer en l'art dou mestier, a moins de diz souls le baston d'or et de cuer de soye, pour ce que nulz ne nulle ne puet faire bonne euvre ne souffisant a moins dou pris, et est fausse, et en sont les riches hommes touchiés et deceuz.
+  cs: |-
+    7. Item, aby nikdo, muž ani žena, nesměl v umění řemesla pracovat se zlatem za méně než deset sou za tyčinku {baston} a s jiným než nejlepším hedvábím {cuer de soye}, protože za nižší cenu nemůže nikdo zhotovit dobrou a řádnou {souffisant} práci; [taková práce] je falešná a bohatí lidé jsou jí poškozeni a oklamáni.
+- typ: odstavec
+  de: |-
+    8. Item, se il avenoit qu'elle feust ouvrée de bon or et de bonne soye, se elle n'est ouvrée a petiz poins souffisant, elle est reputée pour fausse, quar aussi bien la puet-en fausser pour faire trop grans poins comme par mauvaises estoffes.
+  cs: |-
+    8. Item, i kdyby se stalo, že by [práce] byla zhotovena z dobrého zlata a dobrého hedvábí, není-li zhotovena dostatečně drobnými stehy {petiz poins}, pokládá se za falešnou, neboť zfalšovat ji lze stejně dobře příliš velkými stehy jako špatnými materiály {estoffes}.
+- typ: odstavec
+  de: |-
+    9. Item, s'il avenoit que nul ne nulle y soit trouvez ne prouvés en cel forfait,
+  cs: |-
+    9. Item, kdyby se stalo, že by byl někdo, muž nebo žena, přistižen nebo usvědčen z tohoto přestupku,
+- typ: odstavec
+  de: (1) Environ deux cent soixante noms de brodeurs et brodeuses.
+  cs: (1) Asi dvě stě šedesát jmen vyšívačů a vyšívaček.

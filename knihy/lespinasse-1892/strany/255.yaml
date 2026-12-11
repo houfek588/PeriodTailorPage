@@ -1,0 +1,60 @@
+id: '255'
+list: '255'
+strana: recto
+sken: 269
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    office, à et sur peine de dix livres parisis d'amende, mais ne pourront estre contraints ne eleus à estre gardes et jurez dudit mestier ou marchandise puisque une fois l'auront esté, que l'espace de quatre ans ne soit ainçois passé, si ce n'est de leur bon gré et consentement, ou par defaut des autres.
+  cs: |-
+    úřadu {office}, a to pod pokutou {amende} deseti pařížských liber {livres parisis}; nebudou však smět být nuceni ani voleni za strážce a přísežné {gardes et jurez} řečeného řemesla {mestier} nebo obchodu, jakmile jimi jednou byli, dokud předtím neuplyne doba čtyř let, ledaže by to bylo s jejich dobrou vůlí a souhlasem nebo pro nedostatek jiných.
+- typ: odstavec
+  de: |-
+    31. Item, iceux jurez et gardes durant leur pouvoir pourront prendre et arrester mares, poids, balances, aulnes et trestoutes autres manières de mercerie par tous les lieux et sur toutes personnes qui useront dudit mestier et marchandise en la ville de Paris, là où ils sauront et pourront sçavoir que il y ait fraude, mepriz ou erreur qui regarde et touche ledit mestier et marchandise, et les pourront visiter et examiner entre eux, et se ils trouvent faute, les rapporter comme dessus est dit; et aussi se ils trouvent qu'il y ait malefaçon entre les points des ordonnances dessus declarées, ils en fairont leur rapport par la manière que dit est, pour en ordonner et y pourvoir selon les instructions, points et ordonnances devant declarées, et autrement comme il appartiendra par raison.
+  cs: |-
+    31. Dále, tito přísežní a strážci {jurez et gardes} budou smět po dobu svého úřadu zabavit a zadržet hřivnová závaží {mares}, závaží {poids}, váhy, loketní měřítka {aulnes} a veškeré jiné druhy kramářského zboží {mercerie} na všech místech a u všech osob, které budou provozovat řečené řemeslo a obchod ve městě Paříži, kdekoli se dozvědí nebo budou moci dozvědět, že dochází k podvodu, pochybení nebo omylu, který se týká a dotýká řečeného řemesla a obchodu; a budou je smět mezi sebou prohlédnout {visiter} a přezkoumat, a shledají-li chybu, oznámit ji, jak je výše řečeno. A shledají-li také, že jde o špatný výrobek {malefaçon} proti bodům výše vyložených nařízení {ordonnances}, podají o tom hlášení způsobem, jak bylo řečeno, aby se o tom rozhodlo a učinilo opatření podle výše vyložených pokynů, bodů a nařízení, a jinak, jak bude po právu.
+- typ: odstavec
+  de: |-
+    32. Item, et à ce que mieux et plus loyalement lesdits jurez puissent faire leur devoir et visiter par la manière dessus declarée, il est ordonné que toutes et quantes fois qu'il sera necessité ou mestier de faire eslire nouveaux jurez et gardes audit mestier et marchandise de mercerie à Paris, que deux des anciens jurez demeureront pour l'année avenir avec les autres nouveaux qui à ce seront esleus et commis (1), par la manière que dessus est dit.
+  cs: |-
+    32. Dále, aby přísežní mohli lépe a věrněji konat svou povinnost a vykonávat prohlídky výše vyloženým způsobem, nařizuje se, aby pokaždé, kdy bude zapotřebí volit nové přísežné a strážce v řečeném řemesle a obchodu s kramářským zbožím v Paříži, zůstali dva z dosavadních přísežných {anciens jurez} na příští rok spolu s ostatními novými, kteří k tomu budou zvoleni a ustanoveni (1), způsobem výše řečeným.
+- typ: odstavec
+  de: |-
+    ..... En tesmoin de ce, nous avons fait mectre à ces lettres le scel de la prevosté de Paris. Ce fut fait au Chastelet de Paris, le dix huitiesme jour de fevrier l'an de grace mil quatre cent et sept (2).
+  cs: |-
+    […] Na svědectví toho jsme dali k tomuto listu {lettres} připojit pečeť pařížského prévôtství {prevosté de Paris}. Stalo se v pařížském Châteletu osmnáctého dne února léta Páně tisícího čtyřstého sedmého[^1] (2).
+- typ: nadpis
+  uroven: 2
+  de: III. 1413, janvier.
+  cs: III. 1413, leden.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Charles VI autorisant les merciers à recevoir toutes sortes de marchandises, sans la visite des jurés particuliers.
+  cs: |-
+    Patentní listina {lettres patentes} Karla VI., jíž se kramářům {merciers} povoluje přijímat veškeré druhy zboží bez prohlídky {visite} přísežných {jurés} jednotlivých řemesel.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre jaune petit, Y 5, fol. 77. — Livre rouge neuf, Y 6⁴, fol. 5 v°. Bibl. nat., fr. 24070, fol. 38. — Coll. Lamoignon, t. III, fol. 558. Ordonn. des Rois de France, t. X, p. 46. — Coll. Delamare, fr. 21796, fol. 86 impr. Statuts des merciers de 1727, p. 19.
+  cs: |-
+    Arch. nat., Livre jaune petit, Y 5, fol. 77. — Livre rouge neuf, Y 6⁴, fol. 5 v°. Bibl. nat., fr. 24070, fol. 38. — Coll. Lamoignon, t. III, fol. 558. Ordonn. des Rois de France, t. X, p. 46. — Coll. Delamare, fr. 21796, fol. 86 impr. Statuts des merciers de 1727, p. 19.
+- typ: odstavec
+  de: |-
+    Charles, par la grace de Dieu, Roy de France. Sçavoir faisons à tous presens et avenir nous avoir reçeue l'humble supplication des marchans merciers, establiers
+  cs: |-
+    Karel, z Boží milosti král Francie. Oznamujeme všem nynějším i budoucím, že jsme přijali pokornou prosbu kupců kramářů {marchans merciers} usedlých se stánky {establiers}[^2]
+- typ: odstavec
+  de: (1) Cette précaution pour les jurés n'existait pas en 1324.
+  cs: (1) Toto opatření týkající se přísežných v roce 1324 neexistovalo.
+- typ: odstavec
+  de: |-
+    (2) 1408, mars. — Lettres patentes de Charles VI confirmant la sentence du prévôt de Paris du 18 février précédent, homologative des statuts des merciers. (Coll. Lam., t. III, fol. 505.)
+  cs: |-
+    (2) 1408, březen. — Patentní listina Karla VI. potvrzující rozhodnutí {sentence} pařížského prévôta z předchozího 18. února, jímž se schvalují stanovy {statuts} kramářů. (Coll. Lam., t. III, fol. 505.)
+poznamky:
+- n: 1
+  text: Rok 1407 podle tehdejšího velikonočního počítání let; 18. únor 1407 starého stylu odpovídá 18. únoru 1408 našeho počítání, odtud datum v nadpisu listiny (II. 1408, 18. února a březen). Tečky na začátku odstavce označují vynechávku editora.
+- n: 2
+  text: Establiers – kramáři, kteří prodávali v pevném krámě nebo stánku (estal, étal); comporteurs (na další straně) – ti, kdo zboží roznášeli a prodávali podomně. Leden 1412 v závěru listiny (s. 256) je podle velikonočního počítání let leden 1413.

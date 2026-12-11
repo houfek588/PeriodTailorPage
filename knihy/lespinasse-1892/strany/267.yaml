@@ -1,0 +1,49 @@
+id: '267'
+list: '267'
+strana: recto
+sken: 281
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    11. Et d'autant que pour la necessité des affaires il est besoing faire assemblée d'aucuns dudict estat, ceux dudict estat qui auront esté appellez, et defaudront à se trouver au jour lieu et heure designez, seront condamnez en vingt sols parisis d'amende, sinon qu'ils soient legitimement excusez.
+  cs: |-
+    11. A protože je pro potřebu záležitostí nutné svolávat shromáždění některých příslušníků řečeného stavu {estat}, budou ti z řečeného stavu, kdo budou povoláni a nedostaví se v určený den, na určené místo a v určenou hodinu, odsouzeni k pokutě {amende} dvaceti pařížských sou {sols parisis}, ledaže by byli řádně omluveni.
+- typ: odstavec
+  de: |-
+    12. Que ce qui sera accordé et ordonné auxdites assemblées par les anciens gardes de ladite marchandise, appellez avecq eulx quarente ou cinquante des plus notables dudit estat, sera observé par les autres à peine d'amende arbitraire.
+  cs: |-
+    12. Aby to, na čem se na řečených shromážděních usnesou a co nařídí dřívější strážci {anciens gardes} řečeného kramářského obchodu {marchandise}, k nimž bude přizváno čtyřicet nebo padesát nejváženějších příslušníků řečeného stavu, ostatní dodržovali pod pokutou podle uvážení {amende arbitraire}.
+- typ: odstavec
+  de: |-
+    13. Et que les merciers de nostre Palais à Paris seront tenus, pour fournir aux frais qu'il conviendra faire, pour plusieurs affaires qui surviennent ordinairement pour la visitation des marchandises et poursuites des procez, contribuer chascun en la somme de dix sols parisis, ainsy qu'ils sont tenus par les anciennes ordonnances dudict estat.
+  cs: |-
+    13. A aby kramáři {merciers} z našeho Paláce v Paříži byli povinni přispívat každý částkou deseti pařížských sou na úhradu nákladů, které bude nutno vynaložit na rozličné záležitosti, jež obvykle vyvstávají při prohlídce {visitation} zboží a při vedení soudních sporů, tak jak jsou k tomu zavázáni starými nařízeními {ordonnances} řečeného stavu.
+- typ: odstavec
+  de: |-
+    ..... Donné à Paris au moys de febvrier, l'an de grace mil cinq cens soixante-sept et de nostre regne le septiesme.
+  cs: |-
+    … Dáno v Paříži v měsíci únoru léta Páně tisícího pětistého šedesátého sedmého a našeho kralování sedmého.
+- typ: nadpis
+  uroven: 2
+  de: VIII. 1570, 9 octobre.
+  cs: VIII. 1570, 9. října.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Charles IX autorisant les merciers à faire visiter les marchandises par leurs gardes et non par les jurés des métiers qu'elles concernaient.
+  cs: |-
+    Patentní listina Karla IX., která kramářům povoluje dávat zboží prohlížet svými strážci {gardes}, a nikoli přísežnými {jurés} řemesel, jichž se týkalo.
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 6e vol. de Charles IX, X1a 8629, fol. 7. — Coll. Lamoignon, t. VIII, fol. 549. Coll. Delamare, fr. 21796, fol. 86 impr. et 107. — Statuts des merciers de 1727, p. 32.
+  cs: |-
+    Arch. nat., Ordonn., 6e vol. de Charles IX, X1a 8629, fol. 7. — Coll. Lamoignon, t. VIII, fol. 549. Coll. Delamare, fr. 21796, fol. 86 impr. et 107. — Statuts des merciers de 1727, p. 32.
+- typ: odstavec
+  de: |-
+    Charles, par la grace de Dieu, Roy de France, à tous ceulx qui ces presentes lettres verront, salut. Comme pour l'affluence et multitude des habitans et autres qui arrivent de toutes parts et sejournent en nostre bonne Ville de Paris, acheptans et fournissans en ce lieu quasi de toutes choses dont ils ont affaire, il n'y ait si petite espèce de marchandise ou de manufacture qui ne soit plus que suffisante pour entretenir opullemment celluy qui s'en entremet et sa suite, il s'en est ensuivi telle diversité de tous estats et mestiers, du tout distincts et separés, par diverses ordonnances et statuts de tout temps observés et par nos predecesseurs de long temps aprouvés ..... Il y a eu de tout temps et ancienneté un estat de marchans grossiers, merciers et jouailliers, de manière que soubs cet estat de grossier ont esté comprins de tout temps les marchans de drap d'or, d'argent, de soye, de camelots, ostades, demy ostades, sarges, fustaines, toilles, laines, pastel, tapisseries, jouailleries, espiceries, merceries, cuivre de forges, fil de soye, quinqualleries et autres semblables, auxquels il n'est permis de faire manufacture quelconque, mais seulement de vendre, achepter, estaller, parer et enjolliver de toutes
+  cs: |-
+    Karel, z Boží milosti král Francie, všem, kdo tento list uvidí, pozdrav. Jelikož pro nával a množství obyvatel a jiných lidí, kteří ze všech stran přicházejí a pobývají v našem dobrém Městě Paříži a nakupují a zásobují se zde téměř vším, čeho potřebují, není tak malého druhu zboží nebo výroby {manufacture}, aby více než dostatečně neuživil v hojnosti toho, kdo se jím zabývá, i jeho čeleď, vznikla z toho taková rozmanitost všech stavů {estats} a řemesel {mestiers}, zcela odlišených a oddělených rozličnými nařízeními {ordonnances} a stanovami {statuts}, odedávna zachovávanými a našimi předchůdci dávno schválenými … Odedávna a od starodávna existoval stav {estat} velkoobchodníků, kramářů a klenotníků {marchans grossiers, merciers et jouailliers}, a to tak, že pod tento stav velkoobchodníků byli odedávna zahrnováni obchodníci se zlatohlavem {drap d'or}, stříbrohlavem, hedvábnou látkou {de soye}, s kameloty {camelots}, ostadami {ostades}, poloostadami {demy ostades}, seržemi {sarges}, barchety {fustaines}, plátny {toilles}, vlnou {laines}, borytem {pastel}[^1], tapisériemi {tapisseries}, klenoty {jouailleries}, kořením {espiceries}, kramářským zbožím {merceries}, kovanou mědí {cuivre de forges}, hedvábnou nití {fil de soye}, drobným kovovým zbožím {quinqualleries} a jinými podobnými [věcmi], jimž není dovoleno provozovat jakoukoli výrobu, nýbrž pouze prodávat, kupovat, vystavovat, upravovat {parer} a zdobit {enjolliver} všechny
+poznamky:
+- n: 1
+  text: Pastel (boryt barvířský, Isatis tinctoria) – rostlina, z jejíchž listů se vyráběla modrá barva na sukno; v kramářských výčtech jde o barvivo, ne o malířský pastel.

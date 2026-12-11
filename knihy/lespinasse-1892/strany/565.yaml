@@ -1,0 +1,59 @@
+id: '565'
+list: '565'
+strana: recto
+sken: 581
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    des épingles (1). Les armoiries semées d'aiguilles et de dés à coudre rappellent aussi que la fabrication de ces deux objets occupait les mêmes ouvriers.
+  cs: |-
+    špendlíků {épingles} (1). Erb posetý jehlami a náprstky také připomíná, že výrobou obou těchto předmětů se zabývali tíž dělníci {ouvriers}.
+- typ: odstavec
+  de: |-
+    Les épingliers fondaient eux-mêmes le métal et polissaient ensuite leurs pointes. Ils faisaient une quantité de petits articles en fer et en laiton: crochets, broches, fourchettes, agrafes et toutes sortes d'épingles, des treillis carrés et en losange, comme les chaînetiers, de grosses épingles en fer verni noir. Pour s'assurer du travail, les maîtres étaient tenus de se céder les uns aux autres le fil de laiton à 25 sols par cent de profit. Ils pouvaient aussi donner de l'ouvrage à faire en chambre à leur compte aux compagnons et même aux apprentis.
+  cs: |-
+    Špendlíkáři {épingliers} si sami slévali kov a potom brousili hroty [špendlíků]. Vyráběli množství drobného zboží ze železa a mosazi {laiton}: háky {crochets}, jehlice {broches}, vidličky {fourchettes}, háčky {agrafes} a špendlíky všeho druhu, drátěné mřížky se čtvercovými a kosočtverečnými oky[^1], stejně jako řetízkáři {chaînetiers}, a velké špendlíky z černě lakovaného železa. Aby měli zajištěnou práci, byli mistři {maîtres} povinni si navzájem postupovat mosazný drát {fil de laiton} se ziskem 25 sou {sols} na sto [liber]. Mohli také na svůj účet zadávat tovaryšům {compagnons}, ba i učňům {apprentis}, práci, kterou ti dělali doma ve své světnici.
+- typ: odstavec
+  de: |-
+    La marque du maître devait être apposée sur le papier qui enveloppait les épingles; il était défendu de mettre sur ces papiers les armoiries de la Reine ou d'autres grandes dames, mais, par faveur particulière, les épingles de fabrication parisienne se distinguaient par une étiquette portant sur chaque paquet les mots: épingles de la Reine, et au-dessous la marque personnelle du maître.
+  cs: |-
+    Na papíru, do něhož se špendlíky balily, musela být značka {marque} mistra; bylo zakázáno dávat na tyto papíry erb královny nebo jiných vznešených dam, avšak ze zvláštní přízně se špendlíky pařížské výroby odlišovaly štítkem, který na každém balíčku nesl slova „épingles de la Reine“ (královniny špendlíky) a pod nimi osobní značku mistra.
+- typ: odstavec
+  de: |-
+    Les épingliers faisaient venir du dehors des épingles à vendre comme foraines, en gardant les lettres de voitures pour se dispenser du lotissement de leur marchandise; ils ne devaient jamais envoyer hors Paris des papiers à leur marque pour se les faire retourner garnis d'épingles. On voit que le commerce et la fabrication les occupaient également. En raison des étrennes, la veille et le jour de l'an, chaque maître pouvait ouvrir deux boutiques.
+  cs: |-
+    Špendlíkáři si dávali přivážet špendlíky odjinud a prodávali je jako přespolní zboží {foraines}; přitom si uschovávali nákladní listy {lettres de voitures}, aby nemuseli své zboží dělit na podíly {lotissement} [s ostatními mistry]; nikdy však nesměli posílat mimo Paříž papíry se svou značkou, aby se jim vracely naplněné špendlíky. Je vidět, že se zabývali stejnou měrou obchodem i výrobou. Kvůli novoročním dárkům {étrennes} mohl každý mistr v předvečer a v den Nového roku otevřít dva krámy {boutiques}.
+- typ: odstavec
+  de: |-
+    Les statuts de 1601 fixent l'apprentissage à quatre années, avec un brevet de 8 sols à la confrérie. Le chef-d'œuvre consistait dans l'exécution d'un millier d'épingles chez les jurés, en présence des anciens et de quatre maîtres bacheliers. Après son admission, l'aspirant payait quatre livres, et seulement quarante sols à la confrérie s'il était fils de maître.
+  cs: |-
+    Stanovy {statuts} z roku 1601 stanoví učení {apprentissage} na čtyři roky a za učební smlouvu {brevet} se platí 8 sou bratrstvu {confrérie}. Mistrovský kus {chef-d'œuvre} spočíval ve zhotovení tisíce špendlíků u přísežných {jurés} za přítomnosti starších {anciens} a čtyř mistrů bakalářů {maîtres bacheliers}. Po přijetí platil uchazeč {aspirant} čtyři libry {livres}, a byl-li synem mistra, jen čtyřicet sou bratrstvu.
+- typ: odstavec
+  de: |-
+    En 1654 eut lieu un accord entre les deux communautés des épingliers et chaînetiers, communautés d'ouvriers dont le travail similaire se confondait très souvent. Il fut décidé que les chaînetiers-haubergeonniers, tréfiliers et demi-ceintiers (2), fabricants de bouclerie de ceintures, garderaient les chaînes et mailles coupées, tandis que les épingliers se borneraient aux épingles, aux agrafes et au treillis métalliques.
+  cs: |-
+    Roku 1654 došlo k dohodě mezi oběma cechy {communautés}, špendlíkáři a řetízkáři, tedy cechy dělníků, jejichž podobná práce velmi často splývala. Bylo rozhodnuto, že řetízkáři a výrobci kroužkových košilek {chaînetiers-haubergeonniers}, drátotahači {tréfiliers} a výrobci polopásů {demi-ceintiers} (2), kteří zhotovovali přezky a kování k opaskům, si ponechají řetízky a stříhané kroužky {mailles coupées}, kdežto špendlíkáři se omezí na špendlíky, háčky a drátěné mřížoví.
+- typ: odstavec
+  de: |-
+    Les épingliers ont continué à tenir le premier rang parmi les petits métiers d'étirage des métaux, malgré l'établissement des grandes tréfileries et la concurrence des importations de province et de l'étranger. Les aiguilliers-aléniers firent acte d'adhésion à leur communauté par délibération du 1er octobre 1695. Néanmoins le nombre des maîtres diminuait chaque année. Le Guide des marchands de 1766 constate que les épingliers, comptant autrefois deux cents maîtres, sont réduits au nombre de quatre-vingt-quatorze, même après la réunion de divers
+  cs: |-
+    Špendlíkáři si mezi drobnými řemesly zabývajícími se tažením kovů udrželi první místo i přes zřízení velkých drátoven {tréfileries} a přes konkurenci dovozu z venkova a z ciziny. Jehláři a šídláři {aiguilliers-aléniers} se k jejich cechu připojili usnesením {délibération} z 1. října 1695. Počet mistrů nicméně rok od roku klesal. Guide des marchands z roku 1766 konstatuje, že počet špendlíkářů, kteří kdysi čítali dvě stě mistrů, klesl na devadesát čtyři, a to i po připojení různých
+- typ: odstavec
+  de: (1) Ci-dessus, titre VIII. Passementiers-boutonniers, p. 143, notes.
+  cs: (1) Viz výše, titul VIII. Prýmkaři a knoflíkáři {Passementiers-boutonniers}, s. 143, poznámky.
+- typ: odstavec
+  de: |-
+    (2) Ces métiers, comme tous ceux de la bouclerie en métal, n'ont pas eu d'existence régulière et se sont tenus en dehors de la loi sur les communautés ouvrières. Parfois, on rencontre leurs noms au sujet de contestations avec les grands métiers; parfois même, des confirmations et quelques articles de statuts, sans suite et sans exécution. Le XVIe siècle les a conservés; mais, à la fin du XVIIe siècle, à l'occasion des offices, beaucoup préférèrent renoncer au privilège de la protection de leur travail et cessèrent d'être en communauté.
+  cs: |-
+    (2) Tato řemesla, stejně jako všechna řemesla vyrábějící kovové přezky {bouclerie}, nikdy nebyla řádně ustavena a stála mimo zákonnou úpravu řemeslnických cechů {communautés ouvrières}. Občas se s jejich jmény setkáváme v souvislosti se spory s velkými řemesly, někdy dokonce i s potvrzeními a několika články stanov, které však neměly pokračování a nebyly prováděny. Šestnácté století je zachovalo; ke konci 17. století však v souvislosti s [prodejnými] úřady {offices} mnozí z nich raději oželeli výsadu ochrany své práce a přestali tvořit cech.
+- typ: odstavec
+  de: |-
+    Le Guide des marchands (p. 198) dit, à propos des chaînetiers, que la perte des statuts est attribuée à la méchanceté de la femme d'un maître juré, qui, par dépit, brûla, vers l'an 1686, le coffre des archives de la communauté qui refusait de s'unir à celles des épingliers et aiguilliers dont les ouvrages ont un grand rapport avec les leurs. Il n'y a ni temps d'apprentissage fixe, ni chef-d'œuvre; un seul juré exerçant plusieurs années est reconnu pour la forme. La confrérie est dédiée à saint Alexis dans l'église des Saints-Innocents. Ces ouvriers font des agrafes et toutes espèces de chaînes et colliers pour les chiens, travail exécuté aussi par les selliers.
+  cs: |-
+    Guide des marchands (s. 198) uvádí o řetízkářích, že ztráta stanov se přičítá zlomyslnosti manželky jednoho přísežného mistra {maître juré}, která kolem roku 1686 ze zlosti spálila archivní truhlu cechu, jenž se odmítal spojit s cechy špendlíkářů a jehlářů, jejichž výrobky mají s jejich výrobky mnoho společného. Nemají ani stanovenou dobu učení, ani mistrovský kus; jen pro formu je uznáván jediný přísežný, který úřad vykonává několik let. Bratrstvo je zasvěceno svatému Alexiovi v kostele Svatých Neviňátek {Saints-Innocents}. Tito dělníci vyrábějí háčky a všechny druhy řetězů a obojků pro psy, což je práce, kterou dělají také sedláři {selliers}.
+poznamky:
+- n: 1
+  text: Treillis zde znamená mřížoví či pletivo z drátu (do oken, klecí, síta), nikoli stejnojmenné hrubé plátno; stanovy z roku 1601 (čl. 4) jmenují „treilliz en lozanges, en carrez“ a klece z mosazného drátu.

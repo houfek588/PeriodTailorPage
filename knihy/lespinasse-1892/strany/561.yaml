@@ -1,0 +1,62 @@
+id: '561'
+list: '561'
+strana: recto
+sken: 577
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: III. 1599, octobre.
+  cs: III. 1599, říjen.
+- typ: odstavec
+  de: Statuts des aiguilliers-aléniers en 22 articles et lettres patentes de Henri IV confirmatives.
+  cs: Stanovy {statuts} jehlářů a šídlářů {aiguilliers-aléniers} o 22 článcích a potvrzující patentní listina {lettres patentes} Jindřicha IV.
+- typ: odstavec
+  de: Arch. nat., Ordonn. 4e vol. de Henri IV, X1a 8644, fol. 128. — Coll. Lamoignon, t. X, fol. 107. Recueil des épingliers, in-4°, p. 13 et 18.
+  cs: Arch. nat., Ordonn. 4e vol. de Henri IV, X1a 8644, fol. 128. — Coll. Lamoignon, t. X, fol. 107. Recueil des épingliers, in-4°, p. 13 et 18.
+- typ: odstavec
+  de: |-
+    1. Que oudit mestier seront reçeuz toutes personnes qui ne seront notez de notes d'infamie, pourveu qu'ilz ayent esté apprentifs en icelluy à Paris, l'espace de cinq ans, et qu'il apparoisse dudict apprentissaige par leurs brevetz et quittances endossez de leurs maistres, soubz lesquels ils auront faict ledict apprentissaige.
+  cs: |-
+    1. Aby do řečeného řemesla {mestier} byly přijímány všechny osoby, které nejsou poznamenány bezectností, pokud se v něm učily {apprentifs} v Paříži po dobu pěti let a pokud se řečené učení {apprentissaige} prokáže jejich učebními smlouvami {brevetz} a kvitancemi {quittances}, na jejichž rub se podepsali jejich mistři {maistres}, u nichž se řečenému řemeslu vyučili.
+- typ: odstavec
+  de: |-
+    2. Que chacun maistre dudit mestier payera, à sa reception, au Roy vingt sols parisis et aux jurez trente sols parisis chacun, pour leur peine et vaccation d'avoir assisté à veoir faire le chef-d'œuvre de celluy qui sera reçeu oudit mestier.
+  cs: |-
+    2. Aby každý mistr řečeného řemesla zaplatil při svém přijetí králi dvacet sou pařížských {sols parisis} a přísežným {jurez} každému třicet sou pařížských za jejich námahu a čas, který vynaložili, když byli přítomni zhotovování mistrovského kusu {chef-d'œuvre} toho, kdo bude do řečeného řemesla přijat.
+- typ: odstavec
+  de: |-
+    3. Que les maistres dudit mestier seront tenuz d'avoir marques distinctes et separées les unes des autres dont ils marqueront leurs ouvrages, lesquelles, à ceste fin, seront empreintes en une table de plomb qui sera en la Chambre du procureur du Roy au Chastelet de Paris.
+  cs: |-
+    3. Aby mistři řečeného řemesla byli povinni mít značky {marques} navzájem odlišné a oddělené, jimiž budou své výrobky značit; tyto značky budou za tím účelem vyraženy do olověné desky, která bude uložena v komoře {Chambre} královského prokurátora {procureur du Roy} v pařížském Châteletu.
+- typ: odstavec
+  de: |-
+    4. Ne pourront lesdits maistres contrefaire les marques les uns des autres, ny marquer leurs ouvraiges de marques contrefaictes, ne aultres que leurs dictes marques, lesquelles ils ne pourront changer après l'acceptation d'icelle, sur peyne de confiscation de l'ouvraige, quarante sols parisis d'amende pour la première fois et de la privation de l'estat pour la seconde.
+  cs: |-
+    4. Řečení mistři nesmějí napodobovat značky jeden druhého ani značit své výrobky značkami napodobenými nebo jinými než svými řečenými značkami, které po jejich přijetí nesmějí měnit, a to pod trestem zabavení {confiscation} výrobku a pokuty {amende} čtyřiceti sou pařížských poprvé a ztráty řemesla {estat} podruhé.
+- typ: odstavec
+  de: |-
+    5. Seront tenuz lesdits maistres de faire leurs ouvraiges de bonnes estoffes d'acier bien trempé, non contrefaict ny desguizé, et marqués à leur marques, à peyne de soixante sols parisis d'amende, et pour le regard des autres estoffes et mestaux ne seront trempez ni marqués.
+  cs: |-
+    5. Řečení mistři jsou povinni dělat své výrobky z dobrého materiálu,[^1] z dobře zakalené oceli, nepadělané ani nezastírané, a značit je svými značkami, pod pokutou šedesáti sou pařížských; výrobky z jiných materiálů a kovů se nebudou kalit ani značit.
+- typ: odstavec
+  de: |-
+    6. Ne pourront chacun desdits maistres tenir à la fois plus d'un apprentif, lequel ne pourra avoir et s'obliger à moindre temps que lesdicts cinq ans, sauf que, sur la cinquiesme année de son apprentif obligé, il en pourra prendre ung aultre affin qu'il ne demeure sans apprentif, sur pareilles peynes au contrevenant.
+  cs: |-
+    6. Žádný z řečených mistrů nesmí mít zároveň víc než jednoho učně {apprentif}, jehož nesmí přijmout a který se nesmí zavázat na kratší dobu než na řečených pět let; avšak v pátém roce svého zavázaného učně si smí vzít jiného, aby nezůstal bez učně – pod stejnými tresty pro toho, kdo by to porušil.
+- typ: odstavec
+  de: |-
+    7. Joyront les veufves de pareilles prerogatives que les aultres maistres tant qu'elles se contiendront en viduité, mais si elles se remarient à personnes d'autre vaccation, perdront la franchise d'icelluy.
+  cs: |-
+    7. Vdovy budou požívat stejných výsad jako ostatní mistři, dokud setrvají ve vdovství; provdají-li se však za osoby jiného povolání {vaccation}, ztratí právo řemesla {franchise}.
+- typ: odstavec
+  de: |-
+    8. Toutesfois lesdites veufves espousans ung compagnon dudit mestier ayant fait son apprentissage à Paris et non ailleurs, estant au dessoubs de l'age de trente cinq ans, pourront affranchir icelluy, sans que ledit compagnon soit abstraint de faire aucun chef d'oeuvre, mais seulement une experiance,
+  cs: |-
+    8. Avšak řečené vdovy, které si vezmou tovaryše {compagnon} řečeného řemesla, jenž se vyučil v Paříži a ne jinde a je mladší třiceti pěti let, mu mohou dát právo řemesla {affranchir}, aniž by byl řečený tovaryš povinen dělat nějaký mistrovský kus, nýbrž jen zkoušku {experiance},[^2]
+poznamky:
+- n: 1
+  text: Estoffes zde znamená materiál (surovinu), nikoli látku; „bonnes estoffes d'acier bien trempé“ = dobrý materiál, totiž dobře zakalená ocel.
+- n: 2
+  text: Článek 8 končí v tisku na konci strany čárkou a s. 562 začíná rovnou článkem 9 – věta zůstává nedokončená (patrně vynechávka editora nebo chyba sazby; srov. shrnutí stanov z roku 1557, čl. 8 na s. 560). Nejde o chybějící list skenu.

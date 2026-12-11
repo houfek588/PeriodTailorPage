@@ -1,0 +1,93 @@
+id: '174'
+list: '174'
+strana: verso
+sken: 209
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    seront tenus dire & monstrer ladicte rompeure aux marchans qui les acheteront, sur peine ᵃ d'ame.
+  cs: |-
+    budou povinni říci kupcům, kteří je budou kupovat, o řečené trhlině a ukázat jim ji, pod ᵃ pokutou {ame}.
+- typ: odstavec
+  de: |-
+    (33) Item. Les draps qui auront aucune (m) queue, & n'y aura autre faulte, ne seront point séellés, mais seront venduz avec les séellés; & sera tenu le vendeur dire au marchant la deffaulte, sur peine d'amende.
+  cs: |-
+    (33) Item. Sukna {draps}, která budou mít nějaký (m) „ocas“ {queue}[^1] a nebude na nich jiná vada, se nebudou pečetit {séellés}, ale budou se prodávat spolu se zapečetěnými; a prodávající je povinen říci kupci o té vadě, pod pokutou {amende}.
+- typ: odstavec
+  de: |-
+    Et des poins & articles dessusdiz, en sera usé doresenavant par la maniere dessusdicte. En tesmoing de ce, nous avons mis à ces Lettres le Séel dudit Bailliage. Ce fu fait & donné à Evreux, le septiesme jour d'Aoust, l'an de grace mil quatre cens & troiz.
+  cs: |-
+    Výše řečených bodů a článků {articles} se bude napříště užívat výše řečeným způsobem. Na svědectví toho jsme k této listině {Lettres} připojili pečeť {Séel} řečeného bailliage {Bailliage}. Stalo se a dáno v Évreux sedmého dne měsíce srpna léta Páně 1403.
+- typ: nadpis
+  uroven: 3
+  de: Suite des Lettres de Charles VI.
+  cs: Pokračování listiny Karla VI.
+- typ: odstavec
+  de: |-
+    Quasquidem Litteras ac omnia & singula in eis contenta, in quantum ritè & justè, ᵇ ratas & gratas, ᶜ & ᵈ ea volumus & laudamus, approbamus ᵉ de gracia nostrâ speciali per presentes confirmamus; mandantes Baillivo Ebroicensi, ceterisque Justiciariis & Officiariis nostris, presentibus & futuris, & eorum Locatenentibus, & cuilibet eorumdem, prout ad eum pertinuerit, quatinus Ordinaciones in dictis Litteris declaratas & specificatas teneant & observent & observari faciant ᶠ amoto in antea nec ᵍ in aliquid in contrarium fieri permittant; Quinymo facta in contrarium, si que fuerint, ad statum pristinum & debitum reducant aut reduci faciant indilatè. Quod ut firmum ʰ stabile perpetuò perseveret, nostrum presentibus Litteris fecimus apponi sigillum: nostro & alieno in omnibus jure salvo. Datum Parisius, mense Decembris, anno Domini millesimo quadringentesimo sexto, & Regni nostri XXVII.ᵐᵒ
+  cs: |-
+    Tuto listinu {Litteras} i vše a každou jednotlivost v ní obsaženou, pokud [se jich užívalo] řádně a spravedlivě, ᵇ máme za platné a milé ᶜ a ᵈ ji chceme a chválíme, schvalujeme ᵉ a z naší zvláštní milosti touto listinou potvrzujeme. Přikazujeme baillimu {Baillivo} v Évreux a ostatním našim soudcům a úředníkům, přítomným i budoucím, a jejich zástupcům {Locatenentibus} i každému z nich, jak mu bude příslušet, aby nařízení {Ordinaciones} v řečené listině vyhlášená a uvedená drželi a zachovávali a dávali zachovávat ᶠ odnynějška a ᵍ nedovolili, aby se v čemkoli jednalo proti nim; naopak co by snad bylo proti nim učiněno, ať bez odkladu uvedou nebo dají uvést do původního a náležitého stavu. A aby to bylo pevné ʰ a stálé navždy, dali jsme k této listině připojit naši pečeť, s výhradou našeho i cizího práva ve všem. Dáno v Paříži v měsíci prosinci léta Páně 1406, našeho kralování 27.[^2]
+- typ: odstavec
+  de: |-
+    Per Regem, ad relacionem Consilii. MAULOUE.
+  cs: |-
+    Z rozkazu krále, na zprávu rady. MAULOUE.
+- typ: odstavec
+  de: |-
+    ᵃ app. d'amende.
+  cs: |-
+    ᵃ patrně d'amende, tj. pokuty [d'ame].
+- typ: odstavec
+  de: |-
+    ᵇ Il faut supp. usi sunt, mots qui se trouvent dans presque toutes les Lettres de cette nature.
+  cs: |-
+    ᵇ Je třeba doplnit „usi sunt“ [užívalo se jich], slova, která se nacházejí téměř ve všech listinách tohoto druhu.
+- typ: odstavec
+  de: |-
+    ᶜ supp. habemus.
+  cs: |-
+    ᶜ doplň „habemus“ [máme].
+- typ: odstavec
+  de: |-
+    ᵈ corr. eas.
+  cs: |-
+    ᵈ oprav na „eas“ [ea].
+- typ: odstavec
+  de: |-
+    ᵉ supp. &.
+  cs: |-
+    ᵉ doplň „&“ [approbamus & de gracia].
+- typ: odstavec
+  de: |-
+    ᶠ corr. amodo &.
+  cs: |-
+    ᶠ oprav na „amodo &“ [odnynějška a; místo amoto].
+- typ: odstavec
+  de: |-
+    ᵍ préposition inutile.
+  cs: |-
+    ᵍ předložka [in] je nadbytečná.
+- typ: odstavec
+  de: |-
+    ʰ supp. &.
+  cs: |-
+    ʰ doplň „&“ [firmum & stabile].
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: |-
+    (m) Queue.] Savary, dans son Dictionnaire du Commerce au mot Queue, dit qu'on appele ainsi le dernier bout d'une pièce d'étoffe; mais il ne paroît pas que dans cet article le mot queue doive s'entendre dans ce sens.
+  cs: |-
+    (m) Queue.] Savary ve svém Dictionnaire du Commerce pod heslem Queue uvádí, že se tak nazývá poslední konec kusu látky {étoffe}; nezdá se však, že by slovo queue mělo být v tomto článku chápáno v tomto smyslu.
+poznamky:
+- n: 1
+  text: |-
+    Queue (ocas) – podle poznámky editora zde nejde o konec kusu; patrně tkalcovská vada (nestejnoměrný, „ocasatý“ konec nebo pruh v sukně), která sukno nečinila nepoctivým, ale bránila tomu, aby dostalo pečeť. Význam není jistý.
+- n: 2
+  text: |-
+    Král tímto latinským dovětkem v prosinci 1406 (27. rok vlády Karla VI., počítáno od září 1380) potvrzuje francouzsky psané stanovy, které vydal bailli Pierres de Hargeville v Évreux 7. srpna 1403. Za podpisem MAULOUE následuje v tisku další listina (o schizmatu a obedienci Benedikta XIII.), která do tohoto výběru nepatří a je vynechána.

@@ -1,0 +1,87 @@
+id: '025'
+list: '025'
+strana: recto
+sken: 60
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sera, & si paiera V. Solz Tournois d'amende, dont les III. seront au Roy, & les deux à ladicte Confrarie.
+  cs: |-
+    patří, a navíc zaplatí pokutu {amende} pět tourských sou {Solz Tournois}, z nichž tři připadnou králi a dvě uvedenému bratrstvu {Confrarie}.
+- typ: odstavec
+  de: |-
+    (7) Item. Qui fera doublet pour vendre, qu'il soit tout estoffé de soye ou de fil & d'estoffes ᵃ mesmes; & qui fera le contraire, le doublet sera despecé, & paiera III. Solz au Roy & II. Solz à ladicte Confrarie.
+  cs: |-
+    (7) Item. Kdo bude zhotovovat kabátec {doublet} na prodej, ať je celý opatřen {estoffé} hedvábím {soye} nebo nití {fil} a ᵃ týmiž látkami {estoffes}[^1]. Kdo bude jednat proti tomu, kabátec bude rozřezán {despecé} a [výrobce] zaplatí tři sou králi a dvě sou uvedenému bratrstvu.
+- typ: odstavec
+  de: |-
+    (8) Item. Que nuli ne mete laine ne estoupes en doublet qu'il face pour vendre; & qui fera le contraire, le doublet sera ars, & paiera V. Solz Tournois d'amende au Roy, & IIII. Solz à la Confrarie.
+  cs: |-
+    (8) Item. Aby nikdo[^2] nedával vlnu {laine} ani koudel {estoupes} do kabátce, který dělá na prodej. Kdo bude jednat proti tomu, kabátec bude spálen {ars} a [výrobce] zaplatí pokutu pět tourských sou králi a čtyři sou bratrstvu.
+- typ: odstavec
+  de: |-
+    (9) Item. Que chascun dudit mestier puisse tailler & faire doublet à qui l'en le commandera, de telles estoffes comme l'en lui baillera.
+  cs: |-
+    (9) Item. Aby každý z uvedeného řemesla {mestier} směl stříhat a zhotovovat kabátec komukoli, kdo si jej objedná, z takových látek, jaké mu budou dány.
+- typ: odstavec
+  de: |-
+    Toutes lesquelles choses dessus dictes & devisées, & chascunes d'icelles, Nous voulons & ordonnons estre faictes, tenues & entérinées & gardées de point en point sans enfraindre, sur lesdictes paines; & quiconques fera le contraire, il encherra en icelles paines par tant de foys comme il lui avendra, lesquelles paines dès maintenant pour lors Nous déclarons commises, & ycelles voulons & ordonnons estre exécutées sur les transgresseurs & faiseurs à l'encontre de ceste présente Ordonnance, sans ce que nul en soit espargnié; & pour exécuter ces choses, garder & entériner, (a) que les dessus nommez Tailleurs & Cousturiers de robes demourans à Meaulx, esleu & nommé à Maistres & ᵇ Regars oudit mestier, lesdiz Rassequin Coffart, Guillemin ᶜ Jobart & Henry l'Alemant, lesquelz ont fait Serement & juré aux Sainctes Euvangilles de Dieu, de bien, justement, loyaument les choses dessusdictes veoir, viseter & garder, & rapporter à Justice ce qu'ilz auront trouvé ou trouveront estre fait contre ceste présente Ordonnance, & que en toutes choses ilz garderont le droit du Roy nostre S. & pourront les deux d'iceulx Maistres & Regards dudit mestier, faire autant, & vauldra leur visitacion & rapport comme se les III. en leurs personnes y estoient présens. Si donnons en mandement à tous noz Subgez, requérans tous autres, que nostredicte Ordonnance tiengnent & facent tenir & garder sans enffraindre, selon la forme & teneur dont cy-dessus est faicte mencion, ne au contraire n'aillent ou facent aler en quelque manière que ce soit. En tesmoing de ce, Nous avons séellé ces Lettres du Séel & Contre-séel dudit Bailliage. Ce fu fait le Jeudi III.ᵉ jour du moys de Juillet, l'an de grace mil IIII.ᶜ & IIII. Ainsi signé. S. DE BEAUVOISIN.
+  cs: |-
+    Všechny tyto výše uvedené a vyložené věci a každou z nich chceme a nařizujeme činit, zachovávat, uplatňovat a dodržovat bod po bodu, bez porušení, pod uvedenými tresty; a kdokoli bude jednat proti tomu, propadne těmto trestům tolikrát, kolikrát se mu to přihodí. Tyto tresty již nyní pro onen případ prohlašujeme za propadlé a chceme a nařizujeme, aby byly vykonány na přestupnících a na těch, kdo jednají proti tomuto nařízení {Ordonnance}, aniž by kdokoli byl ušetřen. A k provádění, zachovávání a uplatňování těchto věcí (a) [jsme] z výše jmenovaných krejčích a šičů šatů {Tailleurs & Cousturiers de robes} bydlících v Meaux zvolili a jmenovali za mistry {Maistres} a ᵇ dohlížitele {Regars} v uvedeném řemesle řečené Rassequina Coffarta, Guillemina ᶜ Jobarta a Henryho l'Alemant, kteří složili přísahu {Serement} a přísahali na svatá Boží evangelia, že výše uvedené věci budou dobře, spravedlivě a věrně ohledávat, prohlížet a střežit, že soudu {Justice} oznámí, co shledali nebo shledají učiněné proti tomuto nařízení, a že ve všech věcech budou chránit právo krále, našeho pána. Dva z těchto mistrů a dohlížitelů uvedeného řemesla mohou činit totéž a jejich prohlídka {visitacion} a hlášení budou platit, jako by byli osobně přítomni všichni tři. Přikazujeme proto všem našim poddaným a žádáme všechny ostatní, aby toto naše nařízení zachovávali a dávali zachovávat a dodržovat bez porušení podle podoby a znění, o nichž je výše zmínka, a aby proti němu nejednali ani nedávali jednat jakýmkoli způsobem. Na svědectví toho jsme tuto listinu {Lettres} zpečetili pečetí a kontrapečetí {Séel & Contre-séel} uvedeného bailliage {Bailliage}. Stalo se ve čtvrtek 3. dne měsíce července léta Páně 1404. Takto podepsáno: S. DE BEAUVOISIN.[^3]
+- typ: nadpis
+  uroven: 3
+  de: Suite des Lettres de Charles VI.
+  cs: Pokračování listiny Karla VI.
+- typ: odstavec
+  de: |-
+    Lesquelles Lettres cy-dessus transcriptes & tout le contenu d'icelles, Nous ᵈ ayons agréables & ycelles loons, gréons, ratiffions, & de grace espécial par ces présentes confermons en tant que bien & deuement sont & auront été faictes. Si donnons en mandement au Bailli de Meaulx, & à tous noz autres Justiciers & Officiers, ou à leurs Lieuxtenans, présens & avenir, & à chascun d'eulx, si comme à luy appartendra, que de nostre présente grace & confirmacion ilz facent, sueffrent & laissent lesdiz Tailleurs de robes, Cousturiers & faiseurs de pourpoins ou doublés, tenans ouvroirs en ladicte Ville, Cité, Marchié & Faulxbours de Meaulx, & en la Prévosté & Chastellenie dudit lieu, dont mencion est faicte ès Lettres cy-dessus transcriptes, joïr & user plainement & paisiblement jouxte la forme & teneur d'icelles Lettres, sans leur mettre ou donner ne souffrir estre fait ou donné aucun empeschement à l'encontre. Et que ce soit ferme chose & estable à tousjours, Nous avons fait mectre nostre Séel à ces Présentes: Sauf en autres choses nostre droit, & l'autruy en toutes.
+  cs: |-
+    Tuto výše opsanou listinu a vše, co je v ní obsaženo, ᵈ máme za milou, chválíme ji, přijímáme, stvrzujeme a ze zvláštní milosti touto listinou potvrzujeme, pokud byla vydána dobře a náležitě. Přikazujeme proto baillimu {Bailli} v Meaux a všem našim ostatním soudním úředníkům {Justiciers} a úředníkům {Officiers} nebo jejich zástupcům {Lieuxtenans}, nynějším i budoucím, a každému z nich, jak mu to přísluší, aby uvedené krejčí šatů {Tailleurs de robes}, šiče {Cousturiers} a výrobce kabátců {pourpoins} čili prošívaných kabátců {doublés}, kteří mají dílny {ouvroirs} v uvedeném městě, v Cité, na Marché a na předměstích {Faulxbours} Meaux a v prévôtství {Prévosté} a kastelánii {Chastellenie} téhož místa a o nichž je zmínka ve výše opsané listině, nechali a dopustili plně a pokojně užívat této naší milosti a potvrzení podle podoby a znění uvedené listiny, aniž by jim v tom kladli nebo činili jakoukoli překážku, nebo dopustili, aby byla kladena či činěna. A aby to bylo pevné a stálé navždy, dali jsme k této listině připojit svou pečeť, s výhradou našeho práva v jiných věcech a práva kohokoli jiného ve všech.
+- typ: odstavec
+  de: |-
+    Donné à Paris, le XXIII.ᵉ jour de Juillet, l'an de grace mil IIII.ᶜ & quatre, & de nostre Regne le XXIIII.
+  cs: |-
+    Dáno v Paříži 23. dne července léta Páně 1404, našeho kralování 24.
+- typ: odstavec
+  de: Par le Roy, à la relacion du Conseil. R. CAMUS.
+  cs: Z rozkazu krále, na zprávu rady. R. CAMUS.
+- typ: odstavec
+  de: ᵃ Il y a menues dans les Statuts des Tailleurs de Paris.
+  cs: ᵃ Ve stanovách pařížských krejčích stojí menues [drobnými; místo mesmes].
+- typ: odstavec
+  de: |-
+    ᵇ Il paroît par ce qui suit qu'il faut entendre par ce mot, les Jurez du métier.
+  cs: |-
+    ᵇ Z toho, co následuje, je zřejmé, že tímto slovem [Regars] je třeba rozumět přísežné {Jurez} řemesla.
+- typ: odstavec
+  de: ᶜ Il y a ci-dessus p. 23. Sobart.
+  cs: ᶜ Výše na [[023|s. 23]] stojí Sobart.
+- typ: odstavec
+  de: ᵈ corr. avons.
+  cs: ᵈ oprav na avons [máme; místo ayons].
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: |-
+    (a) Que les dessus nommez &c.] Cet endroit paroît corrompu & on pourroit ainsi le corriger: & afin que les dessus nommez Tailleurs & cousturiers de robes demeurans à Meaux, les observent, nous avons élû &c.
+  cs: |-
+    (a) Que les dessus nommez atd.] Toto místo se zdá porušené a dalo by se opravit takto: & afin que les dessus nommez Tailleurs & cousturiers de robes demeurans à Meaux, les observent, nous avons élû &c. [a aby je výše jmenovaní krejčí a šiči šatů bydlící v Meaux dodržovali, zvolili jsme atd.].
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „d'estoffes mesmes“ (týmiž, stejnými látkami); podle glosy ᵃ mají pařížské stanovy „d'estoffes menuës“
+    (drobnými látkami), viz Secoussovu poznámku (e) k pařížským stanovám (sv. VIII, s. 550): *estoffé* = *garni*,
+    opatřený, tj. vyplněný; *estoffes menuës* snad kožešina menu-ver nebo jemná lehká látka.
+- n: 2
+  text: Tisk má zjevnou tiskovou chybu „nuli“ místo „nulz“ (nikdo).
+- n: 3
+  text: |-
+    Text listiny bailliho z Meaux je porušený (viz poznámku editora (a)): věta „que les dessus nommez … esleu & nommé“
+    nemá přísudek; překlad doplňuje v hranatých závorkách „[jsme] … zvolili“ ve smyslu editorovy opravy. Jméno prvního
+    přísežného tisk zde sází „Rassequin Coffart“ (s jasným *ff*), na [[023|s. 23]] je „Cossart“ (*ſſ* stejného tvaru
+    jako v křestním jméně Rassequin); jde zřejmě o tiskovou nebo písařskou variantu téhož jména. Datum: 3. července 1404 připadlo podle juliánského kalendáře skutečně na čtvrtek.

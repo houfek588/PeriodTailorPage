@@ -1,0 +1,71 @@
+id: '167'
+list: '167'
+strana: recto
+sken: 179
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    8. Derechief que nuls ne nule ne pourra prandre aprantiz ne aprantice s'il ne tient ouvroer et s'il n'est ouvrier ou ouvriere.
+  cs: |-
+    8. Dále, aby nikdo, muž ani žena, nesměl přijmout učně ani učnici {aprantiz ne aprantice}, nemá-li vlastní dílnu {ouvroer} a není-li sám dělníkem nebo dělnicí {ouvrier ou ouvriere} [v řemesle].
+- typ: odstavec
+  de: |-
+    9. Derechief que nuls ne nule du mestier ne mete or en euvre qui ne soit de huit soulz le baton, car a moins ne peut l'en fere euvre bone ne souffisant de brouderie; et quicunques i mesprandra il poiera huit soulz d'amende, cinc soulz au Roy et trois soulz aus gardes du mestier.
+  cs: |-
+    9. Dále, aby nikdo z řemesla {mestier}, muž ani žena, nezpracovával zlato, které nestojí osm sou {soulz} za tyčinku {baton}, neboť z levnějšího nelze zhotovit dobrou ani řádnou {souffisant} vyšívačskou práci; a kdo se v tom proviní, zaplatí osm sou pokuty {amende}, pět sou králi a tři sou strážcům {gardes} řemesla.
+- typ: odstavec
+  de: |-
+    10. Derechief il est ordené que nuls ne nule ne puisse aler ouvrer en la meson de nul autre qui ne soit du mestier, pour ce que belle chose n'est pas que ouvriers aillent chiez ceuls qui riens ne sevent du mestier; et en vient tel inconvenient que quant li mestres ont convenant a riches homes de fere leur euvre, il ne pevent trouver leur ouvriers, por ce qu'il euvrent ailleurs que chiez ceuls qui sevent du mestier, et ne pevent tenir convenant aus riches hommes par leur deffaute. Et quiconques ira ouvrer, il poiera deuls souls d'amende, douze deniers au Roy et douze deniers aus mestres.
+  cs: |-
+    10. Dále se ustanovuje, aby nikdo, muž ani žena, nesměl chodit pracovat do domu nikoho jiného, kdo není z řemesla, protože není pěkné, aby dělníci {ouvriers} chodili k těm, kdo o řemesle nic nevědí; a vzniká z toho ta nepříjemnost, že když se mistři {mestres} zaváží bohatým lidem zhotovit jim zakázku, nemohou najít své dělníky, protože ti pracují jinde než u těch, kdo se v řemesle vyznají, a [mistři] pak kvůli jejich nepřítomnosti nemohou bohatým lidem dostát svému závazku. A kdo půjde [takto] pracovat, zaplatí dvě sou pokuty, dvanáct denárů {deniers} králi a dvanáct denárů mistrům.
+- typ: odstavec
+  de: |-
+    11. Derechief il est ordené que quiconques ouverra a broché d'or, que il couse de soie.
+  cs: |-
+    11. Dále se ustanovuje, aby každý, kdo bude zhotovovat zlatou práci {broché d'or}[^1], šil hedvábím.
+- typ: odstavec
+  de: |-
+    12. Ou mestier desus dit aura quatre personnes souffisans, jurez pour garder toutes les ordenances du mestier; lesqueles li prevost de Paris i mestra et ostera a sa volenté; lesqueles jurront que bien et loiaument raporteront les meffais qu'il trouverront ou mestier, et seront creuz li quatre ou li trois de ce que il rapporteront par leurs seremens.
+  cs: |-
+    12. V řečeném řemesle budou čtyři způsobilé osoby, přísežné {jurez}, aby střežily všechna nařízení {ordenances} řemesla; ty bude pařížský prévôt {prevost de Paris} dosazovat a odvolávat podle své vůle; budou přísahat, že dobře a věrně oznámí přestupky {meffais}, které v řemesle zjistí, a čtyřem nebo třem z nich se bude věřit v tom, co pod přísahou oznámí.
+- typ: odstavec
+  de: |-
+    Ce mardi, jour de feste saint Barnabé, l'an mil trois cens trois (1), furent mis par le commun du mestier Jehan de Largi, Jehan d'Argenteil, Ysabel fame Guillaume Lebreton.
+  cs: |-
+    Tohoto úterý, v den svátku svatého Barnabáše, léta tisícího třístého třetího (1), byli obcí {commun} řemesla ustanoveni [přísežnými] Jehan de Largi, Jehan d'Argenteil [a] Ysabel, manželka Guillauma Lebretona[^2].
+- typ: nadpis
+  uroven: 2
+  de: II. 1316, 5 mai.
+  cs: II. 1316, 5. května.
+- typ: odstavec
+  de: |-
+    Sentence du prévôt de Paris, homologative des statuts des brodeurs et broderesses, en 19 articles.
+  cs: |-
+    Rozhodnutí {sentence} pařížského prévôta, kterým schvaluje stanovy {statuts} vyšívačů a vyšívaček {brodeurs et broderesses} o 19 článcích.
+- typ: odstavec
+  de: Bibl. nat., ms. Sorbonne, fr. 24069, fol. 179 (2). — Coll. Lamoignon, t. I, fol. 415.
+  cs: Bibl. nat., ms. Sorbonne, fr. 24069, fol. 179 (2). — Coll. Lamoignon, t. I, fol. 415.
+- typ: odstavec
+  de: |-
+    A tous ceus qui ces lettres verront, Guillaume de la Magdeleine, chevalier et procureur nostre Sire le Roy, garde de la prevosté de Paris, salut. Sachent tuit que l'an de grace mil ccc et seize, le vendredi avant la Saint-Nicolas en may, furent presens en jugement pardevant nous, Jehan d'Argentaeil et sa femme,
+  cs: |-
+    Všem, kdo tento list uvidí, Guillaume de la Magdeleine, rytíř a prokurátor našeho pána krále, správce pařížského prévôtství {garde de la prevosté de Paris}, pozdrav. Vězte všichni, že léta Páně tisícího třístého šestnáctého, v pátek před svátkem svatého Mikuláše v květnu[^3], se před námi dostavili k soudu Jehan d'Argentaeil a jeho žena,
+- typ: odstavec
+  de: |-
+    (1) Cette date s'appliquant à l'élection des jurés doit être un peu plus récente.
+  cs: |-
+    (1) Toto datum se vztahuje k volbě přísežných a musí být o něco pozdější [než samotné stanovy].
+- typ: odstavec
+  de: |-
+    (2) Cette pièce n'est pas transcrite dans les autres manuscrits des métiers; elle se trouvait seulement dans le registre de la Cour des comptes, fol. 149, et dans le Livre vert ancien, fol. 51.
+  cs: |-
+    (2) Tato listina není opsána v ostatních rukopisech řemesel; nacházela se jen v registru účetní komory {Cour des comptes}, fol. 149, a v Livre vert ancien, fol. 51.
+poznamky:
+- n: 1
+  text: Broché d'or – zlatá práce, při níž se zlatá nit protahuje podkladem nebo se na něm přichycuje (brocher = prošívat, protkávat); ustanovení vyžaduje, aby se k šití užívalo hedvábí, nikoli lněné nitě. Úvod editora (s. 162) to vykládá jako požadavek, aby „zlatý brokát“ byl celý v hedvábí.
+- n: 2
+  text: Článek 12 předepisuje čtyři přísežné, uvedena jsou však jen tři jména; mezi nimi je žena, Ysabel (srov. úvod editora, s. 162). Svátek svatého Barnabáše (11. června) připadl roku 1303 skutečně na úterý.
+- n: 3
+  text: Svatý Mikuláš „v květnu“ – svátek přenesení ostatků sv. Mikuláše do Bari, 9. května. Roku 1316 připadl na neděli, pátek před ním byl tedy 7. května; editorovo datum 5. května (středa) s údajem listiny přesně nesouhlasí.

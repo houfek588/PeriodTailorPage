@@ -1,0 +1,64 @@
+id: '695'
+list: '695'
+strana: recto
+sken: 711
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: IV. 1327, 18 août.
+  cs: IV. 1327, 18. srpna.
+- typ: odstavec
+  de: Articles ajoutés, par le prévôt de Paris, aux règlements des courtepointiers.
+  cs: Články, které pařížský prévôt {prévôt de Paris} připojil k řádům {règlements} prošívačů přikrývek {courtepointiers}.
+- typ: odstavec
+  de: |-
+    Arch. nat., ms. Châtelet, KK 1336, fol. 109 v°. — Bibl. nat., ms. Sorbonne, fr. 24069, fol. 171. Coll. Lamoignon, t. II, fol. 12.
+  cs: |-
+    Arch. nat., ms. Châtelet, KK 1336, fol. 109 v°. — Bibl. nat., ms. Sorbonne, fr. 24069, fol. 171. Coll. Lamoignon, t. II, fol. 12.
+- typ: odstavec
+  de: |-
+    Item, adjousté avec ce que dit est, du commun assent dudit mestier et pour le proufit commun, par sires Hugues de Crusi, prevost à ce temps de Paris :
+  cs: |-
+    Dále připojil k tomu, co bylo řečeno, s obecným souhlasem uvedeného řemesla {mestier} a k obecnému prospěchu, pan Hugues de Crusi, toho času pařížský prévôt:
+- typ: odstavec
+  de: |-
+    1. Nuls dudit mestier ne face coustepointe de cendal pour vendre, se ce n'est de bon cendail et souffisant.
+  cs: |-
+    1. Nikdo z uvedeného řemesla ať nedělá na prodej prošívanou přikrývku {coustepointe} z cendálu {cendal}, leda z dobrého a vyhovujícího cendálu.
+- typ: odstavec
+  de: |-
+    2. Item, que nuls dudit mestier ne prangne aprentiz, se celui qui le prandra n'est souffisant personne de le tenir, par le regart des mestres dudit mestier, et à bon terme et à souffisant pris, c'est assavoir, à sis ans et à sis livres.
+  cs: |-
+    2. Dále aby nikdo z uvedeného řemesla nebral učně {aprentiz}, není-li ten, kdo ho přijímá, podle úsudku mistrů {mestres} uvedeného řemesla způsobilou osobou {souffisant personne} k tomu, aby ho držel, a to na dostatečnou dobu a za přiměřenou cenu, totiž na šest let a za šest liber {livres}.
+- typ: odstavec
+  de: |-
+    3. Item, que nul dudit mestier ne euvre à feste que commun de ville foire.
+  cs: |-
+    3. Dále aby nikdo z uvedeného řemesla nepracoval o svátku, který obec města světí.
+- typ: odstavec
+  de: |-
+    4. Item, que nuls ne puisse ouvrer oudit mestier de nuit. Et quiconques fera le contraire en aucunes des choses dessusdites, en la Ville et en la visconté de Paris, il paiera six sols d'amende, c'est assavoir, quatre sols au Roy nostre sire et deus sols aus jurez dudit mestier pour leur paine et pour leur travail, et pour garder ledit mestier.
+  cs: |-
+    4. Dále aby nikdo nesměl v uvedeném řemesle pracovat v noci. A kdo by jednal proti některé z výše uvedených věcí ve městě a ve vikomtství {visconté} Paříže, zaplatí šest sou {sols} pokuty {amende}, totiž čtyři sou králi, našemu pánu, a dvě sou přísežným {jurez} uvedeného řemesla za jejich námahu a práci a za to, že řemeslo střeží.
+- typ: odstavec
+  de: |-
+    5. Item, que nuls dudit mestier ne puisse lever ouvrouer pour vendre denrrées appartenans oudit mestier, se il n'achate ledit mestier vint sols parisis; c'est assavoir, les deus pars pour le Roy nostre sire, et la tierce partie pour les mestres qui gardent ledit mestier.
+  cs: |-
+    5. Dále aby nikdo z uvedeného řemesla nesměl otevřít dílnu {ouvrouer} k prodeji zboží patřícího k uvedenému řemeslu, nekoupí-li si toto řemeslo za dvacet pařížských sou {sols parisis}; z toho dvě třetiny pro krále, našeho pána, a třetina pro mistry, kteří řemeslo střeží.
+- typ: odstavec
+  de: |-
+    6. Item, que pour garder les ordenances du mestier dessusdit et que aucunes malefaçons n'y soient faites, seront eleus deus preudommes mestres jurez dudit mestier. C'est assavoir, Mahieu le Cauchois et Renaut d'Aniesres, et deus preudommes vallès, Nicolas Dimare et Denise Courtois.
+  cs: |-
+    6. Dále aby se dodržovala nařízení {ordenances} výše uvedeného řemesla a aby se v něm nedělala žádná šizená práce {malefaçons}, budou zvoleni dva bezúhonní muži {preudommes} jako přísežní mistři {mestres jurez} uvedeného řemesla, totiž Mahieu le Cauchois a Renaut d'Aniesres, a dva bezúhonní pacholci {vallès}, Nicolas Dimare a Denise Courtois.
+- typ: odstavec
+  de: |-
+    Ce fu fait de l'assentement du commun dudit mestier, l'an mil trois cent vingt sept, le mardi devant la Saint Bartelemy (1).
+  cs: |-
+    Stalo se se souhlasem obce uvedeného řemesla léta tisícího třístého dvacátého sedmého, v úterý před svátkem svatého Bartoloměje (1).
+- typ: odstavec
+  de: |-
+    (1) La Saint-Barthélemy, chez les Latins, se célèbre le 24 août; en 1327, elle tombe un lundi, et le mardi précédent porte la date de cette pièce au 18 août.
+  cs: |-
+    (1) Svátek svatého Bartoloměje se v latinské církvi slaví 24. srpna; roku 1327 připadá na pondělí a předcházející úterý klade datum této listiny na 18. srpna.

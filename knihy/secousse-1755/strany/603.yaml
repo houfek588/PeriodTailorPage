@@ -1,0 +1,42 @@
+id: '603'
+list: '603'
+strana: recto
+sken: 638
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Confirmation des Statuts des Tailleurs de la Ville de Pontoise.
+  cs: (a) Potvrzení stanov {Statuts} krejčích {Tailleurs} města Pontoise.
+- typ: odstavec
+  de: CHARLES VI. à Paris, en Mai 1411.
+  cs: Karel VI. V Paříži, v květnu 1411.
+- typ: odstavec
+  de: |-
+    CHARLES, par la grace de Dieu, Roy de France. Savoir faisons à tous presens & avenir, Nous avoir veues les Lettres desquelles la teneur s'ensuit.
+  cs: |-
+    Karel, z Boží milosti král Francie. Oznamujeme všem přítomným i budoucím, že jsme viděli listinu {Lettres}, jejíž znění následuje.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces presentes Lettres verront. Pierre Couppet, Maire, Prevost & Voyer de la Ville & Commune de Pontoise: Salut. Comme pour le bien commun & prouffit de la chose publique, en continuant & gardant les anciens drois & usages de ladicte Ville & Commune de Pontoise, Vile de ᵉ Loy, qui telz sont que en chascun mestier de ladicte Ville, a & doit avoir Jurez pour viseter toutes denréez, chascun en droit soy, en especial sur le mestier des Cousturiers, pour ᶠ eschever aux fraudes, malices & decepcions qui en ce pourroient estre faictes à deffault de visitacion & de diligence, nous du consentement & à la
+  cs: |-
+    Všem, kdo tuto listinu uvidí, Pierre Couppet, starosta {Maire}, prévôt {Prevost} a voyer {Voyer}[^1] města a obce {Commune} Pontoise: pozdrav. Jelikož my – pro obecné dobro a prospěch obecné věci, pokračujíce v dávných právech a obyčejích řečeného města a obce Pontoise, ᵉ města s městským právem {Vile de Loy}[^2], a zachovávajíce je (ta pak jsou taková, že v každém řemesle {mestier} řečeného města jsou a mají být přísežní {Jurez}, aby prohlíželi všechno zboží, každý ve svém oboru, a zvláště v řemesle šičů {Cousturiers}, aby se ᶠ předešlo podvodům, zlomyslnostem a klamům, jichž by se v tom někdo mohl dopustit pro nedostatek prohlídek {visitacion} a péče) – jsme se souhlasem a na
+- typ: odstavec
+  de: ᵉ Voy. les Tables des Mat. des Vol. de ce Rec. aux mots, Loy. (Ville de)
+  cs: ᵉ Viz věcné rejstříky svazků této sbírky u hesla Loy (Ville de).
+- typ: odstavec
+  de: ᶠ éviter.
+  cs: ᶠ vyhnout se, předejít [eschever].
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: (a) Trésor des Chartres, Registre 165. P. VII.ˣˣ IIII. (144.)
+  cs: (a) Trésor des Chartres, Registre 165. P. VII.ˣˣ IIII. (144.)
+poznamky:
+- n: 1
+  text: Voyer – městský úředník, který dohlížel na veřejné cesty a ulice, stavební čáru a zábory veřejného prostranství (voirie). V Pontoise spojoval starosta obce (maire) tento úřad s úřadem prévôta, tj. nižšího soudce.
+- n: 2
+  text: Ville de loi – město s městským právem a vlastní soudní pravomocí (s vlastní „loi“, tj. městským soudem a radou), jak se tento výraz užíval zejména v severní Francii; editor odkazuje v glose ᵉ na hesla věcných rejstříků předchozích svazků.

@@ -1,0 +1,80 @@
+id: '353'
+list: '353'
+strana: recto
+sken: 388
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Lettres confirmatives des Statuts & Règlemens des Teinturiers de Paris.
+  cs: (a) Listina potvrzující stanovy a řády pařížských barvířů.
+- typ: odstavec
+  de: CHARLES VI. à Paris, le 29. de Juillet 1408.
+  cs: Karel VI. V Paříži, 29. července 1408.
+- typ: odstavec
+  de: CHARLES, &c. Savoir faisons à tous présens & avenir, Nous avoir veu les Lettres dont la teneur est tele.
+  cs: Karel atd. Oznamujeme všem přítomným i budoucím, že jsme viděli listinu {Lettres}, jejíž znění je toto.
+- typ: odstavec
+  de: (b) CHARLES, ainsné Filz du Roy de France, Regent le Royaume, Duc de Normandie & Dalphin de Viennois. Savoir faisons, &c.
+  cs: (b) Karel, prvorozený syn krále Francie, regent království, vévoda normandský a dauphin viennoiský.[^1] Oznamujeme atd.
+- typ: odstavec
+  de: |-
+    Lesquelles Lettres dessus transcriptes & tout le contenu en icelles, Nous avons fermes, estables & agréables, icelles louons, gréons, ratiffions, & par ces presentes de grace especial confermons en tant que les dessusnommez en auront deuement & paisiblement joy & usé, & voulons & Nous plaist que ilz & chascun d'eulx usent & joyssent des choses dessusdictes & de chascune d'icelles, tout selon ce & par la fourme & maniere que dessus est dit. Et affin que ce soit ferme chose & estable à tousjours, Nous avons fait mettre nostre Séel à ces presentes: sauf en autres choses nostre droit, & l'autrui en toutes. Donné à Paris, le XXIX.ᵉ jour de Juillet, l'an de grace mil CCCC. & huit, & de nostre Regne le XXVIII.ᵐᵉ
+  cs: |-
+    Tuto výše přepsanou listinu a všechen její obsah máme za pevné, stálé a milé, chválíme je, svolujeme k nim, ratifikujeme je a touto listinou ze zvláštní milosti potvrzujeme, pokud je výše jmenovaní řádně a pokojně užívali. Chceme a je naší vůlí, aby oni i každý z nich užívali a požívali výše řečených věcí i každé z nich zcela podle toho a tou formou a způsobem, jak bylo výše řečeno. A aby to bylo pevné a stálé navždy, dali jsme k této listině připojit naši pečeť, s výhradou našeho práva v jiných věcech a práva kohokoli jiného ve všech. Dáno v Paříži 29. dne července léta Páně 1408, našeho kralování 28.
+- typ: odstavec
+  de: Par le Roy. CHARRON.
+  cs: Z rozkazu krále. CHARRON.
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: (a) Trésor des Chart. Reg. 162. P. iij.ᶜ xxviij. (328.)
+  cs: (a) Trésor des Chart. Reg. 162. P. iij.ᶜ xxviij. (328.)
+- typ: odstavec
+  de: (b) Charles.] Ces Lettres sont imprimées à la p. 369. du 3.ᵉ Volume de ce Recueil.
+  cs: (b) Karel.] Tato listina je otištěna na s. 369 3. svazku této sbírky.
+- typ: odstavec
+  de: Le Registre 162. fournit des additions, des corrections & des Variantes. On a cru ne devoir mettre ici que celles qui changent le sens.
+  cs: Registr 162 poskytuje doplňky, opravy a různočtení. Usoudili jsme, že sem máme zařadit jen ta, která mění smysl.[^2]
+- typ: tabulka
+  de:
+  - ['P. 370.', 'Lig. 1.', 'commorencium', 'corr. commorancium.']
+  - ['', 'Lig. 8.', 'die vigesimâ octavâ, anno', 'corr. die XXVIII. Junii, anno…']
+  - ['', 'Lig. 9.', 'Sigillo', 'corr. Signo.']
+  - ['', 'Lig. 33.', 'aus Maistres: Et avecques ce', 'corr. aux Maistres dudit mestier, & que sur peine de XX. solz d''amende, que nulz dudit mestier ne couroie peaux de ∗ Gravelle, se ce n''est en tainture rouge, c''est assavoir, quinze solz à vous, & cinq solz ausdiz Maistres; & avecques ce.']
+  - ['P. 371.', 'Lig. 2.', 'd''alain (là & ailleurs)', 'corr. alun.']
+  - ['', 'Lig. 4.', 'qui', 'corr. que.']
+  - ['', 'Art. 1. Lig. 1.', 'Tainturié', 'corr. Tainturerie.']
+  - ['P. 372.', 'Art. 10. Lig. 1.', 'chevence', 'corr. chevance.']
+  - ['P. 373.', 'Art. 2. Lig. 1.', 'faira', 'corr. saura.']
+  - ['', 'Art. 3. Lig. 1.', 'responnemuent', 'corr. responnaument.']
+  - ['', 'Art. 5. Lig. 3.', 'courées', 'corr. ouvrées.']
+  - ['P. 374.', 'Lig. 4.', 'ou mois d''Octobre', 'ou moys d''Octembre. [Ce qui suit dans le 3.ᵉ Vol. n''est point dans le Reg. 162.]']
+  cs:
+  - ['s. 370', 'ř. 1', 'commorencium', 'opr. commorancium (bydlících)']
+  - ['', 'ř. 8', 'die vigesimâ octavâ, anno', 'opr. die XXVIII. Junii, anno… (28. dne června, léta…)']
+  - ['', 'ř. 9', 'Sigillo', 'opr. Signo (znamením)']
+  - ['', 'ř. 33', 'aus Maistres: Et avecques ce', 'opr. aux Maistres dudit mestier, & que sur peine de XX. solz d''amende, que nulz dudit mestier ne couroie peaux de ∗ Gravelle, se ce n''est en tainture rouge, c''est assavoir, quinze solz à vous, & cinq solz ausdiz Maistres; & avecques ce. (… mistrům řečeného řemesla; a že pod pokutou 20 sou nikdo z řečeného řemesla nebude zpracovávat ∗ kůže barvené vinným kamenem, leda v červené barvě; a to 15 sou vám a 5 sou řečeným mistrům; a k tomu.)[^3]']
+  - ['s. 371', 'ř. 2', 'd''alain (zde i jinde)', 'opr. alun (kamenec)']
+  - ['', 'ř. 4', 'qui', 'opr. que']
+  - ['', 'čl. 1, ř. 1', 'Tainturié', 'opr. Tainturerie (barvířství)']
+  - ['s. 372', 'čl. 10, ř. 1', 'chevence', 'opr. chevance (jmění)']
+  - ['s. 373', 'čl. 2, ř. 1', 'faira', 'opr. saura (bude umět)']
+  - ['', 'čl. 3, ř. 1', 'responnemuent', 'opr. responnaument[^4]']
+  - ['', 'čl. 5, ř. 3', 'courées', 'opr. ouvrées (zpracované)']
+  - ['s. 374', 'ř. 4', 'ou mois d''Octobre', 'ou moys d''Octembre (v měsíci říjnu). [To, co následuje ve 3. svazku, v registru 162 není.]']
+- typ: odstavec
+  de: ∗ Peaux de Gravelle.] C'est-à-dire app. les peaux dans la teinture desquelles on a employé la gravelle ou tartre. Voy. le Dictionnaire du Commerce par Savary, aux mots Gravelle & Tartre.
+  cs: ∗ Peaux de Gravelle.] To jest patrně kůže, při jejichž barvení byl použit vinný kámen {gravelle} neboli tartar. Viz Dictionnaire du Commerce od Savaryho, hesla Gravelle a Tartre.
+poznamky:
+- n: 1
+  text: Karel, pozdější král Karel V., spravoval Francii jako regent v době, kdy byl jeho otec Jan II. Dobrý v anglickém zajetí (po bitvě u Poitiers 1356). Jeho listinu se stanovami pařížských barvířů, kterou zde Karel VI. potvrzuje, otiskl Secousse již ve 3. svazku sbírky; proto ji tu z úsporných důvodů nahrazuje odkazem „atd.“ a uvádí jen různočtení podle registru 162.
+- n: 2
+  text: Následující tabulka uvádí stránku a řádek (popř. článek) textu ve 3. svazku, chybné čtení tam otištěné a opravu podle registru 162 Trésor des Chartes. Latinské a starofrancouzské tvary jsou ponechány; v závorce je český význam opraveného čtení.
+- n: 3
+  text: Couroie (od courroyer) = vydělává, zpracovává kůži. Doplněk z registru 162 zakazoval barvířům pod pokutou 20 sou pracovat s kůžemi „de Gravelle“ jinak než v červené barvě; z pokuty mělo připadnout 15 sou „vám“ (tj. adresátovi listiny, zřejmě královské pokladně) a 5 sou mistrům řemesla. Výklad slova Gravelle viz editorovu poznámku pod tabulkou; vinný kámen (vinný sediment, tartar) se v barvířství užíval jako mořidlo.
+- n: 4
+  text: Responnaument je nejasný tvar; patrně souvisí s „raisonnablement“ (přiměřeně, náležitě) nebo „responsablement“. Editor ho nevykládá, proto zůstává bez překladu.

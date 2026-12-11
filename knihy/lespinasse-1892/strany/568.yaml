@@ -1,0 +1,46 @@
+id: '568'
+list: '568'
+strana: verso
+sken: 584
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    peyne de dix escuz d'amende, applicquables moictyé au Roy, moictyé pour subvenir aux affaires dudit mestier. Et à cest effect sera payé pour la vaccation du clerc dix sols parisis, qui seront prins sur les maistres qui lotiront ladicte marchandise par egale porcion.
+  cs: |-
+    pokutou {amende} deseti écu {escuz}, z níž polovina připadne králi a polovina na potřeby řečeného řemesla {mestier}. A za tím účelem se za úkon {vaccation} písaře {clerc} zaplatí deset pařížských sou {sols parisis}, které se rovným dílem vyberou od mistrů {maistres}, kteří si řečené zboží rozdělí na podíly {lotiront}.
+- typ: odstavec
+  de: |-
+    6. Item, lesditz jurez seront tenuz de visiter les marchandises foraines d'espingles et marquer icelles d'un poinsson sur chascun demy millier, lequel poinsson sera enfermé dans ung coffre fermant à deux clefs, desquelles lesdits jurez en auront une, et ung maistre bachelier une aultre; et ne pourront lesdits jurez et ledit maistre bachelier en abuser, à peyne de dix escuz d'amende applicquable comme dessus.
+  cs: |-
+    6. Dále, řečení přísežní {jurez} jsou povinni prohlížet {visiter} přespolní zboží {marchandises foraines}, totiž špendlíky {espingles}, a označit je razidlem {poinsson} na každém půltisíci; toto razidlo bude uzamčeno v truhle na dva klíče, z nichž jeden budou mít řečení přísežní a druhý jeden mistr bakalář {maistre bachelier}; a řečení přísežní ani řečený mistr bakalář ho nesmějí zneužít, pod pokutou deseti écu, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    7. Item, nul ne pourra vendre espingles en ceste Ville et faulxbourgs, sy elles ne sont marquées à la marque des maistres de ladicte Ville de Paris, ou poinsson des jurez, suivant l'ordonnance, à peyne de confisquation de la marchandise et de vingt sols parisis d'amende applicquable comme dessus.
+  cs: |-
+    7. Dále, nikdo nesmí v tomto městě a na předměstích {faulxbourgs} prodávat špendlíky, nejsou-li označeny značkou {marque} mistrů řečeného města Paříže nebo razidlem přísežných podle nařízení {ordonnance}, pod zabavením {confisquation} zboží a pokutou dvaceti pařížských sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    8. Item, deffenses sont faictes à tous marchans de ceste Ville de Paris, tant marchans merciers, hostelliers ou aultres personnes, de quelque qualité qu'ilz soient, de ne retirer aulcune marchandise forayne, tant d'espingles, fil de laton et toutes aultres marchandises deppendans dudit mestier d'espinglier, qu'elles n'ayent esté veues et visitées par lesdits jurez espingliers, et aussy de ne retirer lesdites marchandises en leurs maisons ou magazins, pour après que les marchans forains seroient partiz de ceste Ville la vendre et en faire leur proffict, et par ce moyen tollir le droit de visitation desdits jurez, à peyne de dix escus d'amende applicquable comme dessus, et confisquation de ladicte marchandise.
+  cs: |-
+    8. Dále, všem kupcům tohoto města Paříže, ať kramářům {marchans merciers}, hostinským {hostelliers}, nebo jiným osobám jakéhokoli postavení, se zakazuje přijímat k sobě jakékoli přespolní zboží, ať špendlíky, mosazný drát {fil de laton}, nebo jakékoli jiné zboží patřící k řečenému špendlíkářskému {espinglier} řemeslu, dokud je řečení přísežní špendlíkáři neprohlédnou; a rovněž ukládat řečené zboží ve svých domech nebo skladech {magazins}, aby je poté, co přespolní kupci odjedou z tohoto města, prodávali a měli z něho zisk, a tím přísežné připravovali o jejich právo prohlídky {visitation}, pod pokutou deseti écu, rozdělenou jako výše, a pod zabavením řečeného zboží.
+- typ: odstavec
+  de: |-
+    9. Item, que deffenses sont faictes à tous marchans, de quelque qualité qu'ilz soient, de vendre ny faire vendre à l'advenir espingles marquées ou imprimées, où il y aura dessus le pappier aus armoyries de la Royne de France ne d'autres princesses ou dames, ny ne mectre à pointes fines, sy elles ne sont faictes au logis et bouticques des maistres espingliers de Paris, sur peyne d'amende applicquable comme dessus.
+  cs: |-
+    9. Dále, všem kupcům jakéhokoli postavení se zakazuje napříště prodávat nebo dávat prodávat špendlíky označené nebo potištěné tak, že na papíře bude erb královny Francie nebo jiných kněžen či dam, ani je vydávat za špendlíky „s jemnými hroty“ {à pointes fines}[^1], nejsou-li zhotoveny v domech a dílnách {bouticques} pařížských mistrů špendlíkářů, pod pokutou rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    10. Item, que si lesdits jurez dudit mestier trouvent, ès bouticques des maistres d'icelluy mestier ou aultres lieux, marchandises foraynes faites ou à faire, seront tenuz iceulx jurez prendre lesdits ouvrages et marchandises, et icelles bailler en garde, à leur requeste, à ung prochain voysin où ladicte marchandise aura esté saisie, jusques ad ce qu'ilz ayent trouvé ung commissaire ou sergent du Chastelet pour en faire rapport à justice, sur peyne de quarente sols d'amende applicquable comme dessus.
+  cs: |-
+    10. Dále, najdou-li řečení přísežní řečeného řemesla v krámech mistrů tohoto řemesla nebo na jiných místech přespolní zboží, hotové nebo k dodělání, jsou tito přísežní povinni řečené výrobky a zboží vzít a na své vyžádání je dát do úschovy nejbližšímu sousedovi [domu], kde bylo zboží zabaveno {saisie}, dokud nenajdou komisaře {commissaire} nebo soudního sluhu {sergent} Châteletu, aby o tom podali zprávu soudu, pod pokutou čtyřiceti sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    11. Item, nul maistre ou maistresse de ceste Ville, ne aultres personnes que ce soit, ne pourront colporter aucunes marchandises d'espingles, fil de laton et aultres marchandises deppendantes dudit mestier, à peyne de deux escuz d'amende applicquable comme dessus.
+  cs: |-
+    11. Dále, žádný mistr ani mistryně {maistresse} tohoto města ani jiné osoby, ať jsou kdokoli, nesmějí podomně prodávat {colporter} žádné zboží, totiž špendlíky, mosazný drát a jiné zboží patřící k řečenému řemeslu, pod pokutou dvou écu, rozdělenou jako výše.
+poznamky:
+- n: 1
+  text: Nejisté místo („ny ne mectre à pointes fines“); nejspíš zákaz označovat přespolní špendlíky na obalu nápisem „à pointes fines“ (s jemnými hroty), který náležel jen pařížské výrobě – srov. čl. 25 o nápisu „espingles de la Reyne“.

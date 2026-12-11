@@ -1,0 +1,60 @@
+id: '711'
+list: '711'
+strana: recto
+sken: 727
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    8. Item, il sera enjoint à tous les maistres et ouvriers de hautelisse, sarrazinois et de rentraitures, courtepointiers, neutrez, coutiers, de bien et deuement travailler et ouvrer de bonnes estoffes, sçavoir : toutes sortes de tapisseries de haultelisse, tapis sarrazinois, pleins et velus, de toutes sortes de façons, de Turquie et du Levant, qu'ils ne soyent de toute fine laine, soye et fleuret, or et argent, et d'imiter les desseins et patrons le plus près que faire se doit, à peine d'amende. Et s'il est fait autrement, l'ouvrage sera tenu pour faulx et le maistre l'amendera de vingt livres parisis d'amende, savoir : la moitié au Roy et l'autre moitié aux maistres jurez.
+  cs: |-
+    8. Dále bude uloženo všem mistrům {maistres} a dělníkům {ouvriers} [řemesel] vysokého stavu {hautelisse}, sarazénských koberců {sarrazinois} a zapošívání {de rentraitures}, prošívačům přikrývek {courtepointiers}, tkalcům nostrez {neutrez} [a] výrobcům sypkovin {coutiers}, aby dobře a řádně pracovali a vyráběli z dobrých materiálů {estoffes}, totiž: všechny druhy tapiserií {tapisseries} vysokého stavu [a] sarazénské koberce {tapis sarrazinois} hladké i vlasové {pleins et velus}, všech druhů provedení, turecké i levantské, aby byly výhradně z jemné vlny, hedvábí {soye} a floretu {fleuret}, zlata a stříbra; a aby co nejvěrněji, jak jen lze, napodobovali kresby a předlohy {desseins et patrons}, pod pokutou {amende}. A bude-li to uděláno jinak, bude výrobek považován za falešný a mistr za to zaplatí pokutu dvaceti pařížských liber {livres parisis}, totiž polovinu králi a druhou polovinu mistrům přísežným {maistres jurez}.
+- typ: odstavec
+  de: |-
+    9. Item, il sera deffendu à tous maistres, sçavoir : d'employer du faux or et argent pour du fin, ni or de Boulogne pour or de Milan, ni or de Paris pour or de Milan, ny fleuret pour de la soye, ni autre chose de semblable; et sera deffendu d'employer ny mettre en œuvre du fil, tant pour servir de laine que soye et fleuret, attendu que c'est chose fausse, ni mettre peinture sur l'œuvre achevée. Et toutes tapisseries et tapis qui seront trouvez sur aucun, qui ne soient tous de laine, seront tenus pour faux, et le maistre l'amendera de vingt livres parisis, la moitié au Roy, l'autre aux jurez.
+  cs: |-
+    9. Dále bude všem mistrům zakázáno, totiž: užívat nepravé zlato a stříbro {faux or et argent} místo ryzího, ani boloňské zlato {or de Boulogne} místo milánského {or de Milan}, ani pařížské zlato místo milánského[^1], ani floret místo hedvábí, ani nic podobného; a bude zakázáno užívat a zpracovávat nit {fil}, ať má sloužit místo vlny, nebo místo hedvábí a floretu, protože je to věc falešná, ani nanášet malbu na hotové dílo. A všechny tapiserie a koberce, které se u kohokoli najdou a nebudou celé z vlny, budou považovány za falešné a mistr za to zaplatí dvacet pařížských liber, polovinu králi, druhou přísežným.
+- typ: odstavec
+  de: |-
+    10. Item, que nul ne pourra rentraire aucune tapisserie ni tapis sarrazinois, dit de Turquie et du Levant, de toutes les sortes, si rompuz et gatez qu'ils puissent estre, si premierement elle n'est chaisnée de bonne et fine chaine de laine; et comme elle est estoffée et fabriquée, assortira les laines, soyes et fleuret, or et argent, au plus proche que faire se doivent, et le tout comme elle estoit fabriquée auparavant. Et quiconque chainera de fil, ny n'assortira au plus proche ses couleurs, ny qui n'imitera le dessein, toutesfois l'œuvre sera tenue pour fausse, et le maistre l'amendera de vingt livres parisis, sçavoir : la moitié au Roy et l'autre aux jurez.
+  cs: |-
+    10. Dále, aby nikdo nesměl zapošívat {rentraire} žádnou tapiserii ani sarazénský koberec, zvaný turecký a levantský, žádného druhu, ať jsou sebevíc roztrhané a poškozené, pokud [tapiserie] nebude nejprve opatřena osnovou {chaisnée} z dobré a jemné vlněné příze; a podle toho, z jakého materiálu a jak je vyrobena, sladí [zapošívač] vlnu, hedvábí a floret, zlato a stříbro co nejvěrněji, jak jen lze, a vše tak, jak byla vyrobena předtím. A kdo dá osnovu z nitě nebo nesladí co nejvěrněji své barvy či nenapodobí kresbu, toho dílo bude v každém případě považováno za falešné a mistr za to zaplatí dvacet pařížských liber, totiž polovinu králi a druhou přísežným.
+- typ: odstavec
+  de: |-
+    11. Item, que nul ne pourra nettoyer ni rafraischir toutes sortes de tapisseries et tapis, si premièrement que ce soit de bonnes estoffes et drogues pour faire couleurs et taintures cramoisie et commune, suivant et conformement à celle comme ladite tapisserie est fabriquée et estoffée. Et quiconque employera peinture ou malfera en icelle, l'œuvre sera tenu pour faux, et le maistre l'amendera de vingt livres parisis d'amende, comme dit est.
+  cs: |-
+    11. Dále, aby nikdo nesměl čistit ani osvěžovat {rafraischir} žádné tapiserie a koberce, ledaže by k tomu užil dobrých materiálů a barviv {drogues} na přípravu barev a na barvení karmínové {cramoisie}[^2] i obyčejné, a to podle toho a v souladu s tím, jak je řečená tapiserie vyrobena a z jakého materiálu. A kdo v ní užije malbu nebo ji jinak pokazí, toho dílo bude považováno za falešné a mistr za to zaplatí pokutu dvaceti pařížských liber, jak bylo řečeno.
+- typ: odstavec
+  de: |-
+    12. Item, que nul ne pourra doubler aucune tapisserie, ni tapis, si premièrement la toile n'est lessivée ou du moins mouillée; et sera deffendu de couldre les relais desdites tapisseries de fil blanc, mais de toute autre sorte de couleur les pourra-t-on coudre. Et le tout par l'envers, à peine d'amende, comme il est dit cy-dessus.
+  cs: |-
+    12. Dále, aby nikdo nesměl podšívat {doubler} žádnou tapiserii ani koberec, pokud plátno {toile} nebude nejprve vypráno v louhu nebo aspoň namočeno; a bude zakázáno sešívat štěrbiny {relais} řečených tapiserií bílou nití, ale nití jakékoli jiné barvy je sešívat smějí. A to vše z rubu, pod pokutou, jak je řečeno výše.
+- typ: odstavec
+  de: |-
+    4. Les compagnons étrangers payeront 25 sols à la confrérie avant de travailler.
+  cs: |-
+    4. Cizí tovaryši {compagnons} zaplatí bratrstvu {confrérie} 25 sou {sols} dříve, než začnou pracovat.
+- typ: odstavec
+  de: |-
+    5. Les apprentis feront trois ans de compagnonnage avant leur réception à la maîtrise.
+  cs: |-
+    5. Učni {apprentis} odslouží před svým přijetím k mistrovskému právu {maîtrise} tři roky tovaryšské doby {compagnonnage}.
+- typ: odstavec
+  de: 6. Dispense du chef-d'œuvre pour les fils de maîtres.
+  cs: 6. Prominutí mistrovského kusu {chef-d'œuvre} synům mistrů.
+- typ: odstavec
+  de: |-
+    7. Privilège, pour les veuves, de garder l'atelier et l'apprenti de leur défunt mari.
+  cs: |-
+    7. Výsada vdov ponechat si dílnu {atelier} a učně svého zesnulého manžela.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Or de Boulogne – boloňské zlato (Boulogne-la-Grasse je stará francouzská podoba jména Bologna), or de Milan – milánské zlato, or de Paris – pařížské zlato; jde o druhy předeného zlata (pozlacený stříbrný nebo měděný průvlak ovinutý kolem hedvábné duše), které se lišily jakostí – milánské platilo za nejlepší, a proto se nesmělo nahrazovat levnějším.
+- n: 2
+  text: |-
+    Cramoisi – karmínové (kermesové) barvení, nejdražší a nejstálejší barvení na šarlatovou a karmínovou červeň a odvozené odstíny; „commune“ je obyčejné, levnější barvení.
+- n: 3
+  text: |-
+    Poslední čtyři odstavce strany jsou pokračováním poznámky pod čarou (1) ze s. 710 – výtahu článků 2–7 stanov z roku 1636, který editor místo plného znění uvádí pod čarou; v tisku jsou sázeny drobným písmem ve dvou sloupcích (vlevo čl. 4 a 5, vpravo 6 a 7).

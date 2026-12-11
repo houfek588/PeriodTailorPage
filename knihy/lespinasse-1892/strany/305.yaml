@@ -1,0 +1,46 @@
+id: '305'
+list: '305'
+strana: recto
+sken: 319
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    pour eviter à toutes fraudes, à peine de quarante huit livres parisis d'amende.
+  cs: |-
+    aby se předešlo všem podvodům, pod pokutou {amende} čtyřiceti osmi pařížských liber {livres parisis}.
+- typ: odstavec
+  de: |-
+    37. Les marchans et maistres dudit estat, ou leurs veuves faisant fabriquer, tiendront un livre et registre de la quantité des soyes, or et argent, qu'eux, leurs veuves et enfans ou leurs commis auront delivrées aux maistres travaillans à façon ou ouvriers, pour mettre en oeuvre, comme aussi des soyes et etoffes reçeues desdits ouvriers, avec le poids, aulnage et façon, ensemble l'argent compté et avancé. Le semblable sera observé par lesdits maistres travaillant à façon et ouvriers, lesquels auront aussi un registre devers eux, ecrit de la main desdits marchans et maistres dudit estat, de leurs enfans ou de leurs commis, lesquels livres, en cas de differend, ils seront tenus respectivement d'exhiber et representer; à faute d'estre representé par l'un d'iceux, foy sera adjoutée à celui des deux qui sera representé, comme si c'estoit écritures authentiques faites entre lesdits maistres et lesdits ouvriers.
+  cs: |-
+    37. Kupci a mistři řečeného stavu {estat} nebo jejich vdovy, které dávají vyrábět, povedou knihu a rejstřík {registre} o množství hedvábí {soyes}, zlata a stříbra, které oni sami, jejich vdovy a děti nebo jejich příručí {commis} vydali mistrům pracujícím ve mzdě {maistres travaillans à façon} nebo dělníkům {ouvriers} ke zpracování, jakož i o hedvábí a látkách {etoffes} od řečených dělníků přijatých, s udáním váhy, délky v loktech {aulnage} a mzdy za práci {façon}, spolu s penězi vyplacenými a zálohovanými. Totéž budou zachovávat řečení mistři pracující ve mzdě a dělníci, kteří budou mít také u sebe rejstřík, psaný rukou řečených kupců a mistrů řečeného stavu, jejich dětí nebo jejich příručích; tyto knihy budou v případě sporu obě strany povinny ukázat a předložit; nepředloží-li ji jedna z nich, bude dána víra té ze dvou, která bude předložena, jako by šlo o veřejné listiny sepsané mezi řečenými mistry a řečenými dělníky.
+- typ: odstavec
+  de: |-
+    38. Deffenses sont faites à tous taverniers, cabaretiers, hosteliers, boulangers, revendeurs, proprietaires de maisons et autres personnes, de quelques qualitez et conditions qu'elles soient, d'achepter des etoffes de draps d'or et d'argent et soye, soyes ecreues, teintes, ou autres ustensiles, des mains des maistres travailleurs à façon, compagnons, apprentifs, serviteurs et domestiques de marchands et ouvriers. Et seront tenus, si lesdites marchandises leur sont presentées à vendre ou pour gages, de s'en saisir et arrester, et de les denoncer aux maistres et gardes jurez dudit estat, si faire le peuvent, sinon nommer ceux qui les auront presentées et l'empechement pour lequel ils n'auront pu d'icelles se saisir, sur peine tant contre les vendeurs qu'acheteurs d'estre punis comme receleurs et larrons.
+  cs: |-
+    38. Všem krčmářům, šenkýřům, hostinským, pekařům, překupníkům, majitelům domů a jiným osobám jakéhokoli stavu a postavení se zakazuje kupovat látky ze zlatohlavu {draps d'or}, stříbrohlavu a hedvábí, surové {ecreues} či barvené hedvábí nebo jiné náčiní z rukou mistrů pracujících ve mzdě, tovaryšů {compagnons}, učňů {apprentifs}, sluhů a čeledínů kupců a dělníků. A bude-li jim řečené zboží nabízeno ke koupi nebo do zástavy, budou povinni je zadržet a zabavit a udat je mistrům a přísežným strážcům {maistres et gardes jurez} řečeného stavu, pokud to dokážou; jinak [budou povinni] jmenovat ty, kdo jim je nabídli, a udat překážku, pro kterou se jich nemohli zmocnit; to vše pod trestem, že prodávající i kupující budou potrestáni jako přechovávači kradeného a zloději.
+- typ: odstavec
+  de: |-
+    39. Ne pourront les marchands et maistres dudit estat tenir qu'une boutique ouverte sur rue ou echope, tant en cette Ville et fauxbourgs qu'au Palais, y mettront des tapis, et sur iceux telles etoffes que bon leur semblera des qualitez cy-dessus exprimées (1).
+  cs: |-
+    39. Kupci a mistři řečeného stavu smějí mít jen jeden krám otevřený do ulice nebo jednu budku {echope}, ať v tomto Městě a předměstích, nebo v Paláci {Palais};[^1] rozloží v něm koberce a na ně látky výše uvedených jakostí, jaké uznají za vhodné (1).
+- typ: odstavec
+  de: |-
+    42. Aucuns maistres ni veuves de maistres de ladite communauté ne pourront faire acte de courtiers, prester leur nom ou marque pour travailler ni faire travailler, et vendre des marchandises et etoffes dudit estat, pour estranger ou pour autre personne que pour eux, à peine de saisie, transport, enlevement et confiscation desdites marchandises et quatre vingt livres parisis d'amende payables par celuy qui prestera son nom et par celuy qui sera avoué et empruntera le nom de son maistre.
+  cs: |-
+    42. Žádní mistři ani vdovy po mistrech řečeného cechu {communauté} nesmějí jednat jako dohodci {courtiers} ani propůjčovat své jméno nebo značku {marque} k tomu, aby se pracovalo nebo dávalo pracovat a prodávalo zboží a látky řečeného stavu pro cizince nebo pro jinou osobu než pro sebe, pod trestem zabavení {saisie}, převozu, odnětí a konfiskace řečeného zboží a pokutou osmdesáti pařížských liber, kterou zaplatí ten, kdo své jméno propůjčí, i ten, koho [mistr] takto kryje {avoué} a kdo si vypůjčí jméno svého mistra.
+- typ: odstavec
+  de: |-
+    43. Et pour empescher qu'il ne soit vendu et debité aucunes marchandises et etoffes que des largeurs, bontez et qualitez mentionnées aux presens statuts, deffenses
+  cs: |-
+    43. A aby se neprodávalo a neodbývalo žádné zboží a látky jiné šíře, dobroty a jakosti, než jaké uvádějí tyto stanovy {statuts}, zakazuje se
+- typ: odstavec
+  de: |-
+    (1) 40. Les marchands de cet état pourront vendre toutes étoffes déclarées. 41. Les maîtres pourront exercer dans toutes les villes du royaume. (Art. 12.)
+  cs: |-
+    (1) 40. Kupci tohoto stavu smějí prodávat všechny uvedené látky. 41. Mistři smějí [řemeslo] provozovat ve všech městech království. (Čl. 12.)
+poznamky:
+- n: 1
+  text: 'Palais – pařížský Justiční palác na ostrově Cité, v jehož galeriích měli krámy kupci s módním a luxusním zbožím.'

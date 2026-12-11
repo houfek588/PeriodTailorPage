@@ -1,0 +1,47 @@
+id: '556'
+list: '556'
+strana: verso
+sken: 572
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Les mêmes statuts de 1397 reçoivent une confirmation pure et simple de Henri IV, en mai 1608. A une pareille distance et avec les idées du XVIe siècle qui réclamaient un renouvellement complet des règlements ouvriers, la chose mérite d'être notée et s'éloigne de l'usage commun. Il faut aller jusqu'aux réunions d'offices pour trouver une trace de la communauté des aiguilletiers. Ils s'acquittent des offices de jurés pour la somme de trois cents livres, par déclaration du 2 novembre 1693, et portent, à cette occasion, le prix de maîtrise de chef-d'œuvre à cent cinquante livres. Sauf pour les armoiries des ferreurs d'aiguillettes, enregistrées par d'Hozier, on ne les voit plus paraître nulle part. Le commerce absorbé par les merciers et la fabrication partagée avec les passementiers-boutonniers ne leur auront pas permis de supporter les charges des autres offices. Un demi-siècle après leurs voisins les aiguilliers, ils fusionnèrent, comme nous l'avons dit, avec les épingliers le 21 septembre 1762.
+  cs: |-
+    Tytéž stanovy {statuts} z roku 1397 prostě a bez výhrad potvrzuje Jindřich IV. v květnu 1608. Po tak dlouhé době a při názorech 16. století, které vyžadovaly úplné obnovení řemeslných řádů {règlements}, je to věc hodná pozornosti, vybočující z obecného zvyku. Další stopu cechu {communauté} tkaničkářů {aiguilletiers} je třeba hledat až u připojování úřadů {réunions d'offices}.[^1] Královskou deklarací {déclaration} z 2. listopadu 1693 vykupují úřady přísežných {offices de jurés} za částku tři sta liber {livres} a při té příležitosti zvyšují poplatek za mistrovské právo {maîtrise} s mistrovským kusem {chef-d'œuvre} na sto padesát liber. Kromě erbu okovávačů tkanic {ferreurs d'aiguillettes}, zapsaného D'Hozierem, se pak už nikde neobjevují. Obchod, který pohltili kramáři {merciers}, a výroba, o niž se dělili s prýmkaři a knoflíkáři {passementiers-boutonniers}, jim zřejmě nedovolily nést břemena dalších úřadů. Půl století po svých sousedech jehlářích {aiguilliers} se, jak jsme řekli, 21. září 1762 sloučili se špendlíkáři {épingliers}.
+- typ: nadpis
+  uroven: 2
+  de: I. 1397, 19 octobre.
+  cs: I. 1397, 19. října.
+- typ: odstavec
+  de: Sentence du prévôt de Paris, homologative de statuts pour les aiguilletiers, en 20 articles.
+  cs: Rozhodnutí {sentence} pařížského prévôta {prévôt de Paris} schvalující stanovy tkaničkářů {aiguilletiers} o 20 článcích {articles}.
+- typ: odstavec
+  de: Arch. nat., Livre rouge vieil, Y 2, fol. 143. — Coll. Rondonneau, AD, XI, 17. Coll. Lamoignon, t. III, fol. 254.
+  cs: Arch. nat., Livre rouge vieil, Y 2, fol. 143. — Coll. Rondonneau, AD, XI, 17. Coll. Lamoignon, t. III, fol. 254.
+- typ: odstavec
+  de: |-
+    A tous ceuls qui ces lettres verront, Jehan seigneur de Folleville, garde de la prevosté de Paris, salut..... Nous eussions mandé et fait venir pardevant nous, ou Chastellet de Paris, les aguilletiers de Paris, ou moins la plus grant, saine et notable partie d'iceulx, c'est assavoir, Guillaume le Ver, Jehan Leborgne (1)..... avec lesquels nous, en corrigant l'encien registre (2) d'iceulx aguilletiers, eussions advisé les poins et articles qui s'ensuivent :
+  cs: |-
+    Všem, kdo tento list {lettres} uvidí, Jehan, pán z Folleville, správce pařížského prévôtství {garde de la prevosté de Paris}, pozdrav… Předvolali jsme a dali přivést před sebe do pařížského Châteletu pařížské tkaničkáře {aguilletiers}, nebo aspoň jejich větší, rozumnou a přednější část, totiž Guillauma le Ver, Jehana Leborgne (1)… a s nimi jsme při opravě starého rejstříku {registre} (2) těchto tkaničkářů uvážili body a články {poins et articles}, které následují:
+- typ: odstavec
+  de: |-
+    1. Que nulle personne quelconques ne puisse metre avant esguillettes au jour de dimenche, se non seulment un ouvrier dudit mestier qui ait ouvroir, sur lequel il mettra et exposera les denrées, sur grant pont et non ailleurs, et ainssy de dimenche en dimenche, chascun à son tour et comme il est accoustumé faire de plusieurs autres mestiers en ladicte Ville de Paris. Et qui fera le contraire soit tenu de paier quarante sols d'amende, trente sols au Roy et dix sols au prouffit dudit mestier.
+  cs: |-
+    1. Aby žádná osoba, ať je kdokoli, nesměla v neděli vystavovat na prodej tkanice {esguillettes}, kromě jediného dělníka {ouvrier} řečeného řemesla {mestier}, který má dílnu {ouvroir}, na níž zboží {denrées} rozloží a vystaví, a to na Velkém mostě {grant pont} a nikde jinde;[^2] a tak z neděle na neděli, každý po řadě, jak je obvyklé u mnoha jiných řemesel v řečeném městě Paříži. Kdo by jednal opačně, ať zaplatí pokutu {amende} čtyřiceti sou {sols}, třicet sou králi a deset sou ve prospěch řečeného řemesla.
+- typ: odstavec
+  de: (1) Suivent trente noms de maîtres aiguilletiers.
+  cs: (1) Následuje třicet jmen mistrů {maîtres} tkaničkářů.
+- typ: odstavec
+  de: |-
+    (2) Les aiguilletiers n'ont pas de statuts dans le Livre des Métiers; ceux auxquels il est fait allusion leur furent donnés par le même prévôt de Paris, le 15 juillet 1389. Le texte était au fol. 150 du 2e livre des Métiers du Châtelet, aujourd'hui perdu (note de Lamoignon, t. III, fol 74). Il en est de même d'une addition par Guillaume de Tignouville, du 4 août 1407 (ibid., 446). La table des quatre manuscrits des Métiers porte ces mêmes pièces au Livre des Métiers de la Cour des Comptes, qui est également disparu.
+  cs: |-
+    (2) Tkaničkáři nemají v Livre des Métiers žádné stanovy; stanovy, o nichž je zde zmínka, jim vydal tentýž pařížský prévôt 15. července 1389. Text byl na fol. 150 druhé knihy řemesel Châteletu (2e livre des Métiers du Châtelet), která je dnes ztracena (poznámka Lamoignonova, t. III, fol 74). Totéž platí o dodatku Guillauma de Tignonville ze 4. srpna 1407 (ibid., 446).[^3] Rejstřík čtyř rukopisů [knih] řemesel uvádí tytéž listiny v Livre des Métiers účetní komory {Cour des Comptes}, která rovněž zmizela.
+poznamky:
+- n: 1
+  text: Koruna v letech 1691–1694 a později opakovaně zřizovala prodejné úřady přísežných, kontrolorů a jiných cechovních funkcionářů; cechy je mohly vykoupit a „připojit“ k sobě (réunion d'offices), na což si obvykle půjčovaly a náklady kryly zvýšením poplatků za učení a mistrovské právo – srov. níže deklaraci z 2. listopadu 1693 (s. 563, pozn. 4).
+- n: 2
+  text: Grand-Pont (Velký most), později Pont au Change, spojoval ostrov Cité s pravým břehem Seiny; stály na něm krámky směnárníků a zlatníků a v neděli se tu směly prodávat jen vybrané druhy zboží, střídavě vždy jedním mistrem z každého řemesla.
+- n: 3
+  text: Tisk zde uvádí „Tignouville“ (patrně tisková chyba nebo záměna u/n); jde o pařížského prévôta Guillauma de Tignonville (1401–1408).

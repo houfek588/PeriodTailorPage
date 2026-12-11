@@ -1,0 +1,60 @@
+id: '253'
+list: '253'
+strana: recto
+sken: 267
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    qui doivent au Roy les deniers de livre, sur peine de forfaicture de biens et d'amende arbitraire.
+  cs: |-
+    které jsou povinny platit králi denáry z libry {deniers de livre}, pod trestem propadnutí statku a pokuty podle uvážení {amende arbitraire}.
+- typ: odstavec
+  de: |-
+    16. Item, que aucuns oultremontains ayant ladicte franchise de bourgeoisie en la ville de Paris ne soient si hardis d'avoir compaignie de marchandise avec autres oultremontains qui ne soient pas de ladicte franchise, sur ladite peine; sur quoy l'accuseur aura quarante sols; desquels quarante sols les maistres auront la moitié.
+  cs: |-
+    16. Dále, aby se žádní zaalpští {oultremontains}, kteří mají řečenou měšťanskou svobodu {franchise de bourgeoisie} ve městě Paříži, neopovážili mít obchodní společenství {compaignie de marchandise} s jinými zaalpskými, kteří tuto svobodu nemají, pod týmž trestem; z toho dostane oznamovatel {accuseur} čtyřicet sou {sols}, z nichž mistři {maistres} dostanou polovinu.
+- typ: odstavec
+  de: |-
+    17. Item, que aucuns ne soient si hardis, sur peine d'estre bannis un an de la vicomté de Paris et de payer vingt livres d'amende au Roy, d'estre courratier de la marchandise de mercerie et des deppendances dont il sera marchand.
+  cs: |-
+    17. Dále, aby se nikdo neopovážil, pod trestem vyhnanství z pařížského vikomtství {vicomté} na jeden rok a pokuty dvaceti liber {livres} králi, být dohodcem {courratier} v obchodě s kramářským zbožím {marchandise de mercerie} a s tím, co k němu náleží, jímž sám obchoduje.
+- typ: odstavec
+  de: |-
+    18. Item, que aucun ne soit si hardi de soy entremectre d'estre courratier de la mercerie de Paris et des appartenances s'il n'est reçeu par nous ou nos successeurs, et bien applegé de cent livres parisis, sur peine de dix livres parisis d'amende pour chacune fois qu'il sera trouvé faisant le contraire, à appliquer les deux parts aux Roy et le tiers aux maistres.
+  cs: |-
+    18. Dále, aby se nikdo neopovážil působit jako dohodce pařížského kramářství {mercerie} a toho, co k němu náleží, nebyl-li přijat námi nebo našimi nástupci a nesložil-li řádnou záruku {applegé} sto pařížských liber {livres parisis}, pod pokutou {amende} deseti pařížských liber pokaždé, kdy bude přistižen, že jedná proti tomu; z ní připadnou dvě třetiny králi a třetina mistrům.
+- typ: odstavec
+  de: |-
+    19. Item, que aucun ne aucune ne soient si hardis d'acheter soye, cendail, aiguilles, ne autre marchandise qui appartienne à la mercerie, de personne non agée ne de personne servant à autruy; et se apportée lui est pour acheter, qu'il le retienne et sache le lieu dont icelles denrées viendront; et qui sera trouvé faisant le contraire, il payera pour chacune fois soixante sols parisis d'amende, dont les deux parts seront au Roy et le tiers aux maistres.
+  cs: |-
+    19. Dále, aby se nikdo, muž ani žena, neopovážil kupovat hedvábí {soye}, cendál {cendail}, jehly {aiguilles} ani jiné zboží náležející ke kramářství od nezletilé osoby {personne non agée} ani od osoby, která slouží jinému; a bude-li mu [takové zboží] přineseno ke koupi, ať je zadrží a zjistí, odkud toto zboží pochází. Kdo by byl přistižen, že jedná proti tomu, zaplatí pokaždé šedesát pařížských sou {sols parisis} pokuty, z níž připadnou dvě třetiny králi a třetina mistrům.
+- typ: odstavec
+  de: |-
+    20. Item, que aucun valet, apprenti ou autre qui aura soye à ouvrer pour autruy, ne soit si hardy de porter en gage aucunes soyes teintes ne escrues, filées ne à filer, sans le congé et consentement de celui ou de celle à qui ladicte soye sera; et si le cas avenoit, nous ordonnons que ceux qui les prendront en gage seront contraints de les rendre à qui elles seront, sans coust, et avec ce payeront soixante sols parisis d'amende, dont le Roy aura les deux parts et lesdits maistres l'autre tierce partie, ou telle autre amende arbitraire comme l'exigence du cas le requerrera.
+  cs: |-
+    20. Dále, aby se žádný pacholek {valet}, učeň {apprenti} ani nikdo jiný, kdo bude mít hedvábí ke zpracování pro jiného, neopovážil dávat do zástavy jakékoli hedvábí barvené ani surové {escrues}, spředené ani ke spředení, bez dovolení a souhlasu toho nebo té, komu řečené hedvábí patří. Kdyby k tomu došlo, nařizujeme, aby ti, kdo je přijmou do zástavy, byli donuceni vrátit je bez náhrady tomu, komu patří, a kromě toho zaplatili šedesát pařížských sou pokuty, z níž král dostane dvě třetiny a řečení mistři zbývající třetinu, nebo jinou pokutu podle uvážení, jak to bude povaha případu vyžadovat.
+- typ: odstavec
+  de: |-
+    21. Item, que aucun ne aucune ne fasse à Paris ne en la banlieue carier soye, là où il y ait parmi la soye autre chose que la soye, sur peine de perdre la soye et d'amende arbitraire, à la discretion du juge, dont les jurez auront le quart.
+  cs: |-
+    21. Dále, aby nikdo, muž ani žena, nedával v Paříži ani v předměstském okrsku {banlieue} zpracovávat {carier}[^1] hedvábí tak, aby v něm bylo něco jiného než hedvábí, pod trestem ztráty hedvábí a pokuty podle uvážení soudce, z níž dostanou přísežní {jurez} čtvrtinu.
+- typ: odstavec
+  de: |-
+    22. Item, que aucun ne aucune ne soit si hardy de faire carier florin ne chiefs de quelque pays qu'ils soient, sur la peine declarée au prochain article precedent.
+  cs: |-
+    22. Dále, aby se nikdo, muž ani žena, neopovážil dávat zpracovávat floret {florin} ani konce {chiefs}[^2], ať jsou z jakékoli země, pod trestem uvedeným v nejbližším předchozím článku.
+- typ: odstavec
+  de: |-
+    23. Item, que aucun ne mette, à Paris ne en la banlieue, liqueur en sa cuve où l'on teint soye, pour quoy la soye puisse peser que son droit; et qui autrement le fera, celui à quelle requête la soye aura esté mise en cette cuve, payera pour chacune livre de soye quatre sols, et ceux qui tels oeuvres feront payeront pour chacune cuvée vingt sols, à appliquer les deux parts au Roy et le tiers aux maistres.
+  cs: |-
+    23. Dále, aby nikdo v Paříži ani v předměstském okrsku nedával do své kádě, v níž se barví hedvábí, takovou tekutinu {liqueur}, aby hedvábí mohlo vážit [víc], než je jeho správná váha[^3]. Kdo by jednal jinak, ten, na jehož žádost bylo hedvábí do této kádě vloženo, zaplatí čtyři sou za každou libru hedvábí, a ti, kdo by takovou práci prováděli, zaplatí dvacet sou za každou várku {cuvée}; z toho připadnou dvě třetiny králi a třetina mistrům.
+poznamky:
+- n: 1
+  text: Carier – význam slovesa není jistý; podle Godefroye „naložit, zatížit“. Článek zakazuje přimíchávat do hedvábí cizí látky, jde tedy buď o zpracování (soukání, skládání do přaden) hedvábí na prodej, nebo přímo o jeho zatěžování. Překlad volí neutrální „zpracovávat“.
+- n: 2
+  text: Florin (fleuret) – floret, hedvábný odpad z vnějších vrstev zámotku; chiefs (chefs) – konce přaden, hedvábné odstřižky a zbytky. Obojí bylo horší jakosti než „jemné hedvábí“ (fine soye).
+- n: 3
+  text: Tisk má „puisse peser que son droit“; smysl („více než je jeho správná váha“) vyžaduje doplnit „plus“, srov. čl. 14 stanov z roku 1324 o „estrichemens“ – zatěžování hedvábí špatnými tekutinami.

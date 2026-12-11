@@ -1,0 +1,34 @@
+id: '301'
+list: '301'
+strana: recto
+sken: 336
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    nous avons fait séeller ces Lettres de nostre Séel. Donné à Aucerre, le XXIIII.ᵉ jour du mois de Janvier, l'an mil CCCC & sept. Ainsi signé. ᵃ CHAPFREMEUX.
+  cs: |-
+    jsme dali tuto listinu {Lettres} zpečetit naší pečetí. Dáno v Auxerre 24. dne měsíce ledna léta 1407.[^1] Takto podepsáno: ᵃ CHAPFREMEUX.
+- typ: nadpis
+  uroven: 3
+  de: Suite des Lettres de Charles VI.
+  cs: Pokračování listiny Karla VI.
+- typ: odstavec
+  de: |-
+    Lesquelles Lettres dessus transcriptes avons agréables, & l'Ordenance & Statuz contenus en ycelles, de nostre pleniere puissance & auctorité royal, pour le bien & utilité de la chose publique, loons, greons, ratiffions & approuvons, & d'abondant ᵇ ces presentes les confirmons. Si donnons en mandement à noz Bailli & Prevost dudit Aucerre, & à tous autres Justiciers & Officiers, ou à leurs Lieuxtenans & à chascun d'eulx, si comme à lui appartendra, que ces presentes approbacion & confirmacion facent tenir & garder sans enfraindre. Et que ce soit ferme chose & estable à tousjours, Nous avons fait mettre nostre Séel à ces presentes: sauf en autres choses nostre droit, & l'autruy en toutes. Donné à Paris, le XIX.ᵉ jour de Mars, l'an de grace mil CCCC & sept, & de nostre Regne le XXVIII.ᵉ
+  cs: |-
+    Tuto výše přepsanou listinu máme za milou a nařízení {Ordenance} a stanovy {Statuz} v ní obsažené z naší plné moci a královské autority pro dobro a užitek obecného blaha chválíme, svolujeme k nim, ratifikujeme je a schvalujeme a nadto je ᵇ touto listinou potvrzujeme. Proto přikazujeme našemu bailliovi {Bailli} a prévôtovi {Prevost} v Auxerre a všem ostatním soudcům {Justiciers} a úředníkům {Officiers} nebo jejich zástupcům {Lieuxtenans}, a každému z nich, jak mu přísluší, aby toto schválení a potvrzení dali neporušeně dodržovat a zachovávat. A aby to bylo pevné a stálé navždy, dali jsme k této listině připojit naši pečeť, s výhradou našeho práva v jiných věcech a práva kohokoli jiného ve všech. Dáno v Paříži 19. dne března léta Páně 1407, našeho kralování 28.
+- typ: odstavec
+  de: Par le Roy, à la relacion du Conseil. J. DE ROUVRES.
+  cs: Z rozkazu krále, na zprávu rady. J. DE ROUVRES.
+- typ: odstavec
+  de: ᵃ Il y a Chaprestemeux dans les Lettres du mois de Décembre précédent.
+  cs: ᵃ V listině z předchozího měsíce prosince stojí Chaprestemeux [místo Chapfremeux].
+- typ: odstavec
+  de: ᵇ supp. par.
+  cs: ᵇ doplň par [před ces presentes].
+poznamky:
+- n: 1
+  text: 'Podle velikonočního počítání let; 24. leden 1407 starého stylu je 24. leden 1408 našeho počítání (viz pozn. na [[300|s. 300]]).'

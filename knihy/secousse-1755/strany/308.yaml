@@ -1,0 +1,75 @@
+id: '308'
+list: '308'
+strana: verso
+sken: 343
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vendeur comme l'acheteur, à apliquer les deux pars au Roy, & le tiers aux Maistres & accuseurs.
+  cs: |-
+    prodávající, tak kupující; z toho připadnou dvě třetiny králi a třetina {tiers} mistrům {Maistres} a oznamovatelům {accuseurs}.
+- typ: odstavec
+  de: |-
+    (28) Item. Que Fillarresse de soye ne soit si hardie de faire en soye aucun mauvais malice; c'est assavoir, ᵃ estroichement qui se fait par mauvaises liqueurs, dont la soye est plus pesante, sur peine de douze solz Parisis d'amende, à apliquer comme dessus, & de la (i) value du dechet de la soye, laquelle value sera baillée à celui à qui la soye sera.
+  cs: |-
+    (28) Item. Aby se žádná přadlena hedvábí {Fillarresse de soye} neopovážila páchat na hedvábí jakoukoli zlou lest, totiž ᵃ zatěžování {estroichement}[^1], které se dělá špatnými tekutinami, jimiž je hedvábí těžší, pod pokutou {amende} dvanácti pařížských sou {solz Parisis}, která se rozdělí jako výše, a pod povinností nahradit (i) hodnotu úbytku {value du dechet} hedvábí; tato hodnota bude vyplacena tomu, komu hedvábí patří.
+- typ: odstavec
+  de: |-
+    (29) Item. Pour obvier aux malices, faussetez & décevances qui pourront estre faictes en ladicte Mercerie, & contre les poins & articles dessusdiz ou aucuns d'iceulx, & pour (k) demourer à nous & à noz successeurs, ou au Procureur du Roy oudit Chastellet, ou au Receveur de Paris, ou son Lieutenant en ycelui Chastellet, presens ou avenir, toutes les mesprentures, forfaictures ou amendes qui contre les Ordonnances dessus esclarcies ou aucuns des articles contenus en ycelles, seront & pourront estre faictes, seront commis & establis chascun an, au tesmoingnage & par l'eleccion & nominacion de la Communaulté dudit mestier & marchandise de Mercerie, cinq preudommes d'icelui, qui seront appellez Jurez & Gardes d'icelui mestier & marchandise, lesquelz feront serement & jureront sur Saintes Euvangiles, ès mains de nous ou noz successeurs, que les Ordonnances, poins & articles dessus esclarcis, ils garderont bien & loyaument, rapporteront à Justice sans aucun espargner ne grever pour amour, pour haine, pour dons ne pour promesses, toutes les amendes, forfaictures & confiscations qui desdictes malfaictures pourront ᵇ ystre & devront appartenir audit Seigneur, selon la teneur de ceste presente Ordonnance.
+  cs: |-
+    (29) Item. Aby se zamezilo zlovolnostem, podvodům a klamům, které by mohly být páchány v řečeném kramářství {Mercerie} a proti výše uvedeným bodům a článkům {articles} nebo některým z nich, a aby bylo možno (k) oznamovat {demourer}[^2] nám a našim nástupcům nebo královskému prokurátorovi {Procureur du Roy} v řečeném Châteletu nebo pařížskému výběrčímu {Receveur de Paris} či jeho zástupci {Lieutenant} v témž Châteletu, nynějším i budoucím, všechny přestupky {mesprentures}, propadnutí {forfaictures} a pokuty, které budou nebo by mohly být spáchány proti výše vyloženým nařízením {Ordonnances} nebo proti některému z článků v nich obsažených, bude každý rok na svědectví a podle volby a jmenování cechu {Communaulté} řečeného řemesla {mestier} a kramářského obchodu ustanoveno a dosazeno pět bezúhonných mužů {preudommes} z něho, kteří se budou nazývat přísežnými a strážci {Jurez & Gardes} tohoto řemesla a obchodu. Ti složí přísahu a budou přísahat na svatá evangelia do našich rukou nebo do rukou našich nástupců, že výše vyložená nařízení, body a články budou dobře a věrně zachovávat a že budou soudu {Justice} oznamovat, nikoho nešetříce ani neutiskujíce z lásky, z nenávisti, pro dary ani pro sliby, všechny pokuty, propadnutí a konfiskace {confiscations}, které z řečených provinění {malfaictures} mohou ᵇ vzejít a mají náležet řečenému pánovi podle znění tohoto nařízení.
+- typ: odstavec
+  de: |-
+    (30) Item. Et ne pourront yceulx cinq preudommes refuser l'exercite d'icelui Office, a & sur peine de dix livres Parisis d'amende; mais ilz ne pourront estre contrains ne esleus à estre Gardes & Jurez dudit mestier ou marchandise puisque une fois l'auront esté, que l'espace de quatre ans ne soit ᶜ ainçois passé, se ce n'est de leur bon gré & consentement, ou par deffault des autres.
+  cs: |-
+    (30) Item. Těchto pět bezúhonných mužů nebude smět odmítnout výkon tohoto úřadu {Office}, a to pod pokutou deseti pařížských liber {livres Parisis}; nebudou však smět být nuceni ani voleni za strážce a přísežné {Gardes & Jurez} řečeného řemesla nebo obchodu, jakmile jimi jednou byli, dokud ᶜ předtím neuplyne doba čtyř let, ledaže by to bylo s jejich dobrou vůlí a souhlasem nebo pro nedostatek jiných.
+- typ: odstavec
+  de: |-
+    (31) Item. Yceulx Jurez & Gardes durant leur pouvoir, pourront prendre & arrester marcs, poids, balances, aulnes & trestoutes autres ᵈ manieres de Mercerie, par tous les lieux & sur toutes personnes qui useront dudit mestier & marchandise en la Ville de Paris, là où ils sçauront & pourront sçavoir que il y ait fraude, mesprison ou erreur qui regarde & touche ledit mestier & marchandise, & les pourront visiter & examiner entre eulx, & se ilz y treuvent faute, les rapporter comme dessus est dit; & aussi se ilz treuvent qu'il y ait mal façon contre les poins des Ordonnances dessusdictes, ilz en feront leur rapport par la maniere que dit est, pour en ordonner & y pourveoir selon les Instructions, poins & Ordonnances devant declerées, & autrement comme il appartendra par raison.
+  cs: |-
+    (31) Item. Tito přísežní a strážci budou smět po dobu svého úřadu zabavit a zadržet hřivnová závaží {marcs}, závaží {poids}, váhy, loketní měřítka {aulnes} a veškeré jiné ᵈ kramářské náčiní {manieres de Mercerie} na všech místech a u všech osob, které budou provozovat řečené řemeslo a obchod ve městě Paříži, kdekoli se dozvědí nebo budou moci dozvědět, že dochází k podvodu, pochybení nebo omylu, který se týká a dotýká řečeného řemesla a obchodu; a budou je smět mezi sebou prohlédnout {visiter} a přezkoumat, a shledají-li chybu, oznámit ji, jak je výše řečeno. A shledají-li také, že jde o špatný výrobek {mal façon} proti bodům výše uvedených nařízení, podají o tom hlášení způsobem, jak bylo řečeno, aby se o tom rozhodlo a učinilo opatření podle výše vyložených pokynů {Instructions}, bodů a nařízení, a jinak, jak bude po právu.
+- typ: odstavec
+  de: |-
+    (32) Item. Et à ce que mieulx & plus loyalment lesdiz Jurez puissent faire leur devoir & visiter par la maniere dessus déclerée, il est ordonné que toutes & quantes fois qu'il sera necessité ou mestier de faire & eslire nouveaulx Jurez & Gardes oudit mestier & marchandise de Mercerie à Paris, que deux des anciens Jurez demourront pour l'année avenir avec les autres nouveaulx qui à ce seront esleus & commis par la maniere que dessus est dit.
+  cs: |-
+    (32) Item. Aby přísežní mohli lépe a věrněji konat svou povinnost a vykonávat prohlídky výše vyloženým způsobem, nařizuje se, aby pokaždé, kdy bude zapotřebí ustanovit a volit nové přísežné a strážce v řečeném řemesle a kramářském obchodu v Paříži, zůstali dva z dosavadních přísežných {anciens Jurez} na příští rok spolu s ostatními novými, kteří k tomu budou zvoleni a ustanoveni způsobem výše řečeným.
+- typ: odstavec
+  de: |-
+    Tous lesquels poins, articles & Ordonnances qui cy-dessus sont déclérées, nous voulons, mandons & ordonnons estre tenues, gardées & observées de point en point, selon leur forme & teneur sans enfraindre, par tous ceuls à qui ce puet toucher & que il appartendra, sur les peines en ycelles contenues; & yceulx & ycelles, voulons estre publiées & registrées ès Livres des Ordonnances de nostredit
+  cs: |-
+    Chceme, přikazujeme a nařizujeme, aby všechny tyto výše vyložené body, články a nařízení dodržovali, zachovávali a plnili bod po bodu podle jejich podoby a znění, aniž by je porušovali, všichni, koho se to může týkat a komu to přísluší, pod tresty v nich obsaženými; a chceme, aby byly vyhlášeny a zapsány do knih nařízení našeho řečeného
+- typ: odstavec
+  de: ᵃ Ce mot est presque effacé dans l'orignal. On lit estrochement dans les Lettres de Henry II.
+  cs: ᵃ Toto slovo je v originálu [tisk má orignal] téměř smazané. V listině Jindřicha II. se čte estrochement.
+- typ: odstavec
+  de: |-
+    ᵇ sortir: provenir. Dans les deux éditions des Statuts des Merciers, il y a, y être.
+  cs: ᵇ vyjít, pocházet [ystre]. V obou vydáních stanov kramářů stojí y être [v nich být].
+- typ: odstavec
+  de: ᶜ alors.
+  cs: ᶜ tehdy [ainçois].
+- typ: odstavec
+  de: ᵈ Cela signifie app. & toutes autres ustensiles propres au commerce de Mercerie.
+  cs: ᵈ To znamená zřejmě „a veškeré jiné náčiní příslušející kramářskému obchodu“ [manieres de Mercerie].
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: |-
+    (i) Value du dechet.] C'est-à-dire le surplus du prix réel de la soye, lequel prix a été augmenté par la pesanteur que par fraude on a procurée à la soye.
+  cs: |-
+    (i) Value du dechet.] Tj. přebytek nad skutečnou cenou hedvábí, o nějž se cena zvýšila váhou, kterou hedvábí podvodně dodali.
+- typ: odstavec
+  de: |-
+    (k) Demourer.] On entrevoit le mot demourer dans l'original, qui est fort élimé dans cet endroit: on lit aussi demourer dans les Lettres de Henry II. cependant ce mot ne présente pas un sens bien clair, dénoncer conviendroit beaucoup mieux.
+  cs: |-
+    (k) Demourer.] V originálu, který je na tomto místě silně odřený, lze rozeznat slovo demourer; demourer se čte také v listině Jindřicha II. Toto slovo však nedává příliš jasný smysl, mnohem lépe by se hodilo dénoncer [oznamovat].
+poznamky:
+- n: 1
+  text: 'Estroichement (estrochement) – zatěžování hedvábí namáčením do „špatných tekutin“, aby vážilo víc; srov. čl. 23 a 24.'
+- n: 2
+  text: 'Překlad „oznamovat“ se řídí editorovým výkladem slova demourer v pozn. (k); Lespinassův otisk týchž stanov má přímo „denoncer“.'

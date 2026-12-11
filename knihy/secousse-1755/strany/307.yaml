@@ -1,0 +1,99 @@
+id: '307'
+list: '307'
+strana: recto
+sken: 342
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    (17) Item. Que aucuns ne soient si hardis sur peine d'estre bannis un an de la Vicomté de Paris, & de paier vint livres d'amende au Roy, d'estre courratier de la marchandise de Mercerie & ses déppendances, dont il sera marchant.
+  cs: |-
+    (17) Item. Aby se nikdo neopovážil, pod trestem vyhnanství z pařížského vikomtství {Vicomté} na jeden rok a pokuty {amende} dvaceti liber {livres} králi, být dohodcem {courratier} v obchodě s kramářským zbožím {marchandise de Mercerie} a s tím, co k němu náleží, jímž sám obchoduje.
+- typ: odstavec
+  de: |-
+    (18) Item. Que aucun ne soit si hardi de soy entremectre d'être courratier de la Mercerie de Paris & des appartenances, se il n'est receu par nous ou noz successeurs, & bien ᵃ apleigé de cent livres Parisis, sur peine de dix livres Parisis d'amende pour chascune fois qu'il sera trouvé faisant le contraire, à apliquer les deux pars au Roy, & le tiers aux Maistres.
+  cs: |-
+    (18) Item. Aby se nikdo neopovážil působit jako dohodce pařížského kramářství {Mercerie} a toho, co k němu náleží, nebyl-li přijat námi nebo našimi nástupci a nesložil-li ᵃ řádnou záruku {apleigé} sto pařížských liber {livres Parisis}, pod pokutou deseti pařížských liber pokaždé, kdy bude přistižen, že jedná proti tomu; z ní připadnou dvě třetiny králi a třetina {tiers} mistrům {Maistres}.
+- typ: odstavec
+  de: |-
+    (19) Item. Que aucun ne aucune ne soient si hardis d'acheter soye, ᵇ cendail, aguilles, ne aucune autre marchandise qui appartiegne à la Mercerie, de personne ᶜ non aagée, ne de personne servant à autruy; & se apportée lui est pour acheter, qu'il le retiengne & sache le lieu dont ycelles denrées venront; & qui sera trouvé faisant le contraire, il paiera pour chascune fois soixante solz Parisis d'amende, dont les deux pars seront au Roy, & le tiers aux Maistres.
+  cs: |-
+    (19) Item. Aby se nikdo, muž ani žena, neopovážil kupovat hedvábí {soye}, ᵇ cendál {cendail}, jehly {aguilles} ani jiné zboží náležející ke kramářství od ᶜ nezletilé osoby {personne non aagée} ani od osoby, která slouží jinému; a bude-li mu [takové zboží] přineseno ke koupi, ať je zadrží a zjistí, odkud toto zboží pochází. Kdo by byl přistižen, že jedná proti tomu, zaplatí pokaždé šedesát pařížských sou {solz Parisis} pokuty, z níž připadnou dvě třetiny králi a třetina mistrům.
+- typ: odstavec
+  de: |-
+    (20) Item. Que aucun ᵈ Varlet, Aprentis ou autre qui aura soyes à ouvrer pour autrui, ne soit si hardy de porter en gaige aucunes soyes taintes ne escreues, fillées, ne à filler, sans le congié & consentement de celui ou celle à qui ladicte soye sera; & si le cas avenoit, nous ordonnons que ceuls qui les prendront en gaige, seront contraints de les rendre à ceuls à qui elles seront, sans coust; & avec ce, payeront soixante solz Parisis d'amende, dont le Roy aura les deux pars, & lesdiz Maistres l'autre tierce partie, ou telle autre amende arbitraire comme l'exigence du cas le requerra.
+  cs: |-
+    (20) Item. Aby se žádný ᵈ tovaryš {Varlet}, učeň {Aprentis} ani nikdo jiný, kdo bude mít hedvábí ke zpracování pro jiného, neopovážil dávat do zástavy jakékoli hedvábí barvené ani surové {escreues}, spředené ani ke spředení, bez dovolení a souhlasu toho nebo té, komu řečené hedvábí patří. Kdyby k tomu došlo, nařizujeme, aby ti, kdo je přijmou do zástavy, byli donuceni vrátit je bez náhrady těm, komu patří, a kromě toho zaplatili šedesát pařížských sou pokuty, z níž král dostane dvě třetiny a řečení mistři zbývající třetinu, nebo jinou pokutu podle uvážení {amende arbitraire}, jak to bude povaha případu vyžadovat.
+- typ: odstavec
+  de: |-
+    (21) Item. Que aucun ne aucune ne fasse à Paris ne en la Banlieue, (g) carier soye, là où il ait parmi la soye autre chose que la soye, sur peine de perdre la soye, & de amende arbitraire à la discreccion du Juge, dont les Jurez auront le quart.
+  cs: |-
+    (21) Item. Aby nikdo, muž ani žena, nedával v Paříži ani v předměstském okrsku {Banlieue} (g) zpracovávat {carier}[^1] hedvábí tak, aby v něm bylo něco jiného než hedvábí, pod trestem ztráty hedvábí a pokuty podle uvážení soudce, z níž dostanou přísežní {Jurez} čtvrtinu.
+- typ: odstavec
+  de: |-
+    (22) Item. Que aucun ne aucune ne soit si hardi de faire carier florin ne chiefs de quelque pays qu'ils soient, sur la peine déclerée ou prouchain article précedent.
+  cs: |-
+    (22) Item. Aby se nikdo, muž ani žena, neopovážil dávat zpracovávat floret {florin} ani konce přaden {chiefs}[^2], ať jsou z jakékoli země, pod trestem uvedeným v nejbližším předchozím článku {article}.
+- typ: odstavec
+  de: |-
+    (23) Item. Que aucun ne mette à Paris ne en la Banlieue, liqueur en sa ᵉ cuve où l'en tains soye, parquoy la soye puisse plus peser que son droit; & qui autrement fera, celuy à qu'elle requeste la soye aura esté mise en celle cuve, paiera pour chascune livre de soye, quatre solz, & ceuls qui tels euvres feront, paieront pour chascune cuvée, vint solz, à apliquer les deux pars au Roy, & le tiers aux Maistres.
+  cs: |-
+    (23) Item. Aby nikdo v Paříži ani v předměstském okrsku nedával do svého ᵉ kotle {cuve}, v němž se barví hedvábí, takovou tekutinu {liqueur}, aby hedvábí mohlo vážit víc, než je jeho správná váha. Kdo by jednal jinak, ten, na jehož žádost bylo hedvábí do tohoto kotle vloženo, zaplatí čtyři sou {solz} za každou libru hedvábí, a ti, kdo by takovou práci prováděli, zaplatí dvacet sou za každou várku {cuvée}; z toho připadnou dvě třetiny králi a třetina mistrům.
+- typ: odstavec
+  de: |-
+    (24) Item. Que aucun ne aucune ne fasse soye noire où il y ait liqueur autre que son droit noir, laquelle liqueur soit bonne, loyale & marchande, & que la soye soit aussy bien boulue comme autre soye, sur peine de forfaicture de ladicte soye, & de dix solz Parisis d'amende pour chascune livre, à apliquer comme dit est, en l'autre prouchain précédent article.
+  cs: |-
+    (24) Item. Aby nikdo, muž ani žena, nebarvil hedvábí načerno tak, aby v něm byla jiná tekutina než jeho pravá čerň; tato tekutina ať je dobrá, poctivá a řádná a hedvábí ať je stejně dobře vyvařené {boulue} jako jiné hedvábí, pod trestem propadnutí {forfaicture} řečeného hedvábí a pokuty deseti pařížských sou za každou libru, která se rozdělí, jak je řečeno v nejbližším předchozím článku.
+- typ: odstavec
+  de: |-
+    (25) Item. Que aucuns vendans soye escrue à filer, laquelle soye a liens de (h) hars ᶠ entour la teste, ne soient si hardis de oster lesdiz liens d'entour la soye, sur peine de vint solz Parisis d'amende, dont les Jurez & accuseurs auront la moitié; c'est assavoir, les Jurez un quart, & les accuseurs l'autre, & de restitucion desdiz liens à l'acheteur.
+  cs: |-
+    (25) Item. Aby se žádní prodavači surového hedvábí {soye escrue} ke spředení, které má ᶠ kolem hlavy {teste} vazy z (h) houžví {hars}, neopovážili tyto vazy kolem hedvábí odstraňovat, pod pokutou dvaceti pařížských sou, z níž přísežní a oznamovatelé {accuseurs} dostanou polovinu, totiž přísežní jednu čtvrtinu a oznamovatelé druhou, a pod povinností vrátit řečené vazy kupci.
+- typ: odstavec
+  de: |-
+    (26) Item. Que Fillarresse Marchande de soye ne pourra prendre d'autruy soye à filer, ou cas que elle s'entremectra d'icelle marchandise, a & sur peine de vint solz Parisis d'amende à appliquer comme en l'article précédent.
+  cs: |-
+    (26) Item. Aby přadlena {Fillarresse}, která obchoduje s hedvábím, nesměla brát cizí hedvábí ke spředení, bude-li se tímto obchodem zabývat, a to pod pokutou dvaceti pařížských sou, která se rozdělí jako v předchozím článku.
+- typ: odstavec
+  de: |-
+    (27) Item. Que aucun ou aucune ne soit si hardis d'aller acheter soye, & de changer soye pour soye en maison de personne, ne à personne qui fille soye; & qui fera le contraire, il paiera dix solz Parisis d'amende pour chascune livre tant le
+  cs: |-
+    (27) Item. Aby se nikdo, muž ani žena, neopovážil chodit kupovat hedvábí a vyměňovat hedvábí za hedvábí v cizích domech ani u nikoho, kdo hedvábí přede. Kdo by jednal proti tomu, zaplatí deset pařížských sou pokuty za každou libru, a to jak
+- typ: odstavec
+  de: ᵃ cautionné.
+  cs: ᵃ zaručený [apleigé].
+- typ: odstavec
+  de: ᵇ étoffe de soie. Voy. le Gloss. de Du Cange, au mot Cendalum.
+  cs: ᵇ hedvábná látka [cendail]. Viz Gloss. de Du Cange, heslo Cendalum.
+- typ: odstavec
+  de: ᶜ mineure.
+  cs: ᶜ nezletilé [non aagée].
+- typ: odstavec
+  de: ᵈ compagnon.
+  cs: ᵈ tovaryš [Varlet].
+- typ: odstavec
+  de: ᵉ chaudière.
+  cs: ᵉ kotel [cuve].
+- typ: odstavec
+  de: ᶠ autour d'un des bouts.
+  cs: ᶠ kolem jednoho z konců [entour la teste].
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: |-
+    (g) Carier.] Carrier a quelquefois signifié charrier, voiturer. Voy. le Trésor de Borel, au mot Carriage: mais je ne sçai si ce mot peut avoir ici cette signification.
+  cs: |-
+    (g) Carier.] Carrier někdy znamenalo vozit, dopravovat. Viz Trésor de Borel, heslo Carriage; nevím však, zda toto slovo může mít zde takový význam.
+- typ: odstavec
+  de: |-
+    (h) Hars.] C'est-à-dire de Hart, mot qui signifioit proprement une branche d'osier ou d'un jeune arbre pliant, & qui signifie aujourd'hui tout ce qui sert à lier. Voy. le Dictionnaire de l'Académie françoise, au mot Hart.
+  cs: |-
+    (h) Hars.] Tj. z hart, slova, které znamenalo vlastně proutek vrby nebo mladého ohebného stromku (houžev) a které dnes znamená vše, co slouží k vázání. Viz Dictionnaire de l'Académie françoise, heslo Hart.
+poznamky:
+- n: 1
+  text: 'Carier – význam není jistý ani editorovi (pozn. g); podle Godefroye „naložit, zatížit“. Článek zakazuje přimíchávat do hedvábí cizí látky, jde tedy buď o zpracování (soukání, skládání do přaden) hedvábí na prodej, nebo přímo o jeho zatěžování; překlad volí neutrální „zpracovávat“ jako překlad Lespinassova otisku týchž stanov.'
+- n: 2
+  text: 'Florin (fleuret) – floret, hedvábný odpad z vnějších vrstev zámotku; chiefs – konce přaden, hedvábné odstřižky a zbytky. Obojí bylo horší jakosti než jemné hedvábí.'

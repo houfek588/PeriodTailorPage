@@ -1,0 +1,73 @@
+id: '699'
+list: '699'
+strana: recto
+sken: 715
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    avecques ledit apprentiz; et sera tenu icelluy apprentiz et aussi iceulx enfens paier pour leur entrée cinq solz parisis chascun à ladicte confrairie.
+  cs: |-
+    je spolu s řečeným učněm {apprentiz}; a tento učeň i tyto děti jsou povinni zaplatit za svůj vstup každý pět pařížských sou {solz parisis} řečenému bratrstvu {confrairie}.
+- typ: odstavec
+  de: |-
+    7. Item, que iceulx enfens de maistre, après ce qu'ilz auront esté apprentiz oudit mestier l'espace de six ans, seront passez maistres, sans faire aucun chef d'euvre, ne paier aucune chose, sinon cinq solz parisis à ladicte confrairie et baillé caucion de trente livres parisis à justice.
+  cs: |-
+    7. Dále aby tyto děti mistra {maistre}, až budou v řečeném řemesle {mestier} po dobu šesti let učni, byly ustanoveny mistry, aniž by dělaly nějaký mistrovský kus {chef d'euvre} nebo cokoli platily, kromě pěti pařížských sou řečenému bratrstvu a složení kauce {caucion} třiceti pařížských liber {livres parisis} u soudu.
+- typ: odstavec
+  de: |-
+    8. Item, aucun maistre dudit mestier ne fortraira apprentiz, ne louera varlet d'autruy maistre durant le temps de son apprentissaige ou louaige, sur peine de vingt solz parisis à applicquer comme dessus.
+  cs: |-
+    8. Dále žádný mistr řečeného řemesla nesmí odlákat {fortraira} učně ani najmout pacholka {varlet} jiného mistra v době jeho učení {apprentissaige} nebo námezdní služby {louaige}, pod pokutou dvaceti pařížských sou s rozdělením jako výše.
+- typ: odstavec
+  de: |-
+    9. Item, se aucun maistre dudit mestier va de vie à trespas, delaisse sa femme, durant son veufvage, elle pourra tenir son mestier.
+  cs: |-
+    9. Dále zemře-li některý mistr řečeného řemesla a zanechá manželku, smí ona po dobu svého vdovství provozovat jeho řemeslo.
+- typ: odstavec
+  de: |-
+    10. Item, que aucun ne garnisse chambre de toille, qu'elle ne soit pactée en cinq lieux avec leurs aydes, et que les rubens portent la toille, et les costez et guignetz soient uniz, sur la peine dessusdicte.
+  cs: |-
+    10. Dále aby nikdo nevybavoval komnatní soupravu {chambre} z plátna {toille}, která by nebyla opatřena poutky na pěti místech spolu s jejich pomocnými poutky {aydes}, a aby plátno nesly stuhy {rubens} a boky a rohy {guignetz} byly rovné,[^1] pod výše uvedenou pokutou.
+- typ: odstavec
+  de: |-
+    11. Item, que aucun ne garnisse chambres de tappicerie de serge de Caan double (1), qu'elles ne soient patées et garnies comme il appartient, c'est assavoir, chambres de tapisserie à unze pates et à trois paire de croisées rubannées de telz rubans qu'il y appartient, chambres de serge pactées à cinq pates avecques ses aydes, sur la peine dessusdicte.
+  cs: |-
+    11. Dále aby nikdo nevybavoval komnatní soupravy tapiserií {chambres de tappicerie} z dvojité caenské serže {serge de Caan double} (1), které by nebyly opatřeny poutky a vybaveny, jak náleží, totiž komnatní soupravy tapiserií s jedenácti poutky {pates} a se třemi páry křížení {croisées} obšitými stuhami, jaké k tomu patří, a komnatní soupravy ze serže s pěti poutky i s jejich pomocnými poutky, pod výše uvedenou pokutou.
+- typ: odstavec
+  de: |-
+    12. Item, que aucun dudit mestier ne face pavillons carrez, s'il n'est wide ou garny, comme il appartient, et tenu carré, et le peult-on faire de tel moison que on vouldra, et aussi les espreviers seront tenuz rondz dessoubz, comme il appartient en ouvrage marchant.
+  cs: |-
+    12. Dále aby nikdo z řečeného řemesla nedělal čtverhranné baldachýny {pavillons carrez}, nebude-li [baldachýn] prázdný {wide} nebo vybavený, jak náleží, a udržený ve čtverci; smí se však dělat v jaké velikosti {moison} kdo chce; a také zvonové závěsy {espreviers} budou dole kruhové, jak náleží u zboží k prodeji {ouvrage marchant}.
+- typ: odstavec
+  de: |-
+    13. Item, nul ne doit rentraire serges, tappiz ne couvertures, qu'ilz ne soient ourdies, ourture contre ourture, laine contre laine, et que nul ne mecte fil sur laine en l'ourture, sur peine de vingt solz d'amende à applicquer comme dessus.
+  cs: |-
+    13. Dále nikdo nesmí zapošívat {rentraire} serže {serges}, koberce {tappiz} ani přikrývky {couvertures}, aniž by [spravovaná místa] byla nasnována {ourdies} osnova proti osnově {ourture contre ourture}, vlna proti vlně, a aby nikdo nedával v osnově nit {fil} na vlnu,[^2] pod pokutou {amende} dvaceti sou s rozdělením jako výše.
+- typ: odstavec
+  de: |-
+    14. Item, que nulz ne rentrayent tappis veluz, qu'ilz ne soient nouez et souldez, comme il appartient, et ouvrez de couleurs sortissables et qui y appartiennent, sur l'amende dessusdicte à applicquer comme dessus.
+  cs: |-
+    14. Dále aby nikdo nezapošíval vlasové koberce {tappis veluz}, aniž by byly zauzlovány a spojeny {souldez}, jak náleží, a provedeny v ladících barvách {couleurs sortissables}, jaké k nim patří, pod výše uvedenou pokutou s rozdělením jako výše.
+- typ: odstavec
+  de: |-
+    15. Item, que nulz ne rentrayent tappiz à ymages, qu'il ne le face ainsi qu'il appartient, c'est assavoir, le visaige, les mains, armoirie, escussons et autres choses dangereuses, et qu'ilz soient fillez et muez de couleurs telz qu'il appartient; et qui fera le contraire, il sera tenu de le faire refaire à ses despens, et si paiera vingt solz d'amende à applicquer moictié au Roy, l'autre moictié aux jurez et à la confrairie, se ce n'est du gré et consentement de celluy à qui est l'ouvrage.
+  cs: |-
+    15. Dále aby nikdo nezapošíval figurální koberce {tappiz à ymages}, aniž by to dělal, jak náleží, totiž obličej, ruce, erby, štítky a jiné choulostivé věci, a aby byly provedeny nitěmi a odstíněny {fillez et muez} v barvách, jak náleží; a kdo by jednal opačně, bude povinen dát to na své náklady předělat a ještě zaplatí dvacet sou pokuty, napůl králi a napůl přísežným {jurez} a bratrstvu, leda by se to stalo s vůlí a souhlasem toho, komu výrobek patří.
+- typ: odstavec
+  de: |-
+    16. Item, que nulz ne puissent faire en la Ville et en banlieue de Paris coustepointes blanches de linge empesées, ne moullées en croye. Et qui fera le contraire,
+  cs: |-
+    16. Dále aby nikdo nesměl ve městě a v předměstském okrsku {banlieue} Paříže dělat bílé prošívané přikrývky {coustepointes} z lněného plátna {linge} škrobené ani namáčené v křídě {croye}. A kdo by jednal opačně,
+- typ: odstavec
+  de: |-
+    (1) La serge rase de Saint-Lô, Caen, Condé et Falaise avait une aune de large et la pièce 35 à 40 aunes de long (Savary).
+  cs: |-
+    (1) Hladká serž {serge rase} ze Saint-Lô, Caen, Condé a Falaise měla na šířku jeden loket {aune} a kus byl 35 až 40 loktů dlouhý (Savary).
+poznamky:
+- n: 1
+  text: Pacter / pater – opatřit poutky (pattes), za něž se plátno nebo tapiserie zavěšovaly; aydes jsou pomocná poutka mezi hlavními. Guignetz – nejspíš rohy nebo cípy závěsu (srov. guignet, malý klín); výklad je nejistý.
+- n: 2
+  text: Při zapošívání (spravování) koberců a serží se chybějící část znovu nasnovala a protkala; osnova se musela navazovat na osnovu a vlna na vlnu, nesměla se tedy do vlněné osnovy podvrhnout levnější lněná nebo konopná nit.

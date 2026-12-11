@@ -1,0 +1,70 @@
+id: '184'
+list: '184'
+strana: verso
+sken: 196
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    200 livres d'amende applicables moitié au Roy, moitié à la confrairie; et en cas de recidive, à autre peine qu'il appartiendra.
+  cs: |-
+    a 200 liber {livres} pokuty {amende}, připadajících z poloviny králi a z poloviny bratrstvu {confrairie}; a v případě opakování k jinému trestu, jaký bude náležet.
+- typ: odstavec
+  de: |-
+    41. Defense d'employer aucunes estoffes de soye, comme canetilles, frizons, guipures, milanoises, ou il y ait fil ou fleuret, sous les memes peines.
+  cs: |-
+    41. Zakazuje se užívat jakékoli hedvábné materiály {estoffes de soye}, jako kanetily {canetilles}, frizé {frizons}, ovíjené nitě {guipures} či milánské šňůrky {milanoises}, v nichž by byla [obyčejná] nit nebo floret {fleuret}, pod týmiž tresty.
+- typ: odstavec
+  de: |-
+    42. Defenses sont pareillement faites d'employer aucunes etoffes de soye où il y ait du fleuret meslé avec soye pour servir de corps ou autrement, mais sera toute de pure soye; comme aussi que toute profilure sera faite toute de pure soye, comme taillure de velours, satins et autres semblables ouvrages. Ne pourront lesdits maitres faire ni profiler la chenille qu'en deux brins de pure soye ainsi que les contre tailles, tailleures de drap d'or, velour, satin et autres etoffes.
+  cs: |-
+    42. Rovněž se zakazuje užívat jakékoli hedvábné materiály, v nichž by byl floret smíchán s hedvábím, ať jako jádro {corps}, nebo jinak, nýbrž vše bude z čistého hedvábí; rovněž každé obtažení {profilure} bude z čistého hedvábí, stejně jako aplikace {taillure} ze sametu, atlasu a podobná díla. Uvedení mistři nesmějí dělat ani obtahovat žinylku {chenille}[^1] jinak než dvěma vlákny čistého hedvábí, stejně jako protiaplikace {contre tailles}[^2] a aplikace ze zlatohlavu {drap d'or}, sametu {velour}, atlasu a jiných látek.
+- typ: odstavec
+  de: |-
+    43. Defenses leur sont aussi faites de faire aucuns ouvrages d'or et d'argent couché sur velour, qu'il ne soit premierement posé sur icelui velour, taillures de taffetas ou toille fine, ou fil en deux, comme aussi d'y employer du papier, au lieu de taffetas, à peine de 75 livres d'amende.
+  cs: |-
+    43. Zakazuje se jim také zhotovovat jakákoli díla z kladeného zlata a stříbra {or et d'argent couché} na sametu, aniž by na tento samet byly nejprve položeny vystřižené podložky {taillures} z taftu {taffetas} nebo jemného plátna či dvojitá nit {fil en deux}, a rovněž užívat k tomu papír místo taftu, pod trestem pokuty 75 liber.
+- typ: odstavec
+  de: |-
+    44. Pourront lesdits brodeurs chasubliers faire et parfaire leurs ouvrages comme chasubles, chappes, tuniques, paremens d'autels, hauts et bas rideaux, pavillons, ciels et tous autres ouvrages dependans de l'eglise, sans qu'il soit permis à autres que brodeurs chasubliers de les faire ni entreprendre, à peine de 75 livres d'amende applicable comme dessus.
+  cs: |-
+    44. Uvedení vyšívači a výrobci kasulí {brodeurs chasubliers} smějí zhotovovat a dokončovat svá díla, jako jsou kasule {chasubles}, pluviály {chappes}, tuniky {tuniques}, antependia {paremens d'autels}, horní a dolní závěsy {hauts et bas rideaux}, baldachýny {pavillons}, nebesa {ciels} a všechna jiná díla náležející církvi, aniž by bylo dovoleno komukoli jinému než vyšívačům a výrobcům kasulí je zhotovovat nebo přijímat, pod trestem pokuty 75 liber, připadající jako výše.
+- typ: odstavec
+  de: |-
+    45. Il y aura quatre jurez-gardes brodeurs-decoupeurs, elus à la pluralité des voix, pardevant et en l'hostel du sieur procureur, par tous les anciens bacheliers qui ont exercé la jurande, vingt modernes et vingt jeunes, suivant l'ordre du tableau, le lendemain de la purification de la sainte Vierge ou autre jour plus commode. Sera tenu chaque juré de payer au profit de la communauté la somme de cinquante livres. Seront elus tous les ans deux nouveaux jurés qui feront serment et veilleront, avec les deux anciens elus l'année precedente, a tout ce qui concerne le bien et avantage dudit metier. Ils rendront compte de leur administration, un mois après leur temps expiré, pardevant les urez lors en charge, tous les anciens, dix modernes et dix jeunes, au bureau de la communauté.
+  cs: |-
+    45. Budou čtyři přísežní strážci {jurez-gardes} vyšívači-vystřihovači {brodeurs-decoupeurs}, zvolení většinou hlasů před panem [královským] prokurátorem {sieur procureur} a v jeho domě, a to všemi staršími bakaláři {anciens bacheliers}, kteří zastávali přísežný úřad {jurande}, dvaceti středními {modernes} a dvaceti mladými [mistry] {jeunes} podle pořadí v seznamu mistrů {tableau}, nazítří po svátku Očišťování svaté Panny nebo v jiný vhodnější den. Každý přísežný bude povinen zaplatit ve prospěch cechu {communauté} částku padesáti liber. Každý rok budou zvoleni dva noví přísežní, kteří složí přísahu a budou spolu s oběma staršími, zvolenými v předchozím roce, bdít nade vším, co se týká dobra a prospěchu uvedeného řemesla {metier}. Měsíc po uplynutí svého úřadu složí účty ze své správy před přísežnými, kteří budou tehdy v úřadu[^3], všemi staršími, deseti středními a deseti mladými [mistry] v úřadovně {bureau} cechu.
+- typ: odstavec
+  de: |-
+    46. Ne pourront lesditz jurez, corps et communauté, estre traduits tant en demandant qu'en defendant, ailleurs qu'au Chastelet de Paris, en première instance, et par appel au Parlement dudit lieu.
+  cs: |-
+    46. Uvedení přísežní, sbor a cech nesmějí být jako žalobci ani jako žalovaní pohnáni nikam jinam než k pařížskému Châteletu v první instanci a k parlamentu téhož místa v odvolání.
+- typ: odstavec
+  de: |-
+    Lesquels quarante six articles, statuts et ordonnances, Sa Majesté a approuvez, confirmez et homologuez..... Ordonne qu'ils seront enregistrez ou besoin sera, pour jouir par lesdits jurez, corps et communauté de l'effet contenu en iceux.....
+  cs: |-
+    Těchto čtyřicet šest článků, stanov {statuts} a nařízení {ordonnances} Jeho Veličenstvo schválilo, potvrdilo a ratifikovalo..... Nařizuje, aby byly zapsány, kde bude třeba, aby uvedení přísežní, sbor a cech mohli užívat toho, co je v nich obsaženo.....
+- typ: odstavec
+  de: |-
+    Fait au conseil d'Etat privé du Roy tenu à Versailles le 28 juillet 1704 (1).
+  cs: |-
+    Dáno v soukromé státní radě krále {conseil d'Etat privé du Roy} konané ve Versailles 28. července 1704 (1).
+- typ: odstavec
+  de: |-
+    (1) 1735, 5 septembre. — Arrêt du Parlement défendant aux brodeurs de faire des saisies chez les tapissiers et de les troubler dans leur commerce. (Coll. Lamoignon, t. XXXI, fol. 485.)
+  cs: |-
+    (1) 1735, 5. září. — Nález parlamentu {Arrêt du Parlement}, který zakazuje vyšívačům provádět zabavení {saisies} u čalouníků {tapissiers} a rušit je v jejich obchodě. (Coll. Lamoignon, t. XXXI, fol. 485.)
+- typ: odstavec
+  de: |-
+    1736, 17 août. — Sentence qui «fait defenses aux maistres brodeurs d'employer à leurs ouvrages aucunes personnes sans qualité, et de donner à travailler à d'autres qu'aux maistres, veuves, fils et
+  cs: |-
+    1736, 17. srpna. — Rozhodnutí {Sentence}, které „zakazuje mistrům vyšívačům zaměstnávat na svých dílech jakékoli osoby bez kvalifikace {sans qualité} a dávat práci jiným než mistrům, vdovám, synům a
+poznamky:
+- n: 1
+  text: Chenille (žinylka) – hedvábná nebo vlněná nit s krátkým chlupatým vlasem po celém obvodu (podobná housence), užívaná k výšivkám a lemům.
+- n: 2
+  text: Contre-tailles – patrně „protiaplikace“, tj. aplikace vyřezané ze dvou látek současně a vzájemně prohozené (vzor jedné látky vsazený do druhé a naopak); přesný význam není jistý.
+- n: 3
+  text: V tisku chybou „urez“ místo „jurez“ (přísežní) – písmeno j v sazbě vypadlo; v originále ponecháno podle tisku.

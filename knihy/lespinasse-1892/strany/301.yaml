@@ -1,0 +1,34 @@
+id: '301'
+list: '301'
+strana: recto
+sken: 315
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    marquées, et y aura aux deux extremitez desdites mesures les armes du Roy et de la ville gravées, mesme celles dudit Corps.
+  cs: |-
+    vyznačeny; na obou koncích řečených měr budou vyryty znaky krále a města a také znak řečeného sboru {Corps}.
+- typ: odstavec
+  de: |-
+    16. Seront tenus les maistres et gardes de transcrire sur un registre particulier les presens statuts, ordonnances d'arrets et reglemens qui sont et seront faits cy-après pour servir aux affaires dudit Corps et donner les eclaircissemens necessaires, lequel registre sera remis par lesdits gardes en charge à ceux qui leur succederont.
+  cs: |-
+    16. Mistři a strážci {maistres et gardes} budou povinni opsat do zvláštního rejstříku {registre} tyto stanovy {statuts}, nařízení {ordonnances} [obsažená v] nálezech {arrets} a řády {reglemens}, které jsou a budou dále vydány, aby sloužily záležitostem řečeného sboru a poskytovaly potřebná objasnění; tento rejstřík předají řečení úřadující strážci {gardes en charge} svým nástupcům.
+- typ: odstavec
+  de: |-
+    17. Feront lesdits maitres et gardes en charge un rolle de tous les maistres de leur communauté, ausquels suivant iceluy ils delivreront gratuitement pour une fois seulement une copie imprimée des presens statuts, signée d'un huissier, et leur en feront signer la reception afin qu'ils soient inexcusables aux contraventions à iceux. Et seront lesdites copies imprimées aux frais et deniers de ladite communauté à la diligence desdits maistres et gardes en charge, lesquels seront aussi tenus de faire en leur visite generale un rolle où seront inscrits les noms des maistres dudit Corps, des fils desdits maistres, compagnons et apprentifs qu'ils auront trouvez travaillans en laditte Ville et fauxbourgs; lesquelles rolles avec les titres et registres concernant les affaires dudit corps ils remettront pareillement entre les mains de ceux qui leur succederont, et ce par acte conforme, en presence des anciens maistres qui auront passé par les charges, quinze jours après estre sortis de charge.
+  cs: |-
+    17. Řečení úřadující mistři a strážci sestaví seznam {rolle} všech mistrů svého cechu {communauté} a podle něho jim jednou provždy bezplatně vydají tištěný opis těchto stanov podepsaný soudním vykonavatelem {huissier} a dají jim podepsat jeho převzetí, aby se nemohli vymlouvat, kdyby je porušili. Řečené opisy budou vytištěny na náklad a z peněz řečeného cechu péčí řečených úřadujících mistrů a strážců; ti budou také povinni sestavit při své generální prohlídce {visite generale} seznam, do něhož budou zapsána jména mistrů řečeného sboru, synů řečených mistrů, tovaryšů {compagnons} a učňů {apprentifs}, které zastihnou při práci v řečeném Městě a předměstích; tyto seznamy spolu s listinami a rejstříky týkajícími se záležitostí řečeného sboru odevzdají rovněž do rukou svých nástupců, a to řádnou listinou za přítomnosti starších mistrů {anciens maistres}, kteří prošli úřady, do patnácti dnů poté, co z úřadu odejdou.
+- typ: odstavec
+  de: |-
+    18. Le temps des apprentissages sera de cinq ans et aucun maistre ne pourra prendre des apprentifs pour moindre temps. Le brevet sera passé par devant deux notaires au Chastelet de Paris et ensuite sera enregistré au greffe de M. le procureur du Roy au Chastelet et sur le registre de la communauté, à la diligence du maitre de l'apprentif, dans la quinzaine après qu'il sera entré chez le maitre, à peine de quarante huit livres d'amende. Et pour eviter les fraudes et abus qui se commettent dans la passation desdits brevets d'apprentissage, par intelligence d'un maitre dudit estat avec des particuliers, demeureront actuellement lesdits apprentifs en la maison et service de leurs maitres, sans pouvoir demeurer dehors et vaquer à autres affaires qu'à celles de leursdits maistres, pendant ledit temps de cinq ans, sans que les maistres sous lesquels ils feront leursdits apprentissages les en puissent dispenser ou diminuer dudit temps, en faveur de sommes de deniers et autres dons et conventions qu'iceux pourroient faire avec leursdits apprentifs, à peine de nullité des brevets et des apprentissages et de quarante huit livres parisis d'amende contre le maitre et dommages et interets desdits apprentifs.
+  cs: |-
+    18. Učení {apprentissages} bude trvat pět let a žádný mistr nesmí přijímat učně na kratší dobu. Učební smlouva {brevet} bude uzavřena před dvěma notáři při pařížském Châteletu a poté zapsána v kanceláři {greffe} pana královského prokurátora {procureur du Roy} při Châteletu a do rejstříku {registre} cechu, a to péčí učňova mistra do patnácti dnů poté, co učeň k mistrovi nastoupí, pod pokutou {amende} čtyřiceti osmi liber {livres}. A aby se zamezilo podvodům a zlořádům, k nimž dochází při uzavírání řečených učebních smluv {brevets d'apprentissage} ve srozumění mistra řečeného stavu {estat} se soukromými osobami, budou řečení učni po celou řečenou dobu pěti let skutečně bydlet v domě svých mistrů a sloužit jim, aniž by směli bydlet jinde a věnovat se jiným záležitostem než záležitostem svých řečených mistrů; mistři, u nichž se budou učit, je toho nesmějí zprostit ani jim řečenou dobu zkrátit za peněžní částky nebo jiné dary a úmluvy, které by s nimi mohli učinit, pod trestem neplatnosti smluv i učení a pod pokutou čtyřiceti osmi pařížských liber pro mistra a náhradou škody a úroků řečeným učňům.
+- typ: odstavec
+  de: |-
+    19. Ne pourront les apprentifs s'absenter du service de leurs maitres pendant le temps de leurs apprentissages, sans cause legitime et jugée telle par les maistres et gardes en charge ou par justice. Pourra le maistre faire arrester ledit apprentif partout où il le trouvera pour luy faire parachever son temps, sinon le sommer par acte parlant à sa personne, au domicile par luy elu, aux fins qu'il ait à continuer
+  cs: |-
+    19. Učni nesmějí během učení odejít ze služby svých mistrů bez zákonného důvodu, který za takový uznají úřadující mistři a strážci nebo soud {justice}. Mistr smí dát řečeného učně zadržet, kdekoli ho najde, aby si u něho dosloužil svou dobu; jinak ho vyzve listinou doručenou do vlastních rukou v bydlišti, které si zvolil, aby pokračoval
+poznamky: []

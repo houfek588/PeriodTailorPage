@@ -1,0 +1,54 @@
+id: '698'
+list: '698'
+strana: verso
+sken: 714
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de Paris, ces statutz et ordonnances, lesquelz iceulx ouvriers ont euz pour agreables, promis et juré, en nostre presence, garder et observer en la forme et manière qu'il s'ensuit :
+  cs: |-
+    Paříži tyto stanovy {statutz} a nařízení {ordonnances}, které tito dělníci {ouvriers} přijali za své a v naší přítomnosti slíbili a přísahali zachovávat a dodržovat v této podobě a tímto způsobem:
+- typ: odstavec
+  de: |-
+    1. Premierement, pour ce que le temps passé plusieurs manières de gens non expers ne congnoissans oudit mestier se sont ingerez et ingerent chascun jour de garnir chambres de tappicerie de serge et de toille, faire tantes, pavillons, espreviers, rentraire (1) et rappareiller tappiz, serges et autres ouvraiges appartenans audit mestier, dont plusieurs pertes et dommages s'en sont ensuyviz et pourroient encores ensuyr ou temps advenir aux seigneurs et bourgois de Paris qui ont fait et feront faire iceulx ouvrages, ordonné est que aucun, de quelque estat qu'il soit, s'il n'est dudit mestier, ne se entremecte doresnavant faire iceulx ouvrages, sur peine de vingt solz parisis d'amende, moictié au Roy, nostre sire, et moictié aux jurez, gardes et confrairie dudit mestier. Toutesfois on ne entend pas que aucuns rapareilleurs, soient hommes ou femmes, qui ont acoustumé rapareiller ou rentraire vielz ouvrages, qu'ilz le puissent faire, comme ilz ont fait le temps passé.
+  cs: |-
+    1. Předně, protože se v minulosti různí lidé, kteří nejsou v řečeném řemesle {mestier} zkušení ani znalí, pouštěli a každý den pouštějí do vybavování komnatních souprav tapiserií {chambres de tappicerie} ze serže {serge} a z plátna {toille}, do výroby stanů {tantes}, baldachýnů {pavillons} a zvonových závěsů {espreviers}, do zapošívání {rentraire} (1) a spravování koberců {tappiz}, serží a jiných výrobků patřících k řečenému řemeslu, z čehož vznikly a mohly by i v budoucnu vzniknout mnohé ztráty a škody pařížským pánům a měšťanům, kteří takové výrobky dávali a budou dávat dělat, nařizuje se, aby se nikdo, ať je jakéhokoli stavu, není-li z řečeného řemesla, napříště nepouštěl do výroby takových výrobků, pod pokutou {amende} dvaceti pařížských sou {solz parisis}, napůl králi, našemu pánu, a napůl přísežným {jurez}, strážcům {gardes} a bratrstvu {confrairie} řečeného řemesla. Tím se však nebrání tomu, aby spravovači {rapareilleurs}, ať muži nebo ženy, kteří mají ve zvyku spravovat nebo zapošívat staré výrobky, to dělali i nadále, jako to dělali v minulosti.
+- typ: odstavec
+  de: |-
+    2. Item, que tous les dessusdiz maistres demourront ou point et estat qu'ilz sont de present, sans pour ce paier aucune chose, en baillant caucion à justice de la somme de trente livres parisis.
+  cs: |-
+    2. Dále aby všichni výše uvedení mistři {maistres} zůstali v tom stavu a postavení, v jakém jsou nyní, aniž by za to cokoli platili, složí-li u soudu {justice} kauci {caucion} ve výši třiceti pařížských liber {livres parisis}.
+- typ: odstavec
+  de: |-
+    3. Item, que doresnavant aucun ne pourra lever ledit mestier, tenir ouvrouer et soy entremectre publicquement dudit mestier en la Ville de Paris, s'il n'est homme honneste, de bonne vie et conversacion, qui aucunement ne fut actaint, condampné ou convaincu d'aucuns villain crisme, blasme ou reprouche.
+  cs: |-
+    3. Dále aby napříště nikdo nesměl začít provozovat řečené řemeslo, mít dílnu {ouvrouer} a veřejně se zabývat řečeným řemeslem ve městě Paříži, není-li to muž počestný, dobrého života a chování, který nikdy nebyl obviněn, odsouzen ani usvědčen z nějakého hanebného zločinu, ani nestižen hanou nebo výtkou.
+- typ: odstavec
+  de: |-
+    4. Item, qu'il ait esté six ans apprentiz oudit mestier, fait son chef d'œuvre, tesmoigné souffisant ouvrier, reçeu et passé maistre par monseigneur le prevost de Paris, paié vingt solz parisis au Roy, à applicquer comme dessus, et baillé caucion à justice de ladicte somme de trente livres parisis.
+  cs: |-
+    4. Dále aby byl šest let učněm {apprentiz} v řečeném řemesle, zhotovil svůj mistrovský kus {chef d'œuvre}, byl uznán za způsobilého dělníka {souffisant ouvrier}, přijat a ustanoven mistrem od pana pařížského prévôta {prevost de Paris}, zaplatil dvacet pařížských sou králi, s rozdělením jako výše, a složil u soudu kauci ve výši řečených třiceti pařížských liber.
+- typ: odstavec
+  de: |-
+    5. Item, et s'aucun ouvrier dudit mestier estrangier vient en ceste Ville de Paris, se icelluy ouvrier est tesmoigné souffisant et tel rapporté, il sera passé maistre par mondit seigneur le prevost, en paiant vingt solz parisis et en baillant caucion comme dessus.
+  cs: |-
+    5. Dále přijde-li do tohoto města Paříže cizí dělník řečeného řemesla a bude-li o něm dosvědčeno a podáno, že je způsobilý, bude od řečeného pana prévôta ustanoven mistrem, zaplatí-li dvacet pařížských sou a složí-li kauci jako výše.
+- typ: odstavec
+  de: |-
+    6. Item, aucun maistre dudit mestier ne pourra avoir que ung apprentiz à six ans de terme, sur peine de vingt sols parisis d'amende à applicquer comme dessus; mais, s'il a aucuns enfens legitimes, il leur pourra apprendre ledit mestier et tenir
+  cs: |-
+    6. Dále žádný mistr řečeného řemesla nesmí mít víc než jednoho učně, a to na dobu šesti let, pod pokutou dvaceti pařížských sou s rozdělením jako výše; má-li však nějaké manželské děti, smí je řečenému řemeslu učit a mít
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    guise de rideaux, les ciels et «chevreciels» en dessus, la courtepointe sur le lit. Le reste d'ornementation d'une chambre se composait de carreaux d'étoffes pour tapisser les murs, dits «chambre de tapisserie», puis de carreaux remplis de duvet, œuvre des coutiers, qu'on posait sur les sièges. Il y avait des carreaux de chambre, d'oratoire ou de nappes, ces derniers destinés aux chaises de la salle à manger. (Comptes de l'argenterie, passim.)
+  cs: |-
+    způsob záclon {rideaux}, nahoře nebesa {ciels} a „čela nebes“ {chevreciels}, na lůžku prošívaná přikrývka {courtepointe}. Zbytek výzdoby komnaty tvořily čtverce látek k potažení stěn, zvané „komnatní souprava tapiserií“ {chambre de tapisserie}, a dále polštáře vycpané prachovým peřím {duvet}, dílo výrobců sypkovin {coutiers}, které se kladly na sedadla. Byly polštáře do komnaty, do modlitebny a „ubrusové“ {de nappes}; ty poslední byly určeny na židle v jídelně. (Comptes de l'argenterie, passim.)
+- typ: odstavec
+  de: |-
+    (1) La rentraiture ou rentrayure est le rapprochement, par la couture, des morceaux de tapisserie. Aujourd'hui, on dit des relais. (Voir, pour les détails sur ce travail, ci-dessous, art. 13, 14, 15.) Cet ouvrage a, de tout temps, appartenu au métier.
+  cs: |-
+    (1) Zapošívání {rentraiture} neboli rentrayure je spojování kusů tapiserie šitím. Dnes se říká relais. (Podrobnosti o této práci viz níže čl. 13, 14, 15.) Tato práce odjakživa patřila k [čalounickému] řemeslu.

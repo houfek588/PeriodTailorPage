@@ -1,0 +1,50 @@
+id: '569'
+list: '569'
+strana: recto
+sken: 585
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    12. Item, que nuls serviteurs de ceste Ville ne pourront travailler pour aultres que pour lesdits maistres espingliers, sur mesme peyne que dessus.
+  cs: |-
+    12. Dále, žádní tovaryši {serviteurs} tohoto města nesmějí pracovat pro nikoho jiného než pro řečené mistry špendlíkáře {maistres espingliers}, pod toutéž pokutou jako výše.
+- typ: odstavec
+  de: |-
+    13. Item, que deffenses sont faictes à tous maistres espingliers de ceste Ville et faulxbourgs de Paris de n'envoyer pappier marqué ou imprimé de leur marque aux marchans et maistres espingliers d'autres lieux, en quelque contrée que ce soit, pour dans icelluy pappier picquer et mectre espingles foraynes, sur peyne de confisquation de ladicte marchandise et de quatre escuz d'amende pour la première fois, et la seconde fois six, applicquable comme dessus.
+  cs: |-
+    13. Dále, všem mistrům špendlíkářům tohoto města a předměstí {faulxbourgs} Paříže se zakazuje posílat papír označený nebo potištěný jejich značkou {marque} kupcům a mistrům špendlíkářům jiných míst, v jakémkoli kraji, aby do tohoto papíru napíchali a vložili přespolní {foraynes} špendlíky, pod zabavením {confisquation} řečeného zboží a pokutou {amende} čtyř écu {escuz} poprvé a podruhé šesti, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    14. Item, pourront lesditz maistres dudit mestier d'espinglier de ceste Ville mectre tous compagnons, tant estrangers que aultres en besongne, et payeront dix sols pour les droits aux jurez et aultres dix sols pour subvenir à la confrairie dudit mestier.
+  cs: |-
+    14. Dále, řečení mistři řečeného špendlíkářského řemesla {mestier} tohoto města smějí zaměstnávat všechny tovaryše {compagnons}, cizí i jiné, a zaplatí [za každého] deset sou {sols} jako poplatek přísežným {jurez} a dalších deset sou na potřeby bratrstva {confrairie} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    15. Item, les compaignons, aprentifs de la Ville et fils de maistres pourront travailler en leur chambre pour leur maistre et non pour aultre; ce faisant, pourront seullement faire tirer, frapper et poindre espingles et non aultres choses, et ne pourront monstrer à aulcunes personnes, en peyne d'un escu d'amende applicquable comme dessus.
+  cs: |-
+    15. Dále, tovaryši, učni {aprentifs} z tohoto města a synové mistrů smějí pracovat ve své světnici pro svého mistra, a ne pro jiného; přitom smějí jen táhnout [drát], tlouct [hlavičky] a ostřit hroty špendlíků {tirer, frapper et poindre espingles}[^1], a nic jiného, a nesmějí [řemeslo] nikomu ukazovat, pod pokutou jednoho écu, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    16. Item, aulcun serviteur venant de dehors, n'ayant faict apprentissaige en ceste Ville et travaillant chez ung maistre du mestier, ne pourra changer de maistre sanz le consentement dudit maistre, et ne pourra aussy ung aultre maistre employer ledit compaignon sanz le gré et consentement du maistre d'où il sortira, en peyne de demy escu d'amende et de retourner par ledit serviteur servyr son premier maistre, ou vuider la Ville, si la besongne par luy commencée n'est faite ou qu'il n'ayt travaillé soubz ledit maistre ung an.
+  cs: |-
+    16. Dále, žádný tovaryš přišlý odjinud, který se nevyučil {apprentissaige} v tomto městě a pracuje u některého mistra řemesla, nesmí změnit mistra bez souhlasu řečeného mistra; a jiný mistr rovněž nesmí řečeného tovaryše zaměstnat bez vůle a souhlasu mistra, od něhož odchází, pod pokutou půl écu, a řečený tovaryš se musí vrátit sloužit ke svému prvnímu mistrovi, nebo opustit město, jestliže práce, kterou započal, není dokončena nebo jestliže u řečeného mistra nepracoval jeden rok.
+- typ: odstavec
+  de: |-
+    17. Item, que le cas advenant qu'il arrivast en ceste dicte Ville tant homme que femme dudit mestier, qui vinssent demander aux maistres de la besongne pour travailler et gaigner leur vye, pourront lesdits maistres les recepvoir après leur estre enquis de leur pays, vyes et mœurs; et appercevant le maistre qui leur donnera à travailler qu'ilz soient de maulvaises vye et conversation, jureurs et blasphemateurs du nom de Dieu, seront lesdits maistres tenus les chasser de leur maison et mesme ne souffrir qu'ils travaillent en ceste dicte Ville de Paris, sur peyne d'un escu d'amende applicquable comme dessus.
+  cs: |-
+    17. Dále, kdyby se stalo, že do tohoto města přijde muž nebo žena řečeného řemesla a požádají mistry o práci, aby mohli pracovat a vydělat si na živobytí, smějí je řečení mistři přijmout, když se předtím přeptají na jejich zemi, život a mravy; a zjistí-li mistr, který jim dá práci, že jsou špatného života a chování, že klejí a rouhají se jménu Božímu, jsou řečení mistři povinni vyhnat je ze svého domu, ba ani nestrpět, aby pracovali v tomto městě Paříži, pod pokutou jednoho écu, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    18. Item, nul forain arrivant en ceste Ville de Paris, adportant agraffes et annellez, fil de fer à faire espingles et aultres, ne pourra exposer en vente qu'au prealable ne les ayt presentez aux jurez pour estre veuz et visitez, en peyne de deux escuz d'amende tant envers le Roy qu'envers les jurez, lesquels jurez seront tenuz de visiter ladite marchandise dans vingt quatre heures après que ledit marchand forain leur aura presenté ladite marchandise.
+  cs: |-
+    18. Dále, žádný přespolní {forain}, který přijede do tohoto města Paříže a přiveze háčky {agraffes} a kroužky {annellez}, železný drát na výrobu špendlíků a jiné věci, je nesmí vystavit na prodej, dokud je nepředloží přísežným k prohlédnutí {visitez}, pod pokutou dvou écu, [rozdělenou] mezi krále a přísežné; tito přísežní jsou povinni řečené zboží prohlédnout do dvaceti čtyř hodin poté, co jim je řečený přespolní kupec předloží.
+- typ: odstavec
+  de: |-
+    19. Item, tous les maistres espingliers à Paris pourront faire espingles de fil de fer vernyes en noir, pourveu que la marchandise soit loyalle, et ne pourront
+  cs: |-
+    19. Dále, všichni mistři špendlíkáři v Paříži smějí vyrábět špendlíky ze železného drátu, černě lakované {vernyes en noir}, je-li zboží poctivé {loyalle}, a nesmějí
+poznamky:
+- n: 1
+  text: Tři hlavní úkony výroby špendlíků – tirer (táhnout a rovnat drát), frapper (narážet či tlouct hlavičku, ve starší výrobě navinutou z tenkého drátu) a poindre (brousit hrot).

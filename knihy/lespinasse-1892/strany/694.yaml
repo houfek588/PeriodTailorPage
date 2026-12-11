@@ -1,0 +1,70 @@
+id: '694'
+list: '694'
+strana: verso
+sken: 710
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    du mestier des coustiers de Paris, et firent et ordenèrent par leurs seremens et pour le proufit du Roy les articles de leur mestier, en la fourme qui s'ensuit :
+  cs: |-
+    pařížského řemesla {mestier} výrobců sypkovin {coustiers} a učinili a ustanovili pod svými přísahami a k prospěchu krále články svého řemesla v této podobě:
+- typ: odstavec
+  de: |-
+    1. Que desoresmès enavant nulz ne nulle dudit mestier ne pourra mettre en euvre plume fantiche ne escorchiée des eles des oes ne des guelinnes avec autre plume, pour ce que c'est mauvaise plume et en semblent les coustes estre plus plaines, laquele chose est decevance et fauceté à tout le pueple.
+  cs: |-
+    1. Aby od nynějška napříště nikdo z uvedeného řemesla, muž ani žena, nesměl zpracovávat peří {plume} fantiche[^1] ani peří odřené z křídel hus či slepic spolu s jiným peřím, protože je to špatné peří a peřiny {coustes} se jím zdají plnější, což je klam a podvod na všem lidu.
+- typ: odstavec
+  de: |-
+    2. Que nulz ne nulle ne meite en coutes farcies ne reclutées près de la plume, pour ce que les coustes où elles sont mises en samblent estre plus plaines, laquele chose est fauxeté et decevance de tout le pueple, si comme dit est.
+  cs: |-
+    2. Aby nikdo, muž ani žena, nedával do peřin spolu s peřím nic vycpaného ani záplatovaného {reclutées}, protože peřiny, do nichž se to dá, se tím zdají plnější, což je, jak bylo řečeno, podvod a klam na všem lidu.
+- typ: odstavec
+  de: |-
+    3. Que nulz ne nulle ne meite en euvre plume pourrie que l'en apele poudrier, ne fantin, se l'en ne met le fantin à part soy; et que nulz ne meite taye en euvre qui ne soit bone et souffisant; et que nulz n'achate plume d'Angleterre ne autre plume se elle n'est bone ne suffisant.
+  cs: |-
+    3. Aby nikdo, muž ani žena, nezpracovával zahnilé peří, kterému se říká poudrier, ani fantin, leda by se fantin dával zvlášť; a aby nikdo nepoužíval cíchu {taye}, která by nebyla dobrá a vyhovující; a aby nikdo nekupoval anglické ani jiné peří, není-li dobré a vyhovující.
+- typ: odstavec
+  de: |-
+    4. Et que nulz desoresenavant ne puisse estre coustier ne faire le mestier jusques à tant qu'il aura fait serement, devant le prevost de Paris ou à son lieutenant, que bien et loiaument fera la marchandise dudit mestier et gardera touz les poins d'ycelui mestier. Et quiconques mesprendra oudit mestier et fera contre les choses dessusdites, il sera à dis soulz parisis d'amende, desquiex le Roy aura huit sols et les mestres qui garderont le mestier deus pour leur poine, et sera l'euvre qui sera trouvée fauxe, selonc ce que dit est, forfaite.
+  cs: |-
+    4. A aby od nynějška nikdo nesměl být výrobcem sypkovin {coustier} ani provozovat toto řemeslo, dokud před pařížským prévôtem {prevost de Paris} nebo jeho zástupcem nesloží přísahu, že bude dobře a věrně obchodovat se zbožím uvedeného řemesla a dodržovat všechny body tohoto řemesla. A kdokoli se v uvedeném řemesle proviní a bude jednat proti výše uvedenému, propadne pokutě {amende} deseti pařížských sou {soulz parisis}, z nichž král dostane osm sou a mistři {mestres}, kteří budou řemeslo střežit, dva za svou námahu; a výrobek, který bude nalezen falešný, jak bylo řečeno, propadne.
+- typ: odstavec
+  de: |-
+    5. Et aura oudit mestier deux preud'hommes dudit mestier qui jurront devant le prevost..... lesquiex seront chascun an remuez, se mestier est, et mis de par le prevost de Paris.
+  cs: |-
+    5. A v uvedeném řemesle budou dva bezúhonní muži {preud'hommes} z tohoto řemesla, kteří odpřisáhnou před prévôtem…, a ti budou každý rok vyměňováni, bude-li třeba, a dosazováni pařížským prévôtem.
+- typ: odstavec
+  de: |-
+    6. Que nulz ne melle duvet de Bretaingne avec le duvet de France, car celui de Bretaigne n'est ne bon ne leel; et que nul ne vende le duvet de Bretaigne que par soy.
+  cs: |-
+    6. Aby nikdo nemísil bretaňské prachové peří {duvet} s francouzským, neboť bretaňské není dobré ani poctivé; a aby nikdo neprodával bretaňské prachové peří jinak než samotné.
+- typ: odstavec
+  de: |-
+    7. Que nul ne face coussin de sept quartiers ne de plus, qui ne soit d'aussi bone farce comme la couste, puisqu'il veulle vendre l'un autel comme l'autre ou eusuiant et que il le die au vendre.
+  cs: |-
+    7. Aby nikdo nedělal podušku {coussin} o sedmi čtvrtích {quartiers}[^2] nebo větší, která by neměla stejně dobrou náplň {farce} jako peřina, chce-li prodávat jedno stejně jako druhé nebo obdobně,[^3] a aby to při prodeji řekl.
+- typ: odstavec
+  de: |-
+    8. Que nuls n'ayt en son ostel ne ne tiengne pois qu'il ne soit seingnié et adjusté au pois le Roy.
+  cs: |-
+    8. Aby nikdo neměl ani nedržel ve svém domě závaží {pois}, které by nebylo označeno a seřízeno podle královské váhy {pois le Roy}.
+- typ: odstavec
+  de: |-
+    9. Et que nul ne puisse desoresmès entrer oudit mestier se il ne l'achate, c'est assavoir, dis sols au Roy (1).
+  cs: |-
+    9. A aby od nynějška nikdo nesměl vstoupit do uvedeného řemesla, nekoupí-li si je, totiž za deset sou {sols} králi (1).
+- typ: odstavec
+  de: |-
+    (1) Au manuscrit de la Sorbonne, fol. 83 v°. Ces articles sur les coutiers sont écrits sur deux colonnes, comme les statuts d'Étienne Boileau; ils ne sont point datés, mais le nom du prévôt Plébaut permet de les ranger de 1310 à 1314. Deux autres chartes sont annexées à ce même feuillet : 1° celles de Guillaume Gormont, du 20 octobre 1341; 2° celles de Philippe VI, du 19 janvier 1347 (v. s.).
+  cs: |-
+    (1) V rukopise Sorbonny, fol. 83 v°. Tyto články o výrobcích sypkovin jsou psány ve dvou sloupcích, jako stanovy Étienna Boileaua; nejsou datovány, ale jméno prévôta Plébauta dovoluje zařadit je do let 1310 až 1314. K témuž listu jsou připojeny dvě další listiny: 1° listina Guillauma Gormonta z 20. října 1341; 2° listina Filipa VI. z 19. ledna 1347 (starého stylu).
+poznamky:
+- n: 1
+  text: Plume fantiche (fantin) – význam nejistý; nejspíš méněcenné peří (snad z uhynulých ptáků nebo „klamné“, starofrancouzsky faintis – falešný, nepravý), které se podle čl. 3 smělo prodávat jen zvlášť, nesmíšené s dobrým peřím. Poudrier – zahnilé, rozpadající se peří.
+- n: 2
+  text: Quartier – čtvrt lokte (aune); poduška o sedmi čtvrtích měřila tedy 1¾ lokte.
+- n: 3
+  text: Výraz „ou eusuiant“ je v tisku nejasný; patrně jde o tiskovou chybu za „ensuiant“ (následně, obdobně). Překlad je proto jen přibližný.

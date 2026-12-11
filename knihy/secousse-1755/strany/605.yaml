@@ -1,0 +1,30 @@
+id: '605'
+list: '605'
+strana: recto
+sken: 640
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Lesquelles Ordonnances, Edit ou appointement ainsi fait, comme dit est, tous les dessus nommez Cousturiers, Jurez & autres, & chascun en droit soy, vouldrent, consentirent & accorderent pardevant nous agreablement, louerent, acquiesserent & accorderent icelles comme bonnes, justes & valables, & jurerent par leur foy & serment garder, tenir, enteriner & accomplir icelle Ordonnance & appointement chascun en droit soy, sans enfraindre, aux paines avant dictes, sans aler, venir, faire ou souffrir venir ou aller encontre par eulx ne par autres, jamais à nul part ou temps avenir, par quelque voye ou raison que ce soit, nonobstant chose quelzconques à ce contraire. En tesmoing de ce, nous avons scellées ces presentes Lettres du Séel de nostredicte Commune de Pontoise, l'an mil CCC. IIII.ˣˣ, le XV.ᵉ jour de Juillet. Et supplions au Roy nostre S. que ce que dit est il lui plaise confirmer par ses Lettres, à ce que ce soit chose ferme & estable à tousjours, & en memoire à ceulx dudit mestier & autres à qui il appartendra, pour le temps avenir.
+  cs: |-
+    Tato nařízení {Ordonnances}, edikt {Edit} čili rozhodnutí {appointement}, takto učiněné, jak bylo řečeno, všichni výše jmenovaní šiči {Cousturiers}, přísežní {Jurez} i ostatní, každý za sebe, před námi ochotně přijali, svolili k nim a na ně přistoupili, schválili je, podvolili se jim a odsouhlasili je jako dobrá, spravedlivá a platná a přísahali při své víře a přísaze, že toto nařízení a rozhodnutí budou každý za sebe zachovávat, dodržovat, uskutečňovat a plnit, aniž by je porušili, pod výše řečenými tresty, a že proti nim nebudou jednat ani vystupovat ani to nedopustí, sami ani skrze jiné, nikdy, nikde a v žádné budoucí době, žádnou cestou ani z žádného důvodu, bez ohledu na cokoli, co by tomu odporovalo. Na svědectví toho jsme tuto listinu {Lettres} zpečetili pečetí naší řečené obce {Commune} Pontoise léta 1380, 15. dne července[^1]. A prosíme krále, našeho pána, aby ráčil to, co bylo řečeno, potvrdit svou listinou, aby to bylo pevné a stálé navždy a na paměť těm z řečeného řemesla {mestier} i jiným, jichž se to bude týkat, pro budoucí časy.
+- typ: nadpis
+  uroven: 3
+  de: Suite des Lettres de Charles VI.
+  cs: Pokračování listiny Karla VI.
+- typ: odstavec
+  de: |-
+    Lesquelles Lettres dessus transcriptes, & tout le contenu en ycelles, ayans agreables, fermes & estables à tousjours, icelles louons, gréons, approuvons, rattiffions, & de grace especial par la teneur de ces presentes en tant que icelles ont esté bien & deuement faictes, confermons. Si donnons en mandement au Bailli de Senlis, ou à son Lieutenant à Pontoise, à nostre Maire d'icelle Ville, & à tous nos autres Justiciers & Officiers, presens & avenir, à leurs Lieuxtenans, & à chascun d'eulx, si comme à lui appartendra, que les dessuz nommez esdictes Lettres, de nostre presente grace & confirmacion, facent, suffrent & laissent joïr & user plainement & paisiblement, sans leur mettre ou donner, faire ou souffrir estre mis ou donné ores ne pour le temps advenir, aucun destourbier ou empeschement au contraire, en quelque maniere que ce soit. Et afin que ce soit ferme chose & estable à tousjours, Nous avons fait mettre nostre Séel à ces presentes: sauf en autres choses nostre droit, & l'autruy en toutes.
+  cs: |-
+    Tuto výše opsanou listinu a vše, co obsahuje, máme za milou, pevnou a stálou navždy; chválíme ji, schvalujeme, uznáváme, stvrzujeme a ze zvláštní milosti zněním této listiny potvrzujeme, pokud byla vydána řádně a náležitě. Přikazujeme proto bailliovi {Bailli} v Senlisu nebo jeho zástupci {Lieutenant} v Pontoise, našemu starostovi {Maire} toho města a všem našim ostatním soudním úředníkům {Justiciers} a úředníkům {Officiers}, nynějším i budoucím, jejich zástupcům {Lieuxtenans} a každému z nich, jak mu to přísluší, aby osobám jmenovaným v řečené listině dali, dopřáli a nechali plně a pokojně požívat a užívat této naší milosti a potvrzení a aby jim nyní ani v budoucnu nečinili ani nedopouštěli činit jakoukoli překážku nebo zábranu v tom, ať jakýmkoli způsobem. A aby to bylo pevné a stálé navždy, dali jsme k této listině připojit svou pečeť, s výhradou našeho práva v jiných věcech a práva kohokoli jiného ve všech.
+- typ: odstavec
+  de: Donné à Paris, ou moys de May, l'an de grace mil CCCC. & unze, & de nostre Regne le XXXI.ᵉ
+  cs: Dáno v Paříži v měsíci květnu léta Páně 1411, našeho kralování 31.
+- typ: odstavec
+  de: Par le Roy, à la relacion du Conseil. J. ROUVRES.
+  cs: Z rozkazu krále, na zprávu rady. J. ROUVRES.
+poznamky:
+- n: 1
+  text: Tisk čte „l'an mil CCC. IIII.ˣˣ“ = 1380. Řád starosty z Pontoise by tedy byl vydán ještě za Karla V. (zemřel v září 1380) a Karel VI. by ho potvrzoval až po téměř 31 letech; editor datum nekomentuje. Souhlasí s ním údaj, že přísežní byli ustanoveni na rok od „posledně minulého“ svátku sv. Jana Křtitele (24. června). Nelze vyloučit, že v opisu registru chybí část letopočtu.

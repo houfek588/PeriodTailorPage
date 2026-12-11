@@ -1,0 +1,63 @@
+id: '177'
+list: '177'
+strana: recto
+sken: 189
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    faire en ladicte ville et banlieue de Paris ne ouvrir sur rue, ains besongneront et feront besongner en chambres, ès quelles ils pourront assembler et mectre en besongne tel nombre de compagnons brodeurs qu'il leur sera besoing, pour le service desdits princes et grands seigneurs, et ne transporter lesdits ouvraiges hors leurs dites chambres, si ce n'est aux maistres brodeurs de ladicte ville de Paris subjects a observer les ordonnances de leurdict art, affin qu'ils puissent repondre des estoffes et ouvraiges desdits princes (1).
+  cs: |-
+    zhotovení v uvedeném městě a předměstském okrsku {banlieue} Paříže ani otevírat [dílnu] do ulice, nýbrž budou pracovat a nechávat pracovat v soukromých světnicích {chambres}, v nichž smějí shromáždit a zaměstnat tolik tovaryšů {compagnons} vyšívačů {brodeurs}, kolik budou potřebovat ke službě uvedeným knížatům a velkým pánům; a [nesmějí] tato díla vynášet ze svých světnic, leda k mistrům vyšívačům uvedeného města Paříže, kteří jsou povinni dodržovat nařízení {ordonnances} svého umění, aby mohli za materiály {estoffes} a díla uvedených knížat ručit (1).
+- typ: odstavec
+  de: |-
+    22. Item, deffenses sont aussi faictes a tous marchans tailleurs, gens de mestier et autres, de quelque estat ou condition qu'ils soient, s'ils ne sont dudit art, de broder et de faire art de maistre brodeur, pour les abus que tels gens n'entendans ledit art pourroient commectre au prejudice de la chose publicque et desdits maistres jurez et brodeurs, soubz peine d'amende arbitraire (2).
+  cs: |-
+    22. Dále, zakazuje se také všem kupcům krejčím {marchans tailleurs}, řemeslníkům {gens de mestier} a jiným, ať jsou jakéhokoli stavu či postavení, nepatří-li k uvedenému umění, vyšívat a provozovat umění mistra vyšívače, kvůli zlořádům, kterých by se takoví lidé, kteří uvedenému umění nerozumějí, mohli dopustit ke škodě obecného blaha i uvedených přísežných mistrů {maistres jurez} a vyšívačů, pod trestem pokuty podle uvážení {amende arbitraire} (2).
+- typ: odstavec
+  de: |-
+    25. Item, que les femmes et filles seront reçeues maistresses audict mestier en faisant apprentissage et chef-d'œuvre, tels que les hommes sont tenuz faire, selon qu'il est declaré ci-dessus, et pourront lesdites femmes qui seront reçeues maistresses tenir ouvrouer dudit estat, encore qu'elles feussent mariées a autres non estans d'icelluy estat (3).
+  cs: |-
+    25. Dále, ženy a dívky budou přijímány za mistryně {maistresses} uvedeného řemesla {mestier}, jestliže vykonají učení {apprentissage} a mistrovský kus {chef-d'œuvre} tak, jak jsou povinni muži, podle toho, co je stanoveno výše; a tyto ženy, které budou přijaty za mistryně, smějí mít dílnu {ouvrouer} tohoto řemesla, i kdyby byly provdány za jiné muže, kteří k tomuto řemeslu nepatří (3).
+- typ: nadpis
+  uroven: 2
+  de: VII. 1567, mars.
+  cs: VII. 1567, březen.
+- typ: odstavec
+  de: Lettres patentes de Charles IX confirmant les statuts des brodeurs en 27 articles (4).
+  cs: Patentní listina {lettres patentes} Karla IX., kterou se potvrzují stanovy {statuts} vyšívačů o 27 článcích (4).
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 4e vol. de Charles IX, X1a 8627, fol. 48. — Coll. Lamoignon, t. VII, fol. 278. Coll. Delamare, fr. 21792, fol. 224.
+  cs: |-
+    Arch. nat., Ordonn., 4e vol. de Charles IX, X1a 8627, fol. 48. — Coll. Lamoignon, t. VII, fol. 278. Coll. Delamare, fr. 21792, fol. 224.
+- typ: odstavec
+  de: |-
+    16. Item, quant aucun maistre oudit mestier de brodeur aura marchandé ou entreprins de faire des hauquetons, casaques ou livrées d'aucunes compaignies de gens de guerre, tant à pied que à cheval il sera tenu de partir à la communaulté
+  cs: |-
+    16. Dále, když některý mistr uvedeného vyšívačského řemesla sjedná nebo přijme zhotovení hoketonů {hauquetons}[^1], kazajek {casaques} nebo livrejí {livrées} pro některé vojenské setniny, ať pěší nebo jízdní, bude povinen rozdělit se s pospolitostí
+- typ: odstavec
+  de: |-
+    (1) 19. Les compagnons ne travailleront que chez les maîtres et non en chambre. 20. Les marchandises arrivées dans Paris seront visitées à leur entrée par les jurés 21. Les brodeurs ne pourront les acheter avant visite.
+  cs: |-
+    (1) 19. Tovaryši budou pracovat jen u mistrů, a ne v soukromých světnicích. 20. Zboží přivezené do Paříže prohlédnou {visitées} při jeho vstupu [do města] přísežní {jurés}. 21. Vyšívači je nesmějí koupit před prohlídkou.
+- typ: odstavec
+  de: |-
+    (2) 23. Les veuves pourront faire achever l'apprentissage, sauf second mariage de leur part. 24. Observations des fêtes chômées.
+  cs: |-
+    (2) 23. Vdovy smějí nechat dokončit učení [učně], pokud se znovu neprovdají. 24. Zachovávání zasvěcených svátků.
+- typ: odstavec
+  de: |-
+    (3) Comme pour la plupart des articles de statuts, le premier texte présenté par la communauté est daté du 4 janvier 1548-1549; les premières lettres de Henri II, de mars 1549; les lettres approbatives d'Antoine des Essarts, prévôt de Paris, du 2 mai 1550; les lettres homologatives de Henri II, du 17 novembre 1551 (Fontainebleau); enfin les lettres d'enregistrement au Châtelet, du 18 février 1552. Toutes ces pièces, données au 5e livre des Bannières, sont relatives aux mêmes statuts.
+  cs: |-
+    (3) Jako u většiny článků stanov je první znění, které cech {communauté} předložil, datováno 4. ledna 1548–1549; první listina Jindřicha II. pochází z března 1549, schvalovací listina Antoina des Essarts, pařížského prévôta, z 2. května 1550, potvrzovací listina Jindřicha II. ze 17. listopadu 1551 (Fontainebleau) a konečně listina o zápisu v Châteletu z 18. února 1552. Všechny tyto listiny, uvedené v 5. knize Bannières, se týkají týchž stanov.
+- typ: odstavec
+  de: |-
+    (4) Les vingt-sept articles transcrits dans ces lettres sont identiques aux vingt-cinq articles de 1551, sauf les deux qui sont donnés in extenso et insérés aux numéros 16 et 18.
+  cs: |-
+    (4) Dvacet sedm článků opsaných v této listině je totožných s dvaceti pěti články z roku 1551, kromě dvou, které uvádíme v plném znění (in extenso) a které jsou zařazeny pod čísly 16 a 18.
+poznamky:
+- n: 1
+  text: Hoqueton (hauqueton) – v 16. století krátký svrchní plášťový kabátec bez rukávů nebo s krátkými rukávy, zdobený výšivkou s odznaky a barvami pána; nosily jej královské gardy (archers) a ozbrojené družiny. Casaque – kazajka, volný svrchní kabát vojáků a jezdců.

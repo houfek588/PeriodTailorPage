@@ -1,0 +1,57 @@
+id: '300'
+list: '300'
+strana: verso
+sken: 335
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    (a) Lettres qui en modifiant celles du 16. de Décembre précédent, portent que dans la Ville d'Auxerre on pourra vendre en gros des draps qui ne seront ni apprêtés ni mouillés.
+  cs: |-
+    (a) Listina, která mění listinu ze 16. předchozího prosince a stanoví, že ve městě Auxerre se smí ve velkém prodávat i sukno, které není upravené ani vymočené.
+- typ: odstavec
+  de: CHARLES VI. à Paris, le 19. de Mars 1407.
+  cs: Karel VI. V Paříži, 19. března 1407.[^1]
+- typ: odstavec
+  de: |-
+    CHARLES, &c. Savoir faisons à tous présens & avenir, de la partie de nostre Procureur ou Bailliage d'Aucerre, & de noz Bourgois & habitans dudit lieu, Nous avoir esté monstrées & exhibées certaines Lettres faittes & passées par maniere d'Ordenance, par le Lieutenant de nostre Bailli dudit Aucerre; desquelles la teneur s'ensuit.
+  cs: |-
+    Karel atd. Oznamujeme všem přítomným i budoucím, že nám náš prokurátor {Procureur} v bailliagi {Bailliage} Auxerre a naši měšťané a obyvatelé tohoto místa ukázali a předložili jistou listinu {Lettres}, vydanou a sepsanou formou nařízení {Ordenance} zástupcem {Lieutenant} našeho bailliho {Bailli} v Auxerre; její znění následuje.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces presentes Lettres verront. Jehan Regnier le jeune, Escuier, Lieutenant de noble homme Mons. Gasselin ᵃ Du Bois Seigneur de Raincheval, Chevalier & Chambellan du Roy nostre S. Bailli de Sens & d'Aucerre: Salut. Savoir faisons que comme dès le xvj.ᵉ jour du mois de Decembre derrenier passé, par le conseil, advis & deliberacion des Advocat & Procureur du Roy nostre S. à Aucerre, des Bourgois ᵇ Jurez de ladicte Ville, & de plusieurs autres notables personnes d'icelle Ville, Gens d'Esglise & autres à ce présens, & pour l'utilité de la chose publique, & obvier à plusieurs inconveniens, eussions ordonné & fait Edit & (b) Ordonnance que d'ilec en avant en ladicte Ville d'Aucerre, on ne vendroit ne pourroit vendre draps, se premiers & avant toute euvre ilz n'estoient apprestez; c'est assavoir, retonduz & moillez à fin, comme sont ceulx que l'en vent en la bonne Ville de Paris; & s'il estoit trouvé que lesdiz draps depuis qu'ilz seroient aprestez, retonduz & moillez, & après ce qu'ilz auroient esté vendus, ne feussent deuement aprestez, retonduz & moillez afin, ceulx qui acheté les auroient, pour raison & à cause de l'interestz, pertes & dommages qui advendroient pour ce deffaut, auroient & pourroient avoir contre celui ou ceulx qui vendus les auroient, recours, accion & poursuite, se bon leur sembloit, & avec ce, seroient yceulx vendeurs privez de vendre draps par quinze jours entiers, & par tant de fois comme ilz y mesprendroient, laquelle Ordenance le Roy nostredit S. par ses Lettres patentes en laz de soye & cire ᶜ de vert, eust rattiffié, louée, grée, approuvée & confermée: Nous depuis toutes ces choses, eu conseil & adviz avec lesdiz Avocat & Procureur du Roy, & autres personnes notables de ladicte Ville, & sur ce oys les marchands Drappiers d'icelle Ville & Cité d'Aucerre, Gens d'Eglise & autres congnoissans ou fait de ladicte marchandise, & consideré tout ce qui en ceste partie fait à considerer, & qui de raison nous puet & doit mouvoir, en ampliant ladicte Ordenance, & sans préjudice ou innovacion d'icelle, avons derechief ordonné & ordonnons pour le bien & utilité communs, que en ladicte Ville & Cité, & partout le Bailliage, Prevosté & Ressort d'Aucerre, les draps qui doresenavant se vendront, seront vendus tous aprestez, moillez & tondus à fin, au regard & en tant qu'il touche seulement les draps qui seront vendus à détail; & quant aus draps à vendre en gros, ilz pourront estre vendus sans estre moillez ne retondus, & ᵈ atout la layne, tant en ladicte Ville & Cité d'Aucerre, comme partout le Bailliage, Prevosté & Ressort d'illec. Si donnons en mandement au Prevost d'Aucerre, ou à son Lieutenant, que les choses dessusdictes face crier & publier solempnelment en & par toute ladicte Prevosté & Ressort, & ces presentes Ordenances face tenir & garder par la fourme & maniere que declairé est cy-dessus. En tesmoing de laquelle chose,
+  cs: |-
+    Všem, kdo tuto listinu uvidí, Jehan Regnier mladší, panoš {Escuier}, zástupce urozeného muže, pana Gasselina ᵃ Du Bois, pána z Raincheval, rytíře a komořího krále, našeho pána, bailliho v Sens a v Auxerre, pozdrav. Oznamujeme, že jsme již 16. dne minulého měsíce prosince na radu, podle mínění a po poradě s advokátem a prokurátorem krále, našeho pána, v Auxerre, s ᵇ přísežnými {Jurez} měšťany tohoto města a s mnoha dalšími váženými osobami z tohoto města, duchovními i jinými, kteří byli přitom přítomni, pro obecný prospěch a abychom zabránili mnoha nesnázím, ustanovili a vydali edikt {Edit} a (b) nařízení, že se od té doby ve zmíněném městě Auxerre nebude a nesmí prodávat sukno {draps}, nebude-li nejprve a především upraveno {apprestez}, totiž znovu postřiženo {retonduz} a důkladně vymočeno {moillez}, jak je tomu u sukna, které se prodává v dobrém městě Paříži; a kdyby se zjistilo, že zmíněné sukno poté, co mělo být upraveno, znovu postřiženo a vymočeno, a poté, co bylo prodáno, nebylo náležitě upraveno, znovu postřiženo a důkladně vymočeno, budou mít a smějí mít ti, kdo je koupili, kvůli újmě, ztrátám a škodám, které by jim z této vady vzešly, proti tomu nebo těm, kdo jim je prodali, nárok na náhradu, žalobu a stíhání, uznají-li to za vhodné; a kromě toho budou tito prodavači zbaveni práva prodávat sukno na celých patnáct dní, a to pokaždé, kdy by se v tom provinili. Toto nařízení král, náš řečený pán, svou patentní listinou {Lettres patentes} na hedvábných šňůrách a ᶜ zeleným voskem ratifikoval, pochválil, přijal, schválil a potvrdil. Poté jsme se o tom všem poradili s řečeným advokátem a prokurátorem krále a s jinými váženými osobami tohoto města, vyslechli jsme k tomu kupce soukeníky {marchands Drappiers} z tohoto města Auxerre, duchovní a jiné, kdo se v tomto obchodě vyznají, a uvážili jsme vše, co bylo v této věci třeba uvážit a co nás po právu může a má pohnout; a proto, rozšiřujíce řečené nařízení, avšak bez újmy na něm a bez jeho změny, jsme znovu ustanovili a ustanovujeme pro obecné dobro a užitek, že ve zmíněném městě Auxerre i v celém jeho bailliagi, prévôtství {Prevosté} a soudním obvodu {Ressort} se sukno, které se bude napříště prodávat, bude prodávat zcela upravené, vymočené a důkladně postřižené, a to pouze pokud jde o sukno prodávané v drobném {à détail}; sukno určené k prodeji ve velkém {en gros} však smí být prodáváno nevymočené a znovu nepostřižené, ᵈ i s vlnou {layne}[^2], a to jak ve zmíněném městě Auxerre, tak v celém tamním bailliagi, prévôtství a soudním obvodu. Proto přikazujeme prévôtovi {Prevost} v Auxerre nebo jeho zástupci, aby výše uvedené dal slavnostně vyvolat a vyhlásit v celém tomto prévôtství a soudním obvodu a aby toto nařízení dal dodržovat a zachovávat způsobem a v podobě, jak je výše vyloženo. Na svědectví toho
+- typ: odstavec
+  de: ᵃ Il est nommé Du Bos dans les Lettres desquelles sera fait mention dans la suite de celles-ci.
+  cs: ᵃ V listině, o níž bude řeč dále v této listině, je nazýván Du Bos [místo Du Bois].
+- typ: odstavec
+  de: ᵇ Voy. la note (h) de la p. 420. du 7.ᵉ Vol. de ce Rec.
+  cs: ᵇ Viz poznámku (h) na s. 420 7. svazku této sbírky [k přísežným měšťanům, Bourgois Jurez].
+- typ: odstavec
+  de: ᶜ mot inutile.
+  cs: ᶜ nadbytečné slovo [de před vert].
+- typ: odstavec
+  de: ᵈ avec.
+  cs: ᵈ s [atout].
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: (a) Trésor des Chartres, Reg. 162. P. cvj. (corr. vi.ˣˣ vj.) (126.)
+  cs: (a) Trésor des Chartres, Reg. 162. P. cvj. (corr. vi.ˣˣ vj.) (126.)[^3]
+- typ: odstavec
+  de: |-
+    (b) Ordonnance.] Cette Ordonnance avec les Lettres de confirmation de Charles VI. du mois de Décembre précédent, sont imprimées ci-dessus p. 274. On peut consulter les notes.
+  cs: |-
+    (b) Ordonnance.] Toto nařízení je spolu s potvrzovací listinou {Lettres de confirmation} Karla VI. z předchozího měsíce prosince otištěno výše na [[274|s. 274]]. Lze nahlédnout do tamních poznámek.
+poznamky:
+- n: 1
+  text: 'Rok 1407 podle tehdejšího velikonočního počítání let (rok začínal Velikonocemi); 19. březen 1407 starého stylu odpovídá 19. březnu 1408 našeho počítání. Tomu odpovídá i 28. rok kralování Karla VI. v datu listiny (od 16. září 1407) na [[301|s. 301]] a listina bailliho zástupce z 24. ledna 1407 (tj. 1408). Prosincová listina, kterou tato mění, je tedy z prosince 1407.'
+- n: 2
+  text: 'Atout la layne – doslova „s vlnou“, tj. sukno, jehož vlas po valchování nebyl znovu postřižen (retondu); vymáčení (mouiller) srazilo sukno do konečné míry, postřižení dalo hladký povrch. Kdo kupoval ve velkém (soukeníci, krejčí, překupníci), mohl si sukno dát upravit sám; proto se výjimka týká jen prodeje ve velkém.'
+- n: 3
+  text: 'Editor opravuje číslo listiny v registru: místo cvj (106) má stát vi.ˣˣ vj. (6 × 20 + 6 = 126).'

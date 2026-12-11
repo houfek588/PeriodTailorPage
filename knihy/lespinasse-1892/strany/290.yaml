@@ -1,0 +1,58 @@
+id: '290'
+list: '290'
+strana: verso
+sken: 304
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et gardes qui seront par eulx eslus, jusques au nombre de trois, dont l'ung sera changé tous les ans, en sorte que chacun y demeurera trois années consecutives; et pour l'eslection qui se fera pour ceste première fois, celluy qui aura moings de voix sera changé la première année, et celluy qui aura plus de voix la troisiesme, et ainsy consecutivement.
+  cs: |-
+    a strážci {gardes}, které si zvolí, a to v počtu tří; jeden z nich bude každý rok vyměněn, takže každý zůstane v úřadu tři po sobě jdoucí roky; a při volbě, která se bude konat poprvé, bude první rok vyměněn ten, kdo dostane nejméně hlasů, a ten, kdo dostane nejvíce hlasů, třetí rok, a tak dále postupně.
+- typ: odstavec
+  de: |-
+    2. Aucun ne pourra estre reçeu maistre cy-après, s'il ne fait chef d'euvre sur l'ung des quatre draps cy-après nommez.
+  cs: |-
+    2. Nikdo nebude napříště přijat za mistra {maistre}, nezhotoví-li mistrovský kus {chef d'euvre} z jedné ze čtyř látek {draps} níže jmenovaných.
+- typ: odstavec
+  de: |-
+    3. Le satin, le damas, le velours plein, et le brocard d'or et d'argent.
+  cs: |-
+    3. Atlas {satin}, damašek {damas}, hladký samet {velours plein} a zlatý a stříbrný brokát {brocard d'or et d'argent}.
+- typ: odstavec
+  de: |-
+    4. Le velours à fond de satin, le velours plein, le velours à fonds ris, le velours ras, tant plein que façonné, la peluche ou panne de soye, le velours à fonds de taffetas et toutes sortes de velours et besongnes; coupper et tirer toutes sortes de lames et toilles d'argent, frisez, brochez, tant plains que façonnez, gros de Naples, serges de soye, satins façonnez, rayez, picquez et autres damassez, tabis de soye, tant plains que façonnez, crespe, gaze tant plaine que façonnée, brocatelle, toille de pourpoint, buraille, et generalement toutes sortes d'estoffes meslées d'or et d'argent, et autres choses, suivant les echantillons, commissions et commandes qui seront données aux maistres dudit art. Seront faicts de la largeur, façon et bonté d'Italie, chacuns cy-après declarés : premièrement, le drap d'or et d'argent, tant frizé que broché, les laines tant plaines que façonnées, le velours à fond de satin, le velours à fond de taffetas, le gros de Naples et taby à fleurs. Toutes les estoffes contenues en cet article seront tenues en largeur de Milan, sans diminuer ny tenir plus estroit de deux dents de peigne, qui est l'espaisseur d'un teston ou environ, sur peine de treize livres tournois d'amende, et ladite besogne sera coupée, marquée et declarée mal façonnée.
+  cs: |-
+    4. Samet {velours} s atlasovým podkladem {à fond de satin}, hladký samet, samet s podkladem z nestříhaných smyček {à fonds ris},[^1] krátkovlasý samet {velours ras}, hladký i vzorovaný {façonné}, hedvábný plyš neboli panné {peluche ou panne de soye}, samet s taftovým podkladem {à fonds de taffetas} a všechny druhy sametů a výrobků {besongnes}; řezat a tahat {coupper et tirer}[^2] všechny druhy plíšků {lames} a stříbrných pláten {toilles d'argent}, kadeřavých {frisez} i brokovaných {brochez}, hladkých i vzorovaných, neapolský grogrén {gros de Naples}, hedvábné serže {serges de soye}, atlasy vzorované, pruhované, prošívané {picquez} a jinak damaškované, hedvábný tabin {tabis de soye} hladký i vzorovaný, krep {crespe}, gázu {gaze} hladkou i vzorovanou, brokatelu {brocatelle}, kabátcové plátno {toille de pourpoint}, burail {buraille}[^3] a vůbec všechny druhy látek {estoffes} protkávaných zlatem a stříbrem a jiné věci podle vzorků, zakázek a objednávek, které budou mistrům řečeného umění zadány. Budou zhotoveny v italské šíři, italským způsobem a v italské jakosti, a to každá z látek níže uvedených: zaprvé zlatohlav a stříbrohlav {drap d'or et d'argent}, kadeřavý i brokovaný, vlněné látky {laines}[^4] hladké i vzorované, samet s atlasovým podkladem, samet s taftovým podkladem, neapolský grogrén a květovaný tabin {taby à fleurs}. Všechny látky uvedené v tomto článku budou mít milánskou šíři a nesmějí být zúženy ani užší ani o dva zuby paprsku {dents de peigne}, což je zhruba tloušťka testonu {teston},[^5] pod pokutou {amende} třinácti tourských liber {livres tournois}, a řečená práce bude rozřezána, označena a prohlášena za vadně zhotovenou.
+- typ: odstavec
+  de: |-
+    5. Item, le velours plain, les satins tant plains que façonnez, damas, velours suppraris, velours à fond ris, peluches et pannes de soye, serges de soye, taffetas façonnés. Toutes les estoffes contenues en cet article seront tenues en largeur de Gesnes, sans en diminuer ny tenir plus estroites que ce qui est dit cy-dessus, aux mesmes peines cy-dessus mentionnées.
+  cs: |-
+    5. Dále, hladký samet, atlasy hladké i vzorované, damašek, samet „soprarizzo“ {velours suppraris},[^6] samet s podkladem z nestříhaných smyček, hedvábné plyše a panné, hedvábné serže, vzorované tafty {taffetas}. Všechny látky uvedené v tomto článku budou mít janovskou šíři a nesmějí být zúženy ani užší, než je řečeno výše, pod týmiž tresty, jaké jsou uvedeny výše.
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Saintot, Lumagne, Camus, Parfait, Oudart et Coullebert, entrepreneurs; lesquels il auroit pour cet effect decoré, eux et leur postérité, du tiltre de noblesse et accordé plusieurs franchises et immunitez, à la charge qu'ils auroient l'œil, l'espace de douze ans, ainsy qu'il est plus à plain porté par ledit edict; ensuite duquel plusieurs, tant françois qu'estrangers, ont travaillé ausdictes manufactures, les uns comme maistres, les autres comme ouvriers, compagnons ou apprentis, lesquels, après avoir servy le temps porté par l'edict, ont obtenu certificat desdits sieurs entrepreneurs pour jouir des privilèges à eux octroyez comme maistres, sans qu'ils soient tenus à aucun chef d'œuvre ny à prendre autres lettres de Sa Majesté. Et d'autant que toutes choses ne subsistent que par l'ordre, il est certain que le feu roy auroit en vain estably lesdites manufactures et que lesdits ouvriers auroient aussi en vain pris le certificat desdits sieurs entrepreneurs, s'il ne leur estoit pourveu des reglemens necessaires pour la conservation et manutention desdites manufactures, tant pour obvier aux abbus qui se pourroient commettre que pour pourveoir à l'advenir de ceux qui desireront s'y employer, au moyen de quoy Sa Majesté sera suppliée d'octroyer ses lettres. » (Vol. de 1650, après la page 56.)
+  cs: |-
+    Saintot, Lumagne, Camus, Parfait, Oudart a Coullebert, podnikatelů; ty za tím účelem obdařil, je i jejich potomstvo, šlechtickým titulem a udělil jim četné svobody a imunity s podmínkou, že budou [na manufaktury] po dvanáct let dohlížet, jak to podrobněji stanoví řečený edikt. Na jeho základě v řečených manufakturách pracovali mnozí, Francouzi i cizinci, jedni jako mistři, druzí jako dělníci {ouvriers}, tovaryši {compagnons} nebo učni {apprentis}; ti si odsloužili dobu stanovenou ediktem a obdrželi od řečených pánů podnikatelů osvědčení, aby mohli užívat výsad, které jim byly uděleny jakožto mistrům, aniž byli povinni dělat jakýkoli mistrovský kus {chef d'œuvre} nebo si opatřovat jiné listiny {lettres} od Jeho Veličenstva. A protože všechny věci trvají jen díky řádu, je jisté, že zesnulý král by řečené manufaktury zřídil nadarmo a že i řečení dělníci by si od řečených pánů podnikatelů vzali osvědčení nadarmo, kdyby jim nebyly dány řády {reglemens} nutné k zachování a vedení řečených manufaktur, jak aby se předešlo zlořádům, k nimž by mohlo docházet, tak aby se postaralo o budoucnost těch, kdo se v nich budou chtít zaměstnat; proto bude Jeho Veličenstvo poníženě požádáno, aby ráčilo udělit svou listinu.“ (Svazek z roku 1650, za s. 56.)
+poznamky:
+- n: 1
+  text: |-
+    „Ris“ odpovídá italskému „riccio, rizzo“ – nestříhaná (smyčková) vlasová vrstva sametu; „velours à fond ris“ je tedy samet, jehož podklad tvoří nestříhané smyčky, z nichž vystupuje vzor ze stříhaného vlasu. „Velours ras“ je samet s krátkým, nízko střiženým vlasem.
+- n: 2
+  text: |-
+    „Couper et tirer“ – patrně řezání vlasu (velours coupé) a vytahování nestříhaných smyček (velours tiré, frisé) u sametových a kovových látek; vazba ve větě je v originálu volná (infinitivy uprostřed výčtu látek).
+- n: 3
+  text: |-
+    Neapolský grogrén (gros de Naples) – hustá hedvábná látka s výrazným příčným žebrem (druh grogrénu); tabin (tabis) – těžký hedvábný taft, obvykle moarovaný; brokatela – těžká vzorovaná látka s plastickým vzorem, často s lněným útkem; burail – lehká látka z hedvábí s vlnou nebo lnem.
+- n: 4
+  text: |-
+    Tisk má „les laines“ (vlny, vlněné látky), což ve výčtu hedvábných a kovových látek překvapuje; může jít o tiskovou chybu nebo chybné čtení předlohy za „les lames“ (plíškové látky, lamé). Překládám podle tisku.
+- n: 5
+  text: |-
+    Teston – stříbrná mince 16. století (ve Francii ražená od Ludvíka XII. do roku 1575); její tloušťka (zhruba 1–2 mm) zde slouží jako měřítko povolené odchylky v šíři látky. Paprsek (peigne) – hřebenovitá část tkalcovského stavu, jejíž zuby oddělují nitě osnovy.
+- n: 6
+  text: |-
+    Velours suppraris (it. soprarizzo) – samet, v němž vlas ze smyček (riccio) vystupuje nad stříhaný vlas, takže vzor tvoří dvě výšky vlasu.

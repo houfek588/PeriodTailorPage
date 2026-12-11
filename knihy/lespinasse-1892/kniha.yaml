@@ -1,0 +1,119 @@
+id: lespinasse-1892
+nazev: Řemesla a cechy města Paříže – kramáři, zlato, výšivky a čalouníci
+nazev_orig: Les métiers et corporations de la ville de Paris, XIVe–XVIIIe siècles. II. Orfèvrerie, sculpture, mercerie, ouvriers en métaux, bâtiment et ameublement
+podtitul: 'Výběr ze 2. svazku: kramáři (merciers), tkalci zlatohlavu a hedvábných látek, prýmkaři a knoflíkáři, vyšívači a výrobci kasulí, čalouníci; příbuzná řemesla tahačů zlata, jehlářů a tkaničkářů a špendlíkářů (tituly III, VIII, IX, XII, XIII, XXVIII, XXIX, XXXVIII).'
+autor: René de Lespinasse
+autor_razeni: 'Lespinasse, René de'
+autor_zivot: 'René de Lespinasse (1843–1922), francouzský archivář a historik; v rámci Histoire générale de Paris vydal Knihu řemesel Étienna Boileaua (1879) a třísvazkovou sbírku stanov pařížských řemesel (1886–1897).'
+vydani: 'Paříž, Imprimerie nationale, 1892 (Histoire générale de Paris. Les métiers et corporations de la ville de Paris, sv. II)'
+rok: 1892
+katalog: 'Bibliothèque historique de la Ville de Paris (digitalizace Gallica bpt6k55440899)'
+rozsah: 'XII + 772 s.; v edici s. 68–80, 143–186, 232–312 (s tabulí erbů u s. 232), 554–575 a 687–721'
+jazyk: fr          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje FRANCOUZSKÝ text a tvary
+jazyk_orig: francouzština 13.–18. století (listiny) a 19. století (úvody editora)
+popis: >-
+  Druhý svazek Lespinassovy sbírky stanov, privilegií a soudních rozhodnutí pařížských řemesel (třetí až pátá část:
+  zlatnictví, sochařství a kramářství, kovodělná řemesla, stavebnictví a nábytek). Edice z něj vybírá řemesla
+  textilní a oděvní a jejich dodavatele: kramáře (merciers), jeden z pařížských Šesti sborů kupců, kteří obchodovali
+  s hedvábím, suknem, prýmky a veškerou galanterií; tkalce zlatohlavu, stříbrohlavu a hedvábných látek; prýmkaře
+  a knoflíkáře zlatem a stříbrem; vyšívače a výrobce kasulí; čalouníky (tapissiers), tkalce tapiserií a sarazénských koberců,
+  prošívače přikrývek a výrobce sypkovin; a příbuzná řemesla tahačů zlatého a stříbrného drátu, jehlářů a šídlářů, tkaničkářů
+  a špendlíkářů. Každý titul začíná erbem cechu a úvodem editora, následují úplné texty listin v pořadí let a soupis
+  dalších aktů.
+prekladatel: Překlad s pomocí LLM z OCR Gallica, revize AI 2026
+strankovani: strany
+strany_poznamka: >-
+  Edice čísluje strany podle tisku (první strany titulů nemají vytištěné číslo). Zařazeny jsou jen vybrané tituly
+  2. svazku: III (tireurs d'or et d'argent, s. 68–80), VIII (passementiers-boutonniers, 143–161), IX (brodeurs-
+  chasubliers, 162–186), XII (merciers, 232–285, s tabulí erbů `232a`), XIII (ouvriers en draps d'or et d'argent,
+  286–312), XXVIII (aiguilliers-aléniers, aiguilletiers, 554–563), XXIX (épingliers, 564–575) a XXXVIII (tapissiers,
+  687–721). Úvodní předmluva editora a ostatní tituly nejsou přeloženy.
+zdroj_textu: 'Francouzský text je převzat z OCR digitalizace Gallica a opraven podle skenu;'
+
+sken:
+  instituce: Bibliothèque historique de la Ville de Paris / Bibliothèque nationale de France
+  kratce: BnF
+  portal: gallica.bnf.fr
+  paticka: 'Sken: Bibliothèque historique de la Ville de Paris (Gallica)'
+  signatura: 'Gallica bpt6k55440899'
+  id: bpt6k55440899
+  url_dilo: https://gallica.bnf.fr/ark:/12148/bpt6k55440899
+  # Gallica nemá 2 průvodní listy ze začátku PDF: snímek f = strana PDF − 2. Strana tisku N = strana PDF N + 12,
+  # od s. 233 N + 14 (tabule erbů merciers PDF 245–246), od s. 467 N + 16.
+  zaklad_id: -2
+  url_strana: https://gallica.bnf.fr/ark:/12148/bpt6k55440899/f{erara_id}.item
+  # Náhledy lokální (Gallica IIIF bývá nespolehlivá, viz burguen-1618), výška 800 px, 4 odstíny šedi.
+  url_obrazek: obrazky/sken-{sken4}.png
+  licence: 'Volné dílo; digitalizace Gallica – nekomerční užití volné s uvedením zdroje „Source gallica.bnf.fr / Ville de Paris / Bibliothèque historique“'
+  poznamka: 'Sken = strana PDF stažená z Gallica (793 stran: 1–2 průvodní listy Gallica, 5 titul). Náhledy skenů jsou zmenšené kopie uložené u edice (obrazky/sken-NNNN.png).'
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je FRANCOUZSKY. Dvě vrstvy: (a) úvody, poznámky a regesty editora (francouzština 1897),
+  (b) listiny 13.–18. stol. ve střední a raně novověké francouzštině (cousturiers, mestier, lesditz, icelluy,
+  soixante solz parisis). Pole `de` přepisuj PŘESNĚ podle skenu, pravopis listin neopravuj (zachovej i chybějící
+  akcenty a „&“). Text je z OCR Gallica: oprav chybná písmena (statuls → statuts, fêles → fêtes, RURANIERS →
+  RUBANIERS, î1' → (1)), slepená slova (Armoiriesdessinées) a rozdělená slova; rozdělení slova na konci strany
+  ponech u slova na straně, kde začíná (doplň zbytek), a pokračující odstavec na další straně označ `pokracovani: true`.
+  Živé záhlaví (LES MÉTIERS DE PARIS, název řemesla), číslo strany a archovou signaturu (III. 24 IMPRIMERIE NATIONALE)
+  vynech. Sazba je místy ve dvou sloupcích (soupisy aktů, poznámky pod čarou) – OCR je promíchává; pořadí bloků
+  oprav podle skenu (levý sloupec, pak pravý).
+
+  STRUKTURA: úroveň 1 = TITRE (název řemesla, jeden nadpis: „TITRE XII. MERCIERS.“); úroveň 2 = listina
+  (římské číslo + datum v jednom nadpisu: „IV. 1404, 4 janvier.“ / „IV. 1404, 4. ledna.“), úroveň 3 = vnitřní nadpisy
+  editora (např. „Actes divers“, „Jetons“). Erb (De gueules à …) je první odstavec titulu. Regest listiny (kurzívou)
+  a údaj o prameni (Arch. nat., Livre rouge vieil, Y 2, fol. 210. — Coll. Lamoignon…) jsou samostatné odstavce;
+  prameny nepřekládej, jen „Arch. nat.“ → „Arch. nat.“ ponech beze změny (v `cs` stejně jako v `de`). Články stanov
+  („1. Item, que…“) jsou samostatné odstavce s číslem článku na začátku. Poznámky pod čarou tisku („(1) …“) jsou
+  samostatné odstavce na konci strany v pořadí tisku, číslo ponech „(1)“; odkaz v textu „(1)“ ponech v textu tak, jak
+  je v tisku (nepoužívej [^n]). Soupis aktů („1745, 28 août. — Arrêt du Parlement …“) = každý akt jeden odstavec.
+
+  PŘEKLAD: úvody editora překládej věcně a plynule; listiny věrně a srozumitelně současnou češtinou (bez archaizace,
+  ale se zachováním právnických formulí: „Všem, kdo tento list uvidí, …“, „Na svědectví toho…“). Erb překládej
+  heraldicky („De gueules à une épingle d'argent posée en pal“ = „V červeném štítě stříbrný špendlík postavený
+  na kůl“). Data: „1404, 4 janvier.“ → „1404, 4. ledna.“ Názvy archivních fondů, sbírek a knih (Livre des Métiers,
+  Coll. Lamoignon, Bannières du Châtelet) ponech v originále kurzívou-neutrálně (bez překladu), osobní jména ve
+  francouzské podobě (Étienne Boileau, Guillaume de Tignonville), panovníky česky (Ludvík XII., Karel V., Filip Sličný).
+
+  TERMINOLOGIE (výchozí, viz glosář): métier = řemeslo, communauté = cech (pospolitost), corps de métier = cech,
+  confrérie = bratrstvo, maître = mistr, maîtrise = mistrovské právo (mistrovství), juré / garde = přísežný (přísežný
+  mistr), bachelier = bakalář (bývalý přísežný), apprenti = učeň, apprentissage = učení (učňovská doba), brevet
+  d'apprentissage = učební smlouva, compagnon = tovaryš, valet / varlet = pacholek (tovaryš), ouvrier = dělník,
+  chef-d'oeuvre = mistrovský kus, expérience = zkouška, visite = prohlídka, saisie = zabavení, amende = pokuta,
+  forain = přespolní, statuts = stanovy, article = článek, lettres patentes = patentní listina, arrêt du Parlement =
+  nález parlamentu, arrêt du Conseil = nález (královské) rady, sentence de police = policejní rozhodnutí, ordonnance =
+  nařízení, prévôt de Paris = pařížský prévôt, prévôté = prévôtství, Châtelet = Châtelet, procureur du Roi =
+  královský prokurátor, lieutenant général de police = generální policejní lieutenant, sergent = soudní sluha,
+  guet = noční stráž, Six Corps = Šest sborů (pařížských kupců). Peníze: livre = libra, sol / sou = sou, denier =
+  denár, parisis / tournois = pařížský / tourský. Míry: aune = loket, pied = stopa, pouce = palec.
+  Řemesla 2. svazku (viz glosář): mercier = kramář (mercerie = kramářství; v Paříži jeden ze Šesti sborů – obchod
+  s hedvábím, suknem, plátnem, prýmky, galanterií a drobným zbožím; grand garde = vrchní strážce), ouvrier en draps
+  d'or, d'argent et de soie = tkadlec zlatohlavu, stříbrohlavu a hedvábných látek (drap d'or = zlatohlav, drap
+  d'argent = stříbrohlav, drap de soie = hedvábná látka), passementier-boutonnier = prýmkař a knoflíkář (passement =
+  prýmek, bouton = knoflík, frange = třáseň, galon = galon, lacet = tkanice/šňůrka), brodeur-chasublier = vyšívač
+  a výrobce kasulí (broderie = výšivka, chasuble = kasule – ne „ornát“, viz glosář), tireur d'or et d'argent = tahač zlata a stříbra (or trait =
+  tažené zlato / zlatý drát, or filé = předené zlato, or battu = tepané zlato, or faux / or fin = nepravé / ryzí
+  zlato, filière = průvlak), batteur d'or = zlatotepec, aiguillier-alénier = jehlář a šídlář, aiguilletier = tkaničkář
+  (aiguillette = tkanice s hroty, ferret = hrot/okování tkanice), épinglier = špendlíkář (épingle = špendlík),
+  tapissier = čalouník (tapissier sarrasinois = tkadlec sarazénských koberců, tapissier de haute lisse = tkadlec
+  tapisérií na vysokém stavu, courtepointier / contrepointier = prošívač přikrývek, coutier = výrobce sypkovin,
+  nostré = tkadlec „nostrez“ – drobných koberců), tisserand = tkadlec, ouvrier en soie = hedvábník, rubanier =
+  stužkař, chapelier d'orfrois = výrobce zlatých čelenek (orfroi = zlatá bordura). Pokud termín není v glosáři,
+  zvol překlad, uveď ho při prvním výskytu ve {…} a zapiš do zprávy.
+  Látky a oděvy podle glosáře (glosar/jazyky/fr.yaml: drap = sukno, toile = plátno, serge = serž, velours = samet,
+  taffetas = taft, satin = atlas, damas = damašek, futaine = barchet, robe = roucho). Původní termín uváděj při
+  prvním výskytu na straně ve složené závorce v podobě z tisku: „kramář {mercier}“.
+
+  ROZHODNUTÍ PO PŘEKLADU (sjednocení dávek, 2026-12-11): gardes / maîtres et gardes = strážci / mistři a strážci,
+  grand garde = vrchní strážce (jurés = přísežní – obojí se v listinách rozlišuje); lieutenant civil = civilní
+  lieutenant, lieutenant général de police = policejní lieutenant, lieutenant prévôta 14.–15. stol. = zástupce;
+  ouvrier = dělník (jako sv. III), ouvroir = dílna; bureau = úřadovna (ne kancelář); poinçon = razidlo (otisk =
+  punc); treillis = mřížoví u drátu, plátno u látek (bez {…}, pokud jde o mřížoví); bourre = cupanina (vycpávková
+  srst), bourre de soie = hedvábný odpad; tireur d'or = tahač zlata, fileur d'or = předač zlata, or trait = tažené
+  zlato, or filé = předené zlato, cannetille = kanetila, frison = frizé; gland = žalud (střapec ve tvaru žaludu),
+  cartisane = kartisána, cordelière = uzlová šňůra; portée = porta (svazek nití osnovy); grossier = velkoobchodník,
+  joaillier = klenotník; Six Corps = Šest sborů (pařížských kupců); tapissier de haute lisse = tkadlec vysokého
+  stavu, sarrasinois = tkadlec sarazénských koberců, nostrez = tkalci nostrez (nepřekládat), courtepointier =
+  prošívač přikrývek, coutier = výrobce sypkovin, chambre (de tapisserie) = komnatní souprava.
+

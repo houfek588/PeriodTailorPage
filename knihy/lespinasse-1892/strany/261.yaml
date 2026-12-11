@@ -1,0 +1,48 @@
+id: '261'
+list: '261'
+strana: recto
+sken: 275
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    eslection et nomination de la communaulté dudict estat, doibvent estre experimentez en chacun desdicts estatz, et aussy que aulcuns desdicts gardes et jurez se peuvent absenter pour leur negociation et traficq de marchandises, seront doresnavant, en la presence du procureur du Roy ou Chastellet de Paris, nommez et esleuz, suivant lesdictes ordonnances dudit estat, au lieu de cinq, six preudeshommes gardes et jurez, lesquels ne pourront reffuser la charge s'ils ne sont septuagenaires ou mehaignez de tel mehaing, impotence ou maladie, que manifestement ils apparoissent estre du tout incapables à l'exercice de ceste charge, sur peyne de quarente livres parisis d'amende, applicable les deux tiers au Roy et l'autre tiers à la communaulté desdicts marchans merciers, de privation de l'estat et de tous despens, dommaiges et interests; lesquels jurez et gardes feront le serement ez mains du prevost de Paris ou son lieutenant, ou dudict procureur du Roy, ainsy qu'il est plus amplement desclaré et contenu esdictes ordonnances (1) .....
+  cs: |-
+    volbou a jmenováním cechu {communaulté} řečeného stavu {estat}, mají být zkušení v každém z řečených oborů {estatz}, a také protože se někteří z řečených strážců a přísežných {gardes et jurez} mohou vzdalovat kvůli svému obchodování a obchodu se zbožím, bude napříště v přítomnosti královského prokurátora {procureur du Roy} v pařížském Châteletu podle řečených nařízení {ordonnances} řečeného stavu jmenováno a zvoleno místo pěti šest bezúhonných mužů {preudeshommes} za strážce a přísežné. Ti nebudou smět tento úřad {charge} odmítnout, ledaže by byli sedmdesátiletí nebo postiženi takovým zmrzačením {mehaing}, neduhem nebo nemocí, že by se zjevně ukazovali k výkonu tohoto úřadu naprosto nezpůsobilí, a to pod pokutou {amende} čtyřiceti pařížských liber {livres parisis}, z níž dvě třetiny připadnou králi a zbývající třetina cechu řečených kramářů {marchans merciers}, pod ztrátou stavu a pod náhradou všech výloh, škod a úroků. Tito přísežní a strážci složí přísahu do rukou pařížského prévôta {prevost de Paris} nebo jeho zástupce {lieutenant}, nebo řečeného královského prokurátora, jak je obšírněji vyhlášeno a obsaženo v řečených nařízeních (1) …
+- typ: odstavec
+  de: |-
+    10. Et quant à ceulx qui seront reçeus audit estat, en la forme que dit est, ne joiront des privilleiges d'icelluy, synon qu'ils tiennent bouticque ouverte seur rue ou dedanz ledict palais ou faulxbourgs et le tapis sur l'estably.
+  cs: |-
+    10. A pokud jde o ty, kdo budou do řečeného stavu přijati výše uvedeným způsobem, nebudou požívat jeho výsad {privilleiges}, ledaže budou mít otevřený krám {bouticque ouverte} do ulice nebo v řečeném paláci {palais}[^1] či na předměstích, a s pokrývkou {tapis} na prodejním pultu {estably}[^2].
+- typ: odstavec
+  de: |-
+    11. Mais pour obvier aux faultes qui se commectent ès-marchandises transportées de bouticques et autres, et garder qu'il ne se vende aucune marchandise en secret, ne pourront lesdicts marchans merciers tenir chascun d'eulx plus d'une bouticque ouverte, ne vendre marchandise en magazin, chambre, hostelleries et lieux destournez, mais les vendront en leurs bouticques et lieux patens et ouverts de leurs maisons, à ce que lesdictes marchandises puissent estre veues et visitées par lesdicts jurez et gardes, quant besoing sera, sur peyne de trente livres parisis d'amende, applicable comme dessus.
+  cs: |-
+    11. Aby se však předešlo proviněním, kterých se dopouští se zbožím přenášeným z krámů a odjinud, a aby se dbalo, že se žádné zboží nebude prodávat tajně, nesmí řečení kramáři {marchans merciers} mít každý více než jeden otevřený krám {bouticque ouverte} ani prodávat zboží ve skladu {magazin}, v komoře, v hostincích {hostelleries} a na odlehlých místech, nýbrž je budou prodávat ve svých krámech a na zjevných a otevřených místech svých domů, aby řečené zboží mohli řečení přísežní a strážci {jurez et gardes} spatřit a prohlédnout {visitées}, kdykoli toho bude třeba, a to pod pokutou {amende} třiceti pařížských liber {livres parisis}, připadající jako výše.
+- typ: odstavec
+  de: |-
+    12. Pourront les reçeus audit estat tenir bouticque ouverte, comme dit est, vendre et debiter toutes sortes de marchandises, pour le bien et utillité de la chose publicque, par la forme et manière que dit est.
+  cs: |-
+    12. Ti, kdo byli do řečeného stavu {estat} přijati, smějí mít otevřený krám, jak bylo řečeno, a prodávat a odbývat všechny druhy zboží k blahu a užitku obecné věci, a to způsobem a v podobě, jak bylo řečeno.
+- typ: odstavec
+  de: |-
+    13. A la charge toutefois qu'ils ne pourront rien ouvrer de leurs mains, ne faire ouvrer en leurs maisons, synon enjoliver et enrichir leurs marchandises de mercerie.
+  cs: |-
+    13. Ovšem pod podmínkou, že nesmějí nic vyrábět vlastníma rukama ani dávat vyrábět ve svých domech, leda zdobit {enjoliver} a zvelebovat své kramářské zboží {marchandises de mercerie}.
+- typ: odstavec
+  de: |-
+    14. Comme aussy affin qu'il n'y ait faulte ne confusion des estats qui corrompt toute pollice, les artisans, gens de mestier d'icelle ville de Paris, ne pourront estre merciers ne joyr des privilleiges de ladicte marchandise de mercerie, ne pareillement les hostelliers pendant qu'ils tiendront hostelleries.
+  cs: |-
+    14. A rovněž, aby nedocházelo k proviněním ani ke směšování stavů {estats}, které kazí veškerý pořádek {pollice}, nesmějí řemeslníci {artisans}, lidé řemesla {gens de mestier} tohoto města Paříže, být kramáři {merciers} ani požívat výsad řečeného kramářského obchodu {marchandise de mercerie}, a stejně tak ani hostinští {hostelliers}, dokud budou provozovat hostince.
+- typ: odstavec
+  de: |-
+    (1) Objet des articles supprimés : 2. Élection de deux gardes chaque année. 3. Les maîtres tenus d'y prendre tous part. 4. Les visites seront faites sur les marchandises de la ville et du dehors sans la participation des jurés des autres métiers. 5. Un sergent du Châtelet assistera les jurés. 6. Les poids, mesures et balances seront vérifiés par les jurés; 7. Saisis s'ils sont faux. 8 et 9. Les conditions ordinaires seront requises pour être admis à la maîtrise de mercier.
+  cs: |-
+    (1) Obsah vypuštěných článků: 2. Každoroční volba dvou strážců {gardes}. 3. Mistři jsou povinni se jí všichni účastnit. 4. Prohlídky {visites} zboží z města i zvenčí se budou konat bez účasti přísežných {jurés} jiných řemesel. 5. Přísežným bude asistovat soudní sluha {sergent} z Châteletu. 6. Váhy, míry a vážky budou ověřovat přísežní; 7. jsou-li falešné, budou zabaveny. 8 a 9. K přijetí do mistrovského práva {maîtrise} kramáře se budou vyžadovat obvyklé podmínky.
+poznamky:
+- n: 1
+  text: Palais – soudní palác (Palais de justice) na ostrově Cité, v jehož galeriích měli kramáři odedávna své krámky; „merciers du Palais“ tvořili zvláštní skupinu (srov. s. 267).
+- n: 2
+  text: Tapis sur l'établi – pokrývka (koberec) rozprostřená na prodejním pultu před krámem; byla znamením řádně otevřeného krámu, na rozdíl od prodeje ve skladu nebo v soukromí.

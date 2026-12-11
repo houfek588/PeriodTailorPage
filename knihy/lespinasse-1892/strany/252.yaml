@@ -1,0 +1,54 @@
+id: '252'
+list: '252'
+strana: verso
+sken: 266
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    10. Item, semblablement que tous les marchands demeurans hors de la ville de Paris qui s'entremettront de vendre ou faire vendre, à Paris, estamines qui se font à Reims et au pays d'environ, seront tenus de vendre ou faire vendre icelles estamines de la longueur acoustumée, c'est assavoir, les longues de vingt et une aulnes de Paris, et les courtes de cinq aulnes et demie de Paris, entresuivant, c'est assavoir, telles dessous que dessus et environ; qui sera trouvé faisant le contraire, il payera pour chacune pièce longue dix sols parisis d'amende, et pour chacune pièce courte cinq sols parisis d'amende, à appliquer moitié au Roy et moitié auxdiz maistres et jurez, et seront icelles denrées essorillées.
+  cs: |-
+    10. Dále, aby rovněž všichni kupci bydlící mimo město Paříž, kteří se budou zabývat prodejem etamínů {estamines} vyráběných v Remeši a v okolním kraji, nebo je budou dávat v Paříži prodávat, byli povinni tyto etamíny prodávat nebo dávat prodávat v obvyklé délce, totiž dlouhé po dvaceti jednom pařížském lokti {aulnes} a krátké po pěti a půl pařížského lokte, stejnorodé {entresuivant}, totiž stejné vespod jako navrchu i všude kolem. Kdo by byl přistižen, že jedná proti tomu, zaplatí za každý dlouhý kus deset pařížských sou {sols parisis} pokuty {amende} a za každý krátký kus pět pařížských sou pokuty, z poloviny králi a z poloviny řečeným mistrům a přísežným {maistres et jurez}, a toto zboží bude označeno ustřižením rohů {essorillées}.
+- typ: odstavec
+  de: |-
+    11. Item, que les hosteliers de ladicte ville et banlieue d'icelle, qui auront en garde aucune marchandise de marchans estrangers touchant le fait de la mercerie, ne pourront doresnavant vendre ne faire vendre icelles denrées à detail, mais, si vendre les veulent, ils les vendront en la manière qu'elles viennent du pays et non autrement, c'est assavoir, en ballons, barils, tonneaux, en casses (1), en gouves, en sacs, comme devant est dit et declaré; et qui fera le contraire, il payera pour chacune fois cent sols d'amende à appliquer, c'est assavoir, soixante sols au Roy et quarante sols auxdits maistres et accuseurs.
+  cs: |-
+    11. Dále, aby hostinští {hosteliers} řečeného města a jeho předměstského okrsku {banlieue}, kteří budou mít v úschově nějaké zboží cizích kupců týkající se kramářství {mercerie}, nesměli napříště toto zboží prodávat ani dávat prodávat v malém {à detail}; chtějí-li je však prodat, ať je prodávají tak, jak přichází ze země původu, a ne jinak, totiž v balících, soudcích, sudech, v koších {casses} (1), v balících {gouves} a v pytlích, jak bylo výše řečeno a vyloženo. Kdo by jednal proti tomu, zaplatí pokaždé sto sou pokuty, z čehož připadne šedesát sou králi a čtyřicet sou řečeným mistrům a oznamovatelům {accuseurs}.
+- typ: odstavec
+  de: |-
+    12. Item, que aucuns marchands ou teinturiers habitans en la ville de Paris ne soient doresnavant si osez ou hardis de vendre ne faire vendre toiles ardives (2), noires, perces ne vertes, neuves ne vieilles, si la pièce ne tient quatre aulnes de long, et telles dedans comme en la montre; et qui sera trouvé faisant le contraire, il payera pour chacune fois cinq sols parisis d'amende pour chacune pièce, à appliquer moitié au Roy et moitié auxdits maistres.
+  cs: |-
+    12. Dále, aby se žádní kupci ani barvíři {teinturiers} bydlící ve městě Paříži napříště neodvážili ani neopovážili prodávat nebo dávat prodávat plátna {toiles} pálená {ardives} (2), černá, modrá {perces}[^1] ani zelená, nová ani stará, nemá-li kus na délku čtyři lokty a není-li uvnitř takový jako na vzorku {montre}. Kdo by byl přistižen, že jedná proti tomu, zaplatí pokaždé pět pařížských sou pokuty za každý kus, z poloviny králi a z poloviny řečeným mistrům.
+- typ: odstavec
+  de: |-
+    13. Item, pareillement que aucuns marchans oultremontains, repairans et habitans en la ville de Paris, ne autres demeurans dehors de ladicte ville de Paris, ne soient doresnavant si hardis de vendre ne faire vendre soyes teintes de quelques pays que ce soit, que les liens ne soient aussi fins comme la soye; et qui fera le contraire, il payera vingt sols parisis pour livre d'amende, à appliquer les deux parts au Roy et le tiers auxdits maistres.
+  cs: |-
+    13. Dále, aby se podobně žádní zaalpští kupci {marchans oultremontains} pobývající a bydlící ve městě Paříži ani jiní, kteří bydlí mimo řečené město Paříž, napříště neopovážili prodávat ani dávat prodávat barvené hedvábí {soyes teintes} z jakékoli země, nejsou-li vazy [přadének] {liens}[^2] stejně jemné jako hedvábí. Kdo by jednal proti tomu, zaplatí pokutu dvacet pařížských sou z každé libry [váhy], z níž připadnou dvě třetiny králi a třetina řečeným mistrům.
+- typ: odstavec
+  de: |-
+    14. Item, semblablement que aucuns marchans oultremontains, etrangers ou autres ne pourront aussi doresnavant vendre soyes noires de Lucques, de Venise ou de quelque autre ville ou pays que ce soit, si elles ne sont aussi bien boulues comme autres soyes et d'aussi bonnes teintures; et qui sera trouvé faisant le contraire, il payera pour chacune livre vingt sols parisis d'amende, à appliquer comme dessus est dit en l'article prochain precedent.
+  cs: |-
+    14. Dále, aby rovněž žádní zaalpští, cizí ani jiní kupci nesměli napříště prodávat černé hedvábí z Lukky, z Benátek ani z jakéhokoli jiného města či země, není-li stejně dobře vyvařené {boulues}[^3] jako jiné hedvábí a stejně dobře obarvené. Kdo by byl přistižen, že jedná proti tomu, zaplatí za každou libru dvacet pařížských sou pokuty, která se rozdělí, jak je výše řečeno v nejbližším předchozím článku.
+- typ: odstavec
+  de: |-
+    15. Item, que aucuns oultremontains qui ont ou auront du Roy la franchise de bourgeoisie en la ville de Paris, ne soient doresnavant si hardis de recepter ni hebergier ou faire hebergier aucunes denrées ou marchandises qui soient à personnes
+  cs: |-
+    15. Dále, aby se žádní zaalpští, kteří mají nebo budou mít od krále měšťanskou svobodu {franchise de bourgeoisie} ve městě Paříži, napříště neopovážili přechovávat ani ukládat či dávat ukládat jakékoli zboží, které patří osobám,
+- typ: odstavec
+  de: |-
+    (1) Casses, cassins, corbeilles. «Cassines d'ozière couvertes de toille.» (Godefroy.)
+  cs: |-
+    (1) Casses, cassins – koše. „Proutěné koše {cassines d'ozière} potažené plátnem.“ (Godefroy.)
+- typ: odstavec
+  de: |-
+    (2) Ardives et hardives, ardoir, brûler. Toiles dont le fil est brûlé à la teinture.
+  cs: |-
+    (2) Ardives a hardives, od ardoir – pálit. Plátna, jejichž nit je při barvení spálená.
+poznamky:
+- n: 1
+  text: Pers (perse) – ve středověké francouzštině tmavě modrá až modrozelená barva látek.
+- n: 2
+  text: Liens – vazy, jimiž byla svázána přadénka hedvábí; byly-li z hrubší a těžší příze, zvyšovaly váhu zboží prodávaného na libry. Srov. čl. 7 stanov z roku 1324 o vazech přadének.
+- n: 3
+  text: Bouillir (boulues) – vyvařit hedvábí v mýdlovém roztoku, a tím odstranit klih (sericin); nevyvařené hedvábí je těžší a horší jakosti a hůře přijímá barvu.

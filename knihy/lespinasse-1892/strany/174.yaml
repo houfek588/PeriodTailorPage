@@ -1,0 +1,78 @@
+id: '174'
+list: '174'
+strana: verso
+sken: 186
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: VI. 1551, 17 novembre.
+  cs: VI. 1551, 17. listopadu.
+- typ: odstavec
+  de: Statuts des brodeurs en 25 articles et lettres patentes de Henri II qui les confirment.
+  cs: Stanovy {statuts} vyšívačů {brodeurs} o 25 článcích a patentní listina {lettres patentes} Jindřicha II., která je potvrzuje.
+- typ: odstavec
+  de: |-
+    Arch. nat., 2e cahier neuf, Y 85, fol. 18 v°. — Bannières, 5e vol. Y 10, fol. 179. Coll. Lamoignon, t. VII, fol. 343.
+  cs: |-
+    Arch. nat., 2e cahier neuf, Y 85, fol. 18 v°. — Bannières, 5e vol. Y 10, fol. 179. Coll. Lamoignon, t. VII, fol. 343.
+- typ: odstavec
+  de: |-
+    1. Premierement, que aucun ne pourra estre reçeu maistre brodeur a Paris et y tenir ouvrouer ouvert ny faict de maistre, s'il n'a esté cinq ans apprentiz en ceste ville de Paris ou ailleurs, ou qu'il ayt de longtemps apprins ledict mestier et soit bon ouvrier, dont il fera apparoir par brevet de apprentissaige ou autrement deuement.
+  cs: |-
+    1. Předně, nikdo nesmí být v Paříži přijat za mistra vyšívače {maistre brodeur} a mít tam otevřenou dílnu {ouvrouer} ani vykonávat mistrovskou živnost, pokud nebyl pět let učněm {apprentiz} v tomto městě Paříži nebo jinde, anebo pokud se uvedenému řemeslu {mestier} dávno nevyučil a není dobrým dělníkem {ouvrier}; to prokáže učební smlouvou {brevet de apprentissaige} nebo jiným řádným způsobem.
+- typ: odstavec
+  de: |-
+    2. Et auparavant que d'estre reçeu maistre, sera tenu de faire chef-d'œuvre tel qu'il lui sera ordonné par lesdicts jurez, lesquels neantmoings ne pourront bailler chef-d'œuvre qui ne se puisse faire et parfaire dedenz quinze jours ou trois sepmaines pour le plus, et lequel chef-d'œuvre ils seront tenuz baillier dedanz trois jours après qu'ils en auront esté requis (1).
+  cs: |-
+    2. A dříve než bude přijat za mistra, bude povinen zhotovit mistrovský kus {chef-d'œuvre}, jaký mu uloží uvedení přísežní {jurez}; ti však nesmějí zadat mistrovský kus, který by nebylo možné zhotovit a dokončit nejvýše za patnáct dní nebo tři týdny, a jsou povinni mistrovský kus zadat do tří dnů poté, co o to budou požádáni (1).
+- typ: odstavec
+  de: Pour les ouvraiges d'or nué (2).
+  cs: Pro díla ze stínovaného zlata {or nué}[^1] (2).
+- typ: odstavec
+  de: |-
+    5. Item, que les maistres et compaignons ne pourront racher les ouvraiges faictz d'or nué s'il n'y a taffetas, dessoubs laquelle racheure ne sera que d'un fil d'or simple entre deux ors, ou ledit or nué sera lansé de soye par dessoubs, le fauldra faire autant vuyde que plain, pourveu que ce soit bonne toille de lin non usée ne pourrie, doublée d'autre bonne toille de lice, de taffetas ou de treillis d'Allemaigne. Et qui fera contraire payera vingt sols parisis d'amende comme dessus.
+  cs: |-
+    5. Dále, mistři a tovaryši {compaignons} nesmějí šrafovat {racher}[^2] díla zhotovená ze stínovaného zlata, není-li [pod nimi] taft {taffetas}; pod tímto šrafováním {racheure} bude jen jediná prostá zlatá nit mezi dvěma zlatými [nitěmi]; kde bude stínované zlato zespodu prokládáno {lansé} hedvábím, je třeba je dělat stejně prázdné jako plné, a to na dobrém lněném plátně {toille de lin}, neopotřebovaném ani zetlelém, podšitém jiným dobrým hladkým plátnem {toille de lice}[^3], taftem nebo německým treilisem {treillis d'Allemaigne}. A kdo by jednal opačně, zaplatí jako výše pokutu {amende} dvaceti pařížských sou {sols parisis}.
+- typ: odstavec
+  de: Pour les ouvraiges d'or cler.
+  cs: Pro díla ze světlého zlata {or cler}.
+- typ: odstavec
+  de: |-
+    6. Item, que iceulx maistres et compaignons brodeurs ne pourront besongner de treillisseures de soye aux ouvraiges d'or fin, mais de bouteures, poincts refendus ou de racheures pleines, par ce que lesdictes treilleisseures de soye ne sont si suffisantes et ne durent tant comme appartient a or fin; et leur est aussy deffendu mectre en besoingne avec ledict or fin laines ne saiettes, ains fines soyes ou filozelles rabatues de soye a bien petitz pointz et de n'y user de laneures, soubz peine de ramender lesdicts ouvraiges et d'amende aplicquable comme dessus.
+  cs: |-
+    6. Dále, tito mistři a tovaryši vyšívači nesmějí na dílech z ryzího zlata {or fin} pracovat hedvábným mřížkováním {treillisseures de soye}, nýbrž výplňovými stehy {bouteures}[^4], rozpolcenými stehy {poincts refendus} nebo plným šrafováním {racheures pleines}, protože hedvábné mřížkování není dost pevné a nevydrží tak dlouho, jak ryzímu zlatu přísluší; a je jim také zakázáno zpracovávat s ryzím zlatem vlnu nebo sajetu {saiettes}[^5], nýbrž [jen] jemné hedvábí nebo filoselu {filozelles}[^6] přichycenou {rabatues} hedvábím velmi drobnými stehy, a neužívat přitom vlněných výplní {laneures}, pod trestem, že uvedená díla opraví, a pod pokutou, jež se rozdělí jako výše.
+- typ: odstavec
+  de: Pour les ouvraiges d'or fin sur veloux.
+  cs: Pro díla z ryzího zlata na sametu {veloux}.
+- typ: odstavec
+  de: |-
+    7. Item, que aux ouvraiges faicts sur veloux et autres draps de soye, ils ne mesleront ne mectront tailleures avec brodeures, mais bien seront faictes toutes
+  cs: |-
+    7. Dále, na dílech zhotovených na sametu a jiných hedvábných látkách {draps de soye} nesmějí míchat ani klást aplikace {tailleures}[^7] spolu s výšivkami {brodeures}, nýbrž všechny
+- typ: odstavec
+  de: |-
+    (1) 3. Certificat de bonne vie et mœurs exigé pour parvenir à la maîtrise. 4. Un seul apprenti à la fois.
+  cs: |-
+    (1) 3. K dosažení mistrovského práva {maîtrise} se vyžaduje osvědčení o řádném životě a mravech. 4. Vždy jen jeden učeň {apprenti}.
+- typ: odstavec
+  de: |-
+    (2) Au cahier neuf, chaque article est précédé d'un intitulé que nous plaçons en alinéa pour servir à l'interprétation du texte.
+  cs: |-
+    (2) V Cahier neuf předchází každý článek nadpis, který uvádíme jako samostatný odstavec, aby posloužil k výkladu textu.
+poznamky:
+- n: 1
+  text: Or nué (stínované zlato) – vyšívačská technika, při níž se zlaté nitě kladou těsně vedle sebe a přichycují barevným hedvábím, jehož hustší či řidší stehy vytvářejí stínovaný obraz (postavy, draperie). Užívala se hlavně na figurální výšivky liturgických rouch. Další druhy zlata ve stanovách (or cler, or fin, or de masse, or de Paris, or de bassin) se liší ryzostí nebo způsobem práce.
+- n: 2
+  text: Racher, racheure (rachure) – patrně šrafování, tj. přichycování položených zlatých nití řadami stehů (srov. hachure); přesný technický význam není jistý. Rovněž „lansé“ (lancé, srov. point lancé – dlouhý volně položený steh) označuje patrně hedvábné nitě vedené dlouhými stehy pod zlatem a „autant vuyde que plain“ střídání krytých a nekrytých míst.
+- n: 3
+  text: Toile de lice – nejasné; snad hladké (lisse) plátno, nebo plátno z Lille. Treillis d'Allemaigne – hrubé, pevné plátno z Německa.
+- n: 4
+  text: Bouture (bouteure) – druh hedvábného výplňového stehu, jímž se vyplňovaly a stínovaly plochy (zejména obličeje a nahá těla, srov. stanovy z roku 1704); poincts refendus – rozpolcený (štěpný) steh, racheures pleines – plné šrafování.
+- n: 5
+  text: Sayette (saiette) – jemná česaná vlněná příze, též lehká vlněná nebo polohedvábná látka z ní (sajeta).
+- n: 6
+  text: Filoselle (filozelle) – levnější příze z odpadového hedvábí (z vnějších vrstev kokonů), méně lesklá a méně trvanlivá než pravé hedvábí.
+- n: 7
+  text: Tailleure (taillure) – aplikace, tj. vystřižené kusy látky (sametu, atlasu, zlatohlavu) přišité na podklad a obtažené (porfilées) nití; laneures – patrně vlněné výplně či podklady.

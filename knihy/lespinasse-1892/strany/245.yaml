@@ -1,0 +1,74 @@
+id: '245'
+list: '245'
+strana: recto
+sken: 259
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    18. Item, que nuls ne nulle ne soit si hardiz, sur poinne d'estre banniz un an de la vicomté de Paris, et de paier vint livres d'amende, d'estre courretier de la marchandise dont il sera marchant.
+  cs: |-
+    18. Dále, aby se nikdo, muž ani žena, neopovážil, pod trestem vyhnání z pařížského vikomtství na jeden rok a zaplacení dvaceti liber {livres} pokuty {amende}, být dohodcem {courretier} se zbožím, se kterým sám obchoduje.
+- typ: odstavec
+  de: |-
+    19. Item, que nuls ne nulle ne soit si hardiz de ourdir en tissuz ne en chappiaux ou en caintures, ne en bourses, fil ne florin avecques fine soye, sur poinne de douze sols d'amende; et sera la pièce de l'euvre couppée.
+  cs: |-
+    19. Dále, aby se nikdo, muž ani žena, neopovážil vsnovávat do tkaných pásků {tissuz}, čelenek {chappiaux}[^1], opasků {caintures} ani měšců {bourses} nit {fil} nebo floret {florin} spolu s jemným hedvábím {fine soye}, pod pokutou dvanácti sou {sols}; a kus výrobku bude rozstříhán.
+- typ: odstavec
+  de: |-
+    20. Item, que nuls ne nulle ne soit si hardiz de faire ne de faire faire, d'acheter ne de vendre tissuz à or, se il ne sont tissuz dedenz fine soye, et que les tissuz qui d'or seront faiz soient faiz de tel or qu'ils soient souffisans, c'est assavoir or que l'en appelle de Chippre et or de Paris. Et que nulz ne nulle ne soit si hardiz de mesler autre or avecques yceus ne de mettre y or de Luques; et se il avient que l'en tresse d'or ou canon (1), que l'en garde qu'il ne soit adjoint avecques autre or. Et qui sera trouvé faisant le contraire, il paiera douze sols d'amende et sera la pièce d'euvre couppée.
+  cs: |-
+    20. Dále, aby se nikdo, muž ani žena, neopovážil zhotovovat nebo dávat zhotovovat, kupovat nebo prodávat tkané pásky se zlatem {tissuz à or}, nejsou-li tkány na jemném hedvábí; a aby pásky, které se dělají se zlatem, byly z takového zlata, aby byly řádné, totiž ze zlata, kterému se říká kyperské {or de Chippre}[^2], a ze zlata pařížského {or de Paris}. A aby se nikdo, muž ani žena, neopovážil k nim přimíchávat jiné zlato ani do nich dávat lucké zlato {or de Luques}; a stane-li se, že se zlato splétá na cívce {canon} (1), ať se dbá, aby k němu nebylo přidáno jiné zlato. U koho se zjistí, že jedná proti tomu, zaplatí dvanáct sou pokuty a kus výrobku bude rozstříhán.
+- typ: odstavec
+  de: |-
+    21. Item, que nulz ne nulle ne soit si hardiz de faire ne de faire faire, vendre ne acheter tissuz ferrés d'argent au lonc, qu'ils ne soient tissuz de fine soye, et que lesdiz tissus soient ferrez de telle estoffe et de telle garnison que ladicte estoffe et ladicte garnison soit plus pesant que le corps du tissu, c'est assavoir qu'il y ait plus argent que soye, especialment ceus qui à poiz se vendent et qui se vendront. Et se aucuns est trouvé faisant le contraire, il paiera douze sols d'amende, et si sera la pièce d'euvre couppée.
+  cs: |-
+    21. Dále, aby se nikdo, muž ani žena, neopovážil zhotovovat nebo dávat zhotovovat, prodávat nebo kupovat tkané pásky okované po délce stříbrem {ferrés d'argent au lonc}[^3], nejsou-li tkány z jemného hedvábí; a aby řečené pásky byly okovány takovým materiálem {estoffe} a takovým kováním {garnison}, aby řečený materiál a řečené kování vážily více než samotné tělo pásku, totiž aby v nich bylo více stříbra než hedvábí, zvláště u těch, které se prodávají a budou prodávat na váhu. Zjistí-li se, že někdo jedná proti tomu, zaplatí dvanáct sou pokuty a kus výrobku bude rozstříhán.
+- typ: odstavec
+  de: |-
+    22. Item, que nuls ne nulle ne soit si hardiz qu'il garnisse nulz tissuz d'argent de ferreure qui soit creuse; et qui le fera, il paiera douze sols d'amende, et si sera la pièce coupée.
+  cs: |-
+    22. Dále, aby se nikdo, muž ani žena, neopovážil opatřovat žádné tkané pásky stříbrným kováním {ferreure}, které by bylo duté; kdo by tak učinil, zaplatí dvanáct sou pokuty a kus bude rozstříhán.
+- typ: odstavec
+  de: |-
+    23. Item, que nuls ne nulle ne soit si hardiz de faire ne de faire faire, de vendre ne d'acheter tissuz que l'en dit treuchiez, qui ne soient tissuz de fine soie; et qui fera le contraire, il paiera douze sols d'amende, et si sera la pièce de l'euvre coupée.
+  cs: |-
+    23. Dále, aby se nikdo, muž ani žena, neopovážil zhotovovat nebo dávat zhotovovat, prodávat nebo kupovat pásky, kterým se říká treuchiez {treuchiez}[^4], nejsou-li tkány z jemného hedvábí; kdo by jednal proti tomu, zaplatí dvanáct sou pokuty a kus výrobku bude rozstříhán.
+- typ: odstavec
+  de: |-
+    24. Item, que nuls ne nulle ne soit si hardiz de vendre ne d'acheter chappiaux, caintures, trouçons, ataches quielx qu'il soient, c'est assavoir ceus qui sont à fines pelles où il ait adjoint nulle euvre, se elle n'est d'or ou d'argent; et qui sera trouvé faisant le contraire, l'euvre sera couppée, et si paiera douze sols d'amende.
+  cs: |-
+    24. Dále, aby se nikdo, muž ani žena, neopovážil prodávat nebo kupovat čelenky, opasky, trouçons {trouçons}[^5] a spony {ataches}, ať jsou jakékoli, totiž ty, které jsou s pravými perlami {fines pelles}, k nimž by byla přidána jakákoli práce, není-li zlatá nebo stříbrná; u koho se zjistí, že jedná proti tomu, tomu bude výrobek rozstříhán a zaplatí dvanáct sou pokuty.
+- typ: odstavec
+  de: |-
+    25. Item, que nuls ne nulle ne soient si hardiz de faire, de vendre ne d'acheter caintures à pelles fines, treceoirs ne chappiaux, ne ataches où il ait nulles cerches, ne toile, ne balainne, ne eil entre deux cerches; et que lesdictes ceintures et chapiaux soient brodés de bon or ou de fine soye; et qui fera le contraire, il paiera douze sols d'amende, et si sera la pièce de euvre coupée.
+  cs: |-
+    25. Dále, aby se nikdo, muž ani žena, neopovážil zhotovovat, prodávat nebo kupovat opasky s pravými perlami, vlasové pásky {treceoirs}[^6], čelenky ani spony, v nichž by byly jakékoli obroučky {cerches}, plátno {toile}, kostice {balainne} nebo eil {eil}[^7] mezi dvěma obroučkami; a aby řečené opasky a čelenky byly vyšívány dobrým zlatem nebo jemným hedvábím; kdo by jednal proti tomu, zaplatí dvanáct sou pokuty a kus výrobku bude rozstříhán.
+- typ: odstavec
+  de: |-
+    (1) Canon, bobine. Ce terme se trouve souvent dans les inventaires.
+  cs: |-
+    (1) Canon – cívka. Tento výraz se často vyskytuje v inventářích.
+poznamky:
+- n: 1
+  text: |-
+    Chappiaux (chapeaux, chapels) – ve 14. století nejen klobouky, ale hlavně ozdobné čelenky a věnečky na hlavu, často zdobené perlami, zlatem a výšivkou; podle souvislosti (perly, výšivka, čl. 24–25) jde o čelenky.
+- n: 2
+  text: |-
+    Kyperské zlato (or de Chypre) – zlacená tenká blána (střevo či pergamen) ovinutá kolem hedvábné nebo lněné duše; vyrábělo se původně na Kypru, později i v Janově a jinde (srov. [[250|s. 250]]). Pařížské zlato bylo podobné, ale domácí výroby; lucké zlato (z Luccy) bylo levnější a horší jakosti, proto se nesmělo mísit s ostatními.
+- n: 3
+  text: |-
+    Ferrés d'argent au lonc – pásky (patrně opasky či tkanice), na které se po délce připevňovaly stříbrné kovové aplikace a nákončí; estoffe a garnison zde znamenají kovový materiál a kování, jejichž váha měla převyšovat váhu hedvábné tkaniny.
+- n: 4
+  text: |-
+    Treuchiez – význam nejistý; snad „tressiés“, tj. splétané (pletené) pásky na rozdíl od tkaných, nebo pásky s prořezávaným vzorem (srov. trencher). Ponecháno v originálním znění.
+- n: 5
+  text: |-
+    Trouçons – zde zřejmě druh ozdobného výrobku (snad kousky skaného hedvábí, šňůrky či třapce zdobené perlami); srov. pozn. editora o trouçon na [[244|s. 244]].
+- n: 6
+  text: |-
+    Treceoirs (tressoirs) – ozdobné pásky, stuhy či síťky, kterými se vplétaly a zdobily vlasy (copy).
+- n: 7
+  text: |-
+    Eil – nejasné; čtení ve skenu je zřetelné („ne eil entre deux cerches“). Snad tisková chyba za „fil“ (nit) nebo jiný výplňový materiál; obroučky, plátno a kostice sloužily jako skrytá vyztužení, jimiž se šetřilo na perlách a drahé práci.

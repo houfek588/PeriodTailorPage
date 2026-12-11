@@ -1,0 +1,71 @@
+id: '166'
+list: '166'
+strana: verso
+sken: 178
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: I. 1292-1303.
+  cs: I. 1292–1303.
+- typ: odstavec
+  de: |-
+    Sentence de Guillaume de Hangest, prévôt de Paris, homologuant les statuts des brodeurs et broderesses, en 12 articles.
+  cs: |-
+    Rozhodnutí {sentence} pařížského prévôta {prévôt de Paris} Guillauma de Hangest, kterým schvaluje stanovy {statuts} vyšívačů a vyšívaček {brodeurs et broderesses} o 12 článcích.
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 177 v°. — Ms. Delamare, fr. 11709, fol. 12. Arch. nat., KK 1336, fol. 112 v°.
+  cs: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 177 v°. — Ms. Delamare, fr. 11709, fol. 12. Arch. nat., KK 1336, fol. 112 v°.
+- typ: odstavec
+  de: |-
+    A tous ceus qui ces lettres verront, Guillaume de Hangest, garde de la prevosté de Paris, salut. Sachent tuit que il est acordé et ordené de tout le comun des broudeeurs et des brouderesses de la ville de Paris (1) :
+  cs: |-
+    Všem, kdo tento list uvidí, Guillaume de Hangest, správce pařížského prévôtství {garde de la prevosté de Paris}, pozdrav. Vězte všichni, že celá obec {comun} vyšívačů a vyšívaček {broudeeurs et brouderesses} města Paříže se dohodla a ustanovila (1):
+- typ: odstavec
+  de: |-
+    1. Premierement il est ordené que il peut estre broudeur et brouderesse a Paris, pour quoi il sache fère le mestier de brouderie aus us et aus costumes qui tieuls sont :
+  cs: |-
+    1. Předně se ustanovuje, že vyšívačem a vyšívačkou v Paříži může být [každý], kdo umí provozovat vyšívačské řemeslo {mestier de brouderie} podle zvyklostí a obyčejů, které jsou tyto:
+- typ: odstavec
+  de: |-
+    2. Premierement il est ordené que nuls ne nule dudit mestier ne puisse avoir aprantiz ne aprantice dores en avant, devant ce que li derrenier de ceuls que il tiennent orendroit soient entré en la derrenierre année de leur service, contant toutes deffautes.
+  cs: |-
+    2. Předně se ustanovuje, že nikdo, muž ani žena, z řečeného řemesla nesmí od nynějška mít učně ani učnici {aprantiz ne aprantice}, dokud ten poslední z těch, které nyní mají, nevstoupí do posledního roku své služby, počítaje v to všechna zameškání {deffautes}[^1].
+- typ: odstavec
+  de: |-
+    3. De rechief que nuls ne nule dores en avant ne puisse avoir que un aprantiz ou aprantice ensemble tant seulement; ne ne pourra autre prandre jusques a tant que l'aprantiz ou l'aprantice soit entrez en la dareniere année de son service, si comme dessus est dit.
+  cs: |-
+    3. Dále, aby nikdo, muž ani žena, nesměl od nynějška mít zároveň víc než jednoho učně nebo učnici; a nesmí přijmout jiného, dokud učeň nebo učnice nevstoupí do posledního roku své služby, jak je řečeno výše.
+- typ: odstavec
+  de: |-
+    4. Derechief que nuls ne nule du mestier ne pourra prandre dores en avant aprantiz ne aprantice, a moins de huit anz de service, soit qui en aient argent, soit qu'il n'en aient point, mes a plus grant terme le pevent prandre si leur plest.
+  cs: |-
+    4. Dále, aby nikdo z řemesla, muž ani žena, nesměl od nynějška přijmout učně ani učnici na méně než osm let služby, ať za to dostane peníze, či nikoli; na delší dobu je však přijmout mohou, chtějí-li.
+- typ: odstavec
+  de: |-
+    5. Derechief, nuls ne nule ne pourra ouvrer oudit mestier a chandele, fors tant comme le jour durra tant seulement; car l'euvre fete de nuiz ne peut estre si bone ne si souffisant comme l'euvre fete de jours.
+  cs: |-
+    5. Dále, nikdo, muž ani žena, nesmí v řečeném řemesle pracovat při svíčce, nýbrž jen pokud trvá den; neboť práce zhotovená v noci nemůže být tak dobrá a tak řádná {souffisant} jako práce zhotovená ve dne.
+- typ: odstavec
+  de: |-
+    6. Derechief quiconques sera trouvé ouvrans de nuiz, il poiera deus sols d'amende, c'est assavoir douze deniers au Roy et douze deniers aus gardes du mestier.
+  cs: |-
+    6. Dále, kdo bude přistižen při práci v noci, zaplatí dvě sou {sols} pokuty {amende}, totiž dvanáct denárů {deniers} králi a dvanáct denárů strážcům {gardes} řemesla.
+- typ: odstavec
+  de: |-
+    7. Derechief nuls ne nule ne pourra ouvrer oudit mestier a jour de dyemanche ne aus quatre festes Nostre-Dame, ne aus sis festes des apostres jeunables; et quicunques sera trouvé ouvrant en aucun de ces jours, il poiera deus soulz d'amende dont les douze deniers seront au Roy et les autres douze deniers aus gardes du mestier.
+  cs: |-
+    7. Dále, nikdo, muž ani žena, nesmí v řečeném řemesle pracovat v neděli ani o čtyřech mariánských svátcích[^2], ani o šesti svátcích apoštolů, před nimiž se drží půst {jeunables}; a kdo bude přistižen při práci v některý z těchto dnů, zaplatí dvě sou pokuty, z nichž dvanáct denárů připadne králi a druhých dvanáct denárů strážcům řemesla.
+- typ: odstavec
+  de: |-
+    (1) Suit une liste d'environ deux cents maîtres et maîtresses dont on retrouvera la plupart dans le texte de 1316.
+  cs: |-
+    (1) Následuje seznam asi dvou set mistrů a mistryň, z nichž většinu najdeme v textu z roku 1316.
+poznamky:
+- n: 1
+  text: „Contant toutes deffautes“ – při počítání služby se berou v úvahu všechna zameškání; zameškanou dobu musel učeň nahradit, takže do posledního roku služby vstoupil až po jejím doplnění.
+- n: 2
+  text: Čtyři mariánské svátky – Očišťování (Hromnice, 2. února), Zvěstování (25. března), Nanebevzetí (15. srpna) a Narození Panny Marie (8. září). Svátky apoštolů s předcházejícím postem (vigilií) byly např. sv. Petra a Pavla, sv. Jakuba, sv. Bartoloměje, sv. Matouše, sv. Šimona a Judy a sv. Ondřeje.

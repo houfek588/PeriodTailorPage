@@ -1,0 +1,61 @@
+id: '243'
+list: '243'
+strana: recto
+sken: 257
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    en la vicomté de Paris, et la gregnieur partie des plus discretes et honnestes personnes dudit mestier, auxquieux il firent lire et exposer mot à mot lesdiz articles, et de yceus et de ce qui dedens estoit contenu, rendre cause pourquoy et comment ce qui en yceus articles estoit contenu se povoit soustenir; et ce fait, lesdiz doyen et chevalier eussent faite leur relacion de ce et sur ce, par devers nozdiz seigneurs, et ycelle relacion oye de nosdiz seigneurs et en grant conseil et deliberation sur ce, du commandement et assentement d'iceus, de l'assentement et acort dudit procureur du Roy nostre sire, de toutes les bonnes gens qui dudit mestier et de la marchandise de mercerie s'entremettoient en la Ville de Paris, ou de greigneur partie et plus saine, pour le prouffist du Roy nostre sire et du commun peuple, avons fait et ordené, faisons, ordenons et establissons sur les choses et pour cause des choses dessusdictes, les articles qui s'ensuivent :
+  cs: |-
+    v pařížském vikomtství, a větší část nejrozvážnějších a nejpoctivějších osob z řečeného řemesla {mestier}; těm dali řečené články přečíst a vyložit slovo od slova a [žádali je], aby o nich a o tom, co obsahovaly, vydali počet, proč a jak lze obhájit to, co v těch článcích stálo. Když se tak stalo, podali řečený děkan a rytíř o tom a k tomu zprávu našim řečeným pánům; a když naši řečení páni tu zprávu vyslechli a vedli o ní velkou poradu a rokování, z jejich rozkazu a s jejich souhlasem, se souhlasem a svolením řečeného prokurátora krále, našeho pána {procureur du Roy}, i všech dobrých lidí, kteří se v městě Paříži zabývali řečeným řemeslem a obchodem s kramářským zbožím {marchandise de mercerie}, nebo jejich větší a rozumnější části, jsme ku prospěchu krále, našeho pána, a obecného lidu učinili a nařídili a činíme, nařizujeme a ustanovujeme o výše řečených věcech a z jejich příčiny tyto články {articles}:
+- typ: odstavec
+  de: |-
+    1. Nous avons ordené et ordenons que nul ne nulle ne soit si hardiz de prendre en gaiges, ne de porter en gages nulles soyes taintes ne escruez, fillées ne à filler, et que ceus qui la prendront seront constrains à rendre ladite soye à ceus à qui elle sera, sanz poier point d'argent, et avecques ce seront le preneur et le bailleur en la volenté du Roy, de corps et d'avoir.
+  cs: |-
+    1. Nařídili jsme a nařizujeme, aby se nikdo, muž ani žena, neopovážil brát do zástavy ani dávat do zástavy žádné hedvábí {soyes}, barvené ani surové {escruez}, spředené ani k předení; ti, kdo by je přijali, budou donuceni vrátit řečené hedvábí tomu, komu patří, aniž by za ně dostali jakékoli peníze, a kromě toho propadne ten, kdo zástavu přijal, i ten, kdo ji dal, vůli krále na těle i na statku.
+- typ: odstavec
+  de: |-
+    2. Item, que nuls ne nulle ne soit si hardiz de faire soye carier là où il y ait parmi la soye autre chose que la soye, et qui sera trouvé faisant le contraire, la soye sera couppée, et paiera xij s. d'amende pour livre.
+  cs: |-
+    2. Dále, aby se nikdo, muž ani žena, neopovážil dávat hedvábí zpracovávat {carier}[^1] tak, aby v hedvábí bylo přimíšeno něco jiného než hedvábí; u koho se zjistí, že jedná proti tomu, tomu bude hedvábí rozstříháno a zaplatí z každé libry 12 sou {s.} pokuty {amende}.
+- typ: odstavec
+  de: |-
+    3. Item, que nul ne nulle ne soit si hardiz de faire carier florin ne chiez, de quelque païz qu'il soient; et qui fera le contraire, il paiera xij s. pour livre d'amende, et si sera la soye couppée.
+  cs: |-
+    3. Dále, aby se nikdo, muž ani žena, neopovážil dávat zpracovávat floret {florin} ani odpad {chiez}[^2], ať jsou z kterékoli země; kdo by jednal proti tomu, zaplatí z libry 12 sou pokuty a hedvábí bude rozstříháno.
+- typ: odstavec
+  de: |-
+    4. Item, que nul ne nulle ne soit si hardiz de mettre soye à perche qui soit faite en cuve, que ladite soie ne soit lavée en yaue clere, et quiconques fera le contraire, il paiera pour chascune livre quatre sols d'amende.
+  cs: |-
+    4. Dále, aby se nikdo, muž ani žena, neopovážil věšet na tyč {mettre à perche} hedvábí barvené v kádi {cuve}, dokud nebude řečené hedvábí vypráno v čisté vodě; kdokoli by jednal proti tomu, zaplatí z každé libry čtyři sou {sols} pokuty.
+- typ: odstavec
+  de: |-
+    5. Item, que nulz ne nulle ne soit si hardiz de mettre liqueur en sa cuve là ou en taint soye, par quoy la soie puist plus peser que son droit; et qui autrement le fera, celui à qui la soie qui en telle cuve sera trouvée paiera pour chascune livre quatre sols, et ceux qui telz cuves feront paieront pour chascune livre vint sols.
+  cs: |-
+    5. Dále, aby se nikdo, muž ani žena, neopovážil přidávat do své kádě, v níž se barví hedvábí, tekutinu {liqueur}, po níž by hedvábí mohlo vážit víc, než je správné; kdo by učinil jinak, zaplatí ten, jemuž patří hedvábí nalezené v takové kádi, z každé libry čtyři sou, a ti, kdo takové kádě připravují, zaplatí z každé libry dvacet sou.
+- typ: odstavec
+  de: |-
+    6. Item, que nulz ne nulle ne soit si hardiz de faire soye noire où il ait nulle liqueur autre que son droit noir, c'est assavoir liqueur d'uille, liqueur de savon, et que la soye soit aussi bien boulie comme nulle autre soye; et ceus sus qui celle soye sera trouvée, il paiera dix sols d'amende pour chascune livre et sera la soye arse.
+  cs: |-
+    6. Dále, aby se nikdo, muž ani žena, neopovážil barvit hedvábí na černo tak, aby v něm byla jakákoli jiná tekutina než jeho pravá čerň {droit noir}, totiž olejová nebo mýdlová lázeň,[^4] a aby hedvábí bylo vyvařeno {boulie} stejně dobře jako kterékoli jiné hedvábí; ten, u koho se takové hedvábí najde, zaplatí z každé libry deset sou pokuty a hedvábí bude spáleno.
+- typ: odstavec
+  de: |-
+    7. Item, que nulle personne qui vende soye escrue à filer, laquelle soye a liens de hars entour la teste, ne soient si hardiz de hoster lesdiz liens d'entour la
+  cs: |-
+    7. Dále, aby se žádná osoba, která prodává surové hedvábí k předení, jež má kolem hlavy {teste}[^3] pouta z provázků {liens de hars}, neopovážila sundávat řečená pouta z hlavy
+poznamky:
+- n: 1
+  text: |-
+    Carier – význam nejistý; patrně jakési zpracování surového hedvábí nebo hedvábného odpadu (snad česání, mykání – srov. carder), při němž bylo možné do hedvábí přimísit jiná vlákna. Překlad volí neutrální „zpracovávat“.
+- n: 2
+  text: |-
+    Florin (fleuret) – floret, hedvábný odpad, ze kterého se předla méně hodnotná příze; chiez – nejasné, patrně jiný druh hedvábného odpadu (srov. bourrette, „bourrete escrue“ v čl. 12 na [[244|s. 244]]).
+- n: 3
+  text: |-
+    Teste (tête) – „hlava“ pasma či přadena surového hedvábí, tj. jeho svázaný konec; pouta z provázků (hars, viz pozn. editora na [[244|s. 244]]) držela přadeno pohromadě a jejich váha byla započtena do váhy zboží.
+- n: 4
+  text: |-
+    Vztah vsuvky „c'est assavoir liqueur d'uille, liqueur de savon“ není jednoznačný: buď vymezuje dovolenou „pravou čerň“, nebo naopak vyjmenovává zakázané přísady, které hedvábí zatěžovaly. Obdobný čl. 24 stanov z roku 1408 ([[254|s. 254]]) požaduje jen, aby lázeň byla „dobrá, poctivá a obchodní“.

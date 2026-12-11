@@ -1,0 +1,67 @@
+id: '309'
+list: '309'
+strana: recto
+sken: 323
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de largeur, ou de demy aulne demy quart, et auront une lizière d'un seul coté de l'estoffe de differentes couleurs à la chaisne, pour les discerner d'avec les autres estoffes de fine et pure soye.
+  cs: |-
+    nebo půl lokte {aulne} a půl čtvrtky a budou mít jen na jedné straně látky okraj {lizière} odlišných barev v osnově {chaisne}, aby se daly rozeznat od jiných látek {estoffes} z jemného a čistého hedvábí.
+- typ: odstavec
+  de: |-
+    55. Quant à la brocatelle, toile de pourpoint, echarpe de soye egyptienne, satin de la Chine, damas, caffart (1), camelotine moderne, satin de Bruge, legatine, serge dauphine, etamine du Lude (2) et autres camelots, trippe de velours, ostade, demi ostade, basins, fustaines, moncayart (3), et generalement toutes sortes d'estoffes inventées ou à inventer, faites ou meslées de poil, fleuret, fil, laine et coton, suivant l'echantillon, commission ou commande, qui seront données ausdits marchands et maistres, ne seront de moins de la largeur de demi aulne, moins un seize, ou demi aulne entière ou demi aulne un seize d'aulne, à peine de vingt quatre livres parisis d'amende.
+  cs: |-
+    55. Pokud jde o brokatel {brocatelle}, kabátcové plátno {toile de pourpoint}, egyptskou hedvábnou šerpu {echarpe de soye egyptienne}, čínský atlas {satin de la Chine}, damašek {damas}, kafart {caffart} (1), moderní kamelotinu {camelotine moderne}, bruggský atlas {satin de Bruge}, legatinu {legatine}, dauphinskou serž {serge dauphine}, etamín z Lude {etamine du Lude} (2) a jiné kameloty {camelots}, tripový samet {trippe de velours},[^1] ostadu {ostade}, poloostadu {demi ostade}, baziny {basins}, barchety {fustaines}, moncayart {moncayart} (3) a vůbec všechny druhy látek vynalezených nebo těch, které se teprve vynaleznou, zhotovených ze srsti {poil}, floretu {fleuret}, nití, vlny a bavlny nebo s nimi smíšených, podle vzorku {echantillon}, pověření nebo objednávky, které řečení kupci a mistři dostanou, nebudou užší než půl lokte bez jedné šestnáctiny, nebo celého půl lokte, nebo půl lokte a jednu šestnáctinu lokte, pod pokutou {amende} dvaceti čtyř pařížských liber {livres parisis}.
+- typ: odstavec
+  de: |-
+    56. Et pour ce qui est des moires unies, burails ou ferrandines, tant plaines, faconnées que figurées, tramées de laine, poil, fil, coton ou soye, pourront estre faites de quatre largeurs seulement, sçavoir d'un quartier et demy et de demi aulne moins un seize, et sans qu'elles puissent estre plus larges ni plus estroites que de deux dents de peigne, qui est de l'epaisseur d'un teston, à peine de quarante huit livres parisis d'amende et de saisie de la marchandise. Et ne pourront lesdits marchands ouvriers fabriquans mesler ou faire mesler de la soye crue ou teinte sur crud avec de la soye cuite, soit dans les moires, ferrandines ou autres estoffes cy-devant ou après specifiées; elles seront toutes de soye cuite, en chaisne, de poil en trame ou brochées, ou toutes de soye crue, sans aucun melange de la crue avec la cuite, le tout à peine d'estre les marchandises confisquées et coupées, et de quarante huit livres parisis d'amende pour la première fois, et de plus grande peine pour la seconde.
+  cs: |-
+    56. Pokud jde o jednobarevná moaré {moires unies}, buraily {burails} nebo ferandiny {ferrandines}, ať hladké, vzorované nebo figurální, protkávané útkem z vlny, srsti, nití, bavlny nebo hedvábí, smějí se vyrábět jen ve čtyřech šířích, totiž půldruhé čtvrtky {quartier} a půl lokte bez jedné šestnáctiny,[^2] a nesmějí být širší ani užší víc než o dva zuby paprsku {dents de peigne}, což je tloušťka testonu {teston},[^3] pod pokutou čtyřiceti osmi pařížských liber a zabavením {saisie} zboží. A řečení kupci dělníci výrobci nesmějí míchat nebo dávat míchat surové hedvábí {soye crue} nebo hedvábí barvené nasurovo s vyvařeným hedvábím {soye cuite}, ať v moaré, ferandinách, nebo v jiných látkách výše či níže uvedených; všechny budou z vyvařeného hedvábí v osnově, se srstí v útku nebo brokované {brochées}, anebo všechny ze surového hedvábí, bez jakéhokoli míchání surového s vyvařeným, to vše pod trestem, že zboží bude zkonfiskováno a rozřezáno, a pod pokutou čtyřiceti osmi pařížských liber poprvé a vyšším trestem podruhé.
+- typ: odstavec
+  de: |-
+    57. Feront des toiles de soye, gaze, etamines, crapaudailles (4), et generalement toutes autres semblables estoffes, qui seront tant en chaisne qu'en trame, de bonne et pure soye, à peine de confiscation et de vingt quatre livres d'amende; feront aussi des crespes crespées, crespes unis et gros crespes, de la mesme façon et qualité que ceux qui viennent de Boulogne, après toutesfois le tems expiré du privilège accordé au sieur Bourgey pour lesdits crespes (5).
+  cs: |-
+    57. [Mistři] budou vyrábět hedvábná plátna {toiles de soye}, gázu {gaze}, etamíny {etamines}, krepodaily {crapaudailles} (4) a vůbec všechny jiné podobné látky, které budou v osnově i v útku {trame} z dobrého a čistého hedvábí, pod trestem konfiskace a pokuty dvaceti čtyř liber {livres}; budou také vyrábět krepované krepy {crespes crespées}, hladké krepy {crespes unis} a hrubé krepy {gros crespes} téhož způsobu a jakosti jako ty, které přicházejí z Boloně,[^4] avšak teprve po uplynutí lhůty výsady {privilège} udělené panu Bourgeymu na řečené krepy (5).
+- typ: odstavec
+  de: |-
+    58. Pourront les marchands et maistres dudit estat faire et faire faire toutes
+  cs: |-
+    58. Kupci a mistři řečeného stavu {estat} smějí vyrábět a dávat vyrábět všechny
+- typ: odstavec
+  de: |-
+    (1) Le cafart est un damas fabriqué en Flandre, dont la trame est de fil et la chaîne de soie.
+  cs: |-
+    (1) Kafart {cafart} je damašek vyráběný ve Flandrech, jehož útek {trame} je ze lněné nitě a osnova {chaîne} z hedvábí.
+- typ: odstavec
+  de: |-
+    (2) Petite ville de l'Anjou, érigée en duché, aujourd'hui canton, du département de la Sarthe.
+  cs: |-
+    (2) Městečko v Anjou, povýšené na vévodství, dnes sídlo kantonu v departementu Sarthe.
+- typ: odstavec
+  de: |-
+    (3) La plupart de ces étoffes sont citées dans les statuts des merciers de 1613, art 12. Il y a entre autres des « serges de seigneur et de layde » qui sont peut-être la serge dauphine et l'étamine du Lude. Les noms ont souvent changé avec la variété infinie des étoffes de fantaisie qu'il est à peu près impossible d'établir.
+  cs: |-
+    (3) Většina těchto látek je uvedena ve stanovách kramářů {merciers} z roku 1613, čl. 12. Jsou tam mimo jiné „serže seigneur a layde“ {serges de seigneur et de layde}, což jsou snad dauphinská serž a etamín z Lude. Názvy se často měnily spolu s nekonečnou rozmanitostí módních látek {étoffes de fantaisie}, takže je téměř nemožné je určit.
+- typ: odstavec
+  de: |-
+    (4) Crepodailles, crêpe fort délié dont on fait des coiffes de femmes et des voiles de religieuses.
+  cs: |-
+    (4) Krepodaily {crepodailles}, velmi jemný krep, z něhož se dělají ženské čepce {coiffes} a závoje řeholnic.
+- typ: odstavec
+  de: |-
+    (5) Les crêpes de soie furent inventés à Bologne, en Italie, et importés en France par Bourgey et Jacques Dupuis. Les fabriques les plus importantes furent de tout temps celles de Lyon. (Savary, t. I, col. 1604.)
+  cs: |-
+    (5) Hedvábné krepy byly vynalezeny v Boloni v Itálii a do Francie je přinesli Bourgey a Jacques Dupuis. Nejvýznamnější manufaktury na ně byly odedávna v Lyonu. (Savary, t. I, col. 1604.)
+poznamky:
+- n: 1
+  text: 'Trippe (tripe) de velours – samet s vlasem z vlny (někdy s lněnou nebo konopnou osnovou), užívaný na čalounění a levnější oděvy; ostade – lehká vlněná látka podobná serži.'
+- n: 2
+  text: 'Tak v tisku: článek ohlašuje „čtyři šíře“, ale vyjmenovává jen dvě; část výčtu zřejmě vypadla už ve stanovách nebo v edici.'
+- n: 3
+  text: 'Teston – stříbrná mince (francouzská ražba 16. století); její tloušťka zde slouží jako míra přípustné odchylky v šíři látky.'
+- n: 4
+  text: 'Boulogne zde znamená italskou Boloňu (Bologna), jak vysvětluje poznámka editora (5).'

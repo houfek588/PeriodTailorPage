@@ -1,0 +1,67 @@
+id: '069'
+list: '69'
+strana: recto
+sken: 81
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Les bobines devaient porter le poids du bois pour peser facilement le fil d'or; il était bien défendu de mettre du faux en dedans et du fin par-dessus, mais seulement tout l'un ou tout l'autre. La Cour défendait toute fonte de monnaies et se réservait de livrer aux tireurs tous les trois mois l'or nécessaire à leur travail.
+  cs: |-
+    Na cívkách {bobines} musela být vyznačena váha dřeva, aby se zlatá nit {fil d'or} dala snadno zvážit;[^1] bylo přísně zakázáno dávat dovnitř nepravé a navrch ryzí [zlato], nýbrž jen buď všechno jedno, nebo všechno druhé. Mincovní soud {Cour} zakazoval jakékoli tavení mincí a vyhrazoval si, že bude tahačům {tireurs} každé tři měsíce vydávat zlato potřebné k jejich práci.
+- typ: odstavec
+  de: |-
+    Le prix du métier, en 1551, était de 40 sols au Roi plus 4 livres aux jurés, avec caution de 10 marcs d'argent. En 1750, la maîtrise de tireur d'or est portée à 500 livres. Il y avait 40 maîtres de chef-d'œuvre, sans aucun maître de lettres.
+  cs: |-
+    Poplatky za přijetí do řemesla {prix du métier} činily roku 1551 40 sou {sols} pro krále a k tomu 4 libry {livres} pro přísežné {jurés}, se zárukou {caution} 10 hřiven stříbra. Roku 1750 bylo mistrovské právo {maîtrise} tahače zlata zvýšeno na 500 liber. Bylo [tehdy] 40 mistrů s mistrovským kusem {maîtres de chef-d'œuvre} a ani jeden mistr z listiny {maître de lettres}.[^2]
+- typ: odstavec
+  de: |-
+    Les autres prescriptions concernent l'administration ordinaire des métiers: apprentissage de six ans, commençant à l'âge de douze ans; chef-d'œuvre consistant à tirer 2 marcs d'or et d'argent faux, défense de faire des banquets sous peine de déchéance des maîtres comme de l'aspirant; dispense du chef-d'œuvre et de moitié des droits pour les fils et gendres de maîtres; interdiction de vendre de l'or faux pour des ouvrages autres que les fils d'or.
+  cs: |-
+    Ostatní předpisy se týkají běžné správy řemesel: učení {apprentissage} v trvání šesti let, začínající ve věku dvanácti let; mistrovský kus {chef-d'œuvre} spočívající v tom, že [uchazeč] vytáhne 2 hřivny nepravého zlata a stříbra; zákaz pořádat hostiny {banquets} pod trestem ztráty práv pro mistry i pro uchazeče {aspirant}; prominutí mistrovského kusu a poloviny poplatků {droits} pro syny a zetě mistrů; zákaz prodávat nepravé zlato na jiné výrobky než na zlaté nitě.
+- typ: odstavec
+  de: |-
+    La Cour des monnaies supprima toute distinction entre les tireurs, batteurs et écacheurs qui durent rester unis. En 1570, ils obtinrent l'autorisation d'avoir une chambre ou bureau pour recevoir les marchandises et régler les affaires de la communauté; il était situé rue Saint-Denis.
+  cs: |-
+    Mincovní soud {Cour des monnaies} zrušil jakékoli rozlišování mezi tahači, tepači {batteurs} a zplošťovači {écacheurs}, kteří museli zůstat spojeni. Roku 1570 získali povolení mít komoru čili úřadovnu {chambre ou bureau}, kde by přijímali zboží a vyřizovali záležitosti cechu {communauté}; nacházela se v ulici Saint-Denis.
+- typ: odstavec
+  de: |-
+    Au XVIIe siècle nous voyons de fréquents procès avec les tissutiers rubaniers; les tireurs d'or sont seuls maintenus dans leur droit de tirer l'or et l'argent et d'aller visiter les rubaniers.
+  cs: |-
+    V 17. století se setkáváme s častými spory se stužkaři {tissutiers rubaniers}; jedině tahači zlata {tireurs d'or} jsou potvrzeni ve svém právu táhnout zlato a stříbro a chodit na prohlídky {visiter} ke stužkařům.
+- typ: odstavec
+  de: |-
+    Saint Éloi, patron de la confrérie, avait sa chapelle dans l'église de Saint-Sauveur. En somme, bien que placée dans une même subordination vis-à-vis des orfèvres, la communauté des tireurs d'or fit preuve de plus d'activité que les batteurs d'or; ses statuts furent renouvelés en double expédition au XVIe siècle, confirmés sous plusieurs règnes et imprimés (1) avec ses autres documents. En 1691, ses deux offices de jurés furent rachetés pour 2,000 livres, et en 1745 les offices d'inspecteurs pour 4,000 livres.
+  cs: |-
+    Svatý Eligius (Éloi), patron bratrstva {confrérie}, měl svou kapli v kostele Saint-Sauveur.[^3] Celkem vzato projevoval cech tahačů zlata, přestože byl vůči zlatníkům {orfèvres} ve stejné podřízenosti, více činnosti než zlatotepci {batteurs d'or}; jeho stanovy {statuts} byly v 16. století obnoveny ve dvojím vyhotovení {double expédition}, potvrzeny za několika panování a vytištěny (1) spolu s jeho dalšími listinami. Roku 1691 byly jeho dva úřady přísežných {offices de jurés} vykoupeny za 2 000 liber a roku 1745 úřady inspektorů {offices d'inspecteurs} za 4 000 liber.
+- typ: nadpis
+  uroven: 2
+  de: I. 1551, septembre.
+  cs: I. 1551, září.
+- typ: odstavec
+  de: Lettres patentes de Henri II, confirmant les statuts des tireurs d'or en 28 articles.
+  cs: Patentní listina {Lettres patentes} Jindřicha II., potvrzující stanovy tahačů zlata o 28 článcích {articles}.
+- typ: odstavec
+  de: Ordonn., 2e vol. de Henri II, X1a 8617, fol. 452. — Coll. Lamoignon, t. VII, fol. 328.
+  cs: Ordonn., 2e vol. de Henri II, X1a 8617, fol. 452. — Coll. Lamoignon, t. VII, fol. 328.
+- typ: odstavec
+  de: |-
+    Veu par nous, Anthoine des Essars, lieutenant civil de la prevosté de Paris... Nostre advis est, sauf le bon plaisir du Roy et pour la chose publicque, que y sera bon de garder et observer oudit mestier de tireur d'or et d'argent les articles qui s'ensuyvent:
+  cs: |-
+    Když jsme my, Anthoine des Essars, civilní lieutenant {lieutenant civil} pařížského prévôtství {prevosté}, shlédli… Naše dobrozdání je, s výhradou královy libovůle a pro obecné dobro, že bude dobré zachovávat a dodržovat v řečeném řemesle {mestier} tahače zlata a stříbra {tireur d'or et d'argent} články, které následují:
+- typ: odstavec
+  de: |-
+    1. Que oudit mestier y aura quatre maistres jurez qui seront esleus par la communaulté des maistres d'icelluy mestier, et feront le serment par devant nostre prevost de Paris ou son lieutenant, ou nostre procureur oudit Chastelet, de bien
+  cs: |-
+    1. Že v řečeném řemesle budou čtyři přísežní mistři {maistres jurez}, které bude volit cech {communaulté} mistrů téhož řemesla a kteří složí přísahu před naším pařížským prévôtem {prevost de Paris} nebo jeho lieutenantem, anebo před naším prokurátorem {procureur} při řečeném Châteletu, že budou dobře
+- typ: odstavec
+  de: (1) Recueil des tireurs, écacheurs et fileurs d'or. Paris, Charles Huguier, 1720, in-4° de 30 pages.
+  cs: (1) Recueil des tireurs, écacheurs et fileurs d'or. Paříž, Charles Huguier, 1720, ve čtvrtce, 30 stran.
+poznamky:
+- n: 1
+  text: Váha prázdné dřevěné cívky (tára) se na ní vyznačovala, aby se od celkové váhy dala odečíst a zjistit tak čistá váha drahého kovu; viz článek 10 stanov na s. 71–72.
+- n: 2
+  text: Mistr z listiny (maître de lettres) – mistr, který nezískal mistrovské právo zkouškou a mistrovským kusem, nýbrž koupí královské listiny (lettres de maîtrise), jež panovníci vydávali při slavnostních příležitostech (nástup na trůn, sňatek, narození následníka) a prodávali ve prospěch pokladny.
+- n: 3
+  text: Svatý Eligius (Éloi, asi 588–660), zlatník a mincmistr Dagoberta I., později biskup v Noyonu, patron zlatníků a kovodělných řemesel. Kostel Saint-Sauveur stál v ulici Saint-Denis; zbořen byl koncem 18. století.

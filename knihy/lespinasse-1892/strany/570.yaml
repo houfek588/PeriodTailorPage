@@ -1,0 +1,62 @@
+id: '570'
+list: '570'
+strana: verso
+sken: 586
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    lesdits maistres ne aultres faire aucunes espingles de fer blanchies, et ce pour le proffict et utillité du publicq, en peyne de quatre escuz d'amende applicquable comme dessus.
+  cs: |-
+    řečení mistři {maistres} ani jiní vyrábět žádné bělené {blanchies}[^1] špendlíky {espingles} ze železa, a to pro prospěch a užitek veřejnosti, pod pokutou {amende} čtyř écu {escuz}, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    20. Item, aulcun maistre et veufve de maistre ne pourront tenir plus d'ung ouvrier ou bouticque d'icelluy mestier pour y vendre de la marchandise concernant icelluy, sy ce n'est le jour et veille de l'an, que l'on pourra tenir deux bouticques, si bon leur semble, à peyne de dix escus d'amende applicquable comme dessus.
+  cs: |-
+    20. Dále, žádný mistr ani vdova po mistrovi nesmějí mít víc než jednu dílnu[^2] nebo krám {bouticque} tohoto řemesla {mestier}, aby v něm prodávali zboží, které se ho týká, leda v den Nového roku a v jeho předvečer, kdy smějí mít dva krámy, uznají-li to za vhodné, pod pokutou deseti écu, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    21. Item, deffenses sont faictes à tous jurez de recepvoir aucun maistre en chef d'œuvre, que premierement ils n'ayent veu leur brevet et quictance, comme il a servy bien et deuement son maistre en ceste dicte Ville quatre années finyes et accomplies, en peyne de deux escuz d'amende applicquable comme dessus.
+  cs: |-
+    21. Dále, všem přísežným {jurez} se zakazuje přijmout někoho za mistra na základě mistrovského kusu {chef d'œuvre}, dokud nespatří jeho učební smlouvu {brevet} a potvrzení {quictance}, že svému mistrovi v tomto městě dobře a řádně sloužil čtyři celé a dokonané roky, pod pokutou dvou écu, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    22. Item, ne pourront lesdits jurez espingliers bailler patron pour faire chef d'œuvre à aulcun dudit mestier, sanz apeller quatre bacheliers pour veoir et commencer ledit chef d'œuvre qui sera ung millier d'espingles; et icelluy sera faict en la maison de l'ung des jurez chacun à son tour, et en auront lesdits jurez, chacun, quarante sols parisis pour leurs droicts et vingt sols parisis pour subvenir aux affaires de la confrairie.
+  cs: |-
+    22. Dále, řečení přísežní špendlíkáři nesmějí nikomu z řečeného řemesla zadat vzor {patron} k mistrovskému kusu, aniž přizvou čtyři bakaláře {bacheliers}, aby řečený mistrovský kus, totiž tisíc špendlíků, viděli a zahájili; a ten bude zhotoven v domě jednoho z přísežných, každého popořadě, a řečení přísežní dostanou každý čtyřicet pařížských sou {sols parisis} jako svůj poplatek a dvacet pařížských sou na potřeby bratrstva {confrairie}.
+- typ: odstavec
+  de: |-
+    23. Item, ne pourront lesdits jurez recepvoir aulcun compagnon au faict de chef d'œuvre sy, auparavant que d'aller le faire recepvoir pardevant Mr le procureur du Roy, icelluy chef d'œuvre n'est veu et deployé en la presence de tous les maistres espingliers, afin d'en dire leur avis s'il est bien faict ou non, à peyne de dix escus d'amende applicquable comme dessus.
+  cs: |-
+    23. Dále, řečení přísežní nesmějí přijmout žádného tovaryše {compagnon} na základě mistrovského kusu, pokud tento mistrovský kus dříve, než ho dají přijmout před panem královským prokurátorem {procureur du Roy}, nebude prohlédnut a rozložen v přítomnosti všech mistrů špendlíkářů, aby o něm řekli své mínění, zda je dobře udělán, či ne, pod pokutou deseti écu, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    24. Item, nul maistre espinglier ne pourra mectre nul compagnon en besongne, sortant de chez un aultre maistre de ceste dicte Ville, que premièrement ledit maistre n'aille ou envoye s'enquerir au logis du maistre dont sera party le compagnon, pourquoy il en sera allé; et enjoinct auxdits serviteurs d'advertir leurs maistres ung mois devant que de leur en aller, et ce sur peyne, à sçavoir, audit maistre d'un escu et au serviteur vingt sols, applicquables comme dessus.
+  cs: |-
+    24. Dále, žádný mistr špendlíkář nesmí zaměstnat žádného tovaryše, který odchází od jiného mistra tohoto města, dokud řečený mistr nezajde nebo nepošle do domu mistra, od něhož tovaryš odešel, a nepřeptá se, proč odešel; a řečeným tovaryšům {serviteurs} se nařizuje, aby své mistry upozornili měsíc předtím, než od nich odejdou, a to pod pokutou, totiž pro řečeného mistra jednoho écu a pro tovaryše dvaceti sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    25. Item, les maistres de ceste Ville de Paris pourront faire imprimer sur leur pappier: espingles de la Reyne. Et pour obvier aux abbuz, chacun maistre marquera sur son pappier sa marque au millieu de chacun demy millier, et où il sera trouvé quelques marchandises d'espingles n'estant marquées à la marque de celluy qui les aura faictes, il payera demy escu d'amende applicquable comme dessus.
+  cs: |-
+    25. Dále, mistři tohoto města Paříže smějí dávat na svůj papír tisknout „espingles de la Reyne“ (královniny špendlíky). A aby se předešlo zneužívání, každý mistr vyznačí na svém papíře svou značku {marque} uprostřed každého půltisíce; a kde se najde nějaké zboží – špendlíky – neoznačené značkou toho, kdo je vyrobil, zaplatí [vinník] pokutu půl écu, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    26. Item, s'il advient qu'aulcun maistre dudit mestier n'ayt fil de laton pour travailler, en ce cas les aultres maistres qui en auront seront tenuz et contraincts en bailler à ceulx qui n'en n'auront point pour travailler, en leur payant vingt cinq sols par chacun cent pesant de proffict ou au prorata, en peyne de dix escus d'amende applicable comme dessus à ceulx qui en auront plus de trois torches.
+  cs: |-
+    26. Dále, stane-li se, že některý mistr řečeného řemesla nebude mít mosazný drát {fil de laton}, aby mohl pracovat, jsou v tom případě ostatní mistři, kteří ho mají, povinni a zavázáni ho postoupit těm, kdo ho k práci nemají, za zisk dvaceti pěti sou z každého centu {cent pesant}[^3] váhy nebo poměrně [z menšího množství], pod pokutou deseti écu, rozdělenou jako výše, pro ty, kdo ho budou mít víc než tři svitky {torches}[^4].
+- typ: odstavec
+  de: |-
+    27. Item, ne pourront lesdits maistres ne aultres vendre ne estaller aulcune
+  cs: |-
+    27. Dále, řečení mistři ani jiní nesmějí prodávat ani vykládat na prodej žádné
+poznamky:
+- n: 1
+  text: Blanchir – bělit, tj. pocínovat; pocínované železné špendlíky napodobovaly dražší pocínované mosazné a snadno rezavěly, proto byly zakázány „pro užitek veřejnosti“, kdežto černě lakované (čl. 19) byly dovoleny.
+- n: 2
+  text: Tisk má „ouvrier“, zde zřejmě místo „ouvroir“ (dílna, otevřený krám do ulice), nikoli „dělník“.
+- n: 3
+  text: Cent pesant – cent, sto liber váhy (pařížská libra ≈ 489 g, tedy asi 49 kg).
+- n: 4
+  text: Torche – svitek, kotouč stočeného drátu, v němž se mosazný drát prodával.

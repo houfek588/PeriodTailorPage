@@ -1,0 +1,94 @@
+id: '173'
+list: '173'
+strana: recto
+sken: 208
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    seront, ou par leurs gens, afin que l'en sache qui devra respondre de ladicte fraude.
+  cs: |-
+    patří, nebo jejich lidé, aby se vědělo, kdo se má z řečeného podvodu zodpovídat.
+- typ: odstavec
+  de: |-
+    (27) Item. Nulz draps, fors ceulx seulement qui seront faiz en ladicte Ville, Banlieue & Boujon, ne seront souffers estre mis ne apportez au ᵃ Lendit, en la loge des Drapiers d'Evreux.
+  cs: |-
+    (27) Item. Žádná sukna {draps} kromě těch, která budou vyrobena v řečeném městě, předměstském okrsku {Banlieue} a obvodu boujonu {Boujon}[^1], nebude dovoleno vystavit ani přinést na ᵃ jarmark Lendit do kotce {loge} soukeníků {Drapiers} z Évreux.
+- typ: odstavec
+  de: |-
+    (28) Item. Il sera defendu à tous les (k) Eschardeurs de ladicte Ville, Banlieue & Boujon, que sitôt qu'ilz auront encommencé à escharder la laine d'aucun drap, qu'ilz ne mettent ou meslent autre laine parmi; & que se il leur survient autre laine à escharder, qu'ilz n'y employent ou mettent en besongne les eschardes dont ilz auront encommencié ladicte premiere laine, jusques à ce que elle soit toute achevée, & que lesdictes eschardes soient bien ᵇ noctoyées, pour l'inconvénient des mauvais labours & faulses euvres qui en peuvent ensuir; & s'aucun est trouvé faisant le contraire, il l'amendera.
+  cs: |-
+    (28) Item. Všem (k) mykačům {Eschardeurs}[^2] z řečeného města, předměstského okrsku a obvodu boujonu bude zakázáno, aby, jakmile začnou mykat {escharder} vlnu pro nějaké sukno, do ní dávali nebo přimíchávali jinou vlnu; a naskytne-li se jim jiná vlna k mykání, ať na ni nepoužívají ani nenasazují mykadla {eschardes}, jimiž začali řečenou první vlnu, dokud nebude celá hotová a dokud nebudou řečená mykadla dobře ᵇ vyčištěna – kvůli škodě ze špatné práce a falešných výrobků, které by z toho mohly vzejít; a bude-li někdo přistižen, že jedná opačně, zaplatí pokutu.
+- typ: odstavec
+  de: |-
+    (29) Item. Ou mestier dessusdit, aura six Jurez qui y seront instituez par le Bailly ou son Lieutenant, chascun an, au terme d'Assencion, pour visiter le fait de la Drapperie, afin que nulle mauvaise euvre n'y soit faicte, ne aucune chose contre les poins dessusdiz; & pourront aller veoir & visiter touteffoiz qu'il leur plaira, par tous les ᶜ ouvreurs & lieux où l'en ᵈ ouvera dudit mestier de Drapperie, & où il aura draps, laines & filez ordonnez à faire draps; & seront tenuz lesdiz Jurez faire le serement devant ledit Bailli ou son Lieutenant, que bien & loyalment & véritablement gouverneront & viseteront ledit mestier à leur conscience & au prouffit du peuple, & que toutes les faultes, offences & mesprentures qui se trouveront, ou pourront trouver avoir esté faittes & commises ou fait & mestier de ladicte drapperie, ilz apporteront à Justice par devers le Bailli, pour estre enregistré & en ordonner comme il appartendra: & de ce faire lesdiz Jurez qui se changeront chascun an, auront Lettre par laquelle ilz auront povoir de prendre ou faire prendre par eulx ou par le premier Sergent qu'ilz requerront, toutes les mauvaises euvres, deffaultes, offences & mesprentures qu'ilz trouveront ès euvres dudit mestier, & de les apporter audit Bailli.
+  cs: |-
+    (29) Item. V řečeném řemesle {mestier} bude šest přísežných {Jurez}, které každý rok v termínu Nanebevstoupení Páně ustanoví bailli {Bailly} nebo jeho zástupce {Lieutenant}, aby dohlíželi na soukenictví {Drapperie}, aby se v něm nedělala žádná špatná práce ani nic proti výše řečeným bodům. Smějí chodit, kdykoli se jim zlíbí, prohlížet a kontrolovat všechny ᶜ dílny {ouvreurs} a místa, kde se ᵈ pracuje v řečeném soukenickém řemesle a kde budou sukna, vlny a příze {filez} určené k výrobě suken. Řečení přísežní jsou povinni složit před řečeným bailliem nebo jeho zástupcem přísahu, že budou řečené řemeslo dobře, poctivě a pravdivě spravovat a prohlížet podle svého svědomí a k prospěchu lidu a že všechny vady, provinění a přestupky {mesprentures}, které najdou nebo o nichž zjistí, že byly učiněny a spáchány v soukenictví a jeho řemesle, předloží soudu {Justice} u bailliho, aby byly zapsány a aby se s nimi naložilo, jak bude příslušet. K tomu dostanou řečení přísežní, kteří se budou každý rok měnit, listinu {Lettre}, jíž budou zmocněni zabavovat nebo dávat zabavovat, sami nebo prvním soudním sluhou {Sergent}, kterého o to požádají, všechny špatné výrobky, nedostatky, provinění a přestupky, které najdou ve výrobcích řečeného řemesla, a přinášet je řečenému baillimu.
+- typ: odstavec
+  de: |-
+    (30) Item. De toutes les amendes qui escherront de ladicte Drapperie & des mestiers dessusdiz, le Roy aura la moitié, & les Jurez l'autre moitié pour leur peine.
+  cs: |-
+    (30) Item. Ze všech pokut {amendes}, které připadnou ze soukenictví a výše řečených řemesel, dostane král polovinu a přísežní druhou polovinu za svou námahu.
+- typ: odstavec
+  de: |-
+    (31) Item. Pour obvier aux fraudes qui pourroient estre commises ou fait de la Drapperie, est ordonné un Séel lequel a esté & sera doresenavant par chascun an baillé aux Jurez, duquel Séel les draps marchans & qui pour le temps avenir seront trouvez selon les ordonnances dudit mestier, bons & loyaulx par lesdiz Jurez, & qui auront esté faiz en la Ville, Banlieue & Boujon d'Evreux, seront séellez par lesdiz Jurez, & lors pourront estre venduz partout comme bons & loyaulx. Se seront tenuz lesdiz Jurez de séeller deux fois le jour; c'est assavoir, la premiere au partir de la ᵉ place, & l'autre au premier son de Vespres de l'Eglise nostre Dame d'Evreux, au lieu à ce ordonné.
+  cs: |-
+    (31) Item. K zamezení podvodů, které by mohly být spáchány v soukenictví, je zřízena pečeť {Séel}, která byla a bude napříště každý rok předávána přísežným. Touto pečetí budou řečení přísežní pečetit kupecká sukna {draps marchans}, která v budoucnu shledají podle nařízení {ordonnances} řečeného řemesla dobrými a poctivými a která budou vyrobena ve městě, předměstském okrsku a obvodu boujonu Évreux; potom je bude možné všude prodávat jako dobrá a poctivá. A řečení přísežní jsou povinni pečetit dvakrát denně, totiž poprvé při odchodu z ᵉ tržiště {place} a podruhé při prvním zvonění k nešporám v kostele Panny Marie v Évreux, na místě k tomu určeném.
+- typ: odstavec
+  de: |-
+    (32) Item. Tous draps qui seront rompuz aux ᶠ poulies par fortune ou par mesgarde, & où il n'aura autre faulte, cautelle ou malice, seront séellez en la rompure, & le séel mis sur les deux rompures & non pas ou chief comme ès autres draps marchans qui seront séellez en ladicte Ville, pourveu que premierement lesdiz draps ainsi rompuz aient esté veuz & visitez aux poulies par les Jurez & Gardes de ladicte Drapperie, & que par eulx aient esté trouvez, bons loyaulx & marchans, & bien (l) amoisonnez de longueur & de largeur juxte l'Ordonnance sur ce faicte; & aussi les marchans qui vendront les draps ainsi rompus & séellez, comme dit est,
+  cs: |-
+    (32) Item. Všechna sukna, která se nešťastnou náhodou nebo nedopatřením protrhnou na ᶠ napínadlech {poulies} a na nichž nebude jiná vada, lest ani zlý úmysl, budou zapečetěna v místě protržení, a to tak, že se pečeť dá na oba okraje trhliny, a ne na začátek kusu {chief} jako u ostatních kupeckých suken, která se budou pečetit v řečeném městě; to za předpokladu, že takto protržená sukna nejprve na napínadlech uvidí a prohlédnou přísežní a strážci {Gardes} řečeného soukenictví a že je shledají dobrými, poctivými a kupeckými a dobře (l) odměřenými {amoisonnez} co do délky i šíře podle nařízení {Ordonnance}, které o tom bylo vydáno. Rovněž kupci, kteří budou prodávat takto protržená a zapečetěná sukna, jak bylo řečeno,
+- typ: odstavec
+  de: |-
+    ᵃ Voy. la note (b) de la p. 144. du 6.ᵉ Vol. de ce Rec.
+  cs: |-
+    ᵃ Viz 6. svazek této sbírky, s. 144, pozn. (b) [Lendit].
+- typ: odstavec
+  de: |-
+    ᵇ nétoyées.
+  cs: |-
+    ᵇ vyčištěna [noctoyées].
+- typ: odstavec
+  de: |-
+    ᶜ app. ouvroirs.
+  cs: |-
+    ᶜ patrně ouvroirs, tj. dílny [ouvreurs].
+- typ: odstavec
+  de: |-
+    ᵈ ouvrera.
+  cs: |-
+    ᵈ ouvrera, tj. bude se pracovat [ouvera].
+- typ: odstavec
+  de: |-
+    ᵉ Il faut app. entendre par ce mot, le lieu où s'assembloient les marchands à certaines heures.
+  cs: |-
+    ᵉ Tímto slovem [place] je patrně třeba rozumět místo, kde se kupci v určitých hodinách scházeli.
+- typ: odstavec
+  de: |-
+    ᶠ Voy. la note (e) de la p. 337. du 8.ᵉ Vol. de ce Rec.
+  cs: |-
+    ᶠ Viz 8. svazek této sbírky, s. 337, pozn. (e) [poulies].
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: |-
+    (k) Eschardeurs.] Ce mot sur lequel je n'ai rien trouvé, signifie-t-il la même chose que Cardeurs?
+  cs: |-
+    (k) Eschardeurs.] Znamená toto slovo, o němž jsem nic nenašel, totéž co Cardeurs [mykači]?
+- typ: odstavec
+  de: |-
+    (l) Amoisonnez.] Moison signifie mesure. Un drap bien amoisonné est celui qui a la longueur & la largeur portée par les Réglemens.
+  cs: |-
+    (l) Amoisonnez.] Moison znamená míru. Dobře odměřené {amoisonné} sukno je takové, které má délku a šíři předepsanou řády {Réglemens}.
+poznamky:
+- n: 1
+  text: |-
+    Boujon – úřední míra a značka suken a obvod, v němž platila; viz [[170|poznámku na s. 170]].
+- n: 2
+  text: |-
+    Editor slovo Eschardeurs nezná a tázavě je ztotožňuje s mykači (cardeurs); překládáme podle jeho výkladu. Eschardes jsou v článku zřejmě nástroje (mykadla), jimiž se vlna rozčesávala a které se před zpracováním jiné vlny musely vyčistit.

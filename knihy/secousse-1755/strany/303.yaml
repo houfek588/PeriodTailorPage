@@ -1,0 +1,47 @@
+id: '303'
+list: '303'
+strana: recto
+sken: 338
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Lettres de Charles VI. qui confirment les Statuts du Corps des Marchands Merciers de la Ville de Paris.
+  cs: (a) Listina Karla VI., jíž se potvrzují stanovy sboru kupců kramářů města Paříže.
+- typ: odstavec
+  de: CHARLES VI. à Paris, en Mars 1407.
+  cs: Karel VI. V Paříži, v březnu 1407.[^1]
+- typ: odstavec
+  de: |-
+    CHARLES, par la grace de Dieu, Roy de France. Sçavoir faisons à tous presens & avenir, que oye la relacion à Nous faicte par nostre amé & féal Chevalier, Conseillier & Chambellan, Guillaume Seigneur de Tignonville, Prevost de Paris pour Nous, disant que n'agueres par grant & meure deliberacion de Conseil, & pour le bien & utilité de Nous, de la chose publique & de la Marchandise de Mercerie exercitée en nostre bonne Ville de Paris, il avoit & a fait certains Status & Ordonnances sur le fait de ladicte marchandise, en la forme & maniere contenues en ses Lettres Patentes, contenans la forme qui s'ensuit.
+  cs: |-
+    Karel, z Boží milosti král Francie. Oznamujeme všem přítomným i budoucím, že jsme vyslechli zprávu, kterou nám podal náš milý a věrný rytíř, rada a komoří Guillaume, pán z Tignonville, náš pařížský prévôt {Prevost de Paris}, v níž uvádí, že nedávno po velké a zralé poradě a pro dobro a užitek náš, obecného blaha i kramářského obchodu {Marchandise de Mercerie} provozovaného v našem dobrém městě Paříži vydal jisté stanovy {Status} a nařízení {Ordonnances} o tomto obchodu v podobě a způsobem, jak jsou obsaženy v jeho patentní listině {Lettres Patentes}, která zní takto.
+- typ: odstavec
+  de: |-
+    A tous ceuls qui ces presentes Lettres verront: Guillaume Seigneur de Tignonville, Chevalier, Conseillier, Chambellan du Roy nostre S. & Garde de la Prevosté de Paris: Salut. (b) Sçavoir faisons que pour & afin de pourveoir à la grief complainte dès long-temps & par iteratives fois à nous faictes par les Marchands & Marchandes de Mercerie, demourans & frequentans en la bonne Ville de Paris, en ce que iceux Marchans & Marchandes disoient & dient que ledit mestier & marchandise qui est un des plus grans fais de marchandise qui soit en ladicte Ville, estoient moult diversiffiez, muez & changez, ensemble l'exercice & gouvernement d'iceulx, & que en ycellui estoient de jour en jour, & dès longtemps a, avoient estez commises plusieurs grans decepcions, fraudes & mauvaistiez, tant par Marchans forains & Oultremontains, comme autres, par faute de bonne reformacion & deue provision, & qu'il estoit necessité, au moins estoit très-expedient que les anciens Status & Ordonnances faiz sur ledit mestier & marchandise & leurs appartenances, feussent par nous ᵃ recolez, & en aucuns poins ᵇ muez, corrigez, interpretez, & plus amplement declerez, en aucuns autres augmentez, & en autres diminuez: Et en oultre estoit très-expedient que à tous iceulx autres articles & Status, fussent adjoutez aucuns autres poins & articles advisez par nous & les Conseilliers du Roy ou Chastellet de Paris, en la presence & par l'advis de la plus grant & seine partie des notables Merciers demourans en ladicte Ville, ci-dessoubs nommez; c'est à sçavoir, de Jehan Guerin, Droüet Midoulx, Guyot le Voyer, Jacques Massecher, Gillet Carré, Jehan Comptant, Charles Becquet, Jehan de Saint Martin, Jehan Lormier, Guillaume Granchier, Simon Poulart, Jehan Pilliot, Phlipot
+  cs: |-
+    Všem, kdo tuto listinu uvidí, Guillaume, pán z Tignonville, rytíř, rada a komoří krále, našeho pána, a správce pařížského prévôtství {Garde de la Prevosté de Paris}, pozdrav. (b) Oznamujeme, že jsme chtěli vyhovět těžké stížnosti, kterou nám již dlouho a opakovaně přednášeli kupci a kupkyně kramářského zboží {Marchands & Marchandes de Mercerie} bydlící v dobrém městě Paříži a navštěvující je. Tito kupci a kupkyně totiž říkali a říkají, že se řečené řemeslo {mestier} a obchod, který je jedním z největších obchodů v tomto městě, velmi rozrůznily, proměnily a změnily, a s nimi i jejich provozování a správa, a že se v něm den ode dne dějí a již odedávna dály mnohé velké klamy, podvody a zlovolnosti, jak ze strany přespolních {forains} a zaalpských {Oultremontains} kupců, tak jiných, pro nedostatek dobré nápravy a náležitého opatření; dále že bylo nutné, přinejmenším však velmi účelné, abychom staré stanovy {Status} a nařízení {Ordonnances} vydané pro řečené řemeslo a obchod a pro to, co k nim náleží, ᵃ znovu přezkoumali a v některých bodech ᵇ změnili, opravili, vyložili a obšírněji objasnili, v jiných rozšířili a v jiných omezili; a konečně že bylo velmi účelné, aby ke všem těmto dalším článkům {articles} a stanovám byly přidány některé další body a články, které jsme uvážili my a královští radové v pařížském Châteletu za přítomnosti a na radu větší a rozumnější části předních kramářů {Merciers} bydlících v řečeném městě, níže jmenovaných, totiž: Jehan Guerin, Droüet Midoulx, Guyot le Voyer, Jacques Massecher, Gillet Carré, Jehan Comptant, Charles Becquet, Jehan de Saint Martin, Jehan Lormier, Guillaume Granchier, Simon Poulart, Jehan Pilliot, Phlipot
+- typ: odstavec
+  de: ᵃ representez & examinez.
+  cs: ᵃ znovu předloženy a přezkoumány [recolez].
+- typ: odstavec
+  de: ᵇ changez.
+  cs: ᵇ změněny [muez].
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: |-
+    (a) Copié sur l'original qui est dans le dépôt du Corps des Merciers de Paris. On y conserve aussi une expédition en parchemin des Lettres de Henry II. du mois de Février 1548. qui confirment celles de Charles VI. qui y sont vidimées. Ces Lettres de Charles VI. se trouvoient dans plusieurs Registres de la Chambre des Comptes & du Châtelet de Paris. Les premiers ont été brûlés dans l'incendie de cette Chambre, & les autres ne sont plus dans le Dépôt du Châtelet. Dans le Livre rouge vieil du Châtelet, on trouve au fol. 212. les préambules des Lettres de Charles VI. & de celles du Prevôt de Paris, & les six premiers articles des Statuts. Les feuilles qui contenoient la suite de cette Pièce, ont été coupées. Les Lettres de Charles VI. ont déjà été imprimées à la p. 1. d'un Recueil des Statuts des Merciers de Paris, imprimé sans frontispice in-4.° & à la p. 13. du Livre intitulé: Statuts, Ordonnances & Règlemens du Corps des Marchands Merciers, Grossiers, Jouailliers de cette Ville de Paris, &c. Paris 1601. in-4.° Ces deux éditions sont très-peu correctes, principalement dans ce qui regarde l'ortographe, & il y a des endroits où le texte qui est corrompu, ne présente point de sens. [Voy. ci-dessous p. 308. note marg. (b).]
+  cs: |-
+    (a) Opsáno podle originálu, který je uložen v archivu {dépôt} sboru {Corps} pařížských kramářů {Merciers}. Uchovává se tam také pergamenové vyhotovení {expédition} listiny Jindřicha II. z února 1548, která potvrzuje listinu Karla VI. v ní pojatou do vidimusu {vidimées}. Tato listina Karla VI. byla zapsána v několika registrech účetní komory {Chambre des Comptes} a pařížského Châteletu. Registry komory shořely při jejím požáru a registry Châteletu již v jeho archivu nejsou. V Livre rouge vieil du Châtelet jsou na fol. 212. úvody listiny Karla VI. a listiny pařížského prévôta a prvních šest článků stanov; listy, které obsahovaly pokračování této listiny, byly vyřezány. Listina Karla VI. již byla otištěna na s. 1. jedné sbírky stanov pařížských kramářů, vytištěné bez titulního listu ve formátu in-4.°, a na s. 13. knihy nazvané Statuts, Ordonnances & Règlemens du Corps des Marchands Merciers, Grossiers, Jouailliers de cette Ville de Paris, &c. Paris 1601. in-4.° Obě tato vydání jsou velmi nesprávná, zvláště pokud jde o pravopis, a jsou v nich místa, kde porušený text nedává smysl. [Viz níže [[308|s. 308]], marginální pozn. (b).]
+- typ: odstavec
+  de: |-
+    (b) Sçavoir faisons que pour &c.] Dans le Livre rouge vieil du Châtelet de Paris, on lit dans cet endroit la phrase suivante qui n'est point dans l'original: Sçavoir faisons que entre les cures & solicitudes que nous avons voulu & tousjours voulons avoir tant que nous aurons en gouvernement laditte Prevosté, & a esté & est de tousjours garder & maintenir la bonne Ville de Paris, & la marchandise exercitée en icelle, en bonne regle, ordonnance & gouvernement; &, pour & afin de pourveoir, &c.
+  cs: |-
+    (b) Sçavoir faisons que pour &c.] V Livre rouge vieil du Châtelet de Paris se na tomto místě čte následující věta, která v originálu není: Sçavoir faisons que entre les cures & solicitudes que nous avons voulu & tousjours voulons avoir tant que nous aurons en gouvernement laditte Prevosté, & a esté & est de tousjours garder & maintenir la bonne Ville de Paris, & la marchandise exercitée en icelle, en bonne regle, ordonnance & gouvernement; &, pour & afin de pourveoir, &c. [Oznamujeme, že mezi starostmi a péčí, které jsme chtěli a vždy chceme mít, dokud budeme spravovat toto prévôtství, bylo a je vždy udržovat a zachovávat dobré město Paříž a obchod v něm provozovaný v dobrém řádu, pořádku a správě; a abychom vyhověli atd.]
+poznamky:
+- n: 1
+  text: 'Březen 1407 podle tehdejšího velikonočního počítání let, tj. březen 1408 našeho počítání. Prévôtova listina se stanovami, kterou král potvrzuje, je datována 18. února 1407 starého stylu (1408), viz [[309|s. 309]]; Lespinasse (Les métiers et corporations de la ville de Paris, sv. II, s. 249) ji proto uvádí pod rokem 1408.'

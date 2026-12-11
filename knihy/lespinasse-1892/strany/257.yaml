@@ -1,0 +1,51 @@
+id: '257'
+list: '257'
+strana: recto
+sken: 271
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: IV. 1470, 4 octobre.
+  cs: IV. 1470, 4. října.
+- typ: odstavec
+  de: |-
+    Sentence du prévôt de Paris, homologative de statuts pour la confrérie des merciers.
+  cs: |-
+    Rozhodnutí {sentence} pařížského prévôta, jímž se schvalují stanovy {statuts} pro bratrstvo {confrérie} kramářů {merciers}.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre gris, Y 6³, fol. 43. — Coll. Lamoignon, t. IV, fol. 592.
+  cs: |-
+    Arch. nat., Livre gris, Y 6³, fol. 43. — Coll. Lamoignon, t. IV, fol. 592.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces presentes lettres verront, Robert d'Estouteville, garde de la prevosté de Paris, salut (1)..... Comme plusieurs et grandes frauldes, deceptions et mauvaistiés ont esté commises oudit mestier, tant par marchans forains et oultremontains comme autres, qui ycelles ordonnances ont voullu et veullent contempner et adnuller, à quoy ils ont de tout leur povoir voulu obvier, et à ceste cause ont supporté de grandes charges et moult frais et despendu de leur propre, et aussy pour l'entretenement de la confrairie à monsieur saint Loys, qui despieça a esté elevée en l'eglise des Sains Innocens à Paris (2), ausquelles charges et pour ladite confrairie soustenir ils ne pourroient plus bonnement fournir et continuer, si ce n'estoit qu'il nous pleust de leur permectre et donner congié de lever et exiber doresnavant aucunes sommes de deniers sur ceulx qui se meslent et entremectent et qui se mesleront et entremectront dudit mestier et marchandises, en la manière qui s'ensuyt:
+  cs: |-
+    Všem, kdo tento list uvidí, Robert d'Estouteville, správce pařížského prévôtství {garde de la prevosté de Paris}, pozdrav (1) … Jelikož v řečeném řemesle {mestier} bylo spácháno mnoho velkých podvodů, klamů a nepravostí, jak přespolními {forains} a zaalpskými {oultremontains} kupci, tak jinými, kteří uvedenými nařízeními {ordonnances} chtěli a chtějí pohrdat a rušit je, čemuž [kramáři] ze vší své moci chtěli zabránit, a proto nesli velká břemena a mnoho výdajů a vynaložili mnoho ze svého; a také na udržování bratrstva {confrairie} pana svatého Ludvíka, které bylo již dávno zřízeno v kostele Svatých Neviňátek v Paříži (2); a tato břemena a udržování řečeného bratrstva by již nemohli dobře nést a dále hradit, leda by se nám zalíbilo povolit jim a dát svolení vybírat a vymáhat napříště určité peněžní částky od těch, kdo se zabývají a budou zabývat řečeným řemeslem a obchodem, a to tímto způsobem:
+- typ: odstavec
+  de: |-
+    1. C'est assavoir, sur chascun marchand ou marchande mercier ou mercière, capable dudit mestier et marchandise, et qui de nouvel ouvrera ou tiendra ouvrouer dudit mestier à Paris, six livres parisis, dont le Roy nostredit seigneur aura et luy appartiendra vint sols parisis, et le seurplus montant à cent sols parisis sera baillé aux maistres et jurez d'icelluy mestier et marchandise; sauf tant que les enfans d'aucun maistre d'icelluy mestier, quant il sera capable et aura puissance de lever ouvrouer dudit mestier, faire le pourra et ne paiera pour son entrée en icelluy que soixante sols parisis, dont ledit seigneur aura dix sols parisis, et le seurplus montant à cinquante sols parisis sera baillé auxdits maistres.
+  cs: |-
+    1. Totiž od každého kupce nebo kupkyně, kramáře nebo kramářky {mercier ou mercière}, způsobilého k řečenému řemeslu a obchodu, který nově začne v Paříži pracovat nebo mít dílnu {ouvrouer} tohoto řemesla, šest pařížských liber {livres parisis}, z nichž králi, našemu řečenému pánovi, připadne a bude náležet dvacet pařížských sou {sols parisis} a zbytek ve výši sto pařížských sou bude odevzdán mistrům a přísežným {maistres et jurez} tohoto řemesla a obchodu; vyjma to, že dítě kteréhokoli mistra tohoto řemesla, až bude způsobilé a schopné zřídit si dílnu tohoto řemesla, to bude smět učinit a za svůj vstup do něho zaplatí jen šedesát pařížských sou, z nichž řečený pán dostane deset pařížských sou a zbytek ve výši padesáti pařížských sou bude odevzdán řečeným mistrům.
+- typ: odstavec
+  de: |-
+    2. Item, sur chascun apprentis qui sera mis ou faict et marchandise d'icelluy, vint quatre sols parisis, en quoy ledit seigneur aura quatre sols parisis; et le seurplus montant à vint sols parisis sera baillié comme dessus, se ainsy n'estoit qui feust fils de maistre tenant ou qui eust tenu ouvrouer à Paris, ouquel cas il ne paiera aucune chose.
+  cs: |-
+    2. Dále od každého učně {apprentis}, který bude přijat k řemeslu {faict}[^1] a obchodu, dvacet čtyři pařížských sou, z nichž řečený pán dostane čtyři pařížské sou a zbytek ve výši dvaceti pařížských sou bude odevzdán jako výše; ledaže by šlo o syna mistra, který má nebo měl dílnu v Paříži, v kterémžto případě nezaplatí nic.
+- typ: odstavec
+  de: |-
+    (1) Suivent les noms d'environ soixante-dix marchands merciers, composant la plus grande partie de la communauté.
+  cs: |-
+    (1) Následují jména asi sedmdesáti kupců kramářů, kteří tvořili větší část cechu {communauté}.
+- typ: odstavec
+  de: |-
+    (2) La confrérie fut ensuite transportée à l'église du Saint-Sépulcre. (Voir ci-dessous, pièce V, du 12 juin 1543.) Sauval dit qu'elle était érigée dans la salle Saint-Louis, aux galeries du Palais, et que, malgré divers changements, ils célébraient encore en 1508 la fête de saint Louis, leur patron, dans une des salles du Palais. (Antiquités de Paris, t. II, p. 476.) Il doit y avoir confusion avec les merciers suivant la Cour, entièrement séparés de l'autre communauté. Il n'y a dans les statuts aucune preuve de l'existence de cette confrérie.
+  cs: |-
+    (2) Bratrstvo bylo později přeneseno do kostela Božího hrobu (Saint-Sépulcre). (Viz níže listinu V z 12. června 1543.) Sauval uvádí, že bylo zřízeno v sále svatého Ludvíka v galeriích Paláce, a že [kramáři] navzdory různým změnám ještě roku 1508 slavili svátek svatého Ludvíka, svého patrona, v jednom ze sálů Paláce. (Antiquités de Paris, t. II, p. 476.) Musí jít o záměnu s kramáři následujícími dvůr {merciers suivant la Cour}[^2], kteří byli od druhého cechu zcela odděleni. Ve stanovách není žádný doklad o existenci tohoto bratrstva.
+poznamky:
+- n: 1
+  text: Tisk má „mis ou faict et marchandise“, zřejmě za „mis au faict et marchandise“ (přijat k řemeslu a obchodu); překlad se řídí tímto smyslem.
+- n: 2
+  text: Merciers suivant la Cour – kramáři s privilegiem následovat královský dvůr (marchands privilégiés suivant la Cour), podléhající pravomoci královského dvorského maršálka (prévôt de l'Hôtel), nikoli cechovním přísežným; Palác (Palais) je justiční palác na ostrově Cité, v jehož galeriích měli své krámy.

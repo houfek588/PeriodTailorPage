@@ -1,0 +1,55 @@
+id: '241'
+list: '241'
+strana: recto
+sken: 255
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Les publications des statuts des merciers ont dû être fréquentes, soit en volume, soit en feuilles séparées. Les plus belles sont les éditions de 1727 et de 1752 (1).
+  cs: |-
+    Stanovy {statuts} kramářů musely vycházet často, ať ve svazcích, nebo na samostatných listech. Nejkrásnější jsou vydání z let 1727 a 1752 (1).
+- typ: odstavec
+  de: |-
+    Bibl. nat., Médailles. — Collections de la Ville et de la Monnaie.
+  cs: |-
+    Bibl. nat., Médailles. — Collections de la Ville et de la Monnaie.[^1]
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    renseignements utiles à rapprocher de ce qui a déjà été dit à propos des peintres (ci-dessus, p. 190) :
+  cs: |-
+    užitečných údajů, které je dobré srovnat s tím, co již bylo řečeno u malířů (výše, s. 190):
+- typ: odstavec
+  de: |-
+    1662, 27 août. — «Ledit jour les Six Corps estant assemblés au bureau des drappiers, il fut rezolu que chaque corps mettroit ès mains de Janot, huissier de MM. les drappiers, dans le premier mois prochain six louis d'or faisant soixante six livres, pour achepter des jetons d'argent pour estre distribués à chascun des Six Corps, sçavoir, quatre pour les assemblés extraordinaires, deux pour les ordinaires, èsquelles assemblées extraordinaires chaque corps sera tenu de s'y trouver au nombre de quatre au moins et deux pour l'ordinaire.» (Registre des merciers, p. 74.)
+  cs: |-
+    1662, 27. srpna. – „Téhož dne, když se Šest sborů {Six Corps} shromáždilo v úřadovně {bureau} soukeníků, bylo usneseno, že každý sbor složí během příštího měsíce do rukou Janota, soudního sluhy {huissier} pánů soukeníků, šest zlatých louisů {louis d'or}, činících šedesát šest liber {livres}, na nákup stříbrných žetonů {jetons}, které se budou rozdávat každému ze Šesti sborů, totiž čtyři za mimořádná shromáždění a dva za řádná; na tato mimořádná shromáždění je každý sbor povinen vyslat nejméně čtyři [členy] a na řádné dva.“ (Registre des merciers, p. 74.)
+- typ: odstavec
+  de: |-
+    1675, 27 juillet. — Il fut proposé de changer la cire que l'on donnait après les assemblées en jetons d'argent de la valeur de ladite cire.
+  cs: |-
+    1675, 27. července. – Bylo navrženo nahradit vosk {cire}, který se rozdával po shromážděních, stříbrnými žetony v hodnotě řečeného vosku.[^2]
+- typ: odstavec
+  de: |-
+    La compagnie trouva à propos tout d'une voix «que doresnavant l'on donneroit quatre jettons au lieu et place de ladite cire». (Registres des délibérations des merciers, p. 130.)
+  cs: |-
+    Shromáždění {compagnie} jednomyslně uznalo za vhodné, „aby se od nynějška místo řečeného vosku dávaly čtyři žetony“. (Registres des délibérations des merciers, p. 130.)
+- typ: odstavec
+  de: |-
+    1694, 23 septembre. — Afin de rendre les assemblées plus nombreuses, il sera distribué deux jetons d'argent à chacun des grands-gardes, gardes en charge et aux anciens, pour leur droit de présence aux assemblées, quand il y aura lieu de les convoquer. (Ibid., p. 189.)
+  cs: |-
+    1694, 23. září. – Aby byla shromáždění početnější, budou se rozdávat dva stříbrné žetony každému z vrchních strážců {grands-gardes}, úřadujících strážců {gardes en charge} a starších {anciens} jako odměna za přítomnost {droit de présence} na shromážděních, kdykoli bude třeba je svolat. (Ibid., p. 189.)
+- typ: odstavec
+  de: |-
+    (1) 1727. — Statuts et ordonnances du corps des marchands merciers. (Paris, Garnier, 1727, in-4°, 163 pages. Bibl. nat., fr. 13096, Belle édition, tranches dorées, reliée veau. Imprimée par ordre des sieurs Michel Judde, grand-garde, Philippe Lefort, Louis Leroy Defeteuil, Philippe Legras, Antoine Dejean, Jean François Bouquet, Henri Millon, gardes en charge.) Une autre édition in-4°, imprimée en 1752, a servi à la collection Lamoignon.
+  cs: |-
+    (1) 1727. – Statuts et ordonnances du corps des marchands merciers. (Paris, Garnier, 1727, in-4°, 163 stran. Bibl. nat., fr. 13096. Krásné vydání se zlatou ořízkou, vázané v teletině. Vytištěno z příkazu pánů: Michel Judde, vrchní strážce; Philippe Lefort, Louis Leroy Defeteuil, Philippe Legras, Antoine Dejean, Jean François Bouquet, Henri Millon, úřadující strážci.) Jiné vydání in-4°, vytištěné roku 1752, posloužilo sbírce Lamoignon.
+poznamky:
+- n: 1
+  text: |-
+    Popisek pod vyobrazením tří žetonů kramářů (líc a rub každého), které je v tisku uprostřed strany; výřez obrázku v edici není. Horní řada: žeton z roku 1588 – líc svatý Ludvík s korunou, žezlem a rukou spravedlnosti, opis SALVTIS SPEm COnFIRMABIT („Utvrdí naději spásy“), rub plachetnice na vlnách, opis QVI NAVEM RECTE DVXERIT („Kdo loď dobře povede“) a letopočet 1588; žeton z roku 1638 – líc svatý Ludvík s týmž opisem, rub štít se třemi loděmi a sluncem, opis QVO LVMINA VIBRAT 1638 („kam slunce vrhá své paprsky“; čtení opisu nejisté). Dolní řada: žeton z roku 1704 – líc svatý Ludvík ve svatozáři se žezlem a rukou spravedlnosti, opis AVSPICE NON ALIO („pod žádnou jinou záštitou“), rub tři lodě na moři pod sluncem, opis TE TOTO ORBE SEQVEMVR („budeme tě následovat po celém světě“) a v úseči LES MARCHANDS MERCIERS 1704 („kupci kramáři 1704“). Pod obrázky je uveden pramen: mincovní kabinet Bibl. nat. a sbírky města Paříže a pařížské mincovny.
+- n: 2
+  text: |-
+    Účastníkům shromáždění se původně rozdávaly voskové svíce či vosk (cire) jako odměna za účast; žetony (jetons de présence) je nahradily. Slovo „assemblés“ v zápisu z roku 1662 je v tisku tak (místo „assemblées“).

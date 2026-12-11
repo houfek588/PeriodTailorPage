@@ -1,0 +1,83 @@
+id: '156'
+list: '156'
+strana: verso
+sken: 168
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    aux anciens bacheliers de jurande, à l'effet de voir si laditte lettre n'aura point esté reçeue et remplie.
+  cs: |-
+    starším bakalářům přísežného úřadu {anciens bacheliers de jurande}, aby se zjistilo, zda řečená listina nebyla již přijata a naplněna[^1].
+- typ: odstavec
+  de: |-
+    17, 18. Les maistres dudit mestier ne pourront mesler l'or ou l'argent fin avec l'or et l'argent faux, filé ou non filé, encore qu'ils en soient requis.
+  cs: |-
+    17, 18. Mistři {maistres} řečeného řemesla {mestier} nebudou smět míchat ryzí zlato nebo stříbro {or ou argent fin} s nepravým zlatem a stříbrem {or et argent faux}, ať předeným, nebo nepředeným {filé ou non filé}, i kdyby o to byli žádáni.
+- typ: odstavec
+  de: |-
+    19. Ne pourront les maistres dudit mestier mesler l'or ou l'argent faux, filé ou non filé, avec l'or ou l'argent de masse, et ledit or ou argent de masse avec l'or de Paris et de bassin; pourront neantmoins avec l'or ou l'argent fin mesler toutes sortes de soyes fines, comme aussy avec l'or faux filé sur soyes, s'ils en sont requis, suivant l'article 17 desdites anciennes ordonnances.
+  cs: |-
+    19. Mistři řečeného řemesla nebudou smět míchat nepravé zlato nebo stříbro, předené či nepředené, se zlatem nebo stříbrem „de masse“ {or ou argent de masse} ani řečené zlato nebo stříbro „de masse“ s pařížským a kotlovým zlatem {or de Paris et de bassin}[^2]; s ryzím zlatem nebo stříbrem však smějí míchat všechny druhy jemného hedvábí {soyes fines}, stejně jako s nepravým zlatem předeným na hedvábí {or faux filé sur soyes}, jsou-li o to žádáni, podle článku 17 řečených starých nařízení {anciennes ordonnances}.
+- typ: odstavec
+  de: |-
+    20. Au regard des ouvrages de soye seront tenus de les faire tous de soye fine, sans y meler filozelle, sayette, fil ou laine, ni semblablement avec la filozelle mesler sayette, fil ou laine et ainsy des autres etoffes, sous pareille peine et confiscation et de huit livres parisis d'amende, suivant l'article 18 desdittes anciennes ordonnances.
+  cs: |-
+    20. Pokud jde o hedvábné výrobky {ouvrages de soye}, budou je povinni dělat celé z jemného hedvábí, aniž do nich přimísí filozel {filozelle}, sajetu {sayette}, nit {fil} nebo vlnu, a stejně tak nebudou smět s filozelem míchat sajetu, nit nebo vlnu, a tak i u ostatních materiálů {etoffes}, pod týmž trestem a zabavením {confiscation} a pokutou {amende} osmi pařížských liber {livres parisis}, podle článku 18 řečených starých nařízení.
+- typ: odstavec
+  de: |-
+    21. Feront lesdits passementiers boutonniers et enjoliveurs touttes sortes de passements de dentelles sur l'oreillet, aux fuseaux, aux epingles, à la main, d'or et d'argent, tant faux que fin, de soye, de fil blanc et de couleur, fins et communs, tant grands que petits, pourveu qu'ils soient faits d'estoffes du tout fines ou du tout fausses.
+  cs: |-
+    21. Řečení prýmkaři, knoflíkáři a zdobníci {passementiers boutonniers et enjoliveurs} budou dělat všechny druhy krajkových prýmků {passements de dentelles} na polštáři {sur l'oreillet}, paličkami {aux fuseaux}, se špendlíky {aux epingles} i ručně {à la main}[^3], ze zlata a stříbra, jak nepravého, tak ryzího, z hedvábí, z bílé i barevné nitě, jemné i obyčejné, velké i malé, pokud budou zhotoveny z materiálů {estoffes} buď zcela ryzích, nebo zcela nepravých.
+- typ: odstavec
+  de: |-
+    22. Feront aussy toutes sortes de passemens et dentelles, pleins et à jour, de noueure (1) à la main, garnis et enjolivés, pourveu qu'ils soient faits des qualités susdittes.
+  cs: |-
+    22. Budou také dělat všechny druhy prýmků a krajek {passemens et dentelles}, plných i prolamovaných {pleins et à jour}, ručně vázaných {de noueure (1) à la main}, obložených a zdobených {garnis et enjolivés}, pokud budou zhotoveny z výše uvedených jakostí {qualités}.
+- typ: odstavec
+  de: |-
+    23. Pourront aussy faire lesdits passementiers boutonniers et enjoliveurs toutes sortes de houpes et campanes, coulantes ou arretées, montées sur moules, et bourrelets noués et à l'esguille, pour garnir toutes sortes d'ouvrages, soit pour ornemens d'eglise ou ameublement.
+  cs: |-
+    23. Řečení prýmkaři, knoflíkáři a zdobníci budou také smět dělat všechny druhy bambulí {houpes} a zvonků {campanes}[^4], posuvných nebo pevných {coulantes ou arretées}, nasazených na jádrech {montées sur moules}, a valounků {bourrelets} vázaných i šitých jehlou {noués et à l'esguille}, k obkládání všech druhů výrobků, ať pro církevní ozdoby {ornemens d'eglise}, nebo pro bytové zařízení {ameublement}.
+- typ: odstavec
+  de: |-
+    24. Feront pareillement toutes sortes de crespines grandes et petites, doubles et simples, de toutes façons, sans aucune exception.
+  cs: |-
+    24. Stejně tak budou dělat všechny druhy třásní {crespines}, velkých i malých, dvojitých i jednoduchých, všeho provedení {façons}, bez jakékoli výjimky.
+- typ: odstavec
+  de: |-
+    25. Feront aussy toutes sortes de bourses nouées, au crochet et à la main, pleines et à jour, garnies et sans garnir; garniront toutes sortes de sacs, toilettes, portemanteaux, valises et foureaux de pistolets, feront collets, devants de cottes, coeffes, coeffures et autres enjolivemens des dependances desdits ouvrages dudit mestier, mentionnés en l'article 12 desdites anciennes ordonnances.
+  cs: |-
+    25. Budou také dělat všechny druhy vázaných měšců {bourses nouées}, háčkovaných {au crochet} i ručně vázaných, plných i prolamovaných, obložených i neobložených; budou obkládat všechny druhy pytlíků {sacs}, přehozů na šaty {toilettes}[^5], cestovních vaků {portemanteaux}, kufrů {valises} a pouzder na pistole {foureaux de pistolets}; budou dělat límce {collets}, předky sukní {devants de cottes}, čepce {coeffes}, pokrývky hlavy {coeffures} a jiné ozdoby {enjolivemens} patřící k řečeným výrobkům řečeného řemesla, uvedené v článku 12 řečených starých nařízení.
+- typ: odstavec
+  de: |-
+    26. Pourront aussy faire toutes sortes de tresses à gros et à petit point, gances rondes et quarrées, italiennes, pratiques à cœur, nattes à petits cœurs, bracelets, resnes, guides et cordons de chesnes et tours de cols, eguillettes tressées, sinets de livres, ceintures d'aubes et de soutanes; tresses, lacets, gances et raiseaux, cordons de rabats garnis et enjolivés, et tous autres enjolivemens qui se font sur le boisseau, à la jatte et au fuseau.
+  cs: |-
+    26. Budou také smět dělat všechny druhy copánků {tresses} hrubým i drobným vzorem {à gros et à petit point}, šňůrky {gances} kulaté a čtyřhranné, „italky“ {italiennes}, „praktiky“ s duší {pratiques à cœur}, pletenky s malými dušemi {nattes à petits cœurs}[^6], náramky {bracelets}, otěže {resnes}, vodítka {guides} a šňůry k řetízkům a na krk {cordons de chesnes et tours de cols}, pletené tkanice {eguillettes tressées}, záložky do knih {sinets de livres}, pásy k albám a sutanám {ceintures d'aubes et de soutanes}; copánky, tkanice {lacets}, šňůrky a síťky {raiseaux}, šňůrky k náprsním límcům {cordons de rabats} obložené a zdobené a všechny jiné ozdoby, které se dělají na válci {sur le boisseau}, na misce {à la jatte} a paličkou {au fuseau}[^7].
+- typ: odstavec
+  de: (1) Noueure, « nœud ».
+  cs: (1) Noueure, „uzel“.
+poznamky:
+- n: 1
+  text: |-
+    Tj. zda darovací listina na mistrovské právo nebyla již jednou uplatněna (každá taková listina opravňovala k přijetí jediného mistra).
+- n: 2
+  text: |-
+    Or (argent) de masse – zřejmě zlato či stříbro „z hmoty“, tj. kov stejné jakosti v celém průřezu (nikoli jen povrchově pozlacený), stojící co do jakosti mezi ryzím a nepravým zlatem; pařížské a kotlové zlato (or de Paris, or de bassin) byly levnější druhy (srov. stanovy z roku 1559, čl. 16 a násl., s. 149). Přesný význam není jistý, proto je výraz ponechán v originálním znění.
+- n: 3
+  text: |-
+    Oreillet (oreiller) – vycpaný polštář, na němž se paličkuje krajka; paličky {fuseaux} nesou nitě, špendlíky {epingles} zapíchnuté do polštáře podle vzoru drží oka; „à la main“ označuje šitou (jehlovou) krajku.
+- n: 4
+  text: |-
+    Campane – ozdoba ve tvaru zvonku, zpravidla zvonkovitý střapec zavěšený na třásni nebo na lemu (u církevních textilií, baldachýnů, závěsů a nábytku).
+- n: 5
+  text: |-
+    Toilette – plátěný nebo zdobený přehoz či obal, do něhož se balily šaty (obvykle u krejčích a švadlen), také pokrývka toaletního stolku.
+- n: 6
+  text: |-
+    Italiennes, pratiques à cœur, nattes à petits cœurs – názvy druhů šňůr a pletenek, jejichž přesnou podobu se nepodařilo zjistit; „cœur“ (duše) je vnitřní vlákno nebo šňůrka, kolem níž se oplétá (srov. čl. 12 stanov z roku 1559, s. 148).
+- n: 7
+  text: |-
+    Boisseau a jatte – přípravky k pletení šňůr paličkami: boisseau (doslova „věrtel“, dutá válcová míra na obilí) je válec, přes jehož okraj visí zatížené paličky s nitěmi; jatte (miska, mísa) je obdobný stojánek s miskovitou deskou, přes niž se nitě pletou do šňůry, procházející středem. Přeloženo doslovně „na válci“ a „na misce“.

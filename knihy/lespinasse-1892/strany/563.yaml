@@ -1,0 +1,69 @@
+id: '563'
+list: '563'
+strana: recto
+sken: 579
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ce faisant, pourront travailler en payant pour eulx douze sols parisis pour le droit de leur bien venue, sans qu'ils puissent aspirer à ladite maistrise.
+  cs: |-
+    jakmile tak učiní, budou smět pracovat, zaplatí-li za sebe dvanáct sou pařížských {sols parisis} jako poplatek za uvítanou {bien venue}, aniž by se však mohli ucházet o řečené mistrovské právo {maistrise}.
+- typ: odstavec
+  de: |-
+    18. Ne pourront lesdits maistres esguillers travailler, faire travailler et estaller marchandises en leurs bouticques et maisons les jours de festes commandées de l'Eglise, à peine de confiscation de la marchandise qui sera trouvée et de soixante sols parisis d'amende.
+  cs: |-
+    18. Řečení mistři {maistres} jehláři {esguillers} nesmějí ve dnech svátků přikázaných církví pracovat, dávat pracovat ani vystavovat zboží ve svých krámech {bouticques} a domech, pod trestem zabavení {confiscation} zboží, které bude nalezeno, a pokuty {amende} šedesáti sou pařížských.
+- typ: odstavec
+  de: |-
+    19. Que deffenses seront faictes à toutes personnes n'estant du mestier d'eguiller, excepté les orfèvres, de faire ni vendre aucunes eguilles de quelques mestaux que ce soit, à peine de confiscation d'icelle et de soixante sols parisis (1).
+  cs: |-
+    19. Aby se všem osobám, které nepatří k jehlářskému řemeslu {mestier d'eguiller}, s výjimkou zlatníků {orfèvres}, zakázalo vyrábět nebo prodávat jakékoli jehly {eguilles} z jakéhokoli kovu, pod trestem jejich zabavení a [pokuty] šedesáti sou pařížských (1).
+- typ: odstavec
+  de: Fait au Chastelet de Paris, le 15 septembre mil cinq cens quatre vingt dix neuf (2).
+  cs: Dáno v pařížském Châteletu 15. září léta tisícího pětistého devadesátého devátého (2).
+- typ: odstavec
+  de: |-
+    Henry, par la grace de Dieu, Roy de France et de Navarre, sçavoir faisons que Nous avons reçeu l'humble supplication et requeste..... contenant qu'il auroit esté, dès l'an mil cinq cens cinquante six, par nos predecesseurs roys, fait certaines ordonnances pour reigler ledit mestier..... Donné à Paris, ou mois d'octobre, l'an de grace mil cinq cens quatre vingt dix neuf et de nostre regne le unziesme (3).
+  cs: |-
+    Jindřich, z Boží milosti král Francie a Navarry. Oznamujeme, že jsme obdrželi pokornou prosbu a žádost…, v níž se uvádí, že naši předchůdci, králové, vydali již roku tisícího pětistého padesátého šestého jistá nařízení {ordonnances} k úpravě řečeného řemesla {mestier}… Dáno v Paříži v měsíci říjnu léta Páně tisícího pětistého devadesátého devátého, našeho panování jedenáctého (3).
+- typ: nadpis
+  uroven: 2
+  de: IV. 1608, mai.
+  cs: IV. 1608, květen.
+- typ: odstavec
+  de: Lettres patentes de Henri IV confirmant purement et simplement les statuts des aiguilletiers de 1397 (4).
+  cs: Patentní listina {lettres patentes} Jindřicha IV., která prostě a bez výhrad potvrzuje stanovy {statuts} tkaničkářů {aiguilletiers} z roku 1397 (4).
+- typ: odstavec
+  de: Coll. Lamoignon, t. X, fol. 498. — Coll. Rondonneau, AD, XI, 17.
+  cs: Coll. Lamoignon, t. X, fol. 498. — Coll. Rondonneau, AD, XI, 17.
+- typ: odstavec
+  de: (1) 20. Un maître ne pourra travailler que dans la ville où il résidera et n'y tiendra pas deux boutiques à la fois.
+  cs: (1) 20. Mistr smí pracovat jen ve městě, kde bude bydlet, a nesmí v něm mít zároveň dva krámy {boutiques}.
+- typ: odstavec
+  de: 21. Défense d'employer la marque d'un maître pour des ouvrages qui ne viennent pas de lui.
+  cs: 21. Zákaz užívat značku {marque} některého mistra pro výrobky, které nepocházejí od něho.
+- typ: odstavec
+  de: 22. Quatre jurés, dont deux élus chaque année par les maîtres, pour deux ans.
+  cs: 22. Čtyři přísežní {jurés}, z nichž mistři každý rok volí dva, a to na dva roky.
+- typ: odstavec
+  de: (2) Bigurel, juré, Sabin Gohet, juré; Foucault, Pierre Prunelle, Antoine Bardereau, Sebastien Petit, avec autres paraphes.
+  cs: (2) Bigurel, přísežný, Sabin Gohet, přísežný; Foucault, Pierre Prunelle, Antoine Bardereau, Sebastien Petit, s dalšími parafami {paraphes}.
+- typ: odstavec
+  de: '(3) 1601, 19 mai. — Arrêt du Parlement entre aiguilliers-aléniers et chaudronniers :'
+  cs: '(3) 1601, 19. května. — Nález parlamentu {arrêt du Parlement} ve sporu mezi jehláři a šídláři {aiguilliers-aléniers} a kotláři {chaudronniers}:'
+- typ: odstavec
+  de: |-
+    «Nostredite Cour declare la saisie faite, à la requeste desdits eguillers, sur ledit Cochard bonne et valable, lui a fait inhibition et defense, et à tous autres dudit mestier de chaudronnier, de faire aucunes eguilles de laton servant aux chaperons et cheveux de femmes, ny entreprendre aucune chose sur ledit mestier..... Donné à Paris, en nostre Parlement, le 19e mai, l'an de grâce mil six cent un et de nostre règne le douziesme.» (Coll. Lamoignon, t. X, fol. 191.)
+  cs: |-
+    „Náš řečený soud {Cour} prohlašuje zabavení {saisie}, provedené na žádost řečených jehlářů {eguillers} u řečeného Cocharda, za dobré a platné a zakázal jemu i všem ostatním z řečeného kotlářského řemesla vyrábět jakékoli mosazné jehly {eguilles de laton}, které slouží k ženským čepcům {chaperons}[^1] a k vlasům žen, nebo jakkoli zasahovat do řečeného řemesla… Dáno v Paříži v našem parlamentu 19. května léta Páně tisícího šestistého prvního, našeho panování dvanáctého.“ (Coll. Lamoignon, t. X, fol. 191.)
+- typ: odstavec
+  de: |-
+    (4) 1693, 2 novembre. — Déclaration du Roi portant union à la communauté des aiguilletiers de l'office de juré, pour la somme de trois cents livres et celle de cent livres pour les frais, et ordonnant de lever désormais cent sols par brevet, vingt sols par visite, plus cent cinquante livres par maîtrise de chef-d'œuvre, et pour les fils de maîtres, dix livres environ, outre les droits ordinaires; et permettant de recevoir deux maîtres sans qualité : «pourront lesdits jurés et maistres faire renouveler et confirmer leurs anciens statuts et reglemens». (Ord., 34e vol. de Louis XIV, fol. 121. — Coll. Lamoignon, t. XIX, fol. 215.)
+  cs: |-
+    (4) 1693, 2. listopadu. — Královská deklarace {Déclaration du Roi}, kterou se k cechu {communauté} tkaničkářů připojuje úřad přísežného {office de juré} za částku tři sta liber {livres} a dalších sto liber na výlohy a nařizuje se vybírat napříště sto sou za učební smlouvu {brevet}, dvacet sou za prohlídku {visite}, dále sto padesát liber za mistrovské právo s mistrovským kusem {maîtrise de chef-d'œuvre} a od synů mistrů asi deset liber, kromě obvyklých poplatků; a povoluje se přijmout dva mistry bez kvalifikace {maîtres sans qualité}: „řečení přísežní a mistři smějí dát obnovit a potvrdit své staré stanovy a řády {reglemens}“. (Ord., 34e vol. de Louis XIV, fol. 121. — Coll. Lamoignon, t. XIX, fol. 215.)
+poznamky:
+- n: 1
+  text: Chaperon zde znamená ženský čepec nebo pokrývku hlavy (chaperon de femme), k níž se mosaznými jehlicemi připínal závoj či ozdoba; jehlice sloužily i k upevnění účesu. Spor ukazuje, že kotláři zpracovávající mosaz zasahovali do výroby jehel.

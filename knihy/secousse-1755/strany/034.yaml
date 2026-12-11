@@ -1,0 +1,117 @@
+id: '034'
+list: '034'
+strana: verso
+sken: 69
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    (a) Lettres qui confirment les Statuts de la Communauté des Chaussetiers de la Ville de Pontoise.
+  cs: |-
+    (a) Listina, kterou se potvrzují stanovy cechu nohavičkářů ve městě Pontoise.
+- typ: odstavec
+  de: CHARLES VI. à Paris, en Novembre 1404.
+  cs: Karel VI. V Paříži, v listopadu 1404.
+- typ: odstavec
+  de: |-
+    CHARLES. Savoir faisons à tous présens & avenir, Nous avoir veu les Lettres desquelles la teneur s'ensuit.
+  cs: |-
+    Karel. Oznamujeme všem přítomným i budoucím, že jsme viděli listinu {Lettres}, jejíž znění následuje:
+- typ: odstavec
+  de: |-
+    A Tous ceulx qui ces présentes Lettres verront. Nicolas Braque Maire, Prévost & Voyer de la Ville & Commune de Pontoise: Salut. Savoir faisons que pardevant Nous en Jugement, vindrent & furent présens en leurs personnes, Pierres Anthoullet, Pierres Martel, Jehan Coullon, Pierres Bonnier, Guillemin le Vavasseur, Pierres le Maire, dit Mautaillé, Robin Labbé & Jehan le Masurier, tous (b) Chassetiers, & faisans en nombre & en suffisance la plus grant & saine partie de ceulx dudit mestier de ladicte Ville, affermans en loyauté comme ou fait de leurdit mestier de Chausseterie ait eu ou temps passé plusieurs fautes, dommages & fraudes commises en la déception du peuple & contre le bien commun, tant par aucuns qui dudit mestier se sont entremis, & ne savoient tailler drap prouffitablement, ne souffisamment ouvrer pour eux-mêmes ne pour autres, comme parce que leurs denrrées ne ont point esté visitées par gens congnoissans en ce, & à ce faire commiz & ordenez; & combien que de présent à leur requeste pour ᵃ eschever ausdictes faultes & fraudes au prouffit du bien commun, nous ayons d'entr'eulx fait & constitué deux Jurez pour visiter les denrées de leur dit mestier, comme il est acoustumé de faire sur les autres denrées de ladicte Ville, pour tenir ycelle en bonne policie, néantmoins n'avoient ils aucunes Ordenances sur quoy eulx se peussent régler & gouverner, & pour ce avoient & ont devisé & pourparlé entre eulz en nostre présence, de eulx gouverner, s'il nous plaisoit, doresenavant soubz les condicions & par la manière qui s'ensuit; c'est assavoir,
+  cs: |-
+    Všem, kdo tuto listinu uvidí, Nicolas Braque, starosta {Maire}, prévôt {Prévost} a voyer {Voyer}[^1] města a obce {Commune} Pontoise, pozdrav. Oznamujeme, že před nás na soud {Jugement} přišli a osobně se dostavili Pierres Anthoullet, Pierres Martel, Jehan Coullon, Pierres Bonnier, Guillemin le Vavasseur, Pierres le Maire řečený Mautaillé, Robin Labbé a Jehan le Masurier, všichni (b) nohavičkáři {Chassetiers}, kteří počtem i způsobilostí tvoří větší a rozumnější část příslušníků uvedeného řemesla {mestier} v uvedeném městě, a na svou věrnost prohlásili, že v jejich nohavičkářském řemesle {mestier de Chausseterie} docházelo v minulosti k mnoha chybám, škodám a podvodům, páchaným ke klamu lidu a proti obecnému dobru, jednak ze strany některých, kdo se tímto řemeslem zabývali, a přitom neuměli stříhat sukno {drap} hospodárně ani dostatečně pracovat pro sebe ani pro jiné, jednak proto, že jejich zboží {denrrées} neprohlíželi lidé, kteří by se v tom vyznali a byli k tomu pověřeni a ustanoveni. A ačkoli jsme nyní na jejich žádost, abychom k prospěchu obecného dobra ᵃ předešli uvedeným chybám a podvodům, z jejich středu učinili a ustanovili dva přísežné {Jurez} k prohlídce {visiter} zboží jejich řemesla, jak je obvyklé činit u ostatního zboží v uvedeném městě, aby v něm byl udržován dobrý pořádek {policie}, neměli přesto žádná nařízení {Ordenances}, jimiž by se mohli řídit a spravovat; proto se mezi sebou v naší přítomnosti uradili a dohodli, že se budou, bude-li nám to milé, odnynějška řídit podle podmínek a způsobem, jak následuje, totiž:
+- typ: odstavec
+  de: |-
+    (1) Que nul ne sera reçeu à lever son mestier de Chaussetier en ladicte Ville de Pontoise, se il n'a premièrement servy audit mestier trois ans acomplis ou au dessus.
+  cs: |-
+    (1) Aby nikdo nebyl v uvedeném městě Pontoise připuštěn k samostatnému provozování {lever} nohavičkářského řemesla {mestier de Chaussetier}, jestliže předtím v tomto řemesle nesloužil plné tři roky nebo déle.
+- typ: odstavec
+  de: |-
+    (2) Item. Nul ne pourra lever son mestier ᵇ s'il n'ait veu tailler & ouvrer par les Jurez dudit mestier, soit filz de Maistres ou autres, pour savoir se il est souffisant & habile ou non.
+  cs: |-
+    (2) Item. Nikdo nesmí začít samostatně provozovat své řemeslo, ᵇ dokud ho přísežní {Jurez} uvedeného řemesla neviděli stříhat a pracovat, ať je to syn mistrů {Maistres}, nebo někdo jiný, aby se poznalo, zda je způsobilý {souffisant} a zručný, či nikoli.
+- typ: odstavec
+  de: |-
+    (3) Item. Pour lever son mestier, paiera XL. Solz, moitié à Justice, & moitié à ᶜ Jurez du mestier, se il n'est filz de Maistre, ou quel cas il ne paiera riens.
+  cs: |-
+    (3) Item. Kdo začne samostatně provozovat řemeslo, zaplatí 40 sou {Solz}, polovinu soudu {Justice} a polovinu ᶜ přísežným řemesla, není-li synem mistra; v takovém případě nezaplatí nic.
+- typ: odstavec
+  de: |-
+    (4) Item. Esconvient pour estre ᵈ passé, que il sache tailler deux paires de chasses en quarreaux de bon bihais, de trois quartiers & demi de drap, & les deux paires de chausses souffisamment garnies.
+  cs: |-
+    (4) Item. Aby byl ᵈ přijat {passé}, musí umět skrojit dva páry nohavic {chasses} z dílů {quarreaux} střižených řádně našikmo {de bon bihais}, a to ze tří a půl čtvrtě {quartiers}[^2] sukna, a oba páry nohavic {chausses} dostatečně opatřit {garnies}.
+- typ: odstavec
+  de: |-
+    (5) Item. Que il sache tailler de une aulne de drap, deux pairres de Chasses toutes à poil, dont l'une soit à (c) poulaine & l'autre au mieulx qu'il pourra, & tout de bon bihais, & souffisamment (d) fournies.
+  cs: |-
+    (5) Item. Aby uměl z jednoho lokte {aulne} sukna skrojit dva páry nohavic, celé po vlasu {à poil}[^3], z nichž jeden bude (c) se zobcovitou špičkou {à poulaine} a druhý tak, jak to nejlépe dovede, vše řádně našikmo a dostatečně (d) opatřené {fournies}.
+- typ: odstavec
+  de: |-
+    (6) Item. Nul dudit mestier ne pourra fornir aucunes Chausses d'autre drap que du drap mesmes, par le hault, sinon de drap semblable, aussi bons ou meilleurs, sur peine de cinq Sols d'amende, moitié à Justice, moitié aus Jurez.
+  cs: |-
+    (6) Item. Nikdo z uvedeného řemesla nesmí žádné nohavice nahoře {par le hault} opatřovat {fornir} jiným suknem než týmž suknem, leda suknem podobným, stejně dobrým nebo lepším, pod pokutou {amende} pěti sou, polovinu soudu a polovinu přísežným.
+- typ: odstavec
+  de: |-
+    (7) Item. Nul dudit mestier ne pourra faire chasses de ᵉ drap de bourre, pour
+  cs: |-
+    (7) Item. Nikdo z uvedeného řemesla nesmí zhotovovat nohavice z ᵉ hrubého sukna {drap de bourre}[^4] na
+- typ: odstavec
+  de: ᵃ éviter.
+  cs: ᵃ vyhnout se, předejít [eschever].
+- typ: odstavec
+  de: ᵇ s'il n'a été.
+  cs: ᵇ s'il n'a été [jestliže nebyl (viděn); místo s'il n'ait].
+- typ: odstavec
+  de: ᶜ aux.
+  cs: ᶜ aux [místo à].
+- typ: odstavec
+  de: ᵈ reçu Maître.
+  cs: ᵈ přijat za mistra [passé].
+- typ: odstavec
+  de: ᵉ gros drap.
+  cs: ᵉ hrubé sukno [drap de bourre].
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: (a) Trésor des Chartres, Registre 159. P. XLVI. (46.)
+  cs: (a) Trésor des Chartres, Registre 159. P. XLVI. (46.)
+- typ: odstavec
+  de: |-
+    (b) Chassetiers.] Il y a un peu plus bas, Métier de Chausseterie, & dans l'article premier Chaussetier; mais dans ces Lettres, il y a plus d'une fois Chasses au lieu de Chausses. Les Chausses étoient des bas de drap ou d'autres étoffes. Voyez le Dictionnaire du Commerce par Savary, aux mots Bas & Chaussetiers.
+  cs: |-
+    (b) Chassetiers.] O něco níže stojí Métier de Chausseterie a v prvním článku Chaussetier; v této listině je však vícekrát Chasses místo Chausses. Nohavice {Chausses} byly punčochy {bas} ze sukna nebo z jiných látek. Viz Dictionnaire du Commerce od Savaryho, hesla Bas a Chaussetiers.
+- typ: odstavec
+  de: |-
+    (c) Poulaine.] C'est-à-dire, à la Polonoise. Voy. le Trésor de Borel, p. 388. Il est souvent fait mention dans nos anciens Auteurs, de souliers à la Poulaine, qui étoient terminez par de longues pointes.
+  cs: |-
+    (c) Poulaine.] To jest po polsku. Viz Trésor de Borel, p. 388. Naši staří autoři často zmiňují střevíce à la Poulaine, které končily dlouhými špičkami.
+- typ: odstavec
+  de: |-
+    (d) Fournies.] Ce mot est apparemment synonyme de celui garnies, qui se trouve répété plusieurs fois dans cette Pièce.
+  cs: |-
+    (d) Fournies.] Toto slovo je zřejmě synonymem slova garnies, které se v této listině několikrát opakuje.
+poznamky:
+- n: 1
+  text: |-
+    *Voyer* – městský úředník (zde v jedné osobě se starostou a prévôtem), který měl na starosti ulice, cesty a veřejná
+    prostranství a soudil přestupky proti nim. Pontoise byla svobodnou obcí (*commune*) se starostou v čele, proto
+    stanovy vydává starosta, nikoli královský bailli.
+- n: 2
+  text: |-
+    „Trois quartiers & demi de drap“ – tři a půl čtvrtě lokte (*aune*), tj. ⅞ lokte sukna na dva páry nohavic;
+    čl. 5 pak žádá dva páry z jednoho lokte. *Quarreaux* (doslova „čtverce“) jsou zřejmě jednotlivé díly nohavic;
+    *de bon bihais* = správně našikmo (*biais*), aby se sukno na noze vypínalo.
+- n: 3
+  text: |-
+    „Toutes à poil“ – výklad nejistý; nejspíš celé střižené tak, aby vlas sukna (*poil*) na všech dílech běžel
+    stejným směrem. Možný je i význam „celé z jednoho kusu sukna“. Editor místo nevysvětluje.
+- n: 4
+  text: |-
+    *Bourre* je zde vlněný odpad (chlupy a krátká vlákna z česání a postřihování sukna); sukno z něj tkané bylo
+    hrubé a málo pevné, jak vykládá i glosa ᵉ (*gros drap*). Nejde o hedvábný odpad (*bourre de soie*).

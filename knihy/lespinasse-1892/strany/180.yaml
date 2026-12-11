@@ -1,0 +1,60 @@
+id: '180'
+list: '180'
+strana: verso
+sken: 192
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: IX. 1704, 14 août.
+  cs: IX. 1704, 14. srpna.
+- typ: odstavec
+  de: Statuts des brodeurs-chasubliers en 46 articles et lettres de Louis XIV qui les confirment.
+  cs: Stanovy {statuts} vyšívačů a výrobců kasulí {brodeurs-chasubliers} o 46 článcích a listina {lettres} Ludvíka XIV., která je potvrzuje.
+- typ: odstavec
+  de: Coll. Delamare, 21793, fol. 247 impr. — Coll. Lamoignon, t. XXI, fol. 874.
+  cs: Coll. Delamare, 21793, fol. 247 impr. — Coll. Lamoignon, t. XXI, fol. 874.
+- typ: odstavec
+  de: |-
+    1. Ne sera reçu aucune personne dans le metier de brodeurs, decoupeurs, egratigneurs, chasubliers de ceste ville et fauxbourgs de Paris, qui ne soit de la religion catholique, apostolique et romaine et de bonnes vie et mœurs.
+  cs: |-
+    1. Do řemesla {metier} vyšívačů, vystřihovačů {decoupeurs}, rozrývačů {egratigneurs} a výrobců kasulí {chasubliers} tohoto města a předměstí Paříže nebude přijat nikdo, kdo není vyznání katolického, apoštolského a římského a dobrého života a mravů.
+- typ: odstavec
+  de: |-
+    2. Les maistres de la communauté seront tous unis en confrerie sous la protection et le nom de saint Clair leur patron, et de la purification de la sainte Vierge, et payeront dix sols pour chacune des deux festes, qui est vingt sols par an, pour l'entretien de ladite confrerie, erigée en l'eglise Sainte Opportune, et rendront le pain benit suivant l'ordre du tableau; laquelle confrerie sera administrée par les deux jurez nouveaux eslus, pendant la première année de leur jurande, à la fin de laquelle ils rendront compte de leur administration.
+  cs: |-
+    2. Mistři {maistres} cechu {communauté} budou všichni spojeni v bratrstvu {confrerie} pod ochranou a jménem svého patrona sv. Clair a Očišťování svaté Panny a budou platit deset sou {sols} na každý z obou svátků, tj. dvacet sou ročně, na vydržování uvedeného bratrstva zřízeného v kostele Sainte-Opportune; a budou obstarávat svěcený chléb {pain benit}[^1] podle pořadí v seznamu mistrů {tableau}; toto bratrstvo budou spravovat dva nově zvolení přísežní {jurez} během prvního roku svého přísežného úřadu {jurande}, na jehož konci složí účty ze své správy.
+- typ: odstavec
+  de: |-
+    3. Les anciens maistres brodeurs seront tenuz de se trouver en la chambre et bureau de la communauté, lorsqu'ils y seront mandez par les jurez, lesquelz les en feront advertir par le clerc d'icelle, la veille pour le lendemain; et seront tenuz lesdits jurez de se trouver à l'heure.
+  cs: |-
+    3. Starší mistři {anciens maistres} vyšívači budou povinni dostavit se do síně {chambre} a úřadovny {bureau} cechu, kdykoli je tam přísežní povolají; přísežní jim to dají den předem oznámit cechovním písařem {clerc}; a přísežní budou povinni dostavit se v určenou hodinu.
+- typ: odstavec
+  de: |-
+    4. Nul maistre brodeur chasublier ne pourra prendre ny obliger aucun apprentif que le nombre des maistres ne soit reduit et diminué au nombre de deux cents maistres, tant en la ville qu'ès fauxbourgs de Paris; et lors de la diminution arrivée, pourront les maistres qui auront passé dix ans, du jour de leur reception de maitrise, prendre si bon leur semble et obliger un apprentif pour le temps et espace de dix ans, après quoi ne pourront lesdits maitres reprendre un autre
+  cs: |-
+    4. Žádný mistr vyšívač a výrobce kasulí {maistre brodeur chasublier} nesmí přijmout ani zavázat {obliger} žádného učně {apprentif}, dokud se počet mistrů nesníží a neklesne na dvě stě mistrů ve městě i na předměstích Paříže; a až k tomuto snížení dojde, smějí mistři, od jejichž přijetí za mistry {reception de maitrise} uplynulo deset let, přijmout, bude-li se jim líbit, a zavázat jednoho učně na dobu deseti let; poté nesmějí tito mistři přijmout dalšího
+- typ: odstavec
+  de: |-
+    l'un des jurés, le 13 juillet 1648, ont signé ces statuts. 58. Visa du lieutenant civil de la prévôté. — Enregistré au Châtelet le 26 mars 1649.
+  cs: |-
+    jednoho z přísežných, podepsali 13. července 1648 tyto stanovy. 58. Schvalovací doložka {Visa} civilního lieutenanta {lieutenant civil} prévôtství. — Zapsáno v Châteletu 26. března 1649.
+- typ: odstavec
+  de: |-
+    Ces statuts furent imprimés en 1665 par l'ordre de Mathieu Bro, André Servant, Bertrand Bro et Jean Bries, alors jurés en charge.
+  cs: |-
+    Tyto stanovy byly vytištěny roku 1665 z příkazu Mathieua Bro, Andrého Servanta, Bertranda Bro a Jeana Bries, tehdejších úřadujících přísežných {jurés}.
+- typ: odstavec
+  de: |-
+    1649, 10 juillet. — Arrêt du Parlement qui ordonne l'enregistrement des lettres patentes de Louis XIV, de janvier 1649, contenant les articles et statuts présentés par les brodeurs-chasubliers le 13 juillet 1648 et les pièces y annexées, sauf modification à l'article 11 malgré lequel il sera permis aux maîtres, compagnons, femmes et filles de montrer à broder dans les maisons religieuses et autres. Les auteurs de la collection Lamoignon déclarent n'avoir pu découvrir les statuts sus-énoncés, même dans les archives de la communauté des brodeurs. (Coll. Lamoignon, t. XII, fol. 993.)
+  cs: |-
+    1649, 10. července. — Nález parlamentu {Arrêt du Parlement}, který nařizuje zápis patentní listiny {lettres patentes} Ludvíka XIV. z ledna 1649, obsahující články a stanovy předložené vyšívači a výrobci kasulí 13. července 1648, a k ní připojených listin, se změnou článku 11, podle níž bude navzdory tomuto článku mistrům, tovaryšům {compagnons}, ženám a dívkám dovoleno učit vyšívat v klášterech a jinde. Autoři sbírky Lamoignon prohlašují, že výše uvedené stanovy nemohli najít ani v archivu cechu vyšívačů. (Coll. Lamoignon, t. XII, fol. 993.)
+- typ: odstavec
+  de: |-
+    1692, 1er juin. — Déclaration du Roi : «Louis..... unissons à la communauté des brodeurs chasubliers les offices de leurs jurés, en payant la somme de 7,000 livres; permettons à cette occasion de faire porter à la Monnoye l'argenterie à elle appartenant; de prendre 20 sols à chacune des deux visites annuelles; d'élever le prix de la maîtrise à 300 livres par maître forain de chef-d'œuvre, à 60 livres par fils de maîtres, et la jurande à 50 livres par maître élu juré.» (Ibid., t. XVIII, fol. 841.)
+  cs: |-
+    1692, 1. června. — Královská deklarace {Déclaration du Roi}: „Ludvík..... připojujeme k cechu vyšívačů a výrobců kasulí úřady {offices} jejich přísežných za zaplacení částky 7 000 liber {livres}; povolujeme mu při této příležitosti dát odnést do mincovny {Monnoye} stříbrné náčiní, které mu patří; vybírat 20 sou při každé z obou výročních prohlídek {visites}; zvýšit cenu mistrovského práva {maîtrise} na 300 liber za přespolního mistra přijímaného na mistrovský kus {maître forain de chef-d'œuvre}, na 60 liber za syna mistra a [poplatek za] přísežný úřad na 50 liber za každého mistra zvoleného přísežným.“ (Ibid., t. XVIII, fol. 841.)
+poznamky:
+- n: 1
+  text: Rendre le pain bénit – obstarat a obětovat svěcený chléb, který se po nedělní mši rozdílel věřícím; členové bratrstev se v této povinnosti (a nákladu) střídali podle pořadí v seznamu (tableau) mistrů.

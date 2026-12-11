@@ -1,0 +1,59 @@
+id: '023'
+list: '023'
+strana: recto
+sken: 58
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Confirmation des Statuts des Tailleurs de la Ville de Meaux.
+  cs: (a) Potvrzení stanov krejčích ve městě Meaux.
+- typ: odstavec
+  de: CHARLES VI. à Paris, le 23 de Juillet 1404.
+  cs: Karel VI. V Paříži, 23. července 1404.
+- typ: odstavec
+  de: |-
+    CHARLES, &c. Savoir faisons à tous présens & avenir, Nous avoir veu les Lettres de Jehan Ailgembourse Bailli de Meaulx, séellées du Séel & Contre-séel dudit Bailliage de Meaulx, faisans mencion de plusieurs personnes demourans à Meaulx, estans du mestier de Tailleurs de Robes, Cousturiers & faiseurs de Pourpoins ou doublez, tenans ᵃ ouvvrroirs en ladicte Ville, Cité, (b) Marchié & Fourbours de Meaulx, & en la Prévosté & Chastellenie dudit lieu, contenant la forme qui s'ensuit.
+  cs: |-
+    Karel atd. Oznamujeme všem přítomným i budoucím, že jsme viděli listinu {Lettres} Jehana Ailgembourse, bailliho {Bailli} v Meaux, zpečetěnou pečetí a kontrapečetí {Séel & Contre-séel} uvedeného bailliage {Bailliage} v Meaux, která se týká mnoha osob bydlících v Meaux, příslušníků řemesla {mestier} krejčích šatů {Tailleurs de Robes}, šičů {Cousturiers} a výrobců kabátců {Pourpoins} čili prošívaných kabátců {doublez}, kteří mají ᵃ dílny {ouvvrroirs} v uvedeném městě – v Cité[^1], na (b) Marché a na předměstích {Fourbours} Meaux – a v prévôtství {Prévosté} a kastelánii {Chastellenie} téhož místa, a jež zní takto:
+- typ: odstavec
+  de: |-
+    A Tous ceulx qui ces présentes Lettres verront. Jehan Ailgembourse, Bailli de Meaulx: Salut. Comme plusieurs personnes demourans à Meaulx, estans du mestier de Tailleurs de Robes, Cousturiers & faiseurs de Pourpoins ou doublez, tenans ouvroirs en ladicte Ville, Cité, Marché & Faulxbours de Meaulx, & en la Prévosté & Chastellenie dudit lieu, se feussent doluz & complains à nous que plusieurs faultes oudit mestier se faisoient & commettoient de jour en jour, par les faulx ouvrages que l'en y fait par plusieurs qui d'icellui mestier se entremetent & euvrent de jour en jour, laquelle chose estoit & redondoit en grant vitupere & deshonneur dudit mestier & des preudes hommes Tailleurs & Ouvriers d'icellui, & en grant lésion, préjudice & dommaige du commun pueple, & pour ce nous requéroient & supplioient que sur ledit mestier nous vousissions faire Ordonnances & Registres convenables & raisonnables, afin que ledit mestier feust gardé & viseté, en telle manière que ceulx qui y feroient & commeteroient faulte ou mauvaistié, feussent punis & corrigiez, & leurs tors faiz, ᵇ adrechez & amendez, en disant de par les dessusdiz ouvriers de cousture, & compaignons Tailleurs de robe, que sur ce par bon advis & délibéracion ilz avoient regardé & advisé plusieurs poins & articles qui étoient convenables & nécessaires à être gardez pour le bien & honneur dudit mestier, & pour le prouffit & utilité dudit commun pueple, & iceulx poins & articles nous eussent monstrez & bailliez par escript, en nous requérans & supplians que iceulx nous vousissions passer & faire tenir & garder par nostre auctorité par manière de Ordonnance & Registre, lesquelz articles nous eussions receuz & prins par devers nous, & sur ce eussions appellé le Procureur du Roy notre S. & plusieurs autres sages hommes en Droit & en Coustume, avecques plusieurs & grant quantité des plus souffisans, expers & notables personnes dudit mestier, en la présence desquelx nous eussions fait lire & exposer mot à mot lesdiz articles l'un après l'autre, & à grant loisir rendu cause & raison sur chascun article, comment & pourquoy le contenu en icellui estoit expédient, prouffitable & nécessaire, ou préjudiciable ou dommagable du commun puepple; & finablement après plusieurs assamblées, & plusieurs debas & altercacions euz en icelles par devant nous, par bonne & meure délibéracion de Conseil, & de l'accort & consentement dudit Procureur du Roy, & aussi de l'accort & consentement desdits Cousturiers & Tailleurs de robes, pour ce comparans par devant nous; c'est assavoir, Rassequin Cossart, Guillemin Fredin, Pierre Dupont, Guillemin ᶜ Sobart, Jacob Jaquemart, Henry l'Alemant, Nicaise Dugué, Audriet Hoquet, Jehan Simon, Jehan Sablon, Richart le Destrier, Josse de Hollande, Jehan Mariolet, Jehan Fuiset, Geuffrin Gasteblef, Colasson le Bon & Jaquemin le Clerc, eulx disans & affirmans par Serement estre la plus grant & saine
+  cs: |-
+    Všem, kdo tuto listinu uvidí, Jehan Ailgembourse, bailli v Meaux, pozdrav. Jelikož si nám mnohé osoby bydlící v Meaux, příslušníci řemesla krejčích šatů, šičů a výrobců kabátců čili prošívaných kabátců, kteří mají dílny {ouvroirs} v uvedeném městě – v Cité, na Marché a na předměstích {Faulxbours} Meaux – a v prévôtství a kastelánii téhož místa, stěžovaly a naříkaly, že se v uvedeném řemesle den ode dne dějí a páchají mnohé chyby falešnými výrobky, které tam zhotovují mnozí, kdo se tímto řemeslem den ode dne zabývají a v něm pracují, což bylo a vedlo k velké hanbě a necti uvedeného řemesla a jeho bezúhonných mužů {preudes hommes}, krejčích {Tailleurs} a řemeslníků {Ouvriers}, a k velké újmě, ublížení a škodě obecného lidu; a proto nás žádaly a prosily, abychom pro uvedené řemeslo ráčili vydat vhodná a rozumná nařízení {Ordonnances} a řády {Registres}, aby uvedené řemeslo bylo střeženo a prohlíženo tak, aby ti, kdo by se v něm dopustili chyby nebo zlovolnosti, byli potrestáni a napraveni a jejich křivdy {tors faiz} ᵇ napraveny a odčiněny. Výše uvedení řemeslníci šití {ouvriers de cousture} a tovaryši {compaignons} krejčí šatů přitom uvedli, že po dobré úvaze a poradě zvážili a promysleli mnohé body a články {articles}, které je vhodné a nutné zachovávat pro dobro a čest uvedeného řemesla a pro prospěch a užitek uvedeného obecného lidu; tyto body a články nám ukázali a předali písemně a žádali nás a prosili, abychom je ráčili schválit a dát zachovávat a dodržovat naší autoritou, a to formou nařízení a řádu. Tyto články jsme přijali a vzali k sobě a předvolali jsme k tomu prokurátora krále, našeho pána {Procureur du Roy}, a mnoho jiných moudrých mužů znalých práva a obyčejového práva {Coustume}, spolu s mnoha, a to velkým počtem nejzpůsobilejších {souffisans}, nejzkušenějších a nejváženějších osob uvedeného řemesla; v jejich přítomnosti jsme dali uvedené články jeden po druhém přečíst a vyložit slovo od slova a v klidu u každého článku zdůvodnit, jak a proč je jeho obsah účelný, prospěšný a nutný, anebo obecnému lidu na újmu či ke škodě. A konečně po několika shromážděních a po několika debatách a sporech, které se na nich před námi vedly, jsme po dobré a zralé poradě rady {Conseil}, se souhlasem a svolením uvedeného královského prokurátora a také se souhlasem a svolením uvedených šičů a krejčích šatů, kteří se kvůli tomu dostavili před nás, totiž Rassequina Cossarta, Guillemina Fredina, Pierra Duponta, Guillemina ᶜ Sobarta, Jacoba Jaquemarta, Henryho l'Alemant, Nicaise Dugué, Audrieta Hoqueta, Jehana Simona, Jehana Sablona, Richarta le Destrier, Josse de Hollande, Jehana Marioleta, Jehana Fuiseta, Geuffrina Gasteblefa, Colassona le Bon a Jaquemina le Clerc, kteří řekli a pod přísahou {Serement} prohlásili, že jsou větší a rozumnější
+- typ: odstavec
+  de: 'ᵃ ouvroirs : boutiques.'
+  cs: ᵃ ouvroirs [místo tiskového ouvvrroirs] – krámy [boutiques].
+- typ: odstavec
+  de: 'ᵇ redrecez : corrigez.'
+  cs: ᵇ napraveny, opraveny [adrechez].
+- typ: odstavec
+  de: ᶜ Il y a plus bas, Jobart.
+  cs: ᶜ Níže stojí Jobart [místo Sobart].
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: (a) Trésor des Chartres, Reg. 160. Pièce XXXII. (32.)
+  cs: (a) Trésor des Chartres, Reg. 160. Pièce XXXII. (32.)
+- typ: odstavec
+  de: |-
+    A l'exception de la quotité des amendes, ces Statuts sont presqu'entièrement semblables à ceux des Tailleurs de Paris, qui sont imprimez à la p. 548. du 8.ᵉ Vol. de ce Rec. On pourra consulter les notes qui ont été faites sur ceux ci.
+  cs: |-
+    Až na výši pokut jsou tyto stanovy {Statuts} téměř úplně shodné se stanovami pařížských krejčích {Tailleurs}, které jsou otištěny na s. 548 8. svazku této sbírky. Lze nahlédnout do poznámek, které byly k nim připojeny.[^2]
+- typ: odstavec
+  de: |-
+    (b) Marchié.] Le Marché de Meaux, duquel il est souvent fait mention dans nos histoires, est une partie considérable de cette Ville, séparée de la Cité par un petit bras de la Marne.
+  cs: |-
+    (b) Marchié.] Marché v Meaux, o němž se v našich dějinách často mluví, je významná část tohoto města, oddělená od Cité malým ramenem Marny.
+poznamky:
+- n: 1
+  text: |-
+    *Cité* – staré opevněné jádro Meaux s katedrálou na pravém břehu Marny; *Marché* (Trh) – opevněná čtvrť na
+    protějším břehu, viz poznámku editora (b). Obě jména čtvrtí ponechávám ve francouzské podobě.
+- n: 2
+  text: |-
+    Stanovy pařížských krejčích z roku 1366, potvrzené Karlem V. a znovu Karlem VI. v prosinci 1402, jsou
+    v této edici v knize Secousse 1750 (sv. VIII), s. 548–553.

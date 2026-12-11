@@ -1,0 +1,43 @@
+id: '147'
+list: '147'
+strana: recto
+sken: 159
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    fait leur aprentissage, pour, selon le rapport qu'ils en auront, leur ordonner ledit chef d'œuvre ou les en reffuser.
+  cs: |-
+    se vyučili {fait leur aprentissage}, aby jim pak podle zprávy, kterou o nich dostanou, řečený mistrovský kus {chef d'œuvre} zadali, nebo jim ho odepřeli.
+- typ: odstavec
+  de: |-
+    4. Lequel chef d'œuvre, après ladite inquisition faite seront tenus les compagnons qui aspireront a ladicte maistrise faire en la maison d'ung desdits jurez, tel qu'il sera devisé, et icelui faict et parfaict, en feront lesdits jurez leur rapport en la chambre du procureur du Roy au Chastellet, dedans vingt quatre heures, après lequel sera fait le serment pour ce deub et accoustumé de ceulx qui auront esté rapportez suffisans, et payera celui qui sera reçeu maistre pour ladite maistrise vingt sols parisis au Roy, et auxdits jurés, pour leurs sallaires et vaccations, pour avoir assisté a veoir faire ledit chef d'œuvre, tel sallaire qui leur est par les ordonnances et arrests de la Cour ordonné, sans que lesdits jurez puissent exiger ou prendre, encores qu'il feust offert, autre droit, sur peine de privation dudit office et du quadruple.
+  cs: |-
+    4. Tento mistrovský kus budou tovaryši {compagnons}, kteří se budou ucházet o řečené mistrovské právo {maistrise}, povinni po vykonání řečeného šetření zhotovit v domě jednoho z řečených přísežných {jurez}, a to takový, jaký jim bude určen; a když bude zhotoven a dokončen, podají o něm řečení přísežní do dvaceti čtyř hodin zprávu v kanceláři královského prokurátora {procureur du Roy} v Châteletu, načež ti, o nichž bude podána zpráva, že jsou způsobilí {suffisans}, složí přísahu, která je k tomu povinná a obvyklá; a ten, kdo bude přijat za mistra {maistre}, zaplatí za řečené mistrovské právo dvacet pařížských sou {sols parisis} králi a řečeným přísežným za jejich odměnu a zameškaný čas {sallaires et vaccations}, za to, že byli přítomni zhotovování řečeného mistrovského kusu, takovou odměnu, jaká je jim stanovena nařízeními {ordonnances} a nálezy {arrests} soudního dvora {Cour}, aniž by řečení přísežní směli požadovat nebo přijmout jakýkoli jiný poplatek, i kdyby jim byl nabídnut, pod trestem ztráty řečeného úřadu {office} a [pokuty ve výši] čtyřnásobku.
+- typ: odstavec
+  de: |-
+    5. Nul ne pourra faire faict de maistre dudit estat en cestedite ville et faulxbourgs et dresser ouvrouers dudit mestier, s'il n'a esté reçeu et institué maistre dudit mestier, par la forme et manière dessus declairée.
+  cs: |-
+    5. Nikdo nebude smět v tomto městě a předměstích provozovat řečené řemeslo {estat} jako mistr a zřizovat dílny {ouvrouers} řečeného řemesla {mestier}, nebyl-li přijat a ustanoven mistrem řečeného řemesla způsobem a postupem výše vyloženým.
+- typ: odstavec
+  de: |-
+    6. Item, que doresnavant chacun desdits maistres ne pourra avoir plus d'un apprentif, lequel il ne pourra prendre a moindre tems que de cinq ans, et auparavant que le mectre en besongne sera tenu le faire obliger pardevant deux notaires, sur peine de quarante sols parisis d'amende; touteffois sur la dernière année de l'apprentissage de son aprentif pourra en prendre ung autre.
+  cs: |-
+    6. Dále {Item}, že napříště žádný z řečených mistrů nebude smět mít více než jednoho učně {apprentif}, kterého nebude smět přijmout na kratší dobu než pět let; a dříve než ho dá do práce, bude povinen dát ho zavázat {obliger} před dvěma notáři, pod pokutou {amende} čtyřiceti pařížských sou; v posledním roce učení {apprentissage} svého učně však smí přijmout jiného.
+- typ: odstavec
+  de: |-
+    7. Seront tenus lesdits maistres, quinze jours après qu'ils auront faict obliger leur apprentilz, les faire enregistrer en la chambre dudit procureur du Roy, les jurez dudit mestier a ce veoir faire appelés, et payeront lesdits maistres pour leurs apprentilz quatre sols parisis au Roy, sur peine, contre le contrevenant et qui n'auroit dedans ledit temps faict ce que dessus, de quarante sols parisis d'amende.
+  cs: |-
+    7. Řečení mistři budou povinni do patnácti dnů poté, co dají své učně zavázat, dát je zapsat v kanceláři řečeného královského prokurátora, za přítomnosti přísežných řečeného řemesla, kteří k tomu budou přizváni; a řečení mistři zaplatí za své učně čtyři pařížská sou králi, a to pod pokutou čtyřiceti pařížských sou pro toho, kdo by to porušil a v řečené lhůtě výše uvedené nevykonal.
+- typ: odstavec
+  de: |-
+    8. Les enfans desdits maistres seront reçeus a la maistrise en faisant quelque experience legere, telle qu'elle leur sera devisée par les jurez pour monstrer leur souffisance, et leur pourront leurs pères apprendre leur mestier, sans ce qu'ils tiennent a leurs pères lieu d'apprentilz, oultre et pardessus lesquels les maistres pourront avoir ung apprentif en la forme qu'il a esté dict cy-dessus; touteffois si lesdits enfans des maistres apprenoient leurdit mestier ailleurs que en la maison de leur père, ils tiendront lieu d'apprentils; et en tout cas, soit en la maison de leur père ou d'autres, feront apprentissage de cinq ans, auparavant que de pouvoir aspirer a ladicte maistrise.
+  cs: |-
+    8. Děti řečených mistrů budou přijímány k mistrovskému právu po vykonání nějaké lehké zkoušky {experience}, jakou jim přísežní určí, aby prokázaly svou způsobilost {souffisance}; a jejich otcové je smějí svému řemeslu vyučit, aniž by u svých otců zaujímaly místo učňů, takže kromě nich a nad ně smějí mistři mít jednoho učně způsobem výše uvedeným; jestliže by se však řečené mistrovské děti učily svému řemeslu jinde než v domě svého otce, budou považovány za učně; a v každém případě, ať v domě svého otce, nebo jinde, se budou učit pět let, než se budou moci ucházet o řečené mistrovské právo.
+- typ: odstavec
+  de: |-
+    9. Les vefves desdits maistres, tant qu'elles se contiendront en viduité, joyront de pareils privilleiges que leurs marys vivans; mais si elles se remarient en secondes nopces, elles perderont ledit privilleige et ne pourront s'entremectre dudit estat, mais seront tenues de fermer leur bouticque, sur peine de quarante sols parisis d'amende.
+  cs: |-
+    9. Vdovy po řečených mistrech budou, dokud setrvají ve vdovství, požívat stejných výsad jako jejich manželé za života; jestliže se však znovu provdají, ztratí řečenou výsadu a nebudou se smět řemeslem zabývat, nýbrž budou povinny zavřít svůj krám {bouticque}, pod pokutou čtyřiceti pařížských sou.

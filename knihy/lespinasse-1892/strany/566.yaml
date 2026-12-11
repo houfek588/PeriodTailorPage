@@ -1,0 +1,98 @@
+id: '566'
+list: '566'
+strana: verso
+sken: 582
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    métiers (1). Leur bureau était rue Saint-Germain-l'Auxerrois et la confrérie honorait la Nativité de la sainte Vierge (2).
+  cs: |-
+    řemesel {métiers} (1). Jejich úřadovna {bureau} byla v ulici Saint-Germain-l'Auxerrois a bratrstvo {confrérie} uctívalo Narození Panny Marie (2).
+- typ: odstavec
+  de: |-
+    L'édit de réorganisation de 1776 forma une seule communauté avec les cloutiers, ferrailleurs et épingliers.
+  cs: |-
+    Reorganizační edikt {édit} z roku 1776 vytvořil jediný cech {communauté} z hřebíkářů {cloutiers}, obchodníků se železem {ferrailleurs} a špendlíkářů {épingliers}.
+- typ: odstavec
+  de: Collections de la Ville (3).
+  cs: Sbírky města [Paříže] (3).[^1]
+- typ: nadpis
+  uroven: 2
+  de: I. 1601, juillet.
+  cs: I. 1601, červenec.
+- typ: odstavec
+  de: |-
+    Statuts des épingliers en 31 articles et lettres patentes de Henri IV confirmatives (4).
+  cs: |-
+    Stanovy {statuts} špendlíkářů o 31 článcích a patentní listina {lettres patentes} Jindřicha IV., která je potvrzuje (4).
+- typ: odstavec
+  de: Ordonn., 4e vol. de Henri IV, X1a 8644, fol. 418 v°. — Coll. Lamoignon, t. X, fol. 215.
+  cs: Ordonn., 4e vol. de Henri IV, X1a 8644, fol. 418 v°. — Coll. Lamoignon, t. X, fol. 215.
+- typ: odstavec
+  de: |-
+    1. Nul, de tel estat qu'il soit, ne pourra faire espingles, faire fil, ne tirer fil en fillure rondi, ne faire attifetz de fer ny de laton, tant de devant que arrière, servans aux chapperons des femmes, crochetz, brochettes à tricquoter pour faire
+  cs: |-
+    1. Nikdo, ať je jakéhokoli stavu, nesmí vyrábět špendlíky {espingles}, dělat drát ani táhnout drát kulatým průvlakem {fillure rondi}, ani dělat železné či mosazné {laton} drátěné kostry {attifetz}[^2], přední i zadní, které slouží k ženským čepcům {chapperons}, háky {crochetz}, jehlice na pletení {brochettes à tricquoter}, jimiž se pletou
+- typ: odstavec
+  de: (1) Les aiguilletiers et ferreurs d'aiguillettes s'étaient réunis, à leur tour, en 1762.
+  cs: (1) Tkaničkáři {aiguilletiers} a okovávači tkanic {ferreurs d'aiguillettes} se k nim roku 1762 připojili také.
+- typ: odstavec
+  de: |-
+    (2) Le Livre des confréries (fol. 183) donne une gravure représentant les couches de sainte Anne avec des médaillons ornés d'épingles de diverses espèces.
+  cs: |-
+    (2) Livre des confréries (fol. 183) přináší rytinu, která znázorňuje svatou Annu na loži po porodu [Panny Marie], s medailony zdobenými špendlíky různých druhů.
+- typ: odstavec
+  de: |-
+    (3) Le plomb du XVe siècle, d'une origine assez douteuse, reproduit la sainte Vierge avec l'enfant Jésus, patronne de la confrérie, et sur l'envers, trois pointes qui permettent l'attribution de cette médaille aux épingliers.
+  cs: |-
+    (3) Olověná známka {plomb}[^3] z 15. století, dosti nejistého původu, zobrazuje Pannu Marii s Ježíškem, patronku bratrstva, a na rubu tři hroty, podle nichž lze tuto medaili přisoudit špendlíkářům.
+- typ: odstavec
+  de: |-
+    (4) Mention de quelques pièces des épingliers faisant suite à leurs statuts d'Étienne Boileau:
+  cs: |-
+    (4) Zmínka o několika listinách špendlíkářů, které navazují na jejich stanovy od Étienna Boileaua:
+- typ: odstavec
+  de: |-
+    1322, 6 mars. — Lettres de Gilles Haquin vidimant un arrêt du Parlement entre épingliers et boutonniers, au sujet du travail de nuit et du nombre des apprentis: «Per arrestum curie nostre dictum fuit quod dicte ordinationes justa tenorem ipsarum inviolabiliter observabuntur, et si aliquid in contrarium factum fuit in statu debito reponetur.» (Bibl. nat., fr. 24069, fol. 141; fr. 11709, fol. 37 v°. — Coll. Lamoignon, t. I, fol. 459.)
+  cs: |-
+    1322, 6. března. — Listina Gillese Haquina, která vidimuje nález parlamentu {arrêt du Parlement} ve sporu mezi špendlíkáři a knoflíkáři {boutonniers} o noční práci a o počet učňů {apprentis}: „Nálezem našeho soudu bylo vyneseno, že řečená nařízení budou podle svého znění neporušitelně zachovávána, a bylo-li něco učiněno proti nim, bude to uvedeno do náležitého stavu.“[^4] (Bibl. nat., fr. 24069, fol. 141; fr. 11709, fol. 37 v°. — Coll. Lamoignon, t. I, fol. 459.)
+- typ: odstavec
+  de: |-
+    1336, août. — Lettres patentes de Philippe de Valois confirmant purement et simplement les statuts de 1298 pour les épingliers. (JJ. 81, pièce 604. — Ordonn. des Rois de France, t. IV, p. 124. — Coll. Lamoignon, t. I, fol. 31.)
+  cs: |-
+    1336, srpen. — Patentní listina Filipa z Valois, která prostě a bez výhrad potvrzuje špendlíkářům stanovy z roku 1298. (JJ. 81, pièce 604. — Ordonn. des Rois de France, t. IV, p. 124. — Coll. Lamoignon, t. I, fol. 31.)
+- typ: odstavec
+  de: |-
+    1353, avril. — Lettres patentes du roi Jean confirmant aux épingliers les statuts de Boileau et de Guillaume Thibout, donnés en 1298. (Ordonn. des Rois de France, t. IV, p. 124. — Coll. Lamoignon, t. I, fol. 175.)
+  cs: |-
+    1353, duben. — Patentní listina krále Jana, která špendlíkářům potvrzuje stanovy od Boileaua a od Guillauma Thibouta, vydané roku 1298. (Ordonn. des Rois de France, t. IV, p. 124. — Coll. Lamoignon, t. I, fol. 175.)
+- typ: odstavec
+  de: 'Suivent deux pièces dont le texte a disparu:'
+  cs: 'Následují dvě listiny, jejichž text se ztratil:'
+- typ: odstavec
+  de: |-
+    1402. — Lettres patentes de Charles VI contenant les statuts. (Coll. Lamoignon, t. III, fol. 338; mention d'après 2e vol. des Métiers du Châtelet, fol. 227.)
+  cs: |-
+    1402. — Patentní listina Karla VI., která obsahuje stanovy. (Coll. Lamoignon, t. III, fol. 338; zmínka podle 2. svazku Métiers du Châtelet, fol. 227.)
+- typ: odstavec
+  de: |-
+    1407, 12 mars. — Addition aux statuts des épingliers par Guillaume de Tignouville. (Ibid., fol. 418; d'après même source, et manuscrit de la Cour des Comptes, fol. 204.)
+  cs: |-
+    1407, 12. března. — Dodatek ke stanovám špendlíkářů od Guillauma de Tignonville. (Ibid., fol. 418; podle téhož pramene a rukopisu Cour des Comptes, fol. 204.)
+- typ: odstavec
+  de: |-
+    Les deux pièces d'août 1336 et mars 1407 sont portées dans la table des quatre manuscrits des Métiers. (Arch. nat., K, 1050.)
+  cs: |-
+    Obě listiny ze srpna 1336 a z března 1407 jsou zapsány v obsahu čtyř rukopisů Métiers. (Arch. nat., K, 1050.)
+poznamky:
+- n: 1
+  text: Nad popiskem je v tisku vyobrazena olověná známka (plomb) cechu z 15. století, líc a rub – na líci Panna Maria s Ježíškem pod gotickou architekturou, na rubu tři svislé hroty (špendlíky); edice výřez nemá.
+- n: 2
+  text: Attifet – drátěná kostra ženského čepce, která držela jeho tvar, zvláště špičku nad čelem („přední“) a zadní část; podle ní se nazýval i sám čepec (attifet) v 16. století.
+- n: 3
+  text: Plomb – olověný odlitek s obrazem patrona, jaký cechy a bratrstva vydávaly jako odznak, poutní známku nebo žeton.
+- n: 4
+  text: Tisk má „justa tenorem“ (místo správného juxta tenorem, „podle znění“).

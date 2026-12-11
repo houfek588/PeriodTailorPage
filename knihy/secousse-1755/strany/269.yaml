@@ -1,0 +1,36 @@
+id: '269'
+list: '269'
+strana: recto
+sken: 304
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Statuts pour la Communauté des Esmouleurs de grandes Forces à tondre Draps.
+  cs: (a) Stanovy pro cech brusičů velkých nůžek na postřih sukna.
+- typ: odstavec
+  de: CHARLES VI. à Paris, en Décembre, & le 6 de Mai 1407.
+  cs: Karel VI. V Paříži, v prosinci a 6. května 1407.[^1]
+- typ: odstavec
+  de: |-
+    CHARLES, par la grace de Dieu, Roy de France. Savoir faisons à tous presens & avenir, que oye la relacion à Nous faicte par nostre amé & feal Conseillier & Chambellan Guillaume Seigneur de Tignonville, Chevalier, Prevost
+  cs: |-
+    Karel, z Boží milosti král Francie. Všem přítomným i budoucím oznamujeme, že jsme vyslechli zprávu, kterou nám podal náš milý a věrný rada a komoří Guillaume, pán z Tignonville, rytíř, prévôt {Prevost}
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: (a) Livre rouge viel du Chastellet de Paris, fol. 12. vingt 8. verso. [248].
+  cs: (a) Livre rouge viel du Chastellet de Paris, fol. 12. vingt 8. verso. [248].
+- typ: odstavec
+  de: 'Avant ces Lettres, il y a: Esmoleurs de Grans Forces à tondre Draps.'
+  cs: 'Před touto listinou stojí: Esmoleurs de Grans Forces à tondre Draps [Brusiči velkých nůžek na postřih sukna].'
+- typ: odstavec
+  de: Ces Lettres sont aussi au Trésor des Chartres, Registre 162. P. 82.
+  cs: Tato listina je také v Trésor des Chartres, Registre 162. P. 82.
+poznamky:
+- n: 1
+  text: |-
+    Listina má dvě data: vlastní potvrzení stanov je z prosince 1407 (28. rok kralování, viz [[274|s. 274]]), vložený královský mandát pařížskému prévôtovi, aby stanovy vypracoval, je z 6. května 1407 (27. rok kralování, viz [[271|s. 271]]). Na tuto stranu připadá jen začátek listiny; nad ní je v tisku konec předchozí listiny (lit de justice z 26. prosince 1407) s poznámkou (b), které do edice nepatří.

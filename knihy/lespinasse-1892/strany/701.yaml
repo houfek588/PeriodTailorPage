@@ -1,0 +1,73 @@
+id: '701'
+list: '701'
+strana: recto
+sken: 717
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    afin que aucun n'en puisse estre deçeu, sur ladicte peine de vingt solz à applicquer comme dessus.
+  cs: |-
+    aby nikdo nemohl být podveden, pod řečenou pokutou dvaceti sou {solz} s rozdělením jako výše.
+- typ: odstavec
+  de: |-
+    24. Item, oudit mestier aura trois jurez, dont chascun an les deux se changeront; lesquelz jurez seront tenuz loyaument aller souvant es hostelz desdits ouvriers faire revisitacion de leurs dictes denrées, et auront avec eulx ung sergent royal pour prendre et mectre en la main du Roy, nostre sire, les denrées qui seront trouvées faulces et mal faictes; et les faultes et mesprentures qu'ilz trouveront oudit mestier, bien et loyaument les rapporteront à justice pour en estre ordonné, ainsi qu'il appartendra, par raison. Lesquelles ordonnances et constitucions, nous avons ordonné et ordonnons estre tenues et gardées doresenavant en la manière que cy-dessus sont esclarcies, et sur les peines cy-dessus mises, sauf à iceulx adjouster ou diminuer toutesfois que nous verrons en estre expediant pour la chose publicque. En tesmoing de ce, nous avons faict mectre à ces lettres le seel de la prevosté de Paris. Ce fut fait en jugement, oudit Chastellet, le samedi xiiiie jour d'aoust, l'an de grace mil cccc cinquante six.
+  cs: |-
+    24. Dále budou v řečeném řemesle {mestier} tři přísežní {jurez}, z nichž se každý rok dva vymění; tito přísežní budou povinni poctivě a často chodit do domů řečených dělníků {ouvriers} a provádět prohlídku {revisitacion} jejich zboží a budou mít s sebou královského soudního sluhu {sergent royal}, aby zboží, které bude shledáno falešným a špatně zhotoveným, zabavil a vzal do ruky krále, našeho pána; a chyby a přestupky {mesprentures}, které v řečeném řemesle naleznou, dobře a poctivě oznámí soudu {justice}, aby o nich bylo rozhodnuto, jak bude podle práva náležet. Tato nařízení {ordonnances} a ustanovení {constitucions} jsme nařídili a nařizujeme napříště zachovávat a dodržovat tak, jak jsou výše vyložena, a pod výše stanovenými pokutami, s výhradou, že k nim budeme moci přidat nebo z nich ubrat, kdykoli uznáme za prospěšné pro obecné dobro. Na svědectví toho jsme dali k tomuto listu připojit pečeť pařížského prévôtství. Stalo se na soudním zasedání v řečeném Châteletu v sobotu 14. dne srpna léta Páně tisícího čtyřstého padesátého šestého.
+- typ: nadpis
+  uroven: 2
+  de: VIII. 1466, 15 février.
+  cs: VIII. 1466, 15. února.
+- typ: odstavec
+  de: Sentence du prévôt de Paris homologative de statuts pour les tapissiers-nôtrés, en 24 articles.
+  cs: Rozhodnutí {sentence} pařížského prévôta {prévôt de Paris}, kterým se schvalují stanovy {statuts} tkalců nostrez {tapissiers-nôtrés} o 24 článcích.
+- typ: odstavec
+  de: Coll. Lamoignon, t. IV, fol. 428. — Statuts de 1756, p. 1.
+  cs: Coll. Lamoignon, t. IV, fol. 428. — Statuts de 1756, p. 1.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces presentes lettres verront, Robert d'Estouteville, garde de la prevosté de Paris..... Nous disons et ordonnons que lesdits points et articles seront adjoustez et incorporez avec et aux ordonnances anciennes dudit mestier de tapissier nostré à Paris, et registrés ès registres du Chastellet..... Ce fut fait oudit Chastellet, le quinziesme jour de fevrier mil quatre cens soixante cinq (1).
+  cs: |-
+    Všem, kdo tento list uvidí, Robert d'Estouteville, správce pařížského prévôtství {garde de la prevosté de Paris}… Pravíme a nařizujeme, že řečené body a články budou připojeny a začleněny ke starým nařízením řečeného řemesla tkalců nostrez {tapissier nostré} v Paříži a zapsány do rejstříků Châteletu… Stalo se v řečeném Châteletu patnáctého dne února tisícího čtyřstého šedesátého pátého (1).[^1]
+- typ: odstavec
+  de: |-
+    (1) Ces articles furent vidimés par lettres de Louis Séguier, du 15 mai 1627, et registrées en Parlement le 22 décembre 1636, à la suite des nouveaux statuts rendus à cette époque (7e vol. de Louis XIII, X1a 8653, fol. 61). Le texte authentique se trouvait dans le 2e volume des Métiers du Châtelet, aujourd'hui perdu. On l'a publié en tête de l'édition de 1756. Voici l'abrégé des articles :
+  cs: |-
+    (1) Tyto články byly vidimovány listinou Louise Séguiera z 15. května 1627 a registrovány v parlamentu 22. prosince 1636 spolu s novými stanovami vydanými v té době (7e vol. de Louis XIII, X1a 8653, fol. 61). Původní text se nacházel ve 2. svazku Métiers du Châtelet, který je dnes ztracen. Byl otištěn na začátku vydání z roku 1756. Zde je výtah z článků:
+- typ: odstavec
+  de: 1. La maîtrise coûtera 20 sols.
+  cs: 1. Mistrovské právo {maîtrise} bude stát 20 sou.
+- typ: odstavec
+  de: 2. Défense de tenir boutique à tous ceux qui ne sont pas maîtres du métier.
+  cs: 2. Zákaz mít krám všem, kdo nejsou mistry {maîtres} řemesla.
+- typ: odstavec
+  de: 3. Les couvertures de laine seront en «estain» retors.
+  cs: 3. Vlněné přikrývky {couvertures} budou z kroucené česané příze {estain retors}.[^2]
+- typ: odstavec
+  de: 4. Les serges cordées seront marquées de coton et rayées de raies.
+  cs: 4. Žebrované serže {serges cordées} budou označeny bavlnou a opatřeny pruhy.
+- typ: odstavec
+  de: 5. Un seul apprenti à la fois dans un atelier pour le temps de service de quatre ans.
+  cs: 5. V dílně smí být najednou jen jeden učeň {apprenti}, a to na dobu služby čtyř let.
+- typ: odstavec
+  de: 6. Apprentissage exigé pour être maître.
+  cs: 6. K získání mistrovství se vyžaduje vyučení {apprentissage}.
+- typ: odstavec
+  de: 7. Les fils de maîtres sont exempts du droit d'entrée.
+  cs: 7. Synové mistrů jsou osvobozeni od vstupního poplatku.
+- typ: odstavec
+  de: 8. Un maître ne pourra louer l'ouvrier engagé chez un autre.
+  cs: 8. Mistr nesmí najmout dělníka {ouvrier}, který je zavázán u jiného.
+- typ: odstavec
+  de: 9. La veuve continuera la maison, sauf cas de second mariage.
+  cs: 9. Vdova bude podnik vést dál, ledaže se znovu provdá.
+- typ: odstavec
+  de: 10. L'ouvrier étranger, après examen, pourra devenir maître dans Paris.
+  cs: 10. Cizí dělník se po přezkoušení může stát v Paříži mistrem.
+poznamky:
+- n: 1
+  text: Rok 1465 podle tehdejšího počítání let od Velikonoc (starý styl) odpovídá podle dnešního počítání únoru 1466; odtud datum v nadpisu listiny.
+- n: 2
+  text: Estain (étaim, estame) – dlouhá česaná vlna, z níž se předla pevná hladká příze (česaná příze); retors – skaná, kroucená z několika nití.

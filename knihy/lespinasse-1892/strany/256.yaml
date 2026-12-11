@@ -1,0 +1,41 @@
+id: '256'
+list: '256'
+strana: verso
+sken: 270
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et comporteurs de nostre bonne ville et banlieue de Paris, contenant que jaçois que lesdits supplians, de raison et selon les anciens usages de leur mestier et marchandise, puissent et leur loise vendre et exposer en vente toutes denrées et marchandises appartenans au faict de mercerie, pourveu toutesfois qu'icelles denrées et marchandises soient veues et diligemment visitées par les quatre merciers jurez de leurdit mestier et marchandises de mercerie, auxquels par raison la connoissance et visitation en appartient et doit appartenir, et non à autres quels qu'ils soient. Ce nonobstant, les jurez et gardes des mestiers de ganterie, bourserie (1), tassetterie, corroyerie, aumusserie, coustellerie, gaignerie, eguilleterie, espinglerie, peintrerie, lormerie et autres, de leur autorité singulière ou autrement indeuement, sous umbre d'aucuns statuz ou registres par eux faits à leur poste (2) et plaisir, et sans à ce avoir appellé aucuns desdits merciers, se sont par longtemps ingerez, et encore de jour en jour s'ingerent de veoir et visiter les denrées desdits supplians; et de ce ont joï et usé par la simplesse et ignorance d'iceulx supplians, par longtemps, au très grand prejudice et dommage desdits supplians, mesmement qu'à cause de tant de visitations et à proprement parler vexations, plusieurs marchans forains ont delaissé et delaissent de jour en jour d'apporter ou envoyer leurs denrées et marchandises appartenans audit faict de mercerie, en nostre dite ville de Paris, qui est et doit estre la plus franche et notable de tout nostre royaume, en asservant et voulant asservir icelle en nostre gré et volenté, et au très grand grief, prejudice et dommage de nous, du bien, de la chose publicque et desdits supplians..... Voulons que lesdits supplians puissent avoir, tenir ou vendre ou faire vendre doresnavant toutes denrées de mercerie, soient gants, bourses, tasses, courroyes, aumusses, cousteaux, gaines, eguilles, epingles, images peintes, eperons, mors à cheval et quelconques autres choses appartenans au fait de lormerie, sans ce que doresnavant les jurez ou gardes d'iceulx mestiers ne autres quelconques soient en rien tenus de faire ne avoir aucune visitation.....
+  cs: |-
+    a podomních {comporteurs} z našeho dobrého města Paříže a jeho předměstského okrsku {banlieue}, v níž se uvádí, že ačkoli prosebníci podle práva a podle starých zvyklostí svého řemesla {mestier} a obchodu mohou a smějí prodávat a vystavovat na prodej veškeré zboží náležející ke kramářství {mercerie}, ovšem pod podmínkou, že toto zboží prohlédnou a pečlivě přezkoumají {visitées} čtyři přísežní kramáři {merciers jurez} jejich řečeného řemesla a obchodu s kramářským zbožím, jimž podle práva náleží a má náležet jeho posuzování a prohlídka, a nikoli jiným, ať jsou kdokoli – přesto se přísežní a strážci {jurez et gardes} řemesel rukavičkářského {ganterie}, vačkářského {bourserie} (1), tašnářského {tassetterie}, řemenářského {corroyerie}, almuciářského {aumusserie}, nožířského {coustellerie}, pouzdrářského {gaignerie}, tkaničkářského {eguilleterie}, špendlíkářského {espinglerie}, malířského {peintrerie}, uzdařského {lormerie}[^1] a jiných z vlastní moci nebo jinak neoprávněně, pod záminkou jakýchsi stanov {statuz} či rejstříků, které si sami sepsali podle své vůle (2) a libosti, aniž k tomu přizvali kohokoli z řečených kramářů, po dlouhou dobu vměšovali a dosud se den ze dne vměšují do toho, aby prohlíželi a kontrolovali zboží řečených prosebníků. Toho po dlouhou dobu užívali a zneužívali díky prostotě a nevědomosti prosebníků, k převeliké újmě a škodě řečených prosebníků, zvláště proto, že kvůli tolika prohlídkám, či lépe řečeno šikanám, mnozí přespolní kupci {marchans forains} přestali a den ze dne přestávají přivážet nebo posílat své zboží náležející ke kramářství do našeho řečeného města Paříže, které je a má být nejsvobodnější a nejvýznačnější v celém našem království, čímž je podrobují a chtějí podrobit své[^2] vůli a libovůli, k převeliké křivdě, újmě a škodě naší, obecného dobra a blaha i řečených prosebníků […] Chceme, aby řečení prosebníci mohli napříště mít, držet, prodávat nebo dávat prodávat veškeré kramářské zboží, ať jsou to rukavice {gants}, měšce {bourses}, tašky {tasses}, řemeny {courroyes}, almucie {aumusses}, nože, pouzdra {gaines}, jehly {eguilles}, špendlíky {epingles}, malované obrázky {images peintes}, ostruhy {eperons}, koňská udidla {mors à cheval} a jakékoli jiné věci náležející k uzdařství, aniž by přísežní či strážci těchto řemesel nebo kdokoli jiný byli napříště jakkoli oprávněni u nich konat a mít jakoukoli prohlídku […]
+- typ: odstavec
+  de: |-
+    Donné à Paris au mois de janvier, l'an de grace mil quatre cent et douze (3).
+  cs: |-
+    Dáno v Paříži v měsíci lednu léta Páně tisícího čtyřstého dvanáctého[^3] (3).
+- typ: odstavec
+  de: (1) Bourserie, broderie sur velours.
+  cs: (1) Bourserie – výšivka na sametu.
+- typ: odstavec
+  de: (2) Poueste, pouvoir.
+  cs: (2) Poueste – moc.
+- typ: odstavec
+  de: |-
+    (3) 1454, 2 mai. — Lettres patentes relatives à la halle des merciers ou basse mercerie de la ville de Paris. (Ordon. des R. de France, t. XIV, p. 318.)
+  cs: |-
+    (3) 1454, 2. května. — Patentní listina {lettres patentes} týkající se tržnice kramářů neboli dolního kramářství {basse mercerie} města Paříže. (Ordon. des R. de France, t. XIV, p. 318.)
+- typ: odstavec
+  de: |-
+    1455, 9 juin. — Arrêt du Parlement prescrivant aux merciers d'aller aux halles comme les autres aux jours de marché, en exécution des lettres patentes du 28 janvier 1455. (Coll. Lamoignon, t. IV, fol. 363, d'après ms. du cardinal de Gesvres.)
+  cs: |-
+    1455, 9. června. — Nález parlamentu {arrêt du Parlement} přikazující kramářům, aby v tržní dny chodili do tržnic {halles} jako ostatní, na provedení patentní listiny z 28. ledna 1455. (Coll. Lamoignon, t. IV, fol. 363, podle rukopisu kardinála de Gesvres.)
+poznamky:
+- n: 1
+  text: Výčet řemesel odpovídá výčtu zboží dále v listině – rukavičkáři (gants), vačkáři (bourses), tašnáři (tasses), řemenáři (courroyes), výrobci almucií (aumusses – kožešinové kápě a límce kanovníků), nožíři (cousteaux), pouzdraři (gaines), tkaničkáři a jehláři (eguilles), špendlíkáři (epingles), malíři (images peintes) a lormiers, kteří vyráběli udidla, ostruhy a drobné kovové kování koňského postroje (zde „uzdaři“).
+- n: 2
+  text: Tisk má „en nostre gré et volenté“ (naší vůli); smysl věty – přísežní jiných řemesel si svými prohlídkami podrobují svobodné město – vyžaduje spíše „svou vůli“, proto překlad volí toto čtení.
+- n: 3
+  text: Leden 1412 podle tehdejšího velikonočního počítání let odpovídá lednu 1413 našeho počítání; odtud datum v nadpisu listiny (III. 1413, leden). Tečky v předchozím odstavci označují vynechávky editora.

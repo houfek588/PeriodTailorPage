@@ -1,0 +1,75 @@
+id: '289'
+list: '289'
+strana: recto
+sken: 303
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    pour le nombre des fils, les largeurs courantes, les marques des lisières; au milieu de détails insignifiants, on trouvera des noms, des provenances intéressantes au point de vue artistique.
+  cs: |-
+    pokud jde o počet nití {fils}, obvyklé šíře a značky okrajů {lisières}; uprostřed bezvýznamných podrobností se tu najdou názvy [látek] a údaje o jejich původu, zajímavé z hlediska uměleckého.
+- typ: odstavec
+  de: |-
+    A part quelques difficultés avec les guimpiers non établis en communauté, les ouvriers en draps d'or restèrent indépendants des tissutiers-rubaniers et ne leur furent réunis qu'en 1776 (1).
+  cs: |-
+    Až na několik potíží s výrobci gimpy {guimpiers},[^1] kteří nebyli ustaveni v cech {communauté}, zůstali tkalci zlatohlavu {ouvriers en draps d'or} nezávislí na stužkařích {tissutiers-rubaniers} a byli s nimi spojeni teprve roku 1776 (1).
+- typ: odstavec
+  de: |-
+    Il y a deux types de jetons qui représentent sur le revers les mêmes armoiries, et sur l'endroit, le premier une face de Louis XV datée de 1724, le second une Minerve datée de 1745.
+  cs: |-
+    Existují dva typy žetonů {jetons}, které na rubu nesou týž erb a na líci první hlavu Ludvíka XV. s letopočtem 1724, druhý Minervu s letopočtem 1745.
+- typ: odstavec
+  de: Collections de la Ville.
+  cs: Sbírky města [Paříže].[^2]
+- typ: nadpis
+  uroven: 2
+  de: I. 1615, juillet.
+  cs: I. 1615, červenec.
+- typ: odstavec
+  de: |-
+    Statuts des ouvriers en draps d'or, d'argent et de soie, en 38 articles, et lettres patentes de Louis XIII confirmatives (2).
+  cs: |-
+    Stanovy {statuts} tkalců zlatohlavu, stříbrohlavu a hedvábných látek {ouvriers en draps d'or, d'argent et de soie} o 38 článcích a potvrzující patentní listina {lettres patentes} Ludvíka XIII. (2).
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 2e vol. de Louis XIII, X1a 8648, fol. 224. — Coll. Lamoignon, t. X, fol. 914. Statuts des tissutiers-rubaniers de 1650, in-12 (3).
+  cs: |-
+    Arch. nat., Ordonn., 2e vol. de Louis XIII, X1a 8648, fol. 224. — Coll. Lamoignon, t. X, fol. 914. Statuts des tissutiers-rubaniers de 1650, in-12 (3).
+- typ: odstavec
+  de: |-
+    1. Que toutes les estoffes et manufactures qui seront fabricquées par les maistres ouvriers en draps d'or et d'argent et de soye seront veues et visitées par les jurez
+  cs: |-
+    1. Že všechny látky {estoffes} a výrobky {manufactures}, které zhotoví mistři tkalci zlatohlavu, stříbrohlavu a hedvábných látek {maistres ouvriers en draps d'or et d'argent et de soye}, budou ohledány a prohlédnuty {visitées} přísežnými {jurez}
+- typ: odstavec
+  de: |-
+    (1) Outre la publication de 1650, mentionnée plus haut, les ouvriers en draps d'or firent imprimer de suite leurs statuts de 1667, in-4° de 60 p. avec gravure d'armoiries. (Bibl. nat., F. 13177.)
+  cs: |-
+    (1) Kromě výše zmíněného vydání z roku 1650 dali tkalci zlatohlavu vzápětí vytisknout své stanovy z roku 1667, in-4°, 60 s., s rytinou erbu. (Bibl. nat., F. 13177.)
+- typ: odstavec
+  de: |-
+    (2) 1603, août. — Lettres patentes de Henri IV portant établissement d'une manufacture de draps d'or, d'argent et de soie à la place du Parc-Royal et accordant la concession pour douze années, avec privilèges de noblesse, aux sieurs de Moisset, Sainctot, Lumagne, Camus, Parfait et Collebert. (Ordonn., 5e vol. de Henri IV, X1a 8645, fol. 150; — Coll. Lamoignon, t. X, fol. 304.)
+  cs: |-
+    (2) 1603, srpen. — Patentní listina Jindřicha IV. o zřízení manufaktury na zlatohlav, stříbrohlav a hedvábné látky na náměstí Parc-Royal, která na dvanáct let uděluje koncesi i se šlechtickými výsadami pánům de Moisset, Sainctot, Lumagne, Camus, Parfait a Collebert. (Ordonn., 5e vol. de Henri IV, X1a 8645, fol. 150; — Coll. Lamoignon, t. X, fol. 304.)
+- typ: odstavec
+  de: |-
+    (3) Ces statuts ont été imprimés parmi les arrêts et règlements des tissutiers-rubaniers (Paris, Charpentier, 1650, in-12 parchemin) et sont précédés de cette requête des ouvriers en draps d'or :
+  cs: |-
+    (3) Tyto stanovy byly vytištěny mezi nálezy {arrêts} a řády {règlements} stužkařů (Paříž, Charpentier, 1650, in-12, pergamen) a předchází jim tato žádost tkalců zlatohlavu:
+- typ: odstavec
+  de: |-
+    « Le feu Roy Henry le Grand, d'heureuse memoire, desirant establir toutes sortes de manufactures estrangères en son royaume, principalement en sa Ville de Paris, pour occuper ses subjets, et ne point rechercher sur ses voisins ce qui se pouvoit fabriquer et user chez soy, par son edict du mois d'aoust mil six cens trois, octroya les privileges pour les manufactures d'or, d'argent et de soye, à la façon d'Italie, sous la conduitte des sieurs de Moisset, conseiller du Roy et controlleur de son argenterie,
+  cs: |-
+    „Zesnulý král Jindřich Veliký, blahé paměti, chtěje zavést ve svém království, a především ve svém Městě Paříži, všechny druhy cizích manufaktur, aby zaměstnal své poddané a nemusel u sousedů shánět to, co se dalo vyrobit a užívat doma, udělil svým ediktem {edict} ze srpna roku tisícího šestistého třetího výsady {privileges} manufakturám na zlato, stříbro a hedvábí po italském způsobu {à la façon d'Italie}, pod vedením pánů de Moisset, královského rady a kontrolora jeho argenterie,[^3]
+poznamky:
+- n: 1
+  text: |-
+    Výrobci gimpy (guimpiers) – zhotovovali gimpu (guipure), tj. šňůrku nebo nit ovinutou hedvábím či kovovou nití, užívanou v prýmkařství a k lemování.
+- n: 2
+  text: |-
+    Popisek k vyobrazení pod úvodem editora (v edici není samostatný obrázek): dva žetony cechu. Vlevo erb cechu (štít se třemi pédonnami a jagerolou, v hlavě monogram HL mezi liliemi) v oválné kartuši pod královskou korunou, po stranách ratolesti; opis jen zčásti čitelný, zhruba „… ESTABLISSEM. ROYAL A PARIS MARCH. FABRIQUANTS D'ET[OFFES] D'OR ARGENT ET SOYE“ (… královského podniku v Paříži, obchodníci výrobci zlatých, stříbrných a hedvábných látek). Vpravo Minerva s kopím a štítem sedící u tkalcovského stavu, u ní dva géniové (putti) při práci; opis AETERNUM DIGNA COLI (hodna věčné úcty), v exergu FABRIQUE DES ETOFFES DE SOYE OR ET ARGENT 1745 (Výroba hedvábných, zlatých a stříbrných látek 1745), signatura D. V. (medailér Duvivier).
+- n: 3
+  text: |-
+    Argenterie – královský úřad, který obstarával a spravoval oděvy, látky, nábytek a jiné potřeby královského dvora; jeho kontrolor (contrôleur de l'argenterie) dohlížel na nákupy a účty. Slovo „argen-terie“ je v tisku rozděleno přes hranici stran.

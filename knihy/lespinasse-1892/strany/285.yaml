@@ -1,0 +1,73 @@
+id: '285'
+list: '285'
+strana: recto
+sken: 299
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    aucune attribution nouvelle, et qu'elles soient toutes assujetties au payement des droits reglés par le tarif pareillement arresté ce jourd'huy, en nostre Conseil, et aussy attaché sous le contrescel desdites presentes..... Donné au camp sous Tournay, le 8e jour de juin, l'an de grace mil sept cens quarante cinq (1).
+  cs: |-
+    jakoukoli novou pravomoc {attribution}; a aby všechny [tyto látky] podléhaly placení poplatků {droits} stanovených sazebníkem {tarif}, který byl rovněž dnešního dne schválen v naší radě {Conseil} a připojen pod kontrapečetí {contrescel}[^1] této listiny… Dáno v táboře u Tournai 8. dne června léta Páně tisícího sedmistého čtyřicátého pátého (1).
+- typ: odstavec
+  de: (1) Registrées le 22 juin 1745.
+  cs: (1) Zaregistrováno 22. června 1745.
+- typ: odstavec
+  de: 'Résumé des dernières pièces :'
+  cs: 'Přehled posledních listin:'
+- typ: odstavec
+  de: |-
+    1745, 23 août. — Arrêt entre merciers et plombiers, qui maintient et garde lesdits marchands merciers au droit et possession de l'achat, vente et débit du plomb, tant vieux que neuf, même en tables..... (Coll. Lam., t. XXXVII, fol. 147.)
+  cs: |-
+    1745, 23. srpna. — Nález {arrêt} mezi kramáři a olovaři {plombiers}, který řečeným kupcům kramářům {marchands merciers} zachovává a chrání právo a držbu nákupu, prodeje a odbytu olova, starého i nového, i v deskách {en tables}… (Coll. Lam., t. XXXVII, fol. 147.)
+- typ: odstavec
+  de: |-
+    1745, 26 octobre. — Arrêt du Conseil ordonnant que les merciers quincailliers seront tenus de faire marquer toutes marchandises d'étain qu'ils exposeront, même celles provenant des pays étrangers. (Ibid., t. XXXVII, fol. 205.)
+  cs: |-
+    1745, 26. října. — Nález královské rady {arrêt du Conseil}, který nařizuje, že kramáři obchodující s drobným kovovým zbožím {merciers quincailliers} budou povinni dát označit všechno cínové zboží, které vystaví na prodej, i to, které pochází z cizích zemí. (Ibid., t. XXXVII, fol. 205.)
+- typ: odstavec
+  de: |-
+    1747, 4 avril. — Arrêt du Parlement faisant défense aux merciers de vendre des peaux non parées et donnant gain de cause à la plainte des peaussiers. (Ibid., fol. 240.)
+  cs: |-
+    1747, 4. dubna. — Nález parlamentu {arrêt du Parlement}, který kramářům zakazuje prodávat neupravené kůže {peaux non parées} a vyhovuje stížnosti jirchářů {peaussiers}. (Ibid., fol. 240.)
+- typ: odstavec
+  de: |-
+    1750, 28 mai. — Arrêt portant règlement entre les merciers et les crieurs de vieux fers. (Ibid., t. XXXIX, fol. 355.)
+  cs: |-
+    1750, 28. května. — Nález, který stanoví řád {règlement} mezi kramáři a obchodníky se starým železem {crieurs de vieux fers}[^2]. (Ibid., t. XXXIX, fol. 355.)
+- typ: odstavec
+  de: |-
+    1750, 10 octobre. — Ordonnance de police défendant aux merciers d'étaler des marchandises aux portes des églises. (Ibid., fol. 414.)
+  cs: |-
+    1750, 10. října. — Policejní nařízení {ordonnance de police}, které kramářům zakazuje vykládat zboží u kostelních dveří. (Ibid., fol. 414.)
+- typ: odstavec
+  de: |-
+    1751, 18 janvier. — Arrêt du Parlement en faveur des merciers. En confirmation des statuts de juillet 1667 pour les fabricants de draps d'or et de l'arrêt du 24 janvier 1711 pour les merciers, défend à ceux-là de vendre d'autres draps que ceux fabriqués dans leurs maisons, comme de marquer ou visiter des draps venus du dehors ou déposés chez les merciers. (Coll. Lam., t. XL, fol. 5.)
+  cs: |-
+    1751, 18. ledna. — Nález parlamentu ve prospěch kramářů. Na potvrzení stanov výrobců zlatohlavu {fabricants de draps d'or} z července 1667 a nálezu z 24. ledna 1711 ve prospěch kramářů zakazuje oněm [výrobcům] prodávat jiné látky {draps} než ty, které byly vyrobeny v jejich domech, a rovněž označovat či prohlížet látky přivezené zvenčí nebo uložené u kramářů. (Coll. Lam., t. XL, fol. 5.)
+- typ: odstavec
+  de: |-
+    1762, 26 mai. — Arrêt du Parlement défendant aux merciers d'acheter des cordes ailleurs qu'au carreau de la Halle, et d'aller en avant des forains à moins de vingt lieues autour de Paris. (Ibid., t. XLI, fol. 210.)
+  cs: |-
+    1762, 26. května. — Nález parlamentu, který kramářům zakazuje kupovat provazy jinde než na prostranství tržnice {carreau de la Halle} a vycházet přespolním {forains} naproti v okruhu menším než dvacet mil {lieues} kolem Paříže[^3]. (Ibid., t. XLI, fol. 210.)
+- typ: odstavec
+  de: |-
+    1762, 31 août. — Arrêt du Parlement qui maintient, contre l'appel des merciers, le droit exclusif pour les maîtres barbiers-perruquiers de vendre des cheveux, tant en gros qu'en détail, ouvragés et non ouvragés, et toutes sortes d'ouvrages de perruques et coiffures en cheveux, et defend aux merciers de les troubler dans leur commerce. (Ibid., fol. 261 à 326.)
+  cs: |-
+    1762, 31. srpna. — Nález parlamentu, který proti odvolání kramářů zachovává mistrům lazebníkům-parukářům {barbiers-perruquiers} výhradní právo prodávat vlasy, ve velkém i v malém, zpracované i nezpracované, a všechny druhy parukářských výrobků a účesů z vlasů, a zakazuje kramářům rušit je v jejich obchodě. (Ibid., fol. 261 à 326.)
+- typ: odstavec
+  de: |-
+    1767, 27 juillet. — Arrêt du Conseil portant règlement pour les joailliers-faussetiers, qui seront admis au serment de maître, d'après les édits de 1581 et 1597, et à jouir des privilèges, mais sans être en communauté, conformément à la demande des merciers et des orfèvres. (Arch. nat., AD, XI, 24.)
+  cs: |-
+    1767, 27. července. — Nález královské rady, který stanoví řád pro klenotníky nepravých šperků {joailliers-faussetiers}[^4]; ti budou podle ediktů z let 1581 a 1597 připuštěni k mistrovské přísaze {serment de maître} a k požívání výsad, avšak bez toho, aby tvořili cech {communauté}, jak žádali kramáři a zlatníci {orfèvres}. (Arch. nat., AD, XI, 24.)
+poznamky:
+- n: 1
+  text: Contrescel – menší pečeť přitištěná na rub velké pečeti; listiny a přílohy (zde sazebník poplatků) „připojené pod kontrapečetí“ byly k hlavní listině připevněny šňůrou procházející pečetí.
+- n: 2
+  text: Crieurs de vieux fers – podomní vykupovači a prodavači starého železa, kteří po ulicích vyvolávali své zboží.
+- n: 3
+  text: Zákaz předkupu – kramáři nesměli zboží přespolních obchodníků skupovat na cestě do Paříže dříve, než dorazí na trh; francouzská míle (lieue) měřila asi 4 km.
+- n: 4
+  text: Joailliers-faussetiers – výrobci a prodavači nepravých šperků (falešných kamenů a perel, bižuterie).

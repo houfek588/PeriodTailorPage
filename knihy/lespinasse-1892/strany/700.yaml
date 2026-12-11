@@ -1,0 +1,60 @@
+id: '700'
+list: '700'
+strana: verso
+sken: 716
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    l'euvre sera arse comme faulce, et si paiera vingt solz d'amende à applicquer comme dessus.
+  cs: |-
+    výrobek bude jako falešný spálen a [viník] ještě zaplatí dvacet sou {solz} pokuty {amende} s rozdělením jako výše.
+- typ: odstavec
+  de: |-
+    17. Item, et pourront ceulx dudit mestier faire kalendré tout linge tainct ou à taindre, pourveu qu'il soit bon, loyal et marchant, mais ilz ne pourront faire kalendrer chambres, depuis qu'elles seront garnies de rubans, sur ladicte peine de vingt solz à applicquer comme dessus.
+  cs: |-
+    17. Dále příslušníci řečeného řemesla {mestier} smějí dávat kalandrovat {kalendré} veškeré plátno {linge} barvené nebo k barvení určené, je-li dobré, poctivé a prodejné, avšak nesmějí dávat kalandrovat komnatní soupravy {chambres}, jakmile budou opatřeny stuhami {rubans}, pod řečenou pokutou dvaceti sou s rozdělením jako výše.
+- typ: odstavec
+  de: |-
+    18. Item, que nul ne puisse faire coustepointes destaintes au pinceau, se elles ne sont souffisamment ouvrées dessus et dessoubz, comme il appartient. Et se le contraire est fait, sera l'euvre confisquée, et si paiera vingt solz d'amende à applicquer comme dessus.
+  cs: |-
+    18. Dále aby nikdo nesměl dělat prošívané přikrývky {coustepointes} barvené štětcem {destaintes au pinceau}, nejsou-li dostatečně propracovány svrchu i zespodu, jak náleží. A stane-li se opak, bude výrobek zabaven a [viník] ještě zaplatí dvacet sou pokuty s rozdělením jako výše.
+- typ: odstavec
+  de: |-
+    19. Item, que nulz ne puissent faire lourdiers (1) empliz d'estouppes, de bourre tondue, de pelot, ne de grature, pour vendre, ne autres ouvraiges. Et qui fera le contraire, l'euvre sera arse, et celluy qui l'aura faicte paiera vingt solz d'amende à applicquer comme dessus.
+  cs: |-
+    19. Dále aby nikdo nesměl dělat na prodej vycpávané přikrývky {lourdiers} (1) ani jiné výrobky vyplněné koudelí {estouppes}, postřižkovou cupaninou {bourre tondue}, chlupy {pelot} ani škrabkami {grature}.[^1] A kdo by jednal opačně, výrobek bude spálen a ten, kdo jej zhotovil, zaplatí dvacet sou pokuty s rozdělením jako výše.
+- typ: odstavec
+  de: |-
+    20. Item, que nul ne puisse mectre en euvre bourre avecques coton, en quelque ouvrage que ce soit. Et qui fera le contraire, l'euvre sera arse, et icelluy qui l'aura faicte paiera vingt solz d'amende à applicquer comme dessus. Et aussi que nul ne puisse mectre en euvre bourre taincte, quelle qu'elle soit, en fait de coustepoincterie.
+  cs: |-
+    20. Dále aby nikdo nesměl v jakémkoli výrobku zpracovávat cupaninu {bourre} spolu s bavlnou {coton}. A kdo by jednal opačně, výrobek bude spálen a ten, kdo jej zhotovil, zaplatí dvacet sou pokuty s rozdělením jako výše. A také aby nikdo nesměl při prošívání přikrývek {coustepoincterie} užívat barvenou cupaninu, ať je jakákoli.
+- typ: odstavec
+  de: |-
+    21. Item, que nulz ne puissent mectre en euvre aucunes nappes ouvrées. Et qui ainsi le fera, l'euvre sera arse, et paiera ladicte amende de vingt solz à applicquer comme dessus, se ce n'est à la requeste du bourgois qui pourra faire faire ledit ouvraige pour son user, se bon luy semble.
+  cs: |-
+    21. Dále aby nikdo nesměl použít žádné vzorované ubrusy {nappes ouvrées}.[^2] A kdo tak učiní, výrobek bude spálen a [viník] zaplatí řečenou pokutu dvaceti sou s rozdělením jako výše, leda by se to stalo na žádost měšťana, který si smí dát takový výrobek udělat pro vlastní potřebu, uzná-li to za dobré.
+- typ: odstavec
+  de: |-
+    22. Item, que toutes coustepointes que on admenera de la ville de Troyes ou d'autre part en ceste Ville de Paris, pour vendre, soient faictes de largeurs et longueurs d'ancienneté acoustumez, c'est assavoir : de deux toilles, dicte bandée, de aulne et demye de large, deux aulnes de long, mesure de Paris; deux toilles et ung tiers, de sept quartiers de large et de neuf quartiers de long; de deux toilles et demie, deux aulnes de lé et deux aulnes et demye de longueur; de trois toilles, neuf quartiers de large, unze quartiers de long; de trois toilles et demye, dix quartiers et demy de large, trois aulnes et demy quartier de long, et coustepointes de quatre toilles, trois aulnes de lé et trois aulnes et demye de longueur; et du seurplus des autres moisons, à la value.
+  cs: |-
+    22. Dále aby všechny prošívané přikrývky, které se přivezou na prodej do tohoto města Paříže z města Troyes nebo odjinud, měly odedávna obvyklé šířky a délky, totiž: ze dvou pruhů plátna {toilles},[^3] zvaná bandée, půldruhého lokte {aulne} široká a dva lokty dlouhá, pařížské míry; ze dvou a třetiny pruhu sedm čtvrtí {quartiers} široká a devět čtvrtí dlouhá; ze dvou a půl pruhu dva lokty široká {de lé} a dva a půl lokte dlouhá; ze tří pruhů devět čtvrtí široká a jedenáct čtvrtí dlouhá; ze tří a půl pruhu deset a půl čtvrti široká a tři lokty a půl čtvrti dlouhá; a prošívané přikrývky ze čtyř pruhů tři lokty široké a tři a půl lokte dlouhé; a ostatní velikosti {moisons} v poměru k tomu.
+- typ: odstavec
+  de: |-
+    23. Item, que tous marchans fourains qui ameneront en ceste Ville de Paris coustepointes, chambres, pavillons et espreviers, ne les pourront exposer en vente, qu'elles ne soit premièrement descendues en la halle à ce ordonnée, et là veues et visitées par lesdits jurez, à savoir se elles seront bonnes, loyalles et marchandes,
+  cs: |-
+    23. Dále aby žádní přespolní kupci {marchans fourains}, kteří přivezou do tohoto města Paříže prošívané přikrývky, komnatní soupravy, baldachýny {pavillons} a zvonové závěsy {espreviers}, je nesměli vystavit na prodej, dokud nebudou nejprve složeny v tržnici {halle} k tomu určené a tam prohlédnuty a ohledány řečenými přísežnými {jurez}, aby se zjistilo, zda jsou dobré, poctivé a prodejné,
+- typ: odstavec
+  de: |-
+    (1) On appelait loudiers, lourdiers, la garniture ou le rembourrage des courtepointes, formé ordinairement de poils de divers animaux (Dict. du commerce).
+  cs: |-
+    (1) Loudiers, lourdiers se nazývala výplň neboli vycpávka prošívaných přikrývek, obvykle ze srsti různých zvířat (Dict. du commerce).
+poznamky:
+- n: 1
+  text: Lourdiers (loudiers) – vycpávané prošívané přikrývky (srov. úvod titulu, s. 690, a stanovy z roku 1568, s. 706–707); vydavatel je v pozn. (1) vykládá jako samotnou výplň přikrývek. Bourre tondue – postřižková cupanina, chloupky odstřižené při postřihování sukna; pelot (pelade) – srst sedřená z kůží při jejich úpravě; grature – škrabky, odpad seškrabaný z kůží nebo látek. Všechno byly méněcenné vycpávkové hmoty; výklad pelot a grature je jen pravděpodobný.
+- n: 2
+  text: Nappes ouvrées – vzorované (damaškové) lněné ubrusy; zákaz patrně míří na to, aby se do přikrývek a čalounění nepoužívaly staré ubrusy místo nového plátna.
+- n: 3
+  text: Toille (toile) zde znamená pruh plátna v celé jeho šíři (lé); přikrývky se sešívaly z několika takových pruhů. Pařížský loket (aune) měřil asi 118,8 cm, quartier je čtvrt lokte. Poměr počtu pruhů a šířky přikrývky ukazuje, že pruh plátna byl široký asi tři čtvrtě lokte.

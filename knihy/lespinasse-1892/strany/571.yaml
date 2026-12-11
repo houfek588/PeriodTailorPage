@@ -1,0 +1,46 @@
+id: '571'
+list: '571'
+strana: recto
+sken: 587
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    marchandise d'espingles ès jours et festes de Notre-Dame, saincts dymanches et festes d'apostres, sur peyne d'un escu d'amende applicquable comme dessus.
+  cs: |-
+    zboží – špendlíky {espingles} – ve dnech a svátcích Panny Marie, o svatých nedělích a o svátcích apoštolů, pod pokutou {amende} jednoho écu {escu}, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    28. Item, deffenses sont faictes à tous maistres de ceste dite Ville de n'obliger apprentifs sy ce n'est au pain du maistre en leur maison, attendu les abbuz qui se commectent, sur peyne de dix escuz d'amende applicquables comme dessus.
+  cs: |-
+    28. Dále, všem mistrům {maistres} tohoto města se zakazuje zavazovat smlouvou {obliger} učně {apprentifs} jinak než na mistrův chléb v jeho domě[^1], vzhledem ke zlořádům, které se dějí, pod pokutou deseti écu, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    29. Item, pourront lesdits jurez espingliers de ceste dicte Ville arrester et faire arrester, en vertu de leur commission et suivant l'ordonnance, tous chevaux et charettes dans lesquelles auront esté apportées en ceste dicte Ville marchandises deppendantes dudit mestier d'espinglier, pour sçavoir le lieu où auroient esté dechargées lesdites marchandises et sy elles auront esté veues et visitées par lesdits jurez, et de ladicte saisye feront rapport à justice en la forme accoustumée.
+  cs: |-
+    29. Dále, řečení přísežní {jurez} špendlíkáři tohoto města smějí na základě svého pověření a podle nařízení {ordonnance} zastavit a dát zastavit všechny koně a vozy, jimiž bylo do tohoto města přivezeno zboží patřící k řečenému špendlíkářskému {espinglier} řemeslu {mestier}, aby se zjistilo, kde bylo řečené zboží složeno a zda je řečení přísežní prohlédli {visitées}; a o tomto zabavení {saisye} podají zprávu soudu obvyklým způsobem.
+- typ: odstavec
+  de: |-
+    30. Item, tous marchans espingliers faisant arriver de la marchandise en ceste Ville de Paris à leurs risques et fortunes, sera marquée de la marque dudit mestier pour estre par eulx vendue comme marchandise foraine et non de leur façon, et seront tenuz la vendre pour telle, sur peyne de dix escuz d'amende, de laquelle marchandise ainsy venue à leurs risques seront tenuz de faire apparoir de la lettre de voyture; aultrement et à faulte de ce faire, sera icelle marchandise lotye entre tous les maistres dudit mestier, sanz qu'ils puissent estre excusez dudit lotissement pour quelque cause que ce soit, s'il ne fait apparoir de ladicte lettre de voyture.
+  cs: |-
+    30. Dále, dávají-li si kupci špendlíkáři přivážet do tohoto města Paříže zboží na své nebezpečí a riziko, bude [toto zboží] označeno značkou {marque} řečeného řemesla, aby je prodávali jako přespolní zboží {marchandise foraine}, a ne jako vlastní výrobek, a jsou povinni je jako takové prodávat, pod pokutou deseti écu; o zboží takto přivezeném na jejich nebezpečí jsou povinni předložit nákladní list {lettre de voyture}; jinak, neučiní-li tak, bude toto zboží rozděleno na podíly {lotye} mezi všechny mistry řečeného řemesla, aniž by se mohli z tohoto rozdělení {lotissement} z jakékoli příčiny vyvázat, nepředloží-li [kupec] řečený nákladní list.
+- typ: odstavec
+  de: |-
+    31. Item, pour la conservation dudit mestier d'espinglier, seront esleus quatre jurez, lesquels seront renouvellez deux par chacun an, par election qui se fera par les maistres dudit mestier, lesquels maistres jurez feront le serment pardevant Monsieur le procureur du Roy au Chastelet de Paris, à la manière accoustumée: Claude Coulon, Concabel et Leger, lesquels estoient jurez l'an mil six cent un, le douziesme jour de juillet.
+  cs: |-
+    31. Dále, k zachování řečeného špendlíkářského řemesla budou zvoleni čtyři přísežní, z nichž se každý rok dva obmění volbou, kterou vykonají mistři řečeného řemesla; tito přísežní mistři {maistres jurez} složí přísahu před panem královským prokurátorem {procureur du Roy} při pařížském Châteletu obvyklým způsobem: Claude Coulon, Concabel a Leger, kteří byli přísežnými roku tisícího šestistého prvního, dvanáctého dne července.
+- typ: odstavec
+  de: |-
+    Henry, par la grace de Dieu, Roy de France et de Navarre..... avons lesdits statuts, ordonnances et règlemens portés par lesdits articles, loués, ratiffiés, esmologués et confirmés..... Donné à Paris, au mois de juillet, l'an de grace mil six cent ung et de nostre regne le douziesme (1).
+  cs: |-
+    Jindřich, z Boží milosti král Francie a Navarry… jsme řečené stanovy {statuts}, nařízení a řády obsažené v řečených článcích schválili, stvrdili, homologovali {esmologués} a potvrdili… Dáno v Paříži v měsíci červenci léta Páně tisícího šestistého prvního, našeho panování dvanáctého (1).
+- typ: odstavec
+  de: |-
+    (1) 1630, 7 septembre. — Arrêt du Parlement sur le commerce des épingles entre merciers et épingliers. (Coll. Lamoignon, t. XI, fol. 395.)
+  cs: |-
+    (1) 1630, 7. září. — Nález parlamentu {arrêt du Parlement} o obchodu se špendlíky ve sporu mezi kramáři {merciers} a špendlíkáři {épingliers}. (Coll. Lamoignon, t. XI, fol. 395.)
+poznamky:
+- n: 1
+  text: Učeň měl bydlet a stravovat se u mistra („na mistrově chlebě“); zakázány byly smlouvy, podle nichž se učeň živil sám a jen docházel do dílny.

@@ -1,0 +1,41 @@
+id: '264'
+list: '264'
+strana: verso
+sken: 278
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    tenus faire signiffier et bailler copie, signée par ung sergent dudit Chastellet de Paris, auxdits hosteliers, des articles concernans la conservation, vente et delivrance des marchandises desdits estrangers et des deffenses y contenues.
+  cs: |-
+    povinni dát řečeným hostinským {hosteliers} oznámit a doručit opis článků {articles} týkajících se úschovy, prodeje a vydávání zboží řečených cizinců a zákazů v nich obsažených, podepsaný soudním sluhou {sergent} řečeného pařížského Châteletu.
+- typ: odstavec
+  de: |-
+    23. Au regard dudit estat de courtier, aucun ne se pourra entremectre, suivant lesdictes ordonnances, synon qu'il ait esté reçeu par lesdicts gardes et jurez, faict et presté le serement accoustumé par devant le prevost de Paris ou son lieutenant ou le procureur du Roy, et baillé caution de la somme de cinq cens livres tournois, et ce sur peine de dix livres parisis d'amende pour la premiere fois, et pour la seconde de vingt livres parisis, et pour la troisiesme de prison et d'amende arbitraire, lesdictes amendes applicables comme dessus.
+  cs: |-
+    23. Pokud jde o řečený stav dohodce {estat de courtier}, nikdo se jím podle řečených nařízení {ordonnances} nesmí zabývat, ledaže byl přijat řečenými strážci a přísežnými {gardes et jurez}, složil a vykonal obvyklou přísahu před pařížským prévôtem {prevost de Paris} nebo jeho zástupcem {lieutenant} nebo před královským prokurátorem {procureur du Roy} a složil kauci ve výši pěti set tourských liber {livres tournois}; a to pod pokutou {amende} deseti pařížských liber poprvé, dvaceti pařížských liber podruhé a potřetí pod trestem vězení a pokuty podle uvážení {amende arbitraire}, přičemž řečené pokuty připadnou jako výše.
+- typ: odstavec
+  de: |-
+    24. Et pour obvier aux furtz, larrecins et recellemens qui se commectent chacun jour, seront faictes deffenses, suivant les dictes ordonnances, à toutes personnes quels qu'ils soient, d'achepter ou prendre en gaiges aucune espèce ou sorte de marchandise dudict estat de mercerie, d'aucuns serviteurs et autres personnes incongnues, quels qu'ils soient, synon par les mains des courtiers dudict estat, sur peyne de restitution de ladicte marchandise et de vingt livres parisis d'amende, applicable comme dessus, si lesdits serviteurs n'aportent mandement ou certiffication des maistres, que les achepteurs ou ceulx qui prendront ledit gaige seront tenus le retenir et garder pour leur descharge.
+  cs: |-
+    24. A aby se předešlo krádežím, loupežím a přechovávání kradeného {recellemens}, k nimž dochází každý den, zakazuje se podle řečených nařízení všem osobám, ať jsou kdokoli, kupovat nebo brát do zástavy jakýkoli druh či sortu zboží řečeného kramářského stavu {estat de mercerie} od jakýchkoli služebníků {serviteurs} a jiných neznámých osob, ať jsou kdokoli, leda z rukou dohodců {courtiers} řečeného stavu, a to pod trestem vrácení řečeného zboží a pokuty dvaceti pařížských liber {livres parisis}, připadající jako výše, nepřinesou-li řečení služebníci příkaz nebo potvrzení svých mistrů {maistres}; kupující nebo ti, kdo vezmou řečenou zástavu, jsou povinni si je ponechat a uschovat k vlastnímu ospravedlnění.
+- typ: odstavec
+  de: |-
+    25. Et affin que par crainte de peyne la temerité et audace des delinquans soit refformée, toutes les peynes et amendes dont cy dessus est faict mention, contenues auxdictes anciennes ordonnances, qui sont audessous de dix livres parisis seront doresnavant jugées, contre les coupables et infracteurs d'icelles ordonnances, à dix ou vingt livres parisis d'amende, ou autre amende et peyne, selon que le cas le requierera, aplicable ainsi que dit est cy-dessus.
+  cs: |-
+    25. A aby strach z trestu zkrotil opovážlivost a troufalost provinilců, budou všechny tresty a pokuty {amendes}, o nichž byla výše zmínka a které jsou obsaženy v řečených starých nařízeních {ordonnances}, pokud jsou nižší než deset pařížských liber {livres parisis}, napříště proti viníkům a přestupníkům těchto nařízení vyměřovány na deset nebo dvacet pařížských liber pokuty, nebo jinou pokutou a trestem, jak si to případ vyžádá, a připadnou tak, jak bylo řečeno výše.
+- typ: odstavec
+  de: |-
+    26. Et d'aultant que les sommes prinses et levées, suivant lesdictes ordonnances, sur les nouvellement reçeus audit estat et les serviteurs en icelluy, ne sont suffisantes pour satisfaire, fournir et subvenir aux grands frais et mises que lesdits gardes sont tenus faire, tant pour la visitation continuelle des marchandises appartenantes, tant aux bourgeois de Paris que aux estrangers, aux visitations desquelles leur convient faire grands frais, comme à soustenir les procez qui journellement en proceddent, que aussi pour la conservation des droicts de ladicte marchandise, tous marchands merciers nouvellement reçeus audit estat, avant que d'en pouvoir user et icelluy exercer, seront doresnavant tenus, pour les lettres dudit estat qui leur seront delivrées, bailler et payer la somme de dix livres parisis pour le Roy et huict livres parisis pour ladicte marchandise de mercerie.
+  cs: |-
+    26. A protože částky vybírané a vymáhané podle řečených nařízení od nově přijatých do řečeného stavu {estat} a od služebníků v něm nestačí k uhrazení, opatření a pokrytí velkých nákladů a výloh, které jsou řečení strážci {gardes} povinni vynakládat, jak na ustavičnou prohlídku {visitation} zboží, patřícího jak pařížským měšťanům, tak cizincům, při jehož prohlídkách musejí vynakládat velké náklady, a na vedení soudních sporů, které z toho denně vznikají, tak i na zachování práv řečeného kramářského obchodu, budou napříště všichni kramáři {marchands merciers} nově přijatí do řečeného stavu povinni, dříve než budou moci stavu užívat a provozovat jej, za listinu {lettres} řečeného stavu, která jim bude vydána, odvést a zaplatit částku deseti pařížských liber pro krále a osmi pařížských liber pro řečený kramářský obchod {marchandise de mercerie}.
+- typ: odstavec
+  de: |-
+    27. Exepté touteffois ceulx qui seront enffans des maistres merciers et reçeus audit estat, lesquels ne paieront que la moitié de dix livres parisis, sçavoir est cent sols parisis pour le droict du Roy et quatre livres parisis pour ladicte confrairie.
+  cs: |-
+    27. Vyjma ovšem ty, kdo budou dětmi mistrů kramářů {maistres merciers} a budou do řečeného stavu přijati; ti zaplatí jen polovinu z deseti pařížských liber, totiž sto pařížských sou {sols parisis} jako poplatek králi, a čtyři pařížské libry pro řečené bratrstvo {confrairie}[^1].
+poznamky:
+- n: 1
+  text: Text je zde nepřesný – synové mistrů platí polovinu obou poplatků z čl. 26 (100 sou = 5 liber místo 10 liber pro krále a 4 libry místo 8 liber pro obec kramářů); článek tu příjemce druhé částky nazývá „bratrstvo“, ačkoli čl. 26 mluví o „kramářském obchodu“, tj. o pokladně cechu.

@@ -1,0 +1,52 @@
+id: '554'
+list: '554'
+strana: verso
+sken: 570
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XXVIII. AIGUILLIERS-ALÉNIERS, AIGUILLETIERS, FERREURS D'AIGUILLETTES.
+  cs: TITUL XXVIII. JEHLÁŘI A ŠÍDLÁŘI, TKANIČKÁŘI, OKOVÁVAČI TKANIC.
+- typ: odstavec
+  de: |-
+    D'azur à un marteau d'argent emmanché d'or posé en chef, et en pointe une petite enclume d'argent (1).
+  cs: |-
+    V modrém štítě nahoře stříbrné kladivo se zlatým topůrkem, dole malá stříbrná kovadlina (1).[^1]
+- typ: odstavec
+  de: |-
+    Au XIIIe siècle, certains ouvriers en métaux ont cru pouvoir se diviser d'après les objets fabriqués et sans considération pour la ressemblance de leur travail, formant ainsi de petites communautés incapables de se soutenir lorsque la liberté et surtout la gratuité du travail cessèrent devant les exigences fiscales du XVIe siècle. De là de grandes lacunes dans la succession régulière des pièces administratives. Ces métiers désignés dans les textes sous les noms de : aiguilliers, aléniers, aiguilletiers, ferreurs d'aiguillettes et aussi chaînetiers, ont conservé une situation quelconque indépendante jusqu'au moment où ils ont préféré se réunir au métier mieux établi des épingliers, par un acte de fusion du 21 septembre 1762. Nous signalerons séparément sous ce même titre les documents relatifs à chacun de ces métiers.
+  cs: |-
+    Ve 13. století se někteří kovodělníci {ouvriers en métaux} domnívali, že se mohou dělit podle vyráběných předmětů, bez ohledu na podobnost své práce, a vytvořili tak malé cechy {communautés}, které se nedokázaly udržet, jakmile svoboda a především bezplatnost práce [tj. provozování řemesla bez poplatků] ustoupily fiskálním nárokům 16. století. Odtud velké mezery v pravidelné posloupnosti úředních listin. Tato řemesla, v textech označovaná jmény jehláři {aiguilliers}, šídláři {aléniers}, tkaničkáři {aiguilletiers}, okovávači tkanic {ferreurs d'aiguillettes} a také řetízkáři {chaînetiers}, si uchovala jakés takés samostatné postavení až do chvíle, kdy se raději spojila s lépe zavedeným řemeslem špendlíkářů {épingliers}, a to aktem o sloučení z 21. září 1762. Listiny týkající se každého z těchto řemesel uvedeme pod tímto titulem odděleně.
+- typ: odstavec
+  de: |-
+    Les règlements insérés dans le Livre d'Étienne Boileau ne permettent pas de les identifier complètement, parce que les noms ne sont pas les mêmes. On y trouve, en fait de travail similaire, les batteurs, tréfiliers, boucliers, cloutiers, attacheurs, fermaillers, patenôtriers de métal (2), tous métiers dont les noms ont à peu près disparu, pour être remplacés par d'autres et principalement par les fondeurs.
+  cs: |-
+    Řády {règlements} zařazené do Knihy Étienna Boileaua neumožňují tato řemesla plně ztotožnit, protože jejich jména nejsou stejná. Z řemesel s obdobnou prací v ní nacházíme tepače {batteurs}, drátaře {tréfiliers}, přezkaře {boucliers}, hřebíkáře {cloutiers}, výrobce kovových ozdob {attacheurs}, výrobce spon {fermaillers} a výrobce kovových paternosterů {patenôtriers de métal} (2) – samá řemesla, jejichž jména téměř vymizela a byla nahrazena jinými, především slévači {fondeurs}.[^2]
+- typ: odstavec
+  de: |-
+    Les aiguilles figurent assez rarement dans les comptes du moyen âge (3), tandis que les aiguillettes et les épingles apparaissent à chaque instant. Comme pour tous ces menus objets, la vente en appartenait aux merciers et la fabrication aux orfèvres (4); mais, pour ces derniers, c'étaient des pointes à fixer les bijoux plutôt que des instruments de couture. Quant aux alènes, on sait que ce sont de grosses aiguilles en acier, droites ou courbées, à l'usage des cordonniers, selliers et autres ouvriers en cuirs.
+  cs: |-
+    Jehly {aiguilles} se ve středověkých účtech objevují poměrně zřídka (3), kdežto tkanice {aiguillettes} a špendlíky {épingles} se v nich vyskytují na každém kroku. Jako u všech těchto drobných předmětů náležel jejich prodej kramářům {merciers} a výroba zlatníkům {orfèvres} (4); u zlatníků však šlo spíše o hroty k připevňování šperků než o šicí nástroje. Pokud jde o šídla {alènes}, je známo, že jsou to silné ocelové jehly, rovné nebo zahnuté, jichž užívají obuvníci {cordonniers}, sedláři {selliers} a jiní kožedělníci {ouvriers en cuirs}.
+- typ: odstavec
+  de: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 542; Blasons, t. XXIII, fol. 680. Armoiries des ferreurs d'aiguillettes.
+  cs: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 542; Blasons, t. XXIII, fol. 680. Erb okovávačů tkanic {ferreurs d'aiguillettes}.
+- typ: odstavec
+  de: (2) Livre des Métiers, introduction, p. LI.
+  cs: (2) Livre des Métiers, úvod, p. LI.
+- typ: odstavec
+  de: |-
+    (3) Nous voyons seulement une fois du fil et des aiguilles dans les Comptes de l'Hôtel (Douët d'Arcq, p. 98). Les aiguilles arrivaient dans Paris par paquets appelés «gommes». On les mettait dans des étuis ou petits sacs en cuir nommés «esguilliers». L'usage était bien le même qu'aujourd'hui : «Les dames labourent mout noblement de aguile sor dras de soie de tous colors.» (De Laborde, Inventaire des émaux, p. 123.)
+  cs: |-
+    (3) Nitě {fil} a jehly vidíme v Comptes de l'Hôtel (Douët d'Arcq, p. 98) jen jednou. Jehly přicházely do Paříže v balíčcích zvaných „gommes“. Ukládaly se do pouzder nebo malých kožených váčků zvaných „esguilliers“ (jehelníky). Užívalo se jich zcela stejně jako dnes: „Dámy velmi ušlechtile pracují jehlou na hedvábných látkách {dras de soie} všech barev.“ (De Laborde, Inventaire des émaux, p. 123.)
+- typ: odstavec
+  de: (4) Art. 19 des aiguilliers de 1599.
+  cs: (4) Čl. 19 [stanov] jehlářů {aiguilliers} z roku 1599.
+poznamky:
+- n: 1
+  text: Nad erbem je v tisku vyobrazen štít (modř je naznačena vodorovným šrafováním) se stříbrným kladivem na zlatém, tečkovaném topůrku v horní části a s kovadlinou v dolní části; samostatný výřez obrázku v edici není. Podle pozn. (1) jde o erb okovávačů tkanic, zapsaný v D'Hozierově armoriálu (1696–1710).
+- n: 2
+  text: Názvy starých kovodělných řemesel z Knihy řemesel Étienna Boileaua (kolem 1268) – batteurs (tepači plechu a drátu z mosazi a cínu), tréfiliers (drátaři, tahači železného a mosazného drátu), boucliers (výrobci přezek, boucles), cloutiers (hřebíkáři), attacheurs (výrobci drobných kovových ozdob a nýtků na opasky), fermaillers (výrobci spon, fermaux), patenôtriers (výrobci paternosterů, tj. růženců) – překládá edice opisně; řada z nich vyráběla drobné kovové součásti oděvu.

@@ -1,0 +1,126 @@
+id: '211'
+list: '211'
+strana: recto
+sken: 246
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    (6) Item. Que nul dudit mestier ne face depuis la mi-aoust jusques à Pasques que (d) deux paires de laines tonduës; c'est assavoir, deliée & plange, se ce n'est pour son user seulement, sur paine de vint solz Parisis d'amende, quinze solz au Roy, & cinq solz aux Gardes dudit mestier.
+  cs: |-
+    (6) Item. Nikdo z řečeného řemesla {mestier} ať od poloviny srpna do Velikonoc nedělá víc než (d) dva druhy {paires} stříhané vlny {laines tonduës}, totiž jemnou {deliée} a hrubou {plange}, leda jen pro vlastní potřebu, pod pokutou {amende} dvaceti pařížských sou {solz Parisis}, patnáct sou králi a pět sou strážcům {Gardes} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    (7) Item. Que d'oresenavant tous (e) Cuirez seront enchaussumez & polez au baston & mis à ᵃ bastart; c'est assavoir, ceuls qui auront la haulteur du travers du petit doy d'un homme, & tous les autres qui seront audessoubz d'icelle haulteur, seront mis avecques la laine du ᵇ Palain, sur paine de dix solz d'amende, huit solz au Roy, & deux solz aux Gardes dudit mestier.
+  cs: |-
+    (7) Item. Odnynějška budou všechny (e) kůže {Cuirez} vápněny {enchaussumez}, oloupány holí {polez au baston} a [jejich vlna] dána k ᵃ bastartu {bastart}, totiž ty, jejichž [vlna] bude vysoká jako šířka malíčku muže; a všechny ostatní, které budou pod touto výškou, budou dány k vlně ᵇ palain {Palain}, pod pokutou deseti sou, osm sou králi a dvě sou strážcům řečeného řemesla.
+- typ: odstavec
+  de: |-
+    (8) Item. Que nul dudit mestier ne puisse achetter ne ᶜ barguigner peaulx ᵈ de boucherie, au Dimenche ne aux Festes solenneles, ne en la Ville & Banlieuë de Paris, sur paine de vint solz d'amende, quinze solz au Roy, & cinq solz aux Maistres dudit mestier.
+  cs: |-
+    (8) Item. Nikdo z řečeného řemesla nesmí v neděli ani o slavných svátcích kupovat ani ᶜ smlouvat {barguigner} kůže {peaulx} ᵈ z jatek, ani [jinde] ve městě a předměstském okrsku {Banlieuë} Paříže,[^1] pod pokutou dvaceti sou, patnáct sou králi a pět sou mistrům {Maistres} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    (9) Item. Que nul ne soit si hardi qu'il mesle ses ᵉ queuës avecques son bastart, sur paine de l'amende de dix solz, si comme dessus est dit.
+  cs: |-
+    (9) Item. Nikdo ať se neopováží míchat svou ᵉ ocasovou vlnu {queuës} se svým bastartem, pod pokutou deseti sou, jak je řečeno výše.
+- typ: odstavec
+  de: |-
+    (10) Item. Que nul ne soit si hardi d'aller au devant des denrées à jour de marché de Paris, soit Maistre Juré dudit mestier ne autre, pour achetter ne ᶠ barguigner denrées vives, sur paine de quarante solz d'amende; trente-deux solz au Roy, & huit solz aux Gardes dudit mestier.
+  cs: |-
+    (10) Item. Nikdo, ať přísežný mistr {Maistre Juré} řečeného řemesla, nebo kdokoli jiný, ať se neopováží vycházet v pařížský trhový den naproti zboží {denrées}, aby kupoval nebo ᶠ smlouval živé zboží, pod pokutou čtyřiceti sou; třicet dva sou králi a osm sou strážcům řečeného řemesla.
+- typ: odstavec
+  de: |-
+    (11) Item. Que nul ne soit si hardi, soit Maistre ou ᵍ Varlet dudit mestier, qu'il porte ne fasse porter par lui ne par autres, peaulx blanches ʰ megiz vendre par la Ville de Paris, d'ostel en hostel; fors en la Place devant les saints Innocens, & ou Carrefour saint Severin, ou au Samedi, ès Halles en la Place ⁱ seant, sans ᵏ comporter de Place en autre, sur paine de dix solz d'amende; six solz au Roy, & quatre solz aux Gardes dudit mestier.
+  cs: |-
+    (11) Item. Nikdo, ať mistr, nebo ᵍ pacholek {Varlet} řečeného řemesla, ať se neopováží sám ani skrze jiné nosit nebo dávat nosit bílé ʰ jirchářské kůže {peaulx blanches megiz} na prodej po městě Paříži od domu k domu; [smí je prodávat] jen na náměstí před [kostelem] Svatých Neviňátek a na křižovatce u Saint-Séverin anebo v sobotu v tržnici {Halles} na ⁱ místě k tomu určeném, aniž by je ᵏ roznášel z místa na místo,[^2] pod pokutou deseti sou; šest sou králi a čtyři sou strážcům řečeného řemesla.
+- typ: odstavec
+  de: |-
+    (12) Item. Que nul dudit mestier ne soit si hardi d'aler en hostelz de Tixerrans, de Filleurs ou Filleresses, ou autres gens dudit mestier, pour peler peaulx, sur paine de l'amende dessusdicte; six solz au Roy, & quatre solz aux Gardes.
+  cs: |-
+    (12) Item. Nikdo z řečeného řemesla ať se neopováží chodit do domů tkalců {Tixerrans}, přadláků či přadlen {Filleurs ou Filleresses} nebo jiných lidí řečeného řemesla, aby tam loupal kůže {peler peaulx}, pod výše řečenou pokutou; šest sou králi a čtyři sou strážcům.
+- typ: odstavec
+  de: |-
+    (13) Item. Que oudit mestier aura d'oresenavant deux personnes souffisans & convenables, pour ycellui Mestier gouverner & garder, & pour eulx prendre garde des ˡ mesprentures qui y sont; lesqueles deux personnes seront elleues par la plus grant & plus saine partie d'icellui Mestier, & y seront ordonnez & establiz par le Prevost de Paris ou son Lieutenant; & pourront prendre avecques eulx une personne ou pluseurs, de leurdit mestier, pour leur aidier & conseillier à faire les visitacions qu'ilz feront en ycellui mestier; lesqueles Gardes dudit mestier seront renouvellées tous les ans, se bon semble aux Gens dudit mestier ou à Justice; & auront pour leur paine les droits ordonnez ès amendes dessusdictes.
+  cs: |-
+    (13) Item. Řečené řemeslo bude mít napříště dvě způsobilé {souffisans} a vhodné osoby, které budou řemeslo spravovat a dohlížet na ně a dávat pozor na ˡ přestupky {mesprentures}, k nimž v něm dochází. Tyto dvě osoby zvolí větší a rozumnější část řemesla a ustanoví a dosadí je pařížský prévôt {Prevost de Paris} nebo jeho zástupce {Lieutenant}; a mohou si ze svého řemesla přibrat jednu nebo více osob, aby jim pomáhaly a radily při prohlídkách {visitacions}, které budou v řemesle konat. Tito strážci řemesla budou každý rok obnovováni, uznají-li to za dobré příslušníci řemesla nebo soud {Justice}; a za svou námahu budou mít podíly z výše uvedených pokut, jak jsou stanoveny.
+- typ: odstavec
+  de: |-
+    Et pour ce avoient supplié & requis à nostre amé & feal Conseillier & Chambellan, Guillaume Seigneur de Tignonville Prevost de Paris pour Nous, & à nostredit Procureur, que yceulx nouveaulx poins & articles ilz voulsissent veoir & adviser, ou faire adviser par noz Conseilliers & Advocas oudit Chastellet, ad ce que, se par la deliberacion du Conseil, ilz trouvoient que ledit ancien Registre eust mestier de correccion, interpretacion ou augmentacion, que ainsy feust fait selon
+  cs: |-
+    A proto prosili a žádali našeho milého a věrného radu a komořího Guillauma, pána z Tignonville, pařížského prévôta za nás, i našeho řečeného prokurátora {Procureur}, aby tyto nové body a články {articles} ráčili prohlédnout a uvážit nebo dát uvážit našimi rady a advokáty {Advocas} v řečeném Châteletu, a to proto, aby se, shledají-li po poradě rady, že řečený starý řád potřebuje opravu, výklad nebo rozšíření, tak stalo podle
+- typ: odstavec
+  de: ᵃ Voy. ci-dessus l'article 5.
+  cs: ᵃ Viz výše článek 5 (na [[210|s. 210]]).
+- typ: odstavec
+  de: |-
+    ᵇ Ce mot sur lequel je n'ai rien trouvé, semble désigner la laine que l'on met au rebut, & dont on ne peut faire aucun usage.
+  cs: |-
+    ᵇ Toto slovo [Palain], o němž jsem nic nenašel, zřejmě označuje vlnu, která se vyhazuje jako odpad a kterou nelze nijak použít.
+- typ: odstavec
+  de: ᶜ Voy. le 8.ᵉ Vol. de ce Rec. p. 324. note (e).
+  cs: ᶜ Viz 8. svazek této sbírky, s. 324, pozn. (e).
+- typ: odstavec
+  de: ᵈ qu'ils achettent des Bouchers.
+  cs: ᵈ které kupují od řezníků [peaulx de boucherie].
+- typ: odstavec
+  de: ᵉ la laine que l'on tire des queues des moutons. M.
+  cs: ᵉ vlna, která se získává z ocasů ovcí [queuës]. M.
+- typ: odstavec
+  de: ᶠ marchander les peaux de mouton avant qu'ils soient tués.
+  cs: ᶠ smlouvat o ovčí kůže dříve, než jsou ovce poraženy [barguigner denrées vives].
+- typ: odstavec
+  de: ᵍ Garçon, Compagnon.
+  cs: ᵍ pomocník, tovaryš {Compagnon} [Varlet].
+- typ: odstavec
+  de: ʰ préparées par les Mégissiers.
+  cs: ʰ vydělané jircháři [megiz].
+- typ: odstavec
+  de: ⁱ destiuée à cet effet.
+  cs: ⁱ určeném k tomu [seant].[^3]
+- typ: odstavec
+  de: ᵏ colporter.
+  cs: ᵏ roznášet po domech [comporter].
+- typ: odstavec
+  de: ˡ contraventions aux Règlemens.
+  cs: ˡ přestupky proti řádům [mesprentures].
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: |-
+    (d) Deux paires de laines.] C'est-à-dire deux sortes de laine. Laine déliée est celle que l'on nomme ordinairement laine fine, qui est le triage & le choix de toute la laine.
+  cs: |-
+    (d) Deux paires de laines [dva druhy vlny].] To jest dva druhy vlny. Jemná vlna {laine déliée} je ta, které se obvykle říká laine fine [jemná vlna]; je to vybraná a nejlepší část veškeré vlny.
+- typ: odstavec
+  de: |-
+    Le plange est la laine que l'on tire des pattes & du bout du nez, elle se nomme ordinairement grosse laine. M.
+  cs: |-
+    Plange je vlna, která se získává z noh a ze špičky čenichu; obvykle se jí říká grosse laine [hrubá vlna]. M.
+- typ: odstavec
+  de: |-
+    (e) Cuirez.] Ce sont les peaux dont la laine a été tondue; mais qui ne sont point encore megissées.
+  cs: |-
+    (e) Cuirez.] Jsou to kůže, jejichž vlna byla ostříhána, které však ještě nejsou jirchářsky vydělány {megissées}.
+- typ: odstavec
+  de: |-
+    Enchaussumez; c'est-à-dire, qu'on y mettra de la chaux.
+  cs: |-
+    Enchaussumez – to jest, že se na ně dá vápno.
+- typ: odstavec
+  de: |-
+    Polez au Baston; c'est-à-dire, pelez avec un bâton, pour faire tomber du cuiret la laine qui y est restée après la tonture; & mis à bastart; c'est-à-dire, qu'elle soit mise avec le bastard. M.
+  cs: |-
+    Polez au Baston – to jest oloupané holí, aby z kůže {cuiret} spadla vlna, která na ní zůstala po stříhání; & mis à bastart – to jest, aby [ta vlna] byla dána k bastartu. M.
+poznamky:
+- n: 1
+  text: |-
+    Spojka „ne“ (ani) před „en la Ville & Banlieuë de Paris“ je nejasná: doslova „ani ve městě a předměstském okrsku Paříže“. Smysl je patrně ten, že kůže z jatek se v neděli a o svátcích nesmějí kupovat ani smlouvat nikde ve městě a v předměstském okrsku; srov. čl. 4 na [[210|s. 210]].
+- n: 2
+  text: |-
+    Place devant les saints Innocens – prostranství před kostelem a hřbitovem Svatých Neviňátek (Saints-Innocents) u pařížské tržnice Les Halles; Carrefour saint Severin – křižovatka u kostela Saint-Séverin v Latinské čtvrti na levém břehu. „Comporter“ (gl. ᵏ colporter) znamená roznášet zboží a podomně je nabízet.
+- n: 3
+  text: |-
+    Tisk má v glose „destiuée“ – zjevná tisková chyba (obrácené n) za „destinée“ (určená). Seant (séant) = příslušný, k tomu určený.

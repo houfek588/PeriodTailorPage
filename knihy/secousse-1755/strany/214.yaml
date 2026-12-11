@@ -1,0 +1,58 @@
+id: '214'
+list: '214'
+strana: verso
+sken: 249
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    & yceulx & chascun d'eulx, estre joints à ycellui ancien Registre par la forme & maniere requise par yceulx exposans: sauf toutesvoies & reservé à nostredit Prevost present & avenir, de ycelles Ordonnances & Status nouveaulx povoir corrigier, muer, interpreter, & à ycelles augmenter ou diminuer, toutes & quantesfois que par la deliberacion de nostre Conseil dudit Chastellet, il verra qu'il sera bon & expedient à faire, pour le bien & utilité de Nous & de la chose publique. Si donnons en mandement à ycellui nostre Prevost present & avenir, ou ᵃ son Lieutenant, que ces presens noz Status & Ordonnance il face jurer, tenir & observer par tous ceulx dudit mestier de Megisserie à Paris, sur les paines contenues en ycelles; & ycelles face publier & registrer partout où il appartendra. Et que ce soit ferme chose & estable à tousjours, Nous avons fait mettre à ces presentes nostre Séel: sauf en autres choses nostre droit, & l'autrui en toutes.
+  cs: |-
+    a aby tyto [články] i každý z nich byly připojeny k řečenému starému řádu tak, jak o to řečení předkladatelé {exposans} žádali; s výhradou však, že náš řečený prévôt {Prevost}, nynější i budoucí, bude moci tato nařízení {Ordonnances} a nové stanovy {Status} opravovat, měnit, vykládat, rozšiřovat nebo omezovat, kdykoli a kolikrát po poradě naší rady v řečeném Châteletu uzná, že je dobré a účelné tak učinit pro naše dobro a užitek i pro obecné blaho. Přikazujeme proto tomuto našemu prévôtovi, nynějšímu i budoucímu, nebo ᵃ jeho zástupci {Lieutenant}, aby tyto naše stanovy a nařízení dal odpřisáhnout, zachovávat a dodržovat všem příslušníkům řečeného jirchářského řemesla {mestier de Megisserie} v Paříži pod tresty v nich obsaženými a aby je dal vyhlásit a zapsat všude, kde to bude náležet. A aby to bylo pevné a stálé navždy, dali jsme k této listině připojit naši pečeť {Séel}, s výhradou našeho práva v jiných věcech a práva kohokoli jiného ve všech.
+- typ: odstavec
+  de: |-
+    Donné à Paris, ou moys de May, l'an de grace mil quatre cens & sept, & de nostre Regne le XXVII.ᵉ
+  cs: |-
+    Dáno v Paříži v měsíci květnu léta Páně 1407, našeho kralování 27.
+- typ: odstavec
+  de: |-
+    Ainsi signé en marge. Par le Roy, à la relacion du Conseil. MAULOUE. Visa. ᵇ Contentor. FRERON.
+  cs: |-
+    Tak podepsáno na okraji. Z rozkazu krále, na zprávu rady. MAULOUE. Visa. ᵇ Contentor. FRERON.[^1]
+- typ: odstavec
+  de: |-
+    Au dos desquelles Lettres estoit escript ce qui s'ensuit: Publiées en Jugement ou Chastellet de Paris, le Samedi second jour de juillet, l'an de grace mil CCCC & sept. Item. Publiées l'an & jour dessusdiz, present le Crieur Juré de la Ville de Paris, en la (f) ruë de la Mesgisserie sur la Riviere de Saine, à l'opposite de l'Ostel des Dames de Haulte-Bruyere, presens plusieurs, tant Maistres comme Varlès Mesgissiers & autres, à la requeste tant du Procureur du Roy comme des Jurez & Gardes dudit mestier, par moy. J. CHOART.
+  cs: |-
+    Na rubu této listiny bylo napsáno, co následuje: Vyhlášeno při soudním zasedání v pařížském Châteletu v sobotu druhého dne července léta Páně 1407. Item. Vyhlášeno téhož roku a dne za přítomnosti přísežného vyvolávače {Crieur Juré} města Paříže v (f) ulici Mesgisserie u řeky Seiny, naproti domu paní z Haulte-Bruyere, za přítomnosti mnoha lidí, jak mistrů {Maistres}, tak pacholků {Varlès} jirchářů {Mesgissiers}, i jiných, na žádost jak královského prokurátora {Procureur du Roy}, tak přísežných {Jurez} a strážců {Gardes} řečeného řemesla, mnou. J. CHOART.[^2]
+- typ: odstavec
+  de: Collation faicte.
+  cs: Kolacionováno.
+- typ: odstavec
+  de: ᵃ supp. à.
+  cs: ᵃ doplň à [tj. ou à son Lieutenant – nebo jeho zástupci].
+- typ: odstavec
+  de: ᵇ Voy. le 5.ᵉ Vol. de ce Rec. p. 22. note (h).
+  cs: ᵇ Viz 5. svazek této sbírky, s. 22, pozn. (h).
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: |-
+    (f) Rue de la Megisserie.] Il n'y a plus à Paris de Rue qui porte ce nom; mais il paroît certain qu'elle étoit vers le Quai de la Mégisserie ou de la Valée de Misère, ou peut-être même dans le terrein sur lequel ce Quai a été construit: Car indépendamment de la conformité du nom, l'on trouve dans le Traité de la Police, T. 2. liv. v. titre 1.ᵉʳ p. 3. que la Ville de Paris acheta anciennement des Dames de ∗ Hautes-Brières un lieu pour y bâtir un Port, qui fut nommé le Port Pepin, & qui depuis a été appelé l'Abreuvoir Pepin, [dont le passage est sous le Quai de la Mégisserie. Ces Dames pouvoient avoir conservé un hôtel ou maison dans ce lieu.]
+  cs: |-
+    (f) Rue de la Megisserie [Jirchářská ulice].] V Paříži už žádná ulice tohoto jména není, zdá se však jisté, že ležela u nábřeží Quai de la Mégisserie, zvaného též Valée de Misère, nebo snad dokonce na pozemku, na němž bylo toto nábřeží postaveno. Neboť nehledě na shodu jména se v Traité de la Police, T. 2. liv. v. titre 1.ᵉʳ p. 3. uvádí, že město Paříž kdysi koupilo od paní z ∗ Hautes-Brières pozemek, aby na něm postavilo přístav, který byl nazván Port Pepin a později se mu říkalo Abreuvoir Pepin [Pepinovo napajedlo], [jehož průchod vede pod nábřežím Quai de la Mégisserie. Tyto paní si mohly na tom místě ponechat dům či sídlo.]
+- typ: odstavec
+  de: |-
+    ∗ Hautes-Brières, Prieuré de l'Ordre de Fontevrault, est dans le Diocèse de Paris.
+  cs: |-
+    ∗ Hautes-Brières, převorství fontevraudského řádu, leží v pařížské diecézi.
+poznamky:
+- n: 1
+  text: |-
+    Kancelářské poznámky: „Ainsi signé en marge“ – podpis stál na okraji listiny v registru; „Par le Roy, à la relacion du Conseil“ – listinu nařídil král na zprávu (doporučení) rady; Mauloue a Freron jsou královští sekretáři; „Visa“ značí, že listinu před zpečetěním prohlédl kancléř; latinské „Contentor“ („jsem uspokojen“) je poznámka úředníka, že byl zaplacen kancelářský poplatek (k tomu odkazuje glosa ᵇ).
+- n: 2
+  text: |-
+    Datum vyhlášení: 2. července 1407 připadlo podle juliánského kalendáře skutečně na sobotu. Jirchářská ulice ležela na pravém břehu Seiny (viz poznámku editora (f)). Dames de Haulte-Bruyere (Hautes-Bruyères) – jeptišky převorství fontevraudského řádu Hautes-Bruyères (u Saint-Rémy-l'Honoré), které měly v Paříži svůj dům. Záznam o vyhlášení podepsal J. Choart (patrně přísežný vyvolávač nebo soudní písař Châteletu).

@@ -1,0 +1,79 @@
+id: '712'
+list: '712'
+strana: verso
+sken: 728
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    13. Item, il sera permis de mettre en œuvre autant d'ouvriers que l'on pourra employer, pourveu qu'ils ayent fait leur apprentissage en ceste Ville de Paris; et pourront travailler à leur journée ou à l'aune quarrée, le tout comme on vouldra sans aucun empeschement; neanmoins ne pourra chaque maistre tenir plus d'une boutique ouverte, ni faire magazin ailleurs, sous quelque pretexte que ce soit, à peine de confiscation et d'amende (1).
+  cs: |-
+    13. Dále bude dovoleno zaměstnávat tolik dělníků {ouvriers}, kolik kdo bude moci zaměstnat, pokud se vyučili {apprentissage} v tomto městě Paříži; a smějí pracovat za denní mzdu nebo od čtverečního lokte {aune quarrée}, vše jak kdo bude chtít, bez jakékoli překážky; žádný mistr {maistre} však nesmí mít více než jeden otevřený krám {boutique} ani mít jinde sklad {magazin}, pod jakoukoli záminkou, pod trestem zabavení {confiscation} a pokuty {amende} (1).
+- typ: odstavec
+  de: |-
+    21. Item, il sera enjoint à tous marchans forains ou aultre de ceste Ville de Paris, amenant en ceste Ville soit tapisseries de toutes sortes, comme de Flandre, Bruxelles, d'Auvergne, tapis de Turquie et autres lieux, sarrazinois et du Levant, tapisserie de Bergame, de Lyon, de Rouen, Beauvais, Angleterre, et semblablement autres marchandises, comme coutil de Bruxelles, catalogne de Montpellier, d'Avignon, de Rouen, Normandie, Beauvais et autres lieux; plumes, duvets, bourrelaines, laveton, crin, laine et generalement toutes sortes d'autres marchandises de la dependance dudit art et mestier de tapissier. Lesdits marchands seront tenus de faire apporter toutes les marchandises sans estre deliées ni deployées, balles, ballots, à la chambre des gardes desdits maistres et jurez tapissiers de cette Ville de Paris, pour icelles estre veues et visitées sevèrement, lesdites tapisseries et tapis par les jurés de hautelisse, sarrazinois, courtepointiers, neutrés, à fin de separer et oster la bonne d'avec la mauvaise, pour l'interest du Roy et du publicq, et icelle marquer et payer le droit de marque à la manière accoutumée. Et quiconque l'aura achetée sans estre veue et visitée, payera vingt livres parisis d'amende, comme aussy les marchands estrangers de cette Ville, qui auront vendu ladite marchandise sans l'avoir fait visiter et marquer, payeront cent livres d'amende, moitié au Roy et l'autre moitié aux jurez. Et deffenses seront faites aux hostelliers de retirer les dites marchandises qu'elles ne soient marquées (2).
+  cs: |-
+    21. Dále bude uloženo všem přespolním kupcům {marchans forains} nebo jiným z tohoto města Paříže, kteří do tohoto města přivážejí buď tapiserie {tapisseries} všech druhů, jako flanderské, bruselské, auvergneské, koberce {tapis} turecké a z jiných míst, sarazénské {sarrazinois} a levantské, tapiserie bergamské {tapisserie de Bergame}[^1], lyonské, rouenské, z Beauvais, anglické, a rovněž jiné zboží, jako bruselskou sypkovinu {coutil}, katalánské pokrývky {catalogne} z Montpellieru, z Avignonu, z Rouenu, z Normandie, z Beauvais a z jiných míst; peří {plumes}, prachové peří {duvets}, vlněnou cupaninu {bourrelaines}, odpad z valchy {laveton}, žíně {crin}, vlnu {laine} a vůbec všechny druhy jiného zboží náležejícího k řečenému umění a řemeslu {mestier} čalounickému. Řečení kupci budou povinni dát všechno zboží, nerozvázané a nerozbalené, v balících a balíčcích dopravit do síně strážců {chambre des gardes} řečených mistrů a přísežných {jurez} čalouníků tohoto města Paříže, aby tam bylo přísně prohlédnuto a přezkoumáno, [totiž] řečené tapiserie a koberce přísežnými [řemesel] vysokého stavu {hautelisse}, sarazénských koberců, prošívačů přikrývek {courtepointiers} [a] tkalců nostrez {neutrés}, aby se dobré oddělilo a vyloučilo od špatného v zájmu krále i veřejnosti, a aby bylo označeno a zaplatil se z něho poplatek za značku {droit de marque} obvyklým způsobem. A kdo je koupí neprohlédnuté a nepřezkoumané, zaplatí pokutu dvaceti pařížských liber {livres parisis}; a rovněž cizí kupci v tomto městě {marchands estrangers}, kteří řečené zboží prodají, aniž by je dali prohlédnout a označit, zaplatí pokutu sto liber, polovinu králi a druhou polovinu přísežným. A hostinským {hostelliers} bude zakázáno brát řečené zboží k sobě, dokud nebude označeno (2).
+- typ: odstavec
+  de: |-
+    24. Item, que la feste de sainte Geneviève soit celebrée en pareille ceremonie que celle de saint Louis et saint François, et ainsy toujours et à jamais continuée, et aussy saint Sebastien, feste et patron dudit mestier.
+  cs: |-
+    24. Dále, aby svátek svaté Jenovéfy byl slaven se stejnými obřady jako svátek svatého Ludvíka a svatého Františka, a tak vždy a navěky zachováván, a rovněž [svátek] svatého Šebestiána, svátek a patrona řečeného řemesla.
+- typ: odstavec
+  de: |-
+    25. Item, que nul ne pourra rentraire serges de tapis qu'elles ne soient ourdies contre ourditoire. Et que nul ne pourra monter fil sur laine en l'ourditoire, à peine d'amende comme cy-dessus.
+  cs: |-
+    25. Dále, aby nikdo nesměl zapošívat {rentraire} kobercové serže {serges de tapis}, pokud nejsou snovány na snovadle {ourdies contre ourditoire}[^3]. A aby nikdo nesměl na snovadle klást nit {fil} na vlnu, pod pokutou jako výše.
+- typ: odstavec
+  de: |-
+    (1) 14. Un ouvrier, si son maître meurt, devra finir son travail et en tenir compte à la veuve.
+  cs: |-
+    (1) 14. Zemře-li dělníkovi mistr, musí dělník dokončit svou práci a vyúčtovat ji vdově.
+- typ: odstavec
+  de: |-
+    15. Les tapissiers pourront acheter toutes tapisseries, tentures et ameublements, tant neufs que vieux.
+  cs: |-
+    15. Čalouníci {tapissiers} smějí kupovat všechny tapiserie, závěsy {tentures} a bytová zařízení {ameublements}, nová i stará.
+- typ: odstavec
+  de: |-
+    16. Défense aux compagnons de faire œuvre de maître, à peine de 100 livres d'amende et d'interdiction du métier.
+  cs: |-
+    16. Zákaz tovaryšům {compagnons} vykonávat práci mistra pod pokutou 100 liber a zákazu [provozovat] řemeslo {métier}.
+- typ: odstavec
+  de: |-
+    17. Après les formalités remplies, il faudra faire un chef-d'œuvre; les maîtres des faubourgs n'en sont point dispensés, s'ils veulent être maîtres dans Paris.
+  cs: |-
+    17. Po splnění formalit bude třeba udělat mistrovský kus {chef-d'œuvre}; mistři z předměstí {faubourgs} od něho nejsou osvobozeni, chtějí-li být mistry v Paříži.
+- typ: odstavec
+  de: |-
+    18. Défense de livrer aux revendeurs aucun objet de tapisserie à revendre;
+  cs: |-
+    18. Zákaz dodávat překupníkům {revendeurs} jakýkoli čalounický předmět k dalšímu prodeji;
+- typ: odstavec
+  de: |-
+    19. De se faire passer pour maître, à peine de confiscation des outils et de 100 livres d'amende;
+  cs: |-
+    19. [zákaz] vydávat se za mistra, pod trestem zabavení nástrojů a pokuty 100 liber;
+- typ: odstavec
+  de: 20. De livrer aux revendeurs des lits, tentes, pavillons ou meubles.
+  cs: |-
+    20. [zákaz] dodávat překupníkům lůžka, stany {tentes}, baldachýny {pavillons} nebo nábytek {meubles}.
+- typ: odstavec
+  de: |-
+    (2) 22. Visites des jurés partout où il y aura des meubles et tapisseries.
+  cs: |-
+    (2) 22. Prohlídky {visites} přísežných všude, kde budou nábytek a tapiserie.
+- typ: odstavec
+  de: 23. Chômage des fêtes.
+  cs: 23. Svěcení svátků {chômage des fêtes}.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Tapisserie de Bergame (bergamská tapiserie) – levná hrubá tkanina na stěnové závěsy, tkaná původně v Bergamu z vlny, konopí, bavlny nebo kozí srsti, s pruhy či jednoduchými vzory; později se vyráběla zejména v Rouenu a Elbeufu.
+- n: 2
+  text: |-
+    Poznámky pod čarou (1) a (2) obsahují vydavatelův výtah článků 14–20 a 22–23, které v tisku nejsou otištěny celé; jsou sázeny drobným písmem ve dvou sloupcích (vlevo čl. 14–17, vpravo konec čl. 17 a čl. 18–23).
+- n: 3
+  text: |-
+    Ourditoire – snovadlo (ourdissoir), rám, na němž se navíjí a odměřuje osnova. Význam spojení „ourdies contre ourditoire“ je nejistý; snad jde o osnovu řádně nasnovanou na snovadle (nikoli narychlo navázanou). Druhá věta zakazuje přidávat do vlněné osnovy lněnou nit (fil), srov. čl. 9 a 10.

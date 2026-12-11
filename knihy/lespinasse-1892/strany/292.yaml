@@ -1,0 +1,87 @@
+id: '292'
+list: '292'
+strana: verso
+sken: 306
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    faire nouveau serment ny experience esdite ville et lieux, mais seulement faire apparoir de leur acte de reception en ladite maistrise et faire enregistrer ledit acte au greffe de la justice ordinaire du lieu où ils iront demeurer, soit royale ou subalterne.
+  cs: |-
+    skládat v řečených městech a místech novou přísahu ani zkoušku {experience}, nýbrž jen předložit listinu o svém přijetí do řečeného mistrovského práva {maistrise} a dát ji zapsat v kanceláři {greffe} řádného soudu {justice ordinaire} místa, kde se usadí, ať je to soud královský, či nižší.
+- typ: odstavec
+  de: |-
+    13. Item, nulle personne ne pourra travailler ni faire travailler aucune desdites estoffes cy dessus nommées, n'autres choses qui puissent porter prejudice auxdits maistres et ouvriers dudit art, qu'ils n'ayent fait chef d'œuvre sur l'un des quatre draps cy dessus nommez.
+  cs: |-
+    13. Dále, nikdo nebude smět zhotovovat ani dávat zhotovovat žádnou z řečených výše jmenovaných látek {estoffes} ani jiné věci, které by mohly být na újmu řečeným mistrům {maistres} a dělníkům {ouvriers} řečeného umění, pokud nezhotovil mistrovský kus {chef d'œuvre} z jedné ze čtyř výše jmenovaných látek.
+- typ: odstavec
+  de: |-
+    14. Item, lesdits maistres pourront tenir moulins à soye, pour mouliner, faire mouliner et apprester.
+  cs: |-
+    14. Dále, řečení mistři budou smět mít skací mlýnky na hedvábí {moulins à soye}, aby na nich skali, dávali skát {mouliner} a upravovali {apprester}.
+- typ: odstavec
+  de: |-
+    15. Item, lesdits maistres pourront teindre et faire teindre leur soye chez eux.
+  cs: |-
+    15. Dále, řečení mistři budou smět barvit a dávat barvit své hedvábí {soye} u sebe doma.
+- typ: odstavec
+  de: |-
+    16. Item, pas ung maistre ne se pourra esgarer de la Ville et faulxbourgs, sans en faire la connoissance aux jurez et gardes, affin de commettre des fraudes en leur besogne.
+  cs: |-
+    16. Dále, žádný mistr se nebude smět vzdálit z Města a předměstí, aniž o tom dá vědět přísežným a strážcům {jurez et gardes}, aby [tak] při své práci nepáchal podvody.[^1]
+- typ: odstavec
+  de: |-
+    17. Item, les maistres qui prendront compagnon pour travailler pour eux seront tenus de sçavoir si le maistre d'où il sera sorty sera content, et à faute de ce faire, ledit maistre sera condamné en douze livres d'amende.
+  cs: |-
+    17. Dále, mistři, kteří přijmou tovaryše {compagnon}, aby pro ně pracoval, budou povinni se přesvědčit, zda je mistr, od něhož odešel, spokojen; neučiní-li tak, bude řečený mistr odsouzen k pokutě {amende} dvanácti liber {livres}.
+- typ: odstavec
+  de: |-
+    18. Item, si ung maistre donne congé à un compagnon, il sera tenu de l'avertir quinze jours devant; et aussy ledit compagnon ne pourra aller travailler chez ung autre maistre, sans l'avertir au prealable quinze jours auparavant, sur peine de l'amende, à sçavoir le maistre à quatre livres tournois et le compagnon à trois livres.
+  cs: |-
+    18. Dále, dá-li mistr tovaryši výpověď, bude povinen ho na to upozornit patnáct dní předem; a rovněž řečený tovaryš nebude smět odejít pracovat k jinému mistrovi, aniž ho [o tom] předem patnáct dní napřed zpraví, pod pokutou, totiž mistr čtyř tourských liber {livres tournois} a tovaryš tří liber.
+- typ: odstavec
+  de: |-
+    19. Item, ung maistre ne mettra compagnon en besongne qu'il n'ait esté obligé, sur quittance de son maistre, de quatre ans, sur peine de quatre livres d'amende.
+  cs: |-
+    19. Dále, mistr nedá tovaryši práci, pokud ten nebyl na čtyři roky zavázán do učení, [což doloží] potvrzením {quittance} svého mistra, pod pokutou čtyř liber.
+- typ: odstavec
+  de: |-
+    20. Nul maistre ne pourra prendre, pour obliger un apprentif, personne à moins de quatre ans.
+  cs: |-
+    20. Žádný mistr nebude smět nikoho přijmout a zavázat jako učně {apprentif} na méně než čtyři roky.
+- typ: odstavec
+  de: |-
+    21. Item, que chaque maistre ne pourra prendre plus haut que trois apprentifs, le premier travaillant lorsqu'on prendra les autres.
+  cs: |-
+    21. Dále, že žádný mistr nebude smět přijmout více než tři učně, přičemž první musí už pracovat, když se budou přijímat ostatní.
+- typ: odstavec
+  de: |-
+    22. Item, si l'apprentif s'absente de son maistre, il sera tenu, pour chacune journée qu'il perdra, refaire un mois.
+  cs: |-
+    22. Dále, vzdálí-li se učeň od svého mistra, bude povinen za každý den, který zameškal, odsloužit navíc jeden měsíc.
+- typ: odstavec
+  de: |-
+    23. Item, nul apprentif ne pourra estre reçeu maistre qu'il n'ait sa quittance de quatre années et qu'il n'ait travaillé trois ans pour compagnon, et fera un des quatre draps de chef d'œuvre.
+  cs: |-
+    23. Dále, žádný učeň nebude smět být přijat za mistra, pokud nemá potvrzení o čtyřech letech [učení] a pokud tři roky nepracoval jako tovaryš; a jako mistrovský kus zhotoví jednu ze čtyř látek.
+- typ: odstavec
+  de: |-
+    24. Nul compagnon forain ne pourra gaigner la franchise qu'il n'ait travaillé trois ans en ladite ville, et son nom enregistré, et sera exempt de la moitié des frais.
+  cs: |-
+    24. Žádný přespolní {forain} tovaryš nebude smět získat právo řemesla {franchise}, pokud nepracoval tři roky v řečeném městě a jeho jméno nebylo zapsáno; a bude osvobozen od poloviny poplatků.
+- typ: odstavec
+  de: |-
+    25. Nul compagnon ne pourra entreprendre de besongne, tant pour maistres que pour marchands, dans la Ville, baillage, prevosté et vicomté de Paris, sur peine de vingt livres tournois d'amende.
+  cs: |-
+    25. Žádný tovaryš nebude smět přijímat zakázky {entreprendre de besongne}, ať pro mistry, nebo pro kupce, ve Městě, bailliagu {baillage}, prévôtství {prevosté} a vikomtství Paříže, pod pokutou dvaceti tourských liber.
+- typ: odstavec
+  de: |-
+    26. Item, les compagnons, ouvriers ni apprentifs dudit art ne feront trafic ni
+  cs: |-
+    26. Dále, tovaryši, dělníci ani učni řečeného umění nebudou provozovat obchod ani
+poznamky:
+- n: 1
+  text: |-
+    Tisk má doslova „affin de commettre des fraudes“ (aby páchal podvody); smysl ustanovení je zjevně opačný – mistr se nesmí vzdálit bez ohlášení, aby nemohl páchat podvody (např. odnášet svěřené hedvábí). Jde patrně o chybu opisu; překládám podle smyslu.

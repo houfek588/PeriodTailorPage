@@ -1,0 +1,90 @@
+id: '721'
+list: '721'
+strana: recto
+sken: 737
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: n'emploiera aucune drogue pouvant altérer les parties délicates.
+  cs: užívat žádný prostředek {drogue}, který by mohl poškodit jemné části.
+- typ: odstavec
+  de: |-
+    2. Les courtepointiers devront tendre et mouiller la toile et bien respecter les dessins de la soie.
+  cs: |-
+    2. Prošívači přikrývek {courtepointiers} musejí plátno {toile} napnout a navlhčit a pečlivě dodržovat vzory hedvábí {soie}.
+- typ: odstavec
+  de: |-
+    3. Les maîtres qui font les tentures et ameublements de tout genre n'emploieront que de bonnes étoffes.
+  cs: |-
+    3. Mistři {maîtres}, kteří zhotovují závěsy {tentures} a bytová zařízení {ameublements} všeho druhu, smějí užívat jen dobrých látek {étoffes}.
+- typ: odstavec
+  de: |-
+    4. Dans la coupe des étoffes, ils devront raccorder les fleurs et dessins.
+  cs: 4. Při stříhání látek musejí navazovat květy a vzory.
+- typ: odstavec
+  de: |-
+    5. Dans les lits et autres meubles, ils devront se régler d'après les conditions de l'architecture.
+  cs: |-
+    5. U lůžek a jiného nábytku se musejí řídit poměry architektury [místnosti].
+- typ: odstavec
+  de: |-
+    6. Dans les objets de passementerie, on ne mêlera pas l'or faux avec l'or vrai.
+  cs: |-
+    6. U prýmkařských výrobků {passementerie} se nesmí mísit nepravé zlato {or faux} s pravým.
+- typ: odstavec
+  de: 7. Le vrai et le faux seront toujours séparés.
+  cs: 7. Pravé a nepravé [zlato] se budou vždy držet odděleně.
+- typ: odstavec
+  de: |-
+    8. Les tapissiers auront toujours une aune ferrée par les deux bouts pour mesurer.
+  cs: |-
+    8. Čalouníci {tapissiers} budou mít k měření vždy loket {aune}[^1] okovaný na obou koncích.
+- typ: odstavec
+  de: |-
+    9. Saisie des objets défectueux. (Recueil de 1740, p. 36. — Coll. Lamoignon, t. XXIX, fol. 466.)
+  cs: |-
+    9. Zabavení {saisie} vadných předmětů. (Recueil de 1740, p. 36. — Coll. Lamoignon, t. XXIX, fol. 466.)
+- typ: odstavec
+  de: |-
+    1734, 9 février. — Arrêt du Conseil d'État prescrivant que, à l'avenir, la date de l'exercice des gardes jurés sera gravée sur les plombs à appliquer sur les étoffes visitées; chacun d'eux aura sa marque particulière portant la première lettre de son nom, son surnom et la date de son exercice. (Recueil de 1740, p. 47; de 1756, p. 409.)
+  cs: |-
+    1734, 9. února. — Nález královské rady {arrêt du Conseil d'État}, který předepisuje, že napříště se bude letopočet úřadování přísežných strážců {gardes jurés} vyrývat na olověné plomby {plombs}, jež se připevňují na prohlédnuté látky; každý z nich bude mít vlastní značku {marque} s počátečním písmenem svého jména, se svým příjmením {surnom} a s letopočtem svého úřadování. (Recueil de 1740, p. 47; de 1756, p. 409.)
+- typ: odstavec
+  de: |-
+    1735, 5 septembre. — Arrêt du Parlement maintenant les tapissiers dans le droit d'employer tous ouvrages de boutonnerie, galons, etc., à l'encontre de la réclamation des brodeurs chasubliers. (Collection Lamoignon, t. XXXI, fol. 485. — Statuts de 1756, p. 396.)
+  cs: |-
+    1735, 5. září. — Nález parlamentu {arrêt du Parlement}, který ponechává čalouníkům právo užívat všech knoflíkářských výrobků {ouvrages de boutonnerie}, prýmků {galons} atd., proti stížnosti vyšívačů a výrobců kasulí {brodeurs chasubliers}. (Collection Lamoignon, t. XXXI, fol. 485. — Statuts de 1756, p. 396.)
+- typ: odstavec
+  de: |-
+    1741, 1er août. — Arrêt du Parlement interdisant aux petits jurés tapissiers de prendre la qualité de gardes et permettant aux autres de se dire maîtres et marchands tapissiers. (Coll. Lamoignon, t. XXXIV, fol. 605.)
+  cs: |-
+    1741, 1. srpna. — Nález parlamentu, který malým přísežným {petits jurés} čalouníkům zakazuje užívat titulu strážců {gardes} a ostatním dovoluje nazývat se mistry a obchodníky čalouníky {maîtres et marchands tapissiers}. (Coll. Lamoignon, t. XXXIV, fol. 605.)
+- typ: odstavec
+  de: |-
+    1745, 22 mai. — Arrêt du Conseil d'État unissant à la communauté des tapissiers, fabricants de haute-lisse et tapis à la façon du Levant, courtepointiers, couverturiers, coutiers et nôtrés, quatre offices d'inspecteurs des jurés pour la finance de 70,000 livres. (Ibid., t. XXXVI, fol. 380.)
+  cs: |-
+    1745, 22. května. — Nález královské rady, kterým se k cechu {communauté} čalouníků, výrobců tapiserií vysokého stavu {haute-lisse} a koberců na levantský způsob {tapis à la façon du Levant}, prošívačů přikrývek, pokrývkářů {couverturiers}, výrobců sypkovin {coutiers} a tkalců nostrez {nôtrés} připojují čtyři úřady inspektorů přísežných {inspecteurs des jurés} za finanční úhradu {finance} 70 000 liber {livres}. (Ibid., t. XXXVI, fol. 380.)
+- typ: odstavec
+  de: |-
+    1749, 17 avril. — Administration des deniers et reddition des comptes de jurande des tapissiers. Arrêt du Conseil d'État. (Ibid., t. XXXIX, fol. 17.)
+  cs: |-
+    1749, 17. dubna. — Správa peněz a skládání účtů z přísežného úřadu {comptes de jurande} čalouníků. Nález královské rady. (Ibid., t. XXXIX, fol. 17.)
+- typ: odstavec
+  de: |-
+    1756, 5 juillet. — Arrêt du Parlement, en 14 articles, réglant les visites des ateliers et boutiques par les jurés tapissiers; les conditions de marque, vente, enlèvement et payement des marchandises foraines, en 33 articles. (Ibid., t. XL, fol. 423. — Statuts de 1756, p. 416.)
+  cs: |-
+    1756, 5. července. — Nález parlamentu o 14 článcích, který upravuje prohlídky {visites} dílen a krámů přísežnými čalouníky; [dále] podmínky značení, prodeje, odvozu a placení přespolního zboží {marchandises foraines}, o 33 článcích.[^2] (Ibid., t. XL, fol. 423. — Statuts de 1756, p. 416.)
+- typ: odstavec
+  de: |-
+    1761, 21 novembre. — Ordonnance de police défendant à tous fripiers, tapissiers et brocanteurs de s'emparer des tables où se font les ventes publiques, de façon à en laisser l'approche libre aux bourgeois. (Coll. Lamoignon, t. XLI, fol. 141.)
+  cs: |-
+    1761, 21. listopadu. — Policejní nařízení {ordonnance de police}, které všem vetešníkům {fripiers}, čalouníkům a starožitníkům-překupníkům {brocanteurs} zakazuje obsazovat stoly, u nichž se konají veřejné dražby {ventes publiques}, aby k nim měli měšťané {bourgeois} volný přístup. (Coll. Lamoignon, t. XLI, fol. 141.)
+poznamky:
+- n: 1
+  text: |-
+    Aune (loket) – pařížský loket měřil asi 118,8 cm; okování obou konců měřidla mělo zabránit jeho zkracování opotřebením nebo podvodem.
+- n: 2
+  text: |-
+    Tak v tisku – u jednoho nálezu jsou uvedeny dva počty článků (14 o prohlídkách a 33 o přespolním zboží); patrně jde o dvě části téhož předpisu. Strana je posledním listem titulu XXXVIII (Tapissiers) a je sázena ve dvou sloupcích; signatura archu na spodním okraji („II 91, Imprimerie nationale“) je vynechána.

@@ -1,0 +1,57 @@
+id: '248'
+list: '248'
+strana: verso
+sken: 262
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Ville de Paris, là où il sauront et pourront savoir qu'il y ait fraude, mesprise ou erreur qui resgarde et touche ledit mestier et marchandise; et les pourront visiter et examiner entre eulz, et se il treuvent que il y ait malefaçon, contre les poinz des ordenances dessuzdictes, lesdictes gardes les rapporteront par devers nous, prevoz de Paris, nostre lieutenant ou noz successeurs, ou leurs lieuxtenans, pour corriger et punir par la main du Roy, selon le rapport desdictes gardes.
+  cs: |-
+    městě Paříži, kdekoli se dozvědí nebo budou moci dozvědět, že dochází k podvodu, pochybení nebo omylu, který se týká a dotýká řečeného řemesla {mestier} a obchodu; a budou je smět mezi sebou prohlédnout {visiter} a přezkoumat, a shledají-li, že jde o špatný výrobek {malefaçon} proti bodům výše uvedených nařízení {ordenances}, řečení strážci {gardes} je oznámí nám, pařížskému prévôtovi {prevoz de Paris}, našemu lieutenantovi nebo našim nástupcům či jejich lieutenantům, aby to bylo napraveno a potrestáno rukou krále podle hlášení řečených strážců.
+- typ: odstavec
+  de: |-
+    37. Item, que lesdictes quatre gardes, les troiz ou les deux ensemblez, se ainssi estoit que l'un ou les deux feussent excusez bonnement, pourront aller visiter par tous les lieux de la Ville de Paris où l'en fait et exerce ledit mestier et marchandise, et aient avecques eulx un sergent de Chastellet ou plusieurs, qui ad ce sera commis de par nous, pour eulz garder de force et de violence, et pour resgarder ce que il feront toutes les choses afferans et appartenans oudit mestier et marchandise, pour savoir qu'il n'y ait faute ou mesprenture contraire à l'ordenance et aus articles dessus esclarciz, et qui par raison ne doit estre fait oudit mestier; et les personnes chiez qui il yront, seront tenues de obeir à eulz et de eulz montrer leurs merceries, sur poinne de vingt livres parisis d'amende. Et lesquieuls sergent ou sergens pourront adjourner les desobeissans auxdictes gardes, pardevant nous ou nostre lieutenant; et se la personne adjournée desfaut ou est desobeissante de venir à la journée, se elle n'a essoingne leal, duquel essoingne elle sera creue par son serement, elle paiera vint sols d'amende tant au Roy comme au mestier.
+  cs: |-
+    37. Dále, aby řečení čtyři strážci, nebo tři či dva z nich společně, kdyby byl jeden nebo dva řádně omluveni, mohli chodit na prohlídky {visiter} do všech míst města Paříže, kde se řečené řemeslo a obchod provozuje a vykonává, a aby měli s sebou jednoho nebo více soudních sluhů {sergent} z Châtelet, které k tomu ustanovíme, aby je chránili před násilím a mocí a aby dohlíželi na to, jak budou nakládat se všemi věcmi, které k řečenému řemeslu a obchodu náležejí a příslušejí, aby se zjistilo, zda nedochází k nějaké chybě nebo přestupku {mesprenture} proti nařízení a výše vyloženým článkům {articles} a k čemukoli, co se podle práva v řečeném řemesle dít nemá. Osoby, k nimž přijdou, budou povinny je poslechnout a ukázat jim své kramářské zboží {merceries}, pod pokutou {amende} dvaceti pařížských liber {livres parisis}. A tento soudní sluha nebo sluhové budou smět obeslat ty, kdo řečené strážce neposlechnou, před nás nebo našeho lieutenanta; a nedostaví-li se obeslaná osoba ke stání nebo odmítne-li přijít, aniž by měla řádnou omluvu {essoingne}[^1] – o níž jí bude uvěřeno na její přísahu –, zaplatí dvacet sou {sols} pokuty, a to jak králi, tak řemeslu.
+- typ: odstavec
+  de: |-
+    38. Item, que de toutes les amendes que lesdictes gardes pourront avoir et trouver oudit mestier ou marchandise, selonc l'ordenance, les poinz et les articles dessuz esclairciz, li Roys nostre sire aura la moitié et ledit mestier pour leur poinne, pour le travail et pour leur marchandises que il en delairont à faire, et pour les frais qui pourroient estre faiz, pour soustenir et garder lesdictes ordenances, l'autre moitié.
+  cs: |-
+    38. Dále, aby ze všech pokut, které řečení strážci v řečeném řemesle nebo obchodě budou moci získat a zjistit podle výše vyloženého nařízení, jeho bodů a článků, měl král, náš pán, polovinu a řečené řemeslo druhou polovinu – za jejich námahu, za práci a za jejich obchody, které kvůli tomu zanedbají, a za výdaje, které by mohly vzniknout při udržování a zachovávání řečených nařízení.
+- typ: odstavec
+  de: |-
+    En tesmoing de ce (1), nous avons mis en ces lettres le seel de la prevosté de Paris. Ce fu fait en l'an de grace mil trois cent vint et trois, le mercredi sept jours ou moys de mars (2).
+  cs: |-
+    Na svědectví toho (1) jsme k tomuto listu {lettres} připojili pečeť pařížského prévôtství {prevosté de Paris}. Dáno léta Páně tisícího třístého dvacátého třetího, ve středu sedmého dne měsíce března[^2] (2).
+- typ: odstavec
+  de: |-
+    (1) Au manuscrit de la Sorbonne (fol. 261 v°) suit une autre lettre et vidimus de 1324 du même Jehan Loncle, prévôt de Paris, renouvelant tous les articles relatifs au commerce de la soie, dans des termes identiques, et formant copie destinée à être criéé et publiée par les carrefours.
+  cs: |-
+    (1) V sorbonnském rukopisu (fol. 261 v°) následuje další list a vidimus {vidimus}[^3] z roku 1324 téhož Jehana Loncla, pařížského prévôta, který týmiž slovy obnovuje všechny články týkající se obchodu s hedvábím {soie} a je opisem určeným k tomu, aby byl vyvoláván a vyhlašován na křižovatkách.
+- typ: odstavec
+  de: |-
+    (2) 1359, 9 août et 1366, 19 mai. — Lettres patentes enjoignant aux merciers d'aller vendre aux halles des Champeaux les vendredis et samedis. (Texte du Livre noir, perdu aujourd'hui; mention dans Lamoignon, t. II, fol. 247.)
+  cs: |-
+    (2) 1359, 9. srpna, a 1366, 19. května. — Patentní listiny {lettres patentes} přikazující kramářům {merciers}, aby v pátky a soboty chodili prodávat do tržnic {halles} v Champeaux. (Text z Livre noir, dnes ztracené; zmínka u Lamoignona, t. II, fol. 247.)
+- typ: odstavec
+  de: |-
+    1371. — Ordonnance défendant de colporter des marchandises de mercerie et tabletterie dans Paris. (Coll. Delamare, fr. 21796, fol. 166.)
+  cs: |-
+    1371. — Nařízení {ordonnance} zakazující podomní prodej {colporter} kramářského zboží {mercerie} a tabletářského zboží {tabletterie}[^4] v Paříži. (Coll. Delamare, fr. 21796, fol. 166.)
+- typ: odstavec
+  de: |-
+    1403, 8 août. — Même défense pour colportage. (Ibidem.)
+  cs: |-
+    1403, 8. srpna. — Týž zákaz podomního prodeje. (Ibidem.)
+poznamky:
+- n: 1
+  text: Essoine (essoingne) – zákonná omluva nedostavení se k soudu (nemoc, služba králi, pouť apod.); kdo ji uplatnil, musel ji potvrdit přísahou.
+- n: 2
+  text: Rok 1323 je uveden podle tehdejšího pařížského počítání let od Velikonoc; 7. březen 1323 starého stylu odpovídá 7. březnu 1324 našeho počítání (a ten den skutečně připadl na středu). Odtud datum v nadpisu listiny „I. 1324, 7. března“.
+- n: 3
+  text: Vidimus – ověřený opis listiny, v němž vydavatel osvědčuje, že originál „viděl“ (vidimus = viděli jsme), a jeho text doslovně opakuje.
+- n: 4
+  text: Tabletterie – drobné zboží ze dřeva, kosti, slonoviny a rohu (psací destičky, šachovnice, hrací kostky, hřebeny, krabičky), které vyráběli tabletáři (tabletiers) a prodávali i kramáři.

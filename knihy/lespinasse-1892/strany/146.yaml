@@ -1,0 +1,58 @@
+id: '146'
+list: '146'
+strana: verso
+sken: 158
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    1784, par contrat d'union volontaire, ils se réunirent tous aux tissutiers-rubaniers, leurs premiers confrères et leurs anciens rivaux du XVIe siècle, à partir du moment où ils s'en étaient séparés (1).
+  cs: |-
+    1784 smlouvou o dobrovolném spojení všichni připojili ke stužkařům {tissutiers-rubaniers}, kteří byli jejich prvními spolubratry {confrères} a od chvíle, kdy se od nich oddělili, jejich dávnými soky ze 16. století (1).
+- typ: nadpis
+  uroven: 2
+  de: I. 1559, mars.
+  cs: I. 1559, březen.
+- typ: odstavec
+  de: |-
+    Statuts des fabricants de passements d'or et d'argent en 26 articles et lettres patentes de Henri II qui les confirment.
+  cs: |-
+    Stanovy {statuts} výrobců zlatých a stříbrných prýmků {passements} o 26 článcích a patentní listina {lettres patentes} Jindřicha II., která je potvrzuje.
+- typ: odstavec
+  de: |-
+    Arch. nat., Bannières, 6e vol., Y 11, fol. 50. — 2e cahier neuf, Y 85, fol. 58 v°. Ordonn., 7e vol. de Henri II, X1a 8622, fol. 189. — Coll. Lamoignon, t. VII, fol. 764.
+  cs: |-
+    Arch. nat., Bannières, 6e vol., Y 11, fol. 50. — 2e cahier neuf, Y 85, fol. 58 v°. Ordonn., 7e vol. de Henri II, X1a 8622, fol. 189. — Coll. Lamoignon, t. VII, fol. 764.
+- typ: odstavec
+  de: |-
+    Veu par nous Martin de Bragelonge, lieutenant de la prevosté de Paris..... les articles a nous presentez par lesdits passementiers, et après avoir mandé les maistres jurez tissutiers et rubanniers de cestedite ville de Paris, et eulx ouys sur ce, sur l'erection dudit mestier et les ouvrages qu'ils ont accoustumé de faire, nostre advis est, soubz le bon plaisir du Roy, qu'il peut eriger ledit mestier en mestier juré, pour estre gouverné ainsy que les autres mestiers de cestedite ville de Paris, selon les articles d'ordonnances cy-dessoubs escripts et inserez :
+  cs: |-
+    Když jsme my, Martin de Bragelonge, lieutenant pařížského prévôtství {prevosté de Paris}[^1], … prohlédli články, které nám řečení prýmkaři {passementiers} předložili, a když jsme předvolali přísežné mistry {maistres jurez} páskaře a stužkaře {tissutiers et rubanniers} tohoto města Paříže a vyslechli je o zřízení řečeného řemesla {mestier} a o výrobcích, které jsou zvyklí dělat, je naším míněním, s výhradou králova souhlasu {soubz le bon plaisir du Roy}, že [král] může řečené řemeslo povýšit na přísežné řemeslo {mestier juré}, aby bylo spravováno jako ostatní řemesla tohoto města Paříže, podle článků nařízení {articles d'ordonnances} níže sepsaných a vložených:
+- typ: odstavec
+  de: |-
+    1. Que tous les ouvriers dudit mestier de passementier qui a present en besongnent, en cestedite ville de Paris et faulxbourgs d'icelle, seront reçeus et passés maistres, s'ils le requièrent, pourveu que de longtems ils ayent besongné dudit, et que a ce moyen ils en soient bons ouvriers, pour quoy monstrer seront tenus chacun, l'ung après l'autre, de faire chef d'œuvre dudit mestier de leur suffisance ou experience.
+  cs: |-
+    1. Že všichni dělníci {ouvriers} řečeného prýmkařského řemesla, kteří v něm nyní pracují v tomto městě Paříži a v jeho předměstích, budou, požádají-li o to, přijati a povýšeni na mistry {maistres}, pokud v řečeném [řemesle] pracují již dlouho a jsou v něm proto dobrými dělníky; aby to prokázali, bude každý z nich povinen, jeden po druhém, zhotovit mistrovský kus {chef d'œuvre} řečeného řemesla na důkaz své způsobilosti či zkušenosti {suffisance ou experience}.
+- typ: odstavec
+  de: |-
+    2. Nul ne sera doresnavant reçeu a ladite maistrise dudit mestier de passementier en la ville et fauxbourgs de Paris, s'il n'a esté aprentif soubz les maistres d'iceluy, tems et espace de cinq ans entiers, ou bien s'il n'a servy lesdits maistres audit estat ledit tems et espace de cinq ans.
+  cs: |-
+    2. Nikdo nebude napříště přijat k řečenému mistrovskému právu {maistrise} prýmkařského řemesla ve městě a předměstích Paříže, nebyl-li po dobu celých pěti let učněm {aprentif} u jeho mistrů, anebo nesloužil-li řečeným mistrům v řečeném řemesle {estat} po tutéž dobu pěti let.
+- typ: odstavec
+  de: |-
+    3. Auparavant que bailler par les jurés chef d'œuvre a ceulx qui vouldront aspirer a ladite maistrise, iceulx jurez seront tenus de s'enquerir de leurs bonnes vies et mœurs par les maistres lesquels ils auront servys ou chez lesquels ils auront
+  cs: |-
+    3. Dříve než přísežní {jurés} zadají mistrovský kus těm, kdo se budou chtít ucházet o řečené mistrovské právo, budou tito přísežní povinni vyptat se na jejich řádný život a mravy u mistrů, jimž sloužili nebo u nichž
+- typ: odstavec
+  de: |-
+    (1) Les ordonnances des passementiers-boutonniers furent imprimées en 1719 et 1736. En outre, la collection Rondonneau, AD, XI, 14, possède un volume in-4° de 89 pièces, relié après coup pour composer une collection de tous les arrêts. La plupart des publications des métiers se faisaient de la sorte. Ce sont des feuillets isolés, imprimés avec vignette en tête, titres, libellé, date de la première pièce et et textes avec nom d'imprimeur à la fin, qui sont tous sur format et modèle à peu près semblables, de façon à faciliter la reliure, mais sans pagination. Les uns sont rangés par date; d'autres par matières.
+  cs: |-
+    (1) Nařízení {ordonnances} prýmkařů a knoflíkářů {passementiers-boutonniers} byla vytištěna v letech 1719 a 1736. Kromě toho má sbírka Rondonneau, AD, XI, 14, kvartový svazek o 89 kusech, svázaný dodatečně, aby vznikla sbírka všech nálezů {arrêts}. Většina publikací řemesel vznikala tímto způsobem. Jsou to jednotlivé listy tištěné s vinětou v záhlaví, s nadpisy, zněním, datem prvního kusu a s texty se jménem tiskaře na konci, všechny přibližně stejného formátu a vzoru, aby se usnadnila vazba, avšak bez stránkování.[^2] Některé jsou řazeny podle data, jiné podle předmětu.
+poznamky:
+- n: 1
+  text: |-
+    Lieutenant (civil) pařížského prévôtství – zástupce prévôta, který v Châteletu vykonával jeho soudní a policejní pravomoc. Editor ho v úvodu (s. 143) nazývá „Martin de Bragelonne, prévôt de Paris“. Tečky za titulem jsou vynechávka editora; vynechaný text lze doplnit zhruba jako „[viděli jsme] články…“.
+- n: 2
+  text: V tisku je zdvojené „et et“ (konec a začátek řádku); v originále ponecháno.

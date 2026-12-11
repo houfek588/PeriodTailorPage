@@ -1,0 +1,63 @@
+id: '162'
+list: '162'
+strana: verso
+sken: 174
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE IX. BRODEURS-CHASUBLIERS.
+  cs: TITUL IX. VYŠÍVAČI A VÝROBCI KASULÍ.
+- typ: odstavec
+  de: |-
+    D'azur, à une fasce diaprée d'or, accompagnée de trois fleurs de lis de même, deux en chef et une en pointe (1).
+  cs: |-
+    V modrém štítě zlaté damaskované břevno {fasce diaprée}[^1], provázené třemi zlatými liliemi, dvěma nahoře a jednou dole (1).
+- typ: odstavec
+  de: |-
+    Le brodeur-chasublier est resté légendaire parmi les métiers de l'ancienne France. Son travail lui commandait le silence de l'atelier, la persévérance et l'habileté de l'artiste, la rigoureuse économie de l'or et de la soie. Il tient une place importante parmi les ouvriers en métaux précieux, parce qu'il représente la principale des nombreuses applications du fil d'or. Aujourd'hui d'ailleurs la chasublerie et l'orfèvrerie d'église forment deux branches d'une même fabrication et d'un même commerce.
+  cs: |-
+    Vyšívač a výrobce kasulí {brodeur-chasublier} zůstal mezi řemesly {métiers} staré Francie legendární postavou. Jeho práce od něho vyžadovala ticho dílny, vytrvalost a zručnost umělce a přísnou šetrnost se zlatem a hedvábím {soie}. Mezi řemeslníky zpracujícími drahé kovy zaujímá významné místo, protože představuje nejdůležitější z mnoha způsobů užití zlaté nitě {fil d'or}. Ostatně i dnes tvoří výroba kasulí {chasublerie} a chrámové zlatnictví dvě odvětví téže výroby a téhož obchodu.
+- typ: odstavec
+  de: |-
+    Le Livre des métiers n'a pas de statuts sous le nom des brodeurs (2); un des successeurs d'Étienne Boileau, le prévôt de Paris Guillaume de Hangest, leur donna en 1292 un premier texte de règlements en douze articles. Les divers points de législation ouvrière sont exposés avec la même clarté et aussi avec plus de développement : apprentissage de huit ans; défense de prendre apprenti sans être reçu maître et d'en garder plus d'un à la fois par atelier; défense du travail de nuit, des dimanches et jours de fêtes prescrites, à tout ouvrier de travailler du métier ailleurs que dans l'atelier d'un maître. Parmi les trois ou quatre jurés, il y avait une femme comme dans plusieurs métiers de travail à l'aiguille. On exigeait le broché d'or tout en soie, le fil d'or de première qualité et du prix de 8 sols le bâton. L'amende fixée à 2 sols pour les cas ordinaires était portée à 8 sols pour cette dernière infraction, en raison de la délicatesse de l'ouvrage et du choix tout spécial des matières à employer.
+  cs: |-
+    Livre des métiers nemá pod jménem vyšívačů {brodeurs} žádné stanovy {statuts} (2); jeden z nástupců Étienna Boileaua, pařížský prévôt {prévôt de Paris} Guillaume de Hangest, jim roku 1292 dal první text nařízení o dvanácti článcích. Jednotlivé body řemeslného zákonodárství jsou v něm vyloženy se stejnou jasností a navíc podrobněji: učení {apprentissage} v délce osmi let; zákaz brát učně {apprenti}, není-li dotyčný přijat za mistra, a mít jich v jedné dílně víc než jednoho zároveň; zákaz noční práce a práce v neděli a o předepsaných svátcích; zákaz, aby kterýkoli dělník {ouvrier} pracoval v řemesle jinde než v dílně mistra. Mezi třemi či čtyřmi přísežnými {jurés} byla jedna žena, jako v několika dalších řemeslech pracujících s jehlou. Vyžadovalo se, aby se zlatá práce {broché d'or} šila výhradně hedvábím a aby zlatá nit byla nejvyšší jakosti a v ceně 8 sou {sols} za tyčinku {bâton}[^2]. Pokuta {amende}, stanovená pro obvyklé případy na 2 sou, se za posledně jmenovaný přestupek zvyšovala na 8 sou vzhledem k jemnosti práce a ke zcela zvláštnímu výběru materiálů, jichž se mělo užívat.
+- typ: odstavec
+  de: |-
+    Malgré les perfectionnements de chaque époque, les mêmes procédés d'exécution se retrouvent dans la série des statuts, plus complète qu'ailleurs (3). La communauté paraît avoir prospéré paisiblement sans contestations avec ses voisins, parce que l'art du brodeur en or, pénible et ingrat, silencieux et retiré, long et coûteux, n'offrait pas les ferments de luttes et de cabales qu'on remarque dans les autres métiers.
+  cs: |-
+    Navzdory zdokonalením, která přinesla každá doba, se v řadě stanov, úplnější než jinde (3), setkáváme se stále stejnými pracovními postupy. Zdá se, že cech {communauté} pokojně prosperoval bez sporů se svými sousedy, protože umění vyšívače zlatem, namáhavé a nevděčné, tiché a uzavřené, zdlouhavé a nákladné, neskýtalo zárodky bojů a pletich, jaké pozorujeme v jiných řemeslech.
+- typ: odstavec
+  de: |-
+    Quelques années après, un autre prévôt de Paris, Guillaume de la Madeleine, promulgue de nouveaux statuts en dix-neuf articles, par lettres du 5 mai 1316.
+  cs: |-
+    O několik let později vyhlašuje jiný pařížský prévôt, Guillaume de la Madeleine, listinou {lettres} z 5. května 1316 nové stanovy o devatenácti článcích.
+- typ: odstavec
+  de: |-
+    L'achat du métier est porté à 20 sols; les amendes sont presque toutes élevées à 40 sols; on doit employer le cœur de soie et le fil d'or à 10 sols le bâton. Ces chiffres peuvent être rapprochés de ceux de 1292. Les articles contiennent encore des précautions contre les ouvrages faits en dehors des ateliers et des prescriptions très précises pour l'inscription des apprentis.
+  cs: |-
+    Poplatek za koupi řemesla {achat du métier} se zvyšuje na 20 sou; pokuty jsou téměř všechny zvýšeny na 40 sou; užívat se má nejlepšího hedvábí {cœur de soie}[^3] a zlaté nitě po 10 sou za tyčinku. Tato čísla lze srovnat s čísly z roku 1292. Články obsahují dále opatření proti pracím zhotovovaným mimo dílny a velmi přesné předpisy o zápisu učňů.
+- typ: odstavec
+  de: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 205. Non reproduit dans les blasons. Les armoiries étant gravées sur l'endroit du jeton de 1704, nous n'avons pas donné d'écusson en tête de ce titre.
+  cs: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 205. Ve svazcích erbů (Blasons) nevyobrazeno. Protože je erb vyryt na líci žetonu {jeton} z roku 1704, nepřipojili jsme v čele tohoto titulu vyobrazení štítu.
+- typ: odstavec
+  de: |-
+    (2) Les métiers qui s'en rapprochent le plus sont le métier des crépiniers et celui des tissus de soie, métiers qui ont pour objet la fabrication des pavillons d'autels et des œuvres enlevées ou broderies en relief. (Livre des métiers, titres XXXVII et XXXVIII, p. 70 et 74.)
+  cs: |-
+    (2) Nejblíže mu stojí řemeslo síťkařů {crépiniers} a řemeslo výrobců hedvábných pásků {tissus de soie}, tedy řemesla, jejichž předmětem je výroba oltářních baldachýnů {pavillons d'autels} a plastických prací {œuvres enlevées} neboli reliéfních výšivek. (Livre des métiers, titres XXXVII a XXXVIII, p. 70 a 74.)
+- typ: odstavec
+  de: |-
+    (3) Statuts de 1292, 1316, 1469, 1483, 1497, 1551, 1567, 1648, 1704. Les arrêts si nombreux contre les ouvriers ou les communautés rivales ne donnent lieu ici qu'à de très rares mentions.
+  cs: |-
+    (3) Stanovy z let 1292, 1316, 1469, 1483, 1497, 1551, 1567, 1648, 1704. Nálezy {arrêts} proti dělníkům nebo konkurenčním cechům, jinde tak četné, se zde objevují jen velmi zřídka.
+poznamky:
+- n: 1
+  text: Diapré (damaskovaný) – v heraldice plocha pokrytá jemným ornamentem (úponky, mřížkou) téže tinktury; vyobrazení erbu v tisku není (viz pozn. 1 tisku), erb je vyryt na žetonu cechu z roku 1704.
+- n: 2
+  text: Bâton (tyčinka) – jednotka, v níž se prodávala tažená zlatá nit, namotaná na dřívku; cena za tyčinku zaručovala jakost (obsah zlata).
+- n: 3
+  text: Cœur de soie (doslova „srdce hedvábí“) – nejlepší, nejjemnější hedvábí z vnitřních vrstev zámotku, na rozdíl od odpadového floretu.

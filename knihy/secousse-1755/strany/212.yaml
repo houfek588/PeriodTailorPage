@@ -1,0 +1,73 @@
+id: '212'
+list: '212'
+strana: verso
+sken: 247
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    la forme & teneur desdiz nouveaulx poins & articles, desquelz la teneur s'ensuit & est tele.
+  cs: |-
+    podoby a znění řečených nových bodů a článků {articles}, jejichž znění následuje a je toto:
+- typ: odstavec
+  de: |-
+    C'est la declaracion d'aucuns poins & articles qui ont esté advisez par la plus grant & saine partie des Maistres Megissiers de la Ville de Paris, & autres, qui sont très-prouffitables pour le gouvernement dudit Mestier, & lesquelz poins & articles ilz requerent estre joints & yceulx estre mis en Ordonnance avecques les autres dudit mestier, se il plaist au Conseil du Roy nostre S. & qu'il voie que ce soit le bien & utilité de la chose publique; & aussi que ung article qui est ès Ordonnances d'icellui mestier, soit augmenté de ce que dit sera cy après, duquel article la teneur s'ensuit.
+  cs: |-
+    Toto je výčet některých bodů a článků, které navrhla větší a rozumnější část jirchářských mistrů {Maistres Megissiers} města Paříže a jiní a které jsou velmi prospěšné pro správu řečeného řemesla {Mestier}. Žádají, aby tyto body a články byly připojeny a spolu s ostatními [články] řečeného řemesla zahrnuty do nařízení {Ordonnance}, bude-li se to líbit radě krále, našeho pána, a uzná-li, že je to k dobru a užitku obecného blaha; a také aby jeden článek, který je v nařízeních tohoto řemesla, byl rozšířen o to, co bude řečeno níže. Znění tohoto článku následuje.
+- typ: odstavec
+  de: |-
+    ᵃ (1) Premierement. Que aucun dudit mestier ne puisse faire depuis la mi-aoust jusques à Pasques, que deux paires de laines tondues; c'est assavoir, delyée & plange; & qui sera trouvé faisant le contraire, les denrées seront forfaictes au Roy; de laquelle confiscacion le Roy aura la moitié, & les Gardes & la Confrarie dudit mestier l'autre moitié, chascun pour portion.
+  cs: |-
+    ᵃ (1) Předně. Nikdo z řečeného řemesla ať od poloviny srpna do Velikonoc nedělá víc než dva druhy {paires} stříhané vlny {laines tondues}, totiž jemnou {delyée} a hrubou {plange}; a u koho se zjistí, že jedná naopak, tomu zboží {denrées} propadne králi; z tohoto zabavení {confiscacion} dostane král polovinu a strážci {Gardes} a bratrstvo {Confrarie} řečeného řemesla druhou polovinu, každý svým dílem.
+- typ: odstavec
+  de: |-
+    (2) Item. Que les Maistres dudit mestier ne pourront tenir ne avoir que ung seul apprentiz en ycellui, & ne le pourront prendre ne tenir à moins de six ans, pour ce que à moins de temps ne pourroit-il avoir aprins ne estre souffisant & expert en ycellui, à & sur paine de soixante solz Parisis d'amende; quarante solz au Roy, & vint solz à la Confrarie dudit mestier.
+  cs: |-
+    (2) Item. Mistři {Maistres} řečeného řemesla smějí v něm držet a mít jen jediného učně {apprentiz} a nesmějí ho přijmout ani držet na méně než šest let, protože za kratší dobu by se řemeslu nemohl naučit ani v něm být způsobilý {souffisant} a zkušený, a to pod pokutou {amende} šedesáti pařížských sou {solz Parisis}; čtyřicet sou králi a dvacet sou bratrstvu řečeného řemesla.
+- typ: odstavec
+  de: |-
+    (3) Item. Que femme dudit mestier ne pourra prendre ne avoir aucuns apprentiz autres que les apprentiz de leurs feux maris, qui n'auroient achevé le temps de leur apprentissaige, pourveu que ycelle femme aura un Varlet bon & souffisant dudit mestier, pour monstrer & apprendre ycellui aprentiz, à & sur paine de quarante solz Parisis d'amende; trente-deux solz au Roy, & huit solz aux Gardes dudit mestier.
+  cs: |-
+    (3) Item. Žena z řečeného řemesla [vdova] nesmí přijmout ani mít jiné učně než učně svého zesnulého manžela, kteří by ještě nedokončili dobu svého učení {apprentissaige}, a to za předpokladu, že bude mít dobrého a způsobilého pacholka {Varlet} řečeného řemesla, který bude toho učně cvičit a vyučovat; pod pokutou čtyřiceti pařížských sou; třicet dva sou králi a osm sou strážcům řečeného řemesla.
+- typ: odstavec
+  de: |-
+    (4) Item. Que aucun Maistre dudit mestier ne pourra lever ne tenir ycellui son mestier en la Ville & Forbours de Paris, s'il n'y a esté apprentiz, sur peine de soixante solz Parisis d'amende; quarante solz pour le Roy, & vint solz aux Gardes dudit mestier, & de forfaictures des denrées dont il seroit trouvé saisy; moitié au Roy, & l'autre moitié à la Confrarie dudit mestier.
+  cs: |-
+    (4) Item. Žádný mistr řečeného řemesla nesmí své řemeslo ve městě a předměstích {Forbours} Paříže otevřít ani provozovat, pokud tam nebyl učněm, pod pokutou šedesáti pařížských sou, čtyřicet sou pro krále a dvacet sou strážcům řečeného řemesla, a pod trestem propadnutí {forfaictures} zboží, které by se u něho našlo; polovina králi a druhá polovina bratrstvu řečeného řemesla.
+- typ: odstavec
+  de: |-
+    (5) Item. Que aucun ne pourra estre passé Maistre dudit mestier en la Ville & Forbours de Paris, ne tenir ycellui mestier, se premierement il n'a esté examiné & trouvé souffisant par les Gardes dudit mestier, & qu'il ait paié six livres Parisis d'entrée; la moitié au Roy, & l'autre moitié à la Confrarie d'icellui mestier, comme d'ancienneté est acoustumé.
+  cs: |-
+    (5) Item. Nikdo nemůže být ve městě a předměstích Paříže přijat za mistra řečeného řemesla ani toto řemeslo provozovat, pokud nebyl nejprve přezkoušen a shledán způsobilým strážci řečeného řemesla a pokud nezaplatil šest pařížských liber {livres Parisis} vstupného; polovinu králi a druhou polovinu bratrstvu tohoto řemesla, jak je odedávna obvyklé.
+- typ: odstavec
+  de: |-
+    (6) Item. Que aucun dudit mestier ne mette hors aucunes denrées appartenans à ycellui mestier, à jours de Dimenches ne à Festes solenneles, se ce n'est à sa fenestre, & si haulte que un homme n'y puisse advenir de sa main ᵇ sans adventage, sur paine de forfaire lesdictes denrées, en la maniere que dessus est dit, & sur paine de quarante solz d'amende, & de quatre solz aux Gardes dudit mestier.
+  cs: |-
+    (6) Item. Nikdo z řečeného řemesla ať v neděli ani o slavných svátcích nevystavuje žádné zboží patřící k tomuto řemeslu, leda ve svém okně, a to tak vysoko, aby na ně člověk nedosáhl rukou ᵇ bez vyvýšení, pod trestem propadnutí řečeného zboží způsobem výše řečeným a pod pokutou čtyřiceti sou a čtyř sou strážcům řečeného řemesla.[^1]
+- typ: odstavec
+  de: |-
+    (7) Item. Que aucun dudit mestier ne pourra achetter cuir de megis pour revendre, qui ait esté ᶜ labouré hors de la Ville & Forbours de Paris, pour mesler avecques le sien labouré en ladicte Ville & Forbours, jusques ad ce que il ait esté veu & visité par les Gardes dudit mestier, & trouvé bon, loyal & marchant, sur paine de quarante solz Parisis d'amende; trente-deux solz pour le Roy, & huit solz aux Gardes dudit mestier.
+  cs: |-
+    (7) Item. Nikdo z řečeného řemesla nesmí kupovat k dalšímu prodeji jirchu {cuir de megis}, která byla ᶜ vydělána {labouré} mimo město a předměstí Paříže, aby ji míchal se svou, vydělanou v řečeném městě a předměstích, dokud ji strážci řečeného řemesla neprohlédnou a neprozkoumají {visité} a neshledají ji dobrou, poctivou a prodejnou {marchant}, pod pokutou čtyřiceti pařížských sou; třicet dva sou pro krále a osm sou strážcům řečeného řemesla.
+- typ: odstavec
+  de: |-
+    (8) Item. Que aucun dudit mestier ne pourra vendre ne avoir cuir de megis, ne tenir ycellui, s'il n'est souffisaument & deuëment labouré, & qu'il soit bon, loyal & marchant, & tel trouvé par les Gardes dudit mestier, sur paine de forfaiture & de confiscation au Roy, & de vint solz d'amende; quinze solz pour le Roy, & cinq solz aux Gardes dudit mestier.
+  cs: |-
+    (8) Item. Nikdo z řečeného řemesla nesmí prodávat ani mít jirchu, ani ji držet, pokud není dostatečně a náležitě vydělána, dobrá, poctivá a prodejná a pokud ji strážci řečeného řemesla za takovou neshledají, pod trestem propadnutí {forfaiture} a zabavení ve prospěch krále a pod pokutou dvaceti sou; patnáct sou pro krále a pět sou strážcům řečeného řemesla.
+- typ: odstavec
+  de: |-
+    ᵃ Il y a à la marge du Registre à côté de cet article: Nouvel Registre.
+  cs: |-
+    ᵃ Na okraji registru stojí vedle tohoto článku: Nouvel Registre [Nový řád].
+- typ: odstavec
+  de: ᵇ sans monter sur quelque chose.
+  cs: ᵇ aniž by na něco vystoupil [sans adventage].
+- typ: odstavec
+  de: ᶜ préparé, apprêté.
+  cs: ᶜ vydělaná, upravená [labouré].
+poznamky:
+- n: 1
+  text: |-
+    Článek opakuje s malými změnami čl. 3 starého řádu na [[210|s. 210]]; rozdělení pokuty čtyřiceti sou (tam „au Roy“) zde tisk neuvádí. Obrat „à & sur paine“ (čl. 2, 3) je patrně písařská chyba registru (za „& sur paine“), editor ho neopravuje; překládá se prostě „pod pokutou“.

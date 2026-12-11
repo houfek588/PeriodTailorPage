@@ -1,0 +1,56 @@
+id: '068'
+list: '68'
+strana: verso
+sken: 80
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE III. TIREURS D'OR ET D'ARGENT.
+  cs: TITUL III. TAHAČI ZLATA A STŘÍBRA.
+- typ: odstavec
+  de: D'or, à trois bobines d'azur couvertes de fil d'or, posées deux et un (1).
+  cs: Ve zlatém štítě tři modré cívky {bobines} navinuté zlatou nití, postavené dvě a jedna (1).[^1]
+- typ: odstavec
+  de: |-
+    Comme leurs voisins les batteurs d'or, ces ouvriers se rattachent aux spécialités de l'orfèvrerie tout en restant séparés du corps des orfèvres. Dans le Livre des Métiers (2) on les appelle «bateurs d'or à filer», au XVIe siècle, tireurs, batteurs d'or trait, écacheurs, puis enfin fileurs d'or (3). Leur travail les plaçait entre les orfèvres, pour la qualité du métal, et les tissutiers rubaniers, dits aussi fileurs d'or, qui pouvaient filer l'or sur la soie et tisser des rubans et étoffes d'or. Depuis Étienne Boileau jusqu'au milieu du XVIe siècle, la communauté n'a point reçu de règlements. Peu nombreuse et très retirée, elle aura conservé ses traditions sans difficultés.
+  cs: |-
+    Stejně jako jejich sousedé zlatotepci {batteurs d'or} se tito dělníci {ouvriers} řadí k oborům zlatnictví {orfèvrerie}, ačkoli zůstávají odděleni od sboru zlatníků {corps des orfèvres}. V Livre des Métiers (2) se nazývají „bateurs d'or à filer“ (zlatotepci zlata ke spřádání), v 16. století tahači {tireurs}, tepači taženého zlata {batteurs d'or trait}, zplošťovači {écacheurs} a nakonec předači zlata {fileurs d'or} (3). Jejich práce je stavěla mezi zlatníky, pokud jde o jakost kovu, a stužkaře {tissutiers rubaniers}, zvané rovněž předači zlata, kteří směli spřádat zlato na hedvábí a tkát zlaté stuhy {rubans} a látky {étoffes}. Od Étienna Boileaua až do poloviny 16. století nedostal cech {communauté} žádné řády {règlements}. Byl nepočetný a velmi uzavřený, a své tradice si tak nejspíš uchoval bez obtíží.
+- typ: odstavec
+  de: |-
+    En septembre 1551, Antoine des Essars leur donne un texte de statuts, en 28 articles, les plaçant, comme les autres, sous la juridiction du Châtelet. Mais peu auparavant, en janvier 1550, la Cour des monnaies venait d'obtenir un pouvoir judiciaire important qui lui attribuait la haute direction sur tous les ouvriers travaillant les métaux précieux. Les statuts de 1551 furent abrogés ou plutôt revêtus de la nouvelle sanction de la Cour, le 17 août 1557, et par arrêt du 11 septembre suivant, tous les maîtres tireurs d'or établis en boutique durent prêter serment à la Monnaie pour continuer leur métier.
+  cs: |-
+    V září 1551 jim Antoine des Essars dává text stanov {statuts} o 28 článcích {articles}, který je stejně jako ostatní [řemesla] podřizuje pravomoci Châteletu. Avšak krátce předtím, v lednu 1550, získal mincovní soud {Cour des monnaies}[^2] významnou soudní pravomoc, jež mu svěřovala vrchní dohled nad všemi dělníky zpracovávajícími drahé kovy. Stanovy z roku 1551 byly 17. srpna 1557 zrušeny, či spíše opatřeny novým schválením soudu, a nálezem {arrêt} z 11. září téhož roku museli všichni mistři tahači zlata {maîtres tireurs d'or}, kteří měli vlastní krám {boutique}, složit přísahu v mincovně {Monnaie}, aby mohli dál provozovat své řemeslo {métier}.
+- typ: odstavec
+  de: |-
+    La grande précaution des statuts est d'assurer la qualité des métaux, les articles y reviennent à plusieurs reprises. L'or n'était employé qu'au meilleur titre, à 24 carats, et l'argent à 12 deniers. Cet or trait et filé devait peser 8 onces le marc. Les ors de Chypre arrivant à Paris étaient soigneusement visités par les jurés.
+  cs: |-
+    Stanovy nejvíce dbají na to, aby zajistily jakost kovů; články se k tomu opakovaně vracejí. Zlato se smělo užívat jen v nejlepší ryzosti {titre}, 24 karátů, a stříbro 12 denárů {deniers}.[^3] Hřivna {marc} tohoto taženého a předeného zlata {or trait et filé} měla vážit 8 uncí.[^4] Kyperské zlato {ors de Chypre}[^5], které přicházelo do Paříže, přísežní {jurés} pečlivě prohlíželi.
+- typ: odstavec
+  de: |-
+    Les tireurs travaillant l'or fin et l'or faux devaient scrupuleusement établir la différence et éviter les mélanges. A cet effet il y avait dans le coffre de la communauté deux poinçons, l'un de bonne marque pour l'or fin et l'autre de fausse marque pour le faux or; tout ouvrage recevait la marque du poinçon commun et celle du poinçon particulier de l'ouvrier.
+  cs: |-
+    Tahači, kteří zpracovávali ryzí i nepravé zlato {or fin, or faux}, museli úzkostlivě dbát na jejich rozlišení a zabraňovat jejich mísení. K tomu účelu byla v cechovní truhle dvě razidla {poinçons}, jedno s dobrou značkou {bonne marque} pro ryzí zlato a druhé s nepravou značkou {fausse marque} pro nepravé zlato; každý výrobek dostával značku společného razidla a značku vlastního razidla dělníka.
+- typ: odstavec
+  de: (1) D'Hozier, Armorial, texte, t. XXV, fol. 510; blasons, t. XXIII, fol. 383.
+  cs: (1) D'Hozier, Armorial, texte, t. XXV, fol. 510; blasons, t. XXIII, fol. 383.
+- typ: odstavec
+  de: (2) Titre XXXI, p. 63, statuts en 11 articles.
+  cs: (2) Titul XXXI, s. 63, stanovy o 11 článcích.
+- typ: odstavec
+  de: |-
+    (3) L'or trait est passé par la filière de façon à n'être pas plus gros qu'un cheveu. L'or en lame est aplati ou écaché pour être mêlé à la soie ou tissé dans l'étoffe. Le fil d'or est tortillé sur un rouet avec un fil de soie.
+  cs: |-
+    (3) Tažené zlato se protahuje průvlakem {filière} tak, aby nebylo silnější než vlas. Plátkové zlato {or en lame} se roztepe neboli zploští {écaché}, aby se mohlo mísit s hedvábím nebo vetkávat do látky. Zlatá nit {fil d'or} se na kolovratu {rouet} stáčí s hedvábnou nití.
+poznamky:
+- n: 1
+  text: Nad popisem je v tisku vyobrazen štít se třemi cívkami s navinutou nití (dvě nahoře, jedna dole); zlatá barva štítu je naznačena tečkováním. Samostatný výřez obrázku v edici není.
+- n: 2
+  text: Cour des monnaies – pařížský mincovní soud, soudní dvůr pro mincovnictví a obchod s drahými kovy, který za Jindřicha II. získal svrchovanou pravomoc i nad řemeslníky zpracovávajícími zlato a stříbro (zlatníky, zlatotepci, tahači zlata). Mincovna (la Monnaie) byla sídlem jeho dozoru.
+- n: 3
+  text: Ryzost zlata se udávala v karátech (24 karátů = ryzí zlato), ryzost stříbra v denárech (12 denárů = ryzí stříbro; denár se dělil na 24 grénů). Srov. článek 12 stanov a pozn. (1) na s. 72.
+- n: 4
+  text: Hřivna (marc) – základní pařížská váhová jednotka pro drahé kovy, 8 uncí (asi 244,75 g). Zlato se mělo prodávat podle hřivnové („královské“) váhy, nikoli podle lehčí lyonské váhy (poids subtil), viz článek 2 stanov na s. 70.
+- n: 5
+  text: Kyperské zlato (or de Chypre) – zlatá nit dovážená původně z Kypru, zhotovená ovinutím pozlacené blány nebo tenkého plátku kolem lněné či hedvábné duše; byla levnější a méně trvanlivá než lucké zlato.

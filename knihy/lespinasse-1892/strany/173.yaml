@@ -1,0 +1,50 @@
+id: '173'
+list: '173'
+strana: recto
+sken: 185
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: V. 1497, 16 février.
+  cs: V. 1497, 16. února.
+- typ: odstavec
+  de: Lettres du prévôt de Paris homologatives de trois articles de statuts pour les brodeurs.
+  cs: Listina pařížského prévôta {prévôt de Paris}, kterou se schvalují tři články stanov {statuts} pro vyšívače {brodeurs}.
+- typ: odstavec
+  de: Arch. nat., Livre bleu, Y 6², fol. 89 v°. — Coll. Lamoignon, t. V, fol. 350.
+  cs: Arch. nat., Livre bleu, Y 6², fol. 89 v°. — Coll. Lamoignon, t. V, fol. 350.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces presentes lettres verront, Jacques d'Estouteville..... Savoir faisons que veus de nous les trois articles a nous baillez et presentez par escript des maistres jurez et gardes du mestier de brodeur a Paris, desquels articles la teneur s'ensuit :
+  cs: |-
+    Všem, kdo tento list uvidí, Jacques d'Estouteville..... Oznamujeme, že jsme shlédli tři články, které nám písemně odevzdali a předložili přísežní mistři a strážci {maistres jurez et gardes} vyšívačského řemesla {mestier de brodeur} v Paříži a jejichž znění následuje:
+- typ: odstavec
+  de: |-
+    1. Que tous compaignons qui auront apprins oudict mestier, en quelque ville ou pays que ce soit, et vouldront ouvrer a Paris d'icelluy mestier, seront reçeus a y ouvrer, pourveu qu'ils soient de bonne renommée, pour les dangiers de matières tant d'or que d'argent et autres choses pretieuses qu'ilz mectent en euvre, de quoy ils doivent tenir bon et loyal compte aux maistres qui les mettent en besongne et en payant, après ce qu'ils auront servy et ouvré comme varlets deux mois entiers, la somme de huit sols parisis pour la confrairie dudit mestier et l'entretenement d'icelle.
+  cs: |-
+    1. Že všichni tovaryši {compaignons}, kteří se vyučili v uvedeném řemesle v kterémkoli městě nebo kraji, a budou chtít v tomto řemesle pracovat v Paříži, budou k práci připuštěni, pokud budou mít dobrou pověst – a to kvůli nebezpečí [ztráty] materiálů ze zlata, ze stříbra i jiných drahocenných věcí, které zpracovávají a z nichž musejí mistrům, kteří je zaměstnávají, skládat dobré a poctivé účty –, a zaplatí-li poté, co dva celé měsíce sloužili a pracovali jako pacholci {varlets}, osm pařížských sou {sols parisis} pro bratrstvo {confrairie} uvedeného řemesla a na jeho vydržování.
+- typ: odstavec
+  de: |-
+    2. Item, que les maistres dudist mestier de brodeur ne pourront bailler aucune euvre a faire a compaignons non maistres, hors leurs maisons, pour les grans pertes, perils et inconveniens qui s'en pourroient ensuyr, mais leur bailleront a besongner et feront ouvrer en leurs maisons ou autres lieux convenables, dont lesdits maistres en puissent repondre et avoir bon compte de leursdits ouvrages; sur peine de vingt solz parisis d'amende a applicquer moictié au Roy nostre dit seigneur et l'autre moictié a la confrairie et jurez dudit mestier.
+  cs: |-
+    2. Dále, mistři uvedeného vyšívačského řemesla nesmějí dávat tovaryšům, kteří nejsou mistry, žádnou práci k provedení mimo své domy, kvůli velkým ztrátám, nebezpečím a nepříjemnostem, které by z toho mohly vzejít; ale budou jim dávat práci a nechají je pracovat ve svých domech nebo na jiných vhodných místech, za něž by uvedení mistři mohli ručit a mít o svých dílech dobrý přehled; pod trestem pokuty {amende} dvaceti pařížských sou, z níž připadne polovina králi, našemu uvedenému pánu, a druhá polovina bratrstvu a přísežným {jurez} uvedeného řemesla.
+- typ: odstavec
+  de: |-
+    3. Item, que les vefves des maistres dudit mestier ne pourront durant leur viduité prendre apprentis ou apprentises pour savoir et apprendre ledit mestier de brodeur, si elles ne sont ouvrières et congnoissantes, et telles trouvées par les gardes dudit mestier, sur la peine que dessus.....
+  cs: |-
+    3. Dále, vdovy po mistrech uvedeného řemesla nesmějí během svého vdovství přijímat učně ani učnice {apprentis ou apprentises}, aby se naučili a vyučili uvedenému vyšívačskému řemeslu, nejsou-li samy dělnicemi {ouvrières} znalými řemesla a nejsou-li za takové uznány strážci {gardes} uvedeného řemesla; pod výše uvedeným trestem.....
+- typ: odstavec
+  de: |-
+    Ordonnons que cesdites presentes seront enregistrées ez registres et papiers dudit Chastellet ou l'en a accoustumé enregistrer les ordonnances et statuz des mestiers de la ville de Paris, a ce que chascung a qui bon semblera en puisse avoir le double ou extrait, pour soy en aider, valloir et servir ce que de raison. En tesmoing de ce nous avons faict mettre a ces presentes le scel de ladite prevosté de Paris. Ce fut fait le jeudy seiziesme jour de fevrier, l'an mil quatre cens quatre-vingt seize (1).
+  cs: |-
+    Nařizujeme, aby tato naše listina byla zapsána do rejstříků {registres} a knih uvedeného Châteletu, do nichž se obvykle zapisují nařízení {ordonnances} a stanovy pařížských řemesel, aby si z ní každý, komu se zlíbí, mohl pořídit opis nebo výpis a podle práva se jím pomáhat a dovolávat. Na svědectví toho jsme dali k této listině přivěsit pečeť uvedeného pařížského prévôtství {prevosté de Paris}. Stalo se ve čtvrtek šestnáctého dne měsíce února léta tisícího čtyřstého devadesátého šestého[^1] (1).
+- typ: odstavec
+  de: |-
+    (1) 1540, 23 juillet. — Arrêt du Parlement contenant règlement sur la réception des fils de maîtres brodeurs, sur la plainte d'un maître, et prescrivant qu'on devra être reçu sans frais et sans banquets, pourvu qu'on soit dans les conditions exigées. (Coll. Lamoignon, t. VI, fol. 628.)
+  cs: |-
+    (1) 1540, 23. července. — Nález parlamentu {Arrêt du Parlement} obsahující řád {règlement} o přijímání synů mistrů vyšívačů [za mistry], vydaný na stížnost jednoho mistra, který stanoví, že [uchazeč] má být přijat bez poplatků a bez hostin, pokud splňuje požadované podmínky. (Coll. Lamoignon, t. VI, fol. 628.)
+poznamky:
+- n: 1
+  text: Listina je datována podle starého francouzského letopočtu, v němž rok začínal o Velikonocích; únor „1496“ odpovídá podle dnešního počítání únoru 1497, jak uvádí editor v nadpisu.

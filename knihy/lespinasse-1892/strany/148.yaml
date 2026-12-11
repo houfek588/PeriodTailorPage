@@ -1,0 +1,58 @@
+id: '148'
+list: '148'
+strana: verso
+sken: 160
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    10. Ne pourront les maistres dudit mestier colporter leurs ouvraiges par la ville, faulxbourgs et hostelleries de Paris, pour iceulx exposer en vente, mais les vendront en leurs ouvrouers, sinon qu'ils eussent esté requis par les marchans, bourgeois et forains, de leur en porter en leur logis et hostellerie, sur pareille peine.
+  cs: |-
+    10. Mistři {maistres} řečeného řemesla {mestier} nebudou smět roznášet {colporter} své výrobky {ouvraiges} po městě, předměstích a hostincích Paříže, aby je nabízeli k prodeji, nýbrž je budou prodávat ve svých dílnách {ouvrouers}, ledaže by je kupci, měšťané a přespolní {forains} požádali, aby jim je přinesli do jejich příbytku a hostince; pod stejným trestem.
+- typ: odstavec
+  de: |-
+    11. Nul maistre dudit mestier ne pourra faire ny vendre passemens ny autres ouvraiges d'or, d'argent ou de soye, qu'ils ne soient de bonnes et loyalles estoffes, chacun pour son regard, sur peine de confiscation desdits passements et ouvraiges et de dix livres parisis d'amende, pour la première fois, et de plus grande amende et confiscation, s'il y recidive, a la discretion de justice.
+  cs: |-
+    11. Žádný mistr řečeného řemesla nebude smět dělat ani prodávat prýmky {passemens} ani jiné výrobky ze zlata, stříbra nebo hedvábí {soye}, nebudou-li z dobrých a poctivých materiálů {estoffes}, každý ve svém druhu, pod trestem zabavení {confiscation} řečených prýmků a výrobků a pokuty {amende} deseti pařížských liber {livres parisis} poprvé a vyšší pokuty a zabavení, dopustí-li se toho znovu, podle uvážení soudu {justice}.
+- typ: odstavec
+  de: |-
+    12. Feront lesdits ouvriers et faiseurs de passemens, toutes sortes de passements d'or et d'argent, soyes, filozelles, sayettes et autres ouvraiges deppendans dudit mestier comme cordons, boutons a longue queue, brasselets, houppes, crespines, bourses nouées, colletz, devantz de cottes, coeffes, sainctures et cordelières, cordons de chappeaulx et bonnetz, lasseures a deux, trois, quatre ou plusieurs branches, passemens a cœur et sans cœur, cordons retorz, cannetilles, guipeures, cartisannes, cordons a quatre fuzeaulz, passemens a jour et dentelle, treisses, cordons ronds et carrez, plats et demi plats, petit cœur et praticque, resnes, seintures creuses, cordons a la moresque, seintures et cordons en chaynons, garnitures de seinctures, poignées d'espées et dagues, boutons a poires, glandz, vases, olives, boutons picquez, jaserans et autres tels enjolivemens et ouvraiges qui ne se font par tistre (1), au pied, a la marche, a la tire, au peigne, ni a la navette.
+  cs: |-
+    12. Řečení dělníci {ouvriers} a výrobci prýmků {faiseurs de passemens} budou dělat všechny druhy prýmků ze zlata a stříbra, z hedvábí, filozelu {filozelles}, sajety {sayettes}[^1] a jiné výrobky příslušející k řečenému řemeslu, jako šňůrky {cordons}, knoflíky s dlouhou stopkou {boutons a longue queue}, náramky {brasselets}, bambule {houppes}, třásně {crespines}, vázané měšce {bourses nouées}, límce {colletz}, předky sukní {devantz de cottes}, čepce {coeffes}, opasky {sainctures} a uzlové šňůry {cordelières}, šňůry na klobouky a čepice {cordons de chappeaulx et bonnetz}, pletence {lasseures} o dvou, třech, čtyřech či více pramenech {branches}, prýmky s duší i bez duše {a cœur et sans cœur}, skané šňůry {cordons retorz}, kanetily {cannetilles}, gimpy {guipeures}, kartisány {cartisannes}[^2], šňůry na čtyři paličky {a quatre fuzeaulz}, prolamované prýmky {passemens a jour} a krajky {dentelle}, copánky {treisses}, šňůry kulaté a čtyřhranné, ploché a poloploché, „malou duši“ a „praktiku“ {petit cœur et praticque}[^3], otěže {resnes}, duté opasky {seintures creuses}, šňůry po maursku {a la moresque}, opasky a šňůry z článků {en chaynons}, ozdoby opasků {garnitures de seinctures}, rukojeti {poignées} mečů a dýk[^4], knoflíky ve tvaru hrušek {boutons a poires}, žaludy {glandz}, „vázy“ {vases}, olivky {olives}[^5], prošívané knoflíky {boutons picquez}, řetízky {jaserans} a jiné takové ozdoby {enjolivemens} a výrobky, které se nedělají tkaním {par tistre} (1), nohou {au pied}, se šlapadly {a la marche}, na tahovém stavu {a la tire}, s paprskem {au peigne} ani člunkem {a la navette}.[^6]
+- typ: odstavec
+  de: |-
+    13. Et au regard des ouvraiges qui se font par tistre, au pied, a la marche, a la tire, au peigne et a la navette, se font lesdits ouvraiges par lesdits tissutiers et rubanniers de ceste ville de Paris, ainsi qu'ils ont accoustumé estre faicts de tout temps et ancienneté, encores que ce feussent des ouvraiges dessus declairez, sans que les maistres passementiers les puissent de ce faire empescher.
+  cs: |-
+    13. A pokud jde o výrobky, které se dělají tkaním, nohou, se šlapadly, na tahovém stavu, s paprskem a člunkem, ty dělají řečení páskaři a stužkaři {tissutiers et rubanniers} tohoto města Paříže, jak je odedávna zvykem je dělat, i kdyby to byly výrobky výše uvedené, aniž by jim v tom prýmkařští mistři {maistres passementiers} směli bránit.
+- typ: odstavec
+  de: |-
+    14. Touteffois pour lesdits ouvraiges ne pourront lesdits passementiers pretendre ni faire aucune visitation sur lesdits tissutiers rubaniers ny pareillement lesdits tissutiers rubanniers sur lesdits passementiers, mais visiteront les jurés les maistres de leurs mestiers chacun respectivement en leur regard, et seront lesdits maistres chacun en son endroit responsables des faultes qui se trouveront en leurs ouvraiges, maisons et bouticques, encores qu'ils les eussent acheptés ou fait faire par d'autres.
+  cs: |-
+    14. Kvůli řečeným výrobkům si však řečení prýmkaři {passementiers} nebudou smět nárokovat ani vykonávat žádnou prohlídku {visitation} u řečených stužkařů {tissutiers rubaniers}, a stejně tak ani řečení stužkaři u řečených prýmkařů, nýbrž přísežní {jurés} budou prohlížet mistry svého řemesla, každý ve své příslušnosti; a řečení mistři budou každý za sebe odpovídat za vady, které se najdou v jejich výrobcích, domech a krámech {bouticques}, i kdyby je koupili nebo dali zhotovit jiným.
+- typ: odstavec
+  de: |-
+    15. Feront lesdits passementiers leurs ouvraiges d'or ou d'argent fin, avecques lesquels or ou argent ils pourront mesler toutes sortes de soyes, pourveu qu'elles soient fines.
+  cs: |-
+    15. Řečení prýmkaři budou dělat své výrobky z ryzího zlata nebo stříbra {or ou d'argent fin}, k němuž smějí přimísit všechny druhy hedvábí, pokud je pravé {fines}.
+- typ: odstavec
+  de: (1) Tistre, tisser, tissage.
+  cs: (1) Tistre – tkát, tkaní.
+poznamky:
+- n: 1
+  text: |-
+    Filozel (filozelle, filoselle) – hrubší hedvábná příze z odpadového hedvábí (floretu); sajeta (sayette) – lehká příze či tkanina z česané vlny, často s příměsí hedvábí. Obě byly levnější náhražkou pravého hedvábí.
+- n: 2
+  text: |-
+    Duše (cœur) – jádro prýmku nebo šňůry, kolem něhož se ovíjejí či opřádají nitě. Kanetila (cannetille) – spirálovitě vinutý tenký zlatý nebo stříbrný drátek; gimpa (guipure) – nit či šňůrka opředená kolem silnějšího jádra, ze které se zhotovovaly reliéfní prýmky; kartisána (cartisanne) – proužek pergamenu nebo kartonu ovinutý hedvábnou či kovovou nití, vytvářející vystouplý vzor v prýmcích a krajkách.
+- n: 3
+  text: |-
+    „Petit cœur“ a „pratique“ – dobové názvy druhů šňůr či pletenců (s tenkou duší); jejich přesnou podobu se nepodařilo zjistit, proto jsou přeloženy doslovně v uvozovkách. Stanovy z roku 1653 (čl. 26) uvádějí „pratiques à cœur“.
+- n: 4
+  text: Myslí se ovíjení a zdobení rukojetí (jílců) mečů a dýk zlatou, stříbrnou či hedvábnou šňůrou nebo pletencem.
+- n: 5
+  text: |-
+    „Vázy“, olivky a „hrušky“ – knoflíky a přívěsky podle tvaru jádra (vázovitého, oválného, hruškovitého), opletené nebo ovinuté nití; jaseran – jemný řetízek (původně kroužková zbroj), zde řetízková šňůra.
+- n: 6
+  text: |-
+    Výčet tkalcovských technik vymezuje práci stužkařů: tkaní „nohou“ a „se šlapadly“ (au pied, à la marche), tj. na stavu ovládaném šlapadly, dále na tahovém stavu (à la tire) určeném pro vzorované tkaniny, s paprskem (peigne – hřebenovitá část stavu, která vede nitě osnovy a přiráží útek) a člunkem (navette). Prýmkaři naproti tomu pracovali ručně – jehlou, háčkem, paličkami, na kolovrátku apod.

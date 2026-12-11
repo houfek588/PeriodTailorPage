@@ -1,0 +1,58 @@
+id: '310'
+list: '310'
+strana: verso
+sken: 324
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sortes d'estoffes d'or et d'argent faux, à la charge de ne point y mesler du fin, à peine contre les contrevenans de confiscation desdites marchandises et de quatre vingt livres parisis d'amende pour la première fois, et punition corporelle au cas de recidive (1).
+  cs: |-
+    druhy látek {estoffes} z nepravého zlata a stříbra {or et argent faux}, s podmínkou, že do nich nebudou přimíchávat ryzí [kov] {fin}, pod trestem konfiskace řečeného zboží pro přestupníky a pokuty {amende} osmdesáti pařížských liber {livres parisis} poprvé a tělesného trestu v případě opakování (1).
+- typ: odstavec
+  de: |-
+    60. Les marchands et maistres dudit estat pourront tenir moulin à soye, mouliner, appareiller, acheter et vendre toutes sortes de soyes, et seront lesdites soyes suries, belledine, bourme (2), Canton et Milan (3), filées de deux points de retordement, qui est seize sous dix huit pour retordre, et lesdites soyes fines auront six points, qui est vingt sous quatorze. Les soyes communes seront filées de point sur le point, qui est seize sous seize et quatorze sous quatorze, et les rondes couvriront de deux points et seront retorses de quatre points, et les communes de six; mesme pourront teindre et faire teindre leurs soyes chez eux.
+  cs: |-
+    60. Kupci a mistři řečeného stavu {estat} smějí mít skací mlýnek na hedvábí {moulin à soye}, skát {mouliner}, upravovat {appareiller}, kupovat a prodávat všechny druhy hedvábí {soyes}; a řečená hedvábí syrská {suries}, belledine, bourme (2), kantonská a milánská (3) budou předena se dvěma body zákrutu {points de retordement}, což je šestnáct pod osmnácti pro skání, a řečená jemná hedvábí budou mít šest bodů, což je dvacet pod čtrnácti.[^1] Obyčejná hedvábí budou předena bod na bod, což je šestnáct pod šestnácti a čtrnáct pod čtrnácti, a kulatá {rondes} budou krýt dva body a budou skána na čtyři body a obyčejná na šest; [mistři] smějí také barvit a dávat barvit svá hedvábí u sebe doma.
+- typ: odstavec
+  de: |-
+    61. Et attendu que lesdits maistres et gardes jurez, au nom du Corps, ont des premiers financé à nostre epargne, en execution de notre declaration du mois d'aoust 1657, registrée et verifiée au Parlement le quatre septembre en suivant, et autres arrests du Conseil donnez en consequence, suivant la quitance du tresorier de nostre epargne, du dernier novembre 1658, aucun ne pourra estre reçeu maistre dudit estat, tenir boutique ouverte, ni faire travailler en cette Ville, fauxbourgs et banlieue de Paris, en vertu ni soubs pretexte d'aucunes lettres, soit en consideration d'avenement à la couronne des rois nos predecesseurs et successeurs, majoritez, mariages, naissance des dauphins, entrée dans les villes du royaume, titres d'enfans de France et premier prince du sang, ou de couronnement, entrée et regence des reines, et de quelques autres generalement quelconques, pour quelques causes et raisons que ce puisse estre.
+  cs: |-
+    61. A poněvadž řečení mistři a přísežní strážci {maistres et gardes jurez} jménem sboru {Corps} jako jedni z prvních odvedli peníze do naší pokladny {epargne}, a to na základě naší deklarace {declaration} z měsíce srpna 1657, zapsané a ověřené v parlamentu čtvrtého následujícího září, a jiných nálezů rady {arrests du Conseil} vydaných v důsledku toho, podle potvrzení pokladníka naší pokladny z posledního listopadu 1658, nesmí být nikdo přijat za mistra řečeného stavu, mít otevřený krám ani dávat pracovat v tomto Městě, předměstích a předměstském okrsku {banlieue} Paříže na základě nebo pod záminkou jakýchkoli listin {lettres},[^2] ať byly vydány u příležitosti nastoupení na trůn králů, našich předchůdců a nástupců, jejich zletilosti, sňatků, narození dauphinů, vjezdu do měst království, [udělení] titulů dětí Francie a prvního prince krve, nebo korunovace, vjezdu a regentství královen, anebo u jakýchkoli jiných příležitostí, z jakýchkoli příčin a důvodů.
+- typ: odstavec
+  de: |-
+    62. Chacun maitre dudit estat tiendra un tableau en sa boutique et lieu de ses manufactures, sur lequel seront ecrits les presens statuts et reglemens, afin que chacun desdits maitres dudit estat, compagnons, ouvriers, apprentifs et autres personnes employées dans lesdites manufactures n'en pretendent cause d'ignorance.
+  cs: |-
+    62. Každý mistr řečeného stavu bude mít ve svém krámě a v místě své výroby tabuli, na níž budou napsány tyto stanovy {statuts} a řády {reglemens}, aby se žádný z řečených mistrů řečeného stavu, tovaryšů {compagnons}, dělníků {ouvriers}, učňů {apprentifs} a jiných osob zaměstnaných v řečených dílnách nemohl vymlouvat na neznalost.
+- typ: odstavec
+  de: |-
+    63. Seront toutes les amendes et confiscations adjugées pour les contraventions aux presens statuts, ordonnances et reglemens applicables, sçavoir, un tiers au Roy, un tiers aux pauvres de l'hopital general, et l'autre tiers aux maistres et gardes en charge. Tous lesquels articles desdits statuts, ordonnances et reglemens seront gardez et observez inviolablement et sans excuses ni exceptions quelconques suivant qu'ils sont cy-dessus specifiez et sur les peines portées par iceux (4).
+  cs: |-
+    63. Všechny pokuty a konfiskace uložené za přestupky proti těmto stanovám, nařízením {ordonnances} a řádům připadnou takto: třetina králi, třetina chudým Všeobecné nemocnice {hopital general} a zbylá třetina úřadujícím mistrům a strážcům {maistres et gardes en charge}. Všechny tyto články {articles} řečených stanov, nařízení a řádů budou zachovávány a dodržovány neporušitelně a bez jakýchkoli výmluv a výjimek, jak jsou výše uvedeny, a pod tresty v nich stanovenými (4).
+- typ: odstavec
+  de: |-
+    (1) 59. Les étoffes arrivant dans Paris seront visitées au bureau de la communauté.
+  cs: |-
+    (1) 59. Látky přivážené do Paříže budou prohlédnuty {visitées} v úřadovně {bureau} cechu.
+- typ: odstavec
+  de: |-
+    (2) Ces mots répondent à autant d'espèces de soies, toutes distinguées par leur préparation ou leur provenance. (Savary, col. 1580, art. Soye.)
+  cs: |-
+    (2) Tato slova odpovídají stejnému počtu druhů hedvábí, které se všechny liší úpravou nebo původem. (Savary, col. 1580, heslo Soye.)
+- typ: odstavec
+  de: |-
+    (3) Les soies venaient principalement de France, d'Espagne et d'Italie; celles de l'Orient, de Perse, de l'Inde et de la Chine.
+  cs: |-
+    (3) Hedvábí pocházelo hlavně z Francie, Španělska a Itálie; [dále] z Orientu, Persie, Indie a Číny.
+- typ: odstavec
+  de: |-
+    (4) 1669, 30 septembre. — Arrêt du Conseil qui fait defenses aux maistres ouvriers en draps d'or des
+  cs: |-
+    (4) 1669, 30. září. — Nález rady {arrêt du Conseil}, který zakazuje mistrům tkalcům zlatohlavu {maistres ouvriers en draps d'or} na
+poznamky:
+- n: 1
+  text: 'Technické údaje o skání hedvábí na mlýnku: „bod“ (point) označoval stupeň zákrutu a dvojice čísel („šestnáct pod osmnácti“) zřejmě poměr ozubených kol či cívek skacího mlýnku, jímž se zákrut nastavoval. Přesný význam se nepodařilo ověřit; překlad je doslovný.'
+- n: 2
+  text: 'Míněny jsou mistrovské listiny (lettres de maîtrise), které král tradičně udílel bez zkoušky u příležitosti korunovace, narození následníka a podobných událostí a které cechy považovaly za porušení svých výsad.'

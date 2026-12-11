@@ -1,0 +1,37 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: HISTOIRE GÉNÉRALE DE PARIS
+  cs: DĚJINY PAŘÍŽE (HISTOIRE GÉNÉRALE DE PARIS)
+- typ: nadpis
+  uroven: 1
+  de: LES MÉTIERS ET CORPORATIONS DE LA VILLE DE PARIS
+  cs: ŘEMESLA A CECHY MĚSTA PAŘÍŽE
+- typ: odstavec
+  de: II
+  cs: II
+- typ: odstavec
+  de: XIVe-XVIIIe SIÈCLE
+  cs: 14.–18. STOLETÍ
+- typ: odstavec
+  de: |-
+    ORFÈVRERIE, SCULPTURE, MERCERIE. OUVRIERS EN MÉTAUX, BÂTIMENT ET AMEUBLEMENT
+  cs: |-
+    ZLATNICTVÍ, SOCHAŘSTVÍ, KRAMÁŘSTVÍ. KOVODĚLNÍCI, STAVEBNICTVÍ A NÁBYTEK
+- typ: odstavec
+  de: PAR RENÉ DE LESPINASSE
+  cs: SEPSAL RENÉ DE LESPINASSE
+- typ: odstavec
+  de: |-
+    PARIS. IMPRIMERIE NATIONALE. M DCCC XCII
+  cs: |-
+    PAŘÍŽ. NÁRODNÍ TISKÁRNA (IMPRIMERIE NATIONALE). 1892[^1]
+poznamky:
+- n: 1
+  text: |-
+    Uprostřed titulního listu je vyobrazení jetonu (pamětního žetonu) pařížských kramářů (merciers) s třístěžňovou lodí pod plachtami na vlnách a opisem „QVI NAVEM RECTE DVXERIT“ (Kdo loď správně povede), s letopočtem 1588 (pod lodí, částečně zakrytý razítkem); pod ním popisky „Jeton des merciers“ (Jeton kramářů) a „Collections de la Ville de Paris“ (Sbírky města Paříže). Přes vyobrazení je otištěno kulaté razítko výpůjční služby Bibliothèque nationale („SERVICE DU PRÊT“), na listu jsou dále dvě obdélníková razítka „BIBLIOTHÈQUE NATIONALE – CENTRE DE PRÊT“ (Versailles), tah perem a signatura tužkou. Vyobrazení v edici není vyříznuto.

@@ -1,0 +1,64 @@
+id: '073'
+list: '73'
+strana: recto
+sken: 85
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    dudit Chastelet, qui le recevra, et fera le serment à la manière accoustumée, en baillant prealablement par devant lui, par celluy qui vouldra estre reçeu, caution de dix marcs d'argent.
+  cs: |-
+    při řečeném Châteletu; ten ho přijme a [uchazeč] složí přísahu obvyklým způsobem, přičemž ten, kdo chce být přijat, před ním nejprve složí záruku {caution} deseti hřiven {marcs} stříbra.
+- typ: odstavec
+  de: |-
+    16. Et payera pour son entrée, au Roy quarante sols parisis, et aux jurez dudit mestier, pour leurs peines et sallaires et vaccations d'avoir fait ledit examen et assister à le veoir besongner, quatre livres parisis, sans ce que celluy qui vouldra estre reçeu et passé maistre soit tenu de faire aultres fraiz, bancquets, assemblées de maistres dudit mestier, sur peine auxdits jurez et ceulx qui auront assisté ou esté participans desdits bancquets, d'estre privez de leurs etats et maistrises et d'amende arbitraire, à la discretion de justice, encore que celluy qui vouldroit estre reçeu maistre le vouldroit faire volontairement; et à luy d'estre desclairé inhabile d'estre jamais maistre dudit mestier.
+  cs: |-
+    16. A zaplatí za svůj vstup {entrée} králi čtyřicet pařížských sou {sols parisis} a přísežným {jurez} řečeného řemesla {mestier} za jejich námahu, mzdu a čas strávený tím, že vykonali řečenou zkoušku a byli přítomni, když pracoval, čtyři pařížské libry {livres parisis}, aniž by ten, kdo chce být přijat a stát se mistrem {maistre}, byl povinen hradit jiné výlohy, hostiny {bancquets} či shromáždění mistrů řečeného řemesla; [a to] pod trestem pro řečené přísežné a pro ty, kdo by se řečených hostin zúčastnili nebo na nich měli podíl, že budou zbaveni svých úřadů a mistrovského práva {maistrises} a potrestáni pokutou podle uvážení {amende arbitraire} soudu, i kdyby to ten, kdo chce být přijat za mistra, chtěl učinit dobrovolně; a on sám bude prohlášen za nezpůsobilého, aby se kdy stal mistrem řečeného řemesla.
+- typ: odstavec
+  de: |-
+    17. Pour lequel chef-d'œuvre faire sera le compaignon qui vouldra estre reçeu tenu de tirer et affiner ou delier bien et deuement, ainsy qu'il appartient, deux marcs d'or et d'argent faulx.
+  cs: |-
+    17. Ke zhotovení tohoto mistrovského kusu {chef-d'œuvre} bude tovaryš {compaignon}, který chce být přijat, povinen dobře a řádně, jak se sluší, vytáhnout a zjemnit čili ztenčit {affiner ou delier} dvě hřivny nepravého zlata a stříbra.[^1]
+- typ: odstavec
+  de: |-
+    18. Item, que les enfans de maistres seront exempts de faire chef-d'œuvre et ne payeront aucune chose à nous et auxdits jurez, mais seront experimentés seulement et examinés sur les aloys; et puis après feront le serment par devant nostre dit procureur (1), en la manière accoustumée, qui les recevra audit mestier, en baillant touteffois par eulx caution comme dessus.
+  cs: |-
+    18. Dále, že děti {enfans} mistrů budou osvobozeny od zhotovení mistrovského kusu a nezaplatí nic nám ani řečeným přísežným, nýbrž budou jen vyzkoušeny {experimentés} a přezkoušeny ze slitin {aloys}; a potom složí obvyklým způsobem přísahu před naším řečeným prokurátorem {procureur} (1), který je do řečeného řemesla přijme, přičemž však složí záruku jako výše.
+- typ: odstavec
+  de: |-
+    19. Que lesdits maistres ne pourront prendre garsons apprentis, pour apprendre ledit mestier, à moins de tems que cinq ans (2), sur peine de quarante sols parisis d'amende; à applicquer comme dessus; et lesquels ne pourront avoir plus de deux apprentis au coup, sauf que sur la fin du tems de l'apprentissaige de leurs apprentis, six mois auparavant, ils en pourront louer et obliger d'autres.
+  cs: |-
+    19. Že řečení mistři nesmějí přijímat chlapce za učně {garsons apprentis} k vyučení se řečenému řemeslu na kratší dobu než pět let (2), pod pokutou {amende} čtyřiceti pařížských sou, jež připadne jako výše; a nesmějí mít více než dva učně najednou, ale ke konci učební doby {apprentissaige} svých učňů, šest měsíců před jejím uplynutím, smějí najmout a smluvně zavázat další.
+- typ: odstavec
+  de: |-
+    20. Que aulcun desdits apprentis ne sera reçeu à besongner dudit mestier et faire chef-d'œuvre pour y estre reçeu maistre, s'il n'a aprins ledit mestier en ceste ville de Paris ou aultre ville jurée de nostredit royaulme, par ledit temps et espace de cinq ans consecutifs.
+  cs: |-
+    20. Že žádný z řečených učňů nebude připuštěn k práci v řečeném řemesle a ke zhotovení mistrovského kusu, aby v něm byl přijat za mistra, nevyučil-li se řečenému řemeslu v tomto městě Paříži nebo v jiném městě s přísežnými řemesly {ville jurée}[^2] našeho řečeného království po řečenou dobu pěti po sobě jdoucích let.
+- typ: odstavec
+  de: |-
+    21. Que les vefves desdits maistres, tant qu'elles se tiendront en viduité, joyront de pareil privilleige que les aultres maistres dudit mestier.
+  cs: |-
+    21. Že vdovy {vefves} po řečených mistrech budou, dokud zůstanou ve vdovském stavu, požívat stejné výsady {privilleige} jako ostatní mistři řečeného řemesla.
+- typ: odstavec
+  de: |-
+    22. Que lesdites vefves, qui se vouldront remarier, et se remarieront aux compaignons dudit mestier qui auront esté apprentis par ledict temps et espace de cinq ans, affranchiront lesdits compaignons qu'elles auront espousez des chefs-d'œuvre deubs par les aultres maistres dudit mestier et de leur reception, en faisant toutes fois par eulx experiance suffisante (3), tout ainsi et par la forme et manière qu'il a esté ci-dessus par nous ordonné des enfans desdits maistres, à la charge
+  cs: |-
+    22. Že řečené vdovy, které se budou chtít znovu provdat a provdají se za tovaryše řečeného řemesla, kteří se učili po řečenou dobu pěti let, osvobodí tovaryše, jež si vezmou, od mistrovských kusů, k nimž jsou povinni ostatní mistři řečeného řemesla, i od [poplatků za] jejich přijetí; [tito tovaryši] však vykonají dostatečnou zkoušku {experiance} (3), zcela tak a tím způsobem, jak jsme to výše nařídili o synech řečených mistrů, s podmínkou
+- typ: odstavec
+  de: |-
+    (1) Var. de 1557: «à ladite Cour».
+  cs: |-
+    (1) Znění z roku 1557: „à ladite Cour“ (u řečeného soudu).
+- typ: odstavec
+  de: (2) Idem, «six ans».
+  cs: (2) Tamtéž „six ans“ (šest let).
+- typ: odstavec
+  de: (3) Toute cette fin est supprimée à l'article 23 de 1557.
+  cs: (3) Celý tento závěr je v článku 23 z roku 1557 vypuštěn.
+poznamky:
+- n: 1
+  text: Affiner ou delier – protahovat drát dalšími, stále užšími otvory průvlaku, až je jemný (délié) jako vlas; nejde o rafinaci kovu. Mistrovský kus se dělal z nepravého (pozláceného nebo postříbřeného měděného) kovu, aby se při zkoušce neplýtvalo drahým kovem.
+- n: 2
+  text: Ville jurée – město, kde byla řemesla organizována v přísežných cechech se stanovami a přísežnými mistry; učení absolvované v takovém městě se uznávalo i v Paříži.

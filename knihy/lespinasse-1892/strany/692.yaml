@@ -1,0 +1,57 @@
+id: '692'
+list: '692'
+strana: verso
+sken: 708
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: I. 1290, avril.
+  cs: I. 1290, duben.
+- typ: odstavec
+  de: Articles donnés aux courtepointiers par Jean de Montigny, prévôt de Paris.
+  cs: Články, které dal prošívačům přikrývek {courtepointiers} pařížský prévôt {prévôt de Paris} Jean de Montigny.
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 237 v°; — Ms. Delamare, fr. 11709, fol. 131. Coll. Lamoignon, t. I, fol. 265.
+  cs: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 237 v°; — Ms. Delamare, fr. 11709, fol. 131. Coll. Lamoignon, t. I, fol. 265.
+- typ: odstavec
+  de: |-
+    L'an de grace mil deux cent quatre vint et dis, ou mois d'avril, s'assemblerent li coutepointiers de Paris, maistres et vallès, presque tout cil qui adonc estoient à Paris, ouvrant de ce mestier, et supplierent à Jehan de Monteigni, adonc prevost de Paris, que pour le pourfit de leur mestier et des vendeurs et des achateurs et du commun, que tex establissemens fust fais oudit mestier, c'est assavoir :
+  cs: |-
+    Léta Páně tisícího dvoustého devadesátého, v měsíci dubnu, se shromáždili pařížští prošívači přikrývek {coutepointiers}, mistři {maistres} i pacholci {vallès}, téměř všichni, kdo tehdy v Paříži v tomto řemesle {mestier} pracovali, a prosili Jehana de Monteigni, tehdejšího pařížského prévôta {prevost de Paris}, aby k prospěchu jejich řemesla, prodávajících i kupujících a obce byla v uvedeném řemesle učiněna tato ustanovení {establissemens}, totiž:
+- typ: odstavec
+  de: |-
+    1. Que nus ne puist faire coutepointe de cendal ne de bougueran en fraisme (1) dont l'ouvraige ne soit entre dix sols de loier, qui ne soit pointié point contre point, et desous dix sols d'ouvrage ne soit brochié, se il leur plaist, et que les coutepointes deseur diz sols soient de boure laniche et non condiche (2).
+  cs: |-
+    1. Aby nikdo nesměl dělat prošívanou přikrývku {coutepointe} z cendálu {cendal} ani z bukramu {bougueran} en fraisme (1), jejíž práce by přesahovala deset sou {sols} mzdy, aniž by byla prošita steh proti stehu {point contre point};[^1] pod deset sou práce ať se smí, libo-li jim, sešívat dlouhými stehy {brochié}; a aby prošívané přikrývky nad deset sou byly z vlněné cupaniny {boure laniche}, a ne z upravené {condiche} (2).
+- typ: odstavec
+  de: |-
+    2. Et que li mestiers soit gardés par deus jurés bien et loialment par leurs seremens.
+  cs: |-
+    2. A aby nad řemeslem bděli dva přísežní {jurés}, dobře a věrně podle svých přísah.
+- typ: odstavec
+  de: |-
+    3. Et quiconques meffera ou dit mestier, il paiera six sols dont li Roys aura les deus pars et li juré le tierch. Et l'euvre en le merchi le Roy.
+  cs: |-
+    3. A kdokoli se v uvedeném řemesle proviní, zaplatí šest sou, z nichž král dostane dvě třetiny a přísežní třetinu. A výrobek [propadá] na milost královu.
+- typ: odstavec
+  de: |-
+    Et ceste supplication reçeue, deliberation eue, fus trouvé que ce estoit li communs pourfis, li prevos s'accorda à ladite supplication quant ou present, sans ce que, se nous veimes erreur en ceste ordenance, nous le rappelereimes. Et furent establiz jurez, de comun accort, Jehan le Breton et Nicholas Chale, qui jurerent en sains que ledit mestier garderoient bien et loialement et nului n'accuseroient à tort, ne ne deporteroient de meffait que tantost ne le feissent savoir au prevost de Paris ou à son commandement.
+  cs: |-
+    A když byla tato prosba přijata a uvážena a shledalo se, že jde o obecný prospěch, prévôt k uvedené prosbě pro tuto chvíli svolil, s výhradou, že shledáme-li v tomto nařízení {ordenance} chybu, odvoláme je. A obecnou shodou byli ustanoveni přísežnými Jehan le Breton a Nicholas Chale, kteří přísahali na svaté [ostatky], že budou uvedené řemeslo střežit dobře a věrně, nikoho neprávem neobviní a nikomu přečin neprominou, aniž by to hned oznámili pařížskému prévôtovi nebo jeho zmocněnci.
+- typ: odstavec
+  de: |-
+    (1) Cette expression désigne une manière de couture ou de point. On la retrouve plus bas (pièce II) et pour la doublure des armures (statuts des armuriers de 1364, ci-dessus, p. 320, art. 4, 9 et 10).
+  cs: |-
+    (1) Tento výraz označuje určitý způsob šití nebo stehu. Setkáme se s ním níže (listina II) a také u podšívky zbroje (stanovy zbrojířů z roku 1364, výše, s. 320, čl. 4, 9 a 10).
+- typ: odstavec
+  de: |-
+    (2) Boure laniche, bourre provenant de la laine, par opposition à boure condiche ou confectionnée.
+  cs: |-
+    (2) Boure laniche – cupanina {bourre} z vlny, na rozdíl od boure condiche neboli upravené (zpracované).
+poznamky:
+- n: 1
+  text: Znění „dont l'ouvraige ne soit entre dix sols de loier“ je nejasné (doslova „jejíž práce není mezi deseti sou mzdy“); ze souvislosti s následující větou („pod deset sou práce…“, „přikrývky nad deset sou…“) vyplývá, že přikrývky s prací za deset sou a více se musely prošívat ručně steh proti stehu, levnější se směly jen sešít dlouhými stehy (brochier). Výraz en fraisme (en fresme) vykládá vydavatel jen obecně jako druh šití; snad šlo o rychlé sešívání na rámu.

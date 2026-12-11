@@ -1,0 +1,57 @@
+id: '232'
+list: '232'
+strana: verso
+sken: 244
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XII. MERCIERS.
+  cs: TITUL XII. KRAMÁŘI.
+- typ: odstavec
+  de: |-
+    De sinople à trois vaisseaux équipés et les voiles enflées d'argent, voguant chacun sur une mer de même, et portant une bannière de France au grand mât et un chef d'azur chargé d'un soleil d'or et entouré d'une nuée d'argent, mouvante des deux angles du chef et pendante en feston (1).
+  cs: |-
+    V zeleném štítě tři stříbrné plně vystrojené lodě se vzdutými plachtami, každá plující na stříbrném moři a nesoucí na hlavním stěžni francouzskou korouhev; modrá hlava štítu se zlatým sluncem obklopeným stříbrným oblakem, který vychází z obou rohů hlavy a visí dolů v podobě festonu (1).[^1]
+- typ: odstavec
+  de: |-
+    Pendant le moyen âge et jusqu'aux temps modernes les plus avancés, le mercier a été le type du marchand, mercator, achetant aux fabricants pour revendre, faisant venir de toutes les provinces et de l'étranger les denrées qu'il offrait aux bourgeois de Paris. Au lieu d'atelier, les merciers, dans leur halle, possédaient des entrepôts et des bazars, subissant, dans une certaine mesure, les réglementations des métiers, mais esquivant autant que possible les restrictions apportées à leur commerce.
+  cs: |-
+    Ve středověku a až hluboko do novověku byl kramář {mercier} typem kupce {marchand}, latinsky mercator: nakupoval od výrobců, aby zboží dále prodal, a dával si ze všech provincií i z ciziny dovážet zboží, které nabízel pařížským měšťanům. Místo dílen měli kramáři ve své tržnici {halle} sklady a prodejní síně; do jisté míry podléhali řádům řemesel {métiers}, ale pokud to šlo, vyhýbali se omezením, jimiž byl jejich obchod spoután.
+- typ: odstavec
+  de: |-
+    L'activité du mercier se manifestait surtout dans les grandes foires, Landit, Saint-Denis, Saint-Germain-des-Prés et dans les marchés hebdomadaires des Halles, où on les trouve en rapport avec tous les métiers comme intermédiaires et revendeurs. Les règlements qu'ils ont insérés au Livre des métiers d'Étienne Boileau ne représentent que les fournitures de la toilette, faible partie de leur important commerce. Il faut chercher ailleurs que dans les statuts les vraies conditions de leur situation primitive.
+  cs: |-
+    Činnost kramáře se projevovala především na velkých jarmarcích {foires} – v Landitu, v Saint-Denis, v Saint-Germain-des-Prés[^2] – a na týdenních trzích v Halles, kde je nacházíme ve styku se všemi řemesly jako prostředníky a překupníky {revendeurs}. Řády, které dali zapsat do Livre des métiers Étienna Boileaua, se týkají jen potřeb k oděvu a ozdobě {fournitures de la toilette}, tedy nepatrné části jejich rozsáhlého obchodu. Skutečné podmínky jejich původního postavení je třeba hledat jinde než ve stanovách {statuts}.
+- typ: odstavec
+  de: |-
+    Tous les états consistant en une fabrication quelconque se classaient facilement et voyaient un intérêt à se réunir en association; mais la situation du mercier, marchand de tous les objets d'usage, comme les regratiers, marchands de tous les comestibles, ne pouvait se définir aisément. Tandis que les regratiers sont toujours restés dans l'ombre, les merciers se divisent dès le XIIIe siècle en deux fractions bien distinctes, les uns marchands en gros, qui occuperont les premières places de la société parisienne, et les autres, beaucoup plus humbles, vendant des menues merceries et des objets de toilette, qui se sont fait inscrire dans le Livre des métiers sous le nom de merciers et de chapeliers d'orfrois (2).
+  cs: |-
+    Všechna povolání, jež spočívala v nějaké výrobě, se dala snadno zařadit a viděla svůj prospěch ve sdružování; avšak postavení kramáře, obchodníka se všemi předměty denní potřeby – podobně jako postavení hokynářů {regratiers}, obchodníků se všemi potravinami –, nebylo snadné vymezit. Zatímco hokynáři zůstali vždy ve stínu, kramáři se již ve 13. století dělí na dvě zřetelně odlišné skupiny: jedni jsou velkoobchodníci {marchands en gros}, kteří zaujmou přední místa v pařížské společnosti, druzí, mnohem skromnější, prodávají drobné kramářské zboží {menues merceries} a potřeby ke zdobení a dali se zapsat do Livre des métiers pod jménem kramářů a výrobců zlatých čelenek {chapeliers d'orfrois} (2).[^3]
+- typ: odstavec
+  de: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 377, non reproduit dans les blasons comme toutes les armoiries des grands métiers. La gravure ci-contre de l'écusson des merciers est extraite d'une magnifique plaquette imprimée aux frais des merciers en 1674. A la suite d'une circonstance racontée dans les dernières lignes de cette notice, les merciers demandèrent à Santeuil une ode en vers latins traduite en vers français par Corneille, où l'on célébrait le patriotisme du corps des marchands et la magnificence du grand Roi. La plaquette était ornementée de superbes vignettes et des armoiries. Elle fut distribuée dans Paris à plusieurs milliers d'exemplaires. Une autre édition sans armoiries fut donnée en 1769. Les sept blasons sont ceux des gardes en charge pendant l'année 1774. Aucun document n'a pu nous fournir les noms de ces gardes, sauf celui du sieur Gervais, grand-garde, qui porte l'écusson central d'azur aux trois besans. L'écusson à tête de maure doit être celui de Moreau, sieur de Séchelles, déjà garde de la mercerie en 1658.
+  cs: |-
+    (1) D'Hozier, Armorial, texte, sv. XXV, fol. 377; [erb] není vyobrazen v obrazových svazcích (blasons), stejně jako všechny erby velkých řemesel. [[232a|Připojená rytina]] erbu kramářů pochází z nádherné brožury vytištěné roku 1674 nákladem kramářů. V návaznosti na událost, o níž vyprávějí poslední řádky tohoto úvodu, požádali kramáři Santeuila o ódu v latinských verších, kterou do francouzských veršů přeložil Corneille a v níž se oslavovalo vlastenectví kupeckého sboru {corps des marchands} a velkolepost velkého krále.[^4] Brožura byla ozdobena nádhernými vinětami a erby. Byla rozdána po Paříži v několika tisících výtisků. Jiné vydání, bez erbů, vyšlo roku 1769. Sedm erbů patří strážcům {gardes}, kteří byli v úřadě v roce 1774.[^5] Žádný doklad nám neposkytl jména těchto strážců kromě jména pana Gervaise, vrchního strážce {grand-garde}, jemuž patří prostřední štít – v modrém poli tři zlaté byzantiny {besans}. Štít s maurskou hlavou patří nejspíš Moreauovi, pánu ze Séchelles, který byl strážcem kramářství {mercerie} už roku 1658.
+- typ: odstavec
+  de: |-
+    (2) On peut comparer le texte des merciers et des chapeliers d'orfrois (titres LXXV et XCV, p. 157 et 207 du Livre des métiers) avec celui des merciers de 1324. Les ressemblances sont frappantes pour la coiffure et les objets de parure. Le nom de chapelier d'orfrois ne se voit plus dans les communautés après Étienne Boileau. Ce métier a dû être absorbé par les merciers.
+  cs: |-
+    (2) Text kramářů a výrobců zlatých čelenek (tituly LXXV a XCV, s. 157 a 207 Livre des métiers) lze porovnat s textem kramářů z roku 1324. Shody jsou nápadné u pokrývek hlavy a ozdob. Název výrobce zlatých čelenek se po Étiennu Boileauovi mezi cechy {communautés} už neobjevuje. Toto řemeslo zřejmě pohltili kramáři.
+poznamky:
+- n: 1
+  text: |-
+    Erb je v tisku vyobrazen na samostatné [[232a|tabuli]] (rytina z brožury kramářů z roku 1674): uprostřed velký štít se třemi loděmi pod sluncem a oblakem, kolem něj sedm menších erbů tehdejších strážců sboru. Bannière de France – korouhev s francouzskými zlatými liliemi v modrém poli.
+- n: 2
+  text: |-
+    Landit (Lendit) – velký červnový jarmark na pláni mezi Paříží a Saint-Denis, jeden z nejvýznamnějších trhů středověké Francie; Saint-Denis – jarmark u opatství sv. Diviše; Saint-Germain-des-Prés – jarmark u opatství sv. Heřmana na levém břehu Seiny. Halles – hlavní pařížské tržnice (dnešní čtvrť Les Halles), kde měli kramáři vlastní tržní halu.
+- n: 3
+  text: |-
+    Chapel d'orfrois – čelenka či věneček (chapel) z orfroi, tj. zlatem protkávané nebo vyšívané bordury, nošený ve 13.–14. století jako ozdoba hlavy. Livre des métiers – Kniha řemesel, soupis stanov pařížských řemesel pořízený kolem roku 1268 pařížským prévôtem Étiennem Boileauem.
+- n: 4
+  text: |-
+    Jean de Santeul (Santeuil, 1630–1697), básník latinských hymnů, a Pierre Corneille (1606–1684), dramatik. „Velkým králem“ je míněn Ludvík XIV.
+- n: 5
+  text: |-
+    Rok 1774 v tisku je patrně tisková chyba za 1674 – rytina pochází z brožury roku 1674 a vydání z roku 1769 bylo podle téže poznámky bez erbů.

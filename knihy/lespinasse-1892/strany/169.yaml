@@ -1,0 +1,58 @@
+id: '169'
+list: '169'
+strana: recto
+sken: 181
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    il paiera xl sols d'amande, xxx sols au Roy et x sols aus necessités dou mestier; et l'euvre qui sera trouvée autrement que dessus est dit, soit prise et arse, si comme l'en fait plusieurs autres fausses euvres.
+  cs: |-
+    zaplatí 40 sou {sols} pokuty {amande}, 30 sou králi a 10 sou na potřeby {necessités} řemesla {mestier}; a práce, která bude shledána jinou, než je výše řečeno, ať je zabavena a spálena, jak se to dělá s mnoha jinými falešnými výrobky.
+- typ: odstavec
+  de: |-
+    10. Item, que nuls ne nulle ne puist aller ouvrer chiez homme ou chiez femme qui ne soit dou mestier et esprouvé en la manière que dessus est dit, pource que aucunes foiz avient et est avenu que les riches hommes et les nobles ont failli a avoir leurs besoignes a jour nommé et a leur besoing par deffaute des ouvriers et des ouvrières qui vont ouvrer ou il ne pevent ne ne doivent de raison. Et c'est toute chose notoire et esprouvée que le plus des fausses euvres qui sont faites et trouvées viennent de chiez tiex gens qui riens ne sçevent doudit mestier.
+  cs: |-
+    10. Item, aby nikdo, muž ani žena, nesměl chodit pracovat k muži nebo k ženě, kteří nejsou z řemesla a nebyli vyzkoušeni způsobem výše řečeným, protože se někdy stává a stalo se, že bohatí lidé a šlechtici nedostali své zakázky ke stanovenému dni a v čas své potřeby kvůli nepřítomnosti dělníků a dělnic {ouvriers et ouvrières}, kteří chodí pracovat tam, kde nemohou a podle práva nemají. A je věcí všeobecně známou a ověřenou, že většina falešných výrobků, které se zhotovují a nacházejí, pochází od takových lidí, kteří o řečeném řemesle nic nevědí.
+- typ: odstavec
+  de: |-
+    11. Item, que s'il avient que nul ne nulle soit trouvé ne prouvé que il euvre ne ait ouvré de cy en avant chiez tiex gens comme dessus est dit, il paiera quinze sols d'amende pour chascune journée, dix sols au Roy et cinq sols aus necessités dou mestier.
+  cs: |-
+    11. Item, kdyby se stalo, že by byl někdo, muž nebo žena, přistižen nebo usvědčen, že od nynějška u takových lidí, jak je řečeno výše, pracuje nebo pracoval, zaplatí patnáct sou pokuty {amende} za každý den, deset sou králi a pět sou na potřeby řemesla.
+- typ: odstavec
+  de: |-
+    12. Et après ce, vindrent a nous la greigneur partie des ouvriers et ouvrières dudit mestier qui nous supplierent que comme en leurdit mestier feust contenu que nulz de leurdit mestier ne peust ouvrer de nuiz, et chose prouffitable feust de y ouvrer puis que l'en feist bon euvre, nous leur voulsissions donner licence d'y ouvrer sans offense; sachent tuit que nous, considerant en ceste partye estre le prouffit commun du peuple et des bonnes gens de la ville de Paris et de hors, leur avons donné et donnons congié et licence d'ouvrer de nuiz toutes les foiz qu'il plaira, en faisant bonnes euvres et loyauls selon le contenu de leurdit registre (1).
+  cs: |-
+    12. A poté k nám přišla větší část dělníků a dělnic řečeného řemesla a prosila nás, abychom – protože v [stanovách] jejich řečeného řemesla bylo obsaženo, že nikdo z jejich řečeného řemesla nesmí pracovat v noci, a přitom by bylo prospěšné v noci pracovat, pokud se dělá dobrá práce – ráčili jim dát povolení pracovat v noci beztrestně. Vězte všichni, že my, majíce za to, že v této věci jde o obecný prospěch lidu a dobrých lidí města Paříže i [lidí] mimo ně, jsme jim dali a dáváme svolení a povolení pracovat v noci, kdykoli se jim zalíbí, budou-li zhotovovat dobré a poctivé výrobky podle obsahu jejich řečeného rejstříku {registre} (1).
+- typ: odstavec
+  de: |-
+    13. Item, que nuls ne puisse ouvrer au dymanche pour ce que Dieu le commanda de sa bouche, que l'en se gardast a ycelle journée de pener et de travailler quant de euvres de mains.
+  cs: |-
+    13. Item, aby nikdo nesměl pracovat v neděli, protože Bůh svými ústy přikázal, aby se lidé v ten den varovali námahy a práce, pokud jde o práci rukou.
+- typ: odstavec
+  de: |-
+    14. Item, que nulz ne nulle ne puist ouvrer aus festes Nostre-Dame, aus six festes d'apostres jeunables; et quiconque y sera trouvé ouvrant a nul de ceuz jours, il paiera v sols d'amende, iii sols au Roy et ii sols aus necessitez dou mestier, se ce n'est pour le Roy ou pour ses frères ou pour ses enffans.
+  cs: |-
+    14. Item, aby nikdo, muž ani žena, nesměl pracovat o mariánských svátcích [a] o šesti svátcích apoštolů, před nimiž se drží půst {jeunables}; a kdo bude přistižen při práci v kterýkoli z těchto dní, zaplatí 5 sou pokuty, 3 sou králi a 2 sou na potřeby řemesla, ledaže by šlo [o práci] pro krále, pro jeho bratry nebo pro jeho děti.
+- typ: odstavec
+  de: |-
+    15. Item, que nul ne nulle doudit mestier, se il a pris aprentis ou aprentice, ne puisse aler ouvrer par autrui ouvrouer, soit qu'il maine ou non maine son apprentis ou apprentice avec lui, quar nul ne nulle ne puet veoir ne regarder que l'apprentis ou l'aprentice puist estre entroduiz en l'art dou dit mestier a mener ne çà ne là; et disons que aucuns, si tiennent ouvrouers, ne mainent leur aprentis ou aprentice afin de decevoir l'enfant et le mestier.
+  cs: |-
+    15. Item, aby nikdo z řečeného řemesla, muž ani žena, přijal-li učně nebo učnici {aprentis ou aprentice}, nesměl chodit pracovat do cizí dílny {ouvrouer}, ať s sebou svého učně nebo učnici bere, či nikoli, neboť nikdo nedokáže pochopit ani nahlédnout, jak by učeň nebo učnice mohli být uvedeni do umění řečeného řemesla, jsou-li voděni sem a tam; a prohlašujeme, že někteří, i když mají dílnu, své učně a učnice s sebou neberou, aby oklamali dítě i řemeslo[^1].
+- typ: odstavec
+  de: |-
+    16. Item, que nuls ne nulle qui ait aprentis ou aprentice, comme il est dessus dit, se il avenoit, par besoing ou par necessitez ou par autres plusieurs causes, que il le vendist, que le mestre de l'aprentis ou l'aprentice ou la mestresse, qu'il ne
+  cs: |-
+    16. Item, kdyby se stalo, že by někdo, muž nebo žena, kdo má učně nebo učnici, jak je řečeno výše, z nouze, z potřeby nebo z jiných rozličných příčin [učně] prodal[^2], aby mistr {mestre} nebo mistryně {mestresse} učně či učnice nesměli
+- typ: odstavec
+  de: |-
+    (1) Au manuscrit de la Sorbonne, cet article est écrit en marge et l'ancien qui portait l'interdiction est barré.
+  cs: |-
+    (1) V rukopise Sorbonny je tento článek připsán na okraji a starý [článek], který obsahoval zákaz, je přeškrtnut.
+poznamky:
+- n: 1
+  text: Konec článku 15 je nejasný („aucuns, si tiennent ouvrouers, ne mainent leur aprentis…“). Překlad jej chápe tak, že někteří mistři, kteří chodí pracovat jinam, nechávají učně bez dozoru doma, a tak je zanedbávají; „ne mainent“ by však mohlo znamenat i „[řádně] nevedou, nevyučují“.
+- n: 2
+  text: Prodej učně – převod učební smlouvy (a zbývající doby učení) na jiného mistra za úplatu; článek 18 (s. 170) dovoluje prodat učně jen mistrům řemesla.

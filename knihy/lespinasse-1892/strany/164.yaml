@@ -1,0 +1,73 @@
+id: '164'
+list: '164'
+strana: verso
+sken: 176
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    d'entrée des compagnons dans la confrérie à 8 sols et autorisa les femmes veuves à former des apprentis, pourvu qu'elles fussent reconnues suffisantes.
+  cs: |-
+    za vstup tovaryšů {compagnons} do bratrstva {confrérie} na 8 sou {sols} a povolil vdovám vychovávat učně {apprentis}, pokud budou uznány za způsobilé {suffisantes}.
+- typ: odstavec
+  de: |-
+    L'importance des femmes s'est toujours maintenue. Dans la liste des maîtres de 1316, il y a autant de femmes que d'hommes. Les femmes et filles, disent les statuts, sont reçues aux mêmes conditions d'apprentissage et de chef-d'œuvre et peuvent rester maîtresses brodeuses, même mariées à un homme qui n'est pas du métier (1). Disposition particulière à l'art si délicat de la broderie dans lequel les femmes excellaient.
+  cs: |-
+    Význam žen se trvale udržel. V seznamu mistrů {maîtres} z roku 1316 je stejně žen jako mužů. Ženy a dívky, praví stanovy {statuts}, se přijímají za stejných podmínek učení {apprentissage} a mistrovského kusu {chef-d'œuvre} a mohou zůstat mistryněmi vyšívačkami {maîtresses brodeuses}, i když se provdají za muže, který není z řemesla {métier} (1). Je to ustanovení příznačné pro tak jemné umění, jako je vyšívání {broderie}, v němž ženy vynikaly.
+- typ: odstavec
+  de: |-
+    Pendant le XVIe siècle, les brodeurs eurent deux textes de statuts très rapprochés, en 1551 et en 1567, les derniers n'étant qu'une confirmation suivie d'articles. L'art de la broderie a fait de grands progrès; la description des ouvrages exposée dans les articles est encore plus détaillée que celle des passementiers.
+  cs: |-
+    V 16. století dostali vyšívači {brodeurs} dva časově velmi blízké texty stanov, z let 1551 a 1567, přičemž pozdější stanovy byly jen potvrzením, za nímž následovaly články. Umění vyšívání značně pokročilo; popis prací uvedený v článcích je ještě podrobnější než u prýmkařů {passementiers}.
+- typ: odstavec
+  de: |-
+    Le fond est toujours le bougran ou grosse toile et le treillis d'Allemagne, sur lequel on faisait à la main, en laine, en soie et en fils d'or, les œuvres enlevées ou broderies en relief, les points, les rachures, les lancés, les taillures, les couchés, les profilures, les étoffes guipées et gaufrées, les cannetilles, les milanaises, les torsades et autres ornements, l'ouvrage d'or nué (2) ou mat opposé à l'or clair et brillant, puis les chairs que l'on faisait en soie de carnation, les manteaux, les draperies, les cordons, les lisières, les armoiries, croix, palmes, lauriers, etc.
+  cs: |-
+    Podkladem je stále bukram {bougran} neboli hrubé plátno {grosse toile} a německý treilis {treillis d'Allemagne}, na nějž se ručně vlnou, hedvábím a zlatými nitěmi zhotovovaly plastické práce {œuvres enlevées} neboli reliéfní výšivky, stehy {points}, šrafování {rachures}, prohozy {lancés}, aplikace {taillures}, kladené práce {couchés}, obrysy {profilures}, gimpované a gofrované látky {étoffes guipées et gaufrées}, kanetily {cannetilles}, milánky {milanaises}, kroucené šňůry {torsades} a jiné ozdoby[^1], práce ze stínovaného zlata {or nué} (2) neboli matného, na rozdíl od zlata jasného a lesklého, dále inkarnát {chairs}, zhotovovaný z hedvábí tělové barvy {soie de carnation}, pláště, drapérie, šňůry, lemy {lisières}, erby, kříže, palmy, vavříny atd.
+- typ: odstavec
+  de: |-
+    Comme support à ces broderies on cite encore le vélin, la toile, le bougran, le taffetas, le velours. L'or fin et la soie pure étaient seuls admis; on n'acceptait que les ors de Paris, de Milan, de bassin et de masse (3). Si un mélange de faux dans l'or ou dans la soie venait à être découvert, les objets étaient brûlés devant la chambre de la communauté et les amendes s'élevaient à 250 livres.
+  cs: |-
+    Jako podklad těchto výšivek se uvádějí ještě velin, plátno {toile}, bukram, taft {taffetas} a samet {velours}. Připouštělo se jen ryzí zlato a čisté hedvábí; přijímalo se pouze zlato pařížské, milánské, kotlové {de bassin} a zlato zvané „de masse“ {or de masse} (3). Pokud se zjistilo, že ve zlatě nebo v hedvábí je přimíseno něco nepravého, výrobky se spálily před síní cechu {communauté} a pokuty {amendes} dosahovaly 250 liber {livres}.
+- typ: odstavec
+  de: |-
+    Les ouvrages, plus répandus et plus mondains, ne se bornaient pas aux ornements d'église dont les chasubliers avaient le privilège; ils comprenaient entre autres des broderies d'uniforme pour les compagnies de guerre, toujours sur soie, le velours et la filoselle n'étant pas assez solides. Quand un maître avait conclu marché pour une compagnie, il devait répartir la commande aux prix débattus par lui entre tous les maîtres et au besoin les jurés intervenaient dans la distribution de l'ouvrage (4). Cette mesure était dans le véritable esprit de l'association ouvrière.
+  cs: |-
+    Práce, rozšířenější a světštější, se neomezovaly na chrámová roucha {ornements d'église}, na něž měli výsadu výrobci kasulí {chasubliers}; zahrnovaly mimo jiné jednotné výšivky {broderies d'uniforme}[^2] pro válečné setniny, vždy na hedvábí, protože samet a filozel {filoselle} nebyly dost pevné. Když mistr uzavřel smlouvu {marché} pro nějakou setninu, musel zakázku za ceny, které sjednal, rozdělit mezi všechny mistry, a bylo-li třeba, zasahovali do rozdělování práce přísežní {jurés} (4). Toto opatření odpovídalo pravému duchu řemeslnického sdružení.
+- typ: odstavec
+  de: |-
+    Pour les velours brodés et découpés à la mode de Gênes, les brodeurs devaient gaufrer et égratigner les étoffes. Un jugement leur maintient ce droit, en 1604, contre les égratigneurs-découpeurs qui venaient d'obtenir des statuts. Depuis, ils mentionnent toujours cette particularité, dans leurs statuts de 1648 et surtout en 1704. Les brodeurs suivant la Cour jouissaient des avantages des maîtres en l'art de broderie, mais ils ne pouvaient travailler que pour les princes. Les tailleurs d'habits ne devaient pas exécuter eux-mêmes les broderies sur les vêtements.
+  cs: |-
+    U sametů vyšívaných a prostřihovaných na janovský způsob museli vyšívači látky gofrovat a škrábat {égratigner}. Roku 1604 jim jeden rozsudek {jugement} toto právo potvrdil proti škrabačům-prostřihovačům {égratigneurs-découpeurs}[^3], kteří tehdy právě získali stanovy. Od té doby tuto zvláštnost ve svých stanovách vždy uvádějí, v roce 1648 a zvláště v roce 1704. Vyšívači následující dvůr {suivant la Cour}[^4] požívali výhod mistrů vyšívačského umění, ale směli pracovat jen pro knížata. Krejčí {tailleurs d'habits} nesměli sami provádět výšivky na oděvech.
+- typ: odstavec
+  de: |-
+    Les brodeurs soutinrent ainsi pendant tous les temps modernes le privilège de leur travail perfectionné d'ailleurs par les formes luxueuses du XVIe siècle. L'ouvrier n'obtenait que par une longue pratique l'habileté de main nécessaire; aussi devait-il rester dans les spécialités les plus
+  cs: |-
+    Vyšívači tak po celý novověk hájili výsadu své práce, kterou ostatně zdokonalily přepychové formy 16. století. Dělník {ouvrier} získával potřebnou zručnost jen dlouhou praxí; proto se musel držet specializací co
+- typ: odstavec
+  de: (1) Art. 25 de 1551, supprimé (art. 9 de 1648).
+  cs: (1) Čl. 25 z roku 1551, zrušený (čl. 9 z roku 1648).
+- typ: odstavec
+  de: |-
+    (2) Pour l'or nué et l'or brillant, voyez les articles 5 et 6 de 1551, pièce VI. L'or nué dont il est fréquemment question est, suivant Trévoux, aurum intextum, celui qui sur les extrémités est couvert de soie, de diverses couleurs, selon les nuances, pour le rendre plus gai.
+  cs: |-
+    (2) O stínovaném a lesklém zlatě viz články 5 a 6 z roku 1551, listina VI. Stínované zlato {or nué}, o němž je často řeč, je podle Trévouxe aurum intextum, tedy zlato, které je na koncích pokryto hedvábím různých barev podle odstínů, aby bylo veselejší.
+- typ: odstavec
+  de: |-
+    (3) Pour les brodeurs comme pour les passementiers il n'est question que d'or trait, en fils ou en petites lames, enroulé sur de la soie. Le meilleur était l'or de Chypre, imité ensuite à Gênes, à Lucques, à Milan. (De Laborde, Émaux, p. 410.) L'or de masse et de bassin, souvent cité dans nos textes, désigne un or de bonne qualité, mais ces expressions restent obscures et ne sont expliquées nulle part.
+  cs: |-
+    (3) U vyšívačů stejně jako u prýmkařů jde jen o tažené zlato {or trait}, v nitích nebo v drobných plíšcích {lames}, ovinuté kolem hedvábí. Nejlepší bylo kyperské zlato {or de Chypre}, později napodobované v Janově, Lucce a Miláně. (De Laborde, Émaux, p. 410.) Zlato „de masse“ a kotlové zlato {or de bassin}, často zmiňované v našich textech, označuje zlato dobré jakosti, tyto výrazy však zůstávají nejasné a nikde nejsou vysvětleny.
+- typ: odstavec
+  de: (4) Articles 15 et 16 de 1551; article 16 de 1567.
+  cs: (4) Články 15 a 16 z roku 1551; článek 16 z roku 1567.
+poznamky:
+- n: 1
+  text: Výčet vyšívačských technik a materiálů – rachures (šrafování, stínování rovnoběžnými stehy), lancés (prohozy, dlouhé ploché stehy volně položené po povrchu), taillures (aplikace z vystřižených kousků látky), couchés (kladené práce, kovové nitě položené na podklad a přichycené jemnými stehy), profilures (obrysy, lemování motivů šňůrkou). Přesné vymezení některých dobových výrazů je nejisté.
+- n: 2
+  text: Broderies d'uniforme – výšivky (odznaky, znaky a ozdoby kabátců a korouhví) jednotné pro všechny vojáky jedné setniny; o stejnokrojích v dnešním smyslu nelze v 16. století ještě mluvit.
+- n: 3
+  text: Égratigner (škrábat) – zdobit samet nebo atlas jemným nařezáváním či vyškrabováním vlasu do vzoru; égratigneurs-découpeurs se zabývali tímto zdobením a prostřihováním (découpure) látek.
+- n: 4
+  text: Řemeslníci „následující dvůr“ (artisans privilégiés suivant la Cour) – řemeslníci s výsadou královského dvora, kteří nepodléhali cechu a jeho přísežným.

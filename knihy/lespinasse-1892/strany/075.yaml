@@ -1,0 +1,53 @@
+id: '075'
+list: '75'
+strana: recto
+sken: 87
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: II. 1557, 17 août.
+  cs: II. 1557, 17. srpna.
+- typ: odstavec
+  de: |-
+    Statuts donnés par la Cour des monnaies aux tireurs, batteurs et écacheurs d'or et d'argent trait en 29 articles.
+  cs: |-
+    Stanovy {Statuts} o 29 článcích, které vydal mincovní soud {Cour des monnaies} tahačům, tepačům a zplošťovačům taženého zlata a stříbra {tireurs, batteurs et écacheurs d'or et d'argent trait}.
+- typ: odstavec
+  de: Statuts des tireurs d'or, 1720, p. 10. — Coll. Lamoignon, t. VII, fol. 646.
+  cs: Statuts des tireurs d'or, 1720, p. 10. — Coll. Lamoignon, t. VII, fol. 646.
+- typ: odstavec
+  de: |-
+    Sur la requeste presentée à la Cour, dès le quatorze mai dernier passé, par les tireurs et ecacheurs d'or et d'argent de ceste ville de Paris, batteurs d'or et d'argent trait, tendante à fin d'estre reglez suivant l'edit du Roy, du mois de mars mil cinq cens cinquante quatre (1), et qu'il fust par la Cour mis et donné reglement sur le fait dudit mestier; veu les lettres patentes du sept septembre mil cinq cens cinquante un qui approuvent certains articles..... l'edit du Roy fait au mois de janvier mil cinq cent cinquante un, contenant attribution de juridiction à la Cour de ceans, mesme sur ledit mestier de tireur d'or et d'argent, et après que lesdits tireurs d'or et d'argent, batteurs d'or et d'argent trait, autrement appelés ecacheurs, mandez pour cest effet, ont esté oys encore verballement au bureau de ladicte Cour....., ordonne que doresnavant, par manière de provision et jusques à ce que par le Roy y soit pourveu plus amplement, les articles cy après desclairés seront entretenus, gardez et observez selon leur forme et teneur, tant par lesdiz tireurs que batteurs et ecacheurs d'or et d'argent trait:
+  cs: |-
+    Na žádost, kterou soudu {Cour} podali již čtrnáctého května minulého tahači a zplošťovači zlata a stříbra {tireurs et ecacheurs d'or et d'argent} tohoto města Paříže, tepači taženého zlata a stříbra {batteurs d'or et d'argent trait}, a která směřovala k tomu, aby jejich řemeslo bylo upraveno podle královského ediktu {edit} z měsíce března tisícího pětistého padesátého čtvrtého (1) a aby jim soud vydal a stanovil řád {reglement} o záležitostech řečeného řemesla {mestier}; po shlédnutí patentní listiny {lettres patentes} ze sedmého září tisícího pětistého padesátého prvního, která schvaluje některé články…, [a] královského ediktu vydaného v měsíci lednu tisícího pětistého padesátého prvního, jenž přiznává zdejšímu soudu pravomoc i nad řečeným řemeslem tahače zlata a stříbra; a poté, co řečení tahači zlata a stříbra, tepači taženého zlata a stříbra, jinak zvaní zplošťovači, k tomu účelu předvolaní, byli ještě ústně vyslechnuti v úřadovně {bureau} řečeného soudu…, [soud] nařizuje, že napříště, prozatímně a dokud o tom král nerozhodne obšírněji, budou níže vyhlášené články zachovávány, dodržovány a plněny podle svého znění a obsahu, jak řečenými tahači, tak tepači a zplošťovači taženého zlata a stříbra:[^1]
+- typ: odstavec
+  de: |-
+    4 (2). Seront tenus lesdits jurez marquer ladite marchandise d'or et d'argent fin de la marque du fin, et la fausse marchandise et le faulx or ou argent, de la marque du faulx, afin qu'on puisse discerner le faulx du fin, et pour ce lesdits marchans aporteront leurs marchandises des qualitez susdites en la chambre du mestier, qui pour ce sera ordonnée. Lesquels jurez, gardes du mestier, feront leurs visitations bien et diligemment, appellez avec eulx un ou deux des huissiers de ladite Cour, si mestier est, et auxquels ladite Cour a enjoint d'accompagner lesdits maistres jurés pour cet effet, toutes et quantes fois qu'ils en seront requis.
+  cs: |-
+    4 (2). Řečení přísežní {jurez} budou povinni označovat řečené zboží z ryzího zlata a stříbra značkou ryzího {marque du fin} a nepravé zboží a nepravé zlato či stříbro značkou nepravého {marque du faulx}, aby bylo možné rozeznat nepravé od ryzího; a proto řečení kupci budou přinášet své zboží výše uvedených jakostí do komory řemesla {chambre du mestier}, která k tomu bude určena. Tito přísežní, strážci řemesla {gardes du mestier}, budou konat své prohlídky {visitations} dobře a pečlivě a v případě potřeby k sobě přiberou jednoho nebo dva soudní zřízence {huissiers} řečeného soudu, jimž řečený soud uložil, aby řečené přísežné mistry {maistres jurés} k tomu účelu doprovázeli, kdykoli o to budou požádáni.
+- typ: odstavec
+  de: |-
+    9 (3). ... ensemble les marques particulières des maistres dudit mestier seront enregistrées au greffe de ladicte Cour et empreintes en une table de cuivre qui pour ce faire sera mise audit greffe, comme est observé aux orfevres, pour à icelle avoir recours quand besoin sera.
+  cs: |-
+    9 (3). … spolu s tím budou vlastní značky mistrů řečeného řemesla zapsány v soudní kanceláři {greffe} řečeného soudu a vyraženy do měděné desky {table de cuivre}, která bude k tomu účelu uložena v řečené kanceláři, jak se to zachovává u zlatníků {orfevres}, aby ji bylo možné v případě potřeby nahlédnout [a porovnat].
+- typ: odstavec
+  de: |-
+    20. Que lesdits maistres ne pourront prendre aulcun apprentif pour apprendre ledit mestier, à moins de tems que de six ans, fors que les enfans des maistres
+  cs: |-
+    20. Že řečení mistři {maistres} nesmějí přijmout žádného učně {apprentif} k vyučení se řečenému řemeslu na kratší dobu než šest let, vyjma dětí {enfans} mistrů,
+- typ: odstavec
+  de: |-
+    (1) Édit de Henri II, sur les orfèvres, batteurs d'or, etc., de mars 1555 (n. s.) et aussi les pièces de 1543 et 1550 sur la Cour des monnaies. Ci-dessus p. 20 et suiv.
+  cs: |-
+    (1) Edikt Jindřicha II. o zlatnících, zlatotepcích {batteurs d'or} atd. z března 1555 (n. s., podle nového stylu) a rovněž listiny z let 1543 a 1550 o mincovním soudu. Viz výše s. 20 a násl.
+- typ: odstavec
+  de: (2) Les articles omis ici sont les mêmes que ceux des statuts précédents.
+  cs: (2) Zde vynechané články jsou stejné jako v předchozích stanovách.
+- typ: odstavec
+  de: (3) Fin de l'article 8 remplaçant la condition exigée par l'article 8 de 1551.
+  cs: (3) Konec článku 8, který nahrazuje podmínku stanovenou v článku 8 z roku 1551.
+poznamky:
+- n: 1
+  text: Data v listině jsou uvedena podle tehdejšího počítání let od Velikonoc (starý styl); proto edikt „z března 1554“ editor v pozn. (1) klade do března 1555 nového stylu. Edikt o pravomoci mincovního soudu z „ledna 1551“ uvádí editor v úvodu titulu (s. 68) pod datem leden 1550; rozdíl je v předloze. Strany 20 a násl. 2. svazku (zlatníci) nejsou do edice zařazeny.

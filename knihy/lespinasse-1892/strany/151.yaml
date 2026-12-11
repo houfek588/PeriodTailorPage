@@ -1,0 +1,51 @@
+id: '151'
+list: '151'
+strana: recto
+sken: 163
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    pour faire l'assiette et cotisation sur lesdits maistres. En tesmoing de ce, nous avons fait mectre a ces presentes le scel de la prevosté de Paris. Ce fut fait le mercredy 21e jour de febvrier, l'an mil cinq cens soixante quatre.
+  cs: |-
+    k provedení rozvrhu a vybrání příspěvků {assiette et cotisation} od řečených mistrů {maistres}. Na svědectví toho jsme k tomuto listu dali připojit pečeť pařížského prévôtství. Stalo se ve středu 21. dne měsíce února léta tisícího pětistého šedesátého čtvrtého.[^1]
+- typ: nadpis
+  uroven: 2
+  de: III. 1566, janvier.
+  cs: III. 1566, leden.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Charles IX, confirmant les statuts des passementiers, en 27 articles.
+  cs: |-
+    Patentní listina {lettres patentes} Karla IX., potvrzující stanovy {statuts} prýmkařů {passementiers} o 27 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., 2e cahier neuf, Y 85, fol. 95. — Coll. Lamoignon, t. VIII, fol. 234.
+  cs: |-
+    Arch. nat., 2e cahier neuf, Y 85, fol. 95. — Coll. Lamoignon, t. VIII, fol. 234.
+- typ: odstavec
+  de: |-
+    Charles, par la grace de Dieu, Roy de France, a tous presens et advenir, salut..... Le feu Roy Henry, nostre très honnoré seigneur et père, que Dieu absolve, auroit par ses lettres patentes en forme de chartres données a Villiers Cotterets au mois de mars 1558, pour le bien, utillité et commodité de la chose publicque, creé et erigé ledit estat et mestier de ouvriers et faiseurs de passements en nostredite ville de Paris, en estat de mestier juré, pour estre regi, pollicé, conduict et governé, ainsi que les autres mestiers jurez d'icelle ville, selon et ensuivant les statuts et articles d'ordonnances qui leur en auroient, par nostredit feu seigneur et père, esté conceddés et octroyés, dont la teneur ensuyt (1) :
+  cs: |-
+    Karel, z Boží milosti král francouzský, všem přítomným i budoucím pozdrav… Zesnulý král Jindřich, náš velmi ctěný pán a otec, jemuž Bůh odpusť, svou patentní listinou ve formě charty {en forme de chartres}, danou ve Villers-Cotterêts v měsíci březnu 1558, pro dobro, užitek a prospěch obecné věci zřídil a povýšil řečené řemeslo {estat et mestier} dělníků {ouvriers} a výrobců prýmků {passements} v našem řečeném městě Paříži na přísežné řemeslo {mestier juré}, aby bylo řízeno, podléhalo policejnímu dohledu, bylo vedeno a spravováno jako ostatní přísežná řemesla téhož města, podle stanov a článků nařízení {articles d'ordonnances}, které jim náš řečený zesnulý pán a otec udělil a povolil a jejichž znění následuje (1):
+- typ: odstavec
+  de: |-
+    18. Et quant aux poires, vases, olives et toutes sortes de boutons tant d'or, d'argent que de soye, seront tenus lesdits passementiers et leurs successeurs en iceluy estat et mestier, pour eviter aux abbus et malversations qui s'y seroient cy devant commises, faire doresnavant les molles d'iceulx vases, poires, olives et boutons, de cuir, carte et de drap, et non autrement, sur peine de confiscation des ouvraiges qui seront trouvés d'autres estoffes, et de dix livres parisis d'amende a applicquer, c'est assavoir, le tiers au Roy, ung autre tiers aux jurés dudit mestier et l'autre tiers a la boete des pauvres.
+  cs: |-
+    18. A pokud jde o „hrušky“ {poires}, „vázy“ {vases}, olivky {olives} a všechny druhy knoflíků {boutons} ze zlata, stříbra i hedvábí {soye}, budou řečení prýmkaři a jejich nástupci v tomto řemesle povinni, aby se předešlo zneužíváním a podvodům, jichž se v tom dříve dopouštěli, dělat napříště jádra {molles} těchto „váz“, „hrušek“, olivek a knoflíků z kůže, kartonu {carte} a sukna {drap}, a nikoli jinak, pod trestem zabavení {confiscation} výrobků {ouvraiges}, které budou shledány z jiných materiálů {estoffes}, a pokuty {amende} deseti pařížských liber {livres parisis}, která připadne takto: třetina {tiers} králi, druhá třetina přísežným {jurés} řečeného řemesla a zbylá třetina do pokladnice chudých {boete des pauvres}.
+- typ: odstavec
+  de: |-
+    Et lesquels statuts et ordonnances..... a eulx donnez et conceddez par feu nostredit seigneur et père, selon et ainsy qu'ils sont cy dessus par le mesme specifiez et desclairez..... approuvons par ces presentes pour estre doresnavant et par cy-après inviolablement gardés..... Donné a Moulins au mois de janvier, l'an de grace mil cinq cens soixante six et de nostre regne le sixiesme.
+  cs: |-
+    A tyto stanovy a nařízení {ordonnances}…, které jim dal a udělil náš řečený zesnulý pán a otec, tak jak jsou výše jím samým specifikovány a vyloženy… tímto listem schvalujeme, aby byly napříště a provždy neporušitelně zachovávány… Dáno v Moulins v měsíci lednu léta Páně tisícího pětistého šedesátého šestého, Naší vlády roku šestého.
+- typ: odstavec
+  de: |-
+    (1) Texte entièrement identique aux vingt-six articles de 1559, plus un article intercalé au n° 18 qui suit.
+  cs: |-
+    (1) Text je zcela shodný s dvaceti šesti články z roku 1559, navíc je v něm jako č. 18 vložen článek, který následuje.
+poznamky:
+- n: 1
+  text: |-
+    Rok 1564 je uveden podle starého stylu (rok začínal Velikonocemi); podle nového počítání jde o 21. února 1565, jak uvádí nadpis listiny – tento den byl skutečně středou (juliánský kalendář).

@@ -1,0 +1,53 @@
+id: '074'
+list: '74'
+strana: verso
+sken: 86
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    aussi que à leur reception ils payeront quarente sols parisis à nous, et auxdits jurés quarente sols parisis, sans aultres frais, sur les peines dessusdites.
+  cs: |-
+    rovněž, že při svém přijetí zaplatí čtyřicet pařížských sou {sols parisis} nám a čtyřicet pařížských sou řečeným přísežným {jurés}, bez dalších výloh, pod výše uvedenými tresty.
+- typ: odstavec
+  de: |-
+    23. Joyront les filles desdits maistres nées en loyal mariage, qui seront mariées auxdits compaignons, de pareils privilleiges que lesdites veufves.
+  cs: |-
+    23. Dcery řečených mistrů {maistres} zrozené v řádném manželství, které se provdají za řečené tovaryše {compaignons}, budou požívat stejných výsad {privilleiges} jako řečené vdovy.
+- typ: odstavec
+  de: |-
+    24. Que lesdits maistres ne pourront retirer ne bailler à besongner, ni substraire les serviteurs les uns des autres, sans avoir prealablement sçeu des maistres, lesquels lesdits serviteurs auront laissés, la cause pour laquelle ils auront delaissé leursdits maistres et se seront substraicts d'avec eulx, sur peine aux contrevenans de quatre livres parisis d'amende envers nous, applicables comme dessus, pour la première fois, et pour la seconde, de huit livres parisis d'amende, et la tierce d'estre privés dudit mestier.
+  cs: |-
+    24. Že řečení mistři nesmějí jeden druhému přetahovat, zaměstnávat ani odlákávat služebníky {serviteurs}, aniž se nejprve od mistrů, které tito služebníci opustili, dozvědí, z jakého důvodu své řečené mistry opustili a od nich odešli; pod pokutou {amende} pro přestupníky v náš prospěch, a to poprvé čtyř pařížských liber {livres parisis}, připadajících jako výše, podruhé osmi pařížských liber a potřetí pod trestem ztráty řečeného řemesla {mestier}.
+- typ: odstavec
+  de: |-
+    25. Que audit mestier ne seront aulcuns reçeus maistres qui ayent esté notés de justice, sans mandement special et rehabilitation de nous.
+  cs: |-
+    25. Že do řečeného řemesla nebude za mistra přijat nikdo, kdo byl soudně trestán {notés de justice}, bez zvláštního příkazu a rehabilitace od nás.
+- typ: odstavec
+  de: |-
+    26. Que lesdits maistres ne pourront semblablement tenir serviteur ni bailler à besongner à aulcuns compaignons dudit mestier qui semblablement ayent esté notés et repris de justice, sur peine de quarente sols parisis d'amende, applicables comme dessus.
+  cs: |-
+    26. Že řečení mistři rovněž nesmějí držet jako služebníka ani zaměstnávat žádné tovaryše řečeného řemesla, kteří byli rovněž soudně trestáni a stíháni, pod pokutou čtyřiceti pařížských sou, připadající jako výše.
+- typ: odstavec
+  de: |-
+    27. Que lesdits maistres seront tenus de donner à besongner aux compaignons dudit mestier, qui auront faict leur apprentissaige en ceste ville de Paris, premier que aux compaignons estrangiers, pour pareil pris que lesdits estrangiers, sur peine de quarante sols parisis d'amende envers nous.
+  cs: |-
+    27. Že řečení mistři budou povinni dávat práci tovaryšům řečeného řemesla, kteří se vyučili {faict leur apprentissaige} v tomto městě Paříži, dříve než tovaryšům cizím {estrangiers}, a to za stejnou mzdu jako řečeným cizím, pod pokutou čtyřiceti pařížských sou v náš prospěch.
+- typ: odstavec
+  de: |-
+    28. Que lesdits maistres ne pourront faire aulcunes assemblées, soit pour leurs affaires de leur mestier ou aultres, sanz l'auctorité et permission de nostre prevost de Paris.....
+  cs: |-
+    28. Že řečení mistři nesmějí pořádat žádná shromáždění {assemblées}, ať kvůli záležitostem svého řemesla, nebo jiným, bez souhlasu a povolení našeho pařížského prévôta {prevost de Paris} […]
+- typ: odstavec
+  de: |-
+    Henry, par la grace de Dieu, Roy de France..... suivant lesdits avis, avons lesdits articles cy-attachés ainsy faits sur ledit mestier de tireur d'or et d'argent trait, en nostredite ville de Paris, loués, confirmés, ratifiés et approuvés (1)..... Donné à Fontainebleau, au mois de septembre, l'an de grâce mil cinq cent cinquante et ung et de nostre regne le cinquiesme.
+  cs: |-
+    Jindřich, z Boží milosti král Francie… podle řečených dobrozdání jsme řečené připojené články {articles cy-attachés}, takto sepsané o řečeném řemesle tahače taženého zlata a stříbra {tireur d'or et d'argent trait} v našem řečeném městě Paříži, schválili, potvrdili, ratifikovali a stvrdili (1)… Dáno ve Fontainebleau v měsíci září léta Páně tisícího pětistého padesátého prvního a našeho panování pátého.
+- typ: odstavec
+  de: |-
+    (1) Les statuts de 1551 furent rapportés en 1557 par une nouvelle rédaction émanant de la Cour des monnaies qui prit les batteurs et autres ouvriers d'or sous sa juridiction directe. Le texte est le même sauf les mots «Châtelet et procureur général» remplacés par «la Cour des monnaies», et augmenté de quelques articles, 4, 9, 20, 21 et 26 à 29 que nous donnons ci-dessous.
+  cs: |-
+    (1) Stanovy {statuts} z roku 1551 byly roku 1557 nahrazeny {rapportés} novým zněním vydaným mincovním soudem {Cour des monnaies}, který vzal tepače {batteurs} a jiné dělníky zpracovávající zlato {ouvriers d'or} pod svou přímou pravomoc. Text je stejný, až na slova „Châtelet et procureur général“ (Châtelet a generální prokurátor), nahrazená slovy „la Cour des monnaies“ (mincovní soud), a je rozšířen o několik článků, 4, 9, 20, 21 a 26 až 29, které uvádíme níže.

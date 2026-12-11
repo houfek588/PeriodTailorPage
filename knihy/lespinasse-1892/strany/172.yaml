@@ -1,0 +1,58 @@
+id: '172'
+list: '172'
+strana: verso
+sken: 184
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: IV. 1483, 1er juillet.
+  cs: IV. 1483, 1. července.
+- typ: odstavec
+  de: Lettres du prévôt de Paris homologatives de quatre articles de statuts pour les brodeurs.
+  cs: Listina pařížského prévôta {prévôt de Paris}, kterou se schvalují čtyři články stanov {statuts} pro vyšívače {brodeurs}.
+- typ: odstavec
+  de: Arch. nat., Livre jaune petit, Y 5, fol. 10 et 166. — Coll. Lamoignon, t. V, fol. 40.
+  cs: Arch. nat., Livre jaune petit, Y 5, fol. 10 et 166. — Coll. Lamoignon, t. V, fol. 40.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces presentes lettres verront, Jacques d'Estouteville, garde de la prevosté de Paris..... Les maistres et jurez brodeurs nous ont presenté quatre articles, desquels la teneur s'ensuit:
+  cs: |-
+    Všem, kdo tento list uvidí, Jacques d'Estouteville, správce pařížského prévôtství {garde de la prevosté de Paris}..... Mistři {maistres} a přísežní {jurez} vyšívači nám předložili čtyři články, jejichž znění následuje:
+- typ: odstavec
+  de: |-
+    1. Premierement, qu'il soit permis a chascun maistre brodeur, a Paris, de pouvoir user d'or de bassin, pourveu que l'ouvraige qu'ils en feront soit bien et deuement faicte et qu'il n'y ait faulces estoffes esditz ouvraiges, ad ce que ung chascun et mesmement ceus des villaiges d'icy a l'entour qui feront faire et acheteront chasubles, chappes et autres ouvraiges dudict mestier faites dudit or, n'en puissent avoir meilleur marché.
+  cs: |-
+    1. Předně, aby bylo každému mistru vyšívači v Paříži dovoleno užívat zlata zvaného „de bassin“ {or de bassin}[^1], pokud dílo, které z něho zhotoví, bude dobře a řádně provedeno a v těchto dílech nebudou nepravé materiály {faulces estoffes}; a to proto, aby každý, a zvláště lidé ze zdejších okolních vesnic, kteří si dají zhotovit nebo koupí kasule {chasubles}, pluviály {chappes}[^2] a jiná díla uvedeného řemesla {mestier} zhotovená z tohoto zlata, je nemohli [jinde] pořídit levněji[^3].
+- typ: odstavec
+  de: |-
+    2. Item, que au lieu de l'amende de deux sols parisis qui est en l'ancienne ordonnance contre les compagnons qui vont besongner ailleurs et en appert que sur les maistres, c'est assavoir en chambre, il vous plaise augmenter ladite amende et la mectre a dix sols parisis, afin que lesdits compaignons soyent plus enclins de entretenir ladite ordonnance.
+  cs: |-
+    2. Dále, abyste místo pokuty {amende} dvou pařížských sou {sols parisis}, kterou stanoví staré nařízení {ordonnance} proti tovaryšům {compagnons}, kteří chodí pracovat jinam, a to zjevně mimo dílny mistrů, totiž po soukromých světnicích {en chambre}[^5], ráčil tuto pokutu zvýšit a stanovit na deset pařížských sou, aby tovaryši byli ochotnější uvedené nařízení dodržovat.
+- typ: odstavec
+  de: |-
+    3. Item, soit deffendu a tous marchans forains qui amèneront en ceste ville de Paris aucunes marchandises foraines de broderie, qu'ils ne la puissent vendre ni exposer en vente, sanz ce que premièrement elle soit veue et visitée par les jurez dudit mestier, sur peine d'amende arbitraire; et les faultes que l'en trouvera esdits ouvraiges, en facent lesdits jurez leur rapport pour au seurplus pugnir les delinquans selon l'exigence du cas.
+  cs: |-
+    3. Dále, ať je zakázáno všem přespolním kupcům {marchans forains}, kteří přivezou do tohoto města Paříže jakékoli přespolní vyšívané zboží {marchandises foraines de broderie}, aby je prodávali nebo vystavovali na prodej dříve, než je přísežní uvedeného řemesla prohlédnou a ohledají {visitée}, pod trestem pokuty podle uvážení {amende arbitraire}; a o vadách, které se v těchto dílech najdou, ať přísežní podají zprávu, aby byli provinilci dále potrestáni podle povahy případu.
+- typ: odstavec
+  de: |-
+    4. Item, ordonner estre permis auxdits maistres brodeurs de pouvoir tenir doresnavant deux apprantis, au lieu de ce qu'ils n'en pouvoient tenir ne avoir par avant huy, selon les anciennes ordonnances, que chascun ung; pourveu que iceulx deux apprentis ne seront que six ans apprentis chascun d'iceux, jaçoit que par eurdite ancienne ordonnance un apprantiz deust estre huit ans apprentiz.....
+  cs: |-
+    4. Dále, ať se nařídí, že uvedení mistři vyšívači smějí napříště držet dva učně {apprantis}, místo toho, že podle starých nařízení dosud každý směl držet a mít jen jednoho; avšak s výhradou, že každý z těchto dvou učňů bude učněm jen šest let, ačkoli podle jejich[^4] starého nařízení měl být učeň učněm osm let.....
+- typ: odstavec
+  de: |-
+    Ce fut fait le mardy, premier jour de juillet, l'an mil quatre cens quatre-vingts et trois.
+  cs: |-
+    Stalo se v úterý prvního dne měsíce července léta tisícího čtyřstého osmdesátého třetího.
+poznamky:
+- n: 1
+  text: Or de bassin – jeden z druhů zlaté nitě, které rozlišují stanovy vyšívačů (vedle or fin, or de Paris, or de masse, or nué); šlo patrně o levnější, nízkoryzí nebo nepravé zlato (srov. bassin – mosaz, mosazná pánev). Stanovy z roku 1551 (s. 175) o něm říkají, že „má víc těla“ (je tužší) než or de masse. Přesný význam není jistý, proto se termín ponechává v původní podobě.
+- n: 2
+  text: Chappe (chape) – pluviál, liturgický plášť kněze ve tvaru půlkruhu, sepnutý na prsou, se zdobeným pruhem (orfrojem) a štítkem na zádech; spolu s kasulemi (chasubles) a dalmatikami (tuniques) hlavní výrobek vyšívačů a výrobců kasulí.
+- n: 3
+  text: Doslova „aby si z toho nemohli pořídit lepší koupi“; smysl je patrně ten, že levnější zlato umožní pařížským mistrům konkurovat cenou, takže zákazníci nebudou hledat levnější zboží jinde. Výklad není jistý.
+- n: 4
+  text: V tisku chybou „eurdite“ místo „leurdite“ (jejich uvedené) – písmeno l v sazbě vypadlo; v originále ponecháno podle tisku.
+- n: 5
+  text: Práce „en chambre“ (ve světnici) – tovaryš pracoval na vlastní pěst ve svém bytě pro zákazníky nebo pro jiné, mimo dílnu a dohled mistra; cechy ji zakazovaly a postihovaly. Výraz „en appert“ znamená „zjevně, veřejně“.

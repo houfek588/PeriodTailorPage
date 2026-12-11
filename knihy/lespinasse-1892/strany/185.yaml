@@ -1,0 +1,63 @@
+id: '185'
+list: '185'
+strana: recto
+sken: 197
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Lettres du Roi portant confirmation des statuts, 14 août 1704. Enregistrement au Parlement le 30 juin 1718.
+  cs: |-
+    Listina krále {Lettres du Roi}, kterou se potvrzují stanovy {statuts}, 14. srpna 1704. Zápis v parlamentu 30. června 1718.
+- typ: nadpis
+  uroven: 2
+  de: X. 1784, 5 août.
+  cs: X. 1784, 5. srpna.
+- typ: odstavec
+  de: |-
+    Lettres patentes du Roi portant suppression de la communauté des maîtres passementiers brodeurs (1) et prescrivant leur réunion au corps des marchands fabricants tissutiers-rubaniers de Paris.
+  cs: |-
+    Patentní listina krále {Lettres patentes du Roi}, kterou se ruší cech {communauté} mistrů prýmkařů-vyšívačů {maîtres passementiers brodeurs} (1) a nařizuje se jejich připojení ke sboru {corps} kupců-výrobců páskařů a stužkařů {marchands fabricants tissutiers-rubaniers} v Paříži.
+- typ: odstavec
+  de: Arch. nat., Coll. Rondonneau, AD, XI, 14, pièce 36, impr.
+  cs: Arch. nat., Coll. Rondonneau, AD, XI, 14, pièce 36, impr.
+- typ: odstavec
+  de: |-
+    Louis, par la grace de Dieu, roi de France et de Navarre, a nos amés et feaux conseillers les gens tenant nostre cour de Parlement à Paris, salut. En créant par notre édit d'aout 1776 de nouveaux corps et communautés (2) dans notre bonne ville de Paris et en réunissant les communautés d'arts et metiers qui avoient le plus de rapport entre elles, nous avons eu pour objet de donner plus de liberté et d'activité au commerce. Notre intention a toujours été de former de nouvelles réunions, à mesure qu'elles nous seroient demandées, et qu'elles nous paroitroient utiles, et nous avons déjà réalisé nos vues, en partie, à l'egard des orfèvres et des lapidaires de notre bonne ville de Paris, que nous avons réunis, par notre déclaration du 17 mars 1781 (3); le corps des fabricans d'etoffes, tissutiers, rubaniers de ladite ville nous a depuis representé, par différents memoires, l'utilité qu'il y auroit pour le bien public et celui du commerce de réunir à ce corps la communauté des passementiers brodeurs, attendu la grande analogie qui se rencontre sur une infinité d'objets entre ces deux communautés; et après avoir fait examiner cette demande en notre conseil, ensemble les mémoires des passementiers brodeurs, nous avons cru devoir supprimer cette communauté et la réunir avec le corps des fabricans d'étoffes. En ordonnant cette réunion qui est parfaitement conforme à nos vues, nous n'y voyons que le bien des membres des deux
+  cs: |-
+    Ludvík, z Boží milosti král Francie a Navarry, našim milým a věrným radům, osobám zasedajícím v našem parlamentním soudu v Paříži, pozdrav. Když jsme naším ediktem {édit} ze srpna 1776 zřizovali v našem dobrém městě Paříži nové sbory a cechy {corps et communautés} (2) a spojovali cechy umění a řemesel {arts et metiers}, které k sobě měly nejblíže, bylo naším cílem dát obchodu více svobody a činorodosti. Vždy jsme zamýšleli vytvářet nová spojení, jakmile o ně budeme požádáni a jakmile se nám budou jevit užitečná, a své záměry jsme již zčásti uskutečnili u zlatníků {orfèvres} a brusičů drahokamů {lapidaires} našeho dobrého města Paříže, které jsme spojili svou deklarací {déclaration} ze 17. března 1781 (3); sbor výrobců látek, páskařů {tissutiers} a stužkařů {rubaniers} uvedeného města nám od té doby v různých podáních {memoires} vylíčil, jak užitečné by pro obecné blaho i pro obchod bylo připojit k tomuto sboru cech prýmkařů-vyšívačů {passementiers brodeurs}, vzhledem k velké příbuznosti, jaká mezi oběma cechy panuje v nesčetných věcech; a když jsme tuto žádost spolu s podáními prýmkařů-vyšívačů dali přezkoumat v naší radě, usoudili jsme, že je třeba tento cech zrušit a spojit jej se sborem výrobců látek. Když nařizujeme toto spojení, které zcela odpovídá našim záměrům, nevidíme v něm nic než prospěch členů obou
+- typ: odstavec
+  de: |-
+    filles de maistres brodeurs.» (Coll. Rondonneau, AD, XI, 14, pièce 27, impr.)
+  cs: |-
+    dcerám mistrů vyšívačů.“ (Coll. Rondonneau, AD, XI, 14, pièce 27, impr.)
+- typ: odstavec
+  de: |-
+    1745, 22 mai. — Arrêt du Conseil portant union aux brodeurs de sept offices d'inspecteurs contrôleurs moyennant le prix de 7,000 livres. (Coll. Lamoignon, t. XXXVI, fol. 300.)
+  cs: |-
+    1745, 22. května. — Nález královské rady {Arrêt du Conseil}, kterým se k [cechu] vyšívačů připojuje sedm úřadů inspektorů-kontrolorů {offices d'inspecteurs contrôleurs} za cenu 7 000 liber {livres}. (Coll. Lamoignon, t. XXXVI, fol. 300.)
+- typ: odstavec
+  de: |-
+    1748, 15 octobre. — Arrêt du Conseil portant règlement pour l'administration des deniers communs et la reddition des comptes des jurés brodeurs. (Ibid., t. XXXVIII, fol. 475.)
+  cs: |-
+    1748, 15. října. — Nález královské rady obsahující řád {règlement} o správě společných peněz a o skládání účtů přísežných {jurés} vyšívačů. (Ibid., t. XXXVIII, fol. 475.)
+- typ: odstavec
+  de: |-
+    1757, 31 juillet. — Arrêt du Conseil qui ordonne, à l'encontre de l'article 4 des statuts du 28 janvier 1699, que les maîtres brodeurs pourront obliger un apprenti pour six ans, sans avoir égard aux prohibitions dudit article 4, et en prendre un nouveau, la dernière année de l'engagement; les brevets seront passés et enregistrés devant les jurés. (Coll. Rondonneau, AD, XI, 14, p. 34.)
+  cs: |-
+    1757, 31. července. — Nález královské rady, který navzdory článku 4 stanov z 28. ledna 1699[^1] nařizuje, že mistři vyšívači smějí zavázat učně {apprenti} na šest let bez ohledu na zákazy uvedeného článku 4 a v posledním roce jeho závazku přijmout nového; učební smlouvy {brevets} budou uzavírány a zapisovány před přísežnými. (Coll. Rondonneau, AD, XI, 14, p. 34.)
+- typ: odstavec
+  de: |-
+    (1) Les brodeurs passementiers-boutonniers formaient, dans le tableau de 1776, la sixième communauté réorganisée qui unissait déjà ces deux métiers importants.
+  cs: |-
+    (1) Vyšívači, prýmkaři a knoflíkáři {brodeurs passementiers-boutonniers} tvořili v seznamu z roku 1776 šestý reorganizovaný cech, který již spojoval tato dvě významná řemesla.
+- typ: odstavec
+  de: (2) T. I, pièce LXII, p. 175.
+  cs: (2) T. I, pièce LXII, p. 175.
+- typ: odstavec
+  de: (3) Ci-dessus, p. 90.
+  cs: (3) Viz výše, s. 90.
+poznamky:
+- n: 1
+  text: Tak v tisku; článek 4 o počtu učňů obsahují stanovy potvrzené roku 1704 (s. 180–181). Datum 28. ledna 1699 se týká patrně dřívějšího znění téhož předpisu, nebo jde o chybu předlohy.

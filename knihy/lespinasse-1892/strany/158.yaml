@@ -1,0 +1,83 @@
+id: '158'
+list: '158'
+strana: verso
+sken: 170
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    toutes sortes de moules à boutons, comme glands, poires, vases, pommes, olives, coulans, plats et chevilles, emerillons, molettes et tous autres moules qui se font tant à l'arçon qu'au rouet servant à leur mestier.
+  cs: |-
+    vyrábět všechny druhy jader knoflíků {moules à boutons}, jako jsou žaludy {glands}, hrušky, vázy, jablka, olivky, posuvné knoflíky {coulans}, ploché [jádra] a kolíčky {chevilles}, obrtlíky, kolečka a všechna jiná jádra, která se zhotovují jak na smyčcovém soustruhu {à l'arçon}[^1], tak na kolovratu {rouet} a slouží jejich řemeslu {mestier}.
+- typ: odstavec
+  de: |-
+    34. Pourront aussy lesdits passementiers boutonniers employer, pour faire leurs ouvrages, toutes sortes d'etoffes d'or et d'argent, tant fin que faux, de soye, fleuret, filozelle, fil, laine, coton, crin, cheveux, fer, cuivre, laton, baleine, fer blanc, bois, pailles, tarq, verres, gets, email, parchemin, velin brodé enluminé et doré, tocques, taffetas, pourvu que le faux ne soit meslé avec le fin, suivant la disposition des articles cy dessus.
+  cs: |-
+    34. Řečení prýmkaři {passementiers} a knoflíkáři {boutonniers} smějí rovněž ke zhotovování svých výrobků užívat všech druhů materiálů {etoffes} ze zlata a stříbra, ryzího i nepravého, z hedvábí {soye}, floretu {fleuret}, filozelu {filozelle}[^2], nití, vlny, bavlny, žíní, vlasů, železa, mědi, mosazi {laton}, kostice {baleine}, bílého plechu, dřeva, slámy, slídy {tarq}, skla, gagátu {gets}, smaltu, pergamenu, vyšívaného, iluminovaného a zlaceného velinu, tocques {tocques}[^3] a taftu {taffetas}, pokud nepravé nebude smíšeno s ryzím, podle ustanovení výše uvedených článků.
+- typ: odstavec
+  de: |-
+    35. Lesdits maitres passementiers boutonniers enjoliveurs pourront, pour faire leurs ouvrages et enjolivemens, se servir de toutes sortes d'outils, machines et engins, à l'exception seulement de la haute et basse lisse, la marche, la peigne, la tire et la navette (1).
+  cs: |-
+    35. Řečení mistři {maitres} prýmkaři, knoflíkáři a zdobníci {enjoliveurs} smějí ke zhotovování svých výrobků a ozdob užívat všech druhů nástrojů, strojů a zařízení s jedinou výjimkou vysokého a nízkého stavu {haute et basse lisse}, šlapadla {marche}, paprsku {peigne}, tahu {tire} a člunku {navette}[^4] (1).
+- typ: odstavec
+  de: |-
+    39. Ne pourront pareillement les maitres dudit metier porter aux toises leurs ouvrages qu'au prealable ils ne les ayent fait voir et visiter par lesdits jurez, sous pareilles peines de confiscations et de seize livres parisis d'amende (2).
+  cs: |-
+    39. Mistři řečeného řemesla {metier} rovněž nesmějí nosit své výrobky k měření sáhem {aux toises}[^5] dříve, než je dají ukázat řečeným přísežným {jurez} a dají jim je prohlédnout, pod stejnými tresty zabavení {confiscations} a pokuty {amende} šestnácti pařížských liber {livres parisis} (2).
+- typ: odstavec
+  de: |-
+    41. Lesdits jurés sortant de charge seront tenus de rendre compte de la recette et depense qu'ils auront faictes pour la communauté, pendant le temps de leur jurande, et ce quinze jours après qu'ils seront sortis de charge; lesquels comptes seront rendus en laditte chambre commune, en la presence des jurez en charge et de tous les anciens bacheliers de jurande, comme il est accoutumé.
+  cs: |-
+    41. Řečení přísežní odcházející z úřadu budou povinni složit účty z příjmů a výdajů, které po dobu svého přísežného úřadu {jurande} pro cech {communauté} vykonali, a to patnáct dní poté, co z úřadu odejdou; tyto účty budou složeny v řečené společné síni {chambre commune} za přítomnosti úřadujících přísežných a všech starších bakalářů přísežného úřadu {anciens bacheliers de jurande}, jak je zvykem.
+- typ: odstavec
+  de: |-
+    42. Pour la conservation de la confrairie dudit mestier, instituée en l'honneur de saint Louis, il y aura toujours en charge quatre maistres de confrairie, dont deux seront eslus et changés, par chacune année, dans la chapelle de ladite confrairie, le lendemain de la feste dudit saint Louis, après la messe des trepassés, et ce à la pluralité des voix des maistres qui auront assisté audit service et seront presens, lesquelles voix seront recueillies par le chapelain de ladite confrairie, selon l'usage ordinaire; et à l'instant seront tenus lesdits nouveaux maistres de confrairie qui auront esté eslus d'accepter ladite charge et signer leur acceptation sur le registre de laditte confrairie; et quinze jours après que lesdits maistres de confrairie seront sortis de charge, ils rendront compte de leur administration dans laditte chambre commune, en la presence des jurez et maistres de confrairie en charge et des anciens bacheliers tant de jurande que de confrairie (3).
+  cs: |-
+    42. K zachování bratrstva {confrairie} řečeného řemesla, založeného ke cti svatého Ludvíka, budou vždy v úřadě čtyři mistři bratrstva {maistres de confrairie}, z nichž dva budou každoročně voleni a vyměňováni v kapli řečeného bratrstva nazítří po svátku řečeného svatého Ludvíka[^6], po zádušní mši, a to většinou hlasů mistrů, kteří se řečené bohoslužby zúčastní a budou přítomni; tyto hlasy sebere kaplan řečeného bratrstva podle obvyklého zvyku. Nově zvolení mistři bratrstva budou povinni ihned řečený úřad přijmout a své přijetí podepsat v rejstříku {registre} řečeného bratrstva; a patnáct dní poté, co řečení mistři bratrstva odejdou z úřadu, složí v řečené společné síni účty ze své správy za přítomnosti úřadujících přísežných a mistrů bratrstva a starších bakalářů jak přísežného úřadu, tak bratrstva (3).
+- typ: odstavec
+  de: |-
+    Louis, par la grace de Dieu, Roy de France et de Navarre..... pour d'autant
+  cs: |-
+    Ludvík, z Boží milosti král Francie a Navarry… Abychom tím spíše
+- typ: odstavec
+  de: |-
+    (1) 36. Les maîtres des faubourgs présenteront leurs marchandises à la chambre du métier pour être visitées par les jurés.
+  cs: |-
+    (1) 36. Mistři z předměstí {faubourgs} budou předkládat své zboží v síni řemesla, aby je přísežní prohlédli {visitées}.
+- typ: odstavec
+  de: |-
+    37. Même règlement pour les marchandises des forains, prescrivant le lotissement entre les maîtres ou la vente (art. 19 de 1559).
+  cs: |-
+    37. Týž řád {règlement} pro zboží přespolních {forains}, který předepisuje jeho rozdělení mezi mistry losem {lotissement}[^7] nebo prodej (čl. 19 z roku 1559).
+- typ: odstavec
+  de: |-
+    38. Prescription sur les chômages et défense d'avoir deux ouvroirs pour un seul maître (art. 22).
+  cs: |-
+    38. Předpis o dnech pracovního klidu {chômages} a zákaz, aby jeden mistr měl dvě dílny {ouvroirs} (čl. 22).
+- typ: odstavec
+  de: |-
+    (2) 40. Les procès seront faits par les jurés avec le consentement des anciens bacheliers (art. 20).
+  cs: |-
+    (2) 40. Soudní spory budou vést přísežní se souhlasem starších bakalářů {anciens bacheliers} (čl. 20).
+- typ: odstavec
+  de: |-
+    (3) 43-44. Quatre jurés, élus deux par an le mardi après la Chandeleur, par les anciens jurés et les trois classes, anciens, modernes et jeunes maîtres.
+  cs: |-
+    (3) 43–44. Čtyři přísežní; každý rok se volí dva, v úterý po Hromnicích {Chandeleur}, a volí je bývalí přísežní a tři třídy mistrů: starší, střední {modernes} a mladší.
+poznamky:
+- n: 1
+  text: À l'arçon – na soustruhu poháněném smyčcem (lučkem, arçon), jímž se soustružily dřevěná jádra (formy) knoflíků; ty se pak potahovaly nebo opřádaly hedvábím či kovovou nití.
+- n: 2
+  text: Fleuret (floret) a filozelle (filozel) – podřadné druhy hedvábí spředené z odpadu a ze zámotků, které nebylo možné odvíjet.
+- n: 3
+  text: Tarq je patrně talc (slída, užívaná na lesklé ozdoby), gets = jais (gagát, černé lesklé sklo nebo uhlí na korálky). Význam slova tocques je nejasný (snad lehká lesklá látka nebo kovová fólie); ponecháno v původní podobě.
+- n: 4
+  text: Vyloučeny jsou části tkalcovského stavu (vysoký a nízký stav, šlapadlo, paprsek, tah vzorovacího stavu a člunek) – tkaní bylo vyhrazeno tkalcům a stužkařům; prýmkaři a knoflíkáři směli pracovat jen ručně a na kolovratu.
+- n: 5
+  text: „Porter aux toises“ – doslova „nosit k sáhům“ (toise = sáh, asi 1,95 m); smysl je nejasný, snad jde o měření a oceňování zboží před prodejem, nebo o tiskovou chybu za „aux foires“ (na trhy). Sken čtení „toises“ potvrzuje.
+- n: 6
+  text: Svátek svatého Ludvíka (Ludvíka IX.) je 25. srpna; volba se tedy konala 26. srpna.
+- n: 7
+  text: Lotissement – rozdělení zboží přivezeného přespolním kupcem mezi mistry cechu losem, aby se nákupu mohli účastnit všichni rovným dílem.

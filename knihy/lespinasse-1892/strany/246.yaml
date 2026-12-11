@@ -1,0 +1,58 @@
+id: '246'
+list: '246'
+strana: verso
+sken: 260
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    26. Item, que nuls ne nulle soit si hardiz de faire ne de faire faire, de vendre ne de acheter auloyeres, c'est assavoir du pris de dix sols en amont ou premier achat, que elle ne soit toute fourrée dedenz et dehors de fourreure neuve, et que lesdictes auloyères soient garnies et estoffées de bon or ou de fine soye, et que les tourés (1) soient de fer ou de cuivre sans laton, et s'il avenoit que il y eust orfaverie avec fines pelles, que ladicte orfaverie soit d'argent et qui n'y ait adjoint avecques les fines pelles cuivre ne laton, ne pelles blanches fausses; et celui sur qui il sera trouvé paiera douze sols d'amende, et si sera la pièce de euvre coupée.
+  cs: |-
+    26. Dále, aby se nikdo, muž ani žena, neopovážil zhotovovat ani dávat zhotovovat, prodávat ani kupovat tobolky {auloyeres} v ceně deseti sou {sols} a výše při prvním nákupu, které by nebyly celé podšité uvnitř i zvenku novou podšívkou {fourreure}; a aby řečené tobolky byly opatřeny a vybaveny dobrým zlatem nebo jemným hedvábím {soye} a aby kroužky {tourés}[^1] (1) byly ze železa nebo z mědi bez mosazi {laton}; a stalo-li by se, že by na nich byla zlatnická práce {orfaverie} s pravými perlami, aby ta zlatnická práce byla stříbrná a aby k pravým perlám nebyla přidána měď ani mosaz ani falešné bílé perly. Ten, u koho se [takové zboží] najde, zaplatí dvanáct sou pokuty {amende} a kus výrobku bude rozstříhán.
+- typ: odstavec
+  de: |-
+    27. Item, que nuls ne nulle ne soit si hardiz de faire ne de faire faire, de vendre ne d'acheter aulouyeres (2) du pris de dix sols en aval que elles ne soient fourrées dedenz et dehors. C'est assavoir, jusques au fons et tout d'une suite, et qu'il n'y ait nuls boutons de fil ne nul tourez de laton; et qui fera le contraire, la pièce de euvre sera coupée, et si paiera douze sols d'amende.
+  cs: |-
+    27. Dále, aby se nikdo, muž ani žena, neopovážil zhotovovat ani dávat zhotovovat, prodávat ani kupovat tobolky {aulouyeres} (2) v ceně pod deset sou, které by nebyly podšité uvnitř i zvenku, totiž až ke dnu a v jednom kuse, a aby na nich nebyly žádné knoflíky z nití {boutons de fil} ani žádné mosazné kroužky. Kdo by jednal proti tomu, tomu bude kus výrobku rozstříhán a zaplatí dvanáct sou pokuty.
+- typ: odstavec
+  de: |-
+    28. Item, que nuls ne nulle ne soit si hardis de faire ne de faire faire, de vendre ne d'acheter bourses à or et sanz or, du pris de huit sols en amont du premier achat, que lesdictes bourses ne soient garnies de fine soye ou d'or ou d'argent, et fourrées jusques au fonz de neuve fourreure, et se il avenoit que lesdictes bourses feussent garnies de pelles fines, que avecques les fines pelles n'ait adjoint nulle fausse pelle blanche, ne de cuivre ne de laton; et que les bourses au-dessouz du pris dessusdit soient toutes fourrées jusques au font, et les autres garnisons soient de soye ou de ce que il yst de la soye, sanz bourre et sanz coton et sanz fil apparant dehors; et qui fera le contraire, il paiera douze sols d'amende, et si sera la piece de l'euvre coupée.
+  cs: |-
+    28. Dále, aby se nikdo, muž ani žena, neopovážil zhotovovat ani dávat zhotovovat, prodávat ani kupovat měšce {bourses} se zlatem i bez zlata v ceně osmi sou a výše při prvním nákupu, které by nebyly vybaveny jemným hedvábím, zlatem nebo stříbrem a podšity až ke dnu novou podšívkou; a stalo-li by se, že by řečené měšce byly zdobeny pravými perlami, aby k pravým perlám nebyla přidána žádná falešná bílá perla ani [ozdoba] z mědi či z mosazi. Měšce pod výše uvedenou cenou ať jsou celé podšité až ke dnu a ostatní výbava {garnisons} ať je z hedvábí nebo z toho, co z hedvábí pochází, bez cupaniny {bourre}, bez bavlny {coton} a bez nitě {fil} viditelné zvenku. Kdo by jednal proti tomu, zaplatí dvanáct sou pokuty a kus výrobku bude rozstříhán.
+- typ: odstavec
+  de: |-
+    29. Item, que nuls ne nulle ne soit si hardis de faire ne de faire faire, ne d'acheter alouyeres brodées, ne bourses brodées, ne sarrazinoise, où il y ayt ou corps point d'or de Lusque, ne point d'or meslé l'un avecques l'autre; et qui sera trouvé faisant le contraire, la pièce de euvre luy sera couppée, et si paiera douze sols d'amende.
+  cs: |-
+    29. Dále, aby se nikdo, muž ani žena, neopovážil zhotovovat ani dávat zhotovovat ani kupovat vyšívané tobolky, vyšívané měšce ani sarazénskou práci {sarrazinoise}[^2], v jejichž těle by bylo jakékoli lucké zlato {or de Lusque} nebo zlato jednoho druhu smíšené s druhým. Kdo by byl přistižen, že jedná proti tomu, tomu bude kus výrobku rozstříhán a zaplatí dvanáct sou pokuty.
+- typ: odstavec
+  de: |-
+    30. Item, que nuls transmontains qui aient franchise de bourgeoisie en la Ville de Paris ne soient si hardis de recepter, ne de hebergier ou faire hebergier nulles marchandises, lesquelles marchandises soient aux personnes qui doivent les deniers de la livre au Roy nostre sire; et qui fera le contraire, il sera en la merci du Roy, de corps et d'avoir.
+  cs: |-
+    30. Dále, aby se žádní zaalpští [kupci] {transmontains}[^3], kteří mají ve městě Paříži měšťanskou svobodu {franchise de bourgeoisie}, neopovážili přechovávat ani ukládat či dávat ukládat jakékoli zboží, které patří osobám povinným platit králi, našemu pánu, denáry z libry {deniers de la livre}[^4]. Kdo by jednal proti tomu, propadne na milost a nemilost krále na těle i na statku.
+- typ: odstavec
+  de: |-
+    31. Item, que nuls marcheans ne puissent vendre nuls cendaulz ne samiz vermaulz, se il ne sont tainz en grainne; et qui fera le contraire, il sera en la merci du Roy nostre sire, et si paiera au mestier cinq sols pour pièce.
+  cs: |-
+    31. Dále, aby žádní kupci nesměli prodávat žádné červené cendály {cendaulz} ani samity {samiz}, nejsou-li barveny červcem {grainne}[^5]. Kdo by jednal proti tomu, propadne na milost a nemilost krále, našeho pána, a zaplatí řemeslu {mestier} pět sou za kus.
+- typ: odstavec
+  de: |-
+    (1) Les tourets étaient une pièce de la coiffure des femmes. «Cueuvrechiefs, gorgières, tourez et autres atours pour le chief de madicte dame.» (Comptes de l'argenterie, t. I, p. 293.)
+  cs: |-
+    (1) Tourety byly součástí ženského účesu. „Pokrývky hlavy {cueuvrechiefs}, podbradníky {gorgières}, tourety a jiné ozdoby na hlavu mé řečené paní.“ (Comptes de l'argenterie, t. I, p. 293.)
+- typ: odstavec
+  de: |-
+    (2) Auloyères, aloyères, sorte de sac ou gibecière en riches étoffes, velours, samit, etc. «pour quatre aloyères brodées, de veluiau, 40 sols pièce». (Comptes de l'argenterie, t. I, p. 66.)
+  cs: |-
+    (2) Auloyères, aloyères – druh váčku nebo tobolky {gibecière} z drahých látek, sametu, samitu atd.: „za čtyři vyšívané tobolky ze sametu {veluiau}, 40 sou za kus“. (Comptes de l'argenterie, t. I, p. 66.)
+poznamky:
+- n: 1
+  text: Vysvětlení editora (pozn. 1) se týká tourets jako součásti čelenky či účesu; u tobolek, kde mají být „ze železa nebo z mědi bez mosazi“, jde spíše o kovové kroužky nebo otočná očka, na nichž tobolka visela (touret = kroužek, otočný článek). Překlad proto volí „kroužky“.
+- n: 2
+  text: Sarrazinoise (sarazénská) – tobolka či měšec zdobený „sarazénskou“, tj. orientální prací (vyšívané nebo tkané vzory po východním způsobu); srov. sarazénské koberce (tapis sarrasinois) v titulu o čalounících.
+- n: 3
+  text: Transmontains (oultremontains) – kupci „zpoza hor“, tj. zaalpští, především italští (lombardští) obchodníci, kteří v Paříži ovládali obchod s hedvábím a drahým zbožím.
+- n: 4
+  text: Deniers de la livre (denier pour livre) – královská dávka z prodeje, kterou platili cizí kupci z každé libry obratu. Článek brání měšťanům italského původu, aby zboží cizinců přechovávali a umožnili jim tak dávce uniknout.
+- n: 5
+  text: Graine (grainne) – kermes, červec dubový, nejdražší červené barvivo středověku. Cendal je lehká hedvábná tkanina podobná taftu, samit těžká hedvábná látka v keprové vazbě; „vermaulz“ (vermeil, červený) se vztahuje k oběma.

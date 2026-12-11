@@ -1,0 +1,52 @@
+id: '274'
+list: '274'
+strana: verso
+sken: 288
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    demander visa ou pareatis à nostre bailli du Palais ou son lieutenant, ny autres officiers ou seigneurs pretendant droit de haulte justice en nostre dite Ville, faulxbourgs, prevosté et vicomté de Paris.
+  cs: |-
+    žádat o vízum {visa} nebo pareatis[^1] našeho bailliho Paláce {bailli du Palais} nebo jeho lieutenanta ani jiné úředníky či pány, kteří si v našem řečeném Městě, na předměstích, v pařížském prévôtství a vikomtství osobují právo vrchního soudu {haulte justice}.
+- typ: odstavec
+  de: |-
+    14. Et pour ce que lesditz marchans merciers, grossiers et jouailliers ne font aulcuns ouvrages ou manufactures, sinon les parremens, enrichissemens et enjolivemens de leurs marchandises que nous leur avons permis et permectons faire avec chevilles, espars, forces, cizeaux, bastons, esguilles et autres outils à ce necessaires, Nous deffendons aux maistres et jurez des autres estats et mestiers de nostre ditte Ville, faire aucunes visitations sur lesditz marchans merciers tenant bouticques, bancz ou eschoppes, de marchandises, ouvrages ou manufactures qui seront en leurs dites bouticques et maisons, ou en chemin pour y estre admenées et conduictes, encore qu'elles feussent de la profession, estat et mestier desdicts jurez; fors et reservé seullement les marchandises et drogues entrantes au corps humain, qui seront veues et visitées, assistans le doyen de la faculté de medecine qui pour lors sera, deux des docteurs de ladite faculté qui à ce seront commis par chascun an, deux maistres merciers et grossiers, et deux maistres jurez apoticaires de ceste Ville.
+  cs: |-
+    14. A protože řečení kupci kramáři {marchans merciers}, velkoobchodníci {grossiers} a klenotníci {jouailliers} nevyrábějí žádné výrobky ani zboží, kromě úpravy, zdobení a zkrášlování svého zboží, které jsme jim dovolili a dovolujeme provádět pomocí kolíků, tyček {espars}[^2], střihacích nůžek {forces}, nůžek, hůlek, jehel a jiných k tomu potřebných nástrojů, zakazujeme mistrům a přísežným {jurez} ostatních stavů a řemesel {mestiers} našeho řečeného Města konat u řečených kupců kramářů, kteří mají krámy, lavice nebo stánky {eschoppes}, jakékoli prohlídky {visitations} zboží, výrobků nebo výtvorů, které budou v jejich řečených krámech a domech nebo na cestě, aby tam byly přivezeny a dopraveny, i kdyby patřily k povolání, stavu a řemeslu řečených přísežných; vyjma a vyhrazeno pouze zboží a drogy, které vcházejí do lidského těla. Ty budou ohledány a prohlédnuty za účasti děkana lékařské fakulty, který bude toho času v úřadu, dvou doktorů řečené fakulty, kteří k tomu budou každoročně určeni, dvou mistrů kramářů a velkoobchodníků a dvou přísežných mistrů {maistres jurez} lékárníků tohoto Města.
+- typ: odstavec
+  de: |-
+    15. Auxquelz jurez des artz et mestiers nous avons deffendu et deffendons de tenir chambre ou bureau pour entreprendre la visitation, sans touteffois desroger aux visitations qu'ilz ont accoustumé faire aux bouticques et chambres de ceulx de leurs arts et mestiers, à peine de douze livres d'amende pour chascune fois qu'ils entreprendront ladicte visitation.
+  cs: |-
+    15. Těmto přísežným umění a řemesel jsme zakázali a zakazujeme mít komoru nebo úřadovnu {bureau} k tomu, aby [u kramářů] podnikali prohlídku, aniž se tím ovšem ruší prohlídky, které obvykle konají v krámech a komorách příslušníků svých umění a řemesel, a to pod pokutou {amende} dvanácti liber {livres} za každý případ, kdy se o řečenou prohlídku pokusí.
+- typ: odstavec
+  de: |-
+    16. Comme aussy nous avons deffendu et deffendons ausdictz artisans et gens de mestier faire traficq et exposer en vente aucunes marchandises qui n'ayent esté faictes ou manufacturées par eulx ou leurs serviteurs domestiques en ceste Ville et faulxbourgs de Paris, à peine de confiscation et d'amende arbitraire.
+  cs: |-
+    16. Stejně tak jsme řečeným řemeslníkům a lidem řemesla zakázali a zakazujeme obchodovat se zbožím a vystavovat na prodej zboží, které by nebylo vyrobeno nebo zhotoveno jimi samými nebo jejich domácími služebníky v tomto Městě a na předměstích Paříže, pod trestem zabavení {confiscation} a pokuty podle uvážení soudu {amende arbitraire}.
+- typ: odstavec
+  de: |-
+    17. Lesquelles marchandises ainsy par eulx et leursdits serviteurs domesticques faictes en leurs maisons, ils seront tenuz marquer de leurs marques, afin qu'on puisse cognoistre de quels ouvriers elles seront proceddées pour en cas de malfaçons et deffectuosités desdits ouvrages s'en adresser à eux, comme tenuz et responsables qu'ilz en seront, en quelques mains que soient trouvez lesdits ouvrages defectueux.
+  cs: |-
+    17. Toto zboží takto zhotovené jimi a jejich řečenými domácími služebníky v jejich domech budou povinni označovat svými značkami, aby se dalo poznat, od kterých dělníků {ouvriers} pochází, a aby se v případě špatného zpracování a vad řečených výrobků bylo možné obrátit na ně, neboť za ně budou povinni ručit a odpovídat, ať se řečené vadné výrobky naleznou v čích rukou koli.
+- typ: odstavec
+  de: |-
+    18. Deffendons aux forains et estrangers, et aux bourgeois qui ne sont reçeuz maistres dudict estat et qui n'ont lettres de mercerie, de vendre et distribuer aucunes de leurs marchandises en nostre Ville et fauxbourgs, sinon ès lieux et au temps ordinaire des foires de Saint Denis, Saint Germain et du Landit, et après avoir esté visitées par les maistres et gardes.
+  cs: |-
+    18. Zakazujeme přespolním {forains} a cizincům i měšťanům, kteří nejsou přijati za mistry řečeného stavu a nemají kramářský list {lettres de mercerie}[^3], prodávat a rozprodávat jakékoli své zboží v našem Městě a na předměstích, leda na místech a v obvyklé době jarmarků {foires} v Saint-Denis, v Saint-Germain a v Lendit[^4], a to poté, co je prohlédnou mistři a strážci {maistres et gardes}.
+- typ: odstavec
+  de: |-
+    19. Pourront neantmoins, hors lesdites foires et en tout temps, admener en nostredicte Ville de Paris toute sorte de marchandises, à la charge touteffois que, icelles arrivées, les voituriers, tant par eau que par terre, seront contrainctz les
+  cs: |-
+    19. Mohou však mimo řečené jarmarky a kdykoli přivážet do našeho řečeného Města Paříže všechny druhy zboží, ovšem s podmínkou, že jakmile zboží dorazí, budou vozkové, ať po vodě, nebo po souši, povinni je
+poznamky:
+- n: 1
+  text: Pareatis – soudní svolení, jímž místně příslušný soudce nebo pán dovoluje vykonat na svém území úkon (rozsudek, zabavení) nařízený cizím soudem; visa – úřední stvrzení.
+- n: 2
+  text: Espars (épars) – nejspíš tyčky nebo latě, na něž se navíjelo či napínalo zboží při úpravě; přesný význam nástroje v tomto výčtu není jistý. Forces – velké pružinové nůžky (na stříhání sukna).
+- n: 3
+  text: Lettres de mercerie – listina (mistrovský list) opravňující k provozování kramářského obchodu v Paříži.
+- n: 4
+  text: Landit (v tisku), Lendit – velký středověký jarmark na pláni mezi Paříží a Saint-Denis, konaný v červnu; jarmark v Saint-Germain (Saint-Germain-des-Prés) se konal po Hromnicích.

@@ -1,0 +1,55 @@
+id: '154'
+list: '154'
+strana: verso
+sken: 166
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    4. Après ledit chef d'oeuvre ordonné, il sera fait en la chambre de la communauté, en la presence desdits jurez en charge et la moitié desdits bacheliers de jurande, à leur tour; et sur la fin du chef d'œuvre, auparavant la cloture et perfection d'iceluy, seront mandés vingt maistres dudit mestier qui n'auront point passé par la jurande, aussy chacun à son tour, pour veoir ledit chef d'œuvre, avant la cloture d'iceluy.
+  cs: |-
+    4. Když bude řečený mistrovský kus {chef d'oeuvre} zadán, bude zhotoven v cechovní síni {chambre de la communauté} za přítomnosti řečených úřadujících přísežných {jurez en charge} a poloviny řečených bakalářů přísežného úřadu {bacheliers de jurande}, kteří přijdou na řadu; a ke konci mistrovského kusu, před jeho uzavřením a dokončením, bude svoláno dvacet mistrů {maistres} řečeného řemesla {mestier}, kteří neprošli přísežným úřadem {jurande}, rovněž každý v pořadí, aby řečený mistrovský kus prohlédli dříve, než bude uzavřen.
+- typ: odstavec
+  de: |-
+    5. Seront tenus les aspirans à la maistrise par chef d'œuvre, de mettre dans la boete de ladite communauté et pour les affaires d'icelle la somme de trente livres tournois, dont les maistres de confrairie seront comptables, et en feront la recette comme il est accoutumé.
+  cs: |-
+    5. Uchazeči {aspirans} o mistrovské právo {maistrise} mistrovským kusem budou povinni vložit do pokladnice {boete} řečeného cechu {communauté} a na jeho potřeby částku třiceti tourských liber {livres tournois}, z níž budou skládat účty mistři bratrstva {maistres de confrairie}, kteří ji také vyberou, jak je zvykem.
+- typ: odstavec
+  de: |-
+    6. Lesdits aspirans à la maistrise par chef d'œuvre payeront à chacun des jurés en charge soixante quatre sols tournois pour leur assistance audit chef d'œuvre et a chacun des bacheliers aussy assistans audit chef d'œuvre trente deux sols tournois, suivant la sentence de nostre lieutenant civil, cy devant rendue pour faire reglement.
+  cs: |-
+    6. Řečení uchazeči o mistrovské právo mistrovským kusem zaplatí každému z úřadujících přísežných {jurés} šedesát čtyři tourských sou {sols tournois} za jejich účast při řečeném mistrovském kusu a každému z bakalářů {bacheliers}, kteří budou při řečeném mistrovském kusu rovněž přítomni, třicet dva tourských sou, podle rozhodnutí {sentence} našeho civilního lieutenanta {lieutenant civil}[^1], dříve vydaného jako řád {reglement}.
+- typ: odstavec
+  de: |-
+    7. Aucuns maistres dudit mestier ne pourront prendre ny obliger des apprentifs qu'en la presence des jurés en charge, à peine de nullité des brevets, d'amende arbitraire et de tous depens, dommage et interets contre les maistres contrevenans; et payera chacun maistre qui prendra un apprentif dix sols tournois pour les affaires de ladite communauté, suivant la sentence de reglement de nostre lieutenant civil du dixiesme jour de decembre mil six cens quarante deux (1). Et ne pourront les maistres dudit mestier avoir plus d'un apprentif, ny en obliger un second, que le temps du premier ne soit entierement expiré; comme aussy les jurés dudit mestier ne pourront transporter aucun brevet d'apprentissage des maistres de laditte communauté qui auront un apprentif obligé, que si le transport est fait à un autre maistre (2).
+  cs: |-
+    7. Žádní mistři řečeného řemesla nebudou smět přijímat ani zavazovat učně {apprentifs} jinak než za přítomnosti úřadujících přísežných, pod trestem neplatnosti učebních smluv {brevets}, pokuty podle uvážení {amende arbitraire} a náhrady všech nákladů, škod a úroků, k níž budou povinni mistři, kteří to poruší; a každý mistr, který přijme učně, zaplatí deset tourských sou na potřeby řečeného cechu, podle rozhodnutí o řádu {sentence de reglement} našeho civilního lieutenanta z desátého dne prosince tisícího šestistého čtyřicátého druhého (1). A mistři řečeného řemesla nebudou smět mít více než jednoho učně ani zavázat druhého, dokud doba prvního zcela neuplyne; rovněž přísežní řečeného řemesla nebudou smět převést {transporter} žádnou učební smlouvu {brevet d'apprentissage} mistrů řečeného cechu, kteří mají zavázaného učně, leda by převod byl učiněn na jiného mistra (2).
+- typ: odstavec
+  de: |-
+    9. Les enfans des maistres seront reçeus en la maistrise en faisant une legere experience qui leur sera ordonnée par les jurés en charge, en la presence de douze anciens bacheliers, mandés à leur tour. Payera le maistre reçeu, pour la confrairie et pour les affaires de la communauté six livres tournois, et pour le salaire des jurez à chacun trente deux sols tournois, sans aucun droit aux bacheliers assistans. Et ne pourront lesdits fils de maistres obliger ny faire aucuns apprentifs que lesdits fils de maistres, bien que reçeus en la maistrise, n'ayent atteint l'age de vingt huit ans, soit qu'ils soient demeurans avec leurs pères ou ailleurs (3).
+  cs: |-
+    9. Děti mistrů budou přijímány k mistrovskému právu po vykonání lehké zkoušky {experience}, kterou jim zadají úřadující přísežní, za přítomnosti dvanácti starších bakalářů {anciens bacheliers} svolaných v pořadí. Přijatý mistr zaplatí na bratrstvo {confrairie} a na potřeby cechu šest tourských liber a jako odměnu přísežným každému třicet dva tourských sou, bez jakéhokoli poplatku přítomným bakalářům. A řečení mistrovští synové nebudou smět zavazovat ani vyučit žádné učně, dokud řečení mistrovští synové, ačkoli již přijatí k mistrovskému právu, nedosáhnou věku dvaceti osmi let, ať bydlí u svých otců, nebo jinde (3).
+- typ: odstavec
+  de: |-
+    12. Les maistres dudit mestier ne pourront obliger ny faire travailler à leurs
+  cs: |-
+    12. Mistři řečeného řemesla nebudou smět zavazovat ani zaměstnávat při svých
+- typ: odstavec
+  de: (1) Cette pièce manque.
+  cs: (1) Tato listina chybí.
+- typ: odstavec
+  de: (2) 8. Brevet d'apprentissage maintenu à 4 sols (art. 7 de 1559).
+  cs: (2) 8. Poplatek za učební smlouvu {brevet d'apprentissage} se ponechává na 4 sou (čl. 7 z roku 1559).
+- typ: odstavec
+  de: |-
+    (3) 10. Les compagnons épousant une fille de maître seront traités comme fils de maîtres (art. 23 de 1559).
+  cs: |-
+    (3) 10. S tovaryši {compagnons}, kteří se ožení s mistrovou dcerou, se bude zacházet jako s mistrovskými syny (čl. 23 z roku 1559).
+- typ: odstavec
+  de: 11. Les veuves de maîtres ne prendront pas de nouveaux apprentis (art. 21).
+  cs: 11. Mistrovské vdovy nebudou přijímat nové učně (čl. 21).
+poznamky:
+- n: 1
+  text: |-
+    Civilní lieutenant (lieutenant civil) – soudce Châteletu, který jménem pařížského prévôta rozhodoval civilní věci včetně cechovních sporů a vydával pro cechy řády (sentences de règlement); policejní agendu převzal od roku 1667 policejní lieutenant.

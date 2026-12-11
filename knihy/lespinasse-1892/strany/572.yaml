@@ -1,0 +1,51 @@
+id: '572'
+list: '572'
+strana: verso
+sken: 588
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: II. 1654, 8 mai.
+  cs: II. 1654, 8. května.
+- typ: odstavec
+  de: |-
+    Arrêt du Parlement homologuant une transaction entre les épingliers et les chaînetiers.
+  cs: |-
+    Nález parlamentu {arrêt du Parlement}, který schvaluje narovnání {transaction} mezi špendlíkáři {épingliers} a řetízkáři {chaînetiers}.
+- typ: odstavec
+  de: Coll. Lamoignon, t. XIII, fol. 279. — Recueil des épingliers, in-4°, p. 32.
+  cs: Coll. Lamoignon, t. XIII, fol. 279. — Recueil des épingliers, in-4°, p. 32.
+- typ: odstavec
+  de: |-
+    Entre les jurés..... les mestiers de l'un et l'autre, pour terminer le procez et obvier à frais, ont sur ce transigé, convenu et accordé, en la forme et manière qui ensuyt: c'est à sçavoir, qu'au corps et communauté d'espingliers appartiendra du tout à toujours, à eulx seuls, le pouvoir de faire chassis, treillis à lozanges et en carré, soit de fer, laton, et aultres ouvrages en deppendans, sanz que lesdits maistres et communautez de chaisnetiers puissent s'entremectre en quelque sorte et manière que ce soit; comme aussy lesdits maistres, corps et communauté de chaisnetiers, haubergeonniers, treffiliers et demy-ceintiers demeureront maintenant et garderont seuls à faire les chaisnes, mailles coupées et autres choses en deppendans, sanz que lesdits maistres espingliers puissent rien entreprendre ny pretendre, en aucune manière que ce puisse estre, fors et excepté pour les agraphes, lesquelles seront et demeureront communes entre lesdits deux corps et communautés pour en faire et debiter, ainsy qu'ils aviseront bon estre, divisement et separement; neantmoins ne pourront lesdits espingliers attacher aucunes agraphes et chaisnes ny demy-ceints (1) en quelques sortes et manières que ce soit; le tout sans faire novation à autre transaction cy-devant passée entre lesdits deux corps, homologuée par arrest de ladicte Cour. Et a esté le contenu en ces presentes accordé entre lesdites parties, sans aucun remboursement d'espèces, frais, despens, dommages et interests pouvoir pretendre, l'une allencontre de l'autre..... Fait au Parlement, le 8e jour de may mil six cens cinquante quatre (2).
+  cs: |-
+    Mezi přísežnými {jurés}… řemesla {mestiers} jedné i druhé [strany], aby ukončila spor a předešla výlohám, se o tom narovnala, dohodla a usnesla v této formě a způsobu: totiž že sboru a cechu {corps et communauté} špendlíkářů bude zcela a navždy příslušet, jim samým, právo vyrábět rámy {chassis}, drátěné mřížky[^1] s kosočtverečnými a čtvercovými oky, ať ze železa, nebo z mosazi {laton}, a jiné výrobky, které k tomu patří, aniž by se do toho řečení mistři a cechy řetízkářů směli jakýmkoli způsobem plést; a rovněž řečení mistři, sbor a cech řetízkářů {chaisnetiers}, výrobců kroužkových košilek {haubergeonniers}, drátotahačů {treffiliers} a výrobců polopásů {demy-ceintiers} budou zachováni [ve svém právu] a sami si ponechají výrobu řetízků, stříhaných kroužků {mailles coupées} a jiných věcí, které k tomu patří, aniž by mistři špendlíkáři směli cokoli z toho podnikat nebo si na to činit nárok, jakýmkoli způsobem, s jedinou výjimkou háčků {agraphes}, které budou a zůstanou společné oběma řečeným sborům a cechům, aby je vyráběly a prodávaly, jak uznají za dobré, každý zvlášť a odděleně; řečení špendlíkáři však nesmějí žádným způsobem připevňovat háčky a řetízky ani [vyrábět] polopásy {demy-ceints} (1); to vše bez změny {novation} jiného narovnání, dříve uzavřeného mezi oběma řečenými sbory a schváleného nálezem {arrest} řečeného soudního dvora. A obsah této listiny byl mezi řečenými stranami ujednán tak, že si jedna vůči druhé nemohou činit nárok na žádnou náhradu hotových peněz, výloh, útrat, škod a úroků… Dáno v parlamentu 8. dne května tisícího šestistého padesátého čtvrtého (2).
+- typ: odstavec
+  de: |-
+    (1) Sorte de ceinture fabriquée par les demiceintiers, à l'usage du peuple, et composée d'une chaîne avec des pendants pour attacher les ciseaux, clefs, étuis, etc. (Savary.)
+  cs: |-
+    (1) Druh opasku {ceinture}, který vyráběli výrobci polopásů {demiceintiers} pro prostý lid; skládal se z řetízku s přívěsky, na něž se zavěšovaly nůžky {ciseaux}, klíče, pouzdra atd. (Savary.)
+- typ: odstavec
+  de: |-
+    (2) 1669, 4 janvier. — Sentence de police qui fait «defense à tous epingliers de colporter en ville ni marchez d'icelle leur marchandise, ni envoyer leurs femmes, enfans, compagnons et autres». (Coll. Lamoignon, t. XV, fol. 398.)
+  cs: |-
+    (2) 1669, 4. ledna. — Policejní rozhodnutí {sentence de police}, které „zakazuje všem špendlíkářům podomně prodávat {colporter} své zboží ve městě či na jeho trzích nebo k tomu posílat své manželky, děti, tovaryše {compagnons} a jiné“. (Coll. Lamoignon, t. XV, fol. 398.)
+- typ: odstavec
+  de: |-
+    1669, 13 juin. — Arrêt du Parlement sur l'enregistrement d'une création de tréfilerie de fer, permettant à Pierre Popelin et ses associés de construire des moulins à tréfilerie pour y faire «de l'acier, fil de fer et laton, dont se servent les epingliers, chaudronniers, vitriers, oiseliers et autres, pendant le temps de vingt années, sans que le present privilège puisse empescher le travail des autres ouvriers travaillant actuellement à ladite fabrique dudit acier, fil de fer et laton..... ordonné que elles seroient communiquées au lieutenant de police, procureur general, jurés chandeliers, marchands de fer et jurés chaudronniers..... et permet lesdits establissemens pour y faire du fil de fer, laton et acier, étant beaucoup meilleur que celui des pays estrangers.» (Coll. Lamoignon, t. XV, fol. 500.)
+  cs: |-
+    1669, 13. června. — Nález parlamentu o registraci zřízení železné drátovny {tréfilerie de fer}, kterým se Pierru Popelinovi a jeho společníkům povoluje postavit drátovnické mlýny {moulins à tréfilerie}[^2], aby v nich vyráběli „ocel, železný a mosazný drát, jichž užívají špendlíkáři, kotláři {chaudronniers}, sklenáři {vitriers}, ptáčníci {oiseliers} a jiní, po dobu dvaceti let, aniž by tato výsada {privilège} mohla bránit v práci jiným dělníkům {ouvriers}, kteří v současné době pracují v řečené výrobě řečené oceli, železného a mosazného drátu… nařízeno, aby byly [listiny] předány policejnímu lieutenantovi {lieutenant de police}, generálnímu prokurátorovi, přísežným svíčkařům {chandeliers}, obchodníkům se železem a přísežným kotlářům… a povoluje řečené provozovny k výrobě železného a mosazného drátu a oceli, neboť ty jsou mnohem lepší než z cizích zemí.“ (Coll. Lamoignon, t. XV, fol. 500.)
+- typ: odstavec
+  de: |-
+    1692, 11 avril. — Déclaration du Roi: «Louis... unissons à la communauté des maistres épingliers les deux offices de leurs jurés, en payant par elle la somme de quatre cens livres, pour sûreté duquel emprunt il sera levé dix livres par maitre de chet d'œuvre, outre les soixante livres; six livres par fils de maitre, etc.» (Ibid., t. XVIII, fol. 741.)
+  cs: |-
+    1692, 11. dubna. — Královská deklarace {déclaration du Roi}: „Ludvík… připojujeme k cechu {communauté} mistrů špendlíkářů oba úřady {offices} jejich přísežných, zaplatí-li [cech] částku čtyř set liber {livres}; k zajištění této půjčky se bude vybírat deset liber od každého mistra [přijatého na základě] mistrovského kusu {chet d'œuvre}[^3] nad šedesát liber [obvyklých poplatků], šest liber od každého syna mistra atd.“ (Ibid., t. XVIII, fol. 741.)
+poznamky:
+- n: 1
+  text: Treillis – drátěné mřížoví (do oken, klecí apod.), nikoli stejnojmenné hrubé plátno.
+- n: 2
+  text: Drátovnický mlýn – drátovna poháněná vodním kolem, kde se drát táhl strojově přes průvlaky; konkurovala ručnímu tažení drátu drátotahačů.
+- n: 3
+  text: Tisk má „chet d'œuvre“ (tisková chyba za chef-d'œuvre, mistrovský kus).

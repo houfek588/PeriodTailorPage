@@ -1,0 +1,44 @@
+id: '567'
+list: '567'
+strana: recto
+sken: 583
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    bacs d'estame, fourchettes de latton et de fer fendues, et moulles à rezeau, agraffes, anneletz et toutes aultres choses deppendans et concernans ledit mestier d'espinglier, en chambre ny aultres lieux de ceste Ville et faulxbourgs de Paris et banlieue d'icelle, s'il n'a esté reçeu maistre espinglier en ceste dicte Ville, suivant l'ordonnance, sur peyne de vingt escuz d'amende, applicquables moictyé au Roy, le quart aux jurez espingliers et l'autre quart aux affaires dudit mestier, et confisquation des outils et des ouvrages.
+  cs: |-
+    punčochy z česané vlny {bacs d'estame}[^1], rozeklané vidličky {fourchettes} z mosazi a ze železa, formičky na síťování {moulles à rezeau}[^2], háčky {agraffes}, kroužky {anneletz} a všechny jiné věci, které k řečenému špendlíkářskému {espinglier} řemeslu {mestier} patří a týkají se ho, ať doma ve světnici, nebo na jiných místech tohoto města, předměstí Paříže a jejího okolí {banlieue}, nebyl-li v tomto městě přijat za mistra {maistre} špendlíkáře podle nařízení {ordonnance}, pod pokutou {amende} dvaceti écu {escuz}, z níž polovina připadne králi, čtvrtina přísežným {jurez} špendlíkářům a druhá čtvrtina na potřeby řemesla, a pod zabavením {confisquation} nástrojů i výrobků.
+- typ: odstavec
+  de: |-
+    2. Item, ont esté d'avis que nul ne pourra parvenir à la maistrise d'espinglier s'il n'a fait quatre années d'apprentissage, finiz et accompliz avecques ung maistre espinglier de ceste Ville de Paris, et servy ung an après sondit maistre ou ung autre maistre; fors et excepté les fils de maistres qui pourront estre reçeus en faisant quelque experience, comme pareillement ung serviteur ayant fait apprentissage dudit mestier en ceste dicte Ville, comme dit est, ayant espousé une fille d'un maistre de ceste dite Ville de Paris et non d'aultres, et payant quarente sols parisis pour subvenir aux affaires dudit mestier, et sans aultres fraiz ou banquets. Et les apprentils survenans à la maistrise payeront quarante livres parisis.
+  cs: |-
+    2. Dále se usnesli, že nikdo nesmí dosáhnout mistrovského práva {maistrise} špendlíkáře, jestliže se nevyučil {apprentissage} čtyři celé a dokonané roky u některého mistra špendlíkáře tohoto města Paříže a potom nesloužil jeden rok u řečeného svého mistra nebo u jiného mistra; vyjma synů mistrů, kteří mohou být přijati, vykonají-li nějakou zkoušku {experience}, a rovněž tovaryše {serviteur}, který se řečenému řemeslu vyučil v tomto městě, jak bylo řečeno, a oženil se s dcerou mistra tohoto města Paříže, a ne odjinud; ti zaplatí čtyřicet pařížských sou {sols parisis} na potřeby řemesla, a to bez dalších výloh či hostin. Učni {apprentils}, kteří dosáhnou mistrovství, zaplatí čtyřicet pařížských liber {livres parisis}.[^3]
+- typ: odstavec
+  de: |-
+    3. Item, nul maistre ne pourra avoir plus hault de deux apprentilz, lesquels ne pourra tenir plus d'un mois sans estre obligez par les jurez espingliers; et ledit maistre payera pour chacun apprenty huit sols parisis pour subvenir à la confrairie. Et sy le maistre de l'apprenty meurt, ledit apprenty pourra achever son apprentissage chez la vefve, sy elle fait travailler, ou chez ung aultre maistre de ceste Ville de Paris, avec le consentement des jurez; et sy l'apprenty s'en va hors du logis de son maistre par l'espace de six moys, le maistre rendra le brevet ausditz jurez pour mectre au coffre de la communauté et estre anichillé, sur peyne d'un escu applicquable comme dessus.
+  cs: |-
+    3. Dále, žádný mistr nesmí mít víc než dva učně a nesmí je u sebe mít déle než měsíc, aniž by je přísežní špendlíkáři smlouvou zavázali {obligez}; a řečený mistr zaplatí za každého učně osm pařížských sou na potřeby bratrstva {confrairie}. Zemře-li učňův mistr, může učeň dokončit učení u vdovy, dává-li [dál] pracovat, nebo u jiného mistra tohoto města Paříže se souhlasem přísežných; a odejde-li učeň z domu svého mistra na dobu šesti měsíců, odevzdá mistr učební smlouvu {brevet} řečeným přísežným, aby byla uložena do truhly cechu {communauté} a zrušena, pod pokutou jednoho écu, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    4. Item, nul ne pourra, de quelque quallité qu'il soit, entreprendre ne faire faire treilliz en lozanges, en carrez, ny caiges de fil de laton, s'il n'a esté reçeu maistre espinglier en ceste Ville, sur peyne de dix escus d'amende applicquable comme dessus, et confiscation des outilz et ouvrages qui seront trouvez.
+  cs: |-
+    4. Dále, nikdo, ať je jakéhokoli postavení, nesmí přijímat zakázky na drátěné mřížky[^4] s kosočtverečnými nebo čtvercovými oky ani na klece z mosazného drátu {fil de laton}, ani si je dávat zhotovovat, nebyl-li v tomto městě přijat za mistra špendlíkáře, pod pokutou deseti écu, rozdělenou jako výše, a pod zabavením nástrojů a výrobků, které budou nalezeny.
+- typ: odstavec
+  de: |-
+    5. Item, nul marchant forain arrivant en ceste Ville de Paris, admenant marchandise dudit mestier, comme espingles et fil de laton, ne les pourra exposer en vente que premierement ils ne soient veuz et visitez par les jurez dudit mestier, au logis dudit forain ou aultre lieu le plus commode et convenable. Et pour ce faire, seront tenuz lesdits marchans, auparavant que de desvelopper et deballer leurdite marchandise, envoyer querir lesdiz jurez espingliers, à peyne de confisquation de ladicte marchandise et vingt escuz d'amende applicquable comme dessus; et lesdiz jurez seront tenus la visiter et compter s'il y a quarente quarterons au millier, et sy elle est loyalle et marchande. Lesditz jurez seront tenus envoyer le clerc chez tous les maistres pour venir lottir, sy bon leur samble, à
+  cs: |-
+    5. Dále, žádný přespolní kupec {marchant forain}, který přijede do tohoto města Paříže a přiveze zboží řečeného řemesla, jako špendlíky {espingles} a mosazný drát, je nesmí vystavit na prodej, dokud je přísežní řečeného řemesla neprohlédnou {visitez} v příbytku řečeného přespolního nebo na jiném nejpohodlnějším a nejvhodnějším místě. Za tím účelem jsou řečení kupci povinni, dříve než své zboží rozbalí a vybalí, poslat pro řečené přísežné špendlíkáře, pod zabavením řečeného zboží a pokutou dvaceti écu, rozdělenou jako výše; a řečení přísežní jsou povinni zboží prohlédnout, přepočítat, je-li v tisíci čtyřicet čtvrtek {quarterons}[^5], a [zjistit], je-li poctivé a prodejné {loyalle et marchande}. Řečení přísežní jsou povinni poslat písaře {clerc} ke všem mistrům, aby si přišli zboží rozdělit na podíly {lottir}, uznají-li to za vhodné, a to pod
+poznamky:
+- n: 1
+  text: Tisk má „bacs d'estame“, nejspíš tisková chyba za „bas d'estame“ – punčochy pletené z česané vlněné příze (estame); špendlíkáři pro jejich pletení vyráběli kovové jehlice.
+- n: 2
+  text: Moule à réseau – měrka (dřívko nebo kovová tyčinka), přes niž se při síťování (paličkování sítěk, filetu) navíjí nit, aby oka měla stejnou velikost.
+- n: 3
+  text: Úvod editora (s. 565) uvádí, že uchazeč po přijetí platil „čtyři libry“; text článku má „quarante livres parisis“ (čtyřicet liber). Rozpor ponechán podle tisku.
+- n: 4
+  text: Treilliz – drátěné mřížoví (do oken, na síta a ploty), nikoli stejnojmenné hrubé plátno.
+- n: 5
+  text: Quarteron – čtvrtka, čtvrtina sta, tj. 25 kusů; čtyřicet čtvrtek dává právě tisíc špendlíků.

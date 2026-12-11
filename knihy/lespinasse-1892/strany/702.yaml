@@ -1,0 +1,79 @@
+id: '702'
+list: '702'
+strana: verso
+sken: 718
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: IX. 1491, 25 mars.
+  cs: IX. 1491, 25. března.
+- typ: odstavec
+  de: |-
+    Lettre du prévôt de Paris homologative de 7 articles de statuts pour les tapissiers-nôtrés et les marchands de tapisseries.
+  cs: |-
+    List pařížského prévôta {prévôt de Paris}, kterým se schvaluje 7 článků stanov {statuts} pro tkalce nostrez {tapissiers-nôtrés} a obchodníky s tapiseriemi {marchands de tapisseries}.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre bleu, Y 6², fol. 58 v°. — Coll. Lamoignon, t. V, fol. 235. — Statuts de 1756, p. 13.
+  cs: |-
+    Arch. nat., Livre bleu, Y 6², fol. 58 v°. — Coll. Lamoignon, t. V, fol. 235. — Statuts de 1756, p. 13.
+- typ: odstavec
+  de: |-
+    A touz ceulx qui ces presentes lettres verront, Jacques d'Estouteville....., Supplient humblement les jurez ouvriers tappiciers notrez et les jurez ouvriers de tappicerie, tantes et pavillons, marchans de tappicerie (1) de ceste Ville de Paris, comme par cy devant se soient meuz et commancez plusieurs procès entre les ditz supplians, touchant les ditz mestiers et la visitacion et chefz d'œuvres des ditz mestiers, et aussi touchant la visitacion et desliage de toute marchandise de tappicerie, serges et couvertures qui sont amenez de dehors en ceste Ville de Paris. Pour obvier à procez et debatz entre lesdites parties et que chascun des ditz mestiers et les ouvriers d'iceulx puissent doresenavant vivre en paix, sans procez, debatz ne questions, et pour le bien de la chose publicque, ilz se sont accordez ensemble, s'il vous plaist, en la forme et manière qui s'ensuit, c'est à sçavoir :
+  cs: |-
+    Všem, kdo tento list uvidí, Jacques d'Estouteville… Pokorně prosí přísežní {jurez} dělníci, tkalci nostrez {tappiciers notrez}, a přísežní dělníci [vyrábějící] tapiserie, stany {tantes} a baldachýny {pavillons}, obchodníci s tapiseriemi {marchans de tappicerie} (1) tohoto města Paříže: jelikož se již dříve mezi řečenými prosebníky rozpředly mnohé spory, týkající se řečených řemesel {mestiers}, prohlídek {visitacion} a mistrovských kusů {chefz d'œuvres} těchto řemesel a také prohlídek a rozvazování {desliage} veškerého zboží – tapiserií, serží {serges} a přikrývek {couvertures} –, které se přiváží zvenčí do tohoto města Paříže, dohodli se spolu, aby se předešlo sporům a hádkám mezi řečenými stranami a aby každé z řečených řemesel i jeho dělníci mohli napříště žít v míru, bez sporů, hádek a rozepří, a pro obecné dobro, s vaším svolením v této podobě a tímto způsobem, totiž:
+- typ: odstavec
+  de: |-
+    1. Que doresenavant les chefz d'œuvres et ouvrages qui se feront par les dits ouvriers tappiciers nostrez seront veuz, visitez et rapportez seullement par les dits tappiciers nostrez, sans y appeller lesdits jurez marchans tappiciers et ouvriers à tantes, cielz et pavillons, se bon ne semble ausditz jurez tappiciers nostrez de y appeller lesditz jurez marchans tappiciers et ouvriers de cielz et tantes ou aucuns d'eulx.
+  cs: |-
+    1. Aby napříště mistrovské kusy a výrobky, které zhotoví řečení dělníci, tkalci nostrez, byly prohlíženy, ohledávány a posuzovány {rapportez} jen řečenými tkalci nostrez, aniž by k tomu byli přivoláni řečení přísežní obchodníci s tapiseriemi a dělníci [vyrábějící] stany, nebesa {cielz} a baldachýny, ledaže by se řečeným přísežným tkalcům nostrez zdálo dobré přivolat k tomu řečené přísežné obchodníky s tapiseriemi a dělníky [vyrábějící] nebesa a stany nebo některé z nich.
+- typ: odstavec
+  de: |-
+    2. Item et pareillement que doresnavant les chefs d'œuvres et ouvraiges qui se feront par lesdits jurez et ouvriers de cielz, tantes et pavillons, marchans tappiciers, seront veuz, visitez et rapportez seullement par les dits jurez et ouvriers et marchans sans y appeler les jurez tappiciers nostrez, se bon ne leur semble de les y appeller ne aucuns d'eulx.
+  cs: |-
+    2. Dále a rovněž aby napříště mistrovské kusy a výrobky, které zhotoví řečení přísežní a dělníci [vyrábějící] nebesa, stany a baldachýny, obchodníci s tapiseriemi, byly prohlíženy, ohledávány a posuzovány jen řečenými přísežnými, dělníky a obchodníky, aniž by k tomu byli přivoláni přísežní tkalci nostrez, ledaže by se jim zdálo dobré přivolat je nebo některé z nich.
+- typ: odstavec
+  de: 11. Au bout de six semaines de travail, l'étranger devra 10 sols à la confrérie.
+  cs: 11. Po šesti týdnech práce bude cizinec povinen zaplatit bratrstvu {confrérie} 10 sou {sols}.[^1]
+- typ: odstavec
+  de: 12. Défense aux maîtres de s'associer à deux dans un même atelier.
+  cs: 12. Zákaz, aby se mistři {maîtres} spolčovali po dvou v jedné dílně.
+- typ: odstavec
+  de: 13-14. Défense de travailler les jours de fête ou la nuit après 9 heures.
+  cs: 13–14. Zákaz pracovat o svátcích nebo v noci po 9. hodině.
+- typ: odstavec
+  de: 15-16. Défense de faire des couvertures où il y ait poil de vache ou bourre de laine mélangés.
+  cs: 15–16. Zákaz dělat přikrývky, do nichž by byla přimíšena kraví srst nebo vlněná cupanina {bourre de laine}.
+- typ: odstavec
+  de: 17-18. Mesures réglementaires des couvertures et des tiretaines.
+  cs: 17–18. Předepsané míry přikrývek a látek tiretaine {tiretaines}.[^2]
+- typ: odstavec
+  de: 9. Chaque maître aura sa marque.
+  cs: 9. Každý mistr bude mít svou značku.[^3]
+- typ: odstavec
+  de: 20. Chaque maître ne vendra qu'à son étal des halles les jours de marché.
+  cs: 20. Každý mistr smí v trhové dny prodávat jen na svém stánku {étal} v tržnici {halles}.
+- typ: odstavec
+  de: 21. Les marchandises venant du dehors seront visitées par les jurés.
+  cs: 21. Zboží přicházející zvenčí budou prohlížet přísežní {jurés}.
+- typ: odstavec
+  de: 22. Ils mettront, dans la chaîne de leurs couvertures, fil, lin, chanvre et laine.
+  cs: 22. Do osnovy {chaîne} svých přikrývek budou dávat nit {fil}, len, konopí a vlnu.
+- typ: odstavec
+  de: 23. Ils pourront teindre en toutes couleurs les tapis et couvertures seulement.
+  cs: 23. Barvit všemi barvami smějí jen koberce {tapis} a přikrývky.
+- typ: odstavec
+  de: 24. Deux jurés pour administrer le métier.
+  cs: 24. Dva přísežní ke správě řemesla.
+- typ: odstavec
+  de: (1) Ces derniers sont appelés courtepointiers dans leurs statuts précédents.
+  cs: (1) Tito poslední se v jejich dřívějších stanovách nazývají prošívači přikrývek {courtepointiers}.
+poznamky:
+- n: 1
+  text: Body 11–24 jsou pokračováním vydavatelovy poznámky (1) ze s. 701 (výtah z 24 článků stanov tkalců nostrez z roku 1466); v tisku jsou sázeny ve dvou sloupcích pod čarou.
+- n: 2
+  text: Tiretaine – hrubší polovlněná látka (vlněný útek na lněné nebo konopné osnově), z níž se šily levné oděvy a přikrývky.
+- n: 3
+  text: Číslo „9“ je tisková chyba předlohy za „19“ (následuje bod 20); ponecháno podle tisku.

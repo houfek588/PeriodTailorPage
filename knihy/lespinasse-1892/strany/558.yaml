@@ -1,0 +1,70 @@
+id: '558'
+list: '558'
+strana: verso
+sken: 574
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    aloué à autruy, pourtant qu'il le saiche, sur paine de dix sols parisis, huit sols au Roy et deux sols aux jurés.
+  cs: |-
+    najat {aloué} u jiného, ví-li o tom, pod pokutou deseti sou pařížských {sols parisis}, osm sou králi a dvě sou přísežným {jurés}.
+- typ: odstavec
+  de: |-
+    11. Se aucun ouvrier avoit mis en euvre le aloué d'un autre, dont il ne sceust riens de louage et après en estoit acertenez, l'ouvrier sera tenuz de le mectre hors pour aler faire et acomplir sa promesse première, sur ladite paine.
+  cs: |-
+    11. Kdyby některý dělník {ouvrier} zaměstnal najatého tovaryše {aloué} jiného [mistra], o jehož najmutí {louage} nic nevěděl, a potom se o tom dozvěděl, je povinen ho propustit, aby šel vykonat a splnit svůj první závazek, pod řečenou pokutou.
+- typ: odstavec
+  de: |-
+    12. Item, que nul ne puisse ouvrer de crampons qui ne soient bons et fors selon la grandeur ou ils se affierent, et clouez sur la hobeloire à deux cloux, et soudé aprez souffisament, et pareillement les autres soient soudez et clouez. Et qui fera le contraire, il encourra en l'amende dessus dicte.
+  cs: |-
+    12. Item, aby nikdo nesměl dělat skobičky {crampons}, které by nebyly dobré a pevné podle velikosti, k níž náležejí, a přibité na „hobeloire“ {hobeloire} dvěma hřebíčky a potom dostatečně připájené; a podobně ať jsou i ostatní připájené a přibité.[^1] Kdo by jednal opačně, propadne výše řečené pokutě {amende}.
+- typ: odstavec
+  de: |-
+    13. Item, que nul ne puisse faire garnison de bouterolles à cousteaulx (1), se elles ne sont bonnes et loiaux et si fors, qu'elles puissent souffrir le limer, sur paine de la dicte amende.
+  cs: |-
+    13. Item, aby nikdo nesměl dělat kování {garnison} v podobě nákončí na nože {bouterolles à cousteaulx} (1), nejsou-li dobrá, poctivá a tak pevná, aby snesla pilování, pod řečenou pokutou.
+- typ: odstavec
+  de: |-
+    14. Item, quiconques vouldra faire esguillettes doresnavant, qu'elles soient faites par la manière qui s'ensuit, c'est assavoir, que celles qui seront faites de daim, de chevrotin, de chamoiz et d'autres bons cuirs, soient garnies de laton ou de fer blanc et qu'elles soient clouées et limées à ront, et celles qui ne seront point clouées, soient limées à ront, comme devant est dit, et sur paine de confiscation et de ladicte amende de dix sols parisis.
+  cs: |-
+    14. Item, kdokoli bude napříště chtít dělat tkanice {esguillettes}, ať je dělá tímto způsobem: ty, které budou z daňčí kůže {daim}, z kůzlečiny {chevrotin}, z kamzičiny {chamoiz} a z jiných dobrých kůží, ať jsou okované mosazí {laton} nebo bílým plechem {fer blanc} a ať jsou přibité a dokulata opilované; a ty, které nebudou přibité, ať jsou dokulata opilované, jak bylo řečeno výše, a to pod trestem zabavení {confiscation} a řečené pokuty deseti sou pařížských.
+- typ: odstavec
+  de: |-
+    15. Item, que nul dudit mestier ne autre ne soit si hardi de faire nulles desdictes eguillettes parcées, se elles ne sont clouées et limées, sur paine de ladicte amende, et aussi faire nulles esguillettes de mouton taint de deux costez, mais de mouton taint d'un coté seulement tout blanc, ou de quelque couleur que ce soit, taint d'un costé seulement, et seront ferrées de garnisons blanches pour deffence des autres, bien et deument, selon leurs pris, et pour eschever la deception des acheteurs, sur paine de confiscation desdites esguillettes et de ladicte amende de quarante sols parisis.
+  cs: |-
+    15. Item, aby se nikdo z řečeného řemesla {mestier} ani nikdo jiný neopovážil dělat žádné z řečených tkanic s dírkami {parcées}, nejsou-li přibité a opilované, pod řečenou pokutou; a také [aby nedělal] žádné tkanice z ovčí kůže {mouton} barvené z obou stran, nýbrž jen z ovčí kůže barvené z jedné strany, celé bílé nebo jakékoli barvy, ale barvené jen z jedné strany; a ať jsou okované bílým kováním {garnisons blanches}, neboť ostatní je zakázáno,[^2] a to dobře a náležitě, podle své ceny, a aby se zabránilo klamání kupujících, pod trestem zabavení řečených tkanic a řečené pokuty čtyřiceti sou pařížských.
+- typ: odstavec
+  de: |-
+    16. Item, que nul ne face esguillettes de quelque cuir que ce soit, se le cuir n'est souffisant, bon, loyal et marchant, sur ladicte paine de forfaire les denrées et de ladicte amende de dix sols parisis.
+  cs: |-
+    16. Item, aby nikdo nedělal tkanice z jakékoli kůže, není-li kůže dostatečná, dobrá, poctivá a obchodovatelná {marchant}, pod řečeným trestem propadnutí zboží {denrées} a řečené pokuty deseti sou pařížských.
+- typ: odstavec
+  de: |-
+    17. Item, que nulle personne venant de dehors ne puist doresnavant tenir ouvrouer en la Ville de Paris, s'il n'est visité par les jurez et trouvé expert et souffisant par les diz jurez, et que, pour avoir icellui mestier, il ait payé quarante sols parisis. C'est assavoir, trente sols au Roy et dix sols aux jurez qui le visiteront et prouveront.
+  cs: |-
+    17. Item, aby nikdo, kdo přichází odjinud, nesměl napříště mít dílnu {ouvrouer} ve městě Paříži, nebude-li přezkoušen {visité} přísežnými a jimi shledán zkušeným a způsobilým {souffisant}, a aby za získání tohoto řemesla zaplatil čtyřicet sou pařížských, totiž třicet sou králi a deset sou přísežným, kteří ho přezkoušejí a uznají.
+- typ: odstavec
+  de: |-
+    18. Item, que nul ne nulle dudit mestier ne puist ouvrer ne faire ouvrer de nuict que jusques à neuf heures de nuit, sur paine de ladicte amende de dix sols.
+  cs: |-
+    18. Item, aby nikdo z řečeného řemesla, muž ani žena, nesměl v noci pracovat ani dávat pracovat déle než do deváté hodiny večerní, pod řečenou pokutou deseti sou.
+- typ: odstavec
+  de: |-
+    19. Item, que toutes les denrées et marchandises, tant de cuir comme esguillettes
+  cs: |-
+    19. Item, aby všechno zboží {denrées et marchandises}, jak kožené, tak hotové tkanice,
+- typ: odstavec
+  de: |-
+    (1) Bouterolle, sorte de virole pour protéger le manche des couteaux ou les fourreaux d'épées. Les articles suivants décrivent les montures en métal, laiton et fer-blanc, c'est-à-dire acier, à placer sur les cuirs.
+  cs: |-
+    (1) Bouterolle {bouterolle} – druh objímky {virole} k ochraně rukojeti nožů nebo pochev mečů. Následující články popisují kovová kování {montures} z mosazi a bílého plechu {fer-blanc}, tj. oceli, která se nasazovala na kůže.[^3]
+poznamky:
+- n: 1
+  text: Smysl článku není zcela jasný. Crampons jsou zřejmě drobné kovové skobičky nebo háčky (k zapínání tkanic či opasků); „hobeloire“ je výraz jinde nedoložený, snad kovová destička nebo podložka, na niž se skobička přibíjela. Termín je ponechán v originálním znění.
+- n: 2
+  text: Doslova „pro zákaz ostatních“ (pour deffence des autres); může jít i o to, že bílé (pocínované) kování má tkanice z jednostranně barvené kůže odlišit od jiných. Zákaz kůže barvené z obou stran měl zřejmě zabránit zakrývání vadné nebo podřadné kůže.
+- n: 3
+  text: Editorovo vysvětlení „fer-blanc, c'est-à-dire acier“ je nepřesné – fer-blanc je bílý, tj. pocínovaný železný plech, nikoli ocel.

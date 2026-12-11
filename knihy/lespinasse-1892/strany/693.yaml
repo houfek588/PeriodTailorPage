@@ -1,0 +1,60 @@
+id: '693'
+list: '693'
+strana: recto
+sken: 709
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: II. 1303, 13 mai.
+  cs: II. 1303, 13. května.
+- typ: odstavec
+  de: Lettre du prévôt de Paris sur le métier des courtepointiers.
+  cs: List pařížského prévôta {prévôt de Paris} o řemesle prošívačů přikrývek {courtepointiers}.
+- typ: odstavec
+  de: Bibl. nat., ms. Sorbonne, fr. 24069, fol. 171.
+  cs: Bibl. nat., ms. Sorbonne, fr. 24069, fol. 171.
+- typ: odstavec
+  de: |-
+    A tous ceus qui ces lettres verront, Pierre li Jumiaus, garde de la prevosté de Paris, salut. Saichent tuit que pardevant nous vindrent li coustepointiers de Paris, mestres et vallès, presque tuit cil qui adonc estoient ouvrant de ce mestier à Paris, et nous supplièrent que, pour le proufit du Roy et des barons, du commun, des vendeurs et achateurs et de leur mestier, que pour hoster les fraudes, les decevances, les fausses euvres :
+  cs: |-
+    Všem, kdo tento list uvidí, Pierre li Jumiaus, správce pařížského prévôtství {garde de la prevosté de Paris}, pozdrav. Vězte všichni, že před nás předstoupili pařížští prošívači přikrývek {coustepointiers}, mistři {mestres} i pacholci {vallès}, téměř všichni, kdo tehdy v Paříži v tomto řemesle {mestier} pracovali, a prosili nás, aby k prospěchu krále a baronů, obce, prodávajících i kupujících a jejich řemesla, a aby se odstranily podvody, klamy a falešné výrobky, [bylo ustanoveno]:
+- typ: odstavec
+  de: |-
+    Que nul mestre ne vallet coustepointier ne face ne ne puisse brochier coustepointe de soye, de cendail et de bougueren, viez et nuef, en fresme ne entremains, ainçois sera cousue à l'aguille point contre point, se ce n'est pour le Roy ou pour les hoirs de France, dont il en aront exprès commandement. Et quiconques fera le contraire, il paiera quarante sols d'amende, c'est assavoir : trante sols au Roy et dis sols aus jurez dudit mestier; et sera l'euvre qui sera trouvée brochiée jugiée et arse.
+  cs: |-
+    Aby žádný mistr ani pacholek prošívač nedělal ani nesměl sešívat dlouhými stehy {brochier} prošívanou přikrývku {coustepointe} z hedvábí {soye}, z cendálu {cendail} a z bukramu {bougueren}, starou ani novou, en fresme ani entremains,[^1] nýbrž aby byla šita jehlou steh proti stehu {point contre point}, leda pro krále nebo pro dědice Francie {hoirs de France}, budou-li k tomu mít výslovný rozkaz. A kdo by jednal opačně, zaplatí čtyřicet sou {sols} pokuty {amende}, totiž třicet sou králi a deset sou přísežným {jurez} uvedeného řemesla; a výrobek, který bude nalezen sešitý dlouhými stehy, bude odsouzen a spálen.
+- typ: odstavec
+  de: |-
+    Et ceste supplicacion reçeue, deliberacion eue sus, et trouvé que ce estoit li communs proufit, nous nous acordames quant à ladite supplicacion, quant aus presens, sauf ce que se nous verons erreur en ceste ordenance nous le rappelleriemes.
+  cs: |-
+    A když jsme tuto prosbu přijali, uvážili ji a shledali, že jde o obecný prospěch, svolili jsme k uvedené prosbě pro nynější dobu, s výhradou, že shledáme-li v tomto nařízení {ordenance} chybu, odvoláme je.
+- typ: odstavec
+  de: |-
+    Et fut establi juré, du commun acort, Jehan le Breton et Jehan de Laon, mestres. Ce fu fait l'an de grace mil ccc et trois, le lundi après la saint Nicolas en may (1).
+  cs: |-
+    A obecnou shodou byli ustanoveni přísežnými Jehan le Breton a Jehan de Laon, mistři. Stalo se léta Páně tisícího třístého třetího, v pondělí po svátku svatého Mikuláše v květnu (1).
+- typ: nadpis
+  uroven: 2
+  de: III. 1310-1314.
+  cs: III. 1310–1314.
+- typ: odstavec
+  de: Lettre du prévôt de Paris, Jean Plébaut, contenant 9 articles de statuts pour les coutiers.
+  cs: List pařížského prévôta Jeana Plébauta obsahující 9 článků stanov {statuts} pro výrobce sypkovin {coutiers}.
+- typ: odstavec
+  de: Bibl. nat., ms. Sorbonne, fr. 24069, fol. 83 v°; — fr. 11709, fol. 25 v°.
+  cs: Bibl. nat., ms. Sorbonne, fr. 24069, fol. 83 v°; — fr. 11709, fol. 25 v°.
+- typ: odstavec
+  de: |-
+    A tous ceus qui ces lettres verront, Jehan Ploibauch, garde de la prevosté de Paris, salut. Sachent tuit que pardevant nous vindrent en jugement le commun
+  cs: |-
+    Všem, kdo tento list uvidí, Jehan Ploibauch, správce pařížského prévôtství, pozdrav. Vězte všichni, že před nás na soud předstoupila obec
+- typ: odstavec
+  de: |-
+    (1) La Saint-Nicolas, dont la fête se célèbre le 6 décembre et la translation le 9 mai, tombe un jeudi en 1303, et par conséquent porte le lundi suivant au 13 mai.
+  cs: |-
+    (1) Svátek svatého Mikuláše se slaví 6. prosince a přenesení jeho ostatků 9. května; to připadá roku 1303 na čtvrtek, takže následující pondělí je 13. května.
+poznamky:
+- n: 1
+  text: En fresme ne entremains – výrazy pro rychlé, nedbalé sešívání vrstev přikrývky (snad na rámu, resp. „mezi rukama“, volně v ruce), na rozdíl od pečlivého ručního prošívání jehlou steh proti stehu; srov. „en fraisme“ v listině I a vydavatelovu poznámku na s. 692.

@@ -1,0 +1,56 @@
+id: '159'
+list: '159'
+strana: recto
+sken: 171
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    plus obliger les exposans de rechercher les moyens de reussir heureusement dans la disposition des ouvrages dudit art, au contentement de nos peuples, et d'attirer la curiosité des etrangers, par les embellissemens de leurs manufactures, en sorte que le negoce en puisse tirer les avantages de sa première reputation, et d'entretenir parmy eux la tranquillité, la fidelité et l'honneur qu'ils doivent avoir en leurs entreprises; après avoir fait veoir en nostre Conseil lesdites anciennes ordonnances du 23e mars 1558, lettres de confirmation d'icelles, quittance du secours que les exposans firent au feu Roy de glorieuse memoire, nostre très honnoré seigneur et père, pendant le siège de nostre ville de Corbye (1), le 12e aoust 1636, autre quittance de six cens livres qu'ils ont effectivement payée entre les mains du tresorier de nos parties casuelles le 17e febvrier 1644, pour le droit de confirmation deu à cause de nostredit advenement à la couronne; lesdits nouveaux statuts contenant quarante quatre articles, dressés sur lesdites anciennes ordonnances, au bas desquels est l'avis de nostre lieutenant civil au Chastelet de Paris..... confirmons et approuvons pour en jouir par lesdits exposans..... Donné à Paris au mois d'avril, l'an de grace mil six cens cinquante trois et de nostre regne le dixiesme (2).
+  cs: |-
+    zavázali žadatele {exposans}, aby hledali způsoby, jak zdárně uspět v úpravě výrobků řečeného umění ke spokojenosti našeho lidu a krásou svých výrobků {manufactures} vzbudit zájem cizinců, takže obchod {negoce} bude moci opět těžit z výhod své dřívější pověsti, a aby mezi sebou udržovali klid, věrnost a čest, které mají ve svých podnicích zachovávat; když jsme v naší radě {Conseil} dali prozkoumat řečená stará nařízení {ordonnances} z 23. března 1558, listinu {lettres} o jejich potvrzení, stvrzenku o pomoci, kterou žadatelé poskytli zesnulému králi slavné paměti, našemu velmi ctěnému pánu a otci, během obléhání našeho města Corbie (1), z 12. srpna 1636, další stvrzenku na šest set liber {livres}, které skutečně zaplatili do rukou pokladníka našich nahodilých příjmů {parties casuelles} 17. února 1644 jako poplatek za potvrzení, náležející z důvodu našeho řečeného nastoupení na trůn, [a] řečené nové stanovy {statuts} o čtyřiceti čtyřech článcích {articles}, sepsané podle řečených starých nařízení, pod nimiž je připojen posudek našeho civilního lieutenanta {lieutenant civil} v pařížském Châteletu {Chastelet}… [je] potvrzujeme a schvalujeme, aby jich řečení žadatelé užívali… Dáno v Paříži v měsíci dubnu léta Páně tisícího šestistého padesátého třetího, Naší vlády roku desátého (2).
+- typ: nadpis
+  uroven: 2
+  de: VI. 1685, 3 mars.
+  cs: VI. 1685, 3. března.
+- typ: odstavec
+  de: Arrêt du Parlement entre passementiers et tireurs d'or (3).
+  cs: Nález parlamentu {arrêt du Parlement} ve sporu mezi prýmkaři {passementiers} a tahači zlata {tireurs d'or} (3).
+- typ: odstavec
+  de: Coll. Rondonneau, AD, XI, 14. — Coll. Lamoignon, t. XVII, fol. 241.
+  cs: Coll. Rondonneau, AD, XI, 14. — Coll. Lamoignon, t. XVII, fol. 241.
+- typ: odstavec
+  de: |-
+    La Cour..... maintient les jurés et communauté des tireurs d'or en la possession de tirer l'or et l'argent, tant fin que faux, le battre et ecacher, mesme filer
+  cs: |-
+    Soudní dvůr {Cour}… potvrzuje přísežné {jurés} a cech {communauté} tahačů zlata v držbě práva táhnout zlato a stříbro, ryzí i nepravé, tepat je a zplošťovat {ecacher}[^1], ba i příst
+- typ: odstavec
+  de: (1) Corbie, Somme, arrondissement d'Amiens.
+  cs: (1) Corbie, departement Somme, arrondissement Amiens.
+- typ: odstavec
+  de: |-
+    (2) 1656, 7 septembre. — Arrêt du Parlement. La Cour..... permet à l'une et à l'autre desdites communautés de passementiers-boutonniers et fourbisseurs, de faire les moules de poignées d'épées et d'en continuer le trafic. (Coll. Lamoignon, t. XIII, fol. 611-615. — AD, XI, 14.)
+  cs: |-
+    (2) 1656, 7. září. — Nález parlamentu. Soudní dvůr… dovoluje oběma řečeným cechům, prýmkařům a knoflíkářům {passementiers-boutonniers} i mečířům {fourbisseurs}, vyrábět jádra {moules} rukojetí mečů a dále s nimi obchodovat. (Coll. Lamoignon, t. XIII, fol. 611-615. — AD, XI, 14.)
+- typ: odstavec
+  de: |-
+    1660, 17 avril. — Lettres patentes de Louis XIV, confirmant purement et simplement aux passementiers leurs statuts et l'arrêt précédent. (Coll. Lamoignon, t. XIV, fol. 113.)
+  cs: |-
+    1660, 17. dubna. — Patentní listina {lettres patentes} Ludvíka XIV., která prostě a bez výhrad potvrzuje prýmkařům jejich stanovy a předchozí nález. (Coll. Lamoignon, t. XIV, fol. 113.)
+- typ: odstavec
+  de: |-
+    1661, 27 mai. — Déclaration du Roi en interprétation de celle du 27 novembre 1660 et en considération du tort qu'elle faisait aux ouvriers. «Voulons et nous plaist que nos sujets puissent porter toutes sortes de passements de dentelles et autres ouvrages de fil, pourvu qu'ils soient faits et manufacturés dans nostre royaume, faisant deffense de porter aucun passement, point de Gênes, de Venise et autres ouvrages de fil, fabriquez dans les pays estrangers..... et aux marchands de faire venir et vendre aucuns de ces ouvrages.» (Coll. Lamoignon, t. XIV, fol. 315.)
+  cs: |-
+    1661, 27. května. — Královská deklarace {Déclaration du Roi}, která vykládá deklaraci z 27. listopadu 1660 s ohledem na škodu, kterou tato deklarace působila dělníkům {ouvriers}[^2]. „Chceme a líbí se nám, aby naši poddaní směli nosit všechny druhy krajkových prýmků {passements de dentelles} a jiných výrobků z nití {fil}, pokud jsou zhotoveny a vyrobeny v našem království; zakazujeme nosit jakékoli prýmky, janovskou či benátskou krajku {point de Gênes, de Venise} a jiné výrobky z nití zhotovené v cizích zemích… a kupcům dávat je dovážet a prodávat jakékoli takové výrobky.“ (Coll. Lamoignon, t. XIV, fol. 315.)
+- typ: odstavec
+  de: |-
+    (3) 1691, 15 mai. — Déclaration du Roi portant union des offices de jurés à la communauté des passementiers : «Louis..... unissons et incorporons audit corps et communauté des passementiers boutonniers les offices de jurés en payant la somme de quatre mille livres....., pour sureté de laquelle sera payé à l'avenir par chaque juré 150 livres au lieu de 120; pour maitrise par chef d'œuvre, 60 livres au lieu de 30, et pour les fils de maitres,
+  cs: |-
+    (3) 1691, 15. května. — Královská deklarace o připojení úřadů {offices} přísežných k cechu prýmkařů: „Ludvík… připojujeme a začleňujeme k řečenému sboru {corps} a cechu prýmkařů a knoflíkářů úřady přísežných za zaplacení částky čtyř tisíc liber…, k jejímuž zajištění se bude napříště platit za každého přísežného 150 liber místo 120; za mistrovské právo {maitrise} na mistrovský kus {chef d'œuvre} 60 liber místo 30 a za syny mistrů
+poznamky:
+- n: 1
+  text: Ecacher (écacher) – rozplácnout, zploštit; tažený zlatý nebo stříbrný drát se válcoval na plochý pásek (lamelu, „plátek“), který se pak ovíjel kolem hedvábné nitě (předené zlato, or filé). Srov. zplošťovač (écacheur) u tahačů zlata, s. 68–80.
+- n: 2
+  text: Deklarace z 27. listopadu 1660 byla jedním z nařízení proti přepychu, které zakazovalo nosit na oděvech zlaté a stříbrné prýmky a krajky; deklarace z roku 1661 ji zmírnila ve prospěch domácí výroby a zakázala jen krajky zahraniční.

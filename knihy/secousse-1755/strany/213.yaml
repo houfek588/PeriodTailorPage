@@ -1,0 +1,67 @@
+id: '213'
+list: '213'
+strana: recto
+sken: 248
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    (9) Item. Que aucun dudit mestier ne pourra pour vendre, entasser ne mectre en tas aucune laine, se ainsy n'est qu'elle ait esté & soit bien sechée, & qu'elle soit bonne, loyale & marchande, sur paine de vint solz Parisis d'amende; quinze solz pour le Roy, & cinq solz aux Gardes dudit mestier.
+  cs: |-
+    (9) Item. Nikdo z řečeného řemesla {mestier} nesmí za účelem prodeje skládat ani dávat na hromadu žádnou vlnu {laine}, pokud nebyla a není dobře usušena a pokud není dobrá, poctivá a prodejná, pod pokutou {amende} dvaceti pařížských sou {solz Parisis}; patnáct sou pro krále a pět sou strážcům {Gardes} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    (10) Item. Que aucun dudit mestier ne pourra mettre ne tenir en besongne sans la licence & congé des Maistres dudit mestier, aucuns des Varlès à louer des autres Maistres dudit mestier, sur paine de quarante solz Parisis d'amende; c'est assavoir, trente-deux solz au Roy, & huit solz aux Gardes dudit mestier, ᵃ sans le congé des Maistres.
+  cs: |-
+    (10) Item. Nikdo z řečeného řemesla nesmí bez svolení a dovolení mistrů {Maistres} řečeného řemesla zaměstnat ani držet v práci žádného z najímaných pacholků {Varlès à louer} jiných mistrů řečeného řemesla, pod pokutou čtyřiceti pařížských sou, totiž třicet dva sou králi a osm sou strážcům řečeného řemesla, ᵃ bez dovolení mistrů.
+- typ: odstavec
+  de: |-
+    (11) Item. Aucun Maistre dudit mestier à Paris, qui aura trois Varlès, ne pourra refuser à un autre des Maistres d'icellui mestier à Paris, qui aura besongne ᵇ hastive & necessaire à faire, l'un desdiz trois Varlès, pour lui aidier à parfaire ycelle, ᶜ par payant toutesvoies ᵈ dudit Maistre ycellui Varlet de son salaire raisonnable, à & sur paine de quarante solz d'amende; c'est assavoir, trente-deux solz au Roy, & huit solz aux Gardes dudit mestier.
+  cs: |-
+    (11) Item. Žádný mistr řečeného řemesla v Paříži, který bude mít tři pacholky, nesmí jinému mistru téhož řemesla v Paříži, který bude mít ᵇ naléhavou a nutnou práci, odepřít jednoho z těch tří pacholků, aby mu pomohl ji dokončit, ᶜ ovšem za to, že ᵈ řečený mistr tomu pacholkovi zaplatí přiměřenou mzdu {salaire}; pod pokutou čtyřiceti sou, totiž třicet dva sou králi a osm sou strážcům řečeného řemesla.
+- typ: odstavec
+  de: |-
+    (12) Item. Que Marchans Forains ne pourront vendre ne exposer en vente à Paris, aucunes denrées de megis, jusques ad ce que elles aient esté visitées par les Gardes dudit mestier, & que elles soient rapportées estre bonnes, loyales & marchandes, sur paine d'estre confisquées & acquises au Roy nostre S. & de estre ᵉ arses, ou au moins sur paine d'amende arbitraire.
+  cs: |-
+    (12) Item. Přespolní kupci {Marchans Forains} nesmějí v Paříži prodávat ani vystavovat na prodej žádné jirchářské zboží {denrées de megis}, dokud je neprohlédnou {visitées} strážci řečeného řemesla a dokud o něm neohlásí, že je dobré, poctivé a prodejné, pod trestem, že bude zabaveno a propadne králi, našemu pánu, a bude ᵉ spáleno, nebo přinejmenším pod pokutou podle uvážení {amende arbitraire}.
+- typ: odstavec
+  de: |-
+    (13) Item. Que aucun dudit mestier soit Maistre ou Varlet, ne s'entremecte de aler ès maisons d'aucuns Tenneurs ne autres, pour peler peaulx, ne ᶠ ordonner cuir, ne conseillier yceulx Tenneurs ne autres, en quelque maniere que ce soit de leurs ᵍ marchiez, ne autres choses en chose qui concerne & regarde ledit mestier, sur paine de soixante solz Parisis d'amende; c'est assavoir, quarante solz au Roy, & vint solz à la Confrarie & aux Gardes d'icellui, à chascun pour moitié.
+  cs: |-
+    (13) Item. Nikdo z řečeného řemesla, ať mistr, nebo pacholek {Varlet}, ať se nepouští do toho, aby chodil do domů nějakých koželuhů {Tenneurs} nebo jiných loupat kůže {peler peaulx} nebo ᶠ upravovat kůži {ordonner cuir}, ani aby jakýmkoli způsobem radil těmto koželuhům nebo jiným v jejich ᵍ obchodech {marchiez} či v jiných věcech, které se týkají a dotýkají řečeného řemesla, pod pokutou šedesáti pařížských sou, totiž čtyřicet sou králi a dvacet sou bratrstvu {Confrarie} a strážcům řemesla, každému polovinu.
+- typ: odstavec
+  de: |-
+    (14) Item. Que tous les Maistres dudit mestier demourans en ladicte Ville & Forbours, pourront achetter en plain Marché de Marchans Forains & autres, toutes denrées appartenans audit mestier, que ilz verront à veue d'œil, sans ce que ilz en puissent achetter aucunes, sans ycelles veoir, à & sur paine de soixante solz Parisis d'amende; quarante solz pour le Roy, & vint solz Parisis; c'est assavoir, la moitié à la Confrarie dudit mestier, & l'autre aux Gardes d'icellui.
+  cs: |-
+    (14) Item. Všichni mistři řečeného řemesla bydlící v řečeném městě a předměstích {Forbours} mohou na veřejném trhu {plain Marché} kupovat od přespolních kupců i od jiných veškeré zboží {denrées} patřící k řečenému řemeslu, které uvidí na vlastní oči, aniž by směli nějaké koupit, aniž by je viděli, a to pod pokutou šedesáti pařížských sou; čtyřicet sou pro krále a dvacet pařížských sou, z toho polovina bratrstvu řečeného řemesla a druhá [polovina] jeho strážcům.
+- typ: odstavec
+  de: |-
+    Et que yceulx nouveaulx poins & articles, en corrigant, interpretant & augmentant audit ancien Registre, feussent joints à ycellui par la forme & maniere cy-dessus posez; laquele chose nostredit Prevost, ou cas qu'il Nous plairoit, leur avoit octroyée & accordée, si comme ilz disoient; requerans à grant instance avoir sur ce noz Lettres patentes en las de soye & cire vert, afin de perpetuel memoire, ou cas où lesdictes Ordonnances & Statuts Nous sembleroient utiles & prouffitables pour le bien publique & celui dudit mestier. Nous adecertes, oye sur ce que dit est, la relacion de nostredit Prevost qui Nous a relaté & affermé par serement, que à grant & meure deliberacion de nostre Conseil estant oudit Chastellet, il avoit veu & fait veoir & examiner par pluseurs & iteratives fois par nos Advocas, Procureurs & autres noz Conseilliers oudit Chastellet, tant en la presence desdiz Mesgissiers comme en leur absence, lesdiz nouveaulx poins & articles; & finablement tous yceulx noz Conseilliers, nostredit Procureur, lesditz Mesgissiers & chascun d'eulx, nul contredisant, avoient esté d'oppinion, & leur avoit semblé & sembloit en leurs conscience yceulx nouveaulx Status, articles & Ordonnances, estre bonnes, utiles & prouffitables pour le bien de Nous, dudit Mestier & de la chose publique; iceulx poins, articles & Status nouveaulx & chascun d'eulx, en reformant ledit Mestier de bien en mieulx, & en augmentant, interpretant & corrigant ledit ancien Registre par la forme & maniere que cy-dessus sont posez & articulez, avons voulu & ordonné, voulons & ordonnons par ces presentes, estre tenuz, gardez & observez d'oresenavant par tous les Mesgissiers de Paris, & autres à qui il appartendra,
+  cs: |-
+    A [prosili také], aby tyto nové body a články {articles} byly k řečenému starému řádu připojeny jako jeho oprava, výklad a rozšíření tak, jak jsou výše uvedeny; to jim náš řečený prévôt pro případ, že by se nám to líbilo, povolil a schválil, jak říkali. Naléhavě žádali, aby o tom dostali naši patentní listinu {Lettres patentes} se zelenou voskovou pečetí na hedvábných šňůrách {las de soye}, na věčnou paměť, pokud by se nám řečená nařízení {Ordonnances} a stanovy {Statuts} zdály užitečné a prospěšné pro obecné blaho i pro blaho řečeného řemesla. My tedy jsme o tom, co bylo řečeno, vyslechli zprávu našeho řečeného prévôta, který nám oznámil a pod přísahou potvrdil, že po důkladné a zralé poradě naší rady zasedající v řečeném Châteletu řečené nové body a články prohlédl a dal mnohokrát a opakovaně prohlédnout a přezkoumat našimi advokáty, prokurátory a jinými našimi rady v řečeném Châteletu, jak v přítomnosti řečených jirchářů {Mesgissiers}, tak v jejich nepřítomnosti; a že nakonec všichni tito naši radové, náš řečený prokurátor, řečení jircháři i každý z nich, aniž by kdo odporoval, byli toho mínění a zdálo se jim a zdá se jim podle jejich svědomí, že tyto nové stanovy, články a nařízení jsou dobré, užitečné a prospěšné pro naše dobro, pro dobro řečeného řemesla i pro obecné blaho. Proto jsme chtěli a nařídili a touto listinou chceme a nařizujeme, aby tyto body, články a nové stanovy i každý z nich – k nápravě řečeného řemesla od dobrého k lepšímu a k rozšíření, výkladu a opravě řečeného starého řádu tak, jak jsou výše uvedeny a rozčleněny do článků – byly odnynějška drženy, zachovávány a dodržovány všemi pařížskými jircháři i jinými, jichž se to bude týkat,
+- typ: odstavec
+  de: ᵃ répétition inutile.
+  cs: ᵃ zbytečné opakování.
+- typ: odstavec
+  de: ᵇ pressée.
+  cs: ᵇ spěšnou [hastive].
+- typ: odstavec
+  de: ᶜ en.
+  cs: ᶜ en [tím, že; místo par].
+- typ: odstavec
+  de: ᵈ par ledit.
+  cs: ᵈ par ledit [řečeným; místo dudit].
+- typ: odstavec
+  de: ᵉ brûlées.
+  cs: ᵉ spálené [arses].
+- typ: odstavec
+  de: ᶠ ap. travailler à la préparation des cuirs.
+  cs: ᶠ patrně (ap.) pracovat na přípravě kůží [ordonner cuir].
+- typ: odstavec
+  de: ᵍ Je crois qu'il faut corr. mestier.
+  cs: ᵍ Myslím, že je třeba opravit na mestier [řemesla; místo marchiez].[^1]
+poznamky:
+- n: 1
+  text: |-
+    Podle editorovy opravy by místo znělo „…ne conseillier yceulx Tenneurs ne autres, en quelque maniere que ce soit, de leurs mestiers…“ – „ani radit koželuhům či jiným v jejich řemeslech“. Překlad drží čtení tisku („obchodech“, marchiez). Zkratka „ap.“ v glose ᶠ znamená patrně „apparemment“ (patrně, zřejmě).

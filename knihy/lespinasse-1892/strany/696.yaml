@@ -1,0 +1,58 @@
+id: '696'
+list: '696'
+strana: verso
+sken: 712
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: V. 1341, 20 octobre.
+  cs: V. 1341, 20. října.
+- typ: odstavec
+  de: Lettre du prévôt de Paris contenant 4 articles de statuts pour les coutiers.
+  cs: List pařížského prévôta {prévôt de Paris} obsahující 4 články stanov {statuts} pro výrobce sypkovin {coutiers}.
+- typ: odstavec
+  de: Bibl. nat., ms. fr. 24069, fol. 83.
+  cs: Bibl. nat., ms. fr. 24069, fol. 83.
+- typ: odstavec
+  de: |-
+    A tous ceuz qui ces lettres verront, Guillaume Gormont, garde de la prevosté de Paris, salut. Comme Jehan du Faut, etc. (1)..... lesquiex et chascun par soy jurèrent et affermèrent yceus articles estre prouffitables à tout le commun peuple et au Roy nostre sire et convenables à meitre avecques leurdit registre. Et ce fait, nous, par manière de addicion et pour le prouffist commun et du Roy nostre sire, avons faict meitre et enregistrer avecques ledit registre les articles qui s'en suivent :
+  cs: |-
+    Všem, kdo tento list uvidí, Guillaume Gormont, správce pařížského prévôtství {garde de la prevosté de Paris}, pozdrav. Jelikož Jehan du Faut atd. (1)… kteří všichni i každý zvlášť přísahali a potvrdili, že tyto články jsou prospěšné všemu obecnému lidu i králi, našemu pánu, a že je vhodné připojit je k jejich řečenému rejstříku {registre}. A když se tak stalo, dali jsme jako dodatek {addicion} a k obecnému prospěchu i k prospěchu krále, našeho pána, vložit a zapsat do řečeného rejstříku tyto články:
+- typ: odstavec
+  de: |-
+    1. C'est assavoir, que nuls ne puist estre oudit mestier se il ny a esté apprentiz deux ans touz acomplis, car autrement ne saroit-il pas bien ledit mestier faire. Et quant il se partira de son mestre, au bout des deux ans, ledit aprentis ou aprentisse achatera ledit mestier vint sols parisis, c'est assavoir, quinze souls pour le Roy nostre sire et cinq souls pour les jurés et gardes dudit mestier, pour leur poine et travail qu'il auront de garder et visiter ledit mestier, se ainssinc est qu'il ne soient filz ou fille de mestre; et se il est filz ou fille de mestre, il paiera dix sols au Roy tant seulement et nient pour les mestres.
+  cs: |-
+    1. Totiž aby nikdo nesměl být v řečeném řemesle {mestier}, nebyl-li v něm učněm {apprentiz} celé dva roky, neboť jinak by toto řemeslo neuměl dobře dělat. A až bude po dvou letech odcházet od svého mistra {mestre}, koupí si řečený učeň nebo učednice {aprentisse} toto řemeslo za dvacet pařížských sou {sols parisis}, totiž patnáct sou pro krále, našeho pána, a pět sou pro přísežné a strážce {jurés et gardes} řečeného řemesla za námahu a práci, kterou budou mít se střežením a prohlížením tohoto řemesla, nejsou-li ovšem synem nebo dcerou mistra; je-li synem nebo dcerou mistra, zaplatí jen deset sou králi a mistrům nic.
+- typ: odstavec
+  de: |-
+    2. Item, que nulz ne nulle dudit mestier puisse avoir que un aprentis ne à moins de temps que dessus est dit.
+  cs: |-
+    2. Dále aby nikdo z řečeného řemesla, muž ani žena, nesměl mít víc než jednoho učně, ani na kratší dobu, než je výše řečeno.
+- typ: odstavec
+  de: |-
+    3. Item, se nuls ne nulle dudit mestier baille coustes à vendre à personne dudit mestier, s'il ne les vent trenscheement (2) sans reprendre ne à autres, il paieront, tant le bailleur comme le preneur, chascun huit sols parisis d'amende au Roy, et chascun deux sols parisis aus mestres gardes jurez.
+  cs: |-
+    3. Dále dá-li kdo z řečeného řemesla, muž nebo žena, peřiny {coustes} k prodeji někomu z řečeného řemesla nebo jiným, aniž by mu je prodal napevno (2) bez možnosti vzít je zpět, zaplatí jak ten, kdo dává, tak ten, kdo přijímá, každý osm pařížských sou pokuty {amende} králi a každý dvě pařížská sou mistrům strážcům přísežným {mestres gardes jurez}.[^1]
+- typ: odstavec
+  de: |-
+    4. Item, que se aucun venoit de dehors du païs, qui vousist ouvrer dudit mestier, qu'il n'y puist entrer sans appeller les mestres, pour savoir se il est souffisant ad ce et de estre reçeu oudit mestier et pour paier les ordenances comme dit est.
+  cs: |-
+    4. Dále přijde-li někdo zvenčí, z cizího kraje, kdo by chtěl pracovat v řečeném řemesle, ať do něj nesmí vstoupit, aniž by se přivolali mistři, aby se zjistilo, zda je k tomu způsobilý {souffisant} a zda může být do řemesla přijat, a aby zaplatil poplatky podle nařízení {ordenances}, jak bylo řečeno.
+- typ: odstavec
+  de: |-
+    En tesmoing de ce, nous avons fait meitre en ces lettres le seel de la prevosté de Paris, le xxe jour d'octobre, l'an de grace mil trois cens quarante et un.
+  cs: |-
+    Na svědectví toho jsme dali k tomuto listu připojit pečeť pařížského prévôtství, dvacátého dne října léta Páně tisícího třístého čtyřicátého prvního.
+- typ: odstavec
+  de: |-
+    (1) Suivent les noms de trente-sept coutiers et coutières formant quinze ménages, le mari et la femme faisant ensemble le métier.
+  cs: |-
+    (1) Následují jména třiceti sedmi výrobců a výrobkyň sypkovin, tvořících patnáct domácností, v nichž muž a žena provozovali řemeslo společně.
+- typ: odstavec
+  de: (2) Absolument, sans retour.
+  cs: (2) Napevno, bez vrácení.
+poznamky:
+- n: 1
+  text: Článek zakazuje prodej v komisi – mistr nesměl svěřit peřiny jinému k prodeji s tím, že si neprodané vezme zpět; prodej mezi členy řemesla musel být konečný.

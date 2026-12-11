@@ -1,0 +1,158 @@
+id: '709'
+list: '709'
+strana: recto
+sken: 725
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: XII. 1618, août.
+  cs: XII. 1618, srpen.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Louis XIII confirmant les statuts des tapissiers-haute-lissiers et sarrasinois, en 27 articles.
+  cs: |-
+    Patentní listina {lettres patentes} Ludvíka XIII. potvrzující stanovy {statuts} čalouníků-tkalců vysokého stavu {tapissiers-haute-lissiers} a tkalců sarazénských koberců {sarrasinois}, o 27 článcích.
+- typ: odstavec
+  de: Statuts de 1756, p. 70.
+  cs: Statuts de 1756, p. 70.
+- typ: odstavec
+  de: |-
+    1. Les maîtres pourront prendre autant d'apprentis qu'ils voudront pour un engagement de six ans.
+  cs: |-
+    1. Mistři {maîtres} smějí přijmout tolik učňů {apprentis}, kolik budou chtít, se závazkem na šest let.
+- typ: odstavec
+  de: |-
+    2. Le compagnon ne devra quitter son maître qu'après avoir achevé l'ouvrage commencé.
+  cs: |-
+    2. Tovaryš {compagnon} nesmí opustit svého mistra dříve, než dokončí započatou práci.
+- typ: odstavec
+  de: 3. Chef-d'œuvre pour obtenir la maîtrise.
+  cs: |-
+    3. Mistrovský kus {chef-d'œuvre} k získání mistrovského práva {maîtrise}.
+- typ: odstavec
+  de: |-
+    4. Aucun compagnon ne pourra, en dehors des maîtres, faire une tapisserie neuve ou la réparer.
+  cs: |-
+    4. Žádný tovaryš nesmí mimo [dílny] mistrů zhotovit novou tapiserii {tapisserie} ani ji opravit.
+- typ: odstavec
+  de: 5. Un compagnon n'aura le droit de tenir ni apprentis ni boutique.
+  cs: 5. Tovaryš nemá právo držet učně ani krám {boutique}.
+- typ: odstavec
+  de: |-
+    6. Les fils de maîtres feront une légère expérience au lieu du chef-d'œuvre.
+  cs: |-
+    6. Synové mistrů vykonají místo mistrovského kusu lehkou zkoušku {expérience}.
+- typ: odstavec
+  de: 7. Les veuves pourront tenir boutique et travailler à la rentraiture.
+  cs: 7. Vdovy smějí držet krám a pracovat na zapošívání {rentraiture}.
+- typ: odstavec
+  de: |-
+    8. Les tapisseries qui auront des trous, des relais cousus de fil ou de la peinture appliquée, seront saisies.
+  cs: |-
+    8. Tapiserie, které budou mít díry, štěrbiny {relais} sešité nití {fil}[^1] nebo nanesenou malbu, budou zabaveny.
+- typ: odstavec
+  de: |-
+    9. Les apprentis payeront 3 sols par an pour le service de la fête de sainte Geneviève, patronne de la confrérie des nôtrés.
+  cs: |-
+    9. Učni zaplatí ročně 3 sou {sols} na bohoslužbu o svátku svaté Jenovéfy, patronky bratrstva {confrérie} tkalců nostrez {nôtrés}.
+- typ: odstavec
+  de: 10. Les compagnons ou leurs maîtres payeront aussi 3 sols.
+  cs: 10. Tovaryši nebo jejich mistři zaplatí rovněž 3 sou.
+- typ: odstavec
+  de: |-
+    11. Le maître qui fera seulement rentraire n'aura pas de métier à tapisserie.
+  cs: |-
+    11. Mistr, který bude jen zapošívat {rentraire}, nebude mít tkalcovský stav na tapiserie {métier à tapisserie}.
+- typ: odstavec
+  de: 12. La tapisserie de rentraiture chaînée de fil sera saisie.
+  cs: |-
+    12. Zapošitá tapiserie s osnovou z nitě {chaînée de fil} bude zabavena.
+- typ: odstavec
+  de: |-
+    13. Les maîtres payeront aux jurés 2 sols par mois; les compagnons, 1 sol.
+  cs: 13. Mistři zaplatí přísežným {jurés} 2 sou měsíčně, tovaryši 1 sou.
+- typ: odstavec
+  de: |-
+    14. Les tapisseries de Flandres, d'Auvergne et de Feuilletin (1) seront visitées à l'entrée, par les jurés, avant d'être vendues, à peine de 20 livres d'amende; elles seront marquées et soumises au droit de 4 sols par chaque sceau.
+  cs: |-
+    14. Tapiserie z Flander, z Auvergne a z Feuilletinu (1) budou při dovozu prohlédnuty přísežnými dříve, než budou prodány, pod pokutou {amende} 20 liber {livres}; budou označeny a podrobeny poplatku 4 sou za každou pečeť {sceau}.
+- typ: odstavec
+  de: 15. Les jurés pourront aller partout faire les visitations.
+  cs: 15. Přísežní smějí všude konat prohlídky {visitations}.
+- typ: odstavec
+  de: |-
+    16. Nul ne pourra rentraire ni rafraîchir une tapisserie s'il n'a fait six ans d'apprentissage.
+  cs: |-
+    16. Nikdo nesmí zapošívat ani osvěžovat {rafraîchir} tapiserii, pokud se šest let neučil {apprentissage}.
+- typ: odstavec
+  de: |-
+    17. Les compagnons et apprentis devront adresser aux jurés leur demande pour faire le chef-d'œuvre.
+  cs: |-
+    17. Tovaryši a učni musí podat přísežným žádost o vykonání mistrovského kusu.
+- typ: odstavec
+  de: |-
+    18. Élection, le 4 janvier de chaque année, de deux jurés : un maître de haute-lisse, l'autre de rentraiture.
+  cs: |-
+    18. Volba dvou přísežných každoročně 4. ledna: jednoho mistra vysokého stavu {haute-lisse} a druhého [mistra] zapošívání.
+- typ: odstavec
+  de: |-
+    19. Les maîtres de rentraiture n'auront qu'un apprenti, sauf la sixième et dernière année.
+  cs: |-
+    19. Mistři zapošívání budou mít jen jednoho učně, kromě šestého a posledního roku [jeho učení].
+- typ: odstavec
+  de: |-
+    20. Les veuves pourront faire la rentraiture, mais perdront ce droit si elles se marient avec une personne non du métier.
+  cs: |-
+    20. Vdovy smějí zapošívat, ale toto právo ztratí, provdají-li se za osobu, která není z řemesla {métier}.
+- typ: odstavec
+  de: |-
+    21. Les fils de maîtres de rentraiture feront une expérience et les autres un chef-d'œuvre.
+  cs: |-
+    21. Synové mistrů zapošívání vykonají zkoušku a ostatní mistrovský kus.
+- typ: odstavec
+  de: |-
+    22. Les Maîtres, compagnons et apprentis de rentraiture seront tenus aux mêmes droits que les haute-lissiers.
+  cs: |-
+    22. Mistři, tovaryši a učni zapošívání budou povinni [platit] tytéž poplatky {droits} jako tkalci vysokého stavu {haute-lissiers}.
+- typ: odstavec
+  de: |-
+    23. Ils pourront raccoutrer, mettre en couleur, acheter et vendre des tapis neufs et vieux.
+  cs: |-
+    23. Smějí spravovat {raccoutrer}, obnovovat barvy {mettre en couleur}, kupovat a prodávat nové i staré koberce {tapis}.
+- typ: odstavec
+  de: |-
+    24. Les rentraitures devront être bien faites, avec des chaînes de laine.
+  cs: 24. Zapošívání musí být dobře provedeno, s osnovou {chaînes} z vlny.
+- typ: odstavec
+  de: |-
+    25. Défense à toute personne qui n'est pas maître de travailler à un tapis de Turquie.
+  cs: |-
+    25. Zákaz pracovat na tureckém koberci {tapis de Turquie} pro každého, kdo není mistr.
+- typ: odstavec
+  de: 26. Tout ouvrage sera conforme aux dessins et patrons des maîtres.
+  cs: 26. Každá práce bude odpovídat kresbám a předlohám {patrons} mistrů.
+- typ: odstavec
+  de: |-
+    27. Les compagnons devront terminer leur ouvrage avant de quitter leur maître; ils travailleront de 5 à 7 heures en été, de 6 à 8 heures en hiver (2).
+  cs: |-
+    27. Tovaryši musí dokončit svou práci, než opustí svého mistra; budou pracovat v létě od 5 do 7 hodin, v zimě od 6 do 8 hodin[^2] (2).
+- typ: odstavec
+  de: (1) Felletin, Creuse, arr. d'Aubusson.
+  cs: (1) Felletin, departement Creuse, arrondissement Aubusson.
+- typ: odstavec
+  de: |-
+    (2) 1621, 11 décembre. — Arrêt du Parlement déclarant que les haute-lissiers jouiront desdits statuts et que les courtepointiers et nôtrés pourront les incorporer en leurs corps. (Statuts, p. 82.)
+  cs: |-
+    (2) 1621, 11. prosince. — Nález parlamentu {arrêt du Parlement} prohlašující, že tkalci vysokého stavu budou požívat řečených stanov a že prošívači přikrývek {courtepointiers} a tkalci nostrez je [tj. tkalce vysokého stavu] smějí přijmout do svého sboru {corps}. (Statuts, p. 82.)
+- typ: odstavec
+  de: 1622, 23 mai. — Arrêt du Parlement entre
+  cs: 1622, 23. května. — Nález parlamentu mezi
+poznamky:
+- n: 1
+  text: |-
+    Relais – štěrbiny, které při tkaní tapiserie vznikají na svislém rozhraní dvou barevných ploch (útek se tu neprovazuje) a dodatečně se sešívají; sešít je bylo třeba vlnou nebo hedvábím, nikoli lněnou nití (fil), která se v tapiserii považovala za falešný materiál (srov. čl. 9 a 12 stanov z roku 1636, s. 711).
+- n: 2
+  text: |-
+    Tj. v létě od páté hodiny ranní do sedmé večerní, v zimě od šesté ranní do osmé večerní; vydavatelův výtah časy dále nerozvádí. Feuilletin v čl. 14 je tisková podoba jména Felletin (viz pozn. 1).

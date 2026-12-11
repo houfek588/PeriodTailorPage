@@ -1,0 +1,50 @@
+id: '170'
+list: '170'
+strana: verso
+sken: 182
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    peut prendre autre durant le terme que celui lui devra au jour et a l'heure que celui se partira de lui.
+  cs: |-
+    přijmout jiného [učně] během doby, kterou mu ten [prodaný] ještě měl sloužit ode dne a hodiny, kdy od něho odešel.
+- typ: odstavec
+  de: |-
+    17. Item, se aucuns et aucunes estoient trouvés ne prouvés en ces forfaiz, il payera xl sols, xxx sols au Roy, x sols aus necessités du mestier. Et li sera osté l'aprentis ou l'aprentice et mis et assegné ailleurs par le conseil des gardes dou dit mestier.
+  cs: |-
+    17. Item, kdyby byl někdo, muž nebo žena, přistižen nebo usvědčen z těchto přestupků {forfaiz}, zaplatí 40 sou {sols}, [z toho] 30 sou králi [a] 10 sou na potřeby {necessités} řemesla {mestier}. A bude mu odňat učeň nebo učnice {aprentis ou aprentice} a na radu strážců {gardes} řečeného řemesla umístěn a přidělen jinam.
+- typ: odstavec
+  de: |-
+    18. Item, se il avenoit que l'aprentis ou l'aprentice feust vendu en la manière que dessus est dit, que ledit aprentis ou aprentice ne se peust rachater lui-mesme, ains soit venduz aus maistres et aus mestresses dou dit mestier, pource que nul ne nulle ne puet estre entroduit souffisamment en l'art dou dit mestier a moins des huit ans dessus diz; et se aucuns y estoient trouvez ne prouvés, maistres ou maistresses vendant en autre manière que dessus est dit, il paieroit xl sols d'amande, trente sols au Roy et x aus necessités dou dit mestier.
+  cs: |-
+    18. Item, kdyby se stalo, že by byl učeň nebo učnice prodán způsobem výše řečeným, aby se řečený učeň nebo učnice nesměl vykoupit sám, nýbrž aby byl prodán mistrům a mistryním {maistres et mestresses} řečeného řemesla, protože nikdo, muž ani žena, nemůže být dostatečně uveden do umění řečeného řemesla za méně než výše řečených osm let; a kdyby byli někteří mistři nebo mistryně přistiženi nebo usvědčeni, že prodávají jinak, než je výše řečeno, zaplatí 40 sou pokuty {amande}, třicet sou králi a 10 na potřeby řečeného řemesla.
+- typ: odstavec
+  de: |-
+    19. Item, se il avient que l'aprentis ou l'aprentice soit pris souffisamment, si comme dessus est dit, que le maistre ou la maistresse de l'aprentis ou de l'aprantice ne le puist garder, puis le marché fait, plus de huit jours, en son hostel, que il ne soit enregistré par devers les gardes dou dit mestier. Et s'il avient que l'aprentis ou l'aprentice soit gardé oultre le terme dessus dit, que il ne soit enregistrés en la manière que dessus est dit, le maistre ou la maistresse d'icelui ou d'icelle paiera douze sols, viii sols au Roy, et iv aus necessitez dou dit mestier, sauf pour toutes choses et pour toutes les ordenances et statuz nostre sire le Roy Phelippe, que Diex absoille, faites et ordenées de par ycelui seigneur sur les mestiers de Paris. Et n'est mie nostre entencion que pour raison des choses dessus dictes d'aler avant, ne faire aucune chose contre iceuz estatuz ou ordenances faiz dou temps dudit nostre sire le Roy Phelippe que Diex absoille. En tesmoing de ce nous avons mis en ces lettres le seel de la prevosté de Paris, l'an et le jour dessusdiz.
+  cs: |-
+    19. Item, kdyby se stalo, že by byl učeň nebo učnice řádně přijat, jak je řečeno výše, aby jej mistr nebo mistryně nesměli po uzavření smlouvy {marché} držet ve svém domě {hostel} déle než osm dní, aniž by byl zapsán u strážců řečeného řemesla. A kdyby se stalo, že by byl učeň nebo učnice držen déle než výše řečenou lhůtu, aniž by byl zapsán způsobem výše řečeným, zaplatí jeho nebo její mistr nebo mistryně dvanáct sou, 8 sou králi a 4 na potřeby řečeného řemesla; to vše s výhradou všech nařízení {ordenances} a stanov {statuz} našeho pána krále Filipa, jemuž Bůh odpusť[^1], která tento pán učinil a vydal o pařížských řemeslech. A není naším úmyslem z důvodu výše řečených věcí postupovat dále ani činit cokoli proti těmto stanovám nebo nařízením vydaným za časů řečeného našeho pána krále Filipa, jemuž Bůh odpusť. Na svědectví toho jsme k tomuto listu připojili pečeť pařížského prévôtství, léta a dne výše řečeného.
+- typ: nadpis
+  uroven: 2
+  de: III. 1469, 7 novembre.
+  cs: III. 1469, 7. listopadu.
+- typ: odstavec
+  de: |-
+    Sentence du prévôt de Paris homologative de statuts pour la confrérie des brodeurs, en 6 articles, et lettres confirmatives de Louis XI.
+  cs: |-
+    Rozhodnutí {sentence} pařížského prévôta {prévôt de Paris}, kterým schvaluje stanovy bratrstva {confrérie} vyšívačů {brodeurs} o 6 článcích, a potvrzovací listina {lettres} Ludvíka XI.
+- typ: odstavec
+  de: Arch. nat., Livre gris, Y 6³, fol. 178 v°. — Coll. Lamoignon, t. IV, fol. 586 et 598.
+  cs: Arch. nat., Livre gris, Y 6³, fol. 178 v°. — Coll. Lamoignon, t. IV, fol. 586 et 598.
+- typ: odstavec
+  de: |-
+    A touz ceulz qui ces presentes lettres verront, Robert d'Estouteville..... les marchans brodeurs ont faict rediger certains statuz et ordonnances qui ou temps passé avoient et ont esté entretenuz ou dit mestier, comme ils disoient, desquelz status et ordonnances la teneur s'ensuyt :
+  cs: |-
+    Všem, kdo tento list uvidí, Robert d'Estouteville[^2]… kupci vyšívači {marchans brodeurs} dali sepsat jisté stanovy a nařízení, které se, jak pravili, v řečeném řemesle v minulosti zachovávaly a zachovávají a jejichž znění následuje:
+poznamky:
+- n: 1
+  text: Král Filip, „jemuž Bůh odpusť“ (tj. již zesnulý) – Filip IV. Sličný (zemř. 1314), za jehož vlády byla vydána řada nařízení o pařížských řemeslech; jeho syn Ludvík X. zemřel až v červnu 1316, tedy po vydání této listiny.
+- n: 2
+  text: Robert d'Estouteville, pařížský prévôt v letech 1446–1479. Editor text listiny zkrátil (vynechávka mezi jménem prévôta a vyprávěcí částí).

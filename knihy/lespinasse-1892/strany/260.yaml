@@ -1,0 +1,72 @@
+id: '260'
+list: '260'
+strana: verso
+sken: 274
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    celebration du saint service divin, dit, faict et celebré pour nous, noz predecesseurs et lesdits marchans merciers supplians, en la dicte eglise du Sepulcre, tout ainsy que des mestiers des artizans..... les exemptons par lesdites presentes, à la charge touteffois que lesdiz marchanz merciers et lesdiz jurez, maistres et gardes dudit estat de mercerye, ne feront aucuns bancquetz ne assemblées prejudiciables ne contraires à nostre ordonnance, concernant l'abolition desdites confrairies.
+  cs: |-
+    slavení svaté bohoslužby, která se říká, koná a slaví za nás, za naše předchůdce a za řečené prosící kramáře v řečeném kostele Božího hrobu, zcela tak jako u řemesel {mestiers} řemeslníků … tímto listem je [od toho] osvobozujeme, ovšem pod podmínkou, že řečení kramáři {marchanz merciers} a řečení přísežní, mistři a strážci {jurez, maistres et gardes} řečeného kramářského stavu {estat de mercerye} nebudou pořádat žádné hostiny {bancquetz} ani shromáždění, která by byla na újmu nebo v rozporu s naším nařízením {ordonnance} o zrušení řečených bratrstev {confrairies}.
+- typ: odstavec
+  de: |-
+    ..... Donné à Villiers-Costeraiz le douziesme jour de juing, l'an de grace mil cinq cens quarante troys et de nostre règne le vingt neufviesme (1).
+  cs: |-
+    … Dáno ve Villers-Cotterêts dvanáctého dne června léta Páně tisícího pětistého čtyřicátého třetího a našeho kralování dvacátého devátého (1).
+- typ: nadpis
+  uroven: 2
+  de: VI. 1558, 16 mars.
+  cs: VI. 1558, 16. března.
+- typ: odstavec
+  de: Statuts des merciers en 32 articles et lettres patentes de Henri II qui les confirment.
+  cs: Stanovy kramářů o 32 článcích a patentní listina Jindřicha II., která je potvrzuje.
+- typ: odstavec
+  de: |-
+    Ordonn., vol. de François II, X1a 8623, fol. 109. — 2e cahier neuf, Y 85, fol. 39. Bannières, 6e vol., Y 11, fol. 23. — Coll. Lamoignon, t. VII, fol. 677.
+  cs: |-
+    Ordonn., vol. de François II, X1a 8623, fol. 109. — 2e cahier neuf, Y 85, fol. 39. Bannières, 6e vol., Y 11, fol. 23. — Coll. Lamoignon, t. VII, fol. 677.
+- typ: odstavec
+  de: |-
+    1. Parce que la mercerie contient en soy six estatz, sçavoir est : le marchand grossier qui debite en gros; marchand de draps de soye; marchand de demyes ostades, sarges et toilles; marchand de toutes menues merceries; marchand joyaulier vendant orphauerie, pierres precieuses, perles et autres joyaulx, et marchand tapicier; et que les gardes et jurez, par chascun an establiz, au tesmoignage, par
+  cs: |-
+    1. Protože kramářství {mercerie} v sobě zahrnuje šest oborů {estatz}, totiž: velkoobchodníka {marchand grossier}, který prodává ve velkém; obchodníka s hedvábnými látkami {draps de soye}; obchodníka s poloostadami {demyes ostades}[^1], seržemi {sarges} a plátny {toilles}; obchodníka se vším drobným kramářským zbožím {menues merceries}; obchodníka klenotníka {marchand joyaulier}, který prodává zlatnické zboží {orphauerie}, drahé kameny, perly a jiné klenoty, a obchodníka čalouníka {marchand tapicier}[^2]; a protože strážci a přísežní {gardes et jurez}, každoročně ustanovovaní na svědectví,
+- typ: odstavec
+  de: |-
+    (1) Dans le grand Livre jaune, ces lettres patentes sont vidimées par une sentence de Antoine du Prat, prévôt de Paris, enregistrant les lettres ci-dessus, du 20 juin 1543.
+  cs: |-
+    (1) V grand Livre jaune je tato patentní listina vidimována rozhodnutím {sentence} pařížského prévôta {prévôt de Paris} Antoina du Prat ze dne 20. června 1543, jímž byla výše uvedená listina zapsána [do rejstříku].
+- typ: odstavec
+  de: |-
+    1545, 10 janvier. — Arrêt du Parlement entre merciers et orfèvres : « ..... Ordonne que inhibitions et defenses seront faites ausdits appelans et tous merciers de nostredite ville de Paris, de vendre et exposer en vente aucuns ouvrages de latton ou cuivre dorez ne argentez, fors et excepté joyaux d'eglise accoustumez à faire pour servir sainte eglise ..... » (Coll. Lamoignon, t. VII, fol. 8.)
+  cs: |-
+    1545, 10. ledna. — Nález parlamentu {arrêt du Parlement} ve sporu mezi kramáři a zlatníky {orfèvres}: „… Nařizuje, aby bylo řečeným odvolatelům i všem kramářům {merciers} našeho řečeného města Paříže zapovězeno a zakázáno prodávat a vystavovat na prodej jakékoli zlacené nebo postříbřené výrobky z mosazi {latton} nebo mědi, vyjma pouze církevní klenoty, jaké se obvykle zhotovují ke službě svaté církvi …“ (Coll. Lamoignon, t. VII, fol. 8.)
+- typ: odstavec
+  de: |-
+    1547, 27 janvier. — Arrêt du Parlement entre merciers, joailliers et orfèvres, portant que les merciers n'ont point recours contre les orfèvres pour les ouvrages faux d'orfèvrerie qu'ils pourraient avoir fabriqués et fixant les amendes au quadruple. (Ibid., t. VII, fol. 95.)
+  cs: |-
+    1547, 27. ledna. — Nález parlamentu ve sporu mezi kramáři, klenotníky {joailliers} a zlatníky, podle něhož kramáři nemají žádný postih vůči zlatníkům za nepravé zlatnické výrobky, které by snad [zlatníci] zhotovili, a který stanoví pokuty {amendes} ve čtyřnásobné výši. (Ibid., t. VII, fol. 95.)
+- typ: odstavec
+  de: |-
+    1548, septembre. — Lettres patentes de Henri II confirmatives des privilèges des merciers joailliers. (Coll. Lamoignon, t. VII, fol. 173. — Ordon., vol. de François II, X1a 8623, fol. 94.)
+  cs: |-
+    1548, září. — Patentní listina {lettres patentes} Jindřicha II. potvrzující výsady kramářů-klenotníků {merciers joailliers}. (Coll. Lamoignon, t. VII, fol. 173. — Ordon., vol. de François II, X1a 8623, fol. 94.)
+- typ: odstavec
+  de: |-
+    1557, 23 juillet. — Arrêt de la cour des Monnaies : « ..... Fait ladite Cour inhibition et defenses a tous merciers, jouailliers, tabletiers, porte paniers et autres personnes de quelque qualité ou condition qu'ils soient, d'acheter, vendre ou tenir en montre aucunes bagues, chaisnes, anneaux et autres ouvrages de cuivre ou laton doré ou argenté, ne autres ouvrages faits d'or ou d'argent trait faux, et de plus acheter des tireurs d'or et d'argent aucun or ou argent trait faux pour employer auxdits ouvrages, le tout sur peine de punition corporelle et d'amende arbitraire ..... » Prononcé le 23e jour de juillet 1557. (Coll. Lamoignon, t. VII, fol. 643; Recueil des orfèvres, p. 523.)
+  cs: |-
+    1557, 23. července. — Nález Mincovního soudu {cour des Monnaies}: „… Řečený soud zapovídá a zakazuje všem kramářům, klenotníkům {jouailliers}, tabletiérům {tabletiers}, nosičům košů {porte paniers}[^3] a jiným osobám jakéhokoli stavu či postavení kupovat, prodávat nebo vystavovat jakékoli prsteny {bagues}, řetězy, kroužky {anneaux} a jiné výrobky ze zlacené nebo postříbřené mědi či mosazi, ani jiné výrobky z nepravého taženého zlata nebo stříbra {or ou argent trait faux}, a dále kupovat od tahačů zlata a stříbra {tireurs d'or et d'argent} jakékoli nepravé tažené zlato nebo stříbro k použití na řečené výrobky, to vše pod trestem tělesným a pokutou podle uvážení {amende arbitraire} …“ Vyhlášeno 23. dne července 1557. (Coll. Lamoignon, t. VII, fol. 643; Recueil des orfèvres, p. 523.)
+- typ: odstavec
+  de: |-
+    1560, 18 janvier. — Lettres patentes de François II confirmant purement et simplement les privilèges des merciers. (Coll. Lamoignon, t. VII, fol. 811. — Ordon., X1a 8623, fol. 108.)
+  cs: |-
+    1560, 18. ledna. — Patentní listina Františka II., která prostě a bez výhrad potvrzuje výsady kramářů. (Coll. Lamoignon, t. VII, fol. 811. — Ordon., X1a 8623, fol. 108.)
+poznamky:
+- n: 1
+  text: Ostade (ostadine, z angl. worsted) – lehká česaná vlněná látka, podobná serži; „demi-ostade“ (poloostada) byla její lehčí nebo polovlněná varianta.
+- n: 2
+  text: Marchand tapicier – kramář obchodující s tapisériemi, koberci a čalounickým zbožím; na rozdíl od cechu čalouníků (tapissiers, titul XXXVIII) je sám nevyráběl.
+- n: 3
+  text: Tabletiers (tabletiéři) – řemeslníci vyrábějící drobné předměty ze dřeva, kosti a slonoviny (destičky na psaní, šachovnice, hřebeny, krabičky); porte-paniers – podomní prodavači, kteří nosili zboží v koších.

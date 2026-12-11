@@ -1,0 +1,47 @@
+id: '275'
+list: '275'
+strana: recto
+sken: 310
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    desdiz Drappiers, auront & pourront avoir contre lesdiz Drappiers recours, accion & poursuite de l'interest, ᵃ perdes & dommaiges qui seront advenuz & adviendront pour deffault desdiz draps ainsi indehument apprestez & moillez, comme dit est; & avec ce, ceulx qui venduz les auront, ou ᵇ qu'ilz les vendront sans estre apprestez ainsi que dit est, seront privez, & dès maintenant pour lors les privons de vendre draps par quinze jours entiers, & par tant de fois comme ilz y mesprandront. Si donnons en mandement au Prevost d'Aucerre, ou à son Lieutenant, que ceste présente Ordonnance face crier & publier solempnelment ᶜ ès fins & mettes de ladicte Prevosté & ressort, par tout où il appartendra, & icelle Ordonnance face tenir & garder en ses termes, en contraingnant ad ce ceulx qui à contraindre seront, par toutes voies & manieres deues: mandons & commandons à tous noz subgez, requerons autres, que en ce ᵈ faisent obeissent diligemment. Donné à Aucerre, soubz nostre Séel, le Vendredi XVI.ᵉ jour de Decembre, l'an mil iiij. & sept. Ainsi signées. ᵉ CHAPRESTEMEUX.
+  cs: |-
+    od řečených soukeníků {Drappiers}, mít a smět mít proti řečeným soukeníkům nárok na náhradu, žalobu a stíhání za újmu, ᵃ ztráty a škody, které jim vzešly a vzejdou z vady řečeného sukna {draps} takto nenáležitě upraveného {apprestez} a vymočeného {moillez}, jak bylo řečeno; a kromě toho ti, kdo je prodali nebo ᵇ kdo je budou prodávat, aniž je upraveno, jak bylo řečeno, budou zbaveni [práva] prodávat sukno – a už nyní je ho pro takový případ zbavujeme – na celých patnáct dní, a to pokaždé, kdy se v tom proviní. Proto přikazujeme prévôtovi {Prevost} v Auxerre nebo jeho zástupci {Lieutenant}, aby toto nařízení {Ordonnance} dal slavnostně vyvolat a vyhlásit ᶜ v mezích a hranicích řečeného prévôtství {Prevosté} a soudního obvodu {ressort}, všude, kde to bude náležité, a aby toto nařízení dal dodržovat a zachovávat v jeho znění a přiměl k tomu všemi náležitými cestami a způsoby ty, které bude třeba přimět. Všem našim poddaným přikazujeme a nařizujeme a jiné žádáme, aby ho ᵈ v tom, co bude činit, pilně poslouchali. Dáno v Auxerre pod naší pečetí v pátek 16. dne prosince léta 1407. Takto podepsáno: ᵉ CHAPRESTEMEUX.
+- typ: nadpis
+  uroven: 3
+  de: Suite des Lettres de Charles VI.
+  cs: Pokračování listiny Karla VI.
+- typ: odstavec
+  de: |-
+    Lesquelles Lettres dessus transcriptes avons aggréables, & l'Ordonnance & Statuz contenuz en icelles, de nostre pleniere puissance & auctorité Royal, pour le bien & utilité de la chose publique, & en tant que icelle Ordonnance ᶠ Statuz ont esté bien & dehument faiz, icelles louons, agréons, ratiffions, approuvons, & d'abondant par ces présentes les confirmons. Si donnons en mandement par la teneur de ces présentes, à noz Bailli & Prevost dudit Aucerre, & à tous noz autres Justiciers & Officiers, ou à leurs Lieuxtenans, & à chascun d'eulx, si comme à lui appartendra, que ces presentes confirmacion & aprobacion facent tenir & garder sans enfraindre. Et que ce soit ferme chose, &c. sauf en autres choses, &c. Donné à Paris, ou mois de Decembre, l'an de grace mil CCCC & sept, & le xxviij.ᵉ de nostre Regne.
+  cs: |-
+    Tuto výše přepsanou listinu {Lettres} i nařízení {Ordonnance} a stanovy {Statuz} v ní obsažené máme za milé, a z naší plné moci a královské autority, pro dobro a užitek obecného blaha, a pokud bylo toto nařízení ᶠ a stanovy vydány dobře a náležitě, je chválíme, přijímáme, ratifikujeme, schvalujeme a nad to touto listinou potvrzujeme. Proto zněním této listiny přikazujeme našim bailliovi {Bailli} a prévôtovi {Prevost} v řečeném Auxerre a všem našim jiným soudním úředníkům {Justiciers} a úředníkům {Officiers} nebo jejich zástupcům {Lieuxtenans}, a každému z nich, jak mu to bude příslušet, aby toto potvrzení a schválení dali dodržovat a zachovávat bez porušení. A aby to bylo pevné atd., s výhradou v jiných věcech atd. Dáno v Paříži v měsíci prosinci léta Páně 1407, našeho kralování 28.
+- typ: odstavec
+  de: Par le Roy, à la relacion du Conseil. COINGNET.
+  cs: Z rozkazu krále, na zprávu rady. COINGNET.
+- typ: odstavec
+  de: ᵃ corr. pertes.
+  cs: ᵃ opr. pertes [ztráty; místo perdes].
+- typ: odstavec
+  de: ᵇ corr. qui.
+  cs: ᵇ opr. qui [místo qu'ilz].
+- typ: odstavec
+  de: ᶜ dans l'étendue.
+  cs: ᶜ v rozsahu [ès fins & mettes].
+- typ: odstavec
+  de: ᵈ corr. faisant.
+  cs: ᵈ opr. faisant [činícímu; místo faisent].
+- typ: odstavec
+  de: 'ᵉ Il y a: Chapfremeux dans les Lettres du 24 de Janvier suivant.'
+  cs: 'ᵉ V listině z 24. následujícího ledna stojí: Chapfremeux [místo Chaprestemeux].[^1]'
+- typ: odstavec
+  de: ᶠ supp. &.
+  cs: ᶠ doplň &.
+poznamky:
+- n: 1
+  text: |-
+    V marginálii je slovo rozdělené „Chap-|fremeux“ a druhá část je na skenu poškozená; čtení Chapfremeux potvrzuje podpis CHAPFREMEUX v listině z 24. ledna 1407 (tj. 1408) na [[301|s. 301]], kde editor naopak uvádí variantu Chaprestemeux. Jde o tutéž osobu (patrně písaře bailliagu Auxerre).

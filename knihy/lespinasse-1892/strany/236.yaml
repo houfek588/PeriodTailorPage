@@ -1,0 +1,133 @@
+id: '236'
+list: '236'
+strana: verso
+sken: 250
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Le grand-garde existait depuis la fin du XVIe siècle; il paraît dans les statuts de 1601 et 1613. C'est aussi en 1596 que commence le Registre des délibérations des merciers (1), où l'on trouve des faits intéressants pour l'histoire générale. Le texte de 1613 est le dernier qui renferme des statuts complets selon le régime corporatif. Les autres pièces émises dans la suite avaient pour but la défense de leurs intérêts; les nombreux arrêts transcrits dans nos pièces leur ont toujours donné gain de cause.
+  cs: |-
+    Vrchní strážce {grand-garde} existoval od konce 16. století; objevuje se ve stanovách {statuts} z let 1601 a 1613. Roku 1596 začíná také Registre des délibérations des merciers (Kniha usnesení kramářů) (1), v níž lze najít fakta zajímavá pro obecné dějiny. Text z roku 1613 je posledním, který obsahuje úplné stanovy podle cechovního zřízení. Další listiny vydané později sledovaly obranu jejich zájmů; četné nálezy {arrêts} otištěné v našich listinách jim vždy daly za pravdu.
+- typ: odstavec
+  de: |-
+    Trois privilèges dominent dans ces arrêts : le droit d'éviter la visite des métiers, bien qu'ils puissent vendre les objets provenant des ateliers de ces mêmes métiers (2); la suppression de toutes lettres de maîtrise par don royal; la défense d'association ou commission quelconque entre étrangers et habitants de Paris pour le négoce extérieur dont ils se réservaient entièrement le monopole.
+  cs: |-
+    V těchto nálezech vynikají tři výsady: právo nepodléhat prohlídce {visite} řemesel, ačkoli [kramáři] smějí prodávat předměty z dílen týchž řemesel (2); zrušení všech mistrovských listů {lettres de maîtrise} udělovaných královským darem[^1]; zákaz jakéhokoli společenství nebo komisního obchodu {commission} mezi cizinci a obyvateli Paříže v zahraničním obchodě, na který si [kramáři] vyhrazovali úplný monopol.
+- typ: odstavec
+  de: |-
+    Au XVIIe siècle, les merciers occupent le troisième rang parmi les Six Corps et cependant ils sont considérés comme les plus importants. Voici, d'après Savary (3), pour donner une idée de l'étendue de ce commerce, les différentes classes dont il se composait :
+  cs: |-
+    V 17. století zaujímají kramáři {merciers} mezi Šesti sbory {Six Corps} třetí místo, a přesto jsou pokládáni za nejvýznamnější. Abychom poskytli představu o rozsahu tohoto obchodu, uvádíme podle Savaryho (3) jednotlivé třídy, z nichž se skládal:
+- typ: odstavec
+  de: |-
+    1° Les marchands grossiers qui vendent en gros, en balles et sous cordes tous les objets vendus au détail par les autres.
+  cs: |-
+    1° Velkoobchodníci {marchands grossiers}, kteří ve velkém, v balících a v provázání {sous cordes} prodávají všechny předměty, jež ostatní prodávají v drobném.
+- typ: odstavec
+  de: |-
+    2° Les marchands de draps et étoffes d'or, d'argent et de soie.
+  cs: |-
+    2° Obchodníci se zlatohlavem, stříbrohlavem a hedvábnými látkami {draps et étoffes d'or, d'argent et de soie}.
+- typ: odstavec
+  de: |-
+    3° Les galons, bords, campanes, dentelles, guipures, franges, boutons, cordons, ceintures, pièces de corps et tous objets fabriqués avec or et argent trait et filé sur soie, fin ou faux.
+  cs: |-
+    3° Prýmky {galons}, lemovky {bords}, zvonkové třásně {campanes}, krajky {dentelles}, gimpy {guipures}, třásně {franges}, knoflíky {boutons}, šňůry {cordons}, opasky {ceintures}, živůtkové díly {pièces de corps} a všechny předměty zhotovené z taženého zlata a stříbra a ze zlata a stříbra předeného na hedvábí, ryzího i nepravého.[^2]
+- typ: odstavec
+  de: |-
+    4° Les camelots, étamines, crépons, rases, serges à doubler, moncahiards, droguets, tiretaines, baracans et autres étoffes laine et soie, fil, coton ou poil.
+  cs: |-
+    4° Kamelot {camelots}, etamíny {étamines}, krepony {crépons}, rasy {rases}, serže na podšívky {serges à doubler}, monkajáry {moncahiards}, droguety {droguets}, tiretainy {tiretaines}, barakány {baracans} a jiné látky z vlny a hedvábí, ze lnu, z bavlny nebo ze srsti.[^3]
+- typ: odstavec
+  de: |-
+    5° Les joailliers, pierres précieuses, perles, joyaux d'or et d'argent.
+  cs: |-
+    5° Klenotníci {joailliers}: drahé kameny, perly, zlaté a stříbrné šperky.
+- typ: odstavec
+  de: |-
+    6° Les toiles, linge de table ouvré et non ouvré, futaines, basins, coutils, etc.
+  cs: |-
+    6° Plátna {toiles}, stolní prádlo vzorované i hladké {linge de table ouvré et non ouvré}, barchety {futaines}, baziny {basins}, cvilinky {coutils} atd.
+- typ: odstavec
+  de: |-
+    7° Les points et dentelles de fil, batistes, linons, mousselines, toiles de Hollande.
+  cs: |-
+    7° Šité a nitěné krajky {points et dentelles de fil}, batisty {batistes}, linony {linons}, mušelíny {mousselines}, holandská plátna {toiles de Hollande}.
+- typ: odstavec
+  de: |-
+    8° Ceux qui ne vendent que des soies en bottes.
+  cs: |-
+    8° Ti, kdo prodávají jen hedvábí v pasmech {soies en bottes}.
+- typ: odstavec
+  de: |-
+    9° Les peausseries, comme maroquins, basanes, chamois, vaches de Russie, peaux de veaux, moutons, chèvres.
+  cs: |-
+    9° Usně {peausseries}, jako marokén {maroquins}, ovčinka {basanes}, jelenice {chamois}, juchta {vaches de Russie}, telecí, skopové a kozí kůže.
+- typ: odstavec
+  de: |-
+    10° Les tapisseries de Bergame, courtepointes, tapis, couvertures, portières et étoffes pour meubles, comme brocatelles, satinades, tripes, mocades, moquettes, ligatures, pluches, callemandes, pannes de laine.
+  cs: |-
+    10° Bergamské tapiserie {tapisseries de Bergame}, prošívané přikrývky {courtepointes}, koberce, pokrývky, dveřní závěsy a nábytkové látky {étoffes pour meubles}, jako brokatel {brocatelles}, satinády {satinades}, polosamety {tripes}, mokády {mocades}, mokety {moquettes}, ligatury {ligatures}, plyše {pluches}, kalamanky {callemandes} a vlněné pany {pannes de laine}.[^4]
+- typ: odstavec
+  de: |-
+    11° Les fers en barres, verges, plaques, tôle, fils, clous; l'acier, étain, plomb et cuivre non ouvrés.
+  cs: |-
+    11° Železo v tyčích, prutech a deskách, plech, drát, hřebíky; nezpracovaná ocel, cín, olovo a měď.
+- typ: odstavec
+  de: |-
+    12° Les quincailliers qui comprennent les armes, la coutellerie, taillanderie, serrurerie, instruments et outils de tout genre.
+  cs: |-
+    12° Obchodníci s kovovým zbožím {quincailliers}, k nimž patří zbraně, nožířské zboží {coutellerie}, sekáčské zboží {taillanderie}[^5], zámečnické zboží {serrurerie}, náčiní a nástroje všeho druhu.
+- typ: odstavec
+  de: |-
+    13° Les marchands de tableaux, estampes, candélabres, lustres, bronzes, pendules, montres, coffres, armoires, tables et autres curiosités pour l'ornement des appartements.
+  cs: |-
+    13° Obchodníci s obrazy, rytinami, svícny, lustry, bronzy, stolními a nástěnnými hodinami {pendules}, kapesními hodinkami {montres}, truhlami, skříněmi, stolky a jinými vzácnostmi {curiosités} k ozdobě obytných pokojů.
+- typ: odstavec
+  de: |-
+    14° Les marchands de miroirs, glaces pour carrosses, toilettes, sacs et coussins de velours pour les dames.
+  cs: |-
+    14° Obchodníci se zrcadly, skly do kočárů, toaletními stolky a soupravami {toilettes}, sametovými kabelkami a polštářky {sacs et coussins de velours} pro dámy.
+- typ: odstavec
+  de: |-
+    15° Les rubans d'or, d'argent et soie, tabliers, écharpes, coiffes de taffetas et gaze, les bonnets d'étoffes d'or, d'argent, de velours; les éventails, manchons, gants et autres objets de toilette.
+  cs: |-
+    15° Zlaté, stříbrné a hedvábné stuhy {rubans}, zástěry {tabliers}, šerpy {écharpes}, čepce {coiffes} z taftu {taffetas} a gázu {gaze}, čepice {bonnets} ze zlatohlavu, stříbrohlavu a sametu {velours}; vějíře {éventails}, rukávníky {manchons}, rukavice {gants} a jiné potřeby k oděvu a ozdobě.
+- typ: odstavec
+  de: |-
+    16° Les marchands papetiers qui vendent des papiers, encre, écritoires, plumes, canifs,
+  cs: |-
+    16° Obchodníci s papírem {marchands papetiers}, kteří prodávají papíry, inkoust, psací soupravy {écritoires}, brky, nožíky na ořezávání brků {canifs},
+- typ: odstavec
+  de: |-
+    (1) Publié par Saint-Joanny, 1878, in-12.
+  cs: |-
+    (1) Vydal Saint-Joanny, 1878, in-12.
+- typ: odstavec
+  de: |-
+    (2) A la seule exception des orfèvres, qui ont toujours vérifié les objets d'or exposés dans les boutiques des merciers. Entre autres d'après la sentence du 12 octobre 1650.
+  cs: |-
+    (2) S jedinou výjimkou zlatníků {orfèvres}, kteří vždy kontrolovali zlaté předměty vystavené v krámech kramářů. Mimo jiné podle rozhodnutí {sentence} z 12. října 1650.
+- typ: odstavec
+  de: |-
+    (3) Dict. du commerce, t. III, col. 850.
+  cs: |-
+    (3) Dict. du commerce, t. III, col. 850.
+poznamky:
+- n: 1
+  text: |-
+    Lettres de maîtrise par don royal – mistrovské listy, které král uděloval z milosti (např. při korunovaci, sňatku či narození v královské rodině) bez učení a mistrovského kusu; cechy se proti nim bránily, protože rozmnožovaly počet mistrů.
+- n: 2
+  text: |-
+    Bords – lemovky, úzké tkané pruhy k olemování oděvů; campanes – třásně či krajkové okraje se zvonkovitými přívěsky; guipures – v 17.–18. století gimpy, tj. šňůrky z hedvábí či zlaté nitě ovinuté kolem jádra, i krajky z nich; pièces de corps – patrně zdobené díly živůtku (náprsníky) vyšívané či prýmkované zlatem; čtení je nejisté. Or trait – tažené zlato (zlatý drát), or filé – předené zlato (zlatý proužek ovinutý kolem hedvábné niti).
+- n: 3
+  text: |-
+    Crépon – krep, jemná vlněná nebo hedvábná látka se zvrásněným povrchem; rase (ras) – hladká, ostře postřižená vlněná látka; moncahiard (moncayar) – lehká hladká látka z vlny, později s hedvábím; droguet – levná pevná vlněná nebo polovlněná látka; tiretaine – hrubá polovlněná látka (vlna se lnem nebo bavlnou); baracan (bouracan) – hrubá nepromokavá látka z kozí nebo velbloudí srsti či vlny.
+- n: 4
+  text: |-
+    Tapisseries de Bergame – levné hrubé tapiserie z hrubé příze a koudele, původně z Bergama, vyráběné hlavně v Rouenu; brocatelle – brokatel, těžká vzorovaná látka s vystupujícím vzorem; satinade – lehký napodobený atlas; tripe (tripe de velours) – vlněný polosamet; mocade – vlněný vlasový samet na čalounění; ligature – lehká polohedvábná vzorovaná látka (lilská); pluche – plyš; callemande (calmande) – lesklá vlněná látka, často pruhovaná; panne – látka s dlouhým vlasem (vlněný plyš).
+- n: 5
+  text: |-
+    Taillanderie – sekáčské zboží: řezné a sekací nástroje (sekery, kosy, srpy, motyky), které vyráběli sekáči (taillandiers).

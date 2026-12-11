@@ -1,0 +1,101 @@
+id: '172'
+list: '172'
+strana: verso
+sken: 207
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    monopole, en maniere que ceulx qui auront afaire de leur mestier, n'en puissent avoir pour si bon marché ou pour si petit pris, comme ilz pourront, & que ceulx mesmes qui des mestiers dessusdiz seront, ne puissent de leur mestier faire bon marché tel comme il leur plaira, soit à journée ou pour piece de drap; & s'aucuns desdiz maistres ou gens des mestiers dessusdiz, font en leur mestier aucune aliance, monopole ou conspiracion sur ce, les Jurez dudit mestier le feront & seront tenus faire savoir au Bailli, pour les punir & en ordonner comme au cas appartendra.
+  cs: |-
+    monopolu {monopole}, takže by ti, kdo potřebují jejich řemeslo {mestier}, nemohli jeho práci dostat tak lacino nebo za tak nízkou cenu, jak by mohli, a ani sami příslušníci výše řečených řemesel by si za svou práci nemohli sjednávat cenu, jakou by chtěli, ať za den, nebo od kusu sukna. A jestliže někteří z řečených mistrů {maistres} nebo lidí výše řečených řemesel uzavřou ve svém řemesle v této věci nějaké spolčení, monopol nebo spiknutí, přísežní {Jurez} řečeného řemesla to oznámí a jsou povinni dát to vědět baillimu {Bailli}, aby je potrestal a naložil s tím tak, jak bude v takovém případě příslušet.
+- typ: odstavec
+  de: |-
+    (20) Item. Le ᵃ filé que l'en vendra à Evreux soit tout un aussi bon dedens les ᵇ cheveaux comme dehors, & aussi bien ᶜ labouré, sur peine d'amende.
+  cs: |-
+    (20) Item. ᵃ Příze {filé}, která se bude prodávat v Évreux, ať je uvnitř ᵇ přaden {cheveaux} stejně dobrá jako navrchu a stejně dobře ᶜ zpracovaná, pod pokutou {amende}.
+- typ: odstavec
+  de: |-
+    (21) Item. Nul ne pourra filler ne faire filler (f) estain au rouet, sur peine d'amende.
+  cs: |-
+    (21) Item. Nikdo nesmí příst ani dávat příst (f) česanou vlnu {estain} na kolovratu {rouet}, pod pokutou.
+- typ: odstavec
+  de: |-
+    (22) Item. Nul Marchant vendant laine, ne soit si hardy doresenavant de fourrer sa laine, que la (g) foureure ne soit aussi bonne comme la toison, & que nul ne face d'une toison, deux.
+  cs: |-
+    (22) Item. Žádný kupec, který prodává vlnu, ať se napříště neopovažuje vycpávat {fourrer} svou vlnu tak, že by (g) výplň {foureure} nebyla stejně dobrá jako rouno {toison}; a nikdo ať z jednoho rouna nedělá dvě.
+- typ: odstavec
+  de: |-
+    (23) Item. Pource que souventeffoiz ou temps passé, est avenu que pluseurs Drappiers de la Ville & Banlieue, & demourans ou Boujon d'Evreux,, ont meslé avec les Draps faiz en la Ville, Banlieue & Boujon d'Evreux, autre drap de dehors, & iceulx venduz avec les draps de ladicte Ville, & soubz umbre d'iceulx, combien qu'ilz n'y feussent pas faiz, dont les draps faiz en ladicte Ville, Banlieue & Boujon, ont esté souventeffoiz diffamez & blasmez pour les faultes qui y ont esté trouvées esdiz draps faiz dehors, ordonné est pour obvier auxdictes fraudes, que nul Drapier ne autres de ladicte Ville, Banlieue & Boujon, ne mette ne ne acueille doresenavant aucun drap quelxconques fait dehors ladicte Ville, Banlieue & Boujon d'Evreux, avec ceulx qui seront faiz en laditte Ville, Banlieue & Boujon, ne ne facent ou pourchassent estre séellez du séel de ladicte Ville, se il ny sont faiz, & se ilz ne sont aux Drappier & gens manans & demourans en ladicte Ville, Banlieue & Boujon, sur peine d'amende & de perdre le drap.
+  cs: |-
+    (23) Item. V minulosti se často stávalo, že mnozí soukeníci {Drappiers} z města a předměstského okrsku {Banlieue} i usedlí v obvodu boujonu {Boujon} Évreux přimíchávali k suknům vyrobeným ve městě, předměstském okrsku a obvodu boujonu Évreux jiné sukno odjinud a prodávali je spolu se sukny řečeného města a pod jejich zástěrkou, ačkoli tam vyrobena nebyla; sukna vyrobená v řečeném městě, okrsku a obvodu boujonu tak byla často zostuzena a haněna pro vady, které se našly na řečených suknech vyrobených venku. Proto se k zamezení řečených podvodů nařizuje, aby žádný soukeník ani nikdo jiný z řečeného města, okrsku a obvodu boujonu napříště nepřidával ani nepřibíral jakékoli sukno vyrobené mimo řečené město, okrsek a obvod boujonu Évreux k těm, která budou vyrobena v řečeném městě, okrsku a obvodu boujonu, a aby je nedával opatřit pečetí {séel} řečeného města ani se o to nepřičiňoval, nebyla-li tam vyrobena a nepatří-li soukeníkovi a lidem usedlým a bydlícím v řečeném městě, okrsku a obvodu boujonu; to pod pokutou a ztrátou sukna.
+- typ: odstavec
+  de: |-
+    (24) Item. Que nulz Drappiers ne Pareurs ne apportent ou facent apporter par eulx ne par leurs gens, nulz draps (h) escous au séel, se ilz ne sont leurs, ou s'ilz ne dient par leurs seremens aux Jurez, à qui lesdiz draps seront; & se ilz ne le veulent dire, les Jurez ne seront pas tenuz d'y mettre le séel.
+  cs: |-
+    (24) Item. Žádní soukeníci ani úpravci {Pareurs} ať nepřinášejí ani nedávají přinášet k pečeti, sami ani svými lidmi, žádná sukna (h) „escous“ {escous}, nejsou-li jejich nebo neřeknou-li přísežným pod přísahou {seremens}, komu řečená sukna patří; a nechtějí-li to říci, nebudou přísežní povinni na ně pečeť dát.
+- typ: odstavec
+  de: |-
+    (25) Item. Que nul ne face laner drap jusques à ce qu'il ait esté estendu à la (i) clouyere au lieu à ce ordonné de nouvel, pour savoir se il sera de longueur, sur paine d'amende, & de perdre le séel de la longueur.
+  cs: |-
+    (25) Item. Nikdo ať nedává česat {laner} sukno, dokud nebude napnuto na (i) rámu {clouyere}[^1] na místě k tomu nově stanoveném, aby se zjistilo, zda má [předepsanou] délku, pod pokutou a ztrátou pečeti délky.
+- typ: odstavec
+  de: |-
+    (26) Item. Que nul Pareur ne apporte ou face apporter par ses gens aucuns draps prests, au séel, qui par les Jurez aient esté arresté pour aucune faulte, sur peine de perdre son labour; mais y seront apportez par celluy ou ceulx à qui ilz
+  cs: |-
+    (26) Item. Žádný úpravce ať nepřináší ani nedává svými lidmi přinášet k pečeti žádná hotová sukna, která přísežní zadrželi pro nějakou vadu, pod trestem ztráty své práce {labour}; ať je tam přinese ten nebo ti, jimž
+- typ: odstavec
+  de: |-
+    ᵃ app. la laine filée.
+  cs: |-
+    ᵃ patrně spředená vlna [filé].
+- typ: odstavec
+  de: |-
+    ᵇ escheveaux.
+  cs: |-
+    ᵇ přadena [cheveaux].
+- typ: odstavec
+  de: |-
+    ᶜ travaillé.
+  cs: |-
+    ᶜ zpracovaná [labouré].
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: |-
+    (f) Estain.] On dit présentement Estaim: nom que l'on donne à une sorte de longue laine qu'on a fait passer par un peigne ou grande carde. Voy. le Dict. du Commerce par Savary, au mot Estain.
+  cs: |-
+    (f) Estain.] Nyní se říká Estaim: tak se nazývá druh dlouhé vlny, která prošla hřebenem neboli velkým česlem {carde}. Viz Dict. du Commerce od Savaryho, heslo Estain.
+- typ: odstavec
+  de: |-
+    (g) Foureure.] Fourrer, se dit de toutes les marchandises ou denrées qui se mettent en bottes ou en masses, & qu'on altère ou falsifie en y fourrant au milieu quelques-unes de moindre qualité que celles qui paroissent à l'extérieur. Voy. le Dict. du Commerce par Savary, au mot Fourrer.
+  cs: |-
+    (g) Foureure.] Fourrer [vycpávat] se říká o veškerém zboží nebo potravinách, které se dávají do svazků nebo hromad a které se kazí či falšují tím, že se doprostřed vecpe něco horší jakosti, než co je vidět navrchu. Viz Dict. du Commerce od Savaryho, heslo Fourrer.
+- typ: odstavec
+  de: |-
+    Toison. On appelle la toison d'une bête à laine, la laine que l'on en ôte lorsqu'on la tond, avant qu'elle ait reçû aucun apprêt. Voy. ibid. au mot Toison. On lit ibid. au mot Laine, col. 457. que chaque toison est composée de trois sortes de qualités de laine, qui sont inégales en bonté.
+  cs: |-
+    Toison. Rounem {toison} vlnaté ovce se nazývá vlna, která se z ní sejme při stříhání, dříve než prošla jakoukoli úpravou. Viz tamtéž, heslo Toison. Tamtéž pod heslem Laine, sl. 457, čteme, že každé rouno se skládá ze tří druhů vlny, které nejsou stejně dobré.
+- typ: odstavec
+  de: |-
+    Il est défendu par cet article d'insérer dans la laine d'une toison, d'autres laines de moindre qualité & bonté, pour en augmenter le poids considérablement par cette fourrure, & d'une toison en faire, pour ainsi dire, deux, en altérant la bonté de la première.
+  cs: |-
+    Tento článek zakazuje vkládat do vlny jednoho rouna jiné vlny horší jakosti a dobroty, a tak touto výplní značně zvyšovat její váhu a z jednoho rouna takřka dělat dvě, čímž se kazí dobrota prvního.
+- typ: odstavec
+  de: |-
+    (h) Escous.] Ce mot est douteux, & on pourroit même lire escrus: mais il ne paroît pas que ce mot escrus puisse être pris ici dans le sens dans lequel il est employé dans l'art. 5. de la pièce qui est imprimée dans la note (b) de la p. 463. du 3.ᵉ Vol. de ce Rec. Voy. ibid. la note 2. de la p. 464.
+  cs: |-
+    (h) Escous.] Toto slovo je nejisté a dalo by se číst i escrus [surová, neupravená]; nezdá se však, že by slovo escrus mohlo být zde chápáno ve smyslu, v jakém je užito v čl. 5 listiny otištěné v pozn. (b) na s. 463 3. svazku této sbírky. Viz tamtéž pozn. 2 na s. 464.
+- typ: odstavec
+  de: |-
+    (i) Clouyere.] Ce mot clouyère ne peut être pris ici dans le sens que dans la note (r) de la p. 366. du 6.ᵉ Vol. de ce Rec. on a conjecturé qu'on pouvoit lui donner.
+  cs: |-
+    (i) Clouyere.] Slovo clouyère zde nemůže být chápáno ve smyslu, který by mu podle domněnky vyslovené v pozn. (r) na s. 366 6. svazku této sbírky bylo možno dát.
+poznamky:
+- n: 1
+  text: |-
+    Clouyere – patrně rám s hřebíky (od clou, hřebík), na nějž se sukno napínalo a přeměřovalo; editor význam neurčuje. Překlad „rám“ je proto jen pravděpodobný.

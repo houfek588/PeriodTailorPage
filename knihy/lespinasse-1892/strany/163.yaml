@@ -1,0 +1,58 @@
+id: '163'
+list: '163'
+strana: recto
+sken: 175
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Par une mesure exceptionnelle, les maîtres demandent à faire lever la défense du travail de nuit, mais seulement quand la besogne presse, et, ajoutent-ils naïvement, à la condition que tout soit bien fait. Les motifs allégués comme raisons explicatives des mesures prises, les réflexions parfois simples et naïves, indiquent des textes rédigés par les ouvriers eux-mêmes comme les premiers statuts. Les brodeurs étaient au nombre d'environ 260, tant hommes que femmes, tous présents et cités par leurs noms en tête des articles (1).
+  cs: |-
+    Výjimečně žádají mistři {maîtres} o zrušení zákazu noční práce, avšak jen tehdy, když práce spěchá, a – jak naivně dodávají – pod podmínkou, že vše bude dobře uděláno. Důvody uváděné k vysvětlení přijatých opatření i úvahy, místy prosté a naivní, ukazují, že texty sepsali sami dělníci {ouvriers}, stejně jako první stanovy {statuts}. Vyšívačů {brodeurs} bylo asi 260, mužů i žen; všichni byli přítomni a jsou jmenovitě uvedeni v čele článků (1).
+- typ: odstavec
+  de: |-
+    Ces anciens statuts consacrent une part des amendes aux frais nécessaires à l'entretien du métier, sans mentionner l'existence d'une confrérie ni d'une boîte pour les aumônes. Vraisemblablement la confrérie n'était pas établie; elle a suivi d'assez loin, comme nous l'avons remarqué pour tant d'autres métiers, l'organisation purement civile et administrative de la communauté; la chose est encore plus sensible chez les brodeurs-chasubliers qui auraient dû les premiers posséder leur association religieuse et charitable.
+  cs: |-
+    Tyto staré stanovy vyhrazují část pokut {amendes} na nutné výdaje na udržování řemesla {métier}, aniž by se zmiňovaly o existenci bratrstva {confrérie} nebo pokladnice na almužny {boîte}. Bratrstvo pravděpodobně ještě nebylo založeno; jak jsme si všimli u tolika jiných řemesel, následovalo s dosti velkým odstupem až po čistě občanské a správní organizaci cechu {communauté}. U vyšívačů a výrobců kasulí {brodeurs-chasubliers}, kteří měli mít své náboženské a dobročinné sdružení mezi prvními, je to ještě nápadnější.
+- typ: odstavec
+  de: |-
+    L'acte de constitution de la confrérie des brodeurs ne remonte qu'aux lettres de Louis XI, de mars 1471 (2), approuvant une sentence du prévôt de Paris du 7 novembre 1469. La confrérie est érigée en l'église Sainte-Opportune (3); chaque dimanche de l'année il sera dit une messe basse à l'autel de la chapelle; tous les ouvriers seront tenus d'en faire partie; les maîtres payeront deux deniers, les compagnons un denier par semaine. En outre le compagnon n'était admis à travailler qu'après avoir payé deux sols d'entrée, et le maître, lors de sa réception à la maîtrise, payait 16 deniers, puis une cotisation annuelle de 12 deniers à verser le jour de la fête du patron. Le nom du patron n'est pas donné; il faut descendre jusqu'aux statuts de 1648 qui mentionnent saint Clair et la sainte Vierge, sous le vocable de la Purification (4). Quatre maîtres élus tous les ans recevaient les droits et faisaient les payements. Au XVIIIe siècle, la confrérie est toujours dans la même église et dédiée aux mêmes patrons. Les statuts du 14 août 1704 débutent par ses règlements, témoignant du lien intime entre la confrérie et la communauté. La cotisation annuelle est de 20 sols. Les comptes sont rendus par les deux nouveaux jurés élus qui pendant leur première année de jurande doivent administrer la confrérie. Les jurés étaient élus le 3 février, lendemain de la Purification.
+  cs: |-
+    Zakládací akt bratrstva vyšívačů pochází teprve z listiny {lettres} Ludvíka XI. z března 1471 (2), která schvaluje rozhodnutí {sentence} pařížského prévôta {prévôt de Paris} ze 7. listopadu 1469. Bratrstvo je zřízeno v kostele Sainte-Opportune (3); každou neděli v roce se bude sloužit tichá mše u oltáře kaple; všichni dělníci budou povinni být jeho členy; mistři budou platit dva denáry {deniers}, tovaryši {compagnons} jeden denár týdně. Mimoto směl tovaryš začít pracovat teprve po zaplacení dvou sou {sols} vstupného a mistr platil při svém přijetí k mistrovskému právu {maîtrise} 16 denárů a pak roční příspěvek 12 denárů, splatný v den svátku patrona. Jméno patrona se neuvádí; je třeba sestoupit až ke stanovám z roku 1648, které zmiňují svatého Klára a Pannu Marii pod titulem Očišťování (4). Čtyři každoročně volení mistři vybírali poplatky a prováděli platby. V 18. století je bratrstvo stále v témž kostele a je zasvěceno týmž patronům. Stanovy ze 14. srpna 1704 začínají jeho řády {règlements}, což svědčí o úzkém spojení mezi bratrstvem a cechem. Roční příspěvek činí 20 sou. Účty skládají dva nově zvolení přísežní {jurés}, kteří v prvním roce svého přísežného úřadu {jurande} mají spravovat bratrstvo. Přísežní byli voleni 3. února, nazítří po svátku Očišťování Panny Marie (Hromnicích).
+- typ: odstavec
+  de: |-
+    Guillaume d'Estouteville, en 1483, apporta quelques modifications aux statuts : acceptation de l'ouvrage fait en or inférieur, dit or de bassin; visite des fournitures arrivant dans Paris; élévation de 2 à 10 sols de l'amende pour travail fait hors d'un atelier; autorisation d'avoir deux apprentis à la fois pour un service de six ans.
+  cs: |-
+    Guillaume d'Estouteville[^1] provedl roku 1483 ve stanovách několik změn: připustil práci zhotovenou z méně kvalitního zlata, zvaného kotlové zlato {or de bassin}; zavedl prohlídku {visite} dodávek přicházejících do Paříže; zvýšil pokutu za práci zhotovenou mimo dílnu z 2 na 10 sou; povolil mít zároveň dva učně {apprentis} s učební dobou šesti let.
+- typ: odstavec
+  de: |-
+    En 1497, le même prévôt, en renouvelant les conditions précédentes, fixa le payement
+  cs: |-
+    Roku 1497 tentýž prévôt obnovil předchozí podmínky a stanovil poplatek
+- typ: odstavec
+  de: |-
+    (1) Les statuts de 1292 portent aussi une liste de 200 brodeurs. Ces deux chiffres nous éloignent sensiblement du nombre de 14 brodeurs signalés dans la Taille de Paris de 1292, ce qui montre que ses indications toujours vagues sont souvent erronées. Voir Géraud, Paris sous Philippe le Bel, p. 491.
+  cs: |-
+    (1) Stanovy z roku 1292 obsahují rovněž seznam 200 vyšívačů. Obě tato čísla se značně vzdalují od počtu 14 vyšívačů uvedených v Taille de Paris z roku 1292, z čehož je patrné, že její údaje, vždy nepřesné, jsou často mylné. Viz Géraud, Paris sous Philippe le Bel, p. 491.
+- typ: odstavec
+  de: |-
+    (2) Peu auparavant, en 1467, lors de la formation des milices bourgeoises de Paris, une compagnie fut constituée par les peintres, imagers, chasubliers, verriers et brodeurs. (Métiers, t. I, p. 54.)
+  cs: |-
+    (2) Krátce předtím, roku 1467, při zřizování pařížských měšťanských milicí, vytvořili jednu setninu {compagnie} malíři, řezbáři {imagers}, výrobci kasulí {chasubliers}, skláři a vyšívači. (Métiers, t. I, p. 54.)
+- typ: odstavec
+  de: |-
+    (3) L'église Sainte-Opportune, collégiale fondée par Louis le Bègue, érigée en cure en 1225; paroisse très peu étendue, comprenant seulement les rues de l'Aiguillerie, Courtalon et quelques maisons de la rue Saint-Denis. La construction, en grande partie du XIIIe siècle, fut vendue en 1792 et démolie en 1797. La maison de la place actuelle de Sainte-Opportune qui porte le n° 10 occupe une partie de son emplacement. (Conf. Lebeuf, Histoire du diocèse de Paris, édit. Cocheris, t. I, p. 97 et 187.) — Il y avait dans cette église trois confréries de métiers : les brodeurs, le 2 février et le 18 juillet; les potiers d'étain, le 30 août; les chapeliers, le 29 septembre.
+  cs: |-
+    (3) Kostel Sainte-Opportune, kolegiátní kostel založený Ludvíkem Koktavým, roku 1225 povýšený na farní; farnost velmi malého rozsahu, která zahrnovala jen ulice de l'Aiguillerie a Courtalon a několik domů v ulici Saint-Denis. Stavba, z velké části ze 13. století, byla roku 1792 prodána a roku 1797 zbořena. Část jejího místa zaujímá dům na nynějším náměstí Sainte-Opportune č. 10. (Conf. Lebeuf, Histoire du diocèse de Paris, édit. Cocheris, t. I, p. 97 a 187.) — V tomto kostele byla tři řemeslnická bratrstva: vyšívači [slavili své svátky] 2. února a 18. července, cínaři {potiers d'étain} 30. srpna a kloboučníci {chapeliers} 29. září.
+- typ: odstavec
+  de: |-
+    (4) Article 25 des statuts de 1648. Les maîtres devaient payer 16 sols annuellement, moitié à chaque fête; le 2 février, jour de la purification de la sainte Vierge, et le 18 juillet, jour de la translation de saint Clair.
+  cs: |-
+    (4) Článek 25 stanov z roku 1648. Mistři měli platit ročně 16 sou, polovinu o každém svátku: 2. února, v den Očišťování Panny Marie, a 18. července, v den přenesení [ostatků] svatého Klára[^2].
+poznamky:
+- n: 1
+  text: Pařížským prévôtem byl v letech 1479–1509 Jacques d'Estouteville (jeho otec Robert d'Estouteville v letech 1446–1479, viz listinu III. z roku 1469); jméno „Guillaume“ je patrně omyl editora.
+- n: 2
+  text: Saint Clair (lat. Clarus) – světec uctívaný jako patron vyšívačů; v pařížském kalendáři se 18. července slavilo přenesení jeho ostatků.

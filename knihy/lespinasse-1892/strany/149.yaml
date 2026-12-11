@@ -1,0 +1,56 @@
+id: '149'
+list: '149'
+strana: recto
+sken: 161
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    16. Mais ne pourront mesler l'or et l'argent faulx avecques le fin, soit que l'or ou l'argent feust filé ou non, ains seront tenus de faire leurs ouvraiges du tout de fines estoffes ou faulses.
+  cs: |-
+    16. Nebudou však smět mísit nepravé zlato a stříbro {l'or et l'argent faulx} s ryzím, ať je zlato či stříbro předené {filé}, nebo ne, nýbrž budou povinni dělat své výrobky {ouvraiges} buď celé z pravých materiálů {fines estoffes}, nebo celé z nepravých.
+- typ: odstavec
+  de: |-
+    17. Aussy ne pourront mesler l'or ou argent faulx avec l'or ou argent de masse, ne iceux or ou argent avecques l'or de Paris ou de bassin; pourront neantmoins avecques l'or ou argent fin mesler toutes sortes de soyes fines comme aussy avec l'or faulx filé sur soye, s'ils en sont requis.
+  cs: |-
+    17. Rovněž nebudou smět mísit nepravé zlato či stříbro se zlatem či stříbrem „de masse“ {or ou argent de masse}, ani toto zlato či stříbro s pařížským {or de Paris} nebo kotlovým zlatem {or de bassin}[^1]; s ryzím zlatem či stříbrem však smějí mísit všechny druhy pravého hedvábí {soyes fines}, a rovněž [je smějí mísit] s nepravým zlatem předeným na hedvábí, budou-li o to požádáni.
+- typ: odstavec
+  de: |-
+    18. Et au regard des ouvraiges de soye, seront tenus de les faire tous de fines soyes sans y mesler filozelles, sayettes, fil ou laine, ny semblablement avecques la filozelle mesler sayette, fil ou laine, et ainsi des autres estoffes, pour eviter aux tromperies qui se pourroient faire, et le tout sur peine de confiscation des ouvraiges et de huit livres parisis d'amende.
+  cs: |-
+    18. A pokud jde o hedvábné výrobky, budou povinni dělat je všechny z pravého hedvábí, aniž by do nich přimíšeli filozel {filozelles}, sajetu {sayettes}, nit {fil} nebo vlnu, a stejně tak nesmějí mísit s filozelem sajetu, nit nebo vlnu, a tak i u ostatních materiálů, aby se předešlo podvodům, k nimž by mohlo docházet; to vše pod trestem zabavení {confiscation} výrobků a pokuty {amende} osmi pařížských liber {livres parisis}.
+- typ: odstavec
+  de: |-
+    19. Les forains qui ameneront ouvraiges dudit mestier ne pourront iceulx vendre ne exposer en vente en ceste ville, que premièrement lesdits ouvraiges n'ayent esté veus et visités par lesdits jurez, sur peine d'amende arbitraire; mais aussi seront tenus iceulx jurez, toutes choses laissées, d'aller visitter lesdits ouvraiges là où ils seront arrivés, si tost qu'ils en seront advertis par le marchand forain ou autre de par luy, sur pareille amende, et de payer l'interest et sejour du marchand.
+  cs: |-
+    19. Přespolní {forains}, kteří přivezou výrobky řečeného řemesla {mestier}, je nebudou smět v tomto městě prodávat ani vystavovat k prodeji, dokud je řečení přísežní {jurez} neprohlédnou a neohledají, pod pokutou podle uvážení {amende arbitraire}; ale také tito přísežní budou povinni, nechajíce všeho, jít řečené výrobky prohlédnout tam, kam byly dopraveny, jakmile je o tom zpraví přespolní kupec {marchand forain} nebo někdo jiný jeho jménem, a to pod stejnou pokutou a pod povinností nahradit kupci škodu a útraty za zdržení {l'interest et sejour}.
+- typ: odstavec
+  de: |-
+    20. Ne pourront les jurez dudit mestier intenter ne encommencer ung procès touchant le règlement, faict et pollice dudit mestier, sans premierement advertir la communaulté, et que la pluspart se accordast de ainsy le faire, et ce sur peine auxdits jurez de perdre tout ce que ils mectront ou y auront mis, et de porter l'evenement du procez en leurs noms.
+  cs: |-
+    20. Přísežní řečeného řemesla nebudou smět podat ani zahájit žádný soudní spor týkající se řádu {règlement}, záležitostí a pořádku {faict et pollice} řečeného řemesla, aniž by nejprve zpravili cech {communaulté} a aniž by s tím většina souhlasila, a to pod trestem, že řečení přísežní ztratí vše, co do sporu vloží nebo vložili, a ponesou jeho výsledek svým vlastním jménem.
+- typ: odstavec
+  de: |-
+    21. Doresnavant les femmes vefves dudit mestier, lesquelles pendant leur viduité besongneront et tiendront ouvrouers dudit mestier, ne pourront, depuis leur dite viduité, prendre ne faire aucuns apprentifs qui aient la franchise dudit mestier, tel que dit est; bien pourront touteffois tenir les apprentilz de leurs deffunts maris pour le temps qui restera de leur apprentissaige, pourveu qu'elles ne se remarient a autre qui soit d'un autre estat.
+  cs: |-
+    21. Napříště vdovy z řečeného řemesla, které budou za svého vdovství pracovat a mít dílny {ouvrouers} řečeného řemesla, nebudou smět od počátku svého vdovství přijímat ani vyučit žádné učně {apprentifs}, kteří by nabyli práva řemesla {franchise}, jak řečeno; smějí však ponechat učně svých zesnulých manželů po dobu, která jim zbývá do konce učení {apprentissaige}, pokud se neprovdají za někoho, kdo je jiného řemesla {estat}.
+- typ: odstavec
+  de: |-
+    22. Nul maistre dudit mestier ne pourra tenir deux ou plusieurs ouvrouers en divers lieux, sur peine de dix livres parisis d'amende.
+  cs: |-
+    22. Žádný mistr {maistre} řečeného řemesla nebude smět mít dvě nebo více dílen na různých místech, pod pokutou deseti pařížských liber.
+- typ: odstavec
+  de: |-
+    23. Item, s'il advenoit que aucun maistre dudit mestier mariast sa fille a un compagnon qui auroit esté apprentil ou servi lesdits maistres en nostredite ville de Paris ou faulxbourgs d'icelle, par le temps et espace de cinq ans, comme dessus est dit, en ce cas ledit compagnon, pour se passer maistre, payera pareille somme que les enfans desdits maistres a leur reception a ladite maistrise.
+  cs: |-
+    23. Dále {Item}, kdyby se stalo, že některý mistr řečeného řemesla provdá svou dceru za tovaryše {compagnon}, který byl učněm nebo sloužil řečeným mistrům v našem řečeném městě Paříži nebo v jeho předměstích po dobu pěti let, jak je výše řečeno, v takovém případě zaplatí řečený tovaryš, aby se stal mistrem, stejnou částku jako děti řečených mistrů při svém přijetí k řečenému mistrovskému právu {maistrise}.
+- typ: odstavec
+  de: |-
+    24. Item, et ne pourront les maistres dudit mestier bailler a besongner a un etranger que prealablement les compagnons qui auront esté apprentils dudit mestier ne soient mis en besongne, s'ils le requièrent pour mesme pris que l'estranger.
+  cs: |-
+    24. Dále, mistři řečeného řemesla nebudou smět dát práci cizinci {etranger}, dokud nejprve nedají práci tovaryšům, kteří byli učni řečeného řemesla, budou-li o ni žádat za stejnou mzdu jako cizinec.
+poznamky:
+- n: 1
+  text: |-
+    Or (argent) de masse, or de Paris, or de bassin – dobové druhy zlaté (stříbrné) nitě, jejichž přesný význam není jistý. Editor (s. 164, pozn. 3) zlato „de masse“ a kotlové zlato řadí ke zlatu dobré jakosti a připouští, že výrazy jsou nejasné; ve sv. III (lespinasse-1897, s. 388) se kotlové zlato vykládá jako napodobenina z tepané mosazi. Článek zakazuje mísit nepravé zlato se zlatem „de masse“ a to dále s pařížským a kotlovým zlatem; šlo tedy zřejmě o odlišné jakosti, které se neměly směšovat.

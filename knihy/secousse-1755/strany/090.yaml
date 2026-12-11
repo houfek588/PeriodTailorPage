@@ -1,0 +1,48 @@
+id: '090'
+list: '090'
+strana: verso
+sken: 125
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    (c) Lettres qui portent que les Étoffes qui seront achetées par les Tailleurs de Paris, pour faire ou pour garnir des habits, ne seront point sujettes aux droits d'Aydes.
+  cs: |-
+    (c) Listina, podle níž látky {Étoffes}, které nakoupí pařížští krejčí {Tailleurs}, aby z nich šili oděvy {habits} nebo jimi oděvy vybavovali, nebudou podléhat dávkám {droits d'Aydes}.
+- typ: odstavec
+  de: CHARLES VI. à Paris, en Août 1405.
+  cs: Karel VI. V Paříži, v srpnu 1405.
+- typ: odstavec
+  de: |-
+    CHARLES, par la grace de Dieu, Roy de France. Sçavoir faisons à tous presens & avenir, de la partie de noz bien amez les Tailleurs de Robes de nostre Ville de Paris, consors en ceste partie, Nous avoir esté humblement exposé, que comme ilz & leurs prédécesseurs Tailleurs, demourans en nostredite Ville, se soient ès temps passez garniz & accoustumez de pourveoir de certaines estoffes pour garnir, faire, ordonner & estoffer les Robes, garnemens & habitz de draps de soye, de layne, de fustaine, & autres telz qui commandez & devisez leur sont, & qui chascun jour leur seurviennent à faire de plusieurs estranges & diverses façons & ouvraiges, sans oncques Nous en avoir paié de tout le temps que les Aides ordonnez pour la guerre ont eu cours en nostre Royaume, aucune Imposicion de douze deniers pour livre, ne autres Subsides ou devoirs quelzconques touchant le fait desdictes Aides; ce nonobstant les Fermiers de l'Imposition de la (d) Pourpointerie
+  cs: |-
+    Karel, z Boží milosti král Francie. Oznamujeme všem přítomným i budoucím, že nám ze strany našich milých krejčích šatů {Tailleurs de Robes} z našeho města Paříže, společníků v této věci, bylo pokorně předloženo toto: Oni i jejich předchůdci, krejčí {Tailleurs} sídlící v našem řečeném městě, se v minulých dobách zásobovali a byli zvyklí opatřovat si jisté látky {estoffes}, aby jimi vybavovali, šili, upravovali a opatřovali šaty {Robes}, kusy oděvu {garnemens} a oděvy {habitz} z hedvábných, vlněných a barchetových {fustaine} látek a z jiných takových, jež se jim objednávají a předepisují a jež jim den co den připadá zhotovovat v mnoha neobvyklých a rozmanitých střizích {façons} a provedeních; a po celou dobu, co v našem království platily dávky {Aides} vypsané na válku[^1], nám z toho nikdy nezaplatili žádnou daň {Imposicion} dvanácti denárů {deniers} z libry {livre} ani jiné subsidie {Subsides} či poplatky jakéhokoli druhu, týkající se uvedených dávek. Nehledě na to se nájemci {Fermiers} daně z (d) kabátcářství {Pourpointerie}
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: (c) Livre jaune petit du Châtelet de Paris, fol.° 86. verso.
+  cs: (c) Livre jaune petit du Châtelet de Paris, fol.° 86. verso.
+- typ: odstavec
+  de: |-
+    Ces Lettres sont vidimées dans celles de Charles VIII. du mois d'Août 1484. qui sont ibid. au folio recto. Ces Lettres de Charles VIII. sont aussi au fol. 264. v.° du premier livre des Bannières du Châtelet de Paris.
+  cs: |-
+    Tato listina je pojata do vidimusu {vidimées} listiny Karla VIII. z měsíce srpna 1484, která je tamtéž (ibid.) na líci téhož listu (folio recto).[^2] Tato listina Karla VIII. je také na fol. 264. v.° prvního Livre des Bannières du Châtelet de Paris.
+- typ: odstavec
+  de: Les Lettres de Charles VI. sont aussi au Trés. des Chart. Reg. 160. P. 59.
+  cs: Listina Karla VI. je také v Trés. des Chart. Reg. 160. P. 59.
+- typ: odstavec
+  de: |-
+    (d) Pourpointerie.] Il paroît par la suite de ces Lettres, que ceux qui faisoient ce métier de Pourpointerie, étoient des Fripiers qui vendoient des Habits tout faits.
+  cs: |-
+    (d) Pourpointerie.] Z dalšího textu této listiny je patrné, že ti, kdo provozovali toto kabátcářské řemeslo {métier de Pourpointerie}, byli vetešníci {Fripiers}, kteří prodávali hotové oděvy {Habits}.
+poznamky:
+- n: 1
+  text: |-
+    Aides (aides pour la guerre) – nepřímé daně z prodeje zboží, zavedené od 60. let 14. století původně na válku a na výkupné za Jana II., pak vybírané trvale. Hlavní z nich byla „imposition“ 12 denárů z libry (1/20 ceny, tj. 5 %) z prodaného zboží; výběr z jednotlivých druhů zboží a řemesel (zde „imposition de la Pourpointerie“) se každoročně pronajímal nájemcům (fermiers). Spory soudili v první instanci volení úředníci (élus) a v odvolání generální radové pro dávky (généraux conseillers sur le fait des aides), viz s. 91.
+- n: 2
+  text: |-
+    „Ibid. au folio recto“ – tamtéž, tj. v Livre jaune petit na líci téhož fol. 86, na jehož rubu (verso) je listina Karla VI.; číslo folia se proto neopakuje.

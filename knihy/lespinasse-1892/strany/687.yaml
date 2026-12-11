@@ -1,0 +1,64 @@
+id: '687'
+list: '687'
+strana: recto
+sken: 703
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XXXVIII. TAPISSIERS.
+  cs: TITUL XXXVIII. ČALOUNÍCI.
+- typ: odstavec
+  de: |-
+    Parti d'azur et d'argent, un saint Louis debout au manteau d'or fleurdelisé et un saint François à genoux au manteau de sable (1).
+  cs: |-
+    Polcený štít, vpravo modrý, vlevo stříbrný; [v pravém poli] stojící svatý Ludvík ve zlatém plášti {manteau} posetém liliemi a [v levém] klečící svatý František v černém plášti (1).[^1]
+- typ: odstavec
+  de: |-
+    Le corps des tapissiers, un des plus anciens et des plus nombreux de Paris, a été formé par les réunions successives de six communautés d'abord distinctes, ayant reçu chacune des statuts et règlements : 1° les tapissiers-haute-lissiers, fabricants de haute et basse lisse et rentraiture; 2° les tapissiers-sarrasinois, fabricants de tapis à la façon du Levant; 3° les tapissiers-nôtrés, travaillant les serges, tiretaines, couvertures de soie, coton, laine et façon de Marseille; 4° les tapissiers-contrepointiers, marchands de meubles et tapisseries, lits, pavillons, sièges, tentes, coutils, toiles teintes et non teintes; 5° les courtepointiers, faiseurs de tentes, pavillons et autres meubles en coutil et toiles sans teinture; 6° les coutiers, fabricants de coutils et coussins.
+  cs: |-
+    Cech čalouníků {corps des tapissiers}, jeden z nejstarších a nejpočetnějších v Paříži, vznikl postupným slučováním šesti cechů {communautés}, zprvu samostatných, z nichž každý dostal vlastní stanovy {statuts} a řády {règlements}: 1° čalouníci-tkalci vysokého stavu {tapissiers-haute-lissiers}, kteří vyráběli tapiserie na vysokém a nízkém stavu {haute et basse lisse}[^2] a zapošívali je {rentraiture}[^3]; 2° tkalci sarazénských koberců {tapissiers-sarrasinois}, kteří vyráběli koberce {tapis} na levantský způsob; 3° tkalci nostrez {tapissiers-nôtrés}[^4], kteří zpracovávali serže {serges}, tiretaine {tiretaines}[^5] a přikrývky {couvertures} z hedvábí, bavlny a vlny i přikrývky marseillského druhu; 4° čalouníci-prošívači {tapissiers-contrepointiers}, obchodníci s bytovým zařízením {meubles}[^6] a tapiseriemi {tapisseries}, lůžky, baldachýny {pavillons}, sedadly, stany {tentes}, sypkovinou {coutils}, barveným i nebarveným plátnem; 5° prošívači přikrývek {courtepointiers}, výrobci stanů, baldachýnů a jiného zařízení ze sypkoviny a z nebarveného plátna; 6° výrobci sypkovin {coutiers}, kteří vyráběli sypkoviny a podušky {coussins}.
+- typ: odstavec
+  de: |-
+    Les haute-lissiers et sarrasinois se sont réunis dès 1302; puis, en 1491, ce sont les tapissiers-nôtrés et contrepointiers; en 1548, ces deux derniers avec les courtepointiers; enfin, en 1568, ces mêmes tapissiers avec les coutiers. Les statuts de 1636 ont réuni à leur tour les haute-lissiers aux diverses branches de tapissiers. Ce sont, à proprement parler, trois différentes classes d'un même corps, qui jouissent des mêmes droits en conservant le caractère distinctif de leur premier état (2).
+  cs: |-
+    Tkalci vysokého stavu a tkalci sarazénských koberců se spojili již roku 1302; potom roku 1491 tkalci nostrez a čalouníci-prošívači; roku 1548 tito dva s prošívači přikrývek; konečně roku 1568 titíž čalouníci s výrobci sypkovin. Stanovy z roku 1636 připojily pak i tkalce vysokého stavu k ostatním odvětvím čalouníků. Jsou to vlastně tři různé třídy téhož sboru, které požívají stejných práv a přitom si zachovávají rozlišující povahu svého původního stavu (2).
+- typ: odstavec
+  de: |-
+    Au XIIIe siècle, le livre d'Étienne Boileau contient des statuts pour les fabricants de velours et d'étoffes de haute lisse, les tapissiers-sarrasinois, fabricants de tapis à la façon d'Orient, les tapissiers-nôtrés, fabricants de toiles, serges, etc. (3). Il n'y a pas de mention des autres.
+  cs: |-
+    Ve 13. století obsahuje kniha Étienna Boileaua stanovy pro výrobce sametu {velours} a látek {étoffes} na vysokém stavu, pro tkalce sarazénských koberců, kteří vyráběli koberce na orientální způsob, a pro tkalce nostrez, kteří vyráběli plátna {toiles}, serže atd. (3). O ostatních se nezmiňuje.
+- typ: odstavec
+  de: |-
+    En 1290, le prévôt Jean de Montigny donne des règlements aux courtepointiers sur l'exécution des couvertures en sandal ou bougran piquées point contre point, et dites courtepointes. Les mêmes recommandations sont renouvelées, en 1303, par le prévôt Pierre Le Jumel, et sont suivies de l'élection des deux jurés. L'addition de Hugues de Crusi, du 18 août 1327, a
+  cs: |-
+    Roku 1290 dává prévôt {prévôt} Jean de Montigny prošívačům přikrývek řády o zhotovování přikrývek z cendálu {sandal} nebo bukramu {bougran} prošívaných steh proti stehu {point contre point}, nazývaných prošívané přikrývky {courtepointes}. Tatáž doporučení obnovuje roku 1303 prévôt Pierre Le Jumel a připojuje k nim volbu dvou přísežných {jurés}. Dodatek Huguese de Crusi z 18. srpna 1327 má
+- typ: odstavec
+  de: |-
+    (1) Ces armoiries manquent dans les textes de l'Armorial de d'Hozier; elles existent dans les Blasons coloriés, t. II de Paris, fol. 1495, et en gravure dans l'édition de 1756.
+  cs: |-
+    (1) Tento erb chybí v textech d'Hozierova Armorial; je však v Blasons coloriés, t. II de Paris, fol. 1495, a jako rytina ve vydání [stanov] z roku 1756.
+- typ: odstavec
+  de: |-
+    (2) Résumé de la préface des statuts des tapissiers, édition in-4° de 1756. Les détails donnés par les statuts anciens permettent de compléter cette définition des diverses catégories, en la confirmant.
+  cs: |-
+    (2) Výtah z předmluvy ke stanovám čalouníků, vydání in-4° z roku 1756. Podrobnosti, které uvádějí staré stanovy, dovolují toto vymezení jednotlivých skupin doplnit a zároveň je potvrzují.
+- typ: odstavec
+  de: |-
+    (3) Livre des Métiers : Ouvriers de draps de soie et veluyau, titre XL, p. 76, statuts en 13 articles. — Tapissiers-sarrasinois, titre LI, p. 102, statuts en 17 articles. — Tapissiers-nôtrés, titre LII, p. 106, statuts en 8 articles. La Taille de 1292 porte 24 tapissiers, 8 courtepointiers, 9 coutiers.
+  cs: |-
+    (3) Livre des Métiers: tkalci hedvábných látek a sametu {Ouvriers de draps de soie et veluyau}, titul XL, s. 76, stanovy o 13 článcích. — Tkalci sarazénských koberců, titul LI, s. 102, stanovy o 17 článcích. — Tkalci nostrez, titul LII, s. 106, stanovy o 8 článcích. Taille z roku 1292 uvádí 24 čalouníků, 8 prošívačů přikrývek a 9 výrobců sypkovin.
+poznamky:
+- n: 1
+  text: Nad erbem je v tisku vyobrazen polcený štít; modrá polovina je naznačena vodorovným šrafováním, stříbrná je prázdná. Vpravo (heraldicky) stojí svatý Ludvík se žezlem v plášti posetém liliemi, vlevo klečí svatý František se sepjatýma rukama v tmavém (černém) šatě. Samostatný výřez obrázku v edici není.
+- n: 2
+  text: Haute lisse (vysoký stav) – tkalcovský stav se svisle napjatou osnovou, na kterém se tkaly tapiserie (gobelíny); basse lisse (nízký stav) – stav s vodorovnou osnovou. Lisse (lice) je nitěnka, která odděluje nitě osnovy.
+- n: 3
+  text: Rentraiture – zapošívání, tj. neviditelné sešívání jednotlivých kusů tapiserie a spravování poškozených tapiserií a koberců; podrobně ho popisují články 13–15 stanov z roku 1456 (s. 699) a vydavatelova poznámka na s. 698.
+- n: 4
+  text: Tapissiers nostrez (nôtrés, neutrez) – doslova „naši“, tj. domácí čalouníci, kteří tkali obyčejné koberce, přikrývky, serže a plátna domácím způsobem, na rozdíl od tkalců sarazénských koberců napodobujících orientální koberce. Název se v edici ponechává nepřeložen.
+- n: 5
+  text: Tiretaine – hrubší polovlněná látka (vlněný útek na lněné nebo bavlněné osnově), užívaná na oděvy prostých lidí i na přikrývky.
+- n: 6
+  text: Meubles – v řeči čalouníků nejen nábytek, ale veškeré bytové zařízení z textilií – lůžka s nebesy a závěsy, potahy sedadel, čalounění stěn a záclony.

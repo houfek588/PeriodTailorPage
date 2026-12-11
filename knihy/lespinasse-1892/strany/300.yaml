@@ -1,0 +1,41 @@
+id: '300'
+list: '300'
+strana: verso
+sken: 314
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    visitées et marquées, avant qu'ils les puissent vendre et en faire le debit au public, à peine de vingt quatre livres d'amende.
+  cs: |-
+    prohlédnuto a označeno, dříve než je smějí prodávat a veřejně jím obchodovat, pod pokutou {amende} dvaceti čtyř liber {livres}.
+- typ: odstavec
+  de: |-
+    11. Feront lesdits maistres et gardes jurés en charge six visites generales, chacune année, chez tous les marchands et maistres dudit estat, et neantmoins pourront visiter toutes fois et quantes ils jugeront à propos pour l'utilité publique et empescher les abus, sans que ils puissent pretendre aucun droit que pour les six visites generales, qui est de huit sols parisis pour chacune par chacun maistre et marchand où elles se feront. Et seront tenus les maistres dudit estat de donner par ecrit, ausdits maistres et gardes jurez, les noms et surnoms de leurs apprentifs et compagnons, pour estre registrez sur le livre de la communauté, en cas qu'ils ne l'eussent esté, à peine contre les maistres de vingt quatre livres d'amende.
+  cs: |-
+    11. Řečení úřadující mistři a přísežní strážci {maistres et gardes jurés en charge} vykonají každého roku šest generálních prohlídek {visites generales} u všech kupců a mistrů řečeného stavu {estat}; nicméně smějí prohlížet, kdykoli to uznají za vhodné pro obecný prospěch a k zamezení zlořádů, aniž by si směli nárokovat jakýkoli poplatek jiný než za šest generálních prohlídek, a ten činí osm pařížských sou {sols parisis} za každou z nich od každého mistra a kupce, u něhož se budou konat. Mistři řečeného stavu budou také povinni dát řečeným mistrům a přísežným strážcům písemně jména a příjmení svých učňů {apprentifs} a tovaryšů {compagnons}, aby byli zapsáni do knihy cechu {communauté}, pokud by tam ještě zapsáni nebyli, pod pokutou dvaceti čtyř liber pro mistry.
+- typ: odstavec
+  de: |-
+    12. Auront lesdits maistres et gardes droit de visites non seulement chez les maistres dudit estat, mais encore visiteront en tous lieux où il y aura de leurs ouvrages, et pourront saisir et enlever tous faux et mauvais ouvrages, tant sur les marchands de cette Ville que sur les forains.
+  cs: |-
+    12. Řečení mistři a strážci budou mít právo prohlídek nejen u mistrů řečeného stavu, ale budou prohlížet i na všech místech, kde se budou nacházet výrobky jejich [řemesla], a budou smět zabavit {saisir} a odnést všechny falešné a špatné výrobky, jak u kupců tohoto Města, tak u přespolních {forains}.
+- typ: odstavec
+  de: |-
+    13. Lesdits maistres jurez et gardes s'assembleront au bureau de laditte communauté tous les mardis de chacune semaine et autres jours extraordinaires, s'il est besoin, pour s'employer et vacquer aux affaires de laditte communauté, visiter et marquer les marchandises foraines qui y seront apportées, en faire donner avis aux maistres dudit Corps, pour les acheter et lotir, si bon leur semble. Et leur sera payé pour la marque de chacune pièce douze deniers tournois, dont moitié sera au profit desdits maistres et gardes en charge et l'autre au profit et pour les affaires de ladite communauté. Et sur les plaintes et difficultez qui surviendront entre les maistres compagnons ouvriers et apprentifs, ils se pourront retirer par devant les maistres et gardes, pour y terminer à l'amiable leurs differends; et en cas de contestation se pourvoiront en première instance par devant M. le procureur du Roy au Chastelet en la manière accoutumée et par appel et renvoy par devant M. le lieutenant general de police.
+  cs: |-
+    13. Řečení přísežní mistři a strážci {maistres jurez et gardes} se budou scházet v úřadovně {bureau} řečeného cechu každé úterý v týdnu a v jiné, mimořádné dny, bude-li toho třeba, aby se věnovali záležitostem řečeného cechu a starali se o ně, prohlíželi a označovali přespolní zboží, které tam bude přineseno, a dávali o něm zprávu mistrům řečeného sboru {Corps}, aby je mohli koupit a rozdělit mezi sebe losem {lotir},[^1] bude-li se jim to líbit. Za označení {marque} každého kusu jim bude zaplaceno dvanáct tourských denárů {deniers tournois}, z čehož polovina připadne řečeným úřadujícím mistrům a strážcům a druhá polovina ve prospěch řečeného cechu a na jeho záležitosti. Ve stížnostech a nesnázích, které vzniknou mezi mistry, tovaryši {compagnons}, dělníky {ouvriers} a učni {apprentifs}, se smějí obrátit na mistry a strážce, aby tam své spory urovnali smírně; dojde-li ke sporu, obrátí se v prvním stupni obvyklým způsobem na pana královského prokurátora {procureur du Roy} při Châteletu a v odvolání a postoupení na pana policejního lieutenanta {lieutenant general de police}.
+- typ: odstavec
+  de: |-
+    14. S'il survient quelques affaires importantes et qui regardent le bien, utilité et privilège dudit Corps et communauté, feront les maistres et gardes assembler audit bureau tous les anciens qui auront passé par les charges de maistres et gardes, en la presence desquels ils proposeront l'affaire; et ce qui sera conclud et resolu, à la pluralité des voix de toute l'assemblée, sera suivi et observé par tous les marchands et maistres dudit estat, comme si tous y avoient esté appelez et mandez, et sera la resolution et deliberation ecrite sur le registre de ladite communauté.
+  cs: |-
+    14. Nastanou-li nějaké důležité záležitosti, které se týkají blaha, prospěchu a výsad řečeného sboru a cechu, dají mistři a strážci svolat do řečené úřadovny všechny starší {anciens}, kteří prošli úřady mistrů a strážců, a v jejich přítomnosti záležitost předloží; a co bude většinou hlasů celého shromáždění uzavřeno a usneseno, budou následovat a zachovávat všichni kupci a mistři řečeného stavu, jako by tam byli všichni povoláni a obesláni, a usnesení a rozhodnutí bude zapsáno do rejstříku {registre} řečeného cechu.
+- typ: odstavec
+  de: |-
+    15. Et afin que la largeur ordonnée par lesdits statuts et reglemens soit observée sans abus, auront lesdits maitres et gardes jurez des mesures de fer ou de metail qui seront faites à proportion desdites largeurs, et sur lesquelles elles seront
+  cs: |-
+    15. A aby se šíře nařízená řečenými stanovami {statuts} a řády {reglemens} dodržovala bez zlořádů, budou mít řečení mistři a přísežní strážci míry ze železa nebo z kovu, zhotovené podle řečených šíří, na nichž budou tyto šíře
+poznamky:
+- n: 1
+  text: 'Lotir (lotissement) – právo mistrů cechu rozdělit si mezi sebe losem dávky zboží, které do Paříže přivezli přespolní kupci, aby je jednotliví mistři nemohli skupovat na úkor ostatních.'

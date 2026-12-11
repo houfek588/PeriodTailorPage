@@ -1,0 +1,66 @@
+id: '564'
+list: '564'
+strana: verso
+sken: 580
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XXIX. ÉPINGLIERS.
+  cs: TITUL XXIX. ŠPENDLÍKÁŘI.
+- typ: odstavec
+  de: D'azur semé d'aiguilles d'argent et de dés à coudre d'or (1).
+  cs: Modrý štít posetý stříbrnými jehlami {aiguilles} a zlatými náprstky {dés à coudre} (1).[^1]
+- typ: odstavec
+  de: |-
+    Le petit métier des épingliers a reçu des statuts d'Étienne Boileau, puis en 1298 et en 1301, des additions d'articles dues à Guillaume Thibout, insérées à la suite de leur titre dans le Livre des Métiers (2) et confirmées ensuite par Philippe de Valois et Jean le Bon.
+  cs: |-
+    Malé řemeslo {métier} špendlíkářů {épingliers} dostalo stanovy {statuts} od Étienna Boileaua a poté v letech 1298 a 1301 dodatky článků, které pocházejí od Guillauma Thibouta; byly zapsány za jejich titulem v Livre des Métiers (2) a později je potvrdili Filip z Valois a Jan Dobrý.
+- typ: odstavec
+  de: |-
+    Des lettres patentes de Charles VI, de 1402, et une sentence de Guillaume de Tignouville, du 12 mars 1407, contenaient encore d'autres statuts dont le texte manque (3). Le XVIe siècle paraît avoir passé sous silence les épingliers; le véritable renouvellement de leurs statuts date des lettres de Henri IV, de juillet 1601. Cependant nous les voyons portés au nombre de dix maîtres dans la Taille de Paris de 1292, puis incorporés dans les bannières des milices parisiennes en 1467, avec les fondeurs, chaudronniers, balanciers et graveurs, enfin mentionnés au quatrième rang dans le rôle des métiers de l'édit de 1582 (4).
+  cs: |-
+    Patentní listina {lettres patentes} Karla VI. z roku 1402 a rozhodnutí {sentence} Guillauma de Tignonville[^2] z 12. března 1407 obsahovaly ještě další stanovy, jejichž text se nedochoval (3). Šestnácté století se o špendlíkářích zřejmě vůbec nezmiňuje; skutečné obnovení jejich stanov pochází teprve z listiny Jindřicha IV. z července 1601. Přesto je vidíme v Taille de Paris z roku 1292, kde je zapsáno deset mistrů {maîtres}, roku 1467 jsou spolu se slévači {fondeurs}, kotláři {chaudronniers}, výrobci vah {balanciers} a rytci {graveurs} zařazeni do korouhví {bannières} pařížské městské domobrany a konečně jsou uvedeni na čtvrtém místě v seznamu řemesel ediktu {édit} z roku 1582 (4).
+- typ: odstavec
+  de: |-
+    Les inventaires du moyen âge attestent l'usage fréquent des épingles (5): outre la fabrication parisienne qui avait de l'importance, les merciers en faisaient venir du dehors la plus grande partie, et d'autres métiers d'objets de toilette leur ont encore fait une sérieuse concurrence.
+  cs: |-
+    Středověké inventáře dosvědčují hojné užívání špendlíků {épingles} (5): vedle pařížské výroby, která byla značná, dováželi kramáři {merciers} jejich větší část odjinud a vážnou konkurenci jim [špendlíkářům] dělala ještě další řemesla vyrábějící toaletní potřeby.
+- typ: odstavec
+  de: |-
+    Parmi ces derniers, il faut compter les déciers-boutonniers de cuivre et de laiton, dont les statuts inscrits dans le livre d'Étienne Boileau (6) ont été oubliés depuis. Les statuts ne furent pas confirmés et le travail a dû être repris par les épingliers et les boutonniers-passementiers, communauté nouvellement érigée en 1559. Un reste de cette tradition des anciens déciers fut, dans les temps modernes, l'origine de procès entre épingliers et passementiers pour la fabrication
+  cs: |-
+    Mezi ně je třeba počítat náprstkáře a knoflíkáře z mědi a mosazi {déciers-boutonniers de cuivre et de laiton}[^3], jejichž stanovy zapsané v knize Étienna Boileaua (6) později upadly v zapomnění. Stanovy nebyly potvrzeny a jejich práci museli převzít špendlíkáři a knoflíkáři a prýmkaři {boutonniers-passementiers}, cech {communauté} nově zřízený roku 1559. Pozůstatek této tradice starých náprstkářů dal v novější době podnět ke sporům mezi špendlíkáři a prýmkaři {passementiers} o výrobu
+- typ: odstavec
+  de: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 537; Blasons, t. XXIII, fol. 667. Armoiries communes aux épingliers et aux aiguilliers.
+  cs: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 537; Blasons, t. XXIII, fol. 667. Erb společný špendlíkářům a jehlářům {aiguilliers}.
+- typ: odstavec
+  de: (2) Titre LX, p. 124; statuts en 23 articles.
+  cs: (2) Titul LX, s. 124; stanovy o 23 článcích.
+- typ: odstavec
+  de: (3) Voyez, ci-dessous, mention de ces pièces.
+  cs: (3) Viz níže zmínku o těchto listinách.
+- typ: odstavec
+  de: (4) Métiers de Paris, t. I, p. 54 et 95.
+  cs: (4) Métiers de Paris, t. I, s. 54 a 95.
+- typ: odstavec
+  de: |-
+    (5) Les épingles se vendaient ordinairement au millier et valaient couramment, le millier, 6 sols parisis. Dans le compte de Guillaume Brunel de 1347, on trouve quatre milliers d'épingles achetés en janvier, en mai, en juin, pour «l'atour de la Royne», à Jehan le Braconnier, épinglier (Comptes de l'argenterie, p. 224). Ils fabriquaient, outre les dés à coudre, des épingles à pierre et à boutons, dans le genre des broches, joyau vulgaire à l'usage du peuple, où il n'entrait que de la verroterie de Montpellier.
+  cs: |-
+    (5) Špendlíky se obvykle prodávaly po tisících a tisíc jich běžně stál 6 pařížských sou {sols parisis}. V účtu Guillauma Brunela z roku 1347 jsou zapsány čtyři tisíce špendlíků, koupené v lednu, v květnu a v červnu „pro královnin účes“ {l'atour de la Royne}[^4] od Jehana le Braconnier, špendlíkáře (Comptes de l'argenterie, s. 224). Kromě náprstků vyráběli [špendlíkáři] také špendlíky s kamínkem a s knoflíkem {épingles à pierre et à boutons} na způsob broží – lidový šperk pro prostý lid, do něhož se vsazovaly jen skleněné ozdoby z Montpellieru.
+- typ: odstavec
+  de: (6) Livre des Métiers, titre LXXII, p. 151.
+  cs: (6) Livre des Métiers, titul LXXII, s. 151.
+poznamky:
+- n: 1
+  text: |-
+    Nad blasonem je v tisku vyobrazen štít: modrá barva je naznačena vodorovným šrafováním, po poli jsou střídavě rozesety svislé jehly ouškem vzhůru a náprstky (zlato naznačeno tečkováním); samostatný výřez obrázku v edici není.
+- n: 2
+  text: Tisk má „Tignouville“; jde o pařížského prévôta Guillauma de Tignonville (v úřadu 1401–1408), jehož jméno edice jinde uvádí ve správné podobě.
+- n: 3
+  text: Déciers (od dé, náprstek) – výrobci náprstků; podle Knihy řemesel tvořili spolu s knoflíkáři z mědi a mosazi jedno řemeslo.
+- n: 4
+  text: Atour – ženský účes a čelenka, do nichž se špendlíky vpichovaly závoje a ozdoby; jde o královnu Janu Burgundskou, choť Filipa VI.

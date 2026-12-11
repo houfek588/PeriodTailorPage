@@ -1,0 +1,55 @@
+id: '181'
+list: '181'
+strana: recto
+sken: 193
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    apprentif qu'après dix ans du jour que le temps du premier apprentif sera expiré, le tout à peine de nullité du brevet et de trois cens livres d'amende.
+  cs: |-
+    učně {apprentif} dříve než po deseti letech ode dne, kdy vypršela doba prvního učně, to vše pod trestem neplatnosti učební smlouvy {brevet} a pokuty {amende} tři sta liber {livres}.
+- typ: odstavec
+  de: |-
+    5. Les aspirans à la maistrise, mesme ceux qui voudront y parvenir comme apprentifs forains, seront tenus de faire chef-d'œuvre, et les fils de maistre de faire experience au bureau, le tout en presence des jurez et de huit anciens qui y seront appelez alternativement suivant l'ordre du tableau; et sera le chef-d'œuvre d'une figure d'or nué d'un demi tiers en carré, et l'experience de quatre fleurs de lys d'or de Milan.
+  cs: |-
+    5. Uchazeči o mistrovské právo {aspirans à la maistrise}, i ti, kdo ho budou chtít dosáhnout jako přespolní učni {apprentifs forains}, budou povinni zhotovit mistrovský kus {chef-d'œuvre} a synové mistrů vykonat zkoušku {experience} v cechovní úřadovně {bureau}, vše v přítomnosti přísežných {jurez} a osmi starších mistrů {anciens}, kteří k tomu budou zváni střídavě podle pořadí v seznamu mistrů {tableau}; mistrovským kusem bude postava ze stínovaného zlata {or nué} o rozměru půl třetiny [lokte] v čtverci[^1] a zkouškou čtyři lilie z milánského zlata {or de Milan}[^2].
+- typ: odstavec
+  de: |-
+    6. Sera payé pour la reception d'un fils de maistre 135 livres, pour celle d'un forain 300 livres. Et lorsqu'un forain epousera une fille de maistre, il ne paiera que la somme de deux cents livres, le tout pour tous droits et mesme pour le droit royal (1).
+  cs: |-
+    6. Za přijetí syna mistra se zaplatí 135 liber, za přijetí přespolního {forain} 300 liber. A když si přespolní vezme dceru mistra, zaplatí jen částku dvě stě liber; to vše za všechny poplatky, a dokonce i za královský poplatek {droit royal} (1).
+- typ: odstavec
+  de: |-
+    21. Lesdits maistres brodeurs pourront elever et emboutir leurs ouvrages de laine, fil ou cotton, crain, drap et toutes autres estoffes necessaires, ainsi que l'ouvrage le requerera, pour faire et parfaire leurs ouvrages de broderie.
+  cs: |-
+    21. Uvedení mistři vyšívači {maistres brodeurs} smějí svá díla vyvyšovat a vycpávat {emboutir} vlnou, nití nebo bavlnou, žíní {crain}, suknem {drap} a všemi jinými potřebnými materiály {estoffes}, jak to bude dílo vyžadovat, aby svá vyšívačská díla zhotovili a dokončili.
+- typ: odstavec
+  de: |-
+    22. Ne pourront lesdits maitres employer or ni argent, soye, fleuret, laine, fil ni autres etoffes, tant fines que fausses, qu'ils ne soient retors, en cordon en trois branches, que le point ne soit mis par dedans le tors du cordon, et passer les bouts.
+  cs: |-
+    22. Uvedení mistři nesmějí užívat zlato ani stříbro, hedvábí, floret {fleuret}, vlnu, nit ani jiné materiály, ať ryzí, nebo nepravé, nejsou-li skané {retors} do šňůrky {cordon} o třech pramenech {branches} tak, aby steh byl veden uvnitř zákrutu {tors} šňůrky, a konce provlečeny [na rub].
+- typ: odstavec
+  de: |-
+    23. Que lesdits maitres seront tenus de guiper le clinquant à la moitié l'un sur l'autre, et à l'esgard des guipures de canetille, bouillons et frisures bien et duement guipées, et le point non biaisé, mais en travers les feuilles, et fort peu tirer les etoffes.
+  cs: |-
+    23. Uvedení mistři budou povinni ovíjet {guiper} lametu {clinquant}[^3] tak, aby se [závity] z poloviny překrývaly; pokud jde o ovíjení {guipures} kanetilou {canetille}, bujonem {bouillons} a frizé {frisures}, [budou] dobře a řádně ovinuty a steh nebude veden šikmo, nýbrž napříč listy, a materiály se budou utahovat jen velmi málo.
+- typ: odstavec
+  de: |-
+    24. Seront les ouvrages à deux endroits faits d'or et d'argent, de soye ou autres etoffes; et au cas qu'il y ait rachure, seront lesdits maitres tenus d'en mettre autant dessous que dessus, au rapport des anciens maistres, et ne pourront
+  cs: |-
+    24. Oboustranná díla {ouvrages à deux endroits} se budou zhotovovat ze zlata a stříbra, z hedvábí nebo jiných materiálů; a bude-li v nich šrafování {rachure}, budou uvedení mistři povinni dát ho stejně tolik zespodu jako svrchu, podle posudku starších mistrů, a nesmějí
+- typ: odstavec
+  de: |-
+    (1) 7. Défense aux brodeurs et aux merciers de donner du travail à faire hors de leurs maisons. 8. Les enfants d'une veuve qui n'est pas brodeuse de son métier ne seront pas considérés comme fils de maîtres. 9. Défense à un maître de s'associer avec un compagnon; 10. De se retirer dans les lieux privilégiés, à peine de déchéance de la maîtrise. 11. Permission d'acheter toutes étoffes et de vendre tous ouvrages. 12. Défense d'employer un compagnon forain sans certificat et sans s'avertir mutuellement huit jours d'avance. 13. Même certificat pour un compagnon ou un fils de maître. 14. Défense de travailler ailleurs que chez les maîtres; ceux-ci n'emploieront que des fils et filles de maîtres. 15. Défense de faire des ouvrages de broderie chez les bourgeois autrement que pour leur usage; 16. D'employer un fils de maître sans le consentement de son père. 17. Les tailleurs, selliers, passementiers, etc. ne pourront entreprendre sur le métier des brodeurs. 18. Un juré devra avoir dix ans de maîtrise. 19. Les titres seront déposés dans un coffre à deux clefs. 20. Les jurés feront par an deux visites qui seront payées 35 sols, dont 30 pour les arrérages du prix des offices et 5 pour les jurés, le tout réduit à 5 sols après l'amortissement. Plus les visites extraordinaires pour abus et malversations.
+  cs: |-
+    (1) 7. Vyšívačům a kramářům {merciers} se zakazuje dávat práci k provedení mimo své domy. 8. Děti vdovy, která sama není vyšívačkou z povolání, nebudou považovány za syny mistrů. 9. Mistru se zakazuje spolčovat se s tovaryšem {compagnon}; 10. uchylovat se na privilegovaná místa, pod trestem ztráty mistrovského práva {maîtrise}. 11. Povolení kupovat všechny látky a prodávat všechna díla. 12. Zákaz zaměstnat přespolního tovaryše bez osvědčení a bez vzájemného oznámení osm dní předem. 13. Totéž osvědčení pro tovaryše nebo syna mistra. 14. Zákaz pracovat jinde než u mistrů; ti budou zaměstnávat jen syny a dcery mistrů. 15. Zákaz zhotovovat vyšívačská díla u měšťanů jinak než pro jejich vlastní potřebu; 16. zaměstnat syna mistra bez svolení jeho otce. 17. Krejčí {tailleurs}, sedláři, prýmkaři {passementiers} atd. nesmějí zasahovat do řemesla vyšívačů. 18. Přísežný musí mít deset let mistrovství. 19. Listiny budou uloženy v truhle na dva klíče. 20. Přísežní vykonají ročně dvě prohlídky {visites}, za které se zaplatí 35 sou {sols}, z toho 30 na nedoplatky ceny úřadů {offices} a 5 pro přísežné, a po umoření [dluhu] se to vše sníží na 5 sou. Kromě toho mimořádné prohlídky kvůli zlořádům a zpronevěrám.
+poznamky:
+- n: 1
+  text: Demi tiers en carré – čtverec o straně půl třetiny lokte, tj. 1/6 pařížského lokte (asi 20 cm).
+- n: 2
+  text: Or de Milan (milánské zlato) – zlatá nit milánské výroby, v 16.–17. století proslulá; jaký byl její poměr k ryzímu zlatu (or fin), ze stanov zřejmé není.
+- n: 3
+  text: Clinquant (lameta) – úzký plochý kovový pásek (plátek), jímž se ovíjelo jádro nitě nebo který se kladl přímo na výšivku; guiper – ovíjet, obtáčet (jádro nebo šňůrku kovovou či hedvábnou nití); bouillon (bujon) – hladká spirálka ze zlatého drátku, frisure (frizé) – zkadeřený drátek.

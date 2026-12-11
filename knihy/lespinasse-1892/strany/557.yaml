@@ -1,0 +1,55 @@
+id: '557'
+list: '557'
+strana: recto
+sken: 573
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    2. Item, semblablement l'endemain de Noël, l'endemain de Pasques et l'endemain de la Penthecouste, à chascune des festes de Nostre-Dame, n'ait que un ouvrier seulement qui vende aguillettes, chascun à son tour, comme le dimenche, et sur pareille amende.
+  cs: |-
+    2. Item, podobně ať den po Vánocích, den po Velikonocích a den po Letnicích [a] o každém svátku Panny Marie prodává tkanice {aguillettes} jen jediný dělník {ouvrier}, každý po řadě, jako v neděli, a pod stejnou pokutou {amende}.
+- typ: odstavec
+  de: |-
+    3. Item, que nulle personne ne vende aguillettes les jours de Noel, de Pasques, de l'Ascencion et de la Penthecouste, du Saint Sacrement et de la Toussains, sur paine de vint sols parisis, à paier quinze sols au Roy et cinq sols oudit mestier.
+  cs: |-
+    3. Item, aby nikdo neprodával tkanice o Vánocích, o Velikonocích, na Nanebevstoupení Páně, o Letnicích, o Božím těle a o Všech svatých, pod pokutou dvaceti sou pařížských {sols parisis}, z nichž se zaplatí patnáct sou králi a pět sou řečenému řemeslu {mestier}.
+- typ: odstavec
+  de: |-
+    4. Item, que nulle personne dudit mestier ne puisse ouvrer aux jours de samedi, aux veilles des festes de Nostre Dame, ne aux vegilles des grans festes solempnelles, que jusques au premier coup de vespres. Et qui fera le contraire, il paiera pour chascun jour aldicet amende de dix sols parisis, à appliquer huit sols au Roy et deux sols au mestier.
+  cs: |-
+    4. Item, aby nikdo z řečeného řemesla nesměl v sobotu, v předvečer svátků Panny Marie ani v předvečer velkých slavných svátků pracovat déle než do prvního zvonění k nešporám. Kdo by jednal opačně, zaplatí za každý den řečenou[^1] pokutu deseti sou pařížských, z čehož připadne osm sou králi a dvě sou řemeslu.
+- typ: odstavec
+  de: |-
+    5. Item, que nulle personne ne soit si hardye de ouvrer dudit mestier à feste d'apostre, sur paine de ladite amende.
+  cs: |-
+    5. Item, aby se nikdo neopovážil pracovat v řečeném řemesle o svátku některého apoštola, pod řečenou pokutou.
+- typ: odstavec
+  de: |-
+    6. Item, que nulz aprentiz ou apprentisses dudit mestier qui aura fait ses années et qui vueille lever son mestier, faire ne le puisse que par avant ils ne soient approuvez souffisans par les maistres dudit mestier et qu'il ne ait paié quarante sols parisis, trente sols au Roy et dix sols oudit mestier pour convertir ou service de Dieu, comme bon semblera de faire par les maistres dudit mestier.
+  cs: |-
+    6. Item, aby žádný učeň ani učnice {aprentiz ou apprentisses} řečeného řemesla, který si odsloužil svá léta a chce si řemeslo zřídit {lever son mestier}, tak nesměl učinit, dokud ho mistři {maistres} řečeného řemesla neuznají za způsobilého {souffisans} a dokud nezaplatí čtyřicet sou pařížských, třicet sou králi a deset sou řemeslu, jež se obrátí na službu Boží, jak to mistrům řečeného řemesla bude za dobré.
+- typ: odstavec
+  de: |-
+    7. Item, que tous ceulx qui ont acoustumé d'ouvrer dudit mestier en oeuvrent doresnavant, puis qu'ils soient souffisans et ydoines à ce faire et approuvez par les diz jurez et non autres, sur paine de ladite amende.
+  cs: |-
+    7. Item, aby všichni, kdo v řečeném řemesle obvykle pracovali, v něm napříště pracovali, jsou-li k tomu způsobilí a schopní a uznaní řečenými přísežnými {jurez}, a nikdo jiný, pod řečenou pokutou.
+- typ: odstavec
+  de: |-
+    8. Item, que nul doresnavant ne puisse ouvrer ou faire ouvrer dudit mestier d'aguillettes, qui ouvrera et saura ouvrer d'autre mestier, se paravant n'avoit esté apprentiz oudit mestier d'aguilletier, en la manière que dit est, sur paine de ladicte amende, se oudit mestier d'aguilletier ne se vouloit tenir du tout, en renonçant à autres mestiers, et que à ce feust trouvé et prouvé souffisans et ydoines, comme dit est; car compaignons qui oudit mestier ont esté apprentiz, ne treuvent où eulx emploier oudit mestier et pour ce leur fault lessier la Ville de Paris, car plusieurs qui n'y sont mie ouvriers et qui scevent autres mestiers, en ouvrent aucunes foiz ou font ouvrer, qui n'est pas à tollerer par bonne police, mesmement en la Ville de Paris qui est et doit estre example en tout bon gouvernement à toutes autres bonnes villes.
+  cs: |-
+    8. Item, aby napříště nikdo, kdo pracuje a umí pracovat v jiném řemesle, nesměl pracovat nebo dávat pracovat v řečeném řemesle tkanic, pokud se předtím nevyučil {apprentiz} v řečeném tkaničkářském řemesle {mestier d'aguilletier} způsobem, jak bylo řečeno, pod řečenou pokutou – leda by se chtěl řečeného tkaničkářského řemesla držet docela a zříci se jiných řemesel a byl k tomu shledán a uznán způsobilým a schopným, jak bylo řečeno. Neboť tovaryši {compaignons}, kteří se v řečeném řemesle vyučili, v něm nenacházejí uplatnění, a proto musejí město Paříž opouštět, protože mnozí, kdo v něm vůbec nejsou dělníky a znají jiná řemesla, v něm občas pracují nebo dávají pracovat; to se při dobrém pořádku {bonne police} nemá trpět, zvláště ve městě Paříži, které je a má být ve všem dobrém spravování příkladem všem ostatním dobrým městům.
+- typ: odstavec
+  de: |-
+    9. Item, que toutes esguillettes ou las, tant de fil comme de soye ou d'autres choses quelconques, qu'ils soient ferrées à façon d'eguillettes, et qui aient pourté de fer, de laton ou d'autre mestail, qui ne seront clouées, rivées et euvrées bien et souffisamment, soient arses, et cellui sur qui elles seront trouvées, condempné en l'amende dessus dicte.
+  cs: |-
+    9. Item, aby všechny tkanice {esguillettes} nebo šňůrky {las}, ať z nití, z hedvábí nebo z čehokoli jiného, které jsou okované na způsob tkanic a mají [okování] ze železa, z mosazi {laton} nebo z jiného kovu, a nebudou dobře a náležitě přibité, snýtované a zpracované, byly spáleny a ten, u něhož budou nalezeny, byl odsouzen k výše řečené pokutě.
+- typ: odstavec
+  de: |-
+    10. Item, que nul dudit mestier ne puisse mectre ouvrier en oeuvre qui soit
+  cs: |-
+    10. Item, aby nikdo z řečeného řemesla nesměl zaměstnat dělníka, který je
+poznamky:
+- n: 1
+  text: Tisk má „aldicet amende“ – zjevná tisková chyba (přesmyčka) za „ladicte amende“, tj. „řečenou pokutu“; v originále ponecháno podle tisku.

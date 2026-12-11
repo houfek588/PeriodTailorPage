@@ -1,0 +1,177 @@
+id: '720'
+list: '720'
+strana: verso
+sken: 736
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: 19. Ils feront des saisies seulement chez les ouvriers sans qualité.
+  cs: |-
+    19. [Malí přísežní] budou provádět zabavení {saisies} jen u dělníků bez kvalifikace {ouvriers sans qualité}.[^1]
+- typ: odstavec
+  de: 20. Pour être garde, il faudra avoir été l'un des douze petits jurés.
+  cs: |-
+    20. Kdo má být strážcem {garde}, musí předtím být jedním z dvanácti malých přísežných {petits jurés}.
+- typ: odstavec
+  de: |-
+    21. On élira chaque année, et pour deux ans, trois gardes jurés, pour faire six gardes et, avec les petits jurés, douze maîtres.
+  cs: |-
+    21. Každý rok se na dva roky zvolí tři přísežní strážci {gardes jurés}, takže strážců bude šest a spolu s malými přísežnými dvanáct mistrů.
+- typ: odstavec
+  de: |-
+    22. Les deux gardes comptables rendront leurs comptes un mois après leur sortie.
+  cs: |-
+    22. Dva strážci pověření účty {gardes comptables} složí účty měsíc po odchodu z úřadu.
+- typ: odstavec
+  de: |-
+    23. Les premiers jeudis de chaque mois, il y aura assemblée des jurés et des anciens.
+  cs: |-
+    23. Každý první čtvrtek v měsíci se bude konat shromáždění přísežných {jurés} a starších {anciens}.
+- typ: odstavec
+  de: |-
+    24. Les affaires seront conclues à la pluralité des voix et transcrites sur le registre.
+  cs: |-
+    24. Záležitosti se budou rozhodovat většinou hlasů a zapisovat do rejstříku {registre}.
+- typ: odstavec
+  de: |-
+    25. Les gardes et anciens auront pour leur présence un jeton d'argent de 25 sols. Ceux des absents seront distribués aux maîtres pauvres, ainsi que les amendes.
+  cs: |-
+    25. Strážci a starší dostanou za svou přítomnost stříbrný žeton {jeton d'argent}[^2] v hodnotě 25 sou {sols}. Žetony nepřítomných se rozdělí chudým mistrům, stejně jako pokuty {amendes}.
+- typ: odstavec
+  de: 26. Visites dans tous les lieux privilégiés;
+  cs: |-
+    26. Prohlídky {visites} na všech privilegovaných místech {lieux privilégiés}[^3];
+- typ: odstavec
+  de: 27. Même à la prévôté de l'hôtel et aux maisons des princes;
+  cs: 27. i u dvorské prévôté {prévôté de l'hôtel} a v domech knížat;
+- typ: odstavec
+  de: 28. Enfin, dans les hôtels garnis.
+  cs: 28. konečně i v zařízených nájemních domech {hôtels garnis}.
+- typ: odstavec
+  de: 29. Le chef-d'œuvre sera délivré aux aspirants par les gardes.
+  cs: |-
+    29. Mistrovský kus {chef-d'œuvre} zadají uchazečům {aspirants} strážci.
+- typ: odstavec
+  de: |-
+    30. Le chef-d'œuvre des tapissiers de haute-lisse, basse-lisse, sarrasinois et de rentraiture durera trois semaines; celui des courtepointiers et autres, dix jours.
+  cs: |-
+    30. Mistrovský kus čalouníků {tapissiers} – tkalců vysokého a nízkého stavu, tkalců sarazénských koberců a zapošívačů {de rentraiture} – bude trvat tři týdny; mistrovský kus prošívačů přikrývek {courtepointiers} a ostatních deset dní.
+- typ: odstavec
+  de: |-
+    31. Le chef-d'œuvre sera contrôlé trois fois par les jurés et les anciens.
+  cs: 31. Mistrovský kus budou přísežní a starší kontrolovat třikrát.
+- typ: odstavec
+  de: |-
+    32. Droits de maîtrise, 440 livres; à chaque garde, 6 livres; aux anciens, 40 sols; aux meneur et présentateur, 3 livres; 10 livres à la confrérie; à divers, 16 livres 10 sols.
+  cs: |-
+    32. Poplatky za mistrovské právo {droits de maîtrise}: 440 liber {livres}; každému strážci 6 liber; starším 40 sou; průvodci a navrhovateli {meneur et présentateur}[^4] 3 libry; 10 liber bratrstvu {confrérie}; na různé [výlohy] 16 liber 10 sou.
+- typ: odstavec
+  de: |-
+    33. Les fils de maîtres nés avant la maîtrise payeront 220 livres et tous les autres droits ordinaires;
+  cs: |-
+    33. Synové mistrů narození před [otcovým] mistrovstvím zaplatí 220 liber a všechny ostatní obvyklé poplatky;
+- typ: odstavec
+  de: 34. Les fils de maîtres, 86 livres et moitié des autres droits.
+  cs: 34. synové mistrů 86 liber a polovinu ostatních poplatků.
+- typ: odstavec
+  de: |-
+    35. Le brevet d'apprentissage coûtera 26 livres pour la communauté, 20 sols pour l'hôpital général et chaque juré, 3 livres pour la confrérie; mêmes droits pour le transport du brevet.
+  cs: |-
+    35. Učební smlouva {brevet d'apprentissage} bude stát 26 liber pro cech {communauté}, 20 sou pro Všeobecnou nemocnici {hôpital général}[^5] a pro každého přísežného [a] 3 libry pro bratrstvo; tytéž poplatky [se platí] za převod učební smlouvy {transport du brevet}.
+- typ: odstavec
+  de: 36. Les droits de visite seront réduits à 20 sols chaque.
+  cs: |-
+    36. Poplatky za prohlídku {droits de visite} se snižují na 20 sou za každou.
+- typ: odstavec
+  de: |-
+    37. Toutes tapisseries sujettes à la marque seront marquées suivant les lettres de 1568, 1618, 1636, 1644 et 1656.
+  cs: |-
+    37. Všechny tapiserie {tapisseries} podléhající značení {marque} budou označeny podle listin z let 1568, 1618, 1636, 1644 a 1656.
+- typ: odstavec
+  de: |-
+    38. Les droits de marque seront réduits au tarif donné au 21e article de la lettre de 1636.
+  cs: |-
+    38. Poplatky za značku se snižují na sazbu stanovenou ve 21. článku listiny z roku 1636 (srov. [[712|s. 712]]).
+- typ: odstavec
+  de: |-
+    39. Les gardes devront payer un droit de 200 livres, les petits jurés de 60 livres.
+  cs: |-
+    39. Strážci budou povinni zaplatit poplatek 200 liber, malí přísežní 60 liber.
+- typ: odstavec
+  de: |-
+    40. Les gardes pourront recevoir 30 maîtres sans qualité en l'espace de six ans, au prix de 1,000 livres chacun.
+  cs: |-
+    40. Strážci smějí během šesti let přijmout 30 mistrů bez kvalifikace {sans qualité}[^6], každého za cenu 1 000 liber.
+- typ: odstavec
+  de: 41. Ce prix sera employé au remboursement des rentes constituées.
+  cs: |-
+    41. Tato platba bude použita na splacení zřízených rent {rentes constituées}.
+- typ: odstavec
+  de: 42. Les gardes seront solidairement responsables des comptables.
+  cs: 42. Strážci budou společně a nerozdílně ručit za účetní {comptables}.
+- typ: odstavec
+  de: |-
+    43. Défense aux gardes de payer une dépense de plus de 30 livres, sans délibération.
+  cs: |-
+    43. Zákaz strážcům platit výdaj vyšší než 30 liber bez usnesení {délibération} [shromáždění].
+- typ: odstavec
+  de: |-
+    44. Modération des droits après amortissement des rentes et construction des bâtiments du bureau : 250 livres pour la maîtrise, 10 livres pour le brevet, et ainsi de suite. L'excédent, s'il y en a, sera distribué aux maîtres pauvres.
+  cs: |-
+    44. Snížení poplatků po umoření rent a postavení budov úřadovny {bureau}: 250 liber za mistrovské právo, 10 liber za učební smlouvu atd. Přebytek, bude-li jaký, se rozdělí chudým mistrům.
+- typ: odstavec
+  de: |-
+    Fait au Conseil d'État du Roi tenu à Paris, le 13e jour de février 1719.
+  cs: |-
+    Dáno v královské státní radě {Conseil d'État du Roi} konané v Paříži dne 13. února 1719.
+- typ: odstavec
+  de: |-
+    Lettres patentes de mars enregistrées au Parlement, le 29 août 1719. D'après liquidation, la communauté ne se trouve plus débitrice d'aucune somme exigible, à l'exception de celle de 75,449 livres en principal contenue dans les contrats de constitution de rentes. (Coll. Lamoignon, t. XXVI, fol. 665.)
+  cs: |-
+    Patentní listina {lettres patentes} z března [byla] registrována v parlamentu 29. srpna 1719. Podle vyúčtování {liquidation} cech již nedluží žádnou splatnou částku kromě 75 449 liber jistiny obsažených ve smlouvách o zřízení rent {contrats de constitution de rentes}. (Coll. Lamoignon, t. XXVI, fol. 665.)
+- typ: odstavec
+  de: |-
+    1723, 11 et 23 mars. — Sentence concernant l'élection des jurés tapissiers et la reddition de leurs comptes de jurande. — Arrêt homologuant une délibération des tapissiers, contenant règlement pour les compagnons couverturiers. (Ibid., t. XXVII, fol. 711 et 749.)
+  cs: |-
+    1723, 11. a 23. března. — Rozhodnutí {sentence} o volbě přísežných čalouníků a o skládání jejich účtů z přísežného úřadu {comptes de jurande}. — Nález {arrêt}, který schvaluje usnesení čalouníků obsahující řád {règlement} pro tovaryše pokrývkáře {compagnons couverturiers}. (Ibid., t. XXVII, fol. 711 et 749.)
+- typ: odstavec
+  de: |-
+    1724, 21 janvier. — Sentence de police confirmant la préséance du syndic sur tous les autres maîtres tapissiers. (Ibid., t. XXVIII, fol. 21.)
+  cs: |-
+    1724, 21. ledna. — Policejní rozhodnutí {sentence de police}, které potvrzuje přednost syndika {syndic}[^7] před všemi ostatními mistry čalouníky. (Ibid., t. XXVIII, fol. 21.)
+- typ: odstavec
+  de: |-
+    1724, 29 janvier. — Arrêt du Parlement confirmant une délibération des tapissiers, qui défend aux maîtres et compagnons tapissiers de travailler au mois ou à l'année chez les merciers. (Coll. Rondonneau, AD, XI, 27, pièce 7.)
+  cs: |-
+    1724, 29. ledna. — Nález parlamentu {arrêt du Parlement}, který potvrzuje usnesení čalouníků zakazující mistrům a tovaryšům čalouníkům pracovat za měsíční nebo roční mzdu u kramářů {merciers}. (Coll. Rondonneau, AD, XI, 27, pièce 7.)
+- typ: odstavec
+  de: |-
+    1728, 12 novembre. — Arrêt du Parlement concernant l'exécution des tapisseries :
+  cs: |-
+    1728, 12. listopadu. — Nález parlamentu o provádění tapiserií [a čalounických prací]:
+- typ: odstavec
+  de: 1. Pour le nettoyage et rafraîchissement, on
+  cs: 1. Při čištění a osvěžování [tapiserií] se nesmí
+poznamky:
+- n: 1
+  text: |-
+    Pokračování výtahu stanov z února/března 1719 (listina XIV) ze s. 719; celá strana je sázena ve dvou sloupcích (levý sloupec čl. 19–37, pravý čl. 38–44, závěrečná formule a další soupis aktů). Poznámky pod čarou strana nemá.
+- n: 2
+  text: |-
+    Jeton de présence – stříbrná ražená známka, kterou cechy a úřední sbory vyplácely členům za účast na schůzích; dala se směnit za peníze nebo uschovat.
+- n: 3
+  text: |-
+    Lieux privilégiés – místa vyňatá z cechovní pravomoci (např. enkláva Templu, předměstí Saint-Antoine, opatství, královské paláce), kde se usazovali řemeslníci bez mistrovského práva. Prévôté de l'hôtel – soud velkého prévôta královského dvora; pod jeho ochranou pracovali tzv. „řemeslníci následující dvůr“ (artisans suivant la cour), vyňatí z cechovních předpisů. Hôtels garnis – domy s pronajímanými zařízenými pokoji, kde se rovněž skrývali nepovolení řemeslníci.
+- n: 4
+  text: |-
+    Meneur a présentateur – mistr, který uchazeče provázel při mistrovské zkoušce, a ten, kdo ho cechu představil a doporučil k přijetí.
+- n: 5
+  text: |-
+    Hôpital général – pařížská Všeobecná nemocnice (chudobinec) založená roku 1656; cechy jí odváděly část poplatků z učebních smluv a z přijetí za mistra.
+- n: 6
+  text: |-
+    Maîtres sans qualité – mistři přijatí bez vyučení a mistrovského kusu jen za úplatu; cech je směl přijmout, aby z výnosu splatil své dluhy (čl. 41).
+- n: 7
+  text: |-
+    Syndic – volený zástupce cechu, který jej v 18. století zastupoval navenek a vedl jeho záležitosti.

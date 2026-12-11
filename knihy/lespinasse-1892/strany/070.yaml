@@ -1,0 +1,46 @@
+id: '070'
+list: '70'
+strana: verso
+sken: 82
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et loyaulment garder et visiter les denrées, ouvraiges et marchandises dudit mestier, tant celles de maistres de cette ville que de ceulx qui en vendront ès faulxbourgs d'ycelle, soit en bouticque ou en chambre, que des marchands forains admenant en ceste ville or et argent traict, fillé et non fillé, bien ouvré et mis en euvre de canetilles, fazerans, frisons et frisures et cortisanes, de quelque sorte qu'elles soient; et des fautes et mesprentures qu'ils troveront ez diz ouvraiges et marchandises, en feront bon et loyal rapport en la chambre de nostredit procureur (1), ainsy que ont accoustumé faire les jurez des aultres mestiers, pour y estre pourveu par justice ainsi que de raison; lesquels jurez seront esleus et changez de deux ans en deux ans; et par chascun an sera esleu deux au lieu des deux plus anciens.
+  cs: |-
+    a věrně střežit a prohlížet {visiter} zboží {denrées}, výrobky {ouvraiges} a kupecké zboží {marchandises} řečeného řemesla {mestier}, jak [zboží] mistrů tohoto města, tak těch, kdo je budou prodávat na jeho předměstích {faulxbourgs}, ať v krámě {bouticque}, nebo v soukromé světnici {en chambre}, i přespolních kupců {marchands forains}, kteří do tohoto města přivážejí tažené zlato a stříbro {or et argent traict}, předené i nepředené {fillé et non fillé}, dobře zpracované a zhotovené na kanetily {canetilles}, fazerany {fazerans}, frizé a vlnky {frisons et frisures} a kartisány {cortisanes}[^1], ať jsou jakéhokoli druhu; a o chybách a přestupcích {mesprentures}, které v řečených výrobcích a zboží naleznou, podají dobré a věrné hlášení v komoře našeho řečeného prokurátora {procureur} (1), jak to mají ve zvyku přísežní {jurez} jiných řemesel, aby o tom soud zařídil, jak je spravedlivé; kteřížto přísežní budou voleni a střídáni po dvou letech, a každý rok budou zvoleni dva místo dvou nejstarších.
+- typ: odstavec
+  de: |-
+    2. Que touz marchands forains et maistres dudit mestier seront tenuz de vendre la marchandise dudit mestier, c'est assavoir or et argent traict, fillé et non fillé, tant fin que faulx, soit qu'ils les vendrent en gros ou en detail, au poix du Roy, poix de marc qui est de huict onces. Et leur sont faictes deffenses de ne vendre au poix subtil, autrement dict le poix de Lyon ou autre poix que ce soit, sur peine de quarante sols parisis d'amende, à applicquer la moictié à nous et moictié auxdiz jurez.
+  cs: |-
+    2. Že všichni přespolní kupci a mistři {maistres} řečeného řemesla budou povinni prodávat zboží řečeného řemesla, totiž tažené zlato a stříbro, předené i nepředené, ryzí i nepravé {fin, faulx}, ať je prodávají ve velkém, nebo v malém, na královskou váhu {poix du Roy}, [totiž] hřivnovou váhu {poix de marc}, která má osm uncí. A zakazuje se jim prodávat na lehkou váhu {poix subtil}, jinak zvanou lyonská váha, nebo na jakoukoli jinou váhu,[^2] pod pokutou {amende} čtyřiceti pařížských sou {sols parisis}, z níž připadne polovina nám a polovina řečeným přísežným.
+- typ: odstavec
+  de: |-
+    3. Que lesdiz marchands forains admenans or et argent traict, fillé et non fillé, or de Chipre, tant fin que faulx, en ceste ville de Paris, seront tenuz d'iceulx faire veoir et visiter par lesdiz jurez et de les en advertir pour ce faire, auparavant que de le pouvoir exposer en vente, sur peine de confiscation de la marchandise qui ainsi auroict esté trouvée vendue, et d'amende arbitraire, à la discretion de justice; lesquels jurez seront tenus ycelle marchandise veoir et visiter dilligemment, et d'ycelle faire essay dedans vingt-quatre heures après qu'ils en auront esté advertis (2) et de marquer la bonne marchandise de la bonne marque du mestier et la faulse marchandise de la faulse marque, afin que l'on puisse discerner la bonne de la mauvaise. Et lesquels marchands seront tenuz apporter leur lot et marchandise, pour ce faire, en la chambre du mestier qui pour ce sera ordonné.
+  cs: |-
+    3. Že řečení přespolní kupci, kteří přivážejí do tohoto města Paříže tažené zlato a stříbro, předené i nepředené, [a] kyperské zlato {or de Chipre}, ryzí i nepravé, budou povinni dát je řečeným přísežným shlédnout a prohlédnout a upozornit je, aby tak učinili, dříve než je smějí vystavit na prodej, pod trestem zabavení {confiscation} zboží, které by bylo shledáno takto prodaným, a pokuty podle uvážení {amende arbitraire} soudu; kteřížto přísežní budou povinni toto zboží pečlivě shlédnout a prohlédnout a do dvaceti čtyř hodin poté, co o tom budou zpraveni, provést jeho zkoušku ryzosti {essay} (2) a označit dobré zboží dobrou značkou {bonne marque} řemesla a nepravé zboží nepravou značkou {faulse marque}, aby bylo možné rozeznat dobré od špatného. A řečení kupci budou povinni přinést k tomu účelu svou partii {lot} a zboží do komory řemesla {chambre du mestier}, která k tomu bude určena.
+- typ: odstavec
+  de: |-
+    4. Et si en visitant par iceulx jurez ladite marchandise foraine ils en trouvent de la desloyalle et faulse, ils en feront leur raport en la chambre de nostredit procureur, dedans vingt-quatre heures après, sur peine de dix livres parisis d'amende à applicquer à nous. Ne pourra le marchand vendre sa marchandise desloyale jusques à ce que par justice en ait esté ordonné sur peine de confiscation de ladite marchandise et d'amende arbitraire, à applicquer comme dessus.
+  cs: |-
+    4. A naleznou-li tito přísežní při prohlídce řečeného přespolního zboží nějaké nepoctivé a nepravé, podají o tom do dvaceti čtyř hodin hlášení v komoře našeho řečeného prokurátora, pod pokutou deseti pařížských liber {livres parisis}, která připadne nám. Kupec nesmí své nepoctivé zboží prodávat, dokud o něm soud nerozhodne, pod trestem zabavení řečeného zboží a pokuty podle uvážení, jež připadne jako výše.
+- typ: odstavec
+  de: |-
+    5. Et ou lesdiz jurés auroient esté negligens de visiter ladite marchandise dedanz
+  cs: |-
+    5. A kdyby řečení přísežní zanedbali prohlédnout řečené zboží během
+- typ: odstavec
+  de: (1) Le texte de 1557 porte «à ladite Cour des monnoyes» partout où est mentionné le Châtelet.
+  cs: (1) Text z roku 1557 má všude, kde je zmíněn Châtelet, „à ladite Cour des monnoyes“ (u řečeného mincovního soudu).
+- typ: odstavec
+  de: |-
+    (2) Addition de 1557: «Et ce par l'essayeur de la monnoye de Paris.»
+  cs: |-
+    (2) Dodatek z roku 1557: „A to [prostřednictvím] prubíře {essayeur} pařížské mincovny.“
+poznamky:
+- n: 1
+  text: Výrobky z taženého drátu. Kanetily (canetilles) – jemné spirálky stočené z kovového drátu, užívané ve výšivkách a prýmcích; frizé (frisons) a vlnky (frisures) – kadeřavé, zvlněné kovové nitě; kartisány (cortisanes, jinde cartisanes) – proužky pergamenu nebo kartonu ovinuté kovovou či hedvábnou nití. Fazerany (fazerans) se nepodařilo spolehlivě určit; jde patrně o další druh vinutého či kadeřavého drátku, proto jsou ponechány v podobě z tisku.
+- n: 2
+  text: Lehká neboli lyonská váha (poids subtil, poids de Lyon) měla hřivnu lehčí než pařížská hřivnová („královská“) váha o 8 uncích; prodej podle ní umožňoval šidit kupující na váze drahého kovu. Obrat „deffenses de ne vendre“ je dobová pleonastická negace a znamená prostý zákaz.

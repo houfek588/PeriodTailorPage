@@ -1,0 +1,56 @@
+id: '175'
+list: '175'
+strana: recto
+sken: 187
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    les tailleures a part, puis mises ensemble, et ainsy sera faict desdites brodeures par ce que tailleures aussy ne durent si longuement que les dictes brodeures, dont advient que beaucoup desdits ouvraiges sont demeurez gatez et imparfaicts; et qui fera le contraire paiera douze sols parisis a aplicquer ainsy que dit est.
+  cs: |-
+    aplikace {tailleures} zhotoveny zvlášť a teprve potom spojeny [s podkladem], a stejně se bude postupovat i u výšivek {brodeures}, protože aplikace také nevydrží tak dlouho jako výšivky, a proto se stává, že mnoho takových děl zůstalo pokažených a nedokonalých; a kdo bude jednat opačně, zaplatí dvanáct pařížských sou {sols parisis}, připadajících tak, jak bylo řečeno.
+- typ: odstavec
+  de: Pour les ouvrages d'or de masse.
+  cs: Pro díla ze zlata „de masse“ {or de masse}[^1].
+- typ: odstavec
+  de: |-
+    8. Item, que nulz ne mesleront aussy tailleures parmy brodeures en ouvraiges d'or de masse, empliront les visaiges et nuds de trois ou quatre soies pour le moings teinctes en carnation et non de soyes blanches ne de laneures, par ce que lesdites soyes teinctes tiennent mieulx les couleurs et durent plus que lesdictes laneures; ne mesleront pareillement avec ledit or de masse autre or sinon aux lisières qu'ils pourront faire d'or de bassin, pour ce qu'il a plus de corps que icelluy or de masse, lequel ilz ne racheront que en trois fils pour le plus, rebatu a ung point de soie ou de fin fil de lin, pourveu que ledict poinct soit raisonnable, attendu que lesdits ouvraiges sont aussy bien faulx par trop grands poincts comme par mauvaises estoffes. Et qui y contreviendra paiera huict sols parisis applicables par la manière devant dicte.
+  cs: |-
+    8. Dále, nikdo nesmí ani v dílech ze zlata de masse míchat aplikace s výšivkami; obličeje a nahá místa [postav] vyplní nejméně třemi nebo čtyřmi [odstíny] hedvábí {soies} barveného do tělové barvy {carnation}, a ne bílým hedvábím ani vlněnými výplněmi {laneures}, protože barvené hedvábí lépe drží barvy a vydrží déle než vlněné výplně; rovněž nesmějí se zlatem de masse míchat jiné zlato, vyjma okrajů {lisières}, které smějí dělat ze zlata de bassin {or de bassin}, protože má víc těla než zlato de masse; zlato de masse smějí šrafovat {racheront} nejvýše po třech nitích, přichycené {rebatu} stehem z hedvábí nebo z jemné lněné nitě, pokud bude steh přiměřený, neboť tato díla jsou nepravá stejně tak kvůli příliš velkým stehům jako kvůli špatným materiálům {estoffes}. A kdo se proti tomu proviní, zaplatí osm pařížských sou, připadajících výše uvedeným způsobem.
+- typ: odstavec
+  de: Pour les ouvraiges d'or de Paris.
+  cs: Pro díla z pařížského zlata {or de Paris}[^2].
+- typ: odstavec
+  de: |-
+    9. Item, qu'ils feront bien et deuement les ouvraiges d'or de Paris a poincts raisonnables sans y applicquer plaques, mais toutes brodeures sur toille double et non sur toille simple, par ce qu'elle n'est assez forte, et ceulx qui acheptent tels ouvraiges, n'entendant les mal façons qui y sont, en reçoivent perte et dommaige.
+  cs: |-
+    9. Dále, díla z pařížského zlata budou dělat dobře a řádně, přiměřenými stehy, aniž by na ně přikládali plátky {plaques}[^3], nýbrž všechno jako výšivku na dvojitém plátně {toille double}, a ne na jednoduchém, protože to není dost pevné; a ti, kdo taková díla kupují a nerozumějí vadám zpracování, které v nich jsou, utrpí ztrátu a škodu.
+- typ: odstavec
+  de: Pour les ouvraiges d'or de bassin.
+  cs: Pro díla ze zlata de bassin.
+- typ: odstavec
+  de: |-
+    10. Item, ne applicqueront semblablement plaques aux ouvraiges d'or de bassin, mais toutes broderies ou tous les ouvraiges faicts tant du dit or de bassin que d'or de Paris et de masse; ne ne feront espaisseurs et compartimens de rubans ains de broderies et aussi a poincts raisonnables, parceque lesdits rubans ne sont de si longue durée que ladite brodeure; et qui enfraindra le present article et le prochain precedent paiera pour l'infraction de chacun d'iceulx quatre sols parisis d'amende applicquable comme dessus.
+  cs: |-
+    10. Dále, rovněž nebudou přikládat plátky na díla ze zlata de bassin, nýbrž všechna díla zhotovená jak z uvedeného zlata de bassin, tak z pařížského zlata a zlata de masse [budou] samá výšivka {broderies}; a nebudou dělat vyvýšená místa {espaisseurs} ani dělená pole {compartimens} ze stuh {rubans}, nýbrž z výšivky, a to rovněž přiměřenými stehy, protože stuhy nevydrží tak dlouho jako výšivka; a kdo poruší tento článek a článek bezprostředně předcházející, zaplatí za porušení každého z nich čtyři pařížská sou pokuty {amende}, připadající jako výše.
+- typ: odstavec
+  de: Pour les tailleures d'or fin.
+  cs: Pro aplikace z ryzího zlata {tailleures d'or fin}.
+- typ: odstavec
+  de: |-
+    11. Item, ne mesleront tailleures d'or fin parmi les faulces, lesquelles tailleures d'or fin ils porfileront aussy d'or fin sur de fines soyes pour les mectre en vente, et avecq ce n'y mesleront satins de Bruges, par ce qu'il est tissu sur fil, mais tous bons draps de soye; et ne applicqueront auxdictes tailleures fines que fines soyes ou filozelles rebatues de soies, non laines ne sayettes, et seront les laneures faictes a icelles tailleures fines glacées ou hachées par dessus, et les carnations et visaiges de broderie de soye, de nuemens ou de hacheure sur toille d'argent, satin ou taffetas bien lavé et haché de soye de nuemens, teinctes en carnation aussy pardessus. Et paieront les contrevenans a ce present article soixante sols parisis appliquables ainsy que dessus.
+  cs: |-
+    11. Dále, nebudou mezi nepravé [aplikace] míchat aplikace z ryzího zlata; aplikace z ryzího zlata určené na prodej obtáhnou {porfileront}[^4] rovněž ryzím zlatem na jemném hedvábí a kromě toho do nich nebudou míchat bruggský atlas {satins de Bruges}[^5], protože je tkán na [lněné] niti, nýbrž [jen] samé dobré hedvábné látky {draps de soye}; na jemné aplikace nebudou užívat nic než jemné hedvábí nebo filoselu {filozelles} přichycenou hedvábím, ne vlnu ani sajetu {sayettes}; vlněné výplně na těchto jemných aplikacích budou navrch přeglazovány {glacées} nebo přešrafovány {hachées}; tělové partie a obličeje [budou] z hedvábné výšivky, stínováním {nuemens} nebo šrafováním {hacheure} na stříbrném plátně {toille d'argent}, na atlasu {satin} nebo na dobře vypraném taftu {taffetas}, a navrch přešrafovány stínovaným hedvábím, rovněž barveným do tělové barvy. A ti, kdo se proti tomuto článku proviní, zaplatí šedesát pařížských sou, připadajících jako výše.
+poznamky:
+- n: 1
+  text: Or de masse – druh zlaté nitě rozlišovaný ve stanovách vyšívačů; podle tohoto článku měl „méně těla“ než or de bassin, šlo tedy patrně o jemnější, měkčí nit. Přesný význam není jistý, proto se termín ponechává v původní podobě.
+- n: 2
+  text: Or de Paris (pařížské zlato) – levnější, nepravé nebo nízkoryzí zlato (pozlacené stříbro či měď), užívané hlavně pro levnější výšivky; přesné složení není ze stanov zřejmé.
+- n: 3
+  text: Plaques – patrně přikládané plátky (kovu nebo látky), jimiž se nahrazovala pracnější výšivka.
+- n: 4
+  text: Porfiler (pourfiler) – obtáhnout obrys, lemovat okraj aplikace nebo motivu nití či šňůrkou.
+- n: 5
+  text: Satin de Bruges – bruggský atlas, polohedvábná látka s hedvábnou osnovou a lněným nebo vlněným útkem, levnější a méně trvanlivá než pravý hedvábný atlas.

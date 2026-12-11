@@ -1,0 +1,50 @@
+id: '704'
+list: '704'
+strana: verso
+sken: 720
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: X. 1492, 4 avril.
+  cs: X. 1492, 4. dubna.
+- typ: odstavec
+  de: |-
+    Transaction passée entre les tapissiers et les courtepointiers sur l'exercice de leurs métiers.
+  cs: |-
+    Narovnání {transaction} uzavřené mezi čalouníky {tapissiers} a prošívači přikrývek {courtepointiers} o výkonu jejich řemesel {métiers}.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre gris, Y 6³, fol. 72 v°. — Coll. Lamoignon, t. V, fol. 256.
+  cs: |-
+    Arch. nat., Livre gris, Y 6³, fol. 72 v°. — Coll. Lamoignon, t. V, fol. 256.
+- typ: odstavec
+  de: |-
+    ..... Pardevant nous, ont paciffié et accordé ensemble, en la manière qui s'ensuyt, c'est assavoir :
+  cs: '… Před námi se smířili a dohodli spolu takto, totiž:'
+- typ: odstavec
+  de: |-
+    Que lesdits maistres jurez coustepointiers ont consenty et accordé, consentent et accordent que les maistres jurez et bacheliers tappiciers joyssent et puissent faire tantes, pavillons et chambres tainctes, et taindre en la manière qui s'ensuyt, sanz ce que lesdits jurez coustepointiers aient aucune visitation sur eulx; et s'aucuns ouvraiges estoient trouvez en ceste Ville de Paris, ils seront subjets à la visitation desdiz tappiciers. Et aussy lesdiz maistres jurez tappiciers et bacheliers dudict mestier ont aussi consenty et accordé, consentent et accordent que lesdiz maistres coustepointiers et faiseurs de loudiers joyssent et puissent faire chambres, pavillons et tantes de toille blanche seulement; sinon que se aucuns seigneurs voulloient avoir pour leur plaisance, sur leurs tantes de toille, aucune devise en toilles tainctes, lesdiz coustepointiers le pourroient bien faire à la voulenté et plaisance d'iceulx seigneurs, sanz que lesdiz tappiciers aient aucune visitacion sur lesdiz coustepointiers ne sur lesdiz ouvraiges, mais demourra la visitacion auxdiz jurez coustepointiers. Et ne pourront lesdiz coustepointiers faire ne mectre monstres en leurs ouvrouers de cielz, tantes ou pavillons de coulleur, et partant lesdites parties se sont desistées et departies dudit procez, sans despens d'un costé et d'aultre (1).
+  cs: |-
+    Řečení mistři přísežní {maistres jurez} prošívači přikrývek {coustepointiers} svolili a ujednali, svolují a ujednávají, aby mistři přísežní a bakaláři {bacheliers} čalouníci {tappiciers} směli zhotovovat stany {tantes}, baldachýny {pavillons} a barvené komnatní soupravy {chambres tainctes}[^1] a barvit způsobem, jak následuje, aniž by nad nimi řečení přísežní prošívači přikrývek měli jakoukoli prohlídku {visitation}; a kdyby se nějaké takové výrobky našly v tomto městě Paříži, budou podléhat prohlídce řečených čalouníků. A rovněž řečení mistři přísežní čalouníci a bakaláři řečeného řemesla {mestier} svolili a ujednali, svolují a ujednávají, aby řečení mistři prošívači přikrývek a výrobci vycpávaných přikrývek {faiseurs de loudiers}[^2] směli zhotovovat komnatní soupravy, baldachýny a stany pouze z bílého plátna {toille}; leda by si někteří páni pro své potěšení přáli mít na svých plátěných stanech nějakou devízu {devise}[^3] z barveného plátna – to by řečení prošívači přikrývek mohli zhotovit podle vůle a přání těchto pánů, aniž by řečení čalouníci měli jakoukoli prohlídku nad řečenými prošívači nebo nad řečenými výrobky; prohlídka zůstane řečeným přísežným prošívačům přikrývek. A řečení prošívači přikrývek nesmějí zhotovovat ani vystavovat ve svých dílnách {ouvrouers} vzorky {monstres} barevných nebes {cielz}, stanů nebo baldachýnů; a tím řečené strany od řečeného sporu ustoupily a upustily, bez náhrady nákladů jedné i druhé strany (1).
+- typ: odstavec
+  de: |-
+    (1) 1520, 12 septembre. — Sentence de Gabriel d'Allègre, prévôt de Paris, relative à cinq couvertures saisies par les jurés tapissiers-nôtrés. (Arch. nat., Y 6⁴, fol. 58.)
+  cs: |-
+    (1) 1520, 12. září. — Rozhodnutí {sentence} Gabriela d'Allègre, pařížského prévôta {prévôt de Paris}, týkající se pěti přikrývek {couvertures} zabavených přísežnými tkalci nostrez {tapissiers-nôtrés}. (Arch. nat., Y 6⁴, fol. 58.)
+- typ: odstavec
+  de: |-
+    1545, 14 mars. — Arrêt du Parlement entre tapissiers et courtepointiers : « Demandeurs Jehan de Lassus et Jehan Rousseau, jurés tapissiers, faiseurs de tentes, cielz et pavillons, contre Jehan Gentiz, maistre coustepointier, ainsi que Martin Hondebourg et Noël Fouquart, jurés du metier..... Nostredite Cour ordonne que doresnavant les coustepointiers appélans pourront besongner et ouvrer en cielz, tentes et pavillons, tant blancs que de coulleur et tant en toille que serge, et tous autres draps, ainsi et par la forme et manière que lesdits tapissiers ont accoustumé faire, pourveu touteffois que ceulx qui vouldront cy après estre reçeus maistres coustepointiers seront tenus de faire experience et chef d'œuvre esdits ouvrages; et pour icelluy chef d'œuvre veoir, visiter et juger, seront apellez deux maistres jurez de chacun desdits deux mestiers, et où lesdis jurez ne se pourront accorder si ledit chef d'œuvre est bien ou mal fait, en ce cas sera prins et eleu par iceulx jurez un bon et notable bourgeois, marchand de cestedite ville; et faute d'en convenir dedanz huitaine en suivant, en sera prins et eleu par le substitut de nostre procureur au Chastellet pour, avec lesdits jurez, congnoistre, decider et determiner du different, de la bonté ou malfaçon dudit chef-d'œuvre; et quant aux autres visitations qui se feront cy-après sur lesdits ouvrages, seront faictes par iceulx jurez par la forme et manière que dessus. Et si a ordonné et ordonne ladite Cour que cy après lesdits coustepointiers appelans, à leurs
+  cs: |-
+    1545, 14. března. — Nález parlamentu {arrêt du Parlement} mezi čalouníky a prošívači přikrývek: „Žalobci Jehan de Lassus a Jehan Rousseau, přísežní čalouníci, výrobci stanů {tentes}, nebes a baldachýnů, proti Jehanu Gentizovi, mistru prošívači přikrývek, a rovněž Martinu Hondebourgovi a Noëlu Fouquartovi, přísežným řemesla… Náš řečený soud nařizuje, že napříště odvolávající se prošívači přikrývek smějí pracovat a dělat nebesa, stany a baldachýny, bílé i barevné, z plátna i ze serže {serge} a ze všech jiných látek {draps}, stejně a týmž způsobem, jak to mají ve zvyku řečení čalouníci, avšak s tou podmínkou, že ti, kdo budou chtít být napříště přijati za mistry prošívače přikrývek, budou povinni vykonat zkoušku {experience} a mistrovský kus {chef d'œuvre} z řečených výrobků; a k prohlédnutí, prozkoumání a posouzení tohoto mistrovského kusu budou přizváni dva mistři přísežní z každého z obou řečených řemesel; a neshodnou-li se řečení přísežní, zda je řečený mistrovský kus udělán dobře, či špatně, vyberou a zvolí si tito přísežní dobrého a vážného měšťana, kupce tohoto našeho města; a nedohodnou-li se na něm do týdne, vybere a zvolí jej zástupce {substitut} našeho prokurátora {procureur} v Châteletu, aby spolu s řečenými přísežnými spor posoudil, rozhodl a určil, totiž o dobrotě či vadnosti řečeného mistrovského kusu; a pokud jde o ostatní prohlídky, které se budou napříště konat u řečených výrobků, budou je tito přísežní konat týmž způsobem jako výše. A dále řečený soud nařídil a nařizuje, že napříště řečení odvolávající se prošívači přikrývek při svých
+poznamky:
+- n: 1
+  text: |-
+    Chambre (komnatní souprava) – v řeči čalouníků souprava textilního vybavení pokoje (nebesa a závěsy lůžka, čalounění stěn, potahy, záclony); chambres tainctes jsou soupravy z barveného nebo malovaného plátna, které směli dělat jen čalouníci, kdežto prošívači přikrývek jen soupravy z bílého plátna.
+- n: 2
+  text: |-
+    Loudier – silná, vycpávaná a prošívaná přikrývka (plněná vlnou nebo koudelí), podobná pozdější matraci; stanovy z roku 1456 a 1568 tak nazývají vycpávané lůžkoviny čalouníků (viz úvod titulu, s. 690).
+- n: 3
+  text: |-
+    Devise – erbovní znamení, heslo nebo emblém pána (devíza), které se nášivkou z barevného plátna umisťovalo na stan.

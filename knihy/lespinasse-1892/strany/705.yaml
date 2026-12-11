@@ -1,0 +1,49 @@
+id: '705'
+list: '705'
+strana: recto
+sken: 721
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: XI. 1568, mars.
+  cs: XI. 1568, březen.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Charles IX confirmant l'union des métiers de tapissiers et contrepointiers, avec les statuts en 18 articles.
+  cs: |-
+    Patentní listina {lettres patentes} Karla IX. potvrzující spojení řemesel {métiers} čalouníků {tapissiers} a prošívačů přikrývek {contrepointiers}, se stanovami {statuts} o 18 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 4e vol. de Charles IX, X1a 8627, fol. 178. — Livre noir neuf, Y 6⁶, fol. 266. Coll. Lamoignon, t. VIII, fol. 471. — Statuts de 1756, p. 28.
+  cs: |-
+    Arch. nat., Ordonn., 4e vol. de Charles IX, X1a 8627, fol. 178. — Livre noir neuf, Y 6⁶, fol. 266. Coll. Lamoignon, t. VIII, fol. 471. — Statuts de 1756, p. 28.
+- typ: odstavec
+  de: |-
+    Sire, les maistres tapissiers et contrepointiers, faiseurs de ciels, tentes de guerre et pavillons, jurez en vostre Ville de Paris, vous supplient très humblement que, pour obvier aux abbuz, frauldes et malversations qui se commectent ordinairement en l'exercice dudict mestier, il vous plaise ordonner que les articles cy après inserez seront entretenus, gardez et observez inviolablement :
+  cs: |-
+    Sire, mistři {maistres} čalouníci a prošívači přikrývek {contrepointiers}, výrobci nebes {ciels}, válečných stanů {tentes de guerre} a baldachýnů {pavillons}, přísežní {jurez} ve Vašem městě Paříži, Vás nanejvýš pokorně prosí, aby Vám ráčilo k zamezení zlořádů, podvodů a nepravostí, k nimž při výkonu řečeného řemesla {mestier} obvykle dochází, nařídit, aby články dále vložené byly neporušitelně dodržovány, zachovávány a plněny:
+- typ: odstavec
+  de: |-
+    1. Pour ce que plusieurs manières de gens non expers, ne connaissant oudit mestier, se sont ingerez et ingerent chascun pour garnir chambre de tapisserie, de serge et thoille, faire tentes, pavillons, ciels, custodes, garnitures de chaises, cabinetz, placetz, carreaux, licts de drap ou autre coulleur, rentraire et rappareillier tapis de serge et aultre ouvraige appartenant oudit mestier, dont plusieurs pertes et dommages se sont ensuiviz et pourroient ensuyvre ou temps advenir ad ceulx qui ont faict et feront faire iceulx ouvrages, soyt deffendu à tous gens de quelque estat, qualité ou condition qu'ils soient, soit fripiers, revendeurs, tailleurs d'habits ou autres, ne faire ny faire faire quelque ouvrage que ce soyt concernant ledict estat, pour vendre ou faire vendre, porter ou contreporter, usurper, ny entreprendre aucune chose concernant et deppendant dudict estat de tapissier contrepointier, sur peine de huit livres d'amende et confiscation de leurs marchandises
+  cs: |-
+    1. Protože se mnozí lidé všelijakého druhu, nezkušení a neznalí řečeného řemesla, každý po svém vměšovali a vměšují do vybavování komnatních souprav {chambre} tapiseriemi {tapisserie}, serží {serge} a plátnem {thoille}, do zhotovování stanů, baldachýnů, nebes, záclon lůžek {custodes}, potahů židlí {garnitures de chaises}, kabinetů {cabinetz}, stoliček {placetz}, podušek {carreaux}, lůžek ze sukna {drap} nebo jiné barvy[^1], do zapošívání {rentraire} a spravování koberců {tapis} ze serže a jiné práce náležející k řečenému řemeslu, z čehož vzešly a v budoucnu by mohly vzejít mnohé ztráty a škody těm, kdo takové výrobky dali a dají zhotovit, budiž zakázáno všem lidem jakéhokoli stavu, postavení nebo poměrů, ať jsou to vetešníci {fripiers}, překupníci {revendeurs}, krejčí {tailleurs d'habits}, nebo jiní, zhotovovat nebo dávat zhotovovat jakoukoli práci týkající se řečeného stavu {estat} za účelem prodeje či dávání do prodeje, roznášet ji nebo podomně nabízet {porter ou contreporter}, osobovat si nebo podnikat cokoli, co se týká stavu čalouníka-prošívače a co k němu náleží, pod pokutou {amende} osmi liber {livres} a zabavení {confiscation} jejich zboží
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    receptions en maistres, bailleront caution de la somme de trente livres parisis, ainsy que par cydevant ont accoustumé faire lesdits tapissiers intimés. Et pourront oultre lesdits maistres tapissiers besongner et ouvrer en cielz, tentes et pavillons de toille blanche, tout ainsy que lesdits coustepointiers..... Prononcé le 14e jour de mars, l'an mil cinq cens quarante quatre. (Grand livre jaune, Y 6⁵, fol. 105. — Coll. Lamoignon, t. VII, fol. 23.)
+  cs: |-
+    přijetích za mistry složí kauci {caution} ve výši třiceti pařížských liber {livres parisis}, jak to dosud činívali řečení čalouníci, odpůrci v odvolacím řízení {intimés}. A kromě toho smějí řečení mistři čalouníci pracovat a dělat nebesa, stany a baldachýny z bílého plátna, zcela tak jako řečení prošívači přikrývek {coustepointiers}… Vyhlášeno 14. dne března léta tisícího pětistého čtyřicátého čtvrtého. (Grand livre jaune, Y 6⁵, fol. 105. — Coll. Lamoignon, t. VII, fol. 23.)[^2]
+- typ: odstavec
+  de: |-
+    1548, 13 avril. — Arrêt du Parlement s'appuyant sur le précédent et diverses requêtes : « Ladite Cour ordonne que lesdits deux mestiers de tapissiers et de courtepointiers seront unis ensemble de manière que doresnavant les maistres de chascun desdits deux mestiers pourront besongner et ouvrer indistinctement de tous les ouvrages et besongnes apartenans à l'un et à l'autre desdits mestiers, sans toutesfois que ceulx qui, auparavant ledit arrest du 14 mars 1544, avoient esté reçeus maistres tapissiers et courtepointiers soient tenus faire de nouveau aucun chef d'œuvre desdits mestiers; ordonne que pour lesdits metiers ainsy reunis à ung, comme dit est, y aura quatre jurés qui seront eleus en la forme et manière accoustumée pour veoir, visiter et juger les chefs d'œuvre et ouvrages desdits mestiers, et aussy faire toutes autres choses à iceulx jurez appartenans. Les tapissiers et courtepointiers auront des marques differentes et ne devront pas les contrefaire. » (Collection Lamoignon, t. VII, fol. 212, d'après le Registre du Conseil.)
+  cs: |-
+    1548, 13. dubna. — Nález parlamentu {arrêt du Parlement} opírající se o předchozí [nález] a o různé žádosti: „Řečený soud nařizuje, aby obě řečená řemesla čalouníků a prošívačů přikrývek {courtepointiers} byla spojena dohromady tak, že napříště mistři každého z obou řečených řemesel budou smět bez rozdílu pracovat a dělat všechny výrobky a práce náležející k jednomu i druhému z řečených řemesel, aniž by však ti, kdo byli před řečeným nálezem ze 14. března 1544 přijati za mistry čalouníky a prošívače přikrývek, byli povinni znovu dělat jakýkoli mistrovský kus {chef d'œuvre} řečených řemesel; nařizuje, aby pro řečená řemesla, takto spojená v jedno, jak bylo řečeno, byli čtyři přísežní {jurés}, kteří budou voleni obvyklým způsobem, aby prohlíželi, zkoumali a posuzovali mistrovské kusy a výrobky řečených řemesel a také konali všechny ostatní věci, jež těmto přísežným příslušejí. Čalouníci a prošívači přikrývek budou mít rozdílné značky {marques} a nesmějí je napodobovat.“ (Collection Lamoignon, t. VII, fol. 212, d'après le Registre du Conseil.)
+poznamky:
+- n: 1
+  text: |-
+    Custodes – boční závěsy (záclony) lůžka s nebesy; cabinets – nejspíš potahy a vybavení skříněk nebo malých pokojíků (kabinetů); placets – nízké čalouněné stoličky bez opěradla; carreaux – čtvercové podušky k sezení nebo klečení. Spojení „licts de drap ou autre coulleur“ (lůžka ze sukna nebo jiné barvy) je v tisku nejasné, snad zkomolené z „de drap ou autre étoffe de couleur“; přeloženo doslovně.
+- n: 2
+  text: |-
+    Poslední dva odstavce strany jsou pokračováním poznámky pod čarou (1) ze s. 704 (soupis aktů k listině X), sázené ve dvou sloupcích. Nález parlamentu vyhlášený „14. března 1544“ je týž, který editor řadí k 14. březnu 1545 – v Paříži se tehdy rok počítal od Velikonoc, takže březen 1544 starého stylu odpovídá březnu 1545 nového stylu. Prošívači přikrývek byli v tomto sporu odvolateli (appelans), čalouníci odpůrci (intimés).

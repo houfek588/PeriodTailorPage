@@ -1,0 +1,91 @@
+id: '244'
+list: '244'
+strana: verso
+sken: 258
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    soye; et qui fera le contraire, il paiera cent sols d'amende et restituera à l'acheteur lesdiz lienz.
+  cs: |-
+    hedvábí; kdo by jednal proti tomu, zaplatí sto sou {sols} pokuty {amende} a řečená pouta nahradí kupci.
+- typ: odstavec
+  de: |-
+    8. Item, que nulz ne nulle ne face faire soye où il ait point de trouçon vuis parmi la soye, lequel trouçon on appelle plange, et les personnes suz qui celle soye sera trouvée paieront, pour chascune livre pesant, cinq sols, c'est assavoir autant de l'escrue filée comme de la tainte, et sera la soye coupée.
+  cs: |-
+    8. Dále, aby nikdo, muž ani žena, nedával zhotovovat hedvábí {soye}, v němž by mezi hedvábím byl jakýkoli prázdný trouçon {trouçon vuis}, kterému se říká plange {plange}[^1]; osoby, u nichž se takové hedvábí najde, zaplatí z každé libry váhy pět sou, a to stejně u surového spředeného jako u barveného, a hedvábí bude rozstříháno.
+- typ: odstavec
+  de: |-
+    9. Item, que nulle filleresse marchande de soye ne soyt si hardie que elle prengne d'autruy soye à filler ou cas qu'elle merra (1) la marchandise, et qui sera trouvé faisant le contraire, elle sera en la volenté du Roy, des corps et des biens.
+  cs: |-
+    9. Dále, aby se žádná přadlena {filleresse}, která obchoduje s hedvábím, neopovážila brát cizí hedvábí k předení, jestliže sama odnáší {merra} (1) zboží [na trh]; u koho se zjistí, že jedná proti tomu, ta propadne vůli krále na těle i na statku.
+- typ: odstavec
+  de: |-
+    10. Item, que nulz ne nulle ne soit si hardiz qu'il achate soye de personne non aagiée, ne de personne servant à autruy, et que se apportée li est que il la retiengne et sache les lieux dont elle vient, et aussi de toutes autres euvres qui appartiennent à mercerie. Et qui sera trouvé faisant le contraire, il en sera à la volenté du Roy, de corps et d'avoir.
+  cs: |-
+    10. Dále, aby se nikdo, muž ani žena, neopovážil kupovat hedvábí od nezletilé osoby ani od osoby, která slouží u jiného; a bude-li mu přineseno, ať je zadrží a zjistí, odkud pochází; a totéž platí o všech jiných výrobcích, které patří ke kramářství {mercerie}. U koho se zjistí, že jedná proti tomu, propadne vůli krále na těle i na statku.
+- typ: odstavec
+  de: |-
+    11. Item, que nulz ne nulle ne soit si hardiz d'aler acheter soye et de changier soye pour soye en maison de personne, ne à personne qui file soye; et qui fera le contraire, il paiera dix sols d'amende pour chascune livre, tant le vendeur que l'acheteur.
+  cs: |-
+    11. Dále, aby se nikdo, muž ani žena, neopovážil chodit kupovat hedvábí a vyměňovat hedvábí za hedvábí do domu nějaké osoby ani k osobě, která přede hedvábí; kdo by jednal proti tomu, zaplatí z každé libry deset sou pokuty, a to prodávající stejně jako kupující.
+- typ: odstavec
+  de: |-
+    12. Item, que nulz ne nulle ne soit si hardiz de vendre bourrete escrue, ne hart, ne trouçon (2), sur poine d'encourre en la merci du Roy de corps et d'avoir.
+  cs: |-
+    12. Dále, aby se nikdo, muž ani žena, neopovážil prodávat surový hedvábný odpad {bourrete escrue}, provázky {hart} ani trouçon {trouçon} (2), pod trestem, že propadne na milost a nemilost krále na těle i na statku.
+- typ: odstavec
+  de: |-
+    13. Item, que nulle filleresse de soye qui euvre à autruy ne soit si hardie que elle baille soye à autrui personne que à celui qui la soye sera, sur poinne de xl s. d'amende, tant celui qui la prendroit comme à celui qui la bailleroit.
+  cs: |-
+    13. Dále, aby se žádná přadlena hedvábí, která pracuje pro jiného, neopovážila dávat hedvábí jiné osobě než tomu, komu hedvábí patří, pod pokutou 40 sou {xl s.}, a to jak pro toho, kdo by je přijal, tak pro toho, kdo by je dal.
+- typ: odstavec
+  de: |-
+    14. Item, que nulle filleresse de soye ne soit si hardie que elle face en soye nul mauvaiz malice, c'est assavoir estrichemens, qui se fait par mauvaises liqueurs, dont la soye est plus pesant, sur poinne de xii s. d'amende et la value du dechié de la soye, la quelle value sera bailliée à celui qui la soye sera.
+  cs: |-
+    14. Dále, aby se žádná přadlena hedvábí neopovážila dopouštět se na hedvábí nějaké zlé lsti, totiž zatěžování {estrichemens}[^2], které se dělá špatnými tekutinami, po nichž hedvábí více váží, pod pokutou 12 sou a náhrady hodnoty úbytku {dechié} hedvábí; tato náhrada bude vydána tomu, komu hedvábí patří.
+- typ: odstavec
+  de: |-
+    15. Item, que nulle personne ne soit si hardie de vendre soye escrue à filler où il ait fourreure dedens, sur poinne de cent souls d'amende pour chascune bale, la quelle fourreure, se trouvée est, cherra en terre et sera descomptée du poiz de ladicte soye.
+  cs: |-
+    15. Dále, aby se žádná osoba neopovážila prodávat surové hedvábí k předení, v němž by uvnitř byla výplň {fourreure}[^3], pod pokutou sto sou z každého balíku {bale}; tato výplň, bude-li nalezena, se vyhodí na zem a odečte se z váhy řečeného hedvábí.
+- typ: odstavec
+  de: |-
+    16. Item, que nulle filleresse de soye ne puisse tourcer (3) la soye à deux fuisiaux, fors que à un, sur poinne de cinq sols d'amende.
+  cs: |-
+    16. Dále, aby žádná přadlena hedvábí nesměla skát {tourcer} (3) hedvábí na dvou vřetenech {fuisiaux}, nýbrž jen na jednom, pod pokutou pěti sou.
+- typ: odstavec
+  de: |-
+    17. Item, que nulz ne soit si hardiz de faire ou de faire faire ou de vendre draps de soye, se la tissure n'est aussi fine soye comme l'ourture, ne de vendre chapperons de soye qui ne soit de fine soye; et qui fera le contraire, le drap ou le chapperon sera couppé au lonc, et si paiera dix sols d'amende.
+  cs: |-
+    17. Dále, aby se nikdo neopovážil zhotovovat nebo dávat zhotovovat nebo prodávat hedvábné látky {draps de soye}, není-li útek {tissure} ze stejně jemného hedvábí jako osnova {ourture}, ani prodávat hedvábné chaperony {chapperons}, které by nebyly z jemného hedvábí; kdo by jednal proti tomu, tomu bude látka nebo chaperon rozstřižen podélně a zaplatí deset sou pokuty.
+- typ: odstavec
+  de: |-
+    (1) Du verbe merrer, menrer, emporter. Voir ci-dessous, p. 254, art. 26 de 1408.
+  cs: |-
+    (1) Od slovesa merrer, menrer – odnést. Viz níže, [[254|s. 254]], čl. 26 z roku 1408.
+- typ: odstavec
+  de: |-
+    (2) Le hart est employé aussi dans le sens d'osier, corde de chanvre, etc. Le trouçon est peut-être la soie torse opposée à la soie plate et simple.
+  cs: |-
+    (2) Hart se užívá také ve významu proutí, konopný provaz atd. Trouçon je snad kroucené (skané) hedvábí na rozdíl od hedvábí plochého a jednoduchého.
+- typ: odstavec
+  de: |-
+    (3) Touscer, tordre, aujourd'hui mouliner.
+  cs: |-
+    (3) Touscer – kroutit, dnes skát (mouliner).[^4]
+poznamky:
+- n: 1
+  text: |-
+    Trouçon vuis, plange – nejasné; podle editora (pozn. 2) je trouçon snad skané hedvábí. „Prázdný trouçon“ bude patrně podvodně vložená část přadena bez hodnoty (prázdné či neplnohodnotné vlákno), která zvyšovala objem a váhu zboží.
+- n: 2
+  text: |-
+    Estrichemens – patrně „obohacování“, tj. zatěžování hedvábí přísadami (cukrem, oleji, solemi kovů), aby víc vážilo; hedvábí se prodávalo na váhu. Úbytek (dechié) – ztráta váhy, která se ukáže po odstranění přísad.
+- n: 3
+  text: |-
+    Fourreure zde znamená výplň či vycpávku (méněcenný materiál vložený doprostřed balíku hedvábí), nikoli podšívku jako u tobolek a měšců v čl. 26–28 ([[246|s. 246]]).
+- n: 4
+  text: |-
+    V poznámce editora je „Touscer“, v textu článku 16 „tourcer“; patrně tisková chyba poznámky.

@@ -1,0 +1,49 @@
+id: '249'
+list: '249'
+strana: recto
+sken: 263
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: II. 1408, 18 février et mars.
+  cs: II. 1408, 18. února a březen.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Charles VI et sentence du prévôt de Paris homologuant les statuts des merciers, en 32 articles (1).
+  cs: |-
+    Patentní listina {lettres patentes} Karla VI. a rozhodnutí {sentence} pařížského prévôta, jimiž se schvalují stanovy {statuts} kramářů {merciers} o 32 článcích (1).
+- typ: odstavec
+  de: |-
+    Livre rouge vieil, Y 2, fol. 212 v°. — Coll. Lamoignon, t. III, fol. 482 et 505. Statuts des merciers de 1727 et de 1752, in-4°, p. 2. Ordonn. des Rois de France, t. IX, p. 303. — Coll. Delamare, fr. 21796, fol. 80 impr.
+  cs: |-
+    Livre rouge vieil, Y 2, fol. 212 v°. — Coll. Lamoignon, t. III, fol. 482 et 505. Statuts des merciers de 1727 et de 1752, in-4°, p. 2. Ordonn. des Rois de France, t. IX, p. 303. — Coll. Delamare, fr. 21796, fol. 80 impr.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces lettres verront, Guillaume, seigneur de Tignouville, garde de la prevosté de Paris, salut..... Nous, par l'advis, conseil et meure deliberation euz avec les advocas et procureur du Roy ou Chastellet de Paris, et autres saiges, et lesdits merciers, pour ce presens et assemblez devant nous, oudit Chastellet, par plusieurs et diverses fois et journées, en corrigant, adjoustant et augmentant iceulx anciens registres et status, faiz sur ledit mestier et marchandise et leurs appartenances, pour le bien et utilité du Roy nostre dit seigneur, de justice et de la chose publique, et pour reformer le fait de ladicte mercerie de Paris de bien en mieux, avons fait les nouveaux status, poins et ordonnances qui s'ensuivent:
+  cs: |-
+    Všem, kdo tento list uvidí, Guillaume, pán z Tignonville[^1], správce pařížského prévôtství {garde de la prevosté de Paris}, pozdrav… My jsme na radu, se souhlasem a po zralé úvaze s královskými advokáty a královským prokurátorem {procureur du Roy} v pařížském Châtelet a s jinými moudrými muži, jakož i s řečenými kramáři {merciers}, kteří se k tomu před námi v řečeném Châtelet sešli a shromáždili několikrát a v různé dny, opravili, doplnili a rozšířili tyto staré rejstříky {registres} a stanovy {status} vydané pro řečené řemeslo {mestier} a obchod a pro to, co k nim náleží, k dobru a užitku krále, našeho řečeného pána, spravedlnosti a obecného blaha a k tomu, abychom věci řečeného pařížského kramářství {mercerie} napravili od dobrého k lepšímu, a vydali jsme nové stanovy, body a nařízení {ordonnances}, které následují:
+- typ: odstavec
+  de: |-
+    1. Que tous marchans quelconques, tant forains comme autres, demeurans à Paris, qui s'entremectront doresnavant de la marchandise de mercerie à Paris, seront tenuz de vendre denrées et marchandise de mercerie, bonnes, loyales et marchandes, selon le païs où elles seront et auront esté faites, sur peine de perdre icelles denrées qui ne seront trouvées telles, et d'amende arbitraire; de laquelle amende le Roy aura la moitié et les jurez et gardes de la marchandise, l'autre.
+  cs: |-
+    1. Aby všichni kupci jakéhokoli druhu, přespolní {forains} i jiní, usedlí v Paříži, kteří se budou napříště v Paříži zabývat obchodem s kramářským zbožím, byli povinni prodávat kramářské zboží {denrées et marchandise de mercerie} dobré, poctivé a řádné jakosti {bonnes, loyales et marchandes} podle země, kde se nachází a kde bylo vyrobeno, pod trestem ztráty zboží, které nebude takové shledáno, a pokuty podle uvážení {amende arbitraire}; z této pokuty bude mít král polovinu a přísežní a strážci {jurez et gardes} obchodu druhou.
+- typ: odstavec
+  de: |-
+    2. Item, que tous marchans merciers quelconques desdictes denrées de mercerie seront tenus avouer leurs denrées et marchandises de mercerie, qu'ils auront ou envoieront en ladicte ville de Paris pour vendre, c'est assavoir qu'elles seront des villes, lieux et pays où icelles denrées auront esté faites, et non d'autre part, sur peine de cent sols parisis d'amende, à appliquer moitié audit seigneur et l'autre moitié auxdits gardes et jurez.
+  cs: |-
+    2. Dále, aby všichni kupci kramáři {marchans merciers} jakéhokoli druhu, [kteří obchodují] s řečeným kramářským zbožím, byli povinni přiznat původ svého kramářského zboží, které budou mít nebo pošlou na prodej do řečeného města Paříže, totiž [uvádět] je jako zboží z měst, míst a zemí, kde bylo vyrobeno, a ne odjinud, pod pokutou sto pařížských sou {sols parisis}, která připadne z poloviny řečenému pánovi a z druhé poloviny řečeným strážcům a přísežným.
+- typ: odstavec
+  de: |-
+    3. Item, que tous marchans estrangiers quelconques faisant fait de marchandise de mercerie seront doresnavant tenus montrer et exhiber aus jurez et gardes
+  cs: |-
+    3. Dále, aby všichni cizí kupci {marchans estrangiers} jakéhokoli druhu, kteří obchodují s kramářským zbožím, byli napříště povinni ukázat a předložit přísežným a strážcům
+- typ: odstavec
+  de: |-
+    (1) Ce texte était au Registre brûlé de la Cour des comptes, au folio 295; il n'est transcrit au Livre rouge que jusqu'au 7e article et encore avec nombreuses variantes. Lamoignon et les autres l'ont pris sur les publications des merciers qui le portent toutes en tête comme les premiers statuts, erreur très fréquente chez les métiers au sujet de leurs pièces anciennes et qu'il nous a été facile de réfuter partout où elle se présentait. De la part d'une communauté aussi puissante et aussi fière que les merciers, l'oubli des statuts de 1324 a tout lieu d'étonner.
+  cs: |-
+    (1) Tento text byl ve shořelém rejstříku (Registre brûlé) účetní komory {Cour des comptes} na foliu 295; do Livre rouge je přepsán jen po 7. článek, a i to s četnými odchylkami. Lamoignon a ostatní jej převzali z tištěných vydání kramářů, která jej všechna uvádějí v čele jako první stanovy – což je u řemesel {métiers} velmi častý omyl ohledně jejich starých listin, který jsme mohli snadno vyvrátit všude, kde se objevil. U cechu {communauté} tak mocného a hrdého, jako byli kramáři, je zapomenutí stanov z roku 1324 skutečně s podivem.
+poznamky:
+- n: 1
+  text: Tisk zde má „Tignouville“ (záměna n/u); jde o Guillauma de Tignonville, pařížského prévôta v letech 1401–1408, jak ho uvádí i kniha.yaml. Datum 18. února 1407 v závěru listiny ([[255|s. 255]]) je podle velikonočního počítání let, tj. 18. února 1408; březen v nadpisu je datum královského potvrzení (viz pozn. (2) na [[255|s. 255]]).

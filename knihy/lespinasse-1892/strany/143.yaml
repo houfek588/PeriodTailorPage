@@ -1,0 +1,74 @@
+id: '143'
+list: '143'
+strana: recto
+sken: 155
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE VIII. PASSEMENTIERS-BOUTONNIERS D'OR ET D'ARGENT.
+  cs: TITUL VIII. PRÝMKAŘI A KNOFLÍKÁŘI ZLATEM A STŘÍBREM.
+- typ: odstavec
+  de: |-
+    D'azur, à deux aiguilles d'argent passées en sautoir, accompagnées de quatre boutons de même, un en chef, un à chaque flanc et un en pointe (1).
+  cs: |-
+    V modrém štítě dvě stříbrné jehly {aiguilles} zkřížené do ondřejského kříže, provázené čtyřmi knoflíky {boutons} téže tinktury, jedním v hlavě štítu, po jednom na každém boku a jedním v patě štítu (1).[^1]
+- typ: odstavec
+  de: |-
+    Au XIIIe siècle les passements d'or et de soie ne paraissent pas dans les statuts; ce travail riche et délicat était exécuté par plusieurs petits métiers formant des communautés différentes : les laceurs, fabricants de lacs, cordons et rubans; les crépiniers, fabricants de crépines, coiffes, taies d'oreiller, rideaux de tenture; les dorelotiers, fabricants de tissus de soie ou rubans brodés; les tisserandes de soie (2).
+  cs: |-
+    Ve 13. století se zlaté a hedvábné prýmky {passements} ve stanovách {statuts} ještě neobjevují; tuto bohatou a jemnou práci vykonávalo několik drobných řemesel {métiers}, která tvořila různé cechy {communautés}: šňůraři {laceurs}, výrobci šňůr {lacs}, šňůrek {cordons} a stuh {rubans}; síťkaři {crépiniers}, výrobci síťek {crépines}, čepců {coiffes}, povlaků na polštáře a závěsů; dorelotiéři {dorelotiers}, výrobci hedvábných pásků {tissus de soie} nebo vyšívaných stuh; a tkadleny hedvábí {tisserandes de soie} (2).[^2]
+- typ: odstavec
+  de: |-
+    Jusqu'au XVIe siècle, on ne trouve, sur ces quatre métiers, qu'un seul vidimus pur et simple des statuts des laceurs donné par Guillaume Thibout en 1300 (3); puis, à la suite de transformations successives, les ouvriers d'or et de soie en arrivent à se diviser en deux branches bien distinctes: ceux qui travaillent à la main, brodant les étoffes, les glands, les galons et principalement les boutons, qui prendront le nom de passementiers dans leurs premiers statuts de 1559, et ceux qui tissent au métier et à la navette des étoffes à peu près semblables, en petite largeur, les tissutiers-rubaniers.
+  cs: |-
+    Až do 16. století se o těchto čtyřech řemeslech nachází jen jediný prostý vidimus {vidimus}[^3] stanov šňůrařů, který vydal Guillaume Thibout roku 1300 (3); poté se dělníci {ouvriers} pracující se zlatem a hedvábím po postupných proměnách nakonec rozdělí do dvou zřetelně odlišných větví: na ty, kdo pracují ručně a vyšívají látky {étoffes}, žaludy {glands}, galony {galons} a především knoflíky – ti přijmou ve svých prvních stanovách z roku 1559 název prýmkaři {passementiers} –, a na ty, kdo na stavu {métier} a člunkem {navette} tkají zhruba podobné látky malé šíře, totiž stužkaře {tissutiers-rubaniers}.
+- typ: odstavec
+  de: |-
+    Les statuts présentés par Martin de Bragelonne, prévôt de Paris, approuvés par lettres patentes de mars 1559, établissent très clairement la séparation du travail. Les passements, crépines, ceintures, glands, cordons, etc., toutes choses essentiellement luxueuses exécutées par les anciens métiers, deviendront la spécialité des passementiers et, pour éviter les contestations, les jurés des deux nouveaux métiers devront restreindre leurs visites aux ateliers de leur communauté nouvelle (4).
+  cs: |-
+    Stanovy, které předložil Martin de Bragelonne, pařížský prévôt {prévôt de Paris}[^4], a které schválila patentní listina {lettres patentes} z března 1559, stanoví dělbu práce velmi jasně. Prýmky, třásně {crépines}[^5], opasky {ceintures}, žaludy, šňůrky atd., tedy vesměs přepychové věci, které dříve zhotovovala stará řemesla, se stanou specialitou prýmkařů, a aby se předešlo sporům, budou přísežní {jurés} obou nových řemesel muset omezit své prohlídky {visites} na dílny svého nového cechu (4).
+- typ: odstavec
+  de: |-
+    Viennent ensuite les prescriptions communes à tous les ouvriers en métaux précieux : défense d'employer le fil d'or fin ailleurs que sur la soie, et le faux or ailleurs que sur fil ou filoselle, sans jamais mélanger l'or fin avec le faux.
+  cs: |-
+    Následují předpisy společné všem dělníkům zpracovávajícím drahé kovy: zákaz používat nit z ryzího zlata {fil d'or fin} jinak než na hedvábí {soie} a nepravé zlato {faux or} jinak než na niti {fil} nebo filozelu {filoselle}[^6] a nikdy nemísit ryzí zlato s nepravým.
+- typ: odstavec
+  de: |-
+    Les statuts de 1559 créaient un métier nouveau; tous les ouvriers exerçant le métier depuis
+  cs: |-
+    Stanovy z roku 1559 vytvářely nové řemeslo; všichni dělníci, kteří toto řemeslo provozovali již
+- typ: odstavec
+  de: (1) D'Hozier, Armorial, texte, t. XXV, fol. 545; blasons, t. XXIII, fol. 686.
+  cs: (1) D'Hozier, Armorial, texte, t. XXV, fol. 545; blasons, t. XXIII, fol. 686.
+- typ: odstavec
+  de: (2) Livre des métiers, titres XXXIV, XXXVII, XXXVIII et XLIV.
+  cs: (2) Livre des métiers, titres XXXIV, XXXVII, XXXVIII et XLIV.
+- typ: odstavec
+  de: (3) Bibl. nat., fr. 24069, fol. 369, ms. de la Sorbonne.
+  cs: (3) Bibl. nat., fr. 24069, fol. 369, ms. de la Sorbonne.
+- typ: odstavec
+  de: |-
+    (4) Art. 12, 13, 14 de 1559, pièce I. Les rubaniers s'opposèrent longtemps à cette séparation.
+  cs: |-
+    (4) Čl. 12, 13, 14 z roku 1559, listina I. Stužkaři {rubaniers} se proti tomuto rozdělení dlouho stavěli.
+poznamky:
+- n: 1
+  text: |-
+    Nad nadpisem titulu je v tisku vyobrazen erb: modrý štít (naznačený vodorovným šrafováním), v něm dvě zkřížené dlouhé jehly s očky nahoře a čtyři kulaté knoflíky s oušky (nahoře, po stranách a dole). Vyobrazení v edici není vyříznuto.
+- n: 2
+  text: |-
+    Šňůraři (laceurs) zhotovovali šňůry a tkanice (lacs); síťkaři (crépiniers) ve 13. století hlavně síťky na vlasy a síťované čepce (crépines), povlaky a závěsy; dorelotiéři (dorelotiers) drobné hedvábné zboží – pásky, stuhy, třásně (srov. sv. III, s. 1–5). Livre des métiers Étienna Boileaua má o nich tituly XXXIV, XXXVII, XXXVIII a XLIV.
+- n: 3
+  text: |-
+    Vidimus – úředně ověřený opis starší listiny („viděli jsme“), jímž vydavatel potvrzuje její znění; „prostý“ (pur et simple) znamená, že k textu nic nepřidává ani nemění.
+- n: 4
+  text: |-
+    V samotné listině z roku 1559 (s. 146) vystupuje Martin de Bragelonge (sic) jako „lieutenant de la prevosté de Paris“, tedy zástupce pařížského prévôta, nikoli sám prévôt.
+- n: 5
+  text: |-
+    Crépine – v 16. a 17. století třáseň s prolamovanou, síťovanou hlavou (horní částí), užívaná k lemování nábytku, závěsů a oděvů; původně (13. stol.) síťka na vlasy.
+- n: 6
+  text: |-
+    Zlatá a stříbrná nit se zhotovovala ovinutím tenkého kovového pásku (plíšku) kolem jádra z jiné nitě: „ryzí“ zlato (or fin, ve skutečnosti obvykle pozlacené stříbro) se ovíjelo kolem hedvábí, nepravé zlato (or faux, pozlacená měď) kolem lněné nitě nebo filozelu. Filozel (filoselle) – hrubší hedvábná příze spředená z odpadového hedvábí (floretu), levnější než pravé hedvábí.

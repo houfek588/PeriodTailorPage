@@ -1,0 +1,55 @@
+id: '287'
+list: '287'
+strana: recto
+sken: 301
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    statuts de 1324 (1) exigent les plus grands soins pour les étoffes d'or et de soie, non qu'ils fussent fabricants, mais parce qu'ils les commandaient aux ouvriers et se chargeaient de la vente. Le métal était tissé en fils ou appliqué en ferrure ou lames. Le poids de l'or et de l'argent employé dans l'étoffe devait être supérieur à celui de la soie.
+  cs: |-
+    stanovy {statuts} z roku 1324 (1) vyžadují největší péči o zlaté a hedvábné látky {étoffes d'or et de soie} – ne že by [kramáři] sami byli výrobci, ale protože je u dělníků {ouvriers} objednávali a obstarávali jejich prodej. Kov se buď vtkával v podobě nití, nebo se na látku nanášel jako kování {ferrure} či plíšky {lames}.[^1] Váha zlata a stříbra použitého v látce musela převyšovat váhu hedvábí.
+- typ: odstavec
+  de: |-
+    Les métiers de luxe ont généralement des ouvriers plus pauvres que les métiers vulgaires. Les maîtres, ouvriers eux-mêmes, absorbés dans leur travail et manquant des fonds nécessaires, subissaient les exigences des merciers qui n'avaient pas de lien avec eux et ne tardèrent pas à disparaître, tandis que, plus tard, les grandes maisons lyonnaises, intéressées au travail de leur pays, se mirent à la tête de la fabrication et donnèrent à l'industrie de la soie une perfection unique au monde.
+  cs: |-
+    Luxusní řemesla {métiers} mívají zpravidla chudší dělníky než řemesla obyčejná. Mistři {maîtres}, sami dělníci, pohlcení prací a bez potřebných prostředků, se museli podrobovat požadavkům kramářů {merciers}, s nimiž je nic nepojilo, a brzy zanikli; naproti tomu později se do čela výroby postavily velké lyonské domy, jimž záleželo na práci jejich kraje, a dovedly hedvábnictví k dokonalosti, která nemá ve světě obdoby.
+- typ: odstavec
+  de: |-
+    Quant à la communauté proprement dite des étoffes d'or, elle est d'origine moderne et n'a vraiment acquis son existence à Paris qu'au commencement du XVIIe siècle. Henri IV accorda par lettres patentes d'août 1603 la concession pour douze années d'une manufacture de draps d'or. A l'expiration de ce délai, en juillet 1615, les ouvriers s'érigèrent en communauté et firent enregistrer leurs règlements.
+  cs: |-
+    Pokud jde o vlastní cech {communauté} [tkalců] zlatých látek, ten je novověkého původu a v Paříži skutečně vznikl teprve na začátku 17. století. Jindřich IV. udělil patentní listinou {lettres patentes} ze srpna 1603 na dvanáct let koncesi manufaktuře na zlatohlav {draps d'or}. Když tato lhůta v červenci 1615 uplynula, ustavili se její dělníci v cech a dali zapsat své řády {règlements}.
+- typ: odstavec
+  de: |-
+    Les étoffes de leur fabrication sont les satins, damas, velours et brocards avec toutes leurs variétés, mélangées de lames et de fils d'or et d'argent, à la mode d'Italie, principalement de Milan et de Gênes. On devait scrupuleusement observer la largeur, la beauté, la qualité requises, et aussi la lisière verte à raies blanches qui était le signe distinctif.
+  cs: |-
+    Látky {étoffes}, které vyráběli, jsou atlasy {satins}, damašky {damas}, samety {velours} a brokáty {brocards} se všemi jejich odrůdami, protkávané zlatými a stříbrnými plíšky a nitěmi, po italském způsobu, hlavně milánském a janovském. Svědomitě se musela dodržovat předepsaná šíře, krása a jakost a také zelený okraj {lisière} s bílými proužky, který byl rozlišovacím znakem.
+- typ: odstavec
+  de: |-
+    Le chef-d'œuvre pour l'aspirant à la maîtrise consistait dans l'exécution de l'une des quatre étoffes ci-dessus désignées. Les maîtres pouvaient en toute liberté faire mouliner, apprêter et teindre leurs soies chez eux. L'apprentissage durait quatre ans; il y avait jusqu'à trois apprentis ensemble dans le même atelier, et si l'un d'eux venait à se sauver, il devait restituer autant de mois en plus que de jours d'absence. Chaque maître était tenu d'afficher dans sa boutique un exemplaire des statuts. On interdisait aux ouvriers de faire un trafic quelconque des soies, de les vendre, échanger ou mettre en gage, pour éviter les détournements, manœuvres frauduleuses déjà signalées dès le temps d'Étienne Boileau et punies dans le Livre des Métiers des peines les plus sévères. La communauté des draps d'or devint rapidement florissante et suscita les rivalités des tissutiers-rubaniers également puissants. Les deux métiers essayèrent de s'entendre et aboutirent à un contrat d'union, enregistré par le Parlement, dans lequel ils faisaient valoir la similitude des ouvrages, le mélange des ouvriers d'un atelier à l'autre, la confusion des jurés et, comme conséquence, une série indéfinie de procès. Chacun devait garder ses droits et ses statuts; les communautés s'unissaient franches et quittes de toutes dettes antérieures. Les ornements sacrés restèrent à l'autel Saint-Michel de l'église Saint-Martin-des-Champs, où les ouvriers de draps d'or avaient la chapelle de leur confrérie.
+  cs: |-
+    Mistrovský kus {chef-d'œuvre} uchazeče {aspirant} o mistrovské právo {maîtrise} spočíval ve zhotovení jedné ze čtyř výše uvedených látek. Mistři směli zcela volně dávat své hedvábí {soies} doma skát {mouliner}, upravovat {apprêter} a barvit. Učení {apprentissage} trvalo čtyři roky; v jedné dílně mohli být najednou až tři učni {apprentis}, a kdyby některý z nich utekl, musel si navíc odsloužit tolik měsíců, kolik dní chyběl. Každý mistr byl povinen vyvěsit ve svém krámě jeden výtisk stanov. Dělníkům se zakazovalo jakkoli obchodovat s hedvábím, prodávat je, směňovat nebo dávat do zástavy, aby se předešlo zpronevěrám – podvodným praktikám, na něž se upozorňovalo už v době Étienna Boileaua a které Livre des Métiers stíhá nejpřísnějšími tresty. Cech tkalců zlatohlavu rychle vzkvétal a vyvolal rivalitu stejně mocných stužkařů {tissutiers-rubaniers}. Obě řemesla se pokusila dohodnout a dospěla ke smlouvě o spojení, zapsané parlamentem, v níž poukazovala na podobnost výrobků, přecházení dělníků z jedné dílny do druhé, směšování přísežných {jurés} a v důsledku toho nekonečnou řadu soudních sporů. Každé řemeslo si mělo podržet svá práva a stanovy; cechy se spojovaly prosté a zbavené všech dřívějších dluhů. Bohoslužebné ozdoby a roucha {ornements sacrés} zůstaly u oltáře sv. Michala v kostele Saint-Martin-des-Champs, kde měli tkalci zlatohlavu {ouvriers de draps d'or} kapli svého bratrstva {confrérie}.
+- typ: odstavec
+  de: |-
+    Cette convention, acceptée le 10 mai 1644, n'amena aucun bon résultat (2). Le Conseil d'État privé cassa l'arrêt du Parlement et les ouvriers durent revenir chacun à leur ancien métier, les uns aux étoffes de grande navette ou d'un tiers d'aune au moins de large, les autres à la petite
+  cs: |-
+    Tato dohoda, přijatá 10. května 1644, nepřinesla nic dobrého (2). Státní soukromá rada {Conseil d'État privé} zrušila nález parlamentu {arrêt du Parlement} a dělníci se museli vrátit každý ke svému dřívějšímu řemeslu: jedni k látkám velkého člunku {grande navette}, tedy širokým nejméně třetinu lokte {tiers d'aune},[^2] druzí k malému
+- typ: odstavec
+  de: |-
+    (1) Ci-dessus, p. 242. Ces statuts ont remplacé ceux des petits fabricants.
+  cs: |-
+    (1) Viz výše, [[242|s. 242]]. Tyto stanovy nahradily stanovy drobných výrobců.
+- typ: odstavec
+  de: |-
+    (2) Quelques années plus tard, les tissutiers-rubaniers firent imprimer un volume de statuts (Paris, Charpentier, 1650, in-12 parchemin, F. 4520), où ils prennent le titre de « ouvriers en draps d'or, d'argent et soie, tissus, rubans et passemans aussi d'or et d'argent, soye, fleuret, filoselle, laine, fil et cotton, et autres ouvrages faits tant en la grande que petite navette, haute et basse lice, tant large qu'estroite ». La première série de pagination (1 à 56) contient les statuts des tissutiers; la deuxième, les statuts des ouvriers en draps d'or de 1615 (1 à 20), puis d'autres arrêts jusqu'en 1648.
+  cs: |-
+    (2) O několik let později dali stužkaři vytisknout svazek stanov (Paříž, Charpentier, 1650, in-12, pergamen, F. 4520), v němž si přisvojují titul „tkalci zlatohlavu, stříbrohlavu a hedvábných látek, pásků {tissus}, stuh {rubans} a prýmků {passemans} rovněž ze zlata a stříbra, z hedvábí, floretu {fleuret}, filoselu {filoselle}, vlny, nití a bavlny a jiných výrobků zhotovovaných jak velkým, tak malým člunkem {navette}, na vysokém i nízkém stavu {haute et basse lice}, širokých i úzkých“. První řada stránkování (1 až 56) obsahuje stanovy páskařů {tissutiers}; druhá stanovy tkalců zlatohlavu z roku 1615 (1 až 20) a pak další nálezy {arrêts} až do roku 1648.
+poznamky:
+- n: 1
+  text: |-
+    Kování (ferrure) a plíšky (lames) – kov se do látky dostával buď jako zlatá či stříbrná nit (tenký kovový pásek ovinutý kolem hedvábného jádra), nebo jako ploché kovové plíšky (lamely) vetkávané či našívané na povrch látky; „ferrure“ zde označuje drobné kovové ozdoby upevněné na látce.
+- n: 2
+  text: |-
+    Velký člunek (grande navette) – tkaní širokých látek (sukna, samety, zlatohlav); malý člunek (petite navette) – tkaní úzkého zboží (stuhy, pásky, prýmky). Třetina pařížského lokte (aune ≈ 118,8 cm) je asi 40 cm; tato šíře oddělovala práci tkalců zlatohlavu od práce stužkařů (srov. nález z 8. dubna 1666, [[296|s. 296]]).

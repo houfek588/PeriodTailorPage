@@ -1,0 +1,70 @@
+id: '078'
+list: '78'
+strana: verso
+sken: 90
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de maistres, auxquels avons fait faire le serment de bien et deuement exercer ledit estat et mestier de tireurs et ecacheurs d'or et d'argent, et batteurs d'or et d'argent traict, en ceste ville de Paris, selon et suivant les ordonnances d'icelluy reglement qui leur a esté cy-devant donné par ladite Cour, et sur les peines y contenues, ce qu'ils ont chacun d'eux juré et promis faire. Ce fait, leur avons ordonné proceder au premier jour à l'election des trois maistres jurez et gardes dudit mestier, en leur loyauté et conscience, ladite eslection faite les presenter à ladite Cour pour prendre et recevoir leur serment. Fait par les conseillers generaux de la Cour des monnoyes, seans au temps des vaccations, l'onziesme jour de septembre, l'an mil cinq cens cinquante sept (1).
+  cs: |-
+    mistři {maistres}; ty jsme dali přísahat, že budou dobře a řádně provozovat řečené řemeslo {estat et mestier} tahačů a zplošťovačů zlata a stříbra {tireurs et ecacheurs d'or et d'argent} a tepačů taženého zlata a stříbra {batteurs d'or et d'argent traict} v tomto městě Paříži podle ustanovení řečeného řádu {reglement}, který jim byl řečeným soudem {Cour} předtím dán, a pod tresty v něm obsaženými, což každý z nich odpřisáhl a slíbil učinit. Poté jsme jim nařídili, aby hned prvního dne přistoupili podle své poctivosti a svědomí k volbě tří přísežných mistrů a strážců {maistres jurez et gardes} řečeného řemesla a po vykonané volbě je předvedli řečenému soudu, aby od nich přijal přísahu. Vyhotovili generální radové mincovního soudu {Cour des monnoyes}, zasedající v době soudních prázdnin {temps des vaccations}, jedenáctého dne září léta tisícího pětistého padesátého sedmého (1).
+- typ: nadpis
+  uroven: 2
+  de: IV. 1692, 1er mars.
+  cs: IV. 1692, 1. března.
+- typ: odstavec
+  de: |-
+    Arrêt du Conseil d'État du Roi en faveur des tireurs et fileurs d'or contre les tissutiers rubaniers.
+  cs: |-
+    Nález královské rady {Arrêt du Conseil d'État du Roi} ve prospěch tahačů a předačů zlata {tireurs et fileurs d'or} proti stužkařům {tissutiers rubaniers}.
+- typ: odstavec
+  de: Coll. Lamoignon, t. XVIII, fol. 636.
+  cs: Coll. Lamoignon, t. XVIII, fol. 636.
+- typ: odstavec
+  de: |-
+    Sur la requeste presentée au Roy, en son Conseil, par la communauté des
+  cs: |-
+    Na žádost, kterou králi v jeho radě podal cech {communauté}
+- typ: odstavec
+  de: |-
+    (1) 1570, 2 août. — Arrêt de la Cour des monnaies: Sur la requête présentée à la Cour par les jurés et gardes du métier de tireur et écacheur d'or et d'argent trait... la Cour «a permis et permet auxdits gardes et jurez dudit mestier, d'avoir une chambre en ceste ville de Paris en lieu commode pour le soulagement des parties, en laquelle ils pourront faire les visitations des besognes saisies tant sur les maistres dudit mestier, qu'estrangers, les chefs d'œuvre de ceux qui se passeront maistres, et autres actes concernant les affaires et reglements dudit mestier, et en laquelle lesdits maistres seront tenus comparoir, lors et quand ils seront mandez par lesdits jurez, pour traiter de leursdites affaires, le tout sans faire aucuns monopoles. Prononcé auxdits jurez le 2e aoust, l'an mil cinq cens soixante dix.» (Coll. Lamoignon, t. VIII, fol. 533.)
+  cs: |-
+    (1) 1570, 2. srpna. — Nález mincovního soudu {Cour des monnaies}: Na žádost, kterou soudu podali přísežní a strážci {jurés et gardes} řemesla tahače a zplošťovače taženého zlata a stříbra… soud „povolil a povoluje řečeným strážcům a přísežným řečeného řemesla mít v tomto městě Paříži na vhodném místě, pro ulehčení stran, komoru {chambre}, v níž budou moci konat prohlídky {visitations} zabaveného zboží {besognes saisies}, jak mistrů řečeného řemesla, tak cizích, [přijímat] mistrovské kusy {chefs d'œuvre} těch, kdo se stanou mistry, a [vyřizovat] jiné úkony týkající se záležitostí a řádů řečeného řemesla, a do níž budou řečení mistři povinni se dostavit, kdykoli je řečení přísežní předvolají, aby jednali o svých řečených záležitostech, to vše bez jakýchkoli nedovolených spolčení {monopoles}. Vyhlášeno řečeným přísežným 2. dne srpna léta tisícího pětistého sedmdesátého.“ (Coll. Lamoignon, t. VIII, fol. 533.)[^1]
+- typ: odstavec
+  de: |-
+    1583, janvier. — Lettres patentes de Henri III confirmant purement et simplement les statuts des tireurs d'or et d'argent. (Ibid., t. IX, fol. 437.)
+  cs: |-
+    1583, leden. — Patentní listina {Lettres patentes} Jindřicha III., která prostě a bez výhrad potvrzuje stanovy {statuts} tahačů zlata a stříbra. (Ibid., t. IX, fol. 437.)
+- typ: odstavec
+  de: |-
+    1594, octobre. — Lettres patentes de Henri IV portant même confirmation. (Ibid., fol. 804.)
+  cs: |-
+    1594, říjen. — Patentní listina Jindřicha IV. se stejným potvrzením. (Ibid., fol. 804.)
+- typ: odstavec
+  de: |-
+    1625, janvier. — Lettres patentes de Louis XIII confirmant les privilèges des tireurs d'or. (Statuts de 1720, p. 23.)
+  cs: |-
+    1625, leden. — Patentní listina Ludvíka XIII. potvrzující výsady {privilèges} tahačů zlata. (Statuts de 1720, p. 23.)
+- typ: odstavec
+  de: |-
+    1653, 22 octobre. — Arrêt de la Cour des monnaies renouvelant les défenses aux fileurs d'or de filer du faux sur la soie. «La Cour, faisant droit sur le réquisitoire du procureur général, fait defense à tous fileurs d'or et d'argent de filer du faux or ou argent sur la soye, ains seulement sur du fil, conformement aux ordonnances, et à tous marchands d'en vendre, à peine de confiscation et de cinq cens livres d'amende pour la première fois et de punition corporelle pour la seconde... Enjoint ladite Cour aux jurez tireurs d'or, de faire incessamment leurs visites partout où ils jugeront à propos, saisir les fileures et passemens defectueux..... Fait en la Cour des monnoyes, le 22 octobre 1653.» Coll. Lamoignon, t. XIII, fol. 267.)
+  cs: |-
+    1653, 22. října. — Nález mincovního soudu, který obnovuje zákaz, aby předači zlata {fileurs d'or} spřádali nepravý [kov] na hedvábí {soie}. „Soud, vyhovuje návrhu generálního prokurátora {procureur général}, zakazuje všem předačům zlata a stříbra spřádat nepravé zlato nebo stříbro na hedvábí, nýbrž jen na [lněnou] nit {fil}, v souladu s nařízeními, a všem kupcům je prodávat, pod trestem zabavení {confiscation} a pokuty {amende} pěti set liber poprvé a tělesného trestu podruhé… Řečený soud ukládá přísežným tahačům zlata, aby neprodleně konali své prohlídky všude, kde uznají za vhodné, a zabavovali vadné předené nitě {fileures} a prýmky {passemens}… Vyhotoveno u mincovního soudu 22. října 1653.“ Coll. Lamoignon, t. XIII, fol. 267.)[^2]
+- typ: odstavec
+  de: |-
+    1654, mars. — Lettres patentes de Louis XIV confirmant les privilèges des tireurs d'or. — Quittance de la somme de deux mille livres payée pour droits de confirmation. (Recueil des tireurs d'or, p. 25.)
+  cs: |-
+    1654, březen. — Patentní listina Ludvíka XIV. potvrzující výsady tahačů zlata. — Stvrzenka na částku dvou tisíc liber {livres} zaplacenou jako poplatek za potvrzení. (Recueil des tireurs d'or, p. 25.)
+- typ: odstavec
+  de: |-
+    1667, 29 janvier. — Arrêt de la Cour des monnaies:
+  cs: |-
+    1667, 29. ledna. — Nález mincovního soudu:
+poznamky:
+- n: 1
+  text: Monopoles – ve starém právu nedovolená srocení a dohody řemeslníků (o cenách, mzdách nebo bojkotu), nikoli monopol v dnešním smyslu.
+- n: 2
+  text: Nepravé zlato nebo stříbro se smělo ovíjet jen kolem lněné či konopné nitě, aby je kupující podle duše rozeznal od pravé zlaté nitě, ovíjené kolem hedvábí. V originále chybí úvodní závorka před „Coll. Lamoignon“ (tisková chyba, ponechána).

@@ -1,0 +1,55 @@
+id: '562'
+list: '562'
+strana: verso
+sken: 578
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    9. Les enffans des maistres seront semblablement reçeuz audit estat, après qu'ils auront esté experimentez, sans faire aulcun chef d'œuvre.
+  cs: |-
+    9. Synové {enffans} mistrů {maistres} budou rovněž přijímáni do řečeného řemesla {estat}, jakmile budou vyzkoušeni {experimentez}, aniž by dělali nějaký mistrovský kus {chef d'œuvre}.
+- typ: odstavec
+  de: |-
+    10. Les jurez dudit mestier seront tenuz faire leurs visitations sur les maistres de leur mestier de quinze jours en quinze jours, et des fautes et abbus qu'ils trouverront en feront bon et fidel rapport en la Chambre dudit procureur du Roy, dedans vingt quatre heures après leurs visitations, sur peine de vingt sols parisis d'amende; lesquels jurez ne prendront pour leurs peines et vacations que quatre sols parisis, pour le droit de visitation.
+  cs: |-
+    10. Přísežní {jurez} řečeného řemesla {mestier} budou povinni konat své prohlídky {visitations} u mistrů svého řemesla každých patnáct dní a o chybách a zlořádech, které naleznou, podat dobrou a věrnou zprávu v komoře řečeného královského prokurátora {procureur du Roy} do dvaceti čtyř hodin po svých prohlídkách, pod pokutou {amende} dvaceti sou pařížských {sols parisis}; tito přísežní si za svou námahu a čas nevezmou víc než čtyři sou pařížské jako poplatek za prohlídku.
+- typ: odstavec
+  de: |-
+    11. Et au regard de la marchandise foraine de leur estat qui sera apportée pour vendre à Paris, seront tenus lesdits jurez de la visiter six heures après que l'on leur aura denoncé la descente de ladite marchandise, et de la bonne en souffriront la vente aux maistres, laquelle sera, à ceste fin, lottie à ladicte communauté d'iceluy, et de la mauvaise en feront leur rapport pardevant le procureur du Roy.
+  cs: |-
+    11. Pokud jde o přespolní zboží {marchandise foraine} jejich řemesla, které bude přivezeno na prodej do Paříže, budou řečení přísežní povinni je prohlédnout do šesti hodin poté, co jim bude ohlášeno složení řečeného zboží; dobré zboží dovolí prodat mistrům, a to tak, že bude za tím účelem rozděleno losem {lottie} mezi řečený cech {communauté}, a o špatném podají zprávu královskému prokurátorovi.
+- typ: odstavec
+  de: |-
+    12. Ne pourront lesdits maistres s'assembler pour quelque occasion que ce soit, sans autorité de justice, à peine d'amende arbitraire (1).
+  cs: |-
+    12. Řečení mistři se nesmějí z jakéhokoli důvodu shromažďovat bez soudního povolení {autorité de justice}, pod libovolnou pokutou {amende arbitraire} (1).
+- typ: odstavec
+  de: |-
+    13. Que chacun desdits apprentifs seront tenus de servir les maistres d'icelluy pendant trois ans après qu'ils auront fait ledit apprentissage, pour les rendre capables à demander chef d'œuvre pour parvenir à la maistrise, et qu'ils ayent actaint l'age de vingt ans, suivant l'edit du Roy.
+  cs: |-
+    13. Aby každý z řečených učňů {apprentifs} byl povinen sloužit mistrům tohoto řemesla po tři roky poté, co dokončí řečené učení {apprentissage}, aby se stal způsobilým žádat o mistrovský kus a dosáhnout mistrovského práva {maistrise}, a aby dovršil věk dvaceti let, podle královského ediktu {edit du Roy}.
+- typ: odstavec
+  de: |-
+    14. Que chascun maistre sera tenu de monstrer et faire apparoir du brevet d'apprentissage de son apprentif aux jurez dudit mestier quinze jours après qu'il aura esté obligé, et le faire enregistrer en la Chambre dudit procureur et de payer à Sa Majesté quatre sols parisis pour son droict d'apprentissage, et autant à la confrairie dudit mestier, à peine de quarante sols parisis d'amende.
+  cs: |-
+    14. Aby každý mistr byl povinen ukázat a předložit přísežným řečeného řemesla učební smlouvu {brevet d'apprentissage} svého učně do patnácti dnů poté, co se učeň zaváže, dát ji zapsat v komoře řečeného prokurátora a zaplatit Jeho Veličenstvu čtyři sou pařížské jako poplatek za učení a stejně tolik bratrstvu {confrairie} řečeného řemesla, pod pokutou čtyřiceti sou pařížských.
+- typ: odstavec
+  de: |-
+    15. Que deffenses seront faictes à tous lesdits maistres de tenir aucuns garçons voulans aspirer à ladite maitrise plus de quinze jours, sans les faire obliger, sur pareille peine.
+  cs: |-
+    15. Aby se všem řečeným mistrům zakázalo držet u sebe déle než patnáct dní jakékoli chlapce {garçons}, kteří se chtějí ucházet o řečené mistrovské právo, aniž by je dali zavázat [učební smlouvou], pod stejným trestem.
+- typ: odstavec
+  de: |-
+    16. Ne pourront aussy lesdits maistres substraire ni debaucher les compagnons et serviteurs les uns des autres ni les mettre en besongne oudit mestier, sans prealablement avoir esté sçavoir de celuy dont sera sorty ledit compagnon s'il est content de luy ou non, à peine de payer les deniers que ledit serviteur pourroit debvoir à son premier maistre, et de soixante sols parisis d'amende.
+  cs: |-
+    16. Řečení mistři rovněž nesmějí jeden druhému odlákávat ani přemlouvat k odchodu tovaryše {compagnons} a služebníky {serviteurs} ani je zaměstnávat v řečeném řemesle, aniž by se předtím u toho, od něhož řečený tovaryš odešel, zeptali, zda je s ním spokojen, či ne, pod trestem zaplacení peněz {deniers}, které by řečený služebník mohl dlužit svému prvnímu mistrovi, a pokuty šedesáti sou pařížských.
+- typ: odstavec
+  de: |-
+    17. Que chacun desdits maistres ne pourra tenir ni mectre en besongne aucuns compaignons dudict mestier venans de dehors sanz le consentement des jurez, et qu'ils ayent faict apparoir de leurs brevets où ils auront faict ledit apprentissage, pareil temps que ceulx de ladicte Ville, avec quittance endossée au dos d'iceulx, à peine de soixante sols parisis d'amende au contrevenant; lesquels compagnons,
+  cs: |-
+    17. Aby žádný z řečených mistrů nesměl držet ani zaměstnávat tovaryše {compaignons} řečeného řemesla přicházející odjinud bez souhlasu přísežných a dříve, než předloží své učební smlouvy {brevets} z místa, kde se vyučili, [a to na] stejnou dobu jako učni řečeného města, s kvitancí {quittance} podepsanou na jejich rubu, pod pokutou šedesáti sou pařížských pro toho, kdo by to porušil; tito tovaryši,
+- typ: odstavec
+  de: (1) Les articles qui suivent sont ajoutés à ceux de 1557.
+  cs: (1) Následující články jsou přidány k článkům z roku 1557.

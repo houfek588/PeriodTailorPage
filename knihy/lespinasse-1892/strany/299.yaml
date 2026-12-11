@@ -1,0 +1,40 @@
+id: '299'
+list: '299'
+strana: recto
+sken: 313
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ne pourront pretendre aucun droit pour lesdites visites qu'ils feront, ni d'exemption d'estre visitez par les maistres et gardes en charge, rang ni voix deliberative que celle de leur ancienneté. Et leur sera delivré gratis veue et commission pour les autoriser en la fonction et exercice de leur charge.
+  cs: |-
+    za řečené prohlídky {visites}, které vykonají, nebudou moci nárokovat žádný poplatek ani osvobození od prohlídek úřadujícími mistry a strážci {maistres et gardes en charge}, ani jiné pořadí a rozhodující hlas než ten, který jim náleží podle jejich služebního stáří. A bezplatně jim bude vydáno osvědčení {veue} a pověření {commission}, které je zmocní k výkonu jejich úřadu.
+- typ: odstavec
+  de: |-
+    7. Lesdits maistres et gardes faisant leurs visites, tous marchands maistres et ouvriers dudit estat seront tenus d'ouvrir leurs maisons, boutiques, magasins, chambres, armoires, coffres, comptoirs et lieux où se feront et debiteront ou vendront les estoffes dependantes dudit estat, pour estre veues et visitées par lesdits maistres et gardes jurés; et en cas qu'il s'en trouve quelques defectueuses et contraires aux articles des presens statuts, seront saisies, confisquées et enlevées, dont sera fait rapport par devant M. le Procureur du Roy au Chastelet, et les delinquans condamnez en telles amendes qu'il appartiendra. Et se pourront faire lesdits maitres et gardes jurez assister d'un commissaire ou sergent du Chastelet ou autres, pour leur donner aide et tuition, si besoin est, contre les contrevenans, et aussi pour faire ouverture des lieux où ils auront eu avis qu'il y aura de mauvaises marchandises, et en faire dresser des procès verbaux. Lesquelles ouvertures et saisies seront faites en vertu de leur commission et de l'extrait du present article collationné par un conseiller et secretaire de Sa Majesté, sans qu'il soit besoin d'autre permission, visa, ni pareatis, et seront les contrevenans au present article punis selon l'exigence des cas et condamnez en telle amende et reparation qu'il appartiendra et comme s'agissant du fait de police.
+  cs: |-
+    7. Když budou řečení mistři a strážci konat své prohlídky, budou všichni kupci, mistři a dělníci {ouvriers} řečeného stavu {estat} povinni otevřít své domy, krámy {boutiques}, sklady {magasins}, světnice, skříně, truhly, pulty {comptoirs} a místa, kde se látky {estoffes} náležející k řečenému stavu vyrábějí a odbývají či prodávají, aby je řečení mistři a přísežní strážci {maistres et gardes jurés} spatřili a prohlédli; a najdou-li se některé vadné a odporující článkům těchto stanov {statuts}, budou zabaveny {saisies}, konfiskovány a odvezeny, o čemž se podá zpráva panu královskému prokurátorovi {Procureur du Roy} v Châteletu, a provinilci budou odsouzeni k pokutám {amendes}, jaké náležejí. A řečení mistři a přísežní strážci si budou moci přibrat komisaře {commissaire} nebo soudního sluhu {sergent} z Châteletu či jiné, aby jim v případě potřeby poskytli pomoc a ochranu proti přestupníkům, a také aby dali otevřít místa, o nichž dostanou zprávu, že je v nich špatné zboží, a sepsat o tom protokoly {procès verbaux}. Tato otevření a zabavení se budou konat na základě jejich pověření {commission} a výpisu z tohoto článku ověřeného {collationné} radou a sekretářem Jeho Veličenstva, aniž by bylo třeba jiného povolení, víza ani pareatis;[^1] a přestupníci tohoto článku budou potrestáni podle závažnosti případu a odsouzeni k takové pokutě a náhradě, jaká náleží, jakožto ve věci policejní.
+- typ: odstavec
+  de: |-
+    8. Il est enjoint à tous compagnons, tant de la Ville que forains, qui travailleront auxdites manufactures de donner leurs noms aux maistres et gardes jurez faisant leurs visites, ensemble leur faire veoir leurs obligations et quittances d'apprentissage et certificats à l'esgard des fils de maistres, pour estre enregistrés si le tout est en bonne et deue forme, sinon il leur sera interdit de travailler; et deffenses à tous maistres de les employer jusqu'à ce qu'ils ayent satisfait à ce que dessus, à peine de trente livres d'amende.
+  cs: |-
+    8. Všem tovaryšům {compagnons}, jak městským, tak přespolním {forains}, kteří budou pracovat v řečených dílnách {manufactures}, se ukládá, aby při prohlídkách sdělili mistrům a přísežným strážcům svá jména a zároveň jim ukázali své učňovské smlouvy {obligations} a výuční kvitance {quittances d'apprentissage}, u synů mistrů osvědčení {certificats}, aby byli zapsáni, je-li vše v řádné a náležité formě; jinak jim bude práce zakázána; a všem mistrům se zakazuje je zaměstnávat, dokud nesplní výše uvedené, pod pokutou {amende} třiceti liber {livres}.
+- typ: odstavec
+  de: |-
+    9. Seront tenus les marchands et maitres dudit estat d'envoyer au bureau d'iceluy une impression de leur marque particulière, dont ils se voudront servir pour marquer leur marchandises, sans la pouvoir changer à l'avenir; ensemble le lieu de leurs demeures lorsqu'ils auront changé celles contenues ausdits maistres et gardes, et les endroits où ils font travailler, tant en cette Ville et fauxbourgs qu'ailleurs, afin que lesdits maistres et gardes puissent aller visiter les ouvrages, poids et mesures, empescher les abus et fraudes qui se peuvent commettre, à peine de vingt quatre livres parisis d'amende.
+  cs: |-
+    9. Kupci a mistři řečeného stavu budou povinni zaslat do jeho úřadovny {bureau} otisk své zvláštní značky {marque particulière}, jíž chtějí označovat své zboží, a nebudou ji smět v budoucnu měnit; zároveň [oznámí] místo svého bydliště, kdykoli změní to, které je řečeným mistrům a strážcům uvedeno,[^2] a místa, kde dávají pracovat, ať v tomto městě a předměstích, nebo jinde, aby řečení mistři a strážci mohli chodit prohlížet výrobky, váhy a míry a bránit zlořádům a podvodům, k nimž může docházet, pod pokutou dvaceti čtyř pařížských liber {livres parisis}.
+- typ: odstavec
+  de: |-
+    10. Seront pareillement tenus les marchands et maistres dudit estat de faire veoir ausdits maistres et gardes les marchandises qu'ils auront achetées ou fait venir des autres villes et pays lointains pour leur compte, pour estre veues et
+  cs: |-
+    10. Kupci a mistři řečeného stavu budou rovněž povinni ukázat řečeným mistrům a strážcům zboží, které nakoupí nebo si na svůj účet dají přivézt z jiných měst a vzdálených zemí, aby bylo spatřeno a
+poznamky:
+- n: 1
+  text: |-
+    Pareatis – úřední doložka (výkonnostní povolení), jíž soud nebo úředník jiného obvodu povoloval vykonat listinu vydanou mimo jeho pravomoc; zde se výslovně nevyžaduje.
+- n: 2
+  text: |-
+    Doslova „když změní ta [bydliště], která jsou obsažena u řečených mistrů a strážců“ – tj. zapsaná v cechovní evidenci; formulace tisku je neobratná, překládáno podle smyslu.
