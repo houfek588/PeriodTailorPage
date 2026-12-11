@@ -1,0 +1,63 @@
+id: '148'
+list: '148'
+strana: verso
+sken: 174
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    23. Item, que aucuns drappiers, ne autres ne vendent draps mouilliez et tonduz, se ilz ne sont tellement mouilliez et tonduz qu'ilz ne se puissent retraire, sur peine d'une once d'argent pour chascune aulne, à applicquier comme dessus.
+  cs: |-
+    23. Item, ať žádní soukeníci {drappiers} ani jiní neprodávají sukna {draps} namáčená a postřihovaná {tonduz}, nejsou-li namočena a postřižena tak, že se už nemohou srazit[^1], pod pokutou jedné unce stříbra za každý loket {aulne}, jež připadne jako výše.
+- typ: odstavec
+  de: |-
+    24. Item, que aucuns drappiers, chapperonniers, tondeurs ne autres, ne vendent draps d'un pays pour ung autre, de garence, feil ou bresil (1), pour de graine ou d'aultre faulse tainture, sur peine de perdre les draps ou la robe, se elle en estoit faicte, à applicquer comme dessus.
+  cs: |-
+    24. Item, ať žádní soukeníci, výrobci kápí {chapperonniers}, postřihači {tondeurs} ani jiní neprodávají sukna z jedné země jako sukna z jiné země, ani sukna barvená mořenou {garence}, feil nebo brazilským dřevem {bresil} (1) jako barvená červcem {graine}, ani jiným nepravým barvivem, pod pokutou ztráty suken nebo šatu {robe}, byl-li by z nich již ušit, jež připadnou jako výše.
+- typ: odstavec
+  de: |-
+    25. Item, que nul drappier, chapperonnier ne autre, ne vende drap pour escarlate, se il n'est tout pur de graine, sans autre mistion de tainture quelconque, sur la peine devant dite, à applicquer comme dessus.
+  cs: |-
+    25. Item, ať žádný soukeník, výrobce kápí ani jiný neprodává sukno jako šarlat {escarlate}, není-li barveno čistě červcem, bez jakékoli příměsi jiného barviva, pod výše řečenou pokutou, jež připadne jako výše.
+- typ: odstavec
+  de: |-
+    26. Item, que nulz ne vende migraine (2), se il n'y a la moitié grainne, sur la peine dessusdite.
+  cs: |-
+    26. Item, ať nikdo neprodává poločervcové sukno {migraine} (2), není-li v něm [aspoň] polovina červce, pod výše řečenou pokutou.
+- typ: odstavec
+  de: |-
+    27. Item, que aucuns ne vendent draps, de quelque pais qu'ilz soyent, se ilz ne sont entresuyvans (3) de fil et de tainture, et aussi à l'un bout comme à l'autre, et se aucuns en avoient à present, qu'ilz soient scellez d'un des maistres du mestier, afin que telz ne puissent plus vendre ne d'autres acheter, sur peine de perdre les denrées, ou au moins ung marc d'argent fin de chacun drap, à applicquer comme dit est.
+  cs: |-
+    27. Item, ať nikdo neprodává sukna, z jaké země by byla, nejsou-li stejnorodá {entresuyvans} (3) co do příze a barvy, a to na jednom konci jako na druhém; a má-li někdo taková [nestejnorodá] sukna nyní, ať jsou opatřena pečetí jednoho z mistrů {maistres} řemesla, aby je takoví už nemohli prodávat ani jiní kupovat, pod pokutou ztráty zboží, nebo aspoň jedné hřivny ryzího stříbra {marc d'argent fin} za každé sukno, jež připadne, jak řečeno.
+- typ: odstavec
+  de: |-
+    28. Item, se aucuns achète drap ou draps d'aucuns des confrères de ladite confrairie, supposé qu'il ait baillié erres, se il ne vient querre ledit drap ou draps dedens ung mois après ce que il aura esté somé du vendeur, il perdra ses erres, se il n'y a convenances au contraire, ne jamais n'en pourra riens demander ne faire demander au vendeur. Et est et sera tenu quant à ce le vendeur, de faire assavoir à l'acheteur l'ordonnance, quant il lui fera faire ladite sommacion.
+  cs: |-
+    28. Item, koupí-li někdo sukno nebo sukna od některého z bratří {confrères} řečeného bratrstva a nepřijde-li si pro řečené sukno nebo sukna do jednoho měsíce poté, co ho prodávající vyzve, ztratí svůj závdavek {erres}, i když jej už dal, není-li ujednáno jinak, a nikdy nebude moci od prodávajícího nic žádat ani dát žádat. A prodávající je a bude v té věci povinen oznámit kupujícímu toto nařízení, když ho bude dávat vyzývat.
+- typ: odstavec
+  de: |-
+    29. Item, que nulz ne vendent draps marbrez, violez ne marbrez de noir et vermeil, ne nul autre qui soient de ceste condicion, pour tains en laine, se ilz ne dient comme il est taint ou se ils ne dient qu'il n'est pas taint en laine, sur peine comme dessus.
+  cs: |-
+    29. Item, ať nikdo neprodává sukna mramorovaná {marbrez}, pruhovaná {violez}[^2] ani mramorovaná černě a červeně, ani žádná jiná sukna toho druhu, jako barvená ve vlně {tains en laine}, neřekne-li, jak je sukno barveno, anebo neřekne-li, že barveno ve vlně není, pod pokutou jako výše.
+- typ: odstavec
+  de: |-
+    30. Item, que nulz ne vende draps à jour de feste, quel qu'il soit, excepté ung seul et chascun à son tour, si comme font plusieurs autres mestiers en la Ville de Paris, reservé toutesvoies que, aux festes annuelles, jour de dimenches, d'apostres, de Saint Jehan-Baptiste et de Nostre-Dame, nul ne vende drap en quelque manière que ce soit. Et tout ce sur peine de perdre les denrées qu'il vendroit, à appliquer comme dessus. Mais se il advenoit que aucuns ait acheté drap devant aucun jour de feste et baillé son denier-Dieu, le drappier lui puet baillier et delivrer ledit drap sanz en encourre en aucune peine, par le congié des diz maistres.
+  cs: |-
+    30. Item, ať nikdo neprodává sukna ve sváteční den, ať je to kterýkoli, vyjma jediného [soukeníka], a to každý po řadě, jak to činí mnohá jiná řemesla {mestiers} v městě Paříži; vyhrazuje se však, že o výročních svátcích, v neděle, o svátcích apoštolů, svatého Jana Křtitele a Panny Marie nesmí nikdo prodávat sukno žádným způsobem. A to vše pod pokutou ztráty zboží, které by prodal, jež připadne jako výše. Přihodilo-li by se však, že někdo koupil sukno před některým svátečním dnem a dal svůj boží denár {denier-Dieu}, smí mu soukeník se svolením řečených mistrů řečené sukno vydat a dodat, aniž tím propadne jakékoli pokutě.
+- typ: odstavec
+  de: (1) Fouelle (hêtre) et brésil, deux teintures de bois.
+  cs: (1) Fouelle (buk) a brazilské dřevo, dvě dřevná barviva.
+- typ: odstavec
+  de: (2) Drap mi-graine opposé à graine pure.
+  cs: (2) Sukno mi-graine (napůl červcové) oproti čistě červcovému.
+- typ: odstavec
+  de: |-
+    (3) Ce terme est encore employé à l'article 21 de 1407; il désigne l'unité parfaite dans le tissage et la teinture.
+  cs: |-
+    (3) Tento výraz se užívá ještě v článku 21 z roku 1407; označuje dokonalou stejnorodost tkaní a barvení.
+poznamky:
+- n: 1
+  text: Sukno se před prodejem namáčelo (dekatovalo), aby se srazilo a kupujícímu se po prvním namočení nezkrátilo; postřihovalo se pak do hladka. Retraire = srazit se, zkrátit se.
+- n: 2
+  text: Violé – výklad sporný; ve staré francouzštině se tak označovalo sukno pruhované (s proužky jiné barvy), méně pravděpodobně fialové. Smysl článku je zřejmý – sukna tkaná z různobarevné vlny se nesměla vydávat za sukna barvená ve vlně (tj. vlna obarvená před předením), pokud jimi nebyla.

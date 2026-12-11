@@ -1,0 +1,53 @@
+id: '061'
+list: '61'
+strana: recto
+sken: 87
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sont les aultres mestiers d'icelle ville, affin qu'ilz soient reglez avec bons statuz et ordonnances qu'ilz ont dressés (1)..... Donné à Paris, au mois d'octobre, l'an de grace mil cinq cens soixante dix neuf.
+  cs: |-
+    jsou ostatní řemesla {mestiers} tohoto města, aby byli řízeni dobrými stanovami {statuz} a nařízeními {ordonnances}, které sepsali (1)… Dáno v Paříži v měsíci říjnu léta Páně tisícího pětistého sedmdesátého devátého.
+- typ: odstavec
+  de: (1) Registré au Parlement, le 22 janvier 1586.
+  cs: (1) Registrováno v parlamentu 22. ledna 1586.
+- typ: odstavec
+  de: |-
+    1664, 11 janvier. — Arrêt du Conseil d'État contenant le tarif des droits des contrôleurs, visiteurs, marqueurs des toiles et canevas. (Coll. Lamoignon, t. XIV, fol. 668.)
+  cs: |-
+    1664, 11. ledna. — Nález Státní rady {arrêt du Conseil d'État} obsahující sazebník poplatků kontrolorů, ohledačů a značkovačů {contrôleurs, visiteurs, marqueurs} pláten a kanavy {toiles et canevas}. (Coll. Lamoignon, t. XIV, fol. 668.)
+- typ: odstavec
+  de: |-
+    Une série de pièces concerne les auneurs de toiles, créés en offices et entièrement séparés de la communauté des tisserands.
+  cs: |-
+    Řada listin se týká měřičů pláten {auneurs de toiles}[^1], zřízených jako úřady {offices} a zcela oddělených od cechu {communauté} tkalců.
+- typ: odstavec
+  de: |-
+    Les statuts de 1579-1586 ont été confirmés par Henri IV en juin 1608 et par Louis XIII en mai 1640. (Savary, Dict. du Commerce, t. IV, p. 1011.)
+  cs: |-
+    Stanovy z let 1579–1586 potvrdil Jindřich IV. v červnu 1608 a Ludvík XIII. v květnu 1640. (Savary, Dict. du Commerce, t. IV, p. 1011.)
+- typ: odstavec
+  de: |-
+    1692, 25 juin. — Déclaration du Roi : «Louis... unissons à la communauté des «maistres tixerans» les offices de leurs jurés en payant la somme de cinq cens livres, permettant de lever quarante livres par réception à la maîtrise d'un compagnon forain, vingt livres d'un compagnon épousant une fille ou veuve de maître, six livres par fils de maître.» (Coll. Lamoignon, t. XVIII, fol. 882. — Ordonnances, 32e vol. de Louis XIV, X1a, 8686, fol. 408.) Les tisserands de toile et les tisserands de laine devaient faire partie des drapiers.
+  cs: |-
+    1692, 25. června. — Královská deklarace {déclaration du Roi}: „Ludvík… připojujeme {unissons} k cechu ‚mistrů tkalců‘ {maistres tixerans} úřady jejich přísežných {jurés} za zaplacení částky pěti set liber {livres} a dovolujeme vybírat čtyřicet liber za přijetí přespolního {forain} tovaryše {compagnon} k mistrovskému právu {maîtrise}, dvacet liber od tovaryše, který si vezme dceru nebo vdovu mistra, šest liber za syna mistra.“ (Coll. Lamoignon, t. XVIII, fol. 882. — Ordonnances, 32e vol. de Louis XIV, X1a, 8686, fol. 408.) Tkalci plátna a tkalci vlny měli patřit k soukeníkům {drapiers}.[^2]
+- typ: odstavec
+  de: |-
+    1694, mars. — Édit de Louis XIV créant trente-quatre offices d'auneurs de toiles, en plus des seize anciens; règlement pour le commerce des toiles et les fonctions desdits auneurs. (Coll. Lamoignon, t. XIX, fol. 316.)
+  cs: |-
+    1694, březen. — Edikt {édit} Ludvíka XIV., kterým se zřizuje třicet čtyři úřadů měřičů pláten navíc k šestnácti starým; řád {règlement} pro obchod s plátny a pro výkon úřadu řečených měřičů. (Coll. Lamoignon, t. XIX, fol. 316.)
+- typ: odstavec
+  de: |-
+    1705, 30 juin. — Déclaration du Roi confirmant l'hérédité des offices d'auditeurs et unissant le trésorier-payeur à la communauté des tisserands de toile et lanneurs, avec droits et huit livres dix sols de gages par an, à la charge de payer quatre cents livres et quarante des deux sols pour livre, à répartir sous forme de prêt entre les maîtres. En remboursement de laquelle somme : 1° les aspirants ordinaires payeront 50 livres, les fils de maîtres, 25 livres; 2° les jurés tisserands feront des visites dans tous les lieux privilégiés, mais sans exiger de droits. (46e vol. de Louis XIV, fol. 46. — Coll. Lamoignon, t. XXII, fol. 610.)
+  cs: |-
+    1705, 30. června. — Královská deklarace, která potvrzuje dědičnost úřadů auditorů {auditeurs} a připojuje [úřad] pokladníka-výplatce {trésorier-payeur} k cechu tkalců plátna a měřičů {lanneurs}[^3], s poplatky a s platem {gages} osm liber deset sou ročně, za povinnost zaplatit čtyři sta liber a čtyřicet [liber] za dva sou z libry {deux sols pour livre}, které se rozvrhnou mezi mistry formou půjčky. Na splacení této částky: 1. řadoví uchazeči {aspirants} zaplatí 50 liber, synové mistrů 25 liber; 2. přísežní tkalci budou konat prohlídky {visites} na všech privilegovaných místech {lieux privilégiés}, avšak bez vybírání poplatků. (46e vol. de Louis XIV, fol. 46. — Coll. Lamoignon, t. XXII, fol. 610.)
+poznamky:
+- n: 1
+  text: 'Auneur (měřič) – úřední měřič, který měřil loktem (aune) látky přivážené na trh a vybíral z nich poplatky. Poznámka (1) tisku pokračuje soupisem dalších aktů a je sázena ve dvou sloupcích; pořadí odstavců je podle sazby (levý sloupec, pak pravý).'
+- n: 2
+  text: 'Věta je v tisku připojena bez odstavce za údaj o prameni deklarace z roku 1692; jde o poznámku editora (patrně o zařazení tkalců mezi soukeníky při slučování cechů z roku 1691).'
+- n: 3
+  text: 'Tisk má „lanneurs“ – patrně tisková chyba za „auneurs“ (měřiči pláten); v originále ponecháno. „Deux sols pour livre“ = přirážka dvou sou z každé libry (10 %), tj. ze 400 liber 40 liber. Privilegovaná místa (lieux privilégiés) – území s vlastní jurisdikcí (kláštery, Temple, předměstí Saint-Antoine apod.), kde řemeslníci nepodléhali cechovním předpisům.'

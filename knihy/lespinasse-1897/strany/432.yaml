@@ -1,0 +1,78 @@
+id: '432'
+list: '432'
+strana: verso
+sken: 458
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    puissent estre, Nous permettons aux marchands frippiers de vendre et achepter, trocquer et eschanger toutes sortes de meubles, hardes, linges, tapisseries, estoffes, dentelles, galons, passemens, manchons, fourrures, ouvrages de pelleterie, chappeaux, ceintures, baudriers, espées, esperons, cuivre, estain, fer, vieilles plumes en balle, et toutes autres sortes de marchandises vieilles et neufves revendiquées, en tenant neanmoins par eux bon et fidèle registre de toutes les hardes qu'ils achèteront suivant les reglemens, où ils seront tenus de faire mention du jour qu'ils les auront achetez, du nom de celuy qui les aura vendues et de prendre respondant.
+  cs: |-
+    dovolujeme kupcům vetešníkům {marchands frippiers} prodávat a kupovat, směňovat a vyměňovat všechny druhy movitostí {meubles}, šatstva {hardes}, prádla {linges}, čalounů {tapisseries}, látek {estoffes}, krajek {dentelles}, prýmků {galons}, posamentů {passemens}, rukávníků {manchons}, kožešin {fourrures}, kožešnických výrobků {ouvrages de pelleterie}, klobouků {chappeaux}, pásů {ceintures}, závěsů na meč {baudriers}, kordů, ostruh, mědi, cínu, železa, starého peří v žocích {plumes en balle} a všech ostatních druhů zboží starého i nového, nárokovaného {revendiquées}[^1], budou však podle nařízení vést dobrý a věrný rejstřík {registre} všeho šatstva, které koupí, a zapisovat do něj den, kdy je koupili, a jméno toho, kdo jim je prodal, a brát si ručitele {respondant}.
+- typ: odstavec
+  de: |-
+    16. Auquel cas, tenant bon et fidèle registre des hardes et meubles par eux acheptez, avecq mention du jour de l'achapt, du nom d'iceluy qui les a vendues, et d'un bon respondant, ne pourront estre recherchez de l'achapt desdites choses ainsy par eux acheptées, et qui n'auront pas esté recommandées, quand mesme elles auroient esté mal prises.
+  cs: |-
+    16. V takovém případě, povedou-li dobrý a věrný rejstřík šatstva a movitostí, které koupili, se zápisem dne koupě, jména toho, kdo jim je prodal, a dobrého ručitele, nesmějí být stíháni pro koupi těchto věcí, které takto koupili a které nebyly ohlášeny {recommandées}[^2], i kdyby byly nabyty nepoctivě.
+- typ: odstavec
+  de: |-
+    17. Comme aussy pourront les marchans frippiers achepter et revendre toutes sortes de meubles, hardes, habits, marchandises neufves et revendiquées, mesme achepter des tailleurs pourpoinctiers toutes sortes de hardes, habitz, estoffes neufves et revendiquées, sans que les jurez tailleurs ou autres les puissent faire saisir, suivant les sentences des 27 juillet et 26 octobre 1617, rendues par le lieutenant civil, entre les jurez frippiers et les jurez tailleurs, à peine de cinq cens livres d'amende et de tous despens, dommages et interests, en tenant neanmoins par lesdits marchants frippiers bon et fidel registre de l'achat desdites marchandises comme dessus; faisant deffenses à toutes autres personnes et aux tailleurs pourpoinctiers d'achepter, vendre et trocquer de vieux meubles et vieilles hardes, sous les mesmes peines.
+  cs: |-
+    17. Rovněž smějí kupci vetešníci kupovat a znovu prodávat všechny druhy movitostí, šatstva, oděvů {habits} a zboží nového i nárokovaného, ba i kupovat od krejčích-kabátcářů {tailleurs pourpoinctiers} všechny druhy šatstva, oděvů a látek nových i nárokovaných, aniž by jim je přísežní {jurez} krejčí nebo jiní mohli dát zabavit {saisir}, podle rozhodnutí {sentences} z 27. července a 26. října 1617, vydaných civilním lieutenantem {lieutenant civil}[^3] ve sporu mezi přísežnými vetešníky a přísežnými krejčími, pod pokutou {amende} pěti set liber {livres} a náhradou všech útrat, škod a úroků; řečení kupci vetešníci však povedou dobrý a věrný rejstřík nákupu tohoto zboží, jak je uvedeno výše. Zakazujeme všem ostatním osobám i krejčím-kabátcářům kupovat, prodávat a směňovat staré movitosti a staré šatstvo, pod týmiž tresty.
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Châtelet en première instance et en cas d'appel au Parlement.
+  cs: |-
+    Châtelet v prvním stupni a v případě odvolání před parlament.[^4]
+- typ: odstavec
+  de: |-
+    2 à 4. Il y aura quatre jurés et un syndic, élus deux par an, le jour des Cendres, en la halle de la friperie, par les anciens bacheliers et le tiers des autres maîtres. Les jurés prêteront serment entre les mains du procureur du Roi. Ils seront dispensés, ainsi que le clerc, de toute commission de justice et des charges de ville.
+  cs: |-
+    2 až 4. Budou čtyři přísežní {jurés} a jeden syndik {syndic}, z nichž se každý rok volí dva, na Popeleční středu ve vetešnické tržnici {halle de la friperie}; volí je staří bakaláři {bacheliers} a třetina ostatních mistrů. Přísežní složí přísahu do rukou královského prokurátora {procureur du Roi}. Spolu s písařem {clerc} budou osvobozeni od všech soudních pověření a od městských úřadů.
+- typ: odstavec
+  de: |-
+    5. L'aspirant devra avoir été apprenti pendant trois ans et servir les maîtres trois autres années avec brevet. Il justifiera qu'il est de la religion catholique et de bonnes mœurs; il présentera son brevet, fera son chef-d'œuvre et payera les droits.
+  cs: |-
+    5. Uchazeč {aspirant} musí být tři roky učněm {apprenti} a další tři roky sloužit u mistrů s učební smlouvou {brevet}. Prokáže, že je katolického vyznání a dobrých mravů; předloží svou smlouvu, zhotoví mistrovský kus {chef-d'œuvre} a zaplatí poplatky.
+- typ: odstavec
+  de: |-
+    6. On lui donnera lecture des statuts qui lui commandent d'inscrire les noms de ses vendeurs avec toutes les précautions nécessaires.
+  cs: |-
+    6. Budou mu předčítány stanovy {statuts}, které mu ukládají zapisovat jména těch, kdo mu zboží prodávají, se všemi potřebnými opatřeními.
+- typ: odstavec
+  de: |-
+    7 à 10. Il n'y aura qu'un apprenti par maître. Défense aux apprentis de quitter leurs maîtres sans consentement; aux maîtres, d'accorder à leurs apprentis aucunes remises de temps ni aucuns gages. L'apprenti sera déchu de la maîtrise s'il manque une partie de son temps ou s'il commet une mauvaise action.
+  cs: |-
+    7 až 10. Na každého mistra připadne jen jeden učeň. Učňům se zakazuje opouštět mistry bez jejich svolení, mistrům pak prominout učňům jakoukoli část učňovské doby nebo jim platit jakoukoli mzdu. Učeň ztratí nárok na mistrovské právo {maîtrise}, zamešká-li část své doby nebo dopustí-li se špatného činu.
+- typ: odstavec
+  de: |-
+    11. Les fils de maîtres seront dispensés du chef-d'œuvre et même de l'expérience, mais ils payeront intégralement les droits.
+  cs: |-
+    11. Synové mistrů budou osvobozeni od mistrovského kusu, a dokonce i od zkoušky {expérience}, zaplatí však poplatky v plné výši.
+- typ: odstavec
+  de: |-
+    12. Défense aux fripiers de se détourner les acheteurs les uns aux autres.
+  cs: |-
+    12. Vetešníkům {fripiers} se zakazuje přetahovat si navzájem kupce.
+- typ: odstavec
+  de: |-
+    13. Ils ne prendront un compagnon que sur certificat de son maître; ce compagnon ne pourra entrer dans la boutique d'un autre maître que si elle est située à dix boutiques de distance.
+  cs: |-
+    13. Tovaryše {compagnon} přijmou jen na základě vysvědčení od jeho mistra; tento tovaryš smí nastoupit do krámu jiného mistra jen tehdy, je-li vzdálen nejméně deset krámů.
+- typ: odstavec
+  de: |-
+    14. Les maîtres fripiers ne pourront faire travailler que les filles de maîtres.
+  cs: |-
+    14. Mistři vetešníci smějí zaměstnávat jen dcery mistrů.
+poznamky:
+- n: 1
+  text: 'Pokračování článku 15 stanov vetešníků ze září 1664 (začátek na s. 431). „Revendiquées“ má v těchto stanovách nejasný smysl (opakuje se v čl. 17); snad zboží, k němuž se přihlásil vlastník a bylo mu vráceno, nebo zboží „vykoupené zpět“ (zastavené věci); překládáme doslovně „nárokované“.'
+- n: 2
+  text: 'Recommander (věc) – ve starém policejním jazyce ohlásit odcizenou nebo ztracenou věc vetešníkům a obchodníkům, aby ji zadrželi, objeví-li se na trhu. Vetešník, který vedl řádný rejstřík a koupil věc, jež ohlášena nebyla, nemohl být stíhán, i kdyby šlo o kradené zboží.'
+- n: 3
+  text: 'Lieutenant civil – civilní lieutenant pařížského prévôtství v Châteletu, soudce pro občanskoprávní věci; do zřízení generálního policejního lieutenanta (1667) rozhodoval i spory mezi cechy.'
+- n: 4
+  text: 'Konec poznámky (1) ze s. 431, v níž editor shrnuje články 1–14 stanov vetešníků ze září 1664, které neotiskuje doslovně (článek 1: mistři vetešníci budou souzeni před Châtelet …). Doslovně otištěné články 15–23 a 33 jsou v hlavním textu, shrnutí ostatních v poznámkách pod čarou na s. 431–434.'

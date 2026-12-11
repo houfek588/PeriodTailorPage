@@ -1,0 +1,56 @@
+id: '045'
+list: '45'
+strana: recto
+sken: 71
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE III. LINIERS-CHANVRIERS.
+  cs: TITUL III. LNÁŘI A KONOPÁŘI.
+- typ: odstavec
+  de: |-
+    D'après les statuts d'Étienne Boileau, les liniers tenaient à faire eux-mêmes dans Paris les trois préparations du lin, qu'ils appellent côter ou filer, sérancer et plier. Le métier des liniers s'occupait donc de la réception des arrivages, du traitement à faire subir au lin pour en assurer la qualité, et de la vente aux bourgeois et aux tisserands de toiles. En 1293, le prévôt de Paris, Guillaume de Hangest, interdit le travail de nuit. En 1302, l'importation des lins tout préparés est autorisée, à la condition qu'ils soient rigoureusement visités pour la qualité.
+  cs: |-
+    Podle stanov Étienna Boileaua trvali lnáři {liniers} na tom, že budou v Paříži sami provádět tři úpravy lnu, které nazývají „côter“ neboli příst, vochlovat {sérancer} a skládat {plier}. Řemeslo lnářů se tedy zabývalo přejímáním dovezeného zboží, úpravou lnu, která měla zajistit jeho jakost, a prodejem měšťanům a tkalcům plátna. Roku 1293 zakázal pařížský prévôt {prévôt de Paris} Guillaume de Hangest noční práci. Roku 1302 byl povolen dovoz již upravených lnů pod podmínkou, že budou co do jakosti přísně prohlédnuty.
+- typ: odstavec
+  de: |-
+    En 1458, une sentence du Châtelet prescrit le concours simultané des jurés liniers et chanvriers pour la visite de leurs matières textiles. C'était un premier pas vers l'union de ces deux métiers, qui sera complète en 1485 pour la rédaction de leurs statuts. Les marchands de chanvre ont des règlements particuliers dans le livre d'Étienne Boileau(1), mais leur association ne paraît pas dans les autres actes et sera désormais confondue avec celle des liniers.
+  cs: |-
+    Roku 1458 nařídilo rozhodnutí Châteletu {sentence du Châtelet}, aby se přísežní {jurés} lnáři a konopáři {chanvriers} na prohlídkách {visite} svých textilních surovin podíleli společně. Byl to první krok ke spojení obou řemesel, které bylo dovršeno roku 1485 sepsáním jejich stanov. Obchodníci s konopím mají v knize Étienna Boileaua zvláštní předpisy(1), jejich sdružení se však v jiných listinách nevyskytuje a napříště splývá se sdružením lnářů.
+- typ: odstavec
+  de: |-
+    Les articles du 4 septembre 1485 constatent un apprentissage de six ans, un chef-d'œuvre, les visites à la halle et la présence de cinq jurés, dont deux hommes et trois femmes, ce qui suppose un métier assez nombreux et une besogne importante.
+  cs: |-
+    Články ze 4. září 1485[^1] stanoví šestileté učení {apprentissage}, mistrovský kus {chef-d'œuvre}, prohlídky v tržnici {halle} a pět přísežných, z toho dva muže a tři ženy, což předpokládá dosti početné řemeslo a značný objem práce.
+- typ: odstavec
+  de: |-
+    De nouveaux statuts entrant dans plus de détails sont donnés par Henri III, en mars 1578(2). L'apprentissage reste fixé à six ans, avec une seule apprentie par atelier et sans aller d'un maître à un autre. La maîtrise, gratuite pour les filles de maîtresse, est de 20 sols parisis. Le chef-d'œuvre consiste dans la préparation de deux demi-douzaines de lin et d'un demi-poids de chanvre. Les ballots, menés directement à la halle, y passaient à la visite et payaient deux deniers par cent au juré. Le métier avait quatre jurés, deux hommes et deux femmes qui s'occupaient uniquement de cette surveillance. Les affaires se traitaient toutes à la halle; les maîtresses profitent des statuts pour réclamer la possession paisible de la place qu'elles y ont toujours occupée.
+  cs: |-
+    Nové, podrobnější stanovy vydal Jindřich III. v březnu 1578(2). Učení zůstává šestileté, s jedinou učednicí {apprentie} v dílně a bez přecházení od jednoho mistra k jinému. Mistrovské právo {maîtrise}, bezplatné pro dcery mistrových {maîtresse}, stojí 20 pařížských sou {sols parisis}. Mistrovský kus spočívá v úpravě dvou půltuctů {demi-douzaines} lnu a půl „váhy“ {demi-poids} konopí. Balíky, dopravované přímo do tržnice, tam procházely prohlídkou a platily přísežnému dva denáry {deniers} ze sta.[^2] Řemeslo mělo čtyři přísežné, dva muže a dvě ženy, kteří se zabývali výhradně tímto dohledem. Veškeré obchody se uzavíraly v tržnici; mistrové využívají stanov k tomu, aby si vymohly pokojné držení místa, které tam odjakživa zaujímaly.
+- typ: odstavec
+  de: |-
+    La confirmation accordée par Louis XIV en 1666 contient quinze articles, n'offrant, malgré la distance des époques, aucune modification sérieuse. Nulle part il n'est question de tissage ni d'une fabrication quelconque; il est constamment parlé des maîtresses, des apprenties et des jurées, le métier étant, en grande majorité, occupé par des femmes qui se bornaient à la vente aux fabricants ou directement aux bourgeois.
+  cs: |-
+    Potvrzení, které udělil Ludvík XIV. roku 1666, obsahuje patnáct článků a navzdory časovému odstupu nepřináší žádnou podstatnou změnu. Nikde se nemluví o tkaní ani o jakékoli výrobě; stále se hovoří o mistrových, učednicích a přísežných ženách {jurées}, neboť řemeslo provozovaly z velké většiny ženy, které se omezovaly na prodej výrobcům nebo přímo měšťanům.
+- typ: odstavec
+  de: |-
+    Quand les fonctions de jurées furent érigées en offices par l'édit de mars 1691, la communauté des linières ayant négligé d'en payer le prix, quatre maîtresses les achetèrent et en obtinrent les fonctions et les droits. Ce fait d'une communauté ouvrière privée de ses jurés électifs est assez rare, et nous l'avons toujours constaté dans ces notices. Après le décès des maîtresses qui en étaient pourvues, la communauté, pour rentrer dans son indépendance, demanda le rachat qui lui fut accordé par lettres patentes de 1728, avec autorisation d'emprunter et d'établir sur chaque maîtresse une contribution annuelle de trois livres, destinée à servir de gage à l'emprunt.
+  cs: |-
+    Když byly funkce přísežných žen ediktem {édit} z března 1691 přeměněny v úřady {offices} a cech {communauté} lnářek {linières} opomněl zaplatit jejich cenu, koupily je čtyři mistrové a získaly tak příslušné funkce i poplatky. Takový případ, kdy cech přijde o své volené přísežné, je dosti vzácný, a kdykoli jsme se s ním setkali, v těchto úvodech jsme ho uvedli. Po smrti mistrových, které tyto úřady držely, požádal cech, aby znovu nabyl nezávislosti, o jejich vykoupení; to mu bylo povoleno patentní listinou {lettres patentes} z roku 1728 spolu se svolením vypůjčit si peníze a uložit každé mistrové roční příspěvek tří liber {livres}, který měl sloužit jako zástava půjčky.
+- typ: odstavec
+  de: |-
+    (1) Les statuts des liniers et des chanvriers sont à la suite l'un de l'autre dans le Livre des Métiers, p. 117 et 120.
+  cs: |-
+    (1) Stanovy lnářů a konopářů následují v Livre des Métiers jedny za druhými, s. 117 a 120.
+- typ: odstavec
+  de: |-
+    (2) Ces linières-chanvrières sont inscrites dans le rôle des métiers de 1581. Elles manquent à l'état des Bannières de 1467.
+  cs: |-
+    (2) Tyto lnářky a konopářky jsou zapsány v soupisu řemesel z roku 1581. V soupisu Bannières z roku 1467 chybějí.
+poznamky:
+- n: 1
+  text: 'Tak v tisku. Jinde editor uvádí tutéž listinu pařížského prévôta s datem 3. září 1485 ([[041|s. 41]] a soupis aktů na [[047|s. 47]]).'
+- n: 2
+  text: 'Tak v úvodu editora; článek 9 stanov z roku 1578 (na [[048|s. 48]]) však stanoví poplatek dvanáct pařížských denárů z každého sta.'

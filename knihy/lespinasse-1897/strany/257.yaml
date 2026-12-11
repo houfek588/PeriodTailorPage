@@ -1,0 +1,62 @@
+id: '257'
+list: '257'
+strana: recto
+sken: 283
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    par lesdits privilèges anciens, parce qu'ils sont du nombre des marchans et bourgeois de Paris, portant le ciel ez entrées et nouvel advenement des Roys et princes en ladite Ville, comme les aultres marchans et bourgeois qui en sont exempts.
+  cs: |-
+    podle řečených starých výsad, protože patří k pařížským kupcům a měšťanům, kteří nesou baldachýn {ciel} při slavnostních vjezdech a nástupu králů a knížat do řečeného města, stejně jako ostatní kupci a měšťané, kteří jsou od nich osvobozeni.[^1]
+- typ: odstavec
+  de: |-
+    Henry, par la grace de Dieu, Roy de France et de Navarre..... ayant fait veoir en nostre Conseil les anciens statutz des maistres du mestier de bonnetiers, aulmussiers et mitainiers, les lettres de confirmation sur iceulx de feue d'heureuse memoire le Roy Charles, nostre très honoré seigneur et frère, que Dieu absolve, du mois de mars 1563; la sentence du 26e jour de fevrier 1569, du prevost de Paris; autres articles desdits statuts et ordonnances aussy par eulx faicts et reconnus necessaires pour obvier aux malfaçons..... Confirmons, ratiffions et approuvons iceulx articles, tant anciens que nouveaux desdits statuts et ordonnances du mestier de bonnetier, aulmussier et mitainier..... Donné à Paris, au mois de fevrier, l'an de grace mil six cens huit et de nostre règne le dix neuviesme(1).
+  cs: |-
+    Jindřich, z Boží milosti král Francie a Navarry..... dav v naší radě {Conseil} přezkoumat staré stanovy {statutz} mistrů řemesla {mestier} čepičářů {bonnetiers}, almuciářů {aulmussiers} a palčákářů {mitainiers}, potvrzovací listinu k nim od zesnulého krále Karla blahé paměti, našeho velmi ctěného pána a bratra, jemuž Bůh odpusť, z měsíce března 1563, rozhodnutí pařížského prévôta z 26. dne února 1569 a další články řečených stanov a nařízení, které rovněž sepsali a uznali za nutné, aby se předešlo špatné práci {malfaçons}..... potvrzujeme, schvalujeme a stvrzujeme tyto články řečených stanov a nařízení řemesla čepičářského, almuciářského a palčákářského, jak staré, tak nové..... Dáno v Paříži v měsíci únoru léta Páně tisícího šestistého osmého a našeho panování devatenáctého(1).[^2]
+- typ: nadpis
+  uroven: 2
+  de: VI. 1668, 9 mars.
+  cs: VI. 1668, 9. března.
+- typ: odstavec
+  de: |-
+    Arrêt du Parlement homologatif d'une transaction sur l'élection des gardes du corps des bonnetiers.
+  cs: |-
+    Nález parlamentu {Arrêt du Parlement}, jímž se schvaluje narovnání {transaction} o volbě přísežných {gardes} sboru čepičářů.
+- typ: odstavec
+  de: Coll. Lamoignon, t. XX, fol. 273.
+  cs: Coll. Lamoignon, t. XX, fol. 273.
+- typ: odstavec
+  de: |-
+    Veu les statuts, reglemens et arrests, et entre autres celuy du 6e septembre 1631, concernant les eslections des maistres et gardes..... les arbitres ont transigé en la manière qui en suit : c'est assavoir, que l'eslection faite le trentiesme septembre dernier sera executée selon sa forme et teneur, et que lesdits sieurs Jean Cavelier et Louis Leconte exerceront la charge de maistres et gardes durant le temps accoustumé, mais qu'à la prochaine eslection et autres qui seront faites à l'avenir, tous ceulx qui sont presentement reçeus maistres et qui tiendront boutiques, assisteront et seront appellez avec les gardes,
+  cs: |-
+    Po nahlédnutí do stanov, řádů a nálezů, mimo jiné do nálezu ze 6. září 1631 o volbách mistrů {maistres} a přísežných {gardes}..... uzavřeli rozhodčí narovnání tímto způsobem: totiž že volba konaná třicátého září minulého roku bude provedena podle své formy a znění a že řečení páni Jean Cavelier a Louis Leconte budou vykonávat úřad mistrů a přísežných po obvyklou dobu; avšak při příští volbě a při dalších, které se budou konat v budoucnu, budou všichni, kdo jsou nyní přijati za mistry a budou mít krám, přítomni a budou spolu s přísežnými povoláni,
+- typ: odstavec
+  de: |-
+    (1) 1617, 5 juin. — Lettres patentes de Louis XIII déclarant les bonnetiers et pelletiers exempts des créations de maîtrise, attendu qu'ils font partie des Six Corps. (Coll. Lamoignon, t. X, fol. 977.) [Voir même exemption pour les merciers, t. II, p. 276, pièce du 1er décembre 1625.]
+  cs: |-
+    (1) 1617, 5. června. – Patentní listina {Lettres patentes} Ludvíka XIII., jíž se čepičáři a kožešníci {pelletiers} prohlašují za osvobozené od [královského] zřizování mistrovských práv {créations de maîtrise}, neboť patří k Šesti sborům {Six Corps}. (Coll. Lamoignon, t. X, fol. 977.) [Viz totéž osvobození pro galanteristy {merciers}, sv. II, s. 276, listina z 1. prosince 1625.][^3]
+- typ: odstavec
+  de: |-
+    1631, 6 septembre. — Arrêt du Parlement prescrivant que les gardes devront aller en visite tous les mois; que les marchandises foraines seront déposées à la halle; que les comptes seront examinés par six anciens et quatre bacheliers nommés par eux. (Coll. Lamare, 21792, fol. 137, impr.)
+  cs: |-
+    1631, 6. září. – Nález parlamentu, podle něhož mají přísežní konat prohlídky {visite} každý měsíc, přespolní zboží se má ukládat v tržnici {halle} a účty má přezkoumávat šest starších a čtyři bakaláři {bacheliers}, které sami jmenují. (Coll. Lamare, 21792, fol. 137, impr.)
+- typ: odstavec
+  de: |-
+    1638, mai. — Lettres patentes de Louis XIII confirmant les statuts des bonnetiers et les autorisant à élire six maîtres et gardes de la marchandise de bonneterie, deux anciens et quatre jeunes, pour exercer ladite charge pendant deux années, au lieu de quatre qu'ils avaient ci-devant coutume d'élire seulement. (Coll. Rondonneau, AD, XI, 12b. — Coll. Lamoignon, t. XI, fol. 882.)
+  cs: |-
+    1638, květen. – Patentní listina Ludvíka XIII., jíž se potvrzují stanovy čepičářů a povoluje se jim volit šest mistrů a přísežných čepičářského obchodu {marchandise de bonneterie}, dva starší a čtyři mladší, aby tento úřad vykonávali po dva roky, místo čtyř, které dosud podle zvyku jedině volívali. (Coll. Rondonneau, AD, XI, 12b. — Coll. Lamoignon, t. XI, fol. 882.)
+- typ: odstavec
+  de: |-
+    1660, 24 janvier. — Arrêt du Parlement réglant la préséance des gardes de la bonneterie sur ceux de l'orfèvrerie. (Coll. Lamoignon, t. XIV, fol. 3.)
+  cs: |-
+    1660, 24. ledna. – Nález parlamentu, který upravuje přednost {préséance} přísežných čepičářského sboru před přísežnými zlatníků {orfèvrerie}. (Coll. Lamoignon, t. XIV, fol. 3.)
+poznamky:
+- n: 1
+  text: 'Konec stanov čepičářů z února 1608 (listina V). Nošení baldachýnu (ciel, dais) nad panovníkem při slavnostním vjezdu do Paříže bylo čestným právem Šesti sborů pařížských kupců; čepičáři ho uvádějí jako důvod svého osvobození od noční stráže a podobných povinností.'
+- n: 2
+  text: 'Jindřich IV. (vládl od srpna 1589, únor 1608 je tedy devatenáctým rokem jeho panování). Král Karel IX. byl jeho švagrem (Jindřich se oženil s jeho sestrou Markétou z Valois); oslovení „bratr“ je obvyklá formule mezi panovníky. Aumussier = výrobce almucií (aumusse, kožešinou podšitá kápě či čepice), mitainier = výrobce palčáků (mitaines, rukavice bez oddělených prstů).'
+- n: 3
+  text: 'Créations de maîtrise: král příležitostně (při korunovaci, sňatku, narození následníka) zřizoval patentními listinami nová mistrovská práva, která prodával mimo cechovní zkoušku; cechy Šesti sborů se proti tomu bránily výsadami.'

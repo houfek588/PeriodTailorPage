@@ -1,0 +1,47 @@
+id: '027'
+list: '27'
+strana: recto
+sken: 53
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    7. Item, que nul ne s'ingerera doresnavant de tenir ouvrouer dudit mestier [de filer et faire filer or et argent fin et faux, sçavoir, le fin sur soye teinte et non escrue et le faux sur fil et non sur fleuret] (1) ny de rubanneries de soye et tous autres ouvrages tant larges qu'estroits, à la marche et à la tire, à la navette ne au peigne, de quelque largeur que ce soit, où il y ait or et argent ou soye, ourdy ou tissu, en la Ville, cité et banlieue de Paris, s'il n'a esté reçeu et passé maistre, en la forme et manière que dessus est declaré, sur peine de quarante sols parisis d'amende, à appliquer comme dessus.
+  cs: |-
+    7. Item, nikdo se nebude napříště opovažovat mít dílnu {ouvrouer} řečeného řemesla {mestier} [předení a dávání příst pravého i nepravého zlata a stříbra, totiž pravého na barvené, nikoli surové hedvábí {soye escrue} a nepravého na nit, nikoli na floret {fleuret}] (1) ani hedvábného stužkařského zboží {rubanneries de soye} a všech ostatních výrobků širokých i úzkých, na šlapadlech a s tahem {à la marche et à la tire}, se člunkem či s paprskem {à la navette ne au peigne}, jakékoli šíře, v nichž je zlato a stříbro nebo hedvábí, ať v osnově, nebo v útku {ourdy ou tissu}, ve Městě, v Cité a v předměstském okrsku {banlieue} Paříže, nebyl-li přijat a povýšen na mistra {maistre} způsobem výše vyloženým, pod pokutou {amende} čtyřiceti pařížských sou {sols parisis}, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    8. Item, qu'aucun maistre ne pourra tenir varlet ou apprentif qui soit de mauvaise vie ou dissolue notoire, sur peine de vint sols parisis d'amende à appliquer comme dessus.
+  cs: |-
+    8. Item, žádný mistr nesmí držet pacholka {varlet} ani učně {apprentif}, který vede všeobecně známý špatný nebo prostopášný život, pod pokutou dvaceti pařížských sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    9. Item, que nul compaignon dudit mestier ne pourra laissier son maistre où il ait filé et commencé une pièce d'ouvraige en or et argent fin et faulx et soye, qu'elle ne soit premièrement achevée, sur peine de vint sols parisis d'amende à appliquer comme dessus, sans excusation legitime.
+  cs: |-
+    9. Item, žádný tovaryš {compaignon} řemesla nesmí opustit svého mistra, u něhož předl a začal kus práce z pravého i nepravého zlata a stříbra a z hedvábí, dokud ho nedokončí, pod pokutou dvaceti pařížských sou, rozdělenou jako výše, nemá-li řádnou omluvu.
+- typ: odstavec
+  de: |-
+    10. Item, que tous fils de maistres nez en loyal mariage, et tels reputez à justice, pourveu qu'ils soient ouvriers dudit mestier, seront reçeus et passez maistres sans faire chef d'euvre, en paiant quarante sols parisis pour toutes choses quelconques, c'est à sçavoir, dix sols à Nous, dix sols aux jurez et le reste à la confrairie dudit mestier (2).
+  cs: |-
+    10. Item, všichni synové mistrů zrození v řádném manželství a za takové soudně uznaní, pokud jsou dělníky {ouvriers} řemesla, budou přijati a povýšeni na mistry bez zhotovení mistrovského kusu {chef d'euvre}, zaplatí-li za všechno dohromady čtyřicet pařížských sou, totiž deset sou Nám, deset sou přísežným {jurez} a zbytek bratrstvu {confrairie} řemesla (2).
+- typ: odstavec
+  de: |-
+    24. Item, que pour le mestier de faiseur de rubans en or et argent et soye doresnavant garder aura quatre prud'hommes d'iceluy mestier jurez, qui seront esleus par la communaulté dudit estat, desquels jurez en sera changé tous les ans deux; et fairont serment de bien et deuement visiter les ouvrages dudit mestier et des faultes qu'ils trouveront fairont leur rapport en la chambre de nostre dit procureur oudit Chastellet, pour en estre ordonné comme de raison.
+  cs: |-
+    24. Item, k dohledu nad řemeslem výrobců stuh ze zlata, stříbra a hedvábí budou napříště čtyři přísežní bezúhonní mužové {prud'hommes} z tohoto řemesla, které zvolí obec {communaulté} tohoto stavu a z nichž se každý rok dva vymění; složí přísahu, že budou dobře a řádně prohlížet {visiter} výrobky řemesla, a o proviněních, která naleznou, podají zprávu v úřadovně {chambre} našeho řečeného prokurátora v řečeném Châteletu, aby se o nich rozhodlo podle práva.
+- typ: odstavec
+  de: |-
+    25 (3). Et finalement lesdits maistres, pour deuement filer, faire filer par leurs compaignons et generalement faire tous les ouvrages dudit mestier, se serviront doresnavant de tous moulins, rouets, inventions, outils et ustancilles necessaires et commodes pour commencer et parachever iceulx, selon les manières et ordres dependants dudit mestier.
+  cs: |-
+    25 (3). A konečně řečení mistři budou napříště k řádnému předení, k dávání příst svým tovaryšům a vůbec ke zhotovování všech výrobků řemesla užívat všech skacích mlýnků {moulins}, kolovratů {rouets}, vynálezů, nástrojů a náčiní, které jsou nutné a vhodné k jejich započetí a dokončení, podle způsobů a řádů, které k řemeslu náležejí.
+- typ: odstavec
+  de: |-
+    (1) (3) Manque au Livre gris.
+  cs: |-
+    (1) (3) Chybí v Livre gris.
+- typ: odstavec
+  de: |-
+    (2) 11. Défense de prendre un valet sans certificat du maître précédent. 12. Les veuves conservent le métier du mari. 13. L'étoffe des rubans devra être bonne. 14. Les jurés visiteront les étoffes sur lesquelles il y aura plainte. 15. Toute marchandise amenée du dehors sera visitée. 16. Un maître sans travail devra obtenir de l'ouvrage chez un autre, de préférence à un valet. 17. Les jurés n'entameront un procès qu'après avoir demandé conseil à la communauté. 18. Les femmes exerçant le métier le continueront, mais sans faire d'apprentis. 19, 20. Défense de tenir deux ouvroirs à la fois; défense de travailler les dimanches et fêtes. 21. Le compagnon épousant une fille de maître passera maître en payant 50 sols. 22. Les compagnons étrangers pourront passer maîtres s'ils ont travaillé suivant les règlements. 23. Ils n'auront d'ouvrage qu'après les autres.
+  cs: |-
+    (2) 11. Zákaz přijmout pacholka {valet} bez vysvědčení od předchozího mistra. 12. Vdovy si ponechávají řemeslo po manželovi. 13. Materiál stuh musí být dobrý. 14. Přísežní prohlédnou látky, na které bude stížnost. 15. Veškeré zboží přivezené zvenčí bude prohlédnuto. 16. Mistr bez práce má dostat práci u jiného mistra přednostně před pacholkem. 17. Přísežní zahájí soudní spor teprve po poradě s cechem {communauté}. 18. Ženy, které řemeslo provozují, v něm budou pokračovat, ale nesmějí vyučovat učně. 19, 20. Zákaz mít dvě dílny {ouvroirs} najednou; zákaz pracovat v neděli a o svátcích. 21. Tovaryš {compagnon}, který si vezme dceru mistra, bude povýšen na mistra za poplatek 50 sou. 22. Cizí tovaryši se mohou stát mistry, pracovali-li podle předpisů. 23. Práci dostanou až po ostatních.

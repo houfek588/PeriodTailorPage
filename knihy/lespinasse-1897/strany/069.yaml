@@ -1,0 +1,46 @@
+id: '069'
+list: '69'
+strana: recto
+sken: 95
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: III. 1485, 20 août.
+  cs: III. 1485, 20. srpna.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Charles VIII confirmant les premiers statuts des lingères, en 6 articles.
+  cs: |-
+    Patentní listina {lettres patentes} Karla VIII. potvrzující první stanovy {statuts} švadlen prádla {lingères}, o 6 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Bannières, 1er vol., Y 7, fol. 283. — Trésor des Chartes, registre 63, pièce 451. Coll. Lamoignon, t. V, fol. 99. — Ordonn. des Rois de France, t. XIX, p. 576.
+  cs: |-
+    Arch. nat., Bannières, 1er vol., Y 7, fol. 283. — Trésor des Chartes, registre 63, pièce 451. Coll. Lamoignon, t. V, fol. 99. — Ordonn. des Rois de France, t. XIX, p. 576.
+- typ: odstavec
+  de: |-
+    Charles, par la grace de Dieu, Roy de France, sçavoir faisons à tous presens et advenir, Nous avoir reçeue l'umble supplicacion des maistresses jurées, femmes et filles de la lingerie de Paris, contenant que, du tems de nos predecesseurs Roys de France, passez sont deux cens ans, furent octroyées aux povres femmes et filles lingères de Paris, predecesseurs desdictes suppliantes, les places aux halles de Paris, du costé du mur du cimmetière des saints Innocens, pour elles entretenir honnestement; dont icelles ont eu confirmation de nosdits predecesseurs, mesmement de nous, en laz de soye et cire vert, depuis nostre advenement à la couronne, durant lequel tems a esté acoustumé que quand aucunes femmes ou filles se gouvernoient mal et qu'il en estoit scandalle, que par les maistresses jurées et autres notables femmes dudit mestier elles estoient mises hors de ladicte halle et des festes et assemblées d'icellui mestier; et pour ce que leurs chartes, lettres et tiltres touchant l'onnesteté, gouvernement, maintien et entretenement desdites femmes et filles dudit mestier, ont esté mises en plusieurs et diverses mains, qui ont est éperdues ou adirées, lesdites supplians, affin de mectre ordre oudit mestier qui est notable, et ouquel pour aprendre honneste maintien, l'euvre de cousture, estat et marchandise, et eviter oysiveté, les gens notables de justice, bourgois, marchans et autres notables personnes de nostredicte Ville de Paris mectent leurs filles, Nous ont requiz que leur vousissions octroyer les articles qui s'ensuyvent :
+  cs: |-
+    Karel, z Boží milosti král Francie. Oznamujeme všem nynějším i budoucím, že jsme přijali pokornou prosbu přísežných mistrových {maistresses jurées}, žen a dívek pařížského prádelnictví {lingerie}, v níž se uvádí, že za časů našich předchůdců, francouzských králů, před více než dvěma sty lety, byla chudým ženám a dívkám, pařížským švadlenám prádla, předchůdkyním řečených prosebnic, udělena místa v pařížských tržnicích {halles} při zdi hřbitova Svatých Neviňátek, aby se mohly počestně živit; to jim potvrdili naši řečení předchůdci a také my od svého nastoupení na trůn [listinou zpečetěnou] zeleným voskem na hedvábné šňůře;[^1] a po celou tu dobu bývalo zvykem, že když se některé ženy nebo dívky chovaly nepočestně a bylo z toho pohoršení, přísežné mistrové a jiné vážené ženy řečeného řemesla {mestier} je vykázaly z řečené tržnice i ze slavností a shromáždění tohoto řemesla; a protože jejich výsadní listiny, listy a doklady týkající se počestnosti, řízení, chování a živobytí řečených žen a dívek tohoto řemesla přešly do mnoha různých rukou a byly ztraceny nebo se zapomněly,[^2] prosebnice nás požádaly, abychom jim ráčili povolit články, které následují, aby se zavedl pořádek v řečeném řemesle, jež je vážené a do něhož soudní hodnostáři, měšťané, kupci a jiné vážené osoby našeho řečeného města Paříže dávají své dcery, aby se naučily počestnému chování, šití {euvre de cousture}, živnosti a obchodu a vyhnuly se zahálce:
+- typ: odstavec
+  de: |-
+    1. C'est assavoir, que lesdictes supplians ne leurs successeurs ne recevront doresnavant aucunes femmes ou filles blasmées ou scandalisées de leurs corps ou autrement, affin que par elles les bonnes femmes et filles et l'estat dudit mestier ne soit vituperé ou scandalisé.
+  cs: |-
+    1. Totiž že řečené prosebnice ani jejich nástupkyně nebudou nadále přijímat žádné ženy ani dívky, které mají špatnou pověst nebo vzbuzují pohoršení svým tělem či jinak, aby kvůli nim nebyly počestné ženy a dívky a stav {estat} řečeného řemesla haněny nebo zostuzeny.
+- typ: odstavec
+  de: |-
+    2. Item, que s'aucunes femmes ou filles dudit mestier estans en ladite halle estoient mal renommées ou scandallisées, que lesdites maistresses jurées et autres femmes notables d'icellui mestier qui sont et pour le tems avenir seront, les puissent advertir de non elles trouver en ladite halle ne ez assemblées et festes dudit mestier.
+  cs: |-
+    2. Dále, kdyby některé ženy nebo dívky řečeného řemesla, které prodávají v řečené tržnici, měly špatnou pověst nebo vzbuzovaly pohoršení, mohou je řečené přísežné mistrové a jiné vážené ženy tohoto řemesla, nynější i budoucí, napomenout, aby se nezdržovaly v řečené tržnici ani na shromážděních a slavnostech řečeného řemesla.
+- typ: odstavec
+  de: |-
+    3. Item, et se, après l'advertissement, icelles femmes ou filles mal renommées et scandalisées s'efforçoient elles trouver en ladite halle, que lesdites maistresses pourront mectre leur linge et marchandise hors d'icelles halles. Et oultre, s'elles
+  cs: |-
+    3. Dále, kdyby se tyto ženy nebo dívky se špatnou pověstí a vzbuzující pohoršení po napomenutí přesto snažily zdržovat v řečené tržnici, mohou řečené mistrové vynést jejich prádlo {linge} a zboží z těchto tržnic. A dále, kdyby
+poznamky:
+- n: 1
+  text: Listiny zpečetěné zeleným voskem na hedvábných šňůrách (en laz de soye et cire vert) vydávala francouzská královská kancelář pro trvalá, „věčná“ udělení a potvrzení výsad.
+- n: 2
+  text: '„Qui ont est éperdues ou adirées“ – v tisku zřejmě chyba sazby za „qui ont esté perdues ou adirées“ (byly ztraceny nebo založeny); ponecháno podle tisku, přeloženo podle smyslu.'

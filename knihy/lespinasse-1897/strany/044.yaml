@@ -1,0 +1,59 @@
+id: '044'
+list: '44'
+strana: verso
+sken: 70
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de retordeurs de fils, lors nommez fillandiers, qui sont enregistrez en la chambre du procureur du Roy nostre Sire au Chastelet de Paris, lesquelles sont très anciennes et confuses que on ne les pourroit bonnement praticquer, et est besoing et necessité de faire et ordonner aucuns statuz et articles..... en la manière qui s'ensuyt :
+  cs: |-
+    soukačů nití {retordeurs de fils}, tehdy zvaných přadláci {fillandiers}, která jsou zapsána v kanceláři královského prokurátora {procureur du Roy}, našeho pána, v pařížském Châteletu; ta jsou však velmi stará a nejasná, takže se podle nich nedá dobře řídit, a je potřebné a nutné vydat a nařídit nějaké stanovy {statuz} a články..... takto:
+- typ: odstavec
+  de: |-
+    1. Que tous ceulx qui ont accoustumé par cy-devant tenir ouvrouer et besongner dudit mestier demourront maistres et joyront des privilleiges et franchises dudit mestier, sanz ce qu'il soyent tenus faire aulcun chef d'euvre ne paier aucune chose au Roy, ne à la confrairie, pourveu qu'ils seront à ce souffisans, et tenus dedans quinze jours après la publicacion de ces presentes ordonnances eulx venir faire enregistrer ou Chastelet de Paris et faire le serement de bien et loyaulment tenir et garder lesdites ordonnances, sur peine d'estre forcloz et privez de ladite faculté.
+  cs: |-
+    1. Že všichni, kdo dosud vedli dílnu {ouvrouer} a pracovali v řečeném řemesle, zůstanou mistry a budou požívat výsad a svobod řečeného řemesla, aniž by museli zhotovit nějaký mistrovský kus {chef d'euvre} nebo cokoli platit králi či bratrstvu {confrairie}, budou-li k tomu způsobilí; a budou povinni do patnácti dnů po vyhlášení těchto nařízení {ordonnances} přijít se dát zapsat do pařížského Châteletu a přísahat, že řečená nařízení budou dobře a věrně zachovávat a dodržovat, pod trestem vyloučení a ztráty řečeného oprávnění.
+- typ: odstavec
+  de: |-
+    2(1). Item et ne pourront aucuns dudit mestier, après estre reçeus maistres, besongner dudit mestier comme maistres sinon qu'ils aient esté aprentifs oudit mestier l'espace de quatre ans en ceste Ville de Paris ou autre ville jurée, dont ils en soient deuement apparu; et ce fait, experimentez et fait chef d'euvre en la manière qu'il s'ensuyt, c'est assavoir, retort en trois fils six ou huit livres de laines pour faire chesne à tapissier, et six livres de sayettes en deux fils à faire rubans, franges et ceintures, et six livres de lin de Paris pour couldre; et ce fait, rapportez souffisans par les jurez et gardes dudit mestier et en paiant vingt sols parisis au Roy et à la confrairie dudit mestier soixante sols parisis.
+  cs: |-
+    2(1). Dále, nikdo z řečeného řemesla nesmí ani po přijetí za mistra pracovat v řečeném řemesle jako mistr, pokud nebyl v řečeném řemesle učněm {aprentifs} po dobu čtyř let v tomto městě Paříži nebo v jiném přísežném městě {ville jurée}, což musí řádně doložit; a poté [teprve], když bude vyzkoušen a zhotoví mistrovský kus tímto způsobem, totiž skane {retort} do tří nití šest nebo osm liber {livres} vlny na tapisérskou osnovu {chesne à tapissier}, šest liber sajety {sayettes} do dvou nití na stuhy, třásně a pásky {ceintures} a šest liber pařížského lnu na šití; a když jej poté přísežní a strážci {jurez et gardes} řečeného řemesla shledají způsobilým a zaplatí dvacet pařížských sou {sols parisis} králi a šedesát pařížských sou bratrstvu řečeného řemesla.
+- typ: odstavec
+  de: |-
+    10. Item aussi les maistres dudit mestier pourront vendre tous fils tant blanc que escreu sans tainture; et, en ce faisant, le Roy nostredit Seigneur, la chose publique et ledit mestier y auront prouffit.
+  cs: |-
+    10. Dále budou mistři řečeného řemesla také smět prodávat všechny nitě, bílé i režné {escreu}, bez barvení; a z toho bude mít král, náš řečený pán, obecné blaho i řečené řemeslo prospěch.
+- typ: odstavec
+  de: |-
+    En tesmoing de ce, nous avons fait meetre à ces lettres le seel de ladite prevosté de Paris. Ce fut fait le mercredy XXVIIe jour de mars, l'an mil quatre cens quatre vins douze, avant Pasques.
+  cs: |-
+    Na svědectví toho jsme dali k této listině připojit pečeť řečeného pařížského prévôtství. Dáno ve středu 27. dne března léta tisícího čtyřstého devadesátého druhého, před Velikonocemi.[^1]
+- typ: odstavec
+  de: (1) 3. Deux apprentis par atelier pour un service de quatre ans.
+  cs: (1) 3. V jedné dílně dva učni {apprentis}, na čtyřletou službu.
+- typ: odstavec
+  de: 4. Défense d'engager les apprentis ou valets d'un autre maître.
+  cs: 4. Zákaz najímat učně nebo pacholky {valets} jiného mistra.
+- typ: odstavec
+  de: |-
+    5. Les fils de maîtres jouiront de la maîtrise, sans chef-d'œuvre et sans droits, après leurs quatre ans d'apprentissage.
+  cs: |-
+    5. Mistrovští synové získají po svých čtyřech letech učení mistrovské právo {maîtrise} bez mistrovského kusu a bez poplatků.
+- typ: odstavec
+  de: 6. Les maîtres n'auront qu'un atelier et un moulin à retordre.
+  cs: 6. Mistři smějí mít jen jednu dílnu a jeden skací mlýnek {moulin à retordre}.
+- typ: odstavec
+  de: 7. La journée de travail commencera à 4 heures en été, à 5 heures en hiver et finira à 8 heures.
+  cs: 7. Pracovní den začne ve 4 hodiny v létě, v 5 hodin v zimě a skončí v 8 hodin.
+- typ: odstavec
+  de: 8. Les fils teints ou à teindre devront être bien retors.
+  cs: 8. Nitě barvené nebo určené k barvení musí být dobře skané.
+- typ: odstavec
+  de: 9. Deux gardes et jurés pour le métier.
+  cs: 9. Řemeslo bude mít dva strážce a přísežné.
+poznamky:
+- n: 1
+  text: 'Datováno podle starého stylu, kdy rok začínal o Velikonocích: středa 27. března „1492 před Velikonocemi“ odpovídá podle dnešního počítání 27. březnu 1493 (Velikonoce připadly toho roku na 7. dubna); proto edice listinu řadí k roku 1493.'

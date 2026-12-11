@@ -1,0 +1,67 @@
+id: '377'
+list: '377'
+strana: recto
+sken: 403
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    les antiennes ordonnances et, pour la faulte par luy commise, payer vingt sols parisis d'amende.
+  cs: |-
+    starých nařízení a za provinění, kterého se dopustil, zaplatit pokutu {amende} dvacet pařížských sou {sols parisis}.
+- typ: odstavec
+  de: |-
+    15. Item, s'il se trouve que aulcun desdits maistres pelletiers eust achepté marchandise de pelleterie d'un marchant forain, il sera tenu en feire part à la communaulté et, pour cest effect, le feire assavoir par le clerc dudit estat ausdits maistres qui pourront en demander leur lot dans trois jours après ladicte denonciacion faicte, sinon et à faulte de ce, lesdits trois jours passez, sera et demeurera ladite marchandise au maistre qui aura icelle acheptée, sans que lesdits maistres soient reçeus au paraprès en demander aucun lotissement d'icelle.
+  cs: |-
+    15. Dále, zjistí-li se, že některý z řečených mistrů kožešníků {maistres pelletiers} koupil kožešnické zboží od přespolního kupce {marchant forain}, bude povinen se o ně rozdělit s cechem {communaulté} a za tím účelem to dát skrze písaře {clerc} řečeného stavu {estat} vědět řečeným mistrům, kteří si mohou svůj díl {lot} vyžádat do tří dnů po řečeném oznámení; jinak, nestane-li se tak, zůstane řečené zboží po uplynutí řečených tří dnů mistrovi, který je koupil, a řečení mistři již potom nemohou žádat žádné jeho rozdělení {lotissement}.
+- typ: odstavec
+  de: |-
+    16. Item, qu'aulcun desdits marchans pelletiers ne pourra fourer aucuns mancherons (1) pour les merciers du Pallais et aultres, à peine de confiscation de la marchandise dont il se trouveroit saisy, qui luy auroit esté baillée par ledict mercier, et de six escuz d'amende.
+  cs: |-
+    16. Dále, že žádný z řečených obchodníků kožešníků nesmí podšívat kožešinou žádné rukávky {mancherons} (1) pro galanteristy z Paláce {merciers du Pallais} ani pro jiné, pod trestem zabavení zboží, které by u něho bylo nalezeno a které by mu řečený galanterista dal, a pokuty šesti écu {escuz}.
+- typ: odstavec
+  de: |-
+    17. Item, ne pourront semblablement lesdits maistres fourrer et travailler pour aucun frippier, sur pareille et semblable peyne.
+  cs: |-
+    17. Dále, řečení mistři rovněž nesmějí podšívat kožešinou a pracovat pro žádného vetešníka {frippier}, pod stejným a podobným trestem.
+- typ: odstavec
+  de: |-
+    18. Item, que nul marchant forain ne pourra achepter, tant en cestedicte Ville que banlieue, marchandise foraine d'aultre marchant forain, sur peine de confiscation de ladite marchandise qu'il auroit acheptée et de six escus d'amende.
+  cs: |-
+    18. Dále, že žádný přespolní kupec nesmí v tomto řečeném městě ani v jeho okolí {banlieue} kupovat přespolní zboží od jiného přespolního kupce, pod trestem zabavení {confiscation} zboží, které by koupil, a pokuty šesti écu.
+- typ: odstavec
+  de: |-
+    19. Item, que nul ne pourra achepter, vendre ne debiter marchandise de pelleterie, tant en cestedicte Ville que faulxbourgs, s'il n'est maistre pelletier haulbanier.
+  cs: |-
+    19. Dále, že nikdo nesmí v tomto řečeném městě ani na předměstích kupovat, prodávat ani rozprodávat kožešnické zboží, není-li mistrem kožešníkem haubanířem {pelletier haulbanier}.
+- typ: odstavec
+  de: |-
+    20. Item, seront tenuz lesdits maistres venir au mandement des gardes pour adviser des affaires de ladicte communaulté toutes et quantesfois qu'ils en auront esté advertiz par le clerc dudict estat et mestier, à peine de vingt solz parisis d'amende payables par celluy qui ne s'y seroit trouvé sans excuse legitime.
+  cs: |-
+    20. Dále, řečení mistři budou povinni přijít na předvolání přísežných {gardes}, aby se radili o záležitostech řečeného cechu, kdykoli o tom budou zpraveni písařem řečeného stavu a řemesla, pod pokutou dvaceti pařížských sou, kterou zaplatí ten, kdo by se nedostavil bez řádné omluvy.
+- typ: odstavec
+  de: |-
+    21. Item, ne pourront lesditz marchans pelletiers-foureurs feire aucuns courtaiges ny faulx adveuz, pour raison desdictes marchandises, en peine de diz escuz d'amende (2).
+  cs: |-
+    21. Dále, řečení obchodníci kožešníci podšívači {marchans pelletiers-foureurs} nesmějí s řečeným zbožím provozovat žádné zprostředkování {courtaiges} ani falešné krytí {faulx adveuz}[^1], pod pokutou deseti écu (2).
+- typ: odstavec
+  de: |-
+    Henry, par la grace de Dieu, Roy de France et de Polongne..... Donné à Saint Germain en Laye, au mois de novembre, l'an de grace mil cinq cent quatre vingt six et de nostre règne le treiziesme.
+  cs: |-
+    Jindřich, z Boží milosti král Francie a Polska….. Dáno v Saint-Germain-en-Laye v měsíci listopadu léta Páně tisícího pětistého osmdesátého šestého, našeho panování třináctého.
+- typ: odstavec
+  de: (1) Var. de X1a, manchons.
+  cs: (1) Varianta rukopisu X1a – manchons (rukávníky).
+- typ: odstavec
+  de: |-
+    (2) Suivent les noms des pelletiers assemblés «sous les charniers de l'eglise des Billettes» qui ont assisté à la lecture des 21 articles par les notaires.
+  cs: |-
+    (2) Následují jména kožešníků shromážděných „v ambitu kostela Billettes“ {charniers de l'eglise des Billettes}, kteří byli přítomni, když notáři četli 21 článků.
+- typ: odstavec
+  de: Au Livre noir, les lettres de Henri III ne sont pas transcrites.
+  cs: V Livre noir není listina Jindřicha III. přepsána.
+poznamky:
+- n: 1
+  text: 'Zprostředkování (courtage) – obchod na cizí účet za provizi; „falešné krytí“ (faux aveu) – propůjčení vlastního jména nebo mistrovského práva k obchodu, který ve skutečnosti provozuje někdo nepovolaný.'

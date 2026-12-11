@@ -1,0 +1,73 @@
+id: 085
+list: '85'
+strana: recto
+sken: 111
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: mestier, en nostredite Ville de Paris, s'il n'a premièrement esté visité, experimenté, trouvé et rapporté souffisant par lesditz jurez, sur peine de vint solz parisis d'amende à appliquer moitié à Nous et l'autre moitié auxdits jurez et à la confrairie dudit mestier(1).
+  cs: v našem řečeném městě Paříži, pokud nebyl nejprve prohlédnut, vyzkoušen, shledán a řečenými přísežnými {jurez} ohlášen jako způsobilý, pod pokutou {amende} dvaceti pařížských sou {solz parisis}, jež připadne z poloviny Nám a z druhé poloviny řečeným přísežným a bratrstvu {confrairie} řečeného řemesla {mestier}(1).
+- typ: odstavec
+  de: 2. Item, et pour ce que plusieurs s'efforcent de faire hunes, chableaux et autres cordaiges servans à rivière moings que souffisans et ne craignent encourir la peine en tel cas introduicte, par ce quelle n'est que de dix sols parisis, Nous avons icelle peine de dix sols parisis augmentée et creue à la somme de quarante sols parisis à appliquer moictié à Nous et l'autre moitié auxdits jurez, à la confrairie et pour supporter les affaires dudit mestier.
+  cs: 2. Dále, protože se mnozí odvažují vyrábět lana hunes, chableaux a jiné provazy sloužící na řece v nedostatečné jakosti a nebojí se propadnout trestu pro takový případ zavedenému, neboť činí jen deset pařížských sou, zvýšili a rozmnožili jsme tento trest deseti pařížských sou na částku čtyřiceti pařížských sou, jež připadne z poloviny Nám a z druhé poloviny řečeným přísežným, bratrstvu a na úhradu potřeb řečeného řemesla.
+- typ: odstavec
+  de: 3(2). Item, deffendons à tous que lesdits jurez en faisant leurs visitations ne
+  cs: 3(2). Dále zakazujeme všem, aby řečení přísežní při svých prohlídkách {visitations} byli
+- typ: odstavec
+  de: (1) Ces articles se trouvent au folio 66 v°.
+  cs: (1) Tyto články se nacházejí na foliu 66 v°.
+- typ: odstavec
+  de: '(2) Les lettres de Louis XI contiennent les vidimus de lettres : 1° de Villiers de L''Isle-Adam, 8 février 1463; 2° de Robert d''Estouteville, 16 décembre 1448; 3° de Jehan de Folleville, 17 janvier 1395.'
+  cs: '(2) Listina Ludvíka XI. obsahuje vidimusy {vidimus} listin: 1° Villierse de L''Isle-Adam z 8. února 1463; 2° Roberta d''Estouteville z 16. prosince 1448; 3° Jehana de Folleville ze 17. ledna 1395.'
+- typ: odstavec
+  de: 1484, août. — Lettres patentes de Charles VIII confirmant aux cordiers les statuts du 17 janvier 1395 et du 24 juin 1467. (Arch. nat., Bannières, 2e vol., Y 8, fol. 94. — Coll. Lamoignon, t. V, fol. 62.)
+  cs: 1484, srpen. — Patentní listina {lettres patentes} Karla VIII., jíž potvrzuje provazníkům {cordiers} stanovy {statuts} ze 17. ledna 1395 a z 24. června 1467. (Arch. nat., Bannières, 2e vol., Y 8, fol. 94. — Coll. Lamoignon, t. V, fol. 62.)
+- typ: odstavec
+  de: 1519, juillet. — Lettres patentes de François Ier confirmant purement et simplement les statuts des cordiers. (Bannières, Y 8, fol. 94. — Coll. Lamoignon, t. V, fol. 757.)
+  cs: 1519, červenec. — Patentní listina Františka I. potvrzující prostě a bez výhrad stanovy provazníků. (Bannières, Y 8, fol. 94. — Coll. Lamoignon, t. V, fol. 757.)
+- typ: odstavec
+  de: 1548, février. — Lettres patentes de Henri II confirmant les règlements des cordiers. (Coll. Lamoignon, t. VII, fol. 151, d'après le 4e vol. des Bannières, perdu.)
+  cs: 1548, únor. — Patentní listina Jindřicha II. potvrzující řády {règlements} provazníků. (Coll. Lamoignon, t. VII, fol. 151, d'après le 4e vol. des Bannières, perdu.)
+- typ: odstavec
+  de: 1601, décembre. — Lettres patentes de Henri IV confirmant les statuts des cordiers accordés par les Rois ses prédécesseurs et deux jugements rendus par le prévôt de Paris, interdisant aux métiers la fabrication ou la vente des cordes, sans les décharger à la halle et les faire visiter par les jurés cordiers. (4e vol. de Henri IV, X1a 8650, fol. 408. — Coll. Lamoignon, t. X, fol. 255.)
+  cs: 1601, prosinec. — Patentní listina Jindřicha IV. potvrzující stanovy provazníků, udělené králi, jeho předchůdci, a dva rozsudky vydané pařížským prévôtem {prévôt de Paris}, které [jiným] řemeslům zakazují vyrábět nebo prodávat provazy, aniž by je složila v tržnici {halle} a dala prohlédnout přísežným provazníkům. (4e vol. de Henri IV, X1a 8650, fol. 408. — Coll. Lamoignon, t. X, fol. 255.)
+- typ: odstavec
+  de: 1624, janvier. — Lettres patentes de Louis XIII confirmant les privilèges précédents. (Coll. Lamoignon, t. XI, fol. 101, d'après un Registre du cardinal de Gesvres.)
+  cs: 1624, leden. — Patentní listina Ludvíka XIII. potvrzující předchozí výsady. (Coll. Lamoignon, t. XI, fol. 101, d'après un Registre du cardinal de Gesvres.)
+- typ: odstavec
+  de: '1692, 12 janvier. — Déclaration du Roi sur les cordiers-criniers : « Louis..... unissons à la communauté des maistres cordiers les offices de leurs jurés, en payant par elle la somme de quinze cens livres; permettons aux jurés de porter à la Monnoye l''argenterie de ladite communauté et d''emprunter le seurplus, de lever cinq sols en plus par visite, par maitre de chef d''œuvre soixante livres, par fils de maitre dix livres, enfin de recevoir deux maitres sans qualité au prix de trois cens livres. » (Ordonn., 32e vol. de Louis XIV, X1a 8686, fol. 184. — Coll. Lamoignon, t. XVIII, fol. 544.)'
+  cs: '1692, 12. ledna. — Královská deklarace o provaznících-žíněnících {cordiers-criniers}: „Ludvík….. připojujeme k cechu {communauté} mistrů provazníků úřady jejich přísežných, zaplatí-li [cech] částku tisíc pět set liber {livres}; dovolujeme přísežným odvést do mincovny stříbro řečeného cechu a zbytek si vypůjčit, vybírat o pět sou více za každou prohlídku, od mistra s mistrovským kusem {chef d''œuvre} šedesát liber, od mistrova syna deset liber, a konečně přijmout dva mistry bez kvalifikace {sans qualité} za cenu tří set liber.“ (Ordonn., 32e vol. de Louis XIV, X1a 8686, fol. 184. — Coll. Lamoignon, t. XVIII, fol. 544.)'
+- typ: odstavec
+  de: 1706, 12 janvier. — Déclaration du Roi unissant l'office de trésoriers-payeurs à la communauté des cordiers-criniers, avec la confirmation d'hérédité des auditeurs des comptes, avec droits royaux et 30 livres de gages par an, pour la somme de 1,500 livres, plus 150 pour les deux sols pour livre.
+  cs: 1706, 12. ledna. — Královská deklarace připojující k cechu provazníků-žíněníků úřad pokladníků-výplatců {trésoriers-payeurs} s potvrzením dědičnosti [úřadu] revizorů účtů {auditeurs des comptes}, s královskými právy a 30 librami služného ročně, za částku 1 500 liber a k tomu 150 za dva sou z libry.[^1]
+- typ: odstavec
+  de: 1. On payera pour brevet 6 livres de droit fixe, plus 1 livre par juré.
+  cs: 1. Za učební smlouvu {brevet} se zaplatí pevný poplatek 6 liber a k tomu 1 libra každému přísežnému.
+- typ: odstavec
+  de: 2. Les aspirants, par chef-d'œuvre, payeront 50 livres en sus des 60 livres de 1692, 3 livres par juré, 30 sols par ancien et 15 sols par modernes et jeunes (2 de chaque), 3 livres pour le clerc et pour droits de lettre.
+  cs: 2. Uchazeči {aspirants} s mistrovským kusem zaplatí 50 liber navíc k 60 librám z roku 1692, 3 libry každému přísežnému, 30 sou každému staršímu {ancien} a 15 sou středním a mladým mistrům {modernes et jeunes} (po dvou z každé skupiny), 3 libry písaři a za poplatky za listinu.[^2]
+- typ: odstavec
+  de: 3. Les fils de maîtres payeront 10 livres et moitié de tous ces droits.
+  cs: 3. Synové mistrů zaplatí 10 liber a polovinu všech těchto poplatků.
+- typ: odstavec
+  de: 4. Les marchandises foraines payeront aux halles 2 sols 6 deniers par douzaine de cordes à puits, 15 sols par milliers de gros chanvre, cordages, etc.
+  cs: 4. Přespolní {foraines} zboží zaplatí v tržnicích 2 sou 6 denárů {deniers} z tuctu studničních provazů, 15 sou z tisíce [liber] hrubého konopí, lan atd.
+- typ: odstavec
+  de: 5. Visites des jurés dans les faubourgs.
+  cs: 5. Prohlídky přísežných na předměstích.
+- typ: odstavec
+  de: 6. Exécution des règlements.
+  cs: 6. Dodržování řádů.
+- typ: odstavec
+  de: (Coll. Delamare, fr. 21793, fol. 183. — Coll. Lamoignon, t. XXIII, fol. 28, d'après le Recueil de 1743.)
+  cs: (Coll. Delamare, fr. 21793, fol. 183. — Coll. Lamoignon, t. XXIII, fol. 28, d'après le Recueil de 1743.)
+- typ: odstavec
+  de: 1731, 8 juin. — Sentence de police qui ordonne que toute marchandise de chanvre en paquet au-dessus de 20 livres devra passer par les halles et être visitée par les jurés cordiers-criniers, sans que les filassiers-liniers aient le même droit. (Collection
+  cs: 1731, 8. června. — Policejní rozhodnutí {sentence de police}, které nařizuje, že veškeré konopí v balících těžších než 20 liber musí projít tržnicemi a být prohlédnuto přísežnými provazníky-žíněníky, aniž by obchodníci s přadivem a lnáři {filassiers-liniers} měli totéž právo. (Collection
+poznamky:
+- n: 1
+  text: '„Dva sou z libry“ (deux sols pour livre) – přirážka 10 % k vyměřené částce, kterou král vybíral navíc (1 libra = 20 sou); 150 liber je tedy desetina z 1 500 liber. Poznámka pod čarou (2) se soupisem dalších aktů pokračuje na následující straně.'
+- n: 2
+  text: 'Anciens, modernes, jeunes – tři skupiny mistrů v cechu 17.–18. století: starší (bývalí přísežní), střední (mistři s delší praxí, kteří ještě nebyli přísežnými) a mladí (nedávno přijatí mistři); jejich zástupci byli přítomni přijímání nových mistrů a dostávali za to poplatek.'

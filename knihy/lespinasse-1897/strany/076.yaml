@@ -1,0 +1,82 @@
+id: '076'
+list: '76'
+strana: verso
+sken: 102
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    neufs, fil blanc et jaune, et generalement toutes autres sortes de toilles et de marchandises faites, tant chemises que calleçons, rabats et autres manufacturées concernant ledit estat, pour la commodité et soulagement du public; et deffenses estre faites à toutes personnes d'en vendre et exposer en vente, sur peine de confiscation (1).
+  cs: |-
+    nová, bílou i žlutou přízi a vůbec všechny ostatní druhy plátna {toilles} a hotového zboží, jak košile {chemises}, tak spodky {calleçons}, ploché límce {rabats} a jiné výrobky týkající se řečeného stavu {estat}, pro pohodlí a úlevu veřejnosti; a všem [ostatním] osobám budiž zakázáno je prodávat a vystavovat na prodej, pod trestem zabavení (1).
+- typ: odstavec
+  de: |-
+    21. Item, que nuls marchands forains ne pourront vendre toilles qui ne soient bonnes, loyales et marchandes, et seront lesdites toilles egales aux deux lisières et mitan et ne seront rompues, tirées, appointées ni mixtionnées, sur peine, par chacune faute de contravention, de quarante livres parisis d'amende, moitié au Roy et l'autre moitié auxdites jurées et gardes; et au cas que lesdites toilles fussent vendeues, l'acheteur ne sera tenu de les prendre, s'il ne luy plaist, avant que le rabais ait esté fait par lesdites maistresses jurées et gardes pour le dechet et non valeur (2).
+  cs: |-
+    21. Dále, žádní přespolní obchodníci {marchands forains} nesmějí prodávat plátno, které by nebylo dobré, poctivé a obchodní jakosti; řečené plátno musí být stejné na obou okrajích {lisières} i uprostřed a nesmí být přetržené, natahované, sešívané ani smíšené {rompues, tirées, appointées, mixtionnées}, pod pokutou {amende} čtyřiceti pařížských liber {livres parisis} za každou vadu a přestupek, z poloviny králi a z druhé poloviny řečeným přísežným a strážkyním {jurées et gardes}; a kdyby takové plátno bylo prodáno, kupec není povinen je převzít, nechce-li, dokud mu řečené přísežné mistrové a strážkyně nesníží cenu o úbytek a znehodnocení (2).
+- typ: odstavec
+  de: |-
+    25. Item, pour la conservation des ordonnances dudit estat et marchandises susdites, en consequence des arrests du Parlement de Paris des cinquiesme jour de may 1642, seront par chacun an esleues deux marchandes maistresses dudit estat, l'une femme et l'autre fille, pour estre jurées et gardes et en exercer la charge deux ans, sans qu'aucun mary desdites marchandes maistresses puisse estre eleu ni appellé à ladite jurande, à peine d'estre les maistresses qui auront fait l'election d'aucuns desdits marys à ladite jurande ou brigué, icelles decheues et privées de leur maistrise, lesquelles deux jurées feront le serment par devant le procureur du Roy audit Chastellet de bien et deuement vacquer aux visitations et faire garder les privilleiges dudit estat, et faire observer les statuts et ordonnances d'iceluy contenues cy-dessus et de tout en faire rapport contre les contrevenans.
+  cs: |-
+    25. Dále, k zachování nařízení {ordonnances} řečeného stavu a výše řečeného obchodu budou na základě nálezů pařížského parlamentu z pátého dne května 1642[^1] každý rok zvoleny dvě obchodnice a mistrové {marchandes maistresses} řečeného stavu, jedna vdaná žena a druhá svobodná dívka, za přísežné a strážkyně a budou tento úřad vykonávat dva roky; žádný manžel řečených obchodnic a mistrových nesmí být zvolen ani povolán do řečeného úřadu přísežných {jurande}, pod trestem, že mistrové, které by některého z řečených manželů do tohoto úřadu zvolily nebo o to usilovaly, budou zbaveny svého mistrovství {maistrise}; tyto dvě přísežné složí před královským prokurátorem {procureur du Roy} při řečeném Châteletu přísahu, že budou řádně a náležitě konat prohlídky {visitations}, dbát na zachování výsad řečeného stavu a na dodržování jeho stanov a nařízení obsažených výše a že o všem podají hlášení proti přestupnicím.
+- typ: odstavec
+  de: |-
+    Louis, par la grace de Dieu, Roy de France et de Navarre..... desirant l'ordre du public estre estroitement gardé et observé, après avoir fait voir en nostre
+  cs: |-
+    Ludvík, z Boží milosti král Francie a Navarry… Chtějíce, aby veřejný pořádek byl přísně zachováván a dodržován, poté co jsme v naší
+- typ: odstavec
+  de: (1) 7. Les maîtresses pourront acheter leurs toiles partout où l'on en fabrique.
+  cs: (1) 7. Mistrové {maîtresses} smějí kupovat plátno všude, kde se vyrábí.
+- typ: odstavec
+  de: 8. Ni elles ni leurs maris n'exerceront d'autre état en même temps.
+  cs: 8. Ony ani jejich manželé nebudou zároveň provozovat jinou živnost.
+- typ: odstavec
+  de: 9. Les maris ne seront ni courtiers ni auneurs de toiles; ceux-ci ne parleront pas des cours des marchandises.
+  cs: 9. Manželé nebudou dohodci {courtiers} ani měřiči plátna {auneurs de toiles}; měřiči nebudou mluvit o cenách zboží.
+- typ: odstavec
+  de: 10. Ils ne recevront chez eux ni les forains ni leurs ballots.
+  cs: 10. Nebudou u sebe přijímat přespolní {forains} ani jejich žoky.
+- typ: odstavec
+  de: 11. On observera les chômages des fêtes.
+  cs: 11. Bude se dodržovat sváteční pracovní klid.
+- typ: odstavec
+  de: 12. Défense de s'associer avec des étrangers au métier pour la vente et pour le colportage, les affaires devant toutes être conclues à la halle.
+  cs: 12. Zákaz sdružovat se k prodeji a k podomnímu obchodu s osobami cizími řemeslu {métier}, neboť všechny obchody musí být uzavírány v tržnici.
+- typ: odstavec
+  de: 13. Les voitures des forains déchargeront à la halle aux toiles et non ailleurs.
+  cs: 13. Vozy přespolních budou skládat v tržnici s plátnem {halle aux toiles}, a nikde jinde.
+- typ: odstavec
+  de: 14. Si quelqu'un achetait hors la halle, il serait à l'amende.
+  cs: 14. Kdo by koupil mimo tržnici, propadne pokutě {amende}.
+- typ: odstavec
+  de: '15. Droits de hallage pour les toiles et fils : deux sols par charrette, douze deniers par charge.'
+  cs: '15. Tržné {hallage} z plátna a příze: dvě sou {sols} z káry, dvanáct denárů {deniers} z [koňského] nákladu.'
+- typ: odstavec
+  de: 16. Le hallier ne souffrira sous la halle aucun revendeur.
+  cs: 16. Správce tržnice {hallier} nestrpí pod tržnicí žádného překupníka {revendeur}.
+- typ: odstavec
+  de: 17. Les jurées visiteront la toilerie, lingerie et filerie dans les vingt-quatre heures de leur arrivée.
+  cs: 17. Přísežné {jurées} prohlédnou plátno, prádlo a přízi do dvaceti čtyř hodin od jejich přivezení.
+- typ: odstavec
+  de: 18. Défense aux forains de vendre en détail.
+  cs: 18. Přespolním se zakazuje prodávat v drobném.
+- typ: odstavec
+  de: 19. Ils ne vendront qu'aux marchés ordonnés et n'auront pas de facteurs.
+  cs: 19. Budou prodávat jen ve stanovené trhové dny a nebudou mít faktory {facteurs}.
+- typ: odstavec
+  de: 20. Ils remettront en garde au hallier les toiles non vendues aux marchés.
+  cs: 20. Plátno neprodané na trzích odevzdají do úschovy správci tržnice.
+- typ: odstavec
+  de: (2) 22. Les auneurs iront mesurer les toiles aux frais du vendeur.
+  cs: (2) 22. Měřiči budou chodit měřit plátno na náklady prodávajícího.
+- typ: odstavec
+  de: 23. Les crocheteurs et gagne-deniers n'entreront aux halles que sur la demande des marchands.
+  cs: 23. Nosiči {crocheteurs} a nádeníci {gagne-deniers} budou vstupovat do tržnic jen na žádost obchodníků.
+- typ: odstavec
+  de: 24. Les revendeurs ne pourront ni vendre aux halles, ni colporter des toiles en ville.
+  cs: 24. Překupníci nesmějí prodávat v tržnicích ani roznášet plátno po městě.
+poznamky:
+- n: 1
+  text: 'Datum v textu („des cinquiesme jour de may 1642“) neodpovídá soupisu aktů na s. 75, kde je nález z 5. května 1640 (manžel mistrové nesmí být zvolen strážcem) a nález z 2. prosince 1642 (volí se jedna vdaná žena a jedna dívka); článek zřejmě shrnuje oba nálezy.'

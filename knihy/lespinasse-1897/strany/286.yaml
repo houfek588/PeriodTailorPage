@@ -1,0 +1,67 @@
+id: '286'
+list: '286'
+strana: verso
+sken: 312
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: IV. 1578, mai.
+  cs: IV. 1578, květen.
+- typ: odstavec
+  de: |-
+    Statuts des chapeliers en 29 articles et lettres patentes de Henri III confirmatives.
+  cs: |-
+    Stanovy {statuts} kloboučníků {chapeliers} o 29 článcích a potvrzující patentní listina {lettres patentes} Jindřicha III.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre noir neuf, Y 6⁶, fol. 259. — Ordonn., 7e vol. de Henri III, X1a 8638, fol. 430. AD, XI, 12b. — Coll. Lamoignon, t. IX, fol. 191.
+  cs: |-
+    Arch. nat., Livre noir neuf, Y 6⁶, fol. 259. — Ordonn., 7e vol. de Henri III, X1a 8638, fol. 430. AD, XI, 12b. — Coll. Lamoignon, t. IX, fol. 191.
+- typ: odstavec
+  de: |-
+    Ce sont les poinctz et articles specifiés par le menu cy après transcriptz, lesquels est besoing entretenir et faire observer pour parvenir franchement en l'estat de maistre chappelier en ceste Ville de Paris :
+  cs: |-
+    Toto jsou body a články níže podrobně opsané, které je třeba dodržovat a dávat zachovávat, aby se dalo svobodně dosáhnout stavu mistra kloboučníka {maistre chappelier} v tomto městě Paříži:
+- typ: odstavec
+  de: |-
+    1. Que nul chappellier ne pourra venir à chef d'œuvre pour avoir et acquerir la maistrise et franchise d'icelluy mestier que auparavant il n'ayt esté apprenty cinq ans audict mestier, en ceste Ville de Paris, chez ung maistre dudict mestier, et qu'il apparoisse de son brevet d'apprentissaige, et qu'il n'ayt, après sondict apprentissaige faict et parfaict, servy ses maistres dudict mestier à Paris quatre ans et qu'il n'apparoisse de sa loyaulté et preud'honmye pour estre presenté quand il demandera place pour faire son chef d'oeuvre.
+  cs: |-
+    1. Žádný kloboučník nesmí přistoupit k mistrovskému kusu {chef d'œuvre}, aby získal a nabyl mistrovského práva {maistrise} a svobody {franchise} tohoto řemesla {mestier}, jestliže předtím nebyl pět let učněm {apprenty} v řečeném řemesle v tomto městě Paříži u mistra řečeného řemesla a nedoloží-li svou učební smlouvu {brevet d'apprentissaige}; a jestliže po vykonání a dokončení svého učení nesloužil svým mistrům řečeného řemesla v Paříži čtyři roky a nedoloží-li svou poctivost a bezúhonnost, aby mohl být představen, až bude žádat o místo ke zhotovení svého mistrovského kusu.
+- typ: odstavec
+  de: |-
+    2. Item, que nul ne pourra tenir ne lever ouvrouer ne avoir oustils en la Ville de Paris, s'il ne faict chef d'oeuvre en ladicte ville, bon et souffisant; assavoir, ung chappeau frizé d'une livre de maire layne(1), cardé, tondu, tainct et garny de veloux, et ung autre d'agnelin françois aussy d'une livre, cardé et arçonné, tainct et garny de veloux, et ung autre feustré leiger d'agnelin françois, tainct et couvert de veloux ou taffetas, lequel sera tenu les bastir, fouller, tondre, taindre et appareiller de toutz poinctz bien et deuement, et qu'il soit tel apporté à justice
+  cs: |-
+    2. Item, nikdo nesmí mít ani si zřídit dílnu {ouvrouer} ani mít nástroje v městě Paříži, nezhotoví-li v řečeném městě dobrý a dostatečný mistrovský kus, totiž jeden kadeřavý klobouk {chappeau frizé} z jedné libry nejjemnější vlny {maire layne}(1), mykaný, postřižený, barvený a obložený sametem {veloux}, další z francouzské jehněčí vlny {agnelin françois}, rovněž z jedné libry, mykaný a načechraný lukem {arçonné}, barvený a obložený sametem, a další lehký plstěný {feustré leiger} z francouzské jehněčí vlny, barvený a potažený sametem nebo taftem {taffetas}; [uchazeč] je povinen je sestavit {bastir}, uvalchovat, postřihnout, nabarvit a upravit ve všech bodech dobře a náležitě, a ať je [kus] za takový prohlášen před soudem[^1]
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et estal plus d'une douzaine de chapeaulx blancs pour esgouter.» (Arch. nat., Livre rouge neuf, Y 6⁴, fol. 80. — Coll. Lamoignon, t. VI, fol. 11.)
+  cs: |-
+    a stánek {estal} více než tucet bílých klobouků k okapání {esgouter}.“ (Arch. nat., Livre rouge neuf, Y 6⁴, fol. 80. — Coll. Lamoignon, t. VI, fol. 11.)[^2]
+- typ: odstavec
+  de: |-
+    1555, 28 juin. — Arrêt du Parlement sur les marchandises de chapellerie :
+  cs: |-
+    1555, 28. června. — Nález parlamentu {arrêt du Parlement} o kloboučnickém zboží:
+- typ: odstavec
+  de: |-
+    «La Cour..... ordonne que le statut qui porte que tous ceux qui ameneront à Paris aucunes denrées appartenantes audit mestier de chappelier ne pourront deslier les fardeaulx où sont lesdites denrées ni les vendre, sans appeler les jurés dudit mestier, pour icelles visiter..... et que lesdits marchans de ceste ville ne pourront deslier ni depacqueter leursdits fardeaulx, balles ou tonnes desdites marchandises, sans premièrement les denoncer aux jurés dudit mestier pour les visiter et trier la maulvaise d'avecq la bonne, suivant les statuts dudit mestier.» (Arch. nat., 2e cahier neuf, Y 85, fol. 85. — Collection Lamoignon, t. VII, fol. 572.)
+  cs: |-
+    „Soud {la Cour}..... nařizuje, že stanova, podle níž všichni, kdo přivezou do Paříže nějaké zboží náležející k řečenému kloboučnickému řemeslu, nesmějí rozvázat balíky {fardeaulx}, v nichž je řečené zboží, ani je prodávat, aniž by přivolali přísežné {jurés} řečeného řemesla, aby je prohlédli {visiter}..... a že řečení kupci tohoto města nesmějí rozvazovat ani rozbalovat své řečené balíky, žoky ani sudy s řečeným zbožím, aniž by je nejprve ohlásili přísežným řečeného řemesla, aby je prohlédli a oddělili špatné od dobrého, podle stanov řečeného řemesla.“ (Arch. nat., 2e cahier neuf, Y 85, fol. 85. — Collection Lamoignon, t. VII, fol. 572.)
+- typ: odstavec
+  de: |-
+    1569, 19 septembre. — Arrêt du Parlement sur l'élection des jurés chapeliers : «Ordonne que la forme ancienne ordonnée et prescrite par les statuts dudit mestier de chappelier pour et en l'election des maistres jurez d'iceluy mestier sera gardée et observée; et suivant icelle seront lesdits maistres jurez chapelliers esleus à la pluralité et au plus grand nombre de voix, sans acception de personne, ainsy qu'il a esté cy-devant ordonné tant pour le regart des maistres jurez bourreliers, pasticiers, fourbisseurs, batteurs d'or et argent en feuilles que autres mestiers de cestedite ville. (Arch. nat., Livre noir neuf, Y 6⁶, fol. 10. — Coll. Lamoignon, t. VIII, fol. 521.)
+  cs: |-
+    1569, 19. září. — Nález parlamentu o volbě přísežných kloboučníků: „Nařizuje, aby byla zachovávána a dodržována stará forma nařízená a předepsaná stanovami řečeného kloboučnického řemesla pro volbu přísežných mistrů {maistres jurez} tohoto řemesla; a podle ní budou řečení přísežní mistři kloboučníci voleni většinou a největším počtem hlasů bez ohledu na osobu, jak bylo dříve nařízeno jak u přísežných mistrů sedlářů {bourreliers}, paštikářů {pasticiers}, mečířů {fourbisseurs} a zlatotepců a stříbrotepců {batteurs d'or et argent en feuilles}, tak u jiných řemesel tohoto řečeného města. (Arch. nat., Livre noir neuf, Y 6⁶, fol. 10. — Coll. Lamoignon, t. VIII, fol. 521.)
+- typ: odstavec
+  de: |-
+    (1) Mère laine, désignant ainsi la première, celle de meilleure qualité.
+  cs: |-
+    (1) Mère laine (doslova „matka vlna“) – tak se označovala vlna prvního druhu, nejlepší jakosti.
+poznamky:
+- n: 1
+  text: '„Arçonner“ = čechrat (rozvolňovat) vlnu kloboučnickým lukem (arçon), jehož chvějící se tětiva vlákna rozprostře do stejnoměrné vrstvy; „bastir“ = sestavit z této vrstvy plstěné díly (bâtisse) a spojit je v kužel, který se pak valchuje. Článek pokračuje na s. 287.'
+- n: 2
+  text: 'Pokračování poznámky (1) ze s. 285 (rozhodnutí z 26. září 1521): klobouky se po barvení věšely před dílnou, aby okapaly a uschly. Slovo „fer-|meture“ je podle zásad edice celé na s. 285. Citát nálezu z roku 1569 nemá v tisku uzavírací uvozovky.'

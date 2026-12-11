@@ -1,0 +1,57 @@
+id: '178'
+list: '178'
+strana: verso
+sken: 204
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XII. TAILLEURS D'HABITS.
+  cs: TITUL XII. KREJČÍ.
+- typ: odstavec
+  de: De gueules aux ciseaux d'argent ouverts en sautoir (1).
+  cs: V červeném štítě stříbrné rozevřené nůžky {ciseaux} postavené do ondřejského kříže (1).[^1]
+- typ: odstavec
+  de: |-
+    Les métiers du vêtement ont formé plusieurs communautés d'ouvriers, établies dès le XIIIe siècle, d'après les spécialités de travail ou les noms des vêtements. Ce sont les conréeurs ou apprêteurs de robes, les tailleurs de robes, couturiers, doubletiers, pourpointiers, juponniers; les chaussiers ou chaussetiers, les braliers de fil, les bonnetiers et autres ouvriers en tricot; les fripiers ayant le droit de réparer et retoucher les vieux habits; enfin certains armuriers fabricants de cuissards et cottes de mailles, doublés d'étoffes et de molleton à disposer en manière d'habillement (2). Les conréeurs de robes ont disparu après les règlements donnés par le prévôt Jehan de Marle, en 1292, qui ouvrent notre série; ce texte est resté isolé, comme beaucoup d'autres, sans servir à une association spéciale (3). Le livre d'Étienne Boileau, la Taille de Paris de 1292 mentionnent accidentellement des conréeurs, en les appliquant à la préparation plutôt des cuirs que des étoffes (4).
+  cs: |-
+    Oděvní řemesla vytvořila několik cechů {communautés} řemeslníků, ustavených již ve 13. století podle pracovních specializací nebo podle názvů oděvů. Jsou to upravovači neboli apretéři rouch {conréeurs ou apprêteurs de robes}[^2], krejčí rouch {tailleurs de robes}, šiči {couturiers}[^3], kabátcáři {doubletiers}, kabátcáři {pourpointiers}[^4], jupkaři {juponniers}[^5]; nohavičkáři {chaussiers ou chaussetiers}, výrobci nitěných opasků na spodky {braliers de fil}[^6], čepičáři {bonnetiers} a jiní pletaři; vetešníci {fripiers}, kteří měli právo spravovat a přešívat staré oděvy; konečně někteří zbrojíři, kteří vyráběli stehenice {cuissards} a kroužkové košile {cottes de mailles} podšité látkami a moltonem {molleton} a upravené na způsob oděvu (2). Upravovači rouch zanikli po nařízeních, která vydal prévôt Jehan de Marle roku 1292 a jimiž naše řada [listin] začíná; tento text zůstal osamocený, jako mnoho jiných, a nesloužil žádnému zvláštnímu sdružení (3). Kniha Étienna Boileaua a Taille de Paris z roku 1292 zmiňují upravovače jen mimochodem, a to spíše v souvislosti s úpravou kůží než látek (4).
+- typ: odstavec
+  de: |-
+    Les couturiers, fréquemment cités dans les règlements et les procès, formaient une partie importante du métier, à titre d'ouvriers couseurs, le travail de la coupe étant fait par le maître tailleur; ils n'ont jamais constitué une communauté séparée, ni laissé aucune trace de règlements. Les doubletiers formaient au même titre une catégorie de valets tailleurs. Les chaussiers qui faisaient les hauts et les bas de chausses ont toujours été en dehors et ont fusionné, au XVIIe siècle, avec les drapiers. Quant aux pourpointiers confectionnant le vêtement court, à la mode au XIVe siècle, ils ont profité de leur spécialité pour s'affranchir des tailleurs dont ils étaient une fraction; mais, en somme, le métier des tailleurs domine toujours et ne perd aucun droit sur tous les genres de confections. Ils ont aussi gardé sous leur dépendance absolue le travail des couturières, comme nos grands couturiers d'aujourd'hui. C'est seulement en 1675,
+  cs: |-
+    Šiči, často zmiňovaní v nařízeních a soudních sporech, tvořili jakožto řemeslníci, kteří šili, významnou část řemesla {métier}, kdežto stříhání obstarával mistr krejčí {maître tailleur}; nikdy netvořili samostatný cech a nezanechali po sobě žádnou stopu stanov. Kabátcáři {doubletiers} tvořili rovněž jednu skupinu krejčovských pacholků {valets tailleurs}. Nohavičkáři {chaussiers}, kteří vyráběli horní i dolní nohavice {hauts et bas de chausses}[^7], stáli vždy mimo [krejčovské řemeslo] a v 17. století splynuli se soukeníky {drapiers}. Pokud jde o kabátcáře {pourpointiers}, kteří zhotovovali krátký oděv módní ve 14. století, využili své specializace k tomu, aby se vymanili z područí krejčích, jejichž součástí byli; celkově však krejčovské řemeslo vždy převládá a neztrácí žádné ze svých práv na všechny druhy oděvní výroby. Krejčí si také ponechali v naprosté závislosti na sobě práci švadlen {couturières}, podobně jako naši dnešní velcí módní krejčí. Teprve roku 1675,
+- typ: odstavec
+  de: (1) D'Hozier, Armorial, texte, t. XXV, fol. 322; Blasons, t. XXIII, fol. 164.
+  cs: (1) D'Hozier, Armorial, texte, t. XXV, fol. 322; Blasons, t. XXIII, fol. 164.
+- typ: odstavec
+  de: (2) Métiers de Paris, t. II, titre XIV, p. 313.
+  cs: (2) Métiers de Paris, t. II, titre XIV, p. 313.
+- typ: odstavec
+  de: |-
+    (3) Au XIVe siècle, dans une liste de métiers francs du guet, on cite les «conreeurs de robes vaires». (Bibl. nat., ms. fr. 11709, fol. 143.)
+  cs: |-
+    (3) Ve 14. století se v jednom seznamu řemesel osvobozených od noční stráže {francs du guet} uvádějí „conreeurs de robes vaires“ (upravovači rouch z popelčiny[^8]). (Bibl. nat., ms. fr. 11709, fol. 143.)
+- typ: odstavec
+  de: |-
+    (4) Les mots «conroi, conréeurs» s'employaient pour toutes sortes d'apprêts, d'où, plus tard, on forma les expressions «corroyage et corroyeurs» spécialement attribuées aux cuirs. Pour les métiers du vêtement, le registre de la Taille de Paris de 1292 porte: 6 braliers de fil, 61 chaussiers, 57 couturiers, 46 couturières, 124 tailleurs (d'habits), 15 tailleurs de robes, 6 chaperonniers.
+  cs: |-
+    (4) Slova „conroi, conréeurs“ se užívala pro nejrůznější úpravy {apprêts}, z čehož později vznikly výrazy „corroyage et corroyeurs“ (úprava kůží, koželuzi), vyhrazené výslovně pro kůže. Pro oděvní řemesla uvádí registr Taille de Paris z roku 1292: 6 výrobců nitěných opasků na spodky, 61 nohavičkářů, 57 šičů, 46 švadlen, 124 krejčích (oděvů) {tailleurs (d'habits)}, 15 krejčích rouch, 6 výrobců chaperonů {chaperonniers}.
+poznamky:
+- n: 1
+  text: Nad erbem je v tisku vyobrazen štít s rozevřenými zkříženými nůžkami (červeň je naznačena svislým šrafováním); samostatný výřez obrázku v edici není.
+- n: 2
+  text: Robe znamená ve středověkých pramenech celý oděv, zpravidla dlouhý a široký, složený z několika kusů (srov. s. 179); proto se v úvodu i v listinách překládá jako „roucho“. Conréeurs (od conroi, úprava) upravovali hotové látky nebo kožešiny.
+- n: 3
+  text: Couturiers – řemeslníci, kteří oděvy šili, kdežto střih obstarával mistr krejčí (tailleur, od tailler – stříhat). Kvůli tomuto rozlišení se v tomto titulu překládají jako „šiči“, ne „krejčí“.
+- n: 4
+  text: Doubletiers i pourpointiers zhotovovali kabátce (doublet, pourpoint – krátký přiléhavý, obvykle vycpávaný a prošívaný oděv mužů). Čeština pro oba názvy užívá „kabátcář“, proto je u nich uváděn původní termín.
+- n: 5
+  text: Jupon (gipon) byl ve 13.–14. století krátký přiléhavý, často vycpávaný kabátek, nikoli sukně jako v pozdější francouzštině; staročesky jupka, jopa.
+- n: 6
+  text: Braliers (braaliers) de fil vyráběli z nití pásky a opasky (braiel), jimiž se přidržovaly lněné spodky (braies).
+- n: 7
+  text: Hauts-de-chausses – horní část nohavic, později kalhoty; bas-de-chausses – dolní část nohavic, z níž se vyvinuly punčochy.
+- n: 8
+  text: Vair (popelčina) – vzácná kožešina z veverek se šedým hřbetem a bílým břichem, ve středověku hojně užívaná k podšívání a lemování rouch.

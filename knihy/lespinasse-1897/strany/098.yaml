@@ -1,0 +1,68 @@
+id: 098
+list: '98'
+strana: verso
+sken: 124
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et ordonnances et en adjoustant à iceulx et diminuant en autres, avons fait et ordonné les poins et articles qui s'ensuivent :
+  cs: |-
+    a nařízení, a k některým [článkům] přidávajíce a jiné zkracujíce, učinili a nařídili jsme body a články, které následují:
+- typ: odstavec
+  de: |-
+    1. Et premièrement, que ung chacun ouvrier expert et souffisant oudit mestier et marchandise de foullerie de draps, de bonne vie et renommée et tel rapporté, approuvé et tesmoingné prealablement par les jurez et preud'hommes doudit mestier, pardevant le prevost de Paris, pourra doresenavant lever et tenir ouvrouer et soy entremectre doudit mestier et marchandise de foulerie de draps à Paris, en paiant à la confrarie dudit mestier fondée en l'esglise Saint Pol à Paris, comme acoustumé a esté et est de tout temps, la somme de soixante sols parisis, pour une fois, pour soustenir icelle confrarie de messes, luminaire et autres affaires d'icelle.
+  cs: |-
+    1. Předně, že každý dělník {ouvrier} zkušený a způsobilý v řečeném řemesle {mestier} a obchodu valchování sukna {foullerie de draps}, dobrého života a pověsti, o němž to přísežní {jurez} a poctiví muži {preud'hommes} řečeného řemesla předem oznámí, schválí a dosvědčí před pařížským prévôtem {prevost de Paris}, smí napříště v Paříži zřídit a vést dílnu {ouvrouer} a provozovat řečené řemeslo a obchod valchování sukna, zaplatí-li bratrstvu {confrarie} řečeného řemesla, založenému v pařížském kostele Saint-Paul, jak bylo a je odedávna zvykem, jednou provždy částku šedesáti pařížských sou {sols parisis} na podporu tohoto bratrstva, totiž na mše, světla a jiné jeho potřeby.
+- typ: odstavec
+  de: |-
+    2. Item, nul ne sera et ne pourra estre reçeu ne passé maistre oudit mestier ne tenir ouvrouer d'icellui, se premièrement il n'appert qu'il soit quicte de service et qu'il ait achevé et parfait son temps d'apprentissaige.
+  cs: |-
+    2. Item, nikdo nebude a nesmí být přijat ani uznán za mistra {maistre} v řečeném řemesle ani v něm vést dílnu, pokud se nejprve neprokáže, že je prost služby a že dokončil a vyplnil svou učňovskou dobu {apprentissaige}.
+- typ: odstavec
+  de: |-
+    3. Item, tous fils de maistres nez en loyal mariage, qui auront hanté, suivy et continué le mestier et marchandise, pourront lever et tenir ouvrouer dudit mestier et marchandise touteffois que bon leur semblera, en paiant seullement vingt sols parisis à la confrarie du dit mestier et faisant serement par devers le prevost de Paris de garder les ordonnances dudit mestier.
+  cs: |-
+    3. Item, všichni synové mistrů zrození v řádném manželství, kteří řemeslo a obchod pěstovali, provozovali a vytrvali v něm, smějí zřídit a vést dílnu řečeného řemesla a obchodu, kdykoli se jim zlíbí, zaplatí-li bratrstvu řečeného řemesla jen dvacet pařížských sou a odpřisáhnou-li před pařížským prévôtem, že budou zachovávat nařízení {ordonnances} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    4. Item, ung chascun maistre dudit mestier pourra avoir et tenir avecques lui deux apprentiz dudit mestier et non plus, avec son fils ou frère, s'aucun en a, né en loial mariage, et chacun d'iceulx apprentiz à trois ans de service du moins, sur peine de quarante sols parisis d'amende à appliquer la moictié au Roy, nostre Sire, le quart à la confrairie dudit mestier et l'autre quart aux jurez (1).
+  cs: |-
+    4. Item, každý mistr řečeného řemesla smí mít a držet u sebe dva učně {apprentiz} řečeného řemesla a ne víc, kromě svého syna nebo bratra zrozeného v řádném manželství, má-li jakého, a každého z těchto učňů nejméně na tři roky služby, pod pokutou {amende} čtyřiceti pařížských sou, z níž připadne polovina králi, našemu pánu, čtvrtina bratrstvu řečeného řemesla a druhá čtvrtina přísežným (1).
+- typ: odstavec
+  de: |-
+    10. Item, tous ouvriers estrangers à la Ville de Paris qui vouldront ouvrer et besongner dudit mestier en icelle, avant qu'ils puissent ouvrer, seront tenuz paier à ladicte confrarie, pour leur entrée, dix sols parisis et non plus; et se les jurez ou maistres dudit mestier exigent d'iceulx varlez plus grant somme, soubz umbre de bienvenue ou autrement, seront contraints à restituer partie et paier dix sols parisis d'amende au Roy.
+  cs: |-
+    10. Item, všichni dělníci cizí v městě Paříži, kteří by v něm chtěli pracovat a konat práci řečeného řemesla, jsou povinni, dříve než smějí pracovat, zaplatit řečenému bratrstvu za svůj vstup deset pařížských sou a ne víc; a kdyby přísežní nebo mistři řečeného řemesla od těchto pacholků {varlez} vymáhali vyšší částku, pod záminkou uvítání nebo jinak, budou donuceni přeplatek vrátit a zaplatit králi deset pařížských sou pokuty.
+- typ: odstavec
+  de: |-
+    11. Item, se aucuns foulons veulent avoir aucuns ouvriers pour ouvrer en leur hostel seront tenuz iceulx aler prendre et louer en la place des foulons devant Saint-Gervais, comme acoustumé a esté et est de tout temps, ouquel lieu lesdiz ouvriers qui vouldront gaigner oudit mestier seront tenuz aler le lundi à matin,
+  cs: |-
+    11. Item, chtějí-li někteří valcháři {foulons} mít dělníky k práci ve svém domě, jsou povinni jít si je vybrat a najmout na náměstí valchářů před kostelem Saint-Gervais, jak bylo a je odedávna zvykem; na toto místo jsou řečení dělníci, kteří by se chtěli v řečeném řemesle živit, povinni přijít v pondělí ráno
+- typ: odstavec
+  de: |-
+    (1) 5. L'apprenti prêtera serment et payera un seul droit de 10 sols à la confrérie.
+  cs: |-
+    (1) 5. Učeň složí přísahu a zaplatí bratrstvu {confrérie} jediný poplatek 10 sou.
+- typ: odstavec
+  de: |-
+    6. L'apprenti qui s'enfuit ne reprendra son travail qu'après avoir satisfait à son service.
+  cs: |-
+    6. Učeň, který uteče, smí práci znovu nastoupit teprve tehdy, až dostojí své službě.
+- typ: odstavec
+  de: |-
+    7. Après deux mois d'absence, l'apprenti qui aura satisfait son maître, pourra reprendre du travail chez un autre, pour conserver ses droits.
+  cs: |-
+    7. Po dvou měsících nepřítomnosti smí učeň, který se se svým mistrem vyrovnal, znovu nastoupit do práce u jiného, aby si zachoval svá práva.
+- typ: odstavec
+  de: |-
+    8. L'ouvrier, pour être employé, devra avoir de bonnes mœurs et posséder des objets pour une valeur de 4 sols (art. de Boileau).
+  cs: |-
+    8. Dělník, aby mohl být zaměstnán, musí být dobrých mravů a vlastnit věci v hodnotě 4 sou (článek z Boileaua).
+- typ: odstavec
+  de: |-
+    9. La veuve continuera sa maison, sauf au cas de second mariage.
+  cs: |-
+    9. Vdova bude dílnu vést dál, ledaže by se znovu provdala.

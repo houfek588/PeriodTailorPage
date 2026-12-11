@@ -1,0 +1,91 @@
+id: '249'
+list: '249'
+strana: recto
+sken: 275
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: IV. 1550, janvier.
+  cs: IV. 1550, leden.
+- typ: odstavec
+  de: |-
+    Statuts des bonnetiers en 40 articles et lettres patentes de Henri II, qui les confirment.
+  cs: |-
+    Stanovy {statuts} čepičářů {bonnetiers} o 40 článcích {articles} a patentní listina {lettres patentes} Jindřicha II., která je potvrzuje.
+- typ: odstavec
+  de: |-
+    Arch. nat., 2e cahier neuf, Y 85, fol. 8. — Bannières, 5e vol., Y 10, fol. 101 et 108. Coll. Lamoignon, t. VII, fol. 239.
+  cs: |-
+    Arch. nat., 2e cahier neuf, Y 85, fol. 8. — Bannières, 5e vol., Y 10, fol. 101 et 108. Coll. Lamoignon, t. VII, fol. 239.
+- typ: odstavec
+  de: |-
+    Ce sont les articles des statuz et ordonnances que les maistres du mestier de bonnetier, aulmussier et mitainier en la Ville de Paris supplient et requièrent très humblement que le bon plaisir du Roy soit leur octroyer, approuver, ratiffier et confirmer par edict, statut et ordonnance royal, pour iceulx estre gardez et observez, pour eviter aux malfaçons et malversations qui s'y font et se commectent chacun jour audit estat et mestier de bonnetier, au grand interest, prejudice et dommaige de la chose publicque et dudict mestier :
+  cs: |-
+    Toto jsou články stanov a nařízení {ordonnances}, o něž mistři {maistres} řemesla {mestier} čepičářského, almuciářského a palčákářského {bonnetier, aulmussier et mitainier} v městě Paříži velmi pokorně prosí a žádají, aby je král ráčil udělit, schválit, ratifikovat a potvrdit královským ediktem, statutem a nařízením, aby byly zachovávány a dodržovány a aby se zabránilo špatné práci a podvodům, které se v řečeném stavu a řemesle čepičářském dějí a páchají každý den k velké škodě, újmě a ztrátě obecné věci i řečeného řemesla:
+- typ: odstavec
+  de: |-
+    1. Premièrement que pour la conservation dudict mestier seront esleus, par la communaulté des maistres d'icelluy, quatre preud'hommes maistres jurez dudict mestier, desquels en seront changez deux d'an en an, et en sera mis deux nouveaulx en leur lieu avecq les vieilz precedens; tellement que chacun desdits jurez fera la charge par deux ans finiz, revolluz et acompliz; et se fera ladite eslection chacun an, le dernier jour d'aoust(1).
+  cs: |-
+    1. Předně, že k zachování řečeného řemesla zvolí obec {communaulté} jeho mistrů čtyři bezúhonné muže {preud'hommes} za přísežné mistry {maistres jurez} řečeného řemesla, z nichž se každý rok dva vymění a na jejich místo budou vedle starých předchozích dosazeni dva noví; takže každý z řečených přísežných bude úřad zastávat po dva celé, uplynulé a dovršené roky; a řečená volba se bude konat každý rok posledního dne srpna(1).
+- typ: odstavec
+  de: |-
+    12. Sera tenu celluy qui vouldra estre reçeu maistre faire chef d'oeuvre bien et deuement en la presence des quatre jurez et en l'hostel de l'ung d'iceulx, pour lequel chef d'oeuvre faire sera tenu livrer et mectre ès mains desdits jurez deux livres de laine necte, dont il sera fait un bonnet anciennement appelé aulmusse ou deux bonnets à usage d'hommes appelés anciennement cremyolles, à la discretion desdits gardes, lequel lui sera baillé par lesdits jurez pour icelluy fouller et appareiller bien et deuement; fera oultre ung bonnet de drap entier, le taillera, encoffinera et pressera, et ce faict, s'il est trouvé par lesdits jurez bon ouvrier, seront tenus lesdits jurez, dedans vingt-quatre heures après, le raporter au procureur du Roy, pour lui faire faire le serement accoustumé; et paiera au Roy le
+  cs: |-
+    12. Kdo bude chtít být přijat za mistra, je povinen zhotovit mistrovský kus {chef d'oeuvre} dobře a řádně v přítomnosti čtyř přísežných a v domě jednoho z nich; ke zhotovení tohoto mistrovského kusu je povinen dodat a předat do rukou řečených přísežných dvě libry čisté vlny, z níž se udělá čepice {bonnet} odedávna zvaná almucie {aulmusse} nebo dvě mužské čepice odedávna zvané cremyolles, podle uvážení řečených strážců {gardes}; tu mu řečení přísežní předají, aby ji dobře a řádně vyvalchoval {fouller} a upravil {appareiller}; dále zhotoví celou čepici ze sukna {bonnet de drap}, nastříhá ji, napne na formu {encoffinera}[^1] a vylisuje; a když to vykoná a řečení přísežní ho shledají dobrým řemeslníkem, jsou řečení přísežní povinni do dvaceti čtyř hodin to oznámit královskému prokurátorovi {procureur du Roy}, aby jej dal složit obvyklou přísahu; a zaplatí králi
+- typ: odstavec
+  de: |-
+    (1) 2. Les jurés feront des visites chaque mois.
+  cs: |-
+    (1) 2. Přísežní budou konat prohlídky {visites} každý měsíc.
+- typ: odstavec
+  de: |-
+    3. Apprentissage de cinq ans; prix du brevet, dix sols, garanti par le maître; obligation de faire enregistrer le brevet.
+  cs: |-
+    3. Učení {apprentissage} trvá pět let; cena učební smlouvy {brevet} deset sou, za niž ručí mistr; povinnost dát smlouvu zapsat.
+- typ: odstavec
+  de: |-
+    4. Les compagnons étrangers payeront dix sols pour obtenir de l'ouvrage.
+  cs: |-
+    4. Cizí tovaryši {compagnons} zaplatí deset sou, aby dostali práci.
+- typ: odstavec
+  de: |-
+    5. Les maîtres n'auront qu'un apprenti à la fois, sauf la dernière année.
+  cs: |-
+    5. Mistři budou mít vždy jen jednoho učně {apprenti}, vyjma posledního roku [jeho učení].
+- typ: odstavec
+  de: |-
+    6. Les veuves continuant le métier pourront faire achever le temps de l'apprenti.
+  cs: |-
+    6. Vdovy, které v řemesle pokračují, mohou dát učni dokončit jeho učební dobu.
+- typ: odstavec
+  de: |-
+    7. Elles ne prendront pas d'apprentis nouveaux mais des compagnons.
+  cs: |-
+    7. Nové učně přijímat nebudou, ale tovaryše ano.
+- typ: odstavec
+  de: |-
+    8. Défense de se soustraire les ouvriers sans approbation du dernier maître.
+  cs: |-
+    8. Zákaz přetahovat si navzájem dělníky bez souhlasu jejich posledního mistra.
+- typ: odstavec
+  de: |-
+    9. Les ouvriers coupables ne seront repris qu'après être purgés par justice.
+  cs: |-
+    9. Provinilí dělníci budou znovu přijati do práce teprve poté, co se očistí před soudem.
+- typ: odstavec
+  de: |-
+    10. Défense de transporter les apprentis d'un métier à un autre sans l'avis des jurés.
+  cs: |-
+    10. Zákaz převádět učně od jednoho mistra k druhému[^2] bez vyjádření přísežných.
+- typ: odstavec
+  de: |-
+    11. Apprentissage de cinq ans pour être admis à la maîtrise.
+  cs: |-
+    11. K přijetí k mistrovskému právu {maîtrise} je třeba pětiletého učení.
+poznamky:
+- n: 1
+  text: Encoffiner – nasadit (napnout) ušitou suknovou čepici na dřevěnou formu (coffin, forme), aby při lisování dostala tvar.
+- n: 2
+  text: Doslova „z jednoho řemesla do jiného“ (d'un métier à un autre); slovo métier tu podle souvislosti (převod učně) zřejmě znamená dílnu, tj. převod učně k jinému mistrovi.

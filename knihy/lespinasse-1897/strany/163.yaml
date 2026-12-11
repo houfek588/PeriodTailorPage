@@ -1,0 +1,49 @@
+id: '163'
+list: '163'
+strana: recto
+sken: 189
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    cause du mestier de pigneurs cardeurs et arçonneurs, et par ce moyen corrompre et abolir leurdiz anciens statuz et ordonnances, dont se pourroit engendrer entre eulx divisions, debas et procez. Nous, voullans à chascun son droit estre gardé et les statuz et ordonnances desdiz supplians estre entretenuz et gardez sans enfraindre, aussy obvier aux debas et questions, avons declairé et declairons que lesdits cardeurs, peigneurs, arçonneurs, n'auront quelque visitation et ne prendront les droiz de leur confrairie, dont mention est faite en leurs lettres, fors seulement sur ceulx qui ouvreront et besongneront desdits trois mestiers, en tenant leurs ouvrouers à part et en leurs hostels et domiciles seulement, et non pas sur lesdits supplians, ne en leurs hostels et domiciles, ne sur ceulx qui sont comprins soubz leur bannière; mais seront et demourreront iceulx supplians en leur libertez, franchises et statuz, et en joyront ainsy qu'ils ont par cy devant faict et acoustumé de faire d'ancienneté. Lesquels poins et articles cy dessus escripts voulons estre joins et incorporez avec lesdits statuz et ordonnances anciennes et enregistrées ès livres et registres de nostre Chastellet de Paris, et estre tenuz, gardez, entretenuz et observez oudit mestier, par statut et ordonnance perpetuellement et à tousjours, sans enfraindre..... Donné à Chartres le vingt quatriesme jour de juing, l'an de grace mil quatre cent soixante sept et de nostre règne le sixiesme (1).
+  cs: |-
+    svého řemesla česačů {pigneurs}, mykačů {cardeurs} a čechračů {arçonneurs}, a tím porušit a zrušit jejich řečené staré stanovy {statuz} a nařízení, z čehož by mezi nimi mohly vzniknout rozbroje, spory a procesy. My, chtějíce, aby každému bylo zachováno jeho právo a aby stanovy a nařízení řečených prosebníků byly udržovány a zachovávány bez porušení, a také abychom předešli sporům a rozepřím, jsme prohlásili a prohlašujeme, že řečení mykači, česači a čechrači nebudou mít žádné právo prohlídky {visitation} ani nebudou vybírat poplatky svého bratrstva {confrairie}, o nichž se zmiňuje jejich listina, leda jen od těch, kdo budou pracovat a provozovat řečená tři řemesla {mestiers} a mít své dílny {ouvrouers} zvlášť, a to jen ve svých domech a obydlích; nikoli však od řečených prosebníků, ani v jejich domech a obydlích, ani od těch, kdo patří pod jejich korouhev {bannière}[^1]. Naopak tito prosebníci budou a zůstanou ve svých svobodách, výsadách a stanovách a budou jich požívat tak, jak to dříve činili a odedávna byli zvyklí činit. Tyto výše sepsané body a články chceme připojit a začlenit k řečeným starým stanovám a nařízením zapsaným v knihách a registrech našeho pařížského Châtelet, a [chceme,] aby byly v řečeném řemesle drženy, zachovávány, udržovány a dodržovány jako stanova a nařízení na věčné časy, bez porušení..... Dáno v Chartres dvacátého čtvrtého dne června léta Páně tisícího čtyřstého šedesátého sedmého, našeho kralování šestého (1).
+- typ: nadpis
+  uroven: 2
+  de: VIII. 1475, 28 janvier.
+  cs: VIII. 1475, 28. ledna.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Louis XI accordant aux drapiers des remises d'amendes encourues pour contraventions aux statuts dans la vente des draps.
+  cs: |-
+    Patentní listina {Lettres patentes} Ludvíka XI., kterou se soukeníkům {drapiers} promíjejí pokuty {amendes} propadlé za porušení stanov při prodeji sukna {draps}.
+- typ: odstavec
+  de: |-
+    Bibl. nat., Livre noir, ms. de Saint-Victor, fr. 24070, fol. 129. — Coll. Delamare, fr. 21794, fol. 115. Arch. nat., Y 6¹, fol. 1. — Coll. Lamoignon, t. IV, fol. 644.
+  cs: |-
+    Bibl. nat., Livre noir, ms. de Saint-Victor, fr. 24070, fol. 129. — Coll. Delamare, fr. 21794, fol. 115. Arch. nat., Y 6¹, fol. 1. — Coll. Lamoignon, t. IV, fol. 644.
+- typ: odstavec
+  de: |-
+    Loys par la grace de Dieu, Roy de France... pour consideration des bons, grans et louables services à Nous faiz par plusieurs desdits bourgeois, marchans et drappiers, durant le temps des guerres et divisions et le siège de Beauvaiz... volans iceulx favoriser et entretenir en bonne amour... sur quoy ilz Nous ont très humblement remonstré que la plus part du fait et marchandise de ladite drapperie qui se vend et distribue en nostredite Ville
+  cs: |-
+    Ludvík, z Boží milosti král Francie... s ohledem na dobré, velké a chvályhodné služby, které nám prokázali mnozí z řečených měšťanů, kupců a soukeníků {drappiers} za válek a rozbrojů a za obléhání Beauvais[^2]... chtějíce je podpořit a udržet v dobré přízni... načež nám velmi pokorně předložili, že větší část sukna {drapperie} a obchodu s ním, které se v našem řečeném městě
+- typ: odstavec
+  de: |-
+    (1) 1468, 5 janvier. — Arrêt de la Chambre du Conseil prescrivant que le dernier article des tisserands, du 24 juin 1467, sera exécuté contre la réclamation des jurés des cardeurs, peigneurs et arçonneurs de laine, qui prétendaient aller visiter les tisserands. (Arch. nat., Livre jaune petit, Y 5, fol. 181 v°. — Coll. Lamoignon, t. IV, fol. 575.)
+  cs: |-
+    (1) 1468, 5. ledna. — Nález radní komory {Arrêt de la Chambre du Conseil}, kterým se nařizuje, aby poslední článek [stanov] tkalců {tisserands} z 24. června 1467 byl vykonán navzdory stížnosti přísežných {jurés} mykačů, česačů a čechračů vlny, kteří si osobovali právo konat prohlídky u tkalců. (Arch. nat., Livre jaune petit, Y 5, fol. 181 v°. — Coll. Lamoignon, t. IV, fol. 575.)
+- typ: odstavec
+  de: |-
+    1473, 22 mai. — Lettres patentes de Louis XI permettant aux marchands de draps, en considération de services rendus, de vendre des draps pressés et aisselez, nonobstant l'article 21 de décembre 1407. (Trésor des chartes, JJ. 57, p. 715. — Coll. Lamoignon, t. IV, fol. 613. — Ordonn. des Rois de France, t. XVII, p. 573.)
+  cs: |-
+    1473, 22. května. — Patentní listina Ludvíka XI., kterou se obchodníkům se suknem s ohledem na prokázané služby dovoluje prodávat sukna lisovaná a proložená deskami {aisselez}[^3], bez ohledu na článek 21 [nařízení] z prosince 1407. (Trésor des chartes, JJ. 57, p. 715. — Coll. Lamoignon, t. IV, fol. 613. — Ordonn. des Rois de France, t. XVII, p. 573.)
+poznamky:
+- n: 1
+  text: 'Pod korouhví (bannière) – tj. kdo patří k témuž řemeslu; pařížská řemesla byla od roku 1467 sdružena pod korouhvemi městské domobrany, odtud i název registrů Châtelet „Bannières“.'
+- n: 2
+  text: 'Obléhání Beauvais burgundským vévodou Karlem Smělým v roce 1472, které město odrazilo.'
+- n: 3
+  text: 'Aisseler (esseler) – lisovat sukno mezi prkénky (ais) vloženými do přehybů; lisování dodávalo suknu lesk a zakrývalo vady, proto je nařízení z prosince 1407 (čl. 21) zakazovalo.'

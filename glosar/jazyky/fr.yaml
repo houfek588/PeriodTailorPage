@@ -8,54 +8,175 @@ k_rozhodnuti: {}
 tvary:
   atlas:
   - satin
+  bailli:
+  - bailli
+  - baillif
+  - bailly
+  bailliage:
+  - bailliage
+  bakalar:
+  - bachelier
   barchet:
   - futaine
   baret:
   - toque
+  barvir:
+  - teinturier
+  - tainturier
+  - teincturier
+  batonnier:
+  - bastonnier
+  - bâtonnier
   bazin:
   - bazin
   - basin
+  bez-kvalifikace:
+  - sans qualité
+  - maîtres sans qualité
+  - maistres sans qualité
+  bezuhonni-muzi:
+  - preud'homme
+  - preud'hommes
+  - preudeshommes
+  - prudhommes
+  - prud'hommes
+  - preudommes
+  bobr:
+  - bièvre
+  - castor
   bocni-steh:
   - point de côté
   bodec:
   - poinçon
+  boucassin:
+  - boucassin
+  - boucacin
+  - boucassinée
+  bratrstvo:
+  - confrérie
+  - confrairie
+  - confrarie
+  - confrairye
   bukram:
   - bougran
   busk:
   - busc
+  calounik:
+  - tapissier
+  cech:
+  - communauté
+  - communaulté
+  - communaute
+  - corps de métier
+  - corps de mestier
+  - corporation
+  cendal:
+  - cendal
+  - cendalx
+  - cendaux
   cepec:
   - coëffe
   - coiffe
   - bonnet
+  cepicar:
+  - bonnetier
+  cesac:
+  - laneur
+  - lanneur
+  ceslo:
+  - carde
+  - cardes
+  clanek:
+  - article
+  - articles
+  clo:
+  - tonlieu
+  - tonlieux
+  clunek:
+  - navette
   damasek:
   - damas
+  deklarace:
+  - Déclaration du Roi
+  - déclaration
+  delnik:
+  - ouvrier
+  - ouvriers
+  - ouvrière
+  denar:
+  - denier
+  - deniers parisis
+  - deniers tournois
+  dilna:
+  - ouvrouer
+  - ouvroir
+  - ouvrouoir
+  - ouvrouers
   dirkovy-steh:
   - point de boutonniere
   - point de boutonnière
+  dohodce:
+  - courtier
+  - courratier
+  - couratier
+  - courretier
   domaci-zupan:
   - robe de chambre
   dvorsky-odev:
   - grand habit
   etamin:
   - étamine
+  floret:
+  - fleuret
+  - florin
   frak:
   - fraque
   - frac
+  galanternik:
+  - mercier
+  - mercerie
   hacek:
   - agraffe
   - agrafe
+  hansa:
+  - hanse
+  - hansse
+  - demie-hanse
+  - hanlse
   hedvabi:
   - soie
+  - soye
+  - soyes
+  hedvabny-odpad:
+  - bourre
+  - bourre de soie
   hladitko:
   - lissoir
+  horni-nohavice:
+  - haut de chausses
+  - hault de chausses
+  jaka:
+  - jaque
+  jarmark:
+  - foire
+  jupka:
+  - gippon
+  - gipon
+  jupkar:
+  - gipponnier
+  - gipponier
   justaucorps:
   - justaucorps
   kabatec:
   - pourpoint
+  - doublet
   kabatecnik:
   - pourpointier
   kabatek-juste:
   - juste
+  kalandrovany:
+  - calendrée
+  - calendré
   kalhotar:
   - culottier
   kalhoty-ke-kolenum:
@@ -76,47 +197,163 @@ tvary:
   klinek:
   - gousset
   - soufflet
+  klobucnik:
+  - chapelier
+  - chappelier
+  - chapellier
   knoflikova-dirka:
   - boutonniere
   - boutonnière
+  konsel:
+  - eschevin
+  - échevin
+  - esquevin
+  korouhev:
+  - bannière
   korzet:
   - corset
   kostice:
   - baleine
+  koudel:
+  - estoupe
+  - estoupes
+  - estouppes
+  - étoupe
   kozene-kalhoty:
   - culotte de peau
   - culottes de peau
+  kozesnik:
+  - pelletier
+  - peletier
+  - pelletier-fourreur
+  kralovsky-prokurator:
+  - procureur du Roy
+  - procureur du Roi
+  - procureur
+  kram:
+  - estal
+  - étal
+  - estaulx
   kratka-vesta:
   - veston
   krejci:
   - tailleur
+  - tailleur d'habits
+  - tailleurs de robes
+  - tailleur de robes
+  - tailleurs d'habits
   krejcovska-krida:
   - craie
   krejcovska-zehlicka:
   - carreau
   krizovy-steh:
   - point croisé
+  kus-odevu:
+  - garnement
+  - garnemens
+  latka:
+  - étoffe
+  - estoffe
+  - estofe
   lemovka-krku:
   - bord de col
+  libra:
+  - livre
+  - livres parisis
+  - livres tournois
+  - livre parisis
+  - livre tournois
+  lieutenant:
+  - lieutenant
+  - lieutenant général de police
+  - lieutenant de police
+  - lieutenant civil
   limec:
   - colet
   - collet
+  listina:
+  - lettres
+  - lettre
   loket:
   - aune
+  - aulne
+  - aulnes
+  lucke-zlato:
+  - or de Luques
+  - or de Lucques
   mantila:
   - mantille
   manzeta:
   - parement
+  mesec:
+  - bourse
+  mistr:
+  - maître
+  - maistre
+  - mestre
+  - maitre
+  mistrovske-pravo:
+  - maîtrise
+  - maistrise
+  - maitrise
+  - maistrie
+  mistrovsky-kus:
+  - chef-d'œuvre
+  - chef d'œuvre
+  - chef d'oeuvre
+  - chef d'euvre
+  - chef-d'euvre
+  - chief d'euvre
+  - chef d'oeuure
+  - chefs-d’œuvre
+  mistryne:
+  - maîtresse
+  - maistresse
   modistka:
   - marchande de modes
   - Marchandes de Modes
+  mykac:
+  - cardeur
+  mzda:
+  - gages
+  najaty-tovarys:
+  - alloué
+  - allouez
+  nalez:
+  - arrêt
+  - arrest
+  nalez-parlamentu:
+  - arrêt du Parlement
+  - arrest du Parlement
+  - arrêts du Parlement
+  - arrest de Parlement
+  nalez-rady:
+  - arrêt du Conseil
+  - arrêt du Conseil d'État
+  - arrest du Conseil
+  - arrêts du Conseil d'État
   naramenice:
   - épaulette
   - épaulete
+  narizeni:
+  - ordonnance
+  - ordonnances
+  - ordenance
+  - ordenances
   nastavek:
   - chanteau
+  nit:
+  - fil
+  nocni-straz:
+  - guet
   nohavice:
   - chausses
+  nohavickar:
+  - chaussetier
+  - chaussettier
+  obchodnice-platnem:
+  - toilière
+  - toiliere
   oblek:
   - habit
   obrucova-spodnice:
@@ -129,14 +366,34 @@ tvary:
   odstrizek:
   - déchet
   - recoupe
+  - retailles
+  - escroes
+  ohledani:
+  - eswart
+  - esward
+  - esgart
+  - esgard
+  okoli-mesta:
+  - banlieue
+  - banlieu
   okraj-latky:
   - lisiere
   - lisière
+  - lizière
+  - liziere
   okruzi:
   - fraise
+  pacholek:
+  - valet
+  - varlet
+  - varlez
+  - vallet
   padaci-klapka:
   - pont
   - à pont
+  palcakar:
+  - mitainier
+  - mitenier
   palec:
   - pouce
   palicka:
@@ -145,6 +402,11 @@ tvary:
   - panier
   pasek:
   - ceinture
+  paskar:
+  - tissutier
+  patentni-listina:
+  - lettres patentes
+  - lettres patentes du Roi
   patka-kapsy:
   - patte
   peleriinka:
@@ -154,24 +416,56 @@ tvary:
   - pelisse
   - plisse
   - pellisse
+  peric:
+  - plumassier
+  - plumassière
+  pisar:
+  - clerc
   plast:
   - manteau
   plastik:
   - mantelet
   platno:
   - toile
+  - toille
+  - thoille
+  - toilles
+  - thoilles
   podkladovy-steh:
   - point coulé
   podlozka-buisse:
   - buisse
+  podomni-obchodnik:
+  - colporteur
   podradne-dily:
   - défauts
   podsivka:
   - doublure
+  pokuta:
+  - amende
+  - amende arbitraire
+  - amendes arbitraires
+  policejni-rozhodnuti:
+  - sentence de police
+  - sentences de police
+  ponozky:
+  - chausson
+  popelcina:
+  - menu vair
+  - menu-ver
+  - menuvair
+  postrihac:
+  - tondeur
+  - tondeur de draps
+  - tondeurs de draps
   poteh:
   - tire-pied
   pracovni-stul:
   - établi
+  - establie
+  - establye
+  pravo-remesla:
+  - franchise
   predni-steh:
   - point devant
   - point-devant
@@ -179,11 +473,80 @@ tvary:
   - point à rabattre
   - point à rabattre sur la main
   - point à rabattre sous la main
+  prespolni:
+  - forain
+  - foraine
+  - marchand forain
+  - marchans forains
+  - marchands forains
+  prestupky:
+  - mesprenture
+  - mesprentures
+  - mesprisons
+  prevot-pariz:
+  - prévôt de Paris
+  - prevost de Paris
+  - prévost de Paris
+  - prevost
+  - prévôt
+  prevotstvi:
+  - prévôté
+  - prevosté
+  prezka:
+  - boucle
+  prisezne-remeslo:
+  - métier juré
+  - mestier juré
+  - mestier jurez
+  - métiers jurés
+  - mestiers jurez
+  prisezni:
+  - juré
+  - jurez
+  - jurée
+  - jurées
+  - juréz
+  - jurés
+  - maistres jurez
+  - maîtres jurés
+  - maistre juré
+  - jurez et gardes
+  - maistres jurez et gardes
+  - maîtres et gardes
+  - garde
+  - gardes
+  - maistres gardes
+  - jurés-gardes
+  - gardes jurés
+  prisezny-urad:
+  - jurande
+  prohlidka:
+  - visite
+  - visitation
+  - visitacion
+  - visiter
+  provaznik:
+  - cordier
   pruramek:
   - emmanchure
   - emmenchure
+  prymkar:
+  - passementier
   prymky:
   - galon
+  - passement
+  - passemens
+  punchochar:
+  - faiseur de bas au métier
+  - faiseurs de bas
+  - faiseur de bas
+  puncochy:
+  - bas
+  rad:
+  - règlement
+  - reglement
+  - reglemens
+  - règlemens
   ramenni-prodlouzeni:
   - remonture
   ramenni-spoj:
@@ -196,22 +559,51 @@ tvary:
   redingot:
   - redingote
   - redingotte
+  rejstrik:
+  - registre
+  remenar:
+  - courroyer
+  - couroyer
+  remeslo:
+  - métier
+  - mestier
+  - mestié
+  reminek:
+  - laniere
+  - lanière
   roklor:
   - roquelaure
+  rozhodnuti:
+  - sentence
   rozkresleni:
   - trace
   rukav:
   - manche
+  rukavickar:
+  - gantier
   rukavovy-volan:
   - manchette
   rysovatko:
   - marquoir
   samet:
   - velours
+  sarlat:
+  - escarlatte
+  - escarlate
+  - écarlate
+  satstvo:
+  - hardes
   saty:
   - robe
   serz:
   - serge
+  sest-sboru:
+  - Six Corps
+  - Six-Corps
+  sic:
+  - couturier
+  - cousturier
+  - cousturiers
   sidlo:
   - alêne
   - alene
@@ -226,21 +618,69 @@ tvary:
   - tailleur de corps
   snerovany-steh:
   - point lacé
+  snovat:
+  - ourdir
   snurka-ganse:
   - ganse
   sos:
   - basque
+  sou:
+  - sol
+  - sols
+  - solz
+  - sous
+  - sols parisis
+  - solz parisis
+  - sols tournois
+  - solz tournois
+  - soulz
+  soud:
+  - justice
   soudcovsky-talar:
   - robe de Palais
   - robe de palais
   - robbe de Palais
+  soudni-urednik:
+  - justicier
+  - justiciers
+  soukenictvi:
+  - draperie
+  - drapperie
+  soukenik:
+  - drapier
+  - drappier
   spalik:
   - billot
+  spolubratr:
+  - confrère
+  spravce-prevotstvi:
+  - garde de la prevosté de Paris
+  - garde de la prévôté de Paris
+  - garde de la prevosté
+  - garde de la prévôté
+  stanovy:
+  - statuts
+  - statut
+  - statuz
+  - statutz
+  - status
+  - estatuz
+  starosta:
+  - maire
+  starsi-mistri:
+  - ancien
+  - anciens bacheliers
   stopa:
   - pied
   - pied de Roi
   strihaci-stul:
   - bureau
+  stuha:
+  - ruban
+  stuzkar:
+  - rubanier
+  - tissutier-rubanier
+  - tissutiers-rubaniers
   sukne:
   - jupon
   sukne-dvorskych-sat:
@@ -248,6 +688,8 @@ tvary:
   - bas de robe de Cour
   sukno:
   - drap
+  - draps
+  - drap de laine
   sutana:
   - soutane
   - soutanne
@@ -256,36 +698,125 @@ tvary:
   svadlena:
   - couturiere
   - couturière
+  - couturières
+  svadlena-pradla:
+  - lingère
+  - lingiere
   svrchnik:
   - surtout
   taft:
   - taffetas
   talle:
   - taille
+  tasnar:
+  - tassetier
+  tkadlec:
+  - tisserand
+  - tissarand
+  - tisserans
+  - tixerrand
+  - tixerant
+  - tixerans
+  - tisserant
+  tkadlec-platna:
+  - tisserand en linge
+  - tisserant en linge
+  - tisserans en linge
+  - tisserands en linge
   tkanice:
   - lacet
+  - aiguillette
+  tkany-pasek:
+  - tissu
   tobolka:
   - escarcelle
+  - gibecière
+  - gibeciere
+  tolar-ecu:
+  - écu
+  - escu
+  - escus
+  - écu sol
+  - escu sol
+  - escuz
+  tovarys:
+  - compagnon
+  - compaignon
+  - compaingnon
+  tovarysstvo:
+  - compagnonnage
+  treilis:
+  - treillis
+  - treilliz
   tretina:
   - tiers
+  trznice:
+  - halle
+  - halles
+  ucebni-smlouva:
+  - brevet
+  - brevet d'apprentissage
+  - brevets d’apprentissage
+  ucen:
+  - apprenti
+  - apprentif
+  - apprentiz
+  - apprenty
+  - aprentis
+  - apprentisse
+  uceni:
+  - apprentissage
+  - apprentissaige
+  - aprentissage
+  uchazec:
+  - aspirant
   uplny-oblek:
   - habit complet
+  upravce-sukna:
+  - pareur
+  urad:
+  - office
+  - offices de jurés
+  - inspecteurs des jurés
+  - auditeurs des comptes
+  - trésoriers-payeurs
+  - offices
   uzaverkovy-steh:
   - point de bride
   vackar:
   - boursier
+  - boursiers
+  valchar:
+  - foulon
+  - foullon
   vesta:
   - veste
+  vetesnictvi:
+  - friperie
+  vetesnik:
+  - fripier
+  - frippier
+  vikomt:
+  - viconte
+  - vicomte
   volant:
   - volant
   vrubovana-podlozka:
   - craquette
   vsadka:
   - cran
+  vyroba-cesel:
+  - carderie
+  vyrobce-opasku:
+  - ceinturier
+  - saincturier
   vyztuzny-prouzek:
   - droit-fil
   - droit fil
   - droits-fils
+  zabaveni:
+  - confiscation
+  - saisie
   zada:
   - dos
   zadni-steh:
@@ -309,3 +840,11 @@ tvary:
   - passe-carreau
   zehlici-podlozka:
   - patira
+  zeton:
+  - jeton
+  zkouska:
+  - expérience
+  - experience
+  zpusobily:
+  - souffisant
+  - suffisant

@@ -1,0 +1,47 @@
+id: '104'
+list: '104'
+strana: verso
+sken: 130
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE IX. TONDEURS DE DRAPS.
+  cs: TITUL IX. POSTŘIHAČI SUKNA.
+- typ: odstavec
+  de: |-
+    D'or à une paire de forces, de sable, couchée en fasce, accompagnée de trois chardons, de gueules, deux en chef et un en pointe (1).
+  cs: |-
+    Ve zlatém štítě černé postřihačské nůžky {forces} položené vodorovně na břevno, provázené třemi červenými bodláky {chardons}, dvěma nahoře a jedním dole (1).[^1]
+- typ: odstavec
+  de: |-
+    Les tondeurs ou retondeurs de draps sont cités dans l'ordonnance de 1351 pour les prix de leurs ouvrages sur les différentes espèces d'étoffes (2). Jusque-là, les autres textes ne signalent pas ces ouvriers, qui ont dû se former en communauté vers la fin du XIVᵉ siècle. Les premiers statuts paraissent dans les lettres du prévôt Audouin Chauveron, du 23 avril 1384. Le métier est administré par quatre jurés; les conditions de réception semblent plus faciles; les ouvriers de toute la France, présentant les conditions exigées, étaient admis d'emblée dans la communauté parisienne en payant un droit d'entrée de 40 sols pour les maîtres et de 20 sols pour les valets. On employait beaucoup de valets à la journée ou à la tâche, la journée, fort longue, se comptant du petit jour jusqu'à la nuit, avec intervalle pour les repas (3). Le maître versait au Châtelet une garantie de six marcs d'argent pour les draps en dépôt dans ses ateliers. La principale opération consistait dans le mouillage et la tonte des draps; l'apprêt se faisait par divers ouvriers tondeurs, foulons ou presseurs, séparés en communautés distinctes, mais échangeant entre eux leurs travaux, tout en vivant en bonne intelligence. L'article 6 autorise les foulons à tondre les draps «comme ils ont acoustumé».
+  cs: |-
+    Postřihači {tondeurs} neboli přistřihovači {retondeurs} sukna jsou zmíněni v nařízení {ordonnance} z roku 1351, které stanoví ceny jejich práce na různých druzích látek (2). Do té doby se o těchto dělnících ostatní prameny nezmiňují; do cechu {communauté} se museli sdružit koncem 14. století. První stanovy {statuts} se objevují v listině prévôta Audouina Chauverona z 23. dubna 1384. Řemeslo {métier} spravují čtyři přísežní {jurés}; podmínky přijetí se zdají snazší: dělníci {ouvriers} z celé Francie, kteří splňovali požadované podmínky, byli rovnou přijímáni do pařížského cechu po zaplacení vstupního poplatku 40 sou za mistry {maîtres} a 20 sou za pacholky {valets}. Zaměstnávalo se mnoho pacholků za denní mzdu nebo od kusu; pracovní den byl velmi dlouhý, počítal se od rozbřesku do noci s přestávkami na jídlo (3). Mistr skládal v Châteletu jistotu šesti marek stříbra za sukna uložená v jeho dílnách. Hlavním úkonem bylo namáčení a postřihování sukna; úpravu {apprêt} prováděli různí dělníci, postřihači, valcháři {foulons} či lisaři {presseurs}, rozdělení do samostatných cechů, kteří si však navzájem vyměňovali práci a žili v dobré shodě. Článek 6 dovoluje valchářům postřihovat sukna, „jak bývají zvyklí“.
+- typ: odstavec
+  de: |-
+    Les lettres du prévôt Tanneguy du Chastel, du 3 juin 1415, reviennent sur les heures de travail, question importante en raison du grand nombre de valets employés dans le métier. Les jurés sont assistés de deux valets dans leurs visites. D'autres prescriptions leur sont données, sous forme d'articles de statuts, dans le courant du XVᵉ siècle : en 1467, pour le chef-d'œuvre à faire sur quatre aunes de drap et pour le dîner de réception qui ne doit pas dépasser 100 sols; en 1483, pour obliger chaque maître à désigner les draps sortant de ses ateliers avec sa marque particulière; en 1489, pour interdire expressément le travail dissimulé et achever sans interruption les pièces commencées.
+  cs: |-
+    Listina prévôta Tanneguye du Chastel z 3. června 1415 se vrací k pracovní době, což byla důležitá otázka vzhledem k velkému počtu pacholků zaměstnaných v řemesle. Přísežným při prohlídkách {visites} pomáhají dva pacholci. Během 15. století dostávají ve formě článků stanov další předpisy: roku 1467 o mistrovském kusu {chef-d'œuvre}, který se má zhotovit na čtyřech loktech {aunes} sukna, a o hostině při přijetí, která nesmí stát víc než 100 sou; roku 1483 o povinnosti každého mistra označovat sukna vycházející z jeho dílen vlastní značkou; roku 1489 o výslovném zákazu skryté práce a o povinnosti dokončovat započaté kusy bez přerušení.
+- typ: odstavec
+  de: |-
+    Ces conditions émanaient des maîtres. Les valets reprennent le tour et obtiennent du Parlement,
+  cs: |-
+    Tyto podmínky vycházely od mistrů. Pacholci se pak chopí iniciativy a získají od parlamentu
+- typ: odstavec
+  de: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 544; — Blasons, t. XXIII, fol. 684.
+  cs: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 544; — Blasons, t. XXIII, fol. 684.
+- typ: odstavec
+  de: |-
+    (2) Gros et communs, 3 deniers l'aune; marbrés, 4 deniers; écarlates, 12 deniers; draps tondus des deux côtés, 18 deniers. (Métiers de Paris, t. I, p. 34.)
+  cs: |-
+    (2) Hrubá a obyčejná [sukna] 3 denáry {deniers} za loket; mramorovaná 4 denáry; šarlatová 12 denárů; sukna postřižená z obou stran 18 denárů. (Métiers de Paris, t. I, p. 34.)
+- typ: odstavec
+  de: (3) L'article 12 s'étend longuement sur ce point.
+  cs: (3) Článek 12 se o tom obšírně rozepisuje.
+poznamky:
+- n: 1
+  text: 'V tisku je nad blasonem vyobrazen erb cechu (zlatý štít, uprostřed vodorovně položené velké postřihačské nůžky, nahoře dvě a dole jedna hlavička bodláku – soukenické štětky); výřez obrázku se v edici nepořizuje. Chardon je v heraldice bodlák, zde zjevně soukenická štětka užívaná k počesání vlasu sukna; forces jsou velké pérové nůžky postřihačů.'

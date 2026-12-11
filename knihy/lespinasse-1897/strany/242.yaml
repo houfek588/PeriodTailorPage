@@ -1,0 +1,53 @@
+id: '242'
+list: '242'
+strana: verso
+sken: 268
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ceux de Paris, et par-dessus tout, exemption du guet(1), la plus haute distinction parmi les métiers. A ces avantages, on devine déjà l'un des métiers qui fera plus tard partie des Six Corps.
+  cs: |-
+    pařížští, a především osvobození od noční stráže {guet}(1), nejvyšší vyznamenání mezi řemesly. Podle těchto výhod lze už tušit jedno z řemesel, které bude později patřit k Šesti sborům {Six Corps}.
+- typ: odstavec
+  de: |-
+    Vingt ans après, en 1387, nous voyons des ouvriers dits chapeliers-gantiers fusionner avec les chapeliers de feutre et rédiger un texte de statuts commun aux deux métiers(2). L'entente n'a pas dû se prolonger, ou bien la principale partie des bonnetiers n'aura pas suivi les chapeliers. Nous restons, il est vrai, sans aucun autre texte pendant un siècle, mais depuis 1467 nous voyons reparaître les bonnetiers, mitainiers, aumussiers et chapeliers, avec préférence pour le mot de bonnetier qui l'emportera désormais. Il est donné seul dans les Bannières des milices parisiennes en juin 1467.
+  cs: |-
+    O dvacet let později, roku 1387, vidíme, jak se řemeslníci zvaní kloboučníci-rukavičkáři {chapeliers-gantiers} spojují s kloboučníky plstěných klobouků {chapeliers de feutre} a sepisují text stanov {statuts} společný oběma řemeslům(2). Toto spojenectví asi dlouho netrvalo, anebo hlavní část čepičářů {bonnetiers} za kloboučníky nešla. Po celé století sice nemáme žádný další text, ale od roku 1467 vidíme znovu se objevovat čepičáře, palčákáře {mitainiers}, almuciáře {aumussiers} a kloboučníky, přičemž se dává přednost slovu čepičář {bonnetier}, které od té doby převládne. Samo stojí i v soupisu Bannières des milices parisiennes z června 1467.
+- typ: odstavec
+  de: |-
+    Un arrêt du 7 décembre 1467 défend aux jurés bonnetiers de visiter les marchandises arrivées pour les merciers. Un autre arrêt du 24 mars 1473 interdit les dépenses excessives pour réceptions à la maîtrise; le dîner offert à cette occasion ne dépassera pas la somme de huit livres; le chef-d'œuvre, d'une valeur de quatre livres, consistera en bonnets, aumusses ou tout autre objet susceptible d'être mis en usage.
+  cs: |-
+    Nález {arrêt} ze 7. prosince 1467 zakazuje přísežným {jurés} čepičářům prohlížet zboží, které přišlo pro kramáře {merciers}. Jiný nález z 24. března 1473 zakazuje nadměrné výdaje při přijímání za mistra {maîtrise}; hostina vystrojená při té příležitosti nesmí přesáhnout částku osmi liber {livres}; mistrovský kus {chef-d'œuvre} v hodnotě čtyř liber bude tvořen čepicemi {bonnets}, almuciemi {aumusses} nebo jakýmkoli jiným předmětem, který lze upotřebit.
+- typ: odstavec
+  de: |-
+    Les lettres du prévôt de Paris, du 10 mars 1479, élèvent les amendes des bonnetiers, pour objets défectueux, à 20 livres et, en cas de récidive, à 40 livres parisis; d'autres lettres du 28 mars 1496 interdisent d'envoyer des commandes d'ouvrage hors Paris et exigent pour la maîtrise les cinq années d'apprentissage.
+  cs: |-
+    Listina pařížského prévôta {prévôt de Paris} z 10. března 1479 zvyšuje pokuty {amendes} čepičářů za vadné výrobky na 20 liber a v případě opakování na 40 pařížských liber {livres parisis}; jiná listina z 28. března 1496 zakazuje posílat zakázky na práci mimo Paříž a pro mistrovské právo vyžaduje pět let učení {apprentissage}.
+- typ: odstavec
+  de: |-
+    Longtemps après ces réglementations vient enfin un texte complet de statuts en 40 articles, homologué par lettres de Henri II, de janvier 1550. Ils conservent leurs noms de bonnetiers, aumussiers, mitainiers. La maîtrise est de 16 sols au Roi et 32 sols aux jurés, avec réduction de moitié pour les fils de maîtres. Pour le chef-d'œuvre, l'aspirant apportait deux livres de laine nette et en faisait un bonnet dit aumusse, ou deux bonnets dits cremyolles, en les foulant et appareillant selon l'usage; en outre, il devait tailler et presser un bonnet de drap. Les quatre jurés, élus par moitié tous les ans, avaient la direction des affaires et rendaient à leurs successeurs les papiers et registres des comptes; ils étaient passibles d'une double amende pour la moindre irrégularité. Le métier prend toutes sortes de précautions contre les merciers, dont ils redoutaient la concurrence, contre les bonnetiers des faubourgs qui fabriquaient en qualité inférieure, les fripiers et revendeurs qui faisaient passer le vieux pour le neuf, et enfin les foulons de bonnets non régulièrement admis, à cause du mauvais travail et du détournement des laines. Aussi de grands soins étaient pris pour la visite des marchandises, le lotissement entre les maîtres et l'exécution ponctuelle des fonctions de la jurande. Ils se réservaient la confection des bonnets de drap d'une seule sorte, bien teint en bleu, écarlate ou de toute autre couleur, libres d'ailleurs de faire carder, préparer et teindre les laines où bon leur semblait. Le maître devait marquer tous les objets sortis de son atelier.
+  cs: |-
+    Dlouho po těchto úpravách přichází konečně úplný text stanov o 40 článcích {articles}, schválený listinou Jindřicha II. z ledna 1550. Čepičáři si v něm ponechávají svá jména čepičářů, almuciářů a palčákářů. Mistrovské právo stojí 16 sou {sols} pro krále a 32 sou pro přísežné, synové mistrů platí polovinu. Na mistrovský kus přinesl uchazeč dvě libry čisté vlny a zhotovil z ní čepici zvanou almucie {aumusse} nebo dvě čepice zvané cremyolles[^1], které podle zvyklosti vyvalchoval a upravil; kromě toho musel nastříhat a vylisovat čepici ze sukna {drap}. Čtyři přísežní, z nichž se každý rok volila polovina, vedli záležitosti cechu a svým nástupcům odevzdávali listiny a účetní knihy; za sebemenší nesrovnalost jim hrozila dvojnásobná pokuta. Řemeslo činí všemožná opatření proti kramářům, jejichž konkurence se obávalo, proti čepičářům z předměstí, kteří vyráběli horší jakost, proti vetešníkům {fripiers} a překupníkům {revendeurs}, kteří vydávali staré za nové, a konečně proti valchářům čepic {foulons de bonnets}, kteří nebyli řádně přijati, a to kvůli špatné práci a zpronevěře vlny. Velká péče se proto věnovala prohlídkám {visite} zboží, rozdělování surovin mezi mistry {lotissement}[^2] a přesnému výkonu povinností přísežného úřadu {jurande}. Čepičáři si vyhrazovali výrobu suknových čepic jediného druhu, dobře obarvených namodro, šarlatově nebo jakoukoli jinou barvou, přičemž směli dát vlnu mykat, připravovat a barvit, kde se jim zlíbilo. Mistr musel označit značkou každý výrobek, který vyšel z jeho dílny.
+- typ: odstavec
+  de: |-
+    Ils interdisaient aux merciers de vendre les bonnets de drap autrement qu'en paquets de six et sous cordes, et jamais à la pièce; les jurés merciers et bonnetiers devaient faire de concert la visite de cette marchandise. Les laines furent encore l'objet d'une mesure spéciale ordonnée par lettres du 12 décembre 1554. Les métiers intéressés nommèrent une commission composée d'un bonnetier, un pelletier et un drapier drapant, élus comme les autres jurés, pour faire les visites nécessaires.
+  cs: |-
+    Kramářům zakazovali prodávat suknové čepice jinak než v balících po šesti a převázané provazem, nikdy po kusech; přísežní kramářů a čepičářů měli toto zboží prohlížet společně. Vlny se týkalo ještě zvláštní opatření nařízené listinou z 12. prosince 1554. Zúčastněná řemesla jmenovala komisi složenou z jednoho čepičáře, jednoho kožešníka {pelletier} a jednoho soukeníka-výrobce {drapier drapant}, volených stejně jako ostatní přísežní, aby vykonávala potřebné prohlídky.
+- typ: odstavec
+  de: |-
+    Ces statuts pourtant bien complets, les bonnetiers crurent néanmoins utile de les rédiger à nouveau pour la confirmation de Henri IV, en 1608; ce texte présente peu de différence. Ils prennent les mêmes noms : bonnetiers, aumussiers, mitainiers. Le commerce et la confection
+  cs: |-
+    Ačkoli byly tyto stanovy dosti úplné, čepičáři přesto pokládali za užitečné sepsat je znovu k potvrzení Jindřichem IV. roku 1608; tento text se liší jen málo. Užívají v něm stejných jmen: čepičáři, almuciáři, palčákáři. Obchod a výroba
+- typ: odstavec
+  de: |-
+    (1) Une liste du XIVe siècle porte parmi les métiers francs du guet les «faiseurs de chappiaux de bonnet». (Ms. Lamare, fr. 11709, fol. 143.) — (2) Ci-dessous, titre XVIII, pièce II.
+  cs: |-
+    (1) Jeden seznam ze 14. století uvádí mezi řemesly osvobozenými od noční stráže „výrobce klobouků z bonnetu“ {faiseurs de chappiaux de bonnet}. (Ms. Lamare, fr. 11709, fol. 143.) — (2) Níže, titul XVIII, listina II.
+poznamky:
+- n: 1
+  text: Cremyolle (cramignole, carmignole) – druh pletené a valchované čepice 16. století, zřejmě italského původu; přesný tvar není znám.
+- n: 2
+  text: Lotissement (lotissage) – rozdělování suroviny (vlny) dovezené do města rovným dílem mezi všechny mistry cechu, aby ji nemohl skoupit jediný z nich.

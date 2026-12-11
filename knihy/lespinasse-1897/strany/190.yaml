@@ -1,0 +1,82 @@
+id: '190'
+list: '190'
+strana: verso
+sken: 216
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: VI. 1583, juin.
+  cs: VI. 1583, červen.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Henri III confirmant les statuts des tailleurs d'habits, en 30 articles.
+  cs: |-
+    Patentní listina {lettres patentes} Jindřicha III., která potvrzuje stanovy {statuts} krejčích oděvů {tailleurs d'habits}, o 30 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 6e vol. de Henri III, X1a 8637, fol. 62 v°. — Coll. Lamoignon, t. IX, fol. 466 (1).
+  cs: |-
+    Arch. nat., Ordonn., 6e vol. de Henri III, X1a 8637, fol. 62 v°. — Coll. Lamoignon, t. IX, fol. 466 (1).
+- typ: odstavec
+  de: |-
+    Henry, par la grace de Dieu, Roy de France et de Pologne, à tous presens et à venir, salut. Nous avons reçeu l'humble supplication de noz bien amez les maistres jurez et gardes du mestier des tailleurs d'habits et maistres de la confrairie dudit mestier, contenant certaines ordonnances et statuts..... desquels articles la teneur ensuit:
+  cs: |-
+    Jindřich, z Boží milosti král Francie a Polska, všem nynějším i budoucím pozdrav. Přijali jsme pokornou prosbu našich milých přísežných mistrů a strážců {maistres jurez et gardes} řemesla krejčích oděvů a mistrů bratrstva {confrairie} uvedeného řemesla, obsahující jistá nařízení a stanovy… jejichž články zní takto:
+- typ: odstavec
+  de: |-
+    1. Que de tout temps et ancienneté il n'appartient que aux maistres tailleurs d'habits de faire toutes sortes d'habits et accoustemens de toutes estoffes et façons, tant pour hommes que femmes. Nul ne pourra faire aucun habit ou accoustrement, de quelque estoffe ou façon que ce soyt, tant pour hommes que pour femmes, travailler dudit mestier de tailleur d'habitz en quelque forme et manière que ce soyt, lever ny tenir bouticque en la Ville et faulxbourgs de Paris, qu'il ne soit reçeu maistre dudict mestier de tailleur d'habitz, sur peine de confiscation et de l'amende (2).
+  cs: |-
+    1. Odedávna a od starodávna přísluší jedině mistrům krejčím oděvů zhotovovat všechny druhy oděvů a úborů {habits et accoustemens} ze všech látek {estoffes} a ve všech střizích {façons}, jak pro muže, tak pro ženy. Nikdo nesmí zhotovit žádný oděv nebo úbor, z jakékoli látky či jakéhokoli střihu, ať pro muže, nebo pro ženy, pracovat v uvedeném řemesle krejčího oděvů jakoukoli formou a jakýmkoli způsobem ani zřídit či držet krám {bouticque} ve městě a předměstích Paříže, nebude-li přijat za mistra uvedeného řemesla krejčího oděvů, pod trestem zabavení a pokuty (2).
+- typ: odstavec
+  de: |-
+    7. Item, seront tenuz les maistres dudict mestier de bien et deuement faire tous et chascun les habits et accoustremens, sayes et casacques de gendarmerie (3) qui leur seront commandées, sçavoir, iceulx bien tailler, couldre, assembler et mettre à poil, droict fil et figure, mesmes en doubleure de corps, et iceulx habitz et accoustremens, sayes et cazacques bien garnir et doubler de bonnes estoffes et matières, sur peine de confiscation desditz habitz et de deux escus d'amende, applicable comme dessus.
+  cs: |-
+    7. Dále budou mistři uvedeného řemesla povinni dobře a řádně zhotovovat všechny a každý z oděvů a úborů, suknic a kazajek pro zbrojnoše {sayes et casacques de gendarmerie} (3), které jim budou objednány, totiž dobře je skrojit {tailler}, sešít {couldre}, sestavit {assembler} a upravit po vlasu, po rovné niti a podle vzoru {mettre à poil, droict fil et figure}[^1], a to i v podšívce trupu {doubleure de corps}, a tyto oděvy a úbory, suknice a kazajky dobře vyplnit {garnir} a podšít {doubler} dobrými látkami a materiály, pod trestem zabavení uvedených oděvů a pokuty dvou écu {escus}, jež připadne jako výše.
+- typ: odstavec
+  de: |-
+    8. Item, que nuls tailleurs de prince, princesse du sang ou autres seigneurs ne pourront tenir aucunes chambres ny establis en ladicte Ville et faulxbourgs avec serviteurs besongnans, s'il n'est domesticque de la maison desdits seigneurs et dames, à leurs gaiges, et qu'ils suyvront leurs maistres estans deux lieues hors
+  cs: |-
+    8. Dále, aby žádní krejčí knížete, kněžny královské krve či jiných pánů nesměli ve městě a předměstích držet komory {chambres} ani ponky {establis} s pracujícími tovaryši {serviteurs}, nejsou-li služebníky domu uvedených pánů a dam za jejich mzdu; a budou své pány následovat, když se tito vzdálí o dvě míle {lieues} za
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    confirmant les statuts des tailleurs d'habits. (Coll. Lamoignon, t. VII, fol. 380, et t. VIII, fol. 330; — X1a 8626, fol. 561.)
+  cs: |-
+    která potvrzuje stanovy krejčích oděvů.[^2] (Coll. Lamoignon, t. VII, fol. 380, et t. VIII, fol. 330; — X1a 8626, fol. 561.)
+- typ: odstavec
+  de: |-
+    1575, 4 juin. — Arrêt du Parlement entre les tailleurs d'habits, se basant sur leurs privilèges de 1566, les fripiers de 1544, d'une part, et les drapiers chaussetiers, d'autre part, qui ordonne que les tailleurs d'habits pourront seuls couper, retailler et rogner les draps de soie et de laine, les passements d'or, d'argent et de soie, et qu'ils devront rendre les restes à qui ils appartiendront, sans en rien retenir. (Coll. Lamoignon, t. VIII, fol. 885.)
+  cs: |-
+    1575, 4. června. — Nález parlamentu {arrêt du Parlement} ve sporu mezi krejčími oděvů, kteří se opírali o své výsady z roku 1566, a vetešníky {fripiers}, [opírajícími se o výsady] z roku 1544, na jedné straně a soukeníky-nohavičkáři {drapiers chaussetiers} na straně druhé, který nařizuje, že jedině krejčí oděvů smějí krájet, přistřihovat a zastřihovat hedvábné a vlněné látky {draps de soie et de laine} a zlaté, stříbrné a hedvábné prýmky {passements} a že jsou povinni vracet zbytky {restes} těm, jimž patří, aniž by si z nich cokoli ponechali. (Coll. Lamoignon, t. VIII, fol. 885.)
+- typ: odstavec
+  de: (1) D'après le recueil de 1763, p. 33.
+  cs: (1) Podle sbírky (recueil) z roku 1763, s. 33.
+- typ: odstavec
+  de: |-
+    (2) 2. Apprentissage de quatre ans et chef-d'œuvre pour obtenir la maîtrise.
+  cs: |-
+    (2) 2. Učení {apprentissage} v délce čtyř let a mistrovský kus {chef-d'œuvre} k získání mistrovského práva {maîtrise}.
+- typ: odstavec
+  de: 3. Les compagnons étrangers seront reçus en faisant un chef-d'œuvre.
+  cs: 3. Cizí tovaryši {compagnons étrangers} budou přijímáni po zhotovení mistrovského kusu.
+- typ: odstavec
+  de: 4. Les fils de maîtres seront admis sans frais et sur simple expérience.
+  cs: 4. Synové mistrů budou přijímáni bez poplatků a na základě pouhé zkoušky {expérience}.
+- typ: odstavec
+  de: |-
+    5. Les compagnons devront produire un certificat de bonne vie et mœurs et d'apprentissage.
+  cs: |-
+    5. Tovaryši budou muset předložit osvědčení o dobrém životě a mravech a o vyučení.
+- typ: odstavec
+  de: 6. Les fils de maîtres apprendront le métier sans compter comme apprentis.
+  cs: 6. Synové mistrů se budou řemeslu učit, aniž by se počítali za učně.
+- typ: odstavec
+  de: (3) Voir Armuriers, t. II, titre XIV, p. 313.
+  cs: (3) Viz Armuriers (zbrojíři), t. II, titre XIV, p. 313.
+poznamky:
+- n: 1
+  text: „Mettre à poil, droict fil et figure“ – sestavit díly tak, aby vlas látky (u sametu, sukna) směřoval u všech dílů stejně, aby se dodržela rovná nit (směr osnovy) a aby vzor látky na sebe navazoval a nestál vzhůru nohama.
+- n: 2
+  text: Tento odstavec, sázený pod čarou, dokončuje poslední položku poznámky (1) ze s. 189 („1566, červenec. – Patentní listina Karla IX., která potvrzuje stanovy krejčích oděvů“). Článek 1 hlavního textu má poznámku (2), v níž editor shrnuje vynechané články 2–6 stanov.

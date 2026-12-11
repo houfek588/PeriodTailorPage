@@ -1,0 +1,57 @@
+id: '272'
+list: '272'
+strana: verso
+sken: 298
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XVIII. CHAPELIERS DE FEUTRE ET FOURREURS DE CHAPEAUX.
+  cs: TITUL XVIII. KLOBOUČNÍCI PLSTĚNÝCH KLOBOUKŮ A PODŠÍVAČI KLOBOUKŮ.
+- typ: odstavec
+  de: D'or à un chevron d'azur, accompagné de trois chapeaux de cardinal, de gueules, deux en chef et un en pointe, les cordons de chacun houppés de trois pièces(1).
+  cs: Ve zlatém štítě modrá krokev provázená třemi červenými kardinálskými klobouky, dvěma v hlavě a jedním v patě, šňůry každého zakončené třemi střapci(1).[^1]
+- typ: odstavec
+  de: |-
+    Au XIIIe siècle, l'objet que nous appelons chapeau n'avait pas la même destination(2). Le chapeau de feutre, de laine ou de coton, l'aumusse ou le bonnet, qui servaient aux hommes et aux femmes pour couvrir la tête, ne ressemblaient en rien aux chapels de roses ou aux chapels de fer. Les ouvriers de la coiffure, dans nos statuts, se divisent en plusieurs communautés : les chapeliers de coton qui sont devenus les bonnetiers, les fourreurs de chapeaux, les chapeliers de feutre, puis les chapelières appelées ensuite les ouvrières en modes(3).
+  cs: |-
+    Ve 13. století neměl předmět, kterému říkáme klobouk {chapeau}, stejné určení(2). Klobouk z plsti {feutre}, z vlny nebo z bavlny, almuce {aumusse} nebo čepice {bonnet}, které muži i ženy nosili na hlavě, se v ničem nepodobaly „kloboučkům“ z růží {chapels de roses} ani železným kloboukům {chapels de fer}. Řemeslníci zhotovující pokrývky hlavy se v našich stanovách {statuts} dělí do několika cechů {communautés}: kloboučníci bavlněných klobouků {chapeliers de coton}, z nichž se stali čepičáři {bonnetiers}, podšívači klobouků {fourreurs de chapeaux}, kloboučníci plstěných klobouků {chapeliers de feutre} a konečně kloboučnice {chapelières}, nazývané později modistkami {ouvrières en modes}(3).
+- typ: odstavec
+  de: |-
+    Les chapeliers de feutre sont les vrais ouvriers en chapellerie. Leurs statuts d'Étienne Boileau(4) exposent peu de détails de fabrication, citant seulement le feutre fait en laine d'agneau bien pure et sans bourre, de chapeaux «noirs aignelins» sans colle et sans empois. Les chapeliers ont ensuite adopté les changements successifs de la mode.
+  cs: |-
+    Kloboučníci plstěných klobouků jsou vlastními řemeslníky kloboučnictví {chapellerie}. Jejich stanovy z doby Étienna Boileaua(4) uvádějí jen málo podrobností o výrobě; zmiňují pouze plst zhotovenou z čisté jehněčí vlny {laine d'agneau} bez chlupové příměsi {bourre} a klobouky „černé jehněčí“ {noirs aignelins} bez klihu a bez škrobu. Kloboučníci pak přijímali postupné proměny módy.
+- typ: odstavec
+  de: |-
+    Les fourreurs et garnisseurs de chapeaux de feutre, inscrits à part dans le Livre des Métiers(5), répondaient au goût de l'époque; ils disparurent bientôt après. La Taille de Paris de 1292 mentionne 9 aumussiers, 47 chapeliers, 7 chapeliers de feutre, 4 chapelières et 6 chaperonniers.
+  cs: |-
+    Podšívači a zdobiči plstěných klobouků {fourreurs et garnisseurs de chapeaux de feutre}, zapsaní v Livre des Métiers zvlášť(5), vyhovovali vkusu své doby; brzy nato zmizeli. Pařížský daňový soupis (Taille de Paris) z roku 1292 uvádí 9 almucářů {aumussiers}, 47 kloboučníků, 7 kloboučníků plstěných klobouků, 4 kloboučnice a 6 výrobců chaperonů {chaperonniers}.
+- typ: odstavec
+  de: |-
+    Les statuts de 1323, en 9 articles, signalent déjà des chapeaux de diverses guises et couleurs, noirs, blancs, pers ou bièvre. Le bièvre désignant en même temps une couleur et une fourrure comme la loutre. Les chapeaux les plus à la mode étaient en bièvre et en feutre(6).
+  cs: |-
+    Stanovy z roku 1323 o 9 článcích {articles} zmiňují už klobouky rozličných střihů a barev: černé, bílé, modrošedé {pers} nebo bobří {bièvre}. Slovo bobr {bièvre} označovalo zároveň barvu i kožešinu, podobně jako vydra.[^2] Nejmódnější klobouky byly z bobra a z plsti(6).
+- typ: odstavec
+  de: (1) D'Hozier, Armorial, texte, t. XIII, fol. 589; manque dans les Blasons.
+  cs: (1) D'Hozier, Armorial, texte, t. XIII, fol. 589; v Blasons chybí.
+- typ: odstavec
+  de: (2) Le mot «chapel» désignait plutôt un cercle, une couronne à mettre sur la tête; coiffure de luxe et de fête non destinée à protéger, comme l'aumusse ou le chaperon.
+  cs: (2) Slovo „chapel“ {chapel} označovalo spíše obruč, věnec, který se nasazoval na hlavu; byla to přepychová a sváteční ozdoba hlavy, která neměla chránit jako almuce nebo chaperon {chaperon}.
+- typ: odstavec
+  de: (3) Livre des Métiers, Introduction, p. 75.
+  cs: (3) Livre des Métiers, Introduction, p. 75.
+- typ: odstavec
+  de: (4) Ibid., p. 199, statuts en 19 articles.
+  cs: (4) Ibid., p. 199, stanovy o 19 článcích.
+- typ: odstavec
+  de: (5) Ibid., p. 207, statuts en 11 articles.
+  cs: (5) Ibid., p. 207, stanovy o 11 článcích.
+- typ: odstavec
+  de: (6) Le chapel de bièvre pour hommes et pour dames était une sorte de coiffure en peau de loutre, que l'on revêtait de préférence pour aller à cheval. (Inventaire de Charles V, p. 210.) L'ordonnance du roi Jean, de 1351, appelle nos chapeliers de feutre des feutriers; elle constate aussi que les Brabançons apportaient dans Paris des «chapeaux de bièvre et de feutre». (Métiers de Paris, t. I, p. 23 et 25.)
+  cs: (6) Bobří klobouk {chapel de bièvre} pro muže i pro dámy byl druh pokrývky hlavy z vydří kůže, který se nasazoval především k jízdě na koni. (Inventaire de Charles V, p. 210.) Nařízení {ordonnance} krále Jana z roku 1351 nazývá naše kloboučníky plstěných klobouků plstaři {feutriers}; konstatuje také, že Brabanťané přiváželi do Paříže „klobouky z bobra a z plsti“. (Métiers de Paris, t. I, p. 23 et 25.)
+poznamky:
+- n: 1
+  text: Nad erbem je v tisku vyobrazen štít se šikmo šrafovanou krokví (modrá) na tečkovaném poli (zlatá) a třemi kardinálskými klobouky se šňůrami a střapci; výřez obrázku v edici není.
+- n: 2
+  text: 'Starofrancouzské „bièvre“ (lat. biber) znamená bobra, nikoli vydru; editor na této i na dalších stranách bobra s vydrou zaměňuje či přirovnává. „Chapeaux de bièvre“ byly klobouky z bobří srsti (plstěné) či potažené bobří kožešinou; později se pro ně ujal název „castor“. Věta originálu je neúplná (participium „désignant“ bez určitého slovesa); přeloženo podle smyslu.'

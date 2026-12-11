@@ -1,0 +1,50 @@
+id: 048
+list: '48'
+strana: verso
+sken: 74
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    jusques à ce qu'ils aient parfaict et parachevé leur apprentissage de six ans, sur peine de quarante sols parisis d'amende à applicquer moitié au Roi et l'autre moitié à la confrairie des preud'hommes et jurées dudit mestier.
+  cs: |-
+    dokud nedokončí a nedovrší své šestileté učení {apprentissage}, pod pokutou {amende} čtyřiceti pařížských sou {sols parisis}, jež připadne napůl králi a napůl bratrstvu {confrairie} poctivých mužů {preud'hommes} a přísežných žen {jurées} řečeného řemesla {mestier}.[^1]
+- typ: odstavec
+  de: |-
+    6. Item, les filles de maistresses pourront tenir ouvrouer et avoir la franchise de maistrise d'icelui sans faire aucun chef d'oeuvre, pourveu qu'elles aient entremis et frequenté ledit mestier en ouvrant et besongnant le temps durant, et qu'elles saichent bien faire et exercer icelui mestier et marchandise par bon tesmoignage qui en sera sur ce fait à justice, en soy faisant recevoir et non autrement, sur peine de vingt sols parisis d'amende à applicquer moitié au Roy nostredict Seigneur et l'autre moitié auxdits jurez preud'hommes et jurées dudit mestier.
+  cs: |-
+    6. Dále, dcery mistrová {maistresses} smějí mít dílnu {ouvrouer} a požívat svobody mistrovského práva {maistrise} tohoto řemesla, aniž by zhotovovaly jakýkoli mistrovský kus {chef d'oeuvre}, pokud se po celou tu dobu řemeslem zabývaly a provozovaly je vlastní prací a pokud řemeslo i obchod dovedou dobře dělat a provozovat, což se dosvědčí dobrým svědectvím podaným o tom soudu, když se budou dávat přijmout, a nikoli jinak; pod pokutou dvaceti pařížských sou, jež připadne napůl králi, našemu řečenému pánu, a napůl řečeným přísežným poctivým mužům {jurez preud'hommes} a přísežným ženám řečeného řemesla.
+- typ: odstavec
+  de: |-
+    7. Item, nul marchant forain apportant lin ou chanvre serencé à Paris pour vendre ne puisse ou doibve vendre ne exposer en vente iceulx lin et chanvre serencé jusques à ce que premièrement ils n'ayent faict descendre et mectre en la halle au lin et chanvre accoustumée, et que ycelles denrées et marchandises soient premièrement veues et visitées par les jurées dudit mestier, à moings que iceulx jurez ayent esté requis de icelles denrées et marchandises visiter, sur peine de vingt sols parisis d'amende à applicquer moitié au Roi et l'autre moitié à la confrairie des jurez et jurées dudict mestier.
+  cs: |-
+    7. Dále, žádný přespolní {forain} kupec, který přiveze do Paříže na prodej vochlovaný {serencé}[^2] len nebo konopí, nesmí ani nemá tento vochlovaný len a konopí prodávat ani vystavovat na prodej, dokud je nejprve nedá složit a uložit v obvyklé tržnici {halle} lnu a konopí a dokud tyto potraviny a zboží nejprve neprohlédnou a neohledají {visitées} přísežné řečeného řemesla, ledaže by o ohledání tohoto zboží byli požádáni [mužští] přísežní; pod pokutou dvaceti pařížských sou, jež připadne napůl králi a napůl bratrstvu přísežných mužů a přísežných žen řečeného řemesla.
+- typ: odstavec
+  de: |-
+    8. Item, que la place de la halle ou lesdites maistresses linières chanvrières ont accoustumé vendre, debiter et achepter leurs marchandises leur sera à tousjours gardée, suyvant les anciennes coustumes, sanz que aulcuns se puissent ingerer de les voulloir destituer de leurdite place ne entrer en possession et jouissance d'icelle.
+  cs: |-
+    8. Dále, místo v tržnici, kde řečené mistrové lnářky a konopářky {linières chanvrières} obvykle prodávají, odbývají a nakupují své zboží, jim bude navždy zachováno podle starých obyčejů, aniž by se kdokoli směl opovážit chtít je z jejich řečeného místa vypudit nebo se ujmout jeho držby a užívání.
+- typ: odstavec
+  de: |-
+    9. Item, pour toutes visitations que lesdits jurez preud'hommes et jurées linières et chanvrières feront des marchandises foraines qui viendront en la halle pour desballer et estre vendeues, sera baillé par lesdits marchans forains auxdits preud'hommes et jurées linières et chanvrières, pour le droit de leur visitation, douze deniers parisis pour chascun cent desdites marchandises, tant lin que chanvre.
+  cs: |-
+    9. Dále, za každé ohledání {visitations}, které řečení přísežní poctiví mužové a přísežné lnářky a konopářky provedou u přespolního zboží, jež přijde do tržnice, aby se tam vybalilo a prodalo, zaplatí řečení přespolní kupci řečeným poctivým mužům a přísežným lnářkám a konopářkám jako poplatek za ohledání dvanáct pařížských denárů {deniers parisis} z každé stovky[^3] řečeného zboží, ať lnu, nebo konopí.
+- typ: odstavec
+  de: |-
+    10. Item, que nulle femme et fille dudit mestier, soit qu'elle ait esté reçeue à la franchise et maistrise dudit mestier de linières et chanvrières, par chef d'oeuvre ou aultrement, ou aultres qui le vouldront estre doresnavant, ne joyra point d'icelle maistrise et franchise si elle est mal renommée de son corps et qu'elle ne s'entretienne bien et honnestement en son hostel et mesnage, mais en sera du tout privée et deboutée pourveu que, par information sur ce faicte, il en soit aparu à justice ou autrement deuement, sommairement et de plain.
+  cs: |-
+    10. Dále, žádná žena ani dívka řečeného řemesla, ať už byla přijata ke svobodě a mistrovskému právu řečeného řemesla lnářek a konopářek mistrovským kusem, nebo jinak, ani jiné, které jimi budou chtít napříště být, nebude tohoto mistrovského práva a svobody požívat, má-li špatnou pověst co do svého těla a nevede-li se dobře a počestně ve svém domě a domácnosti, nýbrž jich bude zcela zbavena a z nich vyloučena, pokud to bude soudu prokázáno vyšetřením, které se o tom provede, nebo jinak řádně, zkráceně a bez soudních formalit.
+- typ: odstavec
+  de: |-
+    11. Toutes linières et chanvrières de Paris seront tenues de ouvrer bien et loyaulment, tant pour les ouvraiges et marchandises qui sont en leurs ouvrouers que pour ceulx qu'ils font pour les bourgeois, bourgeoises et autres, pour lesquels ils besongneront et ouvreront, et des faultes et mesprentures que lesdits
+  cs: |-
+    11. Všechny lnářky a konopářky v Paříži jsou povinny pracovat dobře a poctivě, jak na výrobcích a zboží, které mají ve svých dílnách, tak na těch, které dělají pro měšťany, měšťanky a jiné, pro něž budou pracovat a dělat; a o chybách a proviněních {mesprentures}, které řečení
+poznamky:
+- n: 1
+  text: 'Konec 5. článku stanov lnářů a konopářů z března 1578 (listina III, začátek na s. 47). Celý článek zakazuje mistrovým přetahovat si navzájem učednice bez svolení těch, u nichž slouží.'
+- n: 2
+  text: 'Vochlovaný (serencé, sérancé) len nebo konopí = vlákno pročesané vochlí (séran), připravené k předení.'
+- n: 3
+  text: 'Stovka (cent) – patrně sto liber váhy lnu nebo konopí.'

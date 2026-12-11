@@ -1,0 +1,103 @@
+id: '508'
+list: '508'
+strana: verso
+sken: 533
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    à Vegille d'Appostres, ne à Vegille de Feste solempnelle, & accoustumées à fester oudit mestier, après Nonne sonnée, se n'est en cas de nécessité, comme dessus est déclairée, ouquel cas il convendra avoir le congié de Justice & desdiz Gardes, comme dit est; & qui sera trouvé faisant ou avoir fait le contraire, il l'amendera de vint Solz Tournois, quinze Solz au Roy, & cinq Solz aux Gardes.
+  cs: |-
+    ve vigilii svátků apoštolů ani ve vigilii slavných svátků, které se v řečeném řemesle {mestier} obvykle světí, po odzvonění nony[^1], leda v případě nouze, jak je výše uvedeno; v takovém případě bude třeba mít svolení soudu {Justice} a řečených strážců {Gardes}, jak bylo řečeno. Kdo bude přistižen, že jedná nebo jednal opačně, zaplatí pokutu dvacet sou {Solz} tourských: patnáct sou králi a pět sou strážcům.
+- typ: odstavec
+  de: |-
+    (4) Item. Que nul ne pourra ᵃ lever ouvrouer de tondre en ladicte Ville, se il n'est souffisant de ce faire, & ammené devant Justice pour faire le serment, & s'il n'a aprins ledit mestier en ladicte Ville & Banlieue, ou autre ᵇ ville de Loy, dont il sera tenu enseigner deuement par Lettres, Instrumens, ou autres enseignemens, devant Justice, lesdiz Gardes à ce oyes & appellez, sur la peine de cent Solz Tournois à appliquier au Roy nostredit S.
+  cs: |-
+    (4) Item. Nikdo nesmí v řečeném městě ᵃ otevřít postřihačskou dílnu {ouvrouer}, není-li k tomu způsobilý a nebyl-li přiveden před soud ke složení přísahy, a nevyučil-li se tomu řemeslu v řečeném městě a předměstském okrsku {Banlieue} nebo v jiném ᵇ městě s městským právem {ville de Loy}; to bude povinen řádně prokázat před soudem listinami, notářskými zápisy {Instrumens} nebo jinými doklady, a to za přítomnosti a po přizvání řečených strážců, pod trestem sto sou tourských, které připadnou králi, našemu řečenému pánu.
+- typ: odstavec
+  de: |-
+    (5) Item. Que nul maistre d'icellui mestier ne pourra avoir varlet apprentis, se ycellui maistre n'est souffisant de lui monstrer & aprendre ledit mestier, & se ledit varlet n'est demourant à ses despens continuelment & en son hostel, par l'espace de deux ans; & s'il avenoit que aucun apprentiz dudit mestier se départist de sondit maistre ᶜ ains sondit service ᵈ escheué, sanz avoir renoncé audit mestier, sondit maistre ne pourra avoir apprentiz jusques à ce que ledit terme de deux ans soit passé, sur ladite peine de cent Solz.
+  cs: |-
+    (5) Item. Žádný mistr {maistre} toho řemesla nesmí mít pacholka {varlet} jako učně {apprentis}, není-li sám způsobilý jej tomu řemeslu vyučit a naučit a nebude-li ten pacholek bydlet trvale na jeho náklady a v jeho domě po dobu dvou let. A kdyby se stalo, že některý učeň toho řemesla od svého mistra odejde ᶜ dříve, než bude jeho služba ᵈ dokončena, a přitom se řemesla nezřekne, nesmí ten mistr mít jiného učně, dokud neuplyne řečená doba dvou let, pod řečeným trestem sto sou.
+- typ: odstavec
+  de: |-
+    (6) Item. Que chascun apprentis dudit mestier sera mené par les Gardes d'icellui mestier, faire serment devant Justice, de garder les Ordonnances dudit mestier, & paiera douze Deniers Tournois à Justice; & après les deux ans de service acomplis, il sera ramené par lesdiz Gardes renouveller son serment comme ouvrier d'icellui mestier, & paiera semblablement douze Deniers Tournois à Justice.
+  cs: |-
+    (6) Item. Každého učně toho řemesla přivedou strážci toho řemesla, aby před soudem přísahal, že bude zachovávat nařízení {Ordonnances} toho řemesla, a zaplatí soudu dvanáct denárů {Deniers} tourských. Po vykonání dvou let služby jej řečení strážci znovu přivedou, aby obnovil svou přísahu jako řemeslník {ouvrier} toho řemesla, a zaplatí soudu rovněž dvanáct denárů tourských.
+- typ: odstavec
+  de: |-
+    (7) Item. Que nul maistre qui ait apprentiz, ne se pourra louer à la place.
+  cs: |-
+    (7) Item. Žádný mistr, který má učně, se nesmí dávat najímat na náměstí.[^2]
+- typ: odstavec
+  de: |-
+    (8) Item. Que l'en tondra les draps également aussi-bien ou ᵉ feste comme en lisière, afin ᶠ d'eschever toutes fraudes, & que les marchans ne soient déceuz; & qui sera trouvé faisant ou avoir fait le contraire, il l'amendera de vint Solz Tournois; c'est assavoir, quinze Solz au Roy, & cinq Solz aux Gardes.
+  cs: |-
+    (8) Item. Sukno {draps} se bude postřihovat stejnoměrně, ᵉ na hřbetu[^3] stejně dobře jako u okraje {lisière}, aby se ᶠ zamezilo všem podvodům a aby kupci nebyli oklamáni. Kdo bude přistižen, že jedná nebo jednal opačně, zaplatí pokutu dvacet sou tourských, totiž patnáct sou králi a pět sou strážcům.
+- typ: odstavec
+  de: |-
+    (9) Item. Que nul ne pourra (b) en aissier draps tondus à l'endroit, sur peine de soixante Solz; c'est assavoir, cinquante Solz au Roy, & dix Solz aux Gardes, affin d'eschever toutes fraudes, & que l'en puist mieulx congnoistre quel le drap sera.
+  cs: |-
+    (9) Item. Nikdo nesmí (b) vkládat mezi prkna {en aissier} sukno postřižené na líci, pod pokutou šedesáti sou, totiž padesát sou králi a deset sou strážcům, aby se zamezilo všem podvodům a aby bylo lépe poznat, jaké sukno je.
+- typ: odstavec
+  de: |-
+    (10) Item. Que nul dudit mestier ne pourra avoir que un apprentiz & un (c) alloué tant seulement; lequel apprentiz servira deux ans ainsi & par la manière que dessus est dit.
+  cs: |-
+    (10) Item. Nikdo z toho řemesla nesmí mít víc než jen jednoho učně a jednoho (c) najatého tovaryše {alloué}; ten učeň bude sloužit dva roky tak a tím způsobem, jak bylo řečeno výše.
+- typ: odstavec
+  de: |-
+    (11) Item. Que nul ne tondra draps, s'il n'est (d) moullez & retraiz; & pour ce que promptement l'en ne connoist pas se draps quant l'en les veut faire tondre, sont assez retraiz, lesdiz tondeurs seront tenuz à enquerir par serment à ceulx qui leur apporteront yceulx draps, se ilz sont souffisemment moullez & retraiz, & se ilz leur afferment, ils les pourront bien tondre, & se ilz ne l'affermoient, ilz ne le devroient pas tondre; & qui sera trouvé faisant ou avoir fait le contraire, le drap sera ᵍ forfait & acquiz au Roy nostredit S. & si paiera le tondeur qui ainsi l'aura tondu, soixante Solz Tournois d'amende; c'est assavoir, cinquante Solz au Roy, & dix Solz aux Gardes.
+  cs: |-
+    (11) Item. Nikdo nebude postřihovat sukno, které není (d) namočené a sražené {moullez & retraiz}. A protože když se sukno přináší k postřihu, nelze hned poznat, zda je dostatečně sražené, budou řečení postřihači {tondeurs} povinni se pod přísahou zeptat těch, kdo jim to sukno přinesou, zda je dostatečně namočené a sražené. Jestliže jim to potvrdí, smějí je klidně postřihovat; jestliže by to nepotvrdili, nesměli by je postřihovat. Kdo bude přistižen, že jedná nebo jednal opačně, tomu sukno ᵍ propadne {forfait} a připadne králi, našemu řečenému pánu, a postřihač, který je takto postřihal, zaplatí navíc pokutu {amende} šedesát sou tourských, totiž padesát sou králi a deset sou strážcům.
+- typ: odstavec
+  de: ᵃ ouvroir, boutique.
+  cs: ᵃ dílna, krám [ouvrouer].
+- typ: odstavec
+  de: ᵇ Voyez ci-dessus p. 338. Note (p).
+  cs: ᵇ Viz výše [[338|s. 338, pozn. (p)]].
+- typ: odstavec
+  de: ᶜ avant.
+  cs: ᶜ dříve než [ains].
+- typ: odstavec
+  de: ᵈ achevé.
+  cs: ᵈ dokončená [escheué].
+- typ: odstavec
+  de: ᵉ corr. faîte, & voyez la Note (b) de la page 286 du 7.ᵉ Vol. de ce Rec.
+  cs: ᵉ opr. faîte [hřbet; v tisku feste] a viz pozn. (b) na s. 286 sedmého svazku této sbírky.
+- typ: odstavec
+  de: ᶠ éviter.
+  cs: ᶠ vyhnout se, zamezit [eschever].
+- typ: odstavec
+  de: ᵍ confisqué.
+  cs: ᵍ zabavené [forfait].
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: |-
+    (b) En aissier.] Je n'ai rien trouvé dans le Dict. du Commerce par Savary, sur en aissier ou enaissier, qui peut signifier mettre entre deux ais, deux planches.
+  cs: |-
+    (b) En aissier.] V Dict. du Commerce od Savaryho jsem o výrazu en aissier či enaissier nic nenašel; může znamenat vložit mezi dvě ais, [tj.] dvě prkna.
+- typ: odstavec
+  de: |-
+    (c) Alloué.] Suivant ce même Dict. à ce mot, il signifie un compagnon qui s'engage à travailler chez un maître pendant un certain tems.
+  cs: |-
+    (c) Alloué.] Podle téhož slovníku [Dict.], heslo alloué, toto slovo znamená tovaryše {compagnon}, který se zaváže pracovat u mistra {maître} po určitou dobu.
+- typ: odstavec
+  de: |-
+    (d) Moullez & retraiz.] Je n'ai rien trouvé dans ce Dict. sur le mot Moullez. On y voit seulement que les Lanneurs des mains desquels les draps passent entre celles des Tondeurs, les mouillent pour y faire leur opération, ainsi moullez peut être ici pour mouillez. A l'égard de celui de retrait, j'ai déjà fait une assez longue note ci-dessus page 336. Note (h), de laquelle il résulte que je n'ai pû découvrir certainement ce qu'il signifie. J'ai trouvé depuis que l'article 67 de la Coûtume de Tours, porte qu'on ne doit point vendre de draps à l'aune qu'ils n'aient été mouillez & retraits, & que Du Moulin a fait sur cet article cette apostille: à ce qu'ils ne se puissent plus restraindre, [c'est-à-dire, rétrécir.]
+  cs: |-
+    (d) Moullez & retraiz.] V tomto slovníku [Dict.] jsem o slově moullez nic nenašel. Lze se v něm dočíst pouze to, že česači {Lanneurs}, z jejichž rukou přechází sukno do rukou postřihačů {Tondeurs}, je namáčejí, aby na něm mohli provést svou práci; moullez tu tedy může stát místo mouillez [namočené]. Pokud jde o slovo retrait, napsal jsem k němu již dosti dlouhou poznámku výše na [[336|s. 336, pozn. (h)]], z níž vyplývá, že jsem nemohl s jistotou zjistit, co znamená. Od té doby jsem zjistil, že článek 67 obyčejového práva Tours [Coûtume de Tours] stanoví, že se sukno nesmí prodávat na lokte {aune}, dokud nebylo namočeno a sraženo [mouillez & retraits], a že Du Moulin k tomuto článku připojil glosu: à ce qu'ils ne se puissent plus restraindre [aby se už nemohlo srážet], [to jest zúžit.]
+poznamky:
+- n: 1
+  text: |-
+    Nona (Nonne) – liturgická hodinka kolem třetí hodiny odpolední; zvonění na nonu ukončovalo práci v předvečer svátků.
+- n: 2
+  text: |-
+    „se louer à la place“ – nabízet se k najmutí na náměstí (místě, kde se scházeli řemeslníci hledající práci za mzdu). Mistr, který má učně, se tedy nesmí zároveň nechávat najímat jako námezdní síla u jiných.
+- n: 3
+  text: |-
+    V tisku „ou feste“, editor opravuje na „faîte“ (hřbet, vrchol). Patrně jde o střed sukna (hřbet v místě podélného přeložení látky přes postřihovací stůl) na rozdíl od jeho okrajů: postřihač má stříhat vlas stejně pečlivě uprostřed jako u kraje.

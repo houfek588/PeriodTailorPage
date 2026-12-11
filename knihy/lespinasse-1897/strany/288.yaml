@@ -1,0 +1,71 @@
+id: '288'
+list: '288'
+strana: verso
+sken: 314
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    maistre dudict mestier, ou chez les maistres ou en la maison de la vefve d'ung maistre, et ne pourra emploier que bonnes estoffes, loyalles et marchandes, et s'il y a pourfilleures, qu'elles soient toutes fines ou toutes faulces, non meslées l'une avec l'aultre, pour l'abbuz qui s'y pourroit commectre, et que le cordon soit tout fin ou tout faulx, sy ce n'est que celluy qui le vouldra porter l'ait livré ou commandé à faire audict maistre et sans fraulde; et qui fera le contraire paiera ung escu sol à applicquer comme dessus.
+  cs: |-
+    mistrem řečeného řemesla {mestier}, anebo [nepracuje] u mistrů či v domě vdovy po mistrovi; a smí používat jen dobré, poctivé a obchodovatelné materiály {estoffes}. Je-li klobouk zdoben lemováním {pourfilleures},[^1] musí být celé pravé, nebo celé falešné, nesmí se jedno s druhým míchat, kvůli podvodu, k němuž by tím mohlo docházet; a šňůra {cordon} [kolem klobouku] musí být celá pravá, nebo celá falešná, ledaže ji ten, kdo bude klobouk nosit, řečenému mistrovi sám dodal nebo ji u něho takto objednal, a to bez podvodu. Kdo učiní opak, zaplatí jeden écu se sluncem {escu sol},[^2] s naložením jako výše.
+- typ: odstavec
+  de: |-
+    25. Item, que nul dudict mestier ne pourra aller au devant des denrées que l'on apporte à Paris pour vendre et mesme des agnelins et autres estoffes concernans ledict mestier que l'on porte audict Paris pour vendre, sur peine d'ung tiers d'escu à applicquer comme dessus.
+  cs: |-
+    25. Item, nikdo z řemesla nesmí vycházet naproti zboží, které se přiváží na prodej do Paříže,[^3] a zvláště ne jehněčí vlně {agnelins} a jiným materiálům, jichž se řemeslo týká a které se do řečené Paříže vozí na prodej, pod pokutou třetiny écu, s naložením jako výše.
+- typ: odstavec
+  de: |-
+    26. Item, nul ne pourra ouvrer ne faire monstre ny estallage, les jours de dymenches ny festes commandées de l'Eglise, sur peine d'ung tiers d'escu d'amende à applicquer comme dessus.
+  cs: |-
+    26. Item, nikdo nesmí pracovat ani vykládat a vystavovat zboží o nedělích ani o svátcích přikázaných církví, pod pokutou {amende} třetiny écu, s naložením jako výše.
+- typ: odstavec
+  de: |-
+    27. Item, sy aucun compaignon ayant fait son apprentissaige de cinq ans, suivant l'ordonnance en ceste Ville de Paris, espouse la vefve d'ung deffunct maistre chappellier ou fille d'ung desdicts maistres, ne sera tenu de servir les maistres outre les cinq ans de son apprentissaige, ains pourra estre reçeu à chef d'oeuvre sans servir les quatre ans après sondict apprentissaige, et sans fraude; et ne sera tenu faire pour son chef d'oeuvre que le chappeau frizé et le feustre d'aignelin couvert de veloux ou de taffetas, comme il est speciffié cy devant.
+  cs: |-
+    27. Item, pojme-li některý tovaryš {compaignon}, který podle nařízení vykonal v tomto městě Paříži pětiletou učňovskou dobu {apprentissaige}, za manželku vdovu po zesnulém mistru kloboučníkovi {chappellier} nebo dceru některého z řečených mistrů, nebude povinen sloužit mistrům déle než pět let svého učení, nýbrž bude moci být připuštěn k mistrovskému kusu {chef d'oeuvre}, aniž by po svém učení sloužil čtyři roky, a to bez podvodu; a za mistrovský kus bude povinen zhotovit jen kadeřavý klobouk {chappeau frizé} a plstěný klobouk z jehněčí vlny {feustre d'aignelin} potažený sametem {veloux} nebo taftem {taffetas}, jak je výše stanoveno.
+- typ: odstavec
+  de: |-
+    28. Item, que tous les maistres chappelliers pourront picquer(1) ou faire picquer chappeaulx de soye ou de layne à court poil et long poil, selon l'usaige et commodité du temps, et autres estoffes bonnes, loyalles et marchandes.
+  cs: |-
+    28. Item, všichni mistři kloboučníci smějí propichovat {picquer}(1) nebo dávat propichovat klobouky z hedvábí {soye} nebo z vlny s krátkým i dlouhým chlupem, podle zvyklostí a potřeb doby, i jiné dobré, poctivé a obchodovatelné materiály.
+- typ: odstavec
+  de: |-
+    29. Aussy les fils des fils ou des filles de maistres chappelliers de ceste Ville de Paris, qui ne seront point dudict mestier de chapellier, ayans esté apprentiz par l'espace de cinq ans chez ung chapellier en ceste Ville de Paris, ne seront tenuz servir lesdicts quatre ans oultre ledit apprentissaige de cinq ans, ne faire pour leur chef d'oeuvre que le chappeau frizé et le feustre d'agnelin couvert de veloux ou de taffetas.
+  cs: |-
+    29. Rovněž synové synů nebo dcer mistrů kloboučníků tohoto města Paříže, kteří [sami] nebudou kloboučnického řemesla, pokud se po dobu pěti let učili u kloboučníka v tomto městě Paříži, nebudou povinni sloužit řečené čtyři roky nad řečené pětileté učení ani dělat za mistrovský kus nic jiného než kadeřavý klobouk a plstěný klobouk z jehněčí vlny potažený sametem nebo taftem.
+- typ: odstavec
+  de: |-
+    Fait audit Chastellet, le mercredy septiesme jour de may, l'an mil cinq cent soixante dix huict(2).
+  cs: |-
+    Dáno v řečeném Châteletu ve středu sedmého dne měsíce května léta tisícího pětistého sedmdesátého osmého(2).
+- typ: odstavec
+  de: (1) Piquer, percer l'étoffe d'espace en espace.
+  cs: (1) Piquer, propichovat látku v pravidelných odstupech.
+- typ: odstavec
+  de: (2) Lettres patentes de Henri III confirmatives, de mai 1578. Enregistrement au Parlement, du 31 janvier 1587.
+  cs: (2) Potvrzující patentní listina {Lettres patentes} Jindřicha III. z května 1578. Zapsána u parlamentu 31. ledna 1587.
+- typ: odstavec
+  de: |-
+    1570, 5 janvier. — Arrêt du Parlement qui ordonne que les chapeaux amenés de pays étrangers pourront être mis en montre par les merciers jusques au nombre de six diverses natures et façons, et de chacune desdites natures un seul séparément. (Coll. Lamoignon, t. VIII, fol. 525. — Coll. Lamare, 21793, fol. 36, impr.)
+  cs: |-
+    1570, 5. ledna. — Nález parlamentu {Arrêt du Parlement}, který nařizuje, že klobouky přivezené z cizích zemí smějí kramáři {merciers} vystavovat až do počtu šesti různých druhů a provedení, a z každého z těchto druhů jen po jednom kuse. (Coll. Lamoignon, t. VIII, fol. 525. — Coll. Lamare, 21793, fol. 36, impr.)
+- typ: odstavec
+  de: |-
+    1584, 17 octobre. — Autres lettres patentes de Henri III pour faire procéder à la vérification des articles de statuts présentés par les chapeliers le 7 mai 1578. (Ordonn., X1a, 8638, fol. 435.)
+  cs: |-
+    1584, 17. října. — Další patentní listina Jindřicha III., jíž se nařizuje přezkoumat články stanov {statuts} předložené kloboučníky {chapeliers} 7. května 1578. (Ordonn., X1a, 8638, fol. 435.)
+- typ: odstavec
+  de: |-
+    1594, juin. — Lettres patentes de Henri IV confirmant purement et simplement les statuts des chapeliers. (Coll. Lamoignon, t. IX, fol. 759.)
+  cs: |-
+    1594, červen. — Patentní listina Jindřicha IV., která prostě a bez výhrad potvrzuje stanovy kloboučníků. (Coll. Lamoignon, t. IX, fol. 759.)
+poznamky:
+- n: 1
+  text: 'Pourfilures (pourfilleures): lemování či obšití okraje klobouku zlatou nebo stříbrnou nití (pourfiler = lemovat kovovou nití). Článek zakazuje míchat pravou (ryzí) a falešnou (napodobenou) kovovou nit.'
+- n: 2
+  text: 'Écu sol (écu au soleil, écu d''or au soleil): francouzská zlatá mince s malým sluncem nad korunou, ražená od roku 1475; od roku 1577 byla v účetnictví základní jednotkou (1 écu = 3 libry tourské). Odtud i pokuty ve stanovách z roku 1578 v écu a jejich zlomcích.'
+- n: 3
+  text: '„Aller au devant des denrées“ – vycházet zboží naproti na cestu do města a skupovat je dříve, než dorazí na trh (předkupnictví), což cechovní předpisy běžně zakazovaly.'

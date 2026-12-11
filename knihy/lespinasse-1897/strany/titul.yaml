@@ -1,0 +1,37 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 5
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: HISTOIRE GÉNÉRALE DE PARIS
+  cs: DĚJINY PAŘÍŽE (HISTOIRE GÉNÉRALE DE PARIS)
+- typ: nadpis
+  uroven: 1
+  de: LES MÉTIERS ET CORPORATIONS DE LA VILLE DE PARIS
+  cs: ŘEMESLA A CECHY MĚSTA PAŘÍŽE
+- typ: odstavec
+  de: III
+  cs: III
+- typ: odstavec
+  de: XIVe-XVIIIe SIÈCLE
+  cs: 14.–18. STOLETÍ
+- typ: odstavec
+  de: |-
+    TISSUS, ÉTOFFES, VÊTEMENT. CUIRS ET PEAUX, MÉTIERS DIVERS
+  cs: |-
+    TKANINY, LÁTKY, ODĚV. KŮŽE A KOŽEŠINY, RŮZNÁ ŘEMESLA
+- typ: odstavec
+  de: PAR RENÉ DE LESPINASSE
+  cs: SEPSAL RENÉ DE LESPINASSE
+- typ: odstavec
+  de: |-
+    PARIS. IMPRIMERIE NATIONALE. M DCCC XCVII
+  cs: |-
+    PAŘÍŽ. NÁRODNÍ TISKÁRNA (IMPRIMERIE NATIONALE). 1897[^1]
+poznamky:
+- n: 1
+  text: |-
+    Uprostřed titulního listu je vyobrazení líce a rubu jetonu (pamětního žetonu) Šesti sborů pařížských kupců z roku 1698: na líci portrét Ludvíka XIV. s opisem „LES SIX CORPS DES MARCHANDS“ (Šest sborů kupců), na rubu sedící muž s otepí prutů (narážka na bajku o svazku prutů: jednotlivé pruty zlomit lze, svázané ne) a opisem „VINCIT CONCORDIA FRATRUM“ (Svornost bratří vítězí) a letopočtem 1698. Přes vyobrazení je otištěno razítko výpůjční služby Bibliothèque nationale („SERVICE DU PRÊT“) a na skenu ho přetíná tah perem. Vyobrazení v edici není vyříznuto.

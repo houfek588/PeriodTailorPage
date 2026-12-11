@@ -1,0 +1,69 @@
+id: '277'
+list: '277'
+strana: recto
+sken: 303
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Escript et donné soubs le seel de la prevosté de Paris, le quinziesme jour du mois d'avril, l'an mil trois cens vint trois(1).
+  cs: Psáno a dáno pod pečetí pařížského prévôtství {prevosté}, patnáctého dne měsíce dubna léta tisícího třístého dvacátého třetího(1).
+- typ: nadpis
+  uroven: 2
+  de: II. 1387, 1er février.
+  cs: II. 1387, 1. února.
+- typ: odstavec
+  de: Statuts des chapeliers de feutre et mitainiers réunis, en 46 articles.
+  cs: Stanovy {statuts} spojených kloboučníků plstěných klobouků {chapeliers de feutre} a palčákářů {mitainiers}, o 46 článcích.
+- typ: odstavec
+  de: Coll. Lamoignon, t. III, fol. 38, d'après le Livre vert ancien(2).
+  cs: Coll. Lamoignon, t. III, fol. 38, d'après le Livre vert ancien(2).
+- typ: odstavec
+  de: 'C''est le registre des chapeliers, miteniers et aumuciers de la Ville de Paris :'
+  cs: 'Toto je registr kloboučníků {chapeliers}, palčákářů {miteniers} a almucářů {aumuciers} města Paříže:'
+- typ: odstavec
+  de: |-
+    1. Quiconques vouldra estre chapelliers de feutre et de bièvre et faiseur d'aumuce à Paris, estre le pourra franchement, selon les poins et ordonnances desdis mestiers cy après esclarcis.
+  cs: |-
+    1. Kdokoli bude chtít být v Paříži kloboučníkem plstěných {feutre} a bobřích {bièvre} klobouků a výrobcem almucí {aumuce}, smí jím svobodně být podle bodů a nařízení {ordonnances} řečených řemesel {mestiers}, níže vyložených.
+- typ: odstavec
+  de: |-
+    2. Item, que doresnavant nuls ouvriers esdiz deux mestiers ne puissent donner à ouvrer à personne nule, s'il n'est maistres du mestier, ou enfans de maistre, ou femme veufve de maistre ou souffisans, qu'il saiche ouvrer de sizaille et de chardon, et fouler sur selle et sur estalle, et tondre, pour tenir ouvrouer, en peine de vingt sols parisis d'amende, xiiii sols au Roy et vi aux jurez.
+  cs: |-
+    2. Item, napříště žádný řemeslník {ouvriers} v obou řečených řemeslech nesmí dávat práci nikomu, kdo není mistrem {maistres} řemesla, dítětem mistra nebo vdovou po mistrovi, anebo [kdo není] způsobilý, tj. aby uměl pracovat nůžkami {sizaille} a soukenickou štětkou {chardon}, valchovat na stolici a na desce {sur selle et sur estalle} a postřihovat {tondre}, aby mohl mít dílnu {ouvrouer}; pod pokutou {amende} dvaceti pařížských sous {sols parisis}, 14 sous králi a 6 přísežným {jurez}.[^1]
+- typ: odstavec
+  de: |-
+    3. Item, que chacun desdiz mestiers sera tenu de ouvrer de bonnes laynes de saison, fillées au touret; et que ce soit droicte lainne pelisse et tondue de bonne saison, c'est assavoir, depuis la my-aoust jusques à l'en tond à jours(3). Et s'ils euvrent d'autres laines, si comme de gratie et de boutie(4) ou d'autres faulces et mauvaises estoffes, le fil qui en sera fait sera ars, et paiera cellui qui l'aura fait l'amende de vingt sols parisis, c'est assavoir, xiiii sols au Roy et vi aux jurez.
+  cs: |-
+    3. Item, každé z řečených řemesel bude povinno pracovat s dobrou vlnou {laynes} z pravé doby [stříže], spředenou na kolovratu {touret}; a ať je to pravá kožešinová vlna {lainne pelisse} a vlna stříhaná v dobrou dobu, totiž od poloviny srpna, dokud se dá stříhat za denního světla(3). A budou-li pracovat s jinou vlnou, jako je „gratie“ a „boutie“ {gratie et boutie}(4), nebo s jinými falešnými a špatnými materiály {estoffes}, příze z nich zhotovená bude spálena a ten, kdo ji zhotovil, zaplatí pokutu dvaceti pařížských sous, totiž 14 sous králi a 6 přísežným.[^2]
+- typ: odstavec
+  de: '(1) Les fourreurs de chapeaux ont des statuts dans le Livre des Métiers, sur lesquels nous avons émis quelques doutes (voir p. 206 de notre édition), en raison de la différence de transcription; mais il est bien certain qu''ils avaient des statuts particuliers jusqu''au commencement du XIVe siècle. Deux mentions seulement les concernent; après quoi, ils ont dû fusionner avec les chapeliers de feutre :'
+  cs: '(1) Podšívači klobouků {fourreurs de chapeaux} mají v Livre des Métiers stanovy, o nichž jsme vyslovili jisté pochybnosti (viz s. 206 našeho vydání) kvůli rozdílnému znění opisů; je však zcela jisté, že až do počátku 14. století měli zvláštní stanovy. Týkají se jich jen dvě zmínky; potom zřejmě splynuli s kloboučníky plstěných klobouků:'
+- typ: odstavec
+  de: |-
+    Fourreurs de chapeaux de feutre : vidimus des statuts d'Étienne Boileau, en 11 articles, rendu par Jehan Pacot, lieutenant du prévôt de Paris, «le dymanche avant la mi-caresme, l'an de grace mil cccxxiii». (Ms. Sorbonne, fr. 24069, fol. 99.)
+  cs: |-
+    Podšívači plstěných klobouků: vidimus {vidimus} stanov z doby Étienna Boileaua o 11 článcích, vydaný Jehanem Pacotem, zástupcem pařížského prévôta, „v neděli před středopostím, léta Páně 1323“. (Ms. Sorbonne, fr. 24069, fol. 99.)
+- typ: odstavec
+  de: Fourreurs de chapeaux de feutre, même texte, sans date ni formules, au folio 156.
+  cs: Podšívači plstěných klobouků, týž text bez data a bez formulí, na fol. 156.
+- typ: odstavec
+  de: 'Fourreurs de chapeaux de feutre : vidimus de Charles IV aux mêmes statuts, du 15 juin 1324. (Ms. Sorbonne, fr. 24069, fol. 156.)'
+  cs: 'Podšívači plstěných klobouků: vidimus Karla IV. k týmž stanovám z 15. června 1324. (Ms. Sorbonne, fr. 24069, fol. 156.)'
+- typ: odstavec
+  de: Mêmes pièces dans le ms. Lamare, fol. 48; dans le ms. Châtelet, fol. 71 v° et 97; dans les Ordonn. des Rois de France, t. XI, p. 493.
+  cs: Tytéž listiny v ms. Lamare, fol. 48; v ms. Châtelet, fol. 71 v° a 97; v Ordonn. des Rois de France, t. XI, p. 493.
+- typ: odstavec
+  de: (2) Le livre vert ancien du Châtelet étant perdu, la copie de la Collection Lamoignon est le seul texte auquel nous puissions avoir recours. Ni le recueil des Ordonnances ni les registres du Trésor des Chartes ne l'ont reproduit. L'union des deux métiers, rare à cette époque ancienne, méritait d'attirer l'attention sur ces règlements.
+  cs: (2) Protože starý Zelený registr (Livre vert ancien) Châteletu se ztratil, je opis ve sbírce Lamoignon jediným textem, k němuž se můžeme uchýlit. Neotiskla jej sbírka Ordonnances ani registry Trésor des Chartes. Spojení obou řemesel, v té dávné době vzácné, si zasloužilo, aby se na tyto řády {règlements} upozornilo.
+- typ: odstavec
+  de: (3) Tant que l'on peut tondre au jour sans lumière.
+  cs: (3) Dokud se dá stříhat za dne bez svícení.
+- typ: odstavec
+  de: (4) Mauvaise laine et mal façonnée.
+  cs: (4) Špatná a špatně zpracovaná vlna.
+poznamky:
+- n: 1
+  text: 'Římské číslice tisku (xiiii, vi) jsou v překladu převedeny na arabské. „Chardon“ je soukenická štětka (plody štětky soukenické, Dipsacus sativus), jíž se vyčesával vlas; „ouvrer de sizaille et de chardon“ = umět postřihovat a vyčesávat. „Selle“ a „estalle“ jsou zřejmě valchovací stolice a pracovní deska, na nichž se plst ručně valchovala.'
+- n: 2
+  text: '„Lainne pelisse“ je patrně vlna z kůží (z kožešin, tzv. kožní vlna), na rozdíl od vlny stříhané z živých ovcí; výklad je nejistý.'

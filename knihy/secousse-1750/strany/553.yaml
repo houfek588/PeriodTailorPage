@@ -1,0 +1,43 @@
+id: '553'
+list: '553'
+strana: recto
+sken: 578
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    présentes voulons, Nous plaist, & de nostre dicte auctorité Royal, plaine puissance & grace espécial octroyons ausdis Jurez & Gardes, présens & advenir, estre du tout en tout tenuës, gardées & observées sans enfraindre, ᵃ tout ainsi & par la forme & manière que cy-dessus est dit, spécifié, déclaré, augmenté & ordonné. Si donnons en mandement à nostre Prévost de Paris qui à présent est, & à noz Prévostz de Paris qui pour le temps advenir seront, à tous noz autres Justiciers & Officiers, & à tous les ᵇ Justiciers de nostre Royaulme, ou à leurs Lieuxtenans, & à chascun d'eulx, si comme à lui appartendra, que les Ordonnances, poins & articles cy-dessus contenus, exprimez & augmentez, facent tenir, garder, entretenir & acomplir par ceulx à qui il appartendra, sans les enfraindre en aucune manière. Et que ce soit ferme chose & estable à tousjours, Nous avons fait mectre nostre Séel à ces présentes: Sauf en autres choses nostre droit, & l'autruy en toutes.
+  cs: |-
+    listinou chceme, ráčíme a z naší uvedené královské autority, plné moci a zvláštní milosti udělujeme uvedeným přísežným {Jurez} a strážcům {Gardes}, nynějším i budoucím, aby byly zcela a ve všem zachovávány, dodržovány a plněny bez porušení, ᵃ právě tak a v té podobě a takovým způsobem, jak je výše řečeno, určeno, vyhlášeno, rozšířeno a ustanoveno. Přikazujeme proto našemu pařížskému prévôtovi {Prévost de Paris}, který je nyní, a našim pařížským prévôtům, kteří budou v budoucnu, všem našim ostatním soudcům {Justiciers} a úředníkům {Officiers} a všem ᵇ soudcům našeho království nebo jejich zástupcům {Lieuxtenans}, a každému z nich, jak mu to přísluší, aby výše obsažená, vyjádřená a rozšířená nařízení {Ordonnances}, body a články {articles} dali zachovávat, dodržovat, udržovat a plnit těmi, jichž se to týká, a aby je nijak neporušovali. A aby to bylo pevné a stálé navždy, dali jsme k této listině připojit svou pečeť, s výhradou našeho práva v jiných věcech a práva kohokoli jiného ve všech.
+- typ: odstavec
+  de: |-
+    Donné à Paris, ou mois de Décembre, l'an de grace mil CCCC & deux, & de nostre regne le XXIIIᵉ.
+  cs: |-
+    Dáno v Paříži v měsíci prosinci léta Páně 1402, našeho kralování 23.
+- typ: odstavec
+  de: |-
+    Ainsi escript & signé sur le reploy. Par le Roy, le Sire d'Omont, Mess. Guillaume ᶜ Martel, Maistre Jehan de Boissay & autres, présens. NEAUVILLE. Visa. ᵈ CONTENTOR. ᵉ FERRON.
+  cs: |-
+    Tak napsáno a podepsáno na ohybu {reploy} [listiny][^1]. Z rozkazu krále, za přítomnosti pána z Omontu, messira Guillauma ᶜ Martela, mistra Jehana de Boissay a jiných. NEAUVILLE. Visa. ᵈ CONTENTOR. ᵉ FERRON.[^2]
+- typ: odstavec
+  de: ᵃ tout advisé. T. C.
+  cs: ᵃ tout advisé [po zralé úvaze; místo tout ainsi] – T. C.
+- typ: odstavec
+  de: ᵇ autres Justiciers. 2.ᵉ cop.
+  cs: ᵇ autres Justiciers [ostatním soudcům; místo Justiciers] – 2. opis.
+- typ: odstavec
+  de: ᶜ Marcel. 2.ᵉ cop.
+  cs: ᶜ Marcel [místo Martel] – 2. opis.
+- typ: odstavec
+  de: ᵈ Voyez le 5.ᵉ Vol. de ce Rec. p. 22. Note (h).
+  cs: ᵈ Viz 5. svazek této sbírky, s. 22, pozn. (h).
+- typ: odstavec
+  de: ᵉ Freron. 2.ᵉ cop.
+  cs: ᵉ Freron [místo Ferron] – 2. opis.
+poznamky:
+- n: 1
+  text: Reploy (plica) – přehnutý dolní okraj pergamenové listiny, jímž se provlékaly šňůry pečeti; na něj kancelář zapisovala jména přítomných a podpis sekretáře.
+- n: 2
+  text: 'Kancelářské poznámky: „Par le Roy…“ uvádí, kdo byl přítomen, když král listinu nařídil; Neauville a Ferron jsou královští sekretáři, kteří listinu podepsali; „Visa“ značí, že listinu prohlédl kancléř (nebo jeho zástupce) před zpečetěním; latinské „Contentor“ („jsem uspokojen“) je poznámka úředníka, že byl zaplacen kancelářský poplatek (srov. odkaz editora v glose ᵈ).'

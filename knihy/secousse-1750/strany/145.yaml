@@ -1,0 +1,65 @@
+id: '145'
+list: '145'
+strana: recto
+sken: 170
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: de soixante Solz d'Amende, au Roy nostre Sire, & d'estre privé du mestier par an & par jour.
+  cs: pokutou šedesáti sou {Solz} pro krále, našeho pána, a pod ztrátou řemesla {mestier} na rok a den.
+- typ: odstavec
+  de: |-
+    (12) Item. Que aucun Varlet estant en service, ne pourra faire ouvrer sa femme dudit mestier, jusques à ce qu'il soit Maistre; & s'il avenoit que il fust Maistre, & que depuis il alast de vie à trespassement, & sa femme se marioit à autre homme que dudit mestier, ᵃ & que dores mais en avant, elle n'en pourra ouvrer; & qui sera trouvé avoir fait le contraire, il l'amendera d'Amende arbitraire à la volonté de Justice: sauf que se la femme estoit fille de Maistre, ou ᵇ eust acquis la franchise du mestier, en icelui cas, elle en pourra ouvrer.
+  cs: |-
+    (12) Item. Žádný pacholek {Varlet}, který je ve službě, nesmí dávat svou ženu pracovat v řečeném řemesle, dokud nebude mistrem {Maistre}; a kdyby se stalo, že by byl mistrem a pak odešel z tohoto života a jeho žena by se provdala za jiného muže, než je z řečeného řemesla, ᵃ pak napříště v něm pracovat nesmí; kdo bude přistižen, že učinil opak, zaplatí za to pokutu {Amende} podle vůle soudu. Vyjma případ, že by ta žena byla dcerou mistra nebo ᵇ nabyla práva řemesla {franchise}; v takovém případě v něm pracovat smí.
+- typ: odstavec
+  de: |-
+    (13) Item. Que nul dudit mestier ne pourra vendre ne marchander de vielles cardes, se elles ne sont bonnes & souffisantes, & qu'ilz soient ryvetées de vielz cuir semblablement, sanz mettre nuef; & qui sera trouvé faisant ou avoir fait le contraire, lesdictes cardes seront arses au lieu ordonné, ainsi comme tout le temps passé a esté accoustumé, le ᶜ Venredi avant Noel, à la vielle Tour ou marchié.
+  cs: |-
+    (13) Item. Nikdo z řečeného řemesla nesmí prodávat ani nabízet ke koupi stará česla {cardes}, nejsou-li dobrá a dostatečná a nejsou-li rovněž přinýtována {ryvetées} starou kůží, aniž se k ní přidá nová; kdo bude přistižen, že činí nebo učinil opak, řečená česla budou spálena na určeném místě, jak bylo po všechen minulý čas obyčejem, v ᶜ pátek před Vánoci u Staré věže na tržišti.
+- typ: odstavec
+  de: |-
+    (15) Item. Pour le bien & utilité de la chose publique, & avoir congnoissance des choses dessus dictes, seront esleus par le conseil dudit mestier, quatre Preud'hommes bons & loyaux, au terme de Noel, lesquelz seront commis de par le Roy, & jurez devant ledit Bailli ou son Lieutenant, qui feront tenir & garder les peines & articles dessus déclarées, par la maniere que dit est, & qui rapporteront audit Bailli ou son Lieutenant, toutes les mauvaistiez & faux ouvrages que ilz trouveront oudit mestier, afin d'avoir les Amendes dessus déclarées; & yront iceulx Gardes visiter de nuit & de jour, toutesfoiz & quantefoiz que il leur plaira, pour trouver la verité des choses dessus dictes, & seront creuz yceulx quatre Jurez, par leurs Seremens de ce qu'ilz rapporteront devant ledit Bailli ou son Lieutenant, des choses touchans ledit mestier, & les articles dessus diz.
+  cs: |-
+    (15) Item. Pro dobro a užitek obecného blaha a k dohledu nad výše řečenými věcmi budou radou řečeného řemesla v termínu o Vánocích zvoleni čtyři bezúhonní muži {Preud'hommes}, dobří a poctiví, kteří budou ustanoveni jménem krále a odpřisáhnou před řečeným bailliem {Bailli} nebo jeho zástupcem {Lieutenant}; ti budou dbát na dodržování a zachovávání výše vyhlášených pokut a článků {articles} způsobem, jak bylo řečeno, a řečenému bailliovi nebo jeho zástupci oznámí všechny nepoctivosti a falešné výrobky, které v řečeném řemesle naleznou, aby byly vybrány výše stanovené pokuty; a tito strážci {Gardes} budou chodit na prohlídky {visiter} v noci i ve dne, kdykoli a kolikrát se jim zlíbí, aby zjistili pravdu o výše řečených věcech; a těmto čtyřem přísežným {Jurez} se bude na jejich přísahu věřit ve všem, co před řečeným bailliem nebo jeho zástupcem oznámí o věcech týkajících se řečeného řemesla a výše řečených článků.
+- typ: odstavec
+  de: |-
+    (17) Item. Que tous ceulx qui feront ou auront fait, ou ᵈ qu'ilz seront trouvez faisant le contraire de ceste présente Ordenance, seront contrains de faire & paier au Roy nostre Sire, les offenses & Amendes dessus déclarées, par ledit Bailli de Rouen ou son Lieutenant, par le rapport des diz Gardes & Jurez, ainsi comme dessus est dit.
+  cs: |-
+    (17) Item. Všichni, kdo budou činit nebo učinili, nebo ᵈ kteří budou přistiženi, že činí opak tohoto nařízení {Ordenance}, budou řečeným bailliem rouenským nebo jeho zástupcem přinuceni dát a zaplatit králi, našemu pánu, výše stanovené náhrady za přestupky a pokuty, a to na základě zprávy řečených strážců a přísežných, jak bylo řečeno výše.
+- typ: odstavec
+  de: |-
+    Laquelle Ordenance ainsi par nous faite, comme dit est, les dessus nommez Gardes, Maistres & Ouvriers dudit mestier, pour eulx & pour tout le commun dudit mestier, promistrent & jurèrent tenir, garder & entériner sanz enfraindre. En tesmoin de ce, Nous avons mis à ces présentes Lettres, le Séel de la Baillie de Rouen. Donné audit lieu de Rouen, l'an & le XIIII.ᵉ jour d'Aoust dessus diz.
+  cs: |-
+    Toto nařízení, námi takto vydané, jak bylo řečeno, slíbili a odpřisáhli výše jmenovaní strážci, mistři a řemeslníci {Ouvriers} řečeného řemesla za sebe i za celou obec řečeného řemesla dodržovat, zachovávat a plnit, aniž by je porušili. Na svědectví toho jsme k této listině přivěsili pečeť rouenského bailliagu {Baillie}. Dáno na řečeném místě v Rouenu, výše řečeného léta a 14. dne srpna.
+- typ: nadpis
+  uroven: 3
+  de: Suitte des dernières Lettres de Charles VI.
+  cs: Pokračování poslední listiny Karla VI.
+- typ: odstavec
+  de: |-
+    Lesquelles Lettres dessus transcriptes, & tout le contenu en icelles, Nous avons fermes, estables & aggréables, & ycelles louons, gréons, approuvons, ratiffions, & par ces présentes, de grace espécial confermons. Si donnons en mandement par ces présentes, au Bailli de Rouen, qui est à présent & sera pour le temps avenir, ou à son Lieutenant, que des Ordonnances dessus déclarées, & de nostre présente confirmacion, il face les Gardes, Maistres & Ouvriers du mestier de faire cardes de nostre Ville & Bailliage de Rouen, joïr & user paisiblement, & ycelles Ordonnances tenir & garder de point en point, sanz enfraindre en aucune maniere. Et pour ce que ce soit ferme chose & estable à touzjours, Nous avons fait mettre nostre Séel à ces présentes Lettres: sauf en autres choses nostre droit, & l'autrui en toutes.
+  cs: |-
+    Tuto výše přepsanou listinu i všechen její obsah máme za pevnou, stálou a milou, chválíme ji, svolujeme k ní, schvalujeme ji, ratifikujeme a touto listinou z naší zvláštní milosti potvrzujeme. Proto touto listinou přikazujeme bailliovi rouenskému, který je nyní a bude v budoucnu, nebo jeho zástupci, aby strážcům, mistrům a řemeslníkům řemesla výroby česel v našem městě a bailliagi {Bailliage} Rouenu dal pokojně požívat a užívat výše vyhlášených nařízení {Ordonnances} i tohoto našeho potvrzení a aby je ta nařízení dal dodržovat a zachovávat bod po bodu, aniž by je jakkoli porušovali. A aby to bylo pevné a stálé navždy, dali jsme k této listině přivěsit naši pečeť, s výhradou našeho práva v jiných věcech a práva kohokoli jiného ve všech.
+- typ: odstavec
+  de: |-
+    Donné à Paris, le pénultiéme jour d'Aoust, l'an de grace mil CCC IIII.ˣˣ & dix sept; & de nostre regne le XVII.ᵉ
+  cs: |-
+    Dáno v Paříži předposledního dne srpna léta Páně 1397, našeho kralování 17.
+- typ: odstavec
+  de: Par le Roy, à la relacion du Conseil. CHALIGANT.
+  cs: Z rozkazu krále, na zprávu rady. CHALIGANT.
+- typ: odstavec
+  de: ᵃ conjonction inutile.
+  cs: ᵃ nadbytečná spojka [&].
+- typ: odstavec
+  de: ᵇ appar. en se faisant recevoir Maîtresse.
+  cs: ᵇ zřejmě tím, že se dala přijmout za mistrovou [eust acquis la franchise].
+- typ: odstavec
+  de: ᶜ Vendredy.
+  cs: ᶜ pátek [Venredi].
+- typ: odstavec
+  de: ᵈ qui.
+  cs: ᵈ kteří [qu'ilz].

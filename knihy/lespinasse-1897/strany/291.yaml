@@ -1,0 +1,131 @@
+id: '291'
+list: '291'
+strana: recto
+sken: 317
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et maistres de la communaulté des chapelliers de nostre bonne Ville, faulxbourgs, banlieue, prevosté et vicomté de Paris, Nous ont très humblement faict remonstrer
+  cs: |-
+    a mistři cechu {communaulté} kloboučníků {chapelliers} našeho dobrého města, předměstí, okolí, prévôtství a vikomtství Paříže, Nám velmi pokorně předložili,
+- typ: odstavec
+  de: 6. Un maître ne pourra ouvrir boutique par don de lettre ou autrement.
+  cs: 6. Mistr nesmí otevřít krám na základě uděleného [královského] listu ani jiným způsobem.
+- typ: odstavec
+  de: 7. Nul ne sera reçu maître sans faire chef-d'œuvre.
+  cs: 7. Nikdo nebude přijat za mistra bez zhotovení mistrovského kusu {chef-d'œuvre}.
+- typ: odstavec
+  de: 8. Les maîtres pourront s'établir à leur gré dans les faubourgs.
+  cs: 8. Mistři se smějí podle libosti usadit na předměstích.
+- typ: odstavec
+  de: 9. Les fils de maîtres seront reçus sans chef-d'œuvre ni droits, mais sur serment.
+  cs: 9. Synové mistrů budou přijímáni bez mistrovského kusu a bez poplatků, jen na přísahu.
+- typ: odstavec
+  de: 10. Tous les deux ans, le 15 septembre, il sera nommé un ancien bachelier pour exercer la charge de juré conjointement avec ceux-ci.
+  cs: 10. Každé dva roky, 15. září, bude jmenován jeden starý bakalář {ancien bachelier}, aby spolu s nimi zastával úřad přísežného {juré}.
+- typ: odstavec
+  de: 11. Élection d'un maître de confrérie. Tous les maîtres, compagnons et apprentis doivent payer annuellement le droit accoutumé.
+  cs: 11. Volba mistra bratrstva {confrérie}. Všichni mistři, tovaryši {compagnons} a učni {apprentis} musí každoročně platit obvyklý poplatek.
+- typ: odstavec
+  de: 12. Les veuves jouiront du métier pendant leur veuvage.
+  cs: 12. Vdovy smějí po dobu vdovství provozovat řemeslo {métier}.
+- typ: odstavec
+  de: 13. Les compagnons préviendront leur maître un mois avant de le quitter.
+  cs: 13. Tovaryši oznámí mistrovi svůj odchod měsíc předem.
+- typ: odstavec
+  de: 14. Les maîtres pauvres auront la faculté de travailler le vieux.
+  cs: 14. Chudí mistři budou mít možnost pracovat se starým zbožím.
+- typ: odstavec
+  de: 15. Les vieux chapeaux devront être dégraissés.
+  cs: 15. Staré klobouky musí být odmaštěny.
+- typ: odstavec
+  de: 16. Ils seront raccommodés sans qu'on ait le droit de les exposer en vente.
+  cs: 16. Budou se spravovat, aniž by se směly vystavovat na prodej.
+- typ: odstavec
+  de: 17. Les visites se feront chez les maîtres pauvres, lesquels ne tiendront pas boutique.
+  cs: 17. Prohlídky {visites} se budou konat u chudých mistrů, kteří nesmějí mít krám.
+- typ: odstavec
+  de: 18. Les maîtres ne céderont pas à un autre leurs apprentis.
+  cs: 18. Mistři nebudou své učně postupovat jinému.
+- typ: odstavec
+  de: 19. La veuve gardera l'apprenti ou le cédera à un autre maître.
+  cs: 19. Vdova si učně ponechá, nebo ho postoupí jinému mistrovi.
+- typ: odstavec
+  de: 20 à 23. Qualité des laines, teintures, cardage et autres préparations.
+  cs: 20 až 23. Jakost vlny, barvení, mykání a další úpravy.
+- typ: odstavec
+  de: 24. Les marchandises foraines seront visitées avant la vente.
+  cs: 24. Přespolní zboží {marchandises foraines} bude před prodejem prohlédnuto.
+- typ: odstavec
+  de: 25. Défense d'acheter les chapeaux reconnus défectueux par les jurés.
+  cs: 25. Zákaz kupovat klobouky, které přísežní uznali za vadné.
+- typ: odstavec
+  de: 26. Visite des arrivages dans les six heures et lotissement entre les maîtres par le clerc de la communauté.
+  cs: 26. Prohlídka dovezeného zboží do šesti hodin a jeho rozdělení na podíly {lotissement} mezi mistry, které provede písař cechu.
+- typ: odstavec
+  de: 27. Les chapeaux devront rester dans la chambre commune vingt-quatre heures avant d'être enlevés pour être examinés.
+  cs: 27. Klobouky musí zůstat ve společné komoře dvacet čtyři hodin, než budou odneseny, aby mohly být prohlédnuty.
+- typ: odstavec
+  de: 28. Les maîtres pourront acheter des chapeaux dans les provinces et à l'étranger et les faire venir pour leur compte en les soumettant à la visite des jurés.
+  cs: 28. Mistři smějí kupovat klobouky v provinciích i v cizině a dávat si je dovážet na vlastní účet, podrobí-li je prohlídce přísežných.
+- typ: odstavec
+  de: 29. Exemption de tout impôt pour les marchandises de chapellerie.
+  cs: 29. Osvobození kloboučnického zboží od všech daní.
+- typ: odstavec
+  de: 30. Défense de colporter par les rues et hôtelleries des objets à vendre.
+  cs: 30. Zákaz podomního prodeje zboží po ulicích a hostincích.
+- typ: odstavec
+  de: 31. Les fausses étoffes seront confisquées et le détenteur condamné à cent livres d'amende.
+  cs: 31. Falešné materiály {fausses étoffes} budou zabaveny a jejich držitel odsouzen k pokutě sto liber.
+- typ: odstavec
+  de: 32. Un maître ne pourra livrer des étoffes à chapeaux qu'à un autre maître.
+  cs: 32. Mistr smí dodávat materiál na klobouky jen jinému mistrovi.
+- typ: odstavec
+  de: 33. Les chapeaux dits castors seront purs de toute autre laine.
+  cs: 33. Takzvané bobří klobouky {castors} budou bez příměsi jakékoli jiné vlny.
+- typ: odstavec
+  de: 34. Défense de travailler ou mettre en vente les dimanches.
+  cs: 34. Zákaz pracovat nebo prodávat o nedělích.
+- typ: odstavec
+  de: 35. Le compagnon épousant une fille ou veuve de maître fera une simple expérience.
+  cs: 35. Tovaryš, který se ožení s dcerou nebo vdovou po mistrovi, vykoná jen prostou zkoušku {expérience}.
+- typ: odstavec
+  de: 36. Les maîtres pourront faire piquer les chapeaux suivant le goût du jour.
+  cs: 36. Mistři smějí dávat klobouky propichovat {piquer} podle módy dne.
+- typ: odstavec
+  de: 37. Les fils et filles de maîtres seront dispensés des quatre ans de compagnonnage.
+  cs: 37. Synové a dcery mistrů budou osvobozeni od čtyř let tovaryšské služby {compagnonnage}.
+- typ: odstavec
+  de: 38. Les quatre gardes seront exempts de toute charge de ville pendant leurs fonctions.
+  cs: 38. Čtyři strážci {gardes} budou po dobu svého úřadu osvobozeni od všech městských úřadů a povinností.
+- typ: odstavec
+  de: Registré au Parlement, le 3 juillet 1658. 1° Imprimez la même année du temps de la jurande de Claude le Page, Jean Chefdeuille, Nicolas Ledreux et Edme Farcy.
+  cs: Zapsáno u parlamentu 3. července 1658. 1° Vytištěno téhož roku za příseženství {jurande}, kdy úřad zastávali Claude le Page, Jean Chefdeuille, Nicolas Ledreux a Edme Farcy.
+- typ: odstavec
+  de: 2° Reimprimez à la diligence d'Antoine Houdart, Michel Verneau, Jacques du Bois et Antoine Magnier, maistres et gardes en charge de la communauté des maistres chapeliers à Paris, le 24 novembre 1684. (Coll. Delamare, fr. 21793, fol. 57 et 58, impr.)
+  cs: 2° Znovu vytištěno péčí mistrů a úřadujících strážců cechu mistrů kloboučníků v Paříži Antoina Houdarta, Michela Verneaua, Jacquesa du Bois a Antoina Magniera 24. listopadu 1684. (Coll. Delamare, fr. 21793, fol. 57 et 58, impr.)
+- typ: odstavec
+  de: |-
+    1664, 11 juillet. — Arrêt du Parlement. Ladite Cour ordonne, par manière de provision, que «lesdits arrêts des 5 janvier 1570, 29 juillet 1574, 26 mai 1576, 1er février 1585 et 2 mars 1621, seroient executez selon leur forme et teneur; fait deffenses aux parties d'y contrevenir aux peines contenues auxdits arrets.» (Ibid., fr. 21793, fol. 56, impr.)
+  cs: |-
+    1664, 11. července. — Nález parlamentu {Arrêt du Parlement}. Řečený soud prozatímně nařizuje, že „řečené nálezy z 5. ledna 1570, 29. července 1574, 26. května 1576, 1. února 1585 a 2. března 1621 budou vykonávány podle své formy a znění; zakazuje stranám jednat proti nim pod tresty v řečených nálezech obsaženými.“ (Ibid., fr. 21793, fol. 56, impr.)
+- typ: odstavec
+  de: |-
+    1666, 21 juillet. — Arrêt du Conseil d'État du Roi contenant règlement pour la fabrique des chapeaux de castor. (Coll. Lamoignon, t. XIV, fol. 1151. — Coll. Delamare, fr. 21793, fol. 68 et suiv. — Coll. Rondonneau, AD, XI, 12h.)
+  cs: |-
+    1666, 21. července. — Nález královské Státní rady {Conseil d'État du Roi}, obsahující řád pro výrobu bobřích klobouků {chapeaux de castor}. (Coll. Lamoignon, t. XIV, fol. 1151. — Coll. Delamare, fr. 21793, fol. 68 et suiv. — Coll. Rondonneau, AD, XI, 12h.)
+- typ: odstavec
+  de: 1667, 8 novembre. — Autre arrêt confirmant le précédent. (Coll. Lamoignon, t. XV, fol. 193.)
+  cs: 1667, 8. listopadu. — Další nález, který potvrzuje předchozí. (Coll. Lamoignon, t. XV, fol. 193.)
+- typ: odstavec
+  de: 1673, 15 avril. — Arrêt du Conseil d'État interdisant de fabriquer ou teindre aucun chapeau de demi-castor. (Ibid., t. XVI, fol. 125.)
+  cs: 1673, 15. dubna. — Nález Státní rady, který zakazuje vyrábět nebo barvit jakékoli polobobří klobouky {chapeau de demi-castor}.[^1] (Ibid., t. XVI, fol. 125.)
+- typ: odstavec
+  de: 1685, 8 février. — Arrêt du Conseil d'État du
+  cs: 1685, 8. února. — Nález Státní rady
+poznamky:
+- n: 1
+  text: 'Polobobří klobouk (demi-castor) se plstil ze směsi bobří srsti s levnější srstí (králičí, zaječí) nebo vlnou; navenek se podobal bobřímu, a proto se v něm spatřovala možnost klamu kupujících.'

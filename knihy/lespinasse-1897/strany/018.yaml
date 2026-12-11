@@ -1,0 +1,53 @@
+id: 018
+list: '18'
+strana: verso
+sken: 44
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    maistres, maistresses comme ouvriers, sur paine de soixante sols parisis d'amende, c'est assavoir, quarante sols au Roy et vint sols, moictié à la confrairie et moictié aux maistres, et perdront l'euvre qu'il feront.
+  cs: |-
+    mistři {maistres} a mistryně {maistresses}, tak jako dělníci {ouvriers}, pod pokutou {amende} šedesáti pařížských sou {sols parisis}, totiž čtyřicet sou králi a dvacet sou napůl bratrstvu {confrairie} a napůl mistrům, a přijdou o výrobky, které zhotoví.
+- typ: odstavec
+  de: |-
+    30. Item, que nul ne nulle dudit mestier ne soient doresnavant si hardiz de porter, vendre ne faire vendre nulle euvre hors de son hostel, se premièrement icelle euvre n'a esté veue et visitée par les jurez dudit mestier ou aucun d'eulx. Et qui sera trouvé faisant le contraire, il encherra en dix sols parisis d'amende, c'est assavoir, six sols au Roy et quatre sols, moitié à la confrairie et moitié aux maistres, et perdront l'ouvrage.
+  cs: |-
+    30. Item, nikdo z řemesla {mestier}, muž ani žena, se nesmí napříště opovážit vynášet ze svého domu, prodávat ani dávat prodávat jakýkoli výrobek, dokud ho předtím neprohlédli a neohledali přísežní {jurez} řemesla nebo některý z nich. Kdo bude přistižen, že činí opak, propadne pokutě deseti pařížských sou, totiž šest sou králi a čtyři sou napůl bratrstvu a napůl mistrům, a přijdou o výrobek.
+- typ: odstavec
+  de: |-
+    31. Item, que nul ne nulle dudit mestier ne face faulseté en sondit mestier, c'est assavoir, tixent bien à un lieu et mauvaisement à l'autre, sur paine de dix sols parisis d'amende, c'est assavoir, six sols parisis pour le Roy et quatre sols, moictié à la confrairie et moictié aux maistres.
+  cs: |-
+    31. Item, nikdo z řemesla, muž ani žena, ať se ve svém řemesle nedopouští šizení, totiž aby na jednom místě tkal dobře a na jiném špatně, pod pokutou deseti pařížských sou, totiž šest pařížských sou pro krále a čtyři sou napůl bratrstvu a napůl mistrům.
+- typ: odstavec
+  de: |-
+    32. Item, se une maistresse du mestier est trespassée et le mary qui demeure n'est du mestier, il ne pourra dès lors en avant tenir ne exercer le mestier, s'il ne prent une femme qui en soit ouvrière, pour ce que les deux ne seroient pas souffisant pour tenir apprentisses; mais se le mari ou la femme qui demeure sont du mestier, ils peuvent avoir apprentisses et prendre telle femme ou tel mary qu'ils vouldront. Et qui fera le contraire, il paiera soixante sols parisis d'amende, à appliquer quarante sols au Roy et vint sols à la confrairie et aux maistres.
+  cs: |-
+    32. Item, zemře-li mistryně řemesla a pozůstalý manžel není z řemesla, nesmí od té doby řemeslo provozovat ani vykonávat, leda by si vzal ženu, která je v něm dělnicí, protože by oba nebyli způsobilí držet učednice {apprentisses}; je-li však pozůstalý muž či žena z řemesla, smějí mít učednice a vzít si za ženu či za muže, koho budou chtít. Kdo učiní opak, zaplatí šedesát pařížských sou pokuty, z čehož čtyřicet sou připadne králi a dvacet sou bratrstvu a mistrům.
+- typ: odstavec
+  de: |-
+    33. Item, que nulles personnes quelconques, comme bourgois, bourgoises ou autres, qui ne soient maistres ou maistresses dudit mestier, ne pourront ouvrer ne faire ouvrer en leur hostel ou ailleurs pour vendre, sur paine de soixante sols parisis d'amende pour chascune fois qu'ils seront trouvez ouvrans ou faisans ouvrer, à appliquer quarante sols au Roy et vint sols à la confrairie et aux maistres dudit mestier.
+  cs: |-
+    33. Item, žádné osoby, jako měšťané, měšťanky či jiní, kteří nejsou mistry nebo mistryněmi řemesla, nesmějí na prodej pracovat ani dávat pracovat ve svém domě nebo jinde, pod pokutou šedesáti pařížských sou za každý případ, kdy budou přistiženi, že pracují nebo dávají pracovat; čtyřicet sou z ní připadne králi a dvacet sou bratrstvu a mistrům řemesla.
+- typ: odstavec
+  de: |-
+    34. Item, que nul ouvrier ou ouvrière dudit mestier ne soit si hardiz de soy alouer à personne quelconques pour ouvrer dudit mestier, se ils ne sont du mestier, sans congié et par la manière que dit est dessus. Et qui fera le contraire, paiera soixante sols au Roy et vint sols à la confrairie et aux maistres.
+  cs: |-
+    34. Item, žádný dělník ani dělnice řemesla se nesmí opovážit najmout se {soy alouer} k práci v řemesle u kohokoli, kdo není z řemesla, bez povolení a jinak než výše řečeno. Kdo učiní opak, zaplatí šedesát sou králi a dvacet sou bratrstvu a mistrům.
+- typ: odstavec
+  de: |-
+    35. Item, aucun dudit mestier qui soit en service à autruy ne se pourra allouer et ouvrer à autre dudit mestier, jusques à ce qu'il aura fait son terme à son maistre ou maistresse, sur paine de dix sols d'amende, à appliquer six sols au Roy, deux sols à la confrairie et deux sols aux maistres.
+  cs: |-
+    35. Item, nikdo z řemesla, kdo je ve službě u jiného, se nesmí najmout a pracovat u jiného člověka z řemesla, dokud svému mistrovi nebo mistryni neodslouží svou lhůtu, pod pokutou deseti sou, z čehož šest sou připadne králi, dvě sou bratrstvu a dvě sou mistrům.
+- typ: odstavec
+  de: |-
+    36. Item, pareillement aucun ne pourra mectre autre ouvrier ou ouvrière en euvre tant que ils doient service à autruy, dont ils seront tenuz de les interroger par serment, sur la peine dessus dite.
+  cs: |-
+    36. Item, rovněž nikdo nesmí zaměstnat cizího dělníka nebo dělnici, dokud jsou ještě službou zavázáni jinému, a je povinen se jich na to otázat pod přísahou; to pod výše uvedenou pokutou.
+- typ: odstavec
+  de: |-
+    37. Item, ou mestier devant dit aura doresnavant trois bonnes personnes qui ad ce seront esleues par le commun du mestier et commis ad ce par le prevost de Paris, et se il avient que ils soient changés, il y en demourra tousjours un
+  cs: |-
+    37. Item, v řečeném řemesle budou napříště tři bezúhonné osoby, které k tomu zvolí obec řemesla {commun du mestier} a ustanoví pařížský prévôt {prevost de Paris}; a stane-li se, že budou vyměněni, vždy z nich zůstane jeden

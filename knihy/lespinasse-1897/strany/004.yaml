@@ -1,0 +1,63 @@
+id: '004'
+list: '4'
+strana: verso
+sken: 30
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Les largeurs sont prescrites par le nombre des lisses et des fils; les longueurs se comptent par cinq ou six aunes, selon l'espèce d'étoffe. Le tissage devait être parfaitement régulier et sans aucune faute sur toute l'étendue de la pièce.
+  cs: |-
+    Šíře je předepsána počtem listů brda {lisses} a nití; délka se počítá na pět nebo šest loktů {aunes} podle druhu látky. Tkanina musela být po celé délce kusu naprosto pravidelná a bez jediné vady.
+- typ: odstavec
+  de: |-
+    Les objets cités dans les statuts de 1404 sont les franges, les rubans et ceintures pour aubes et chasubles, les coutouères, les petits rubans de fil pour attacher les cheveux et suspendre les custodes, les cordes, pattes et rubans destinés à tendre et fixer les carrés d'étoffes de soie ou velours formant la tenture des appartements.
+  cs: |-
+    Výrobky uváděné ve stanovách z roku 1404 jsou třásně, stuhy a pásky {ceintures} na alby a kasule, šněrovací tkanice {coutouères}, drobné lněné stužky na svazování vlasů a na zavěšování závěsů kolem oltáře {custodes}[^1], dále provazy, poutka {pattes} a stuhy, jimiž se napínaly a připevňovaly čtverce hedvábných nebo sametových látek, z nichž se skládaly závěsy (čalounění) místností.
+- typ: odstavec
+  de: |-
+    Cette variété d'objets suppose la réunion de la plupart des métiers en soie séparés dans les règlements de Boileau. La partie administrative est également bien exposée dans les statuts. Les fils de maîtres obtiennent la maîtrise par gratuité entière. Les apprentis ordinaires devront avoir travaillé à façon avant de passer leur chef-d'œuvre, pour témoigner d'une capacité incontestable; ils payeront un prix de maîtrise de 20 sols au Roi, 10 sols à la confrérie Notre-Dame (1) et 10 sols aux jurés.
+  cs: |-
+    Taková rozmanitost výrobků předpokládá, že se spojila většina hedvábnických řemesel, která byla v řádech Boileauových oddělená. Také správní část je ve stanovách dobře vyložena. Synové mistrů {maîtres} získávají mistrovské právo {maîtrise} zcela bezplatně. Obyčejní učni {apprentis} musí, než vykonají mistrovský kus {chef-d'œuvre}, nejprve pracovat ve mzdě {à façon}, aby prokázali nepochybnou způsobilost; za mistrovské právo zaplatí 20 sou {sols} králi, 10 sou bratrstvu {confrérie} Panny Marie (1) a 10 sou přísežným {jurés}.
+- typ: odstavec
+  de: |-
+    On n'apprenait le métier que dans l'atelier d'un maître; aucun bourgeois ne devait faire travailler chez lui ni louer un ouvrier qui n'était pas reconnu du métier. La journée de travail commençait à la première messe, c'est-à-dire au jour, et finissait après neuf heures du soir. Les fêtes et les vigiles étaient toutes chômées. Les gens de mauvaise vie étaient rigoureusement expulsés. Enfin les plus grandes précautions dans le tissage et la vente offraient une réelle garantie pour la qualité des étoffes. Les trois jurés avaient droit de visite chez les tapissiers, merciers, chasubliers, chapeliers et selliers qui employaient les objets de leur fabrication.
+  cs: |-
+    Řemeslu se bylo možno vyučit jen v dílně mistra; žádný měšťan nesměl dávat pracovat u sebe doma ani najímat dělníka, kterého řemeslo neuznalo. Pracovní den začínal první mší, tedy za úsvitu, a končil po deváté hodině večer. O všech svátcích a vigiliích se nepracovalo. Lidé nemravného života byli nekompromisně vylučováni. Konečně největší opatrnost při tkaní i prodeji skýtala skutečnou záruku jakosti látek. Tři přísežní měli právo prohlídky {visite} u čalouníků {tapissiers}, kramářů {merciers}, výrobců kasulí {chasubliers}, kloboučníků {chapeliers} a sedlářů, kteří výrobky stužkařů používali.
+- typ: odstavec
+  de: |-
+    A côté des rubaniers il restait encore, en fait d'ouvriers en soie, les fabricants de draps et velours dont nous ne retrouvons ni statuts ni confirmations simples, et les ouvriers en tissus de soie qui ont une première confirmation par le prévôt de Paris, Simon Morhyer, en 1425, et un texte de statuts donné par Robert d'Estouteville, le 20 décembre 1475, contenant 21 articles. L'apprentissage est de quatre ans; le chef-d'œuvre consiste en un tissu de six aunes de long; il y a quatre jurés. Les prescriptions de tissage sont les mêmes que pour les autres ouvriers en soie. Aucun détail de fabrication énoncé dans les statuts ne permet de les distinguer des rubaniers, mais il est bien certain qu'à cette époque leur métier formait une communauté réunie plus tard en 1566 (2).
+  cs: |-
+    Vedle stužkařů {rubaniers} zbývali z hedvábníků ještě výrobci hedvábných suken a sametů, po jejichž stanovách ani prostých potvrzeních se nedochovala stopa, a výrobci hedvábných pásků {ouvriers en tissus de soie}, kterým poprvé potvrdil [stanovy] pařížský prévôt Simon Morhyer roku 1425 a kteří od Roberta d'Estouteville dostali 20. prosince 1475 znění stanov o 21 článcích. Učení {apprentissage} trvá čtyři roky; mistrovský kus spočívá v pásku dlouhém šest loktů; přísežní jsou čtyři. Předpisy o tkaní jsou tytéž jako u ostatních hedvábníků. Žádná výrobní podrobnost uvedená ve stanovách neumožňuje odlišit je od stužkařů, je však zcela jisté, že jejich řemeslo tehdy tvořilo samostatný cech, sloučený teprve roku 1566 (2).
+- typ: odstavec
+  de: |-
+    Nous voyons encore des statuts obtenus en 1481 par les sayeteurs, métier de tissage qui doit avoir disparu, et en novembre 1514, des lettres de Louis XII accordant des statuts en 25 articles à des fabricants de rubans en or, argent et soie, dits « tissus à la tire, à la marche, au peigne et à la navette ».
+  cs: |-
+    Dále se setkáváme se stanovami, které roku 1481 obdrželi tkalci sajety {sayeteurs}, tkalcovské řemeslo, jež zřejmě zaniklo, a s listinou Ludvíka XII. z listopadu 1514, udělující stanovy o 25 článcích výrobcům stuh ze zlata, stříbra a hedvábí, zvaných „pásky tkané na tahovém stavu, šlapáním, na paprsku a člunkem“ {tissus à la tire, à la marche, au peigne et à la navette}[^2].
+- typ: odstavec
+  de: |-
+    Le premier article semble indiquer un métier de formation nouvelle attribuant la maîtrise gratuite à ceux qui l'exercent au moment de la rédaction des statuts. Le chef-d'œuvre consiste à mettre le métier au point et à faire deux aunes de tissu. On insiste sur le filage de l'or et, au dernier article, on applique le fil d'or sur la soie à l'aide de moulins, rouets et tous autres instruments. Cette rubanerie d'or a eu du succès à Paris (3), mais elle n'a pas obtenu, croyons-nous, d'autres statuts particuliers. Placée entre les tissutiers et les rubaniers, elle a dû se confondre
+  cs: |-
+    První článek, jak se zdá, svědčí o nově vzniklém řemesle, neboť přiznává mistrovské právo bezplatně těm, kdo je provozují v době sepsání stanov. Mistrovský kus spočívá v tom, že uchazeč seřídí stav {métier} a utká dva lokty pásku. Důraz se klade na předení zlata a poslední článek ukládá navíjet zlatou nit na hedvábí pomocí skacích strojů {moulins}, kolovratů a všech jiných nástrojů. Toto zlaté stužkařství mělo v Paříži úspěch (3), ale jiné zvláštní stanovy už, pokud víme, nezískalo. Stojíc mezi výrobci pásků {tissutiers} a stužkaři, muselo s nimi
+- typ: odstavec
+  de: |-
+    (1) La confrérie des tissutiers-rubaniers, dédiée à Notre-Dame, était établie dans l'enclos de l'église Saint-Martin-des-Champs. Le Livre des Confréries (fol. 189) possède deux planches de 1693 et de 1711, représentant la Nativité de la Sainte Vierge.
+  cs: |-
+    (1) Bratrstvo stužkařů {tissutiers-rubaniers}, zasvěcené Panně Marii, mělo sídlo v areálu kostela Saint-Martin-des-Champs. Livre des Confréries (fol. 189) obsahuje dva listy rytin z let 1693 a 1711, které zobrazují Narození Panny Marie.
+- typ: odstavec
+  de: (2) Ci-dessous, pièce IX.
+  cs: (2) Níže, listina IX.
+- typ: odstavec
+  de: |-
+    (3) La rubanerie de Paris a toujours excellé dans les rubans d'or façonnés; les fabriques d'Angleterre, aussi très estimées, n'avaient cependant pas la même valeur; les rubans pleins ou unis se sont fabriqués de préférence à Lyon, à Saint-Étienne, à Saint-Chamond, à Tours, et les rubans de laine à Amiens. (Dictionnaire de Savary.)
+  cs: |-
+    (3) Pařížské stužkařství vždy vynikalo ve vzorovaných zlatých stuhách; anglické manufaktury, rovněž velmi ceněné, neměly přesto stejnou hodnotu; plné neboli hladké stuhy se vyráběly přednostně v Lyonu, v Saint-Étienne, v Saint-Chamond a v Tours, vlněné stuhy v Amiens. (Dictionnaire de Savary.)
+poznamky:
+- n: 1
+  text: |-
+    Custodes – v liturgickém smyslu závěsy (kortiny) zavěšené po stranách oltáře; stanovy z roku 1404 (čl. 17) předepisují pro „ruban de fil pour custodes“ skanou nit a délku šesti loktů.
+- n: 2
+  text: |-
+    „À la tire“ – na tahovém (vzorovacím) stavu, kde pomocník (tireur) vytahuje šňůry ovládající osnovní nitě vzoru; „à la marche“ – na stavu ovládaném šlapadly; „au peigne et à la navette“ – tkané s paprskem a člunkem.

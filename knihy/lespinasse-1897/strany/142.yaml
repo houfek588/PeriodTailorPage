@@ -1,0 +1,92 @@
+id: '142'
+list: '142'
+strana: verso
+sken: 168
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    mis en cest escript le scel de la prevosté de Paris, sauf ce que li Rois ou le prevost de Paris, quiconques i sera, pevent rappeler c'est escrit, toutes les foiz que il voudront. L'an de l'Incarnation Nostre Seingneur mil deux cens sexante dis, ou mois d'avril(1).
+  cs: |-
+    připojili k tomuto spisu pečeť pařížského prévôtství s výhradou, že král nebo pařížský prévôt, ať jím bude kdokoli, mohou tento spis odvolat, kdykoli budou chtít. Léta od vtělení Pána našeho tisícího dvoustého sedmdesátého, v měsíci dubnu (1).
+- typ: nadpis
+  uroven: 2
+  de: II. 1351, 29 mai.
+  cs: II. 1351, 29. května.
+- typ: odstavec
+  de: |-
+    Ordonnance contenant la requête des tisserands de draps pour l'addition de 8 articles de statuts.
+  cs: |-
+    Nařízení {Ordonnance} obsahující žádost tkalců sukna {tisserands de draps} o doplnění stanov {statuts} o 8 článků.
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 289. — Coll. Lamoignon, t. II, fol. 164.
+  cs: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 289. — Coll. Lamoignon, t. II, fol. 164.
+- typ: odstavec
+  de: |-
+    A tous ceus qui ces presentes lettres verront et orront les generauls deputez de par le Roy, nostre sire..... Nous avons reçeu les lettres du Roy, nostre sire, avecques une requeste close soubz le contre seel dudit seigneur, contenans ceste fourme(2)..... item, la teneur de ladite requeste : c'est la requeste des tissarens
+  cs: |-
+    Všem, kdo tento list uvidí a uslyší, generální deputáti {generauls deputez}[^1] ustanovení králem, naším pánem… Obdrželi jsme list krále, našeho pána, spolu se žádostí uzavřenou pod kontrasignetem {contre seel} řečeného pána, tohoto znění (2)… item, obsah řečené žádosti: Toto je žádost tkalců {tissarens}
+- typ: odstavec
+  de: |-
+    (1) 1264, juin. — Arrêt du Parlement portant que les drapiers de Paris doivent le guet. (Ms. de Saint-Victor, fol. 96. — Beugnot, Olim, t. I, fol. 140. — Coll. Lamoignon, t. I, fol. 224.)
+  cs: |-
+    (1) 1264, červen. — Nález parlamentu {Arrêt du Parlement}, podle něhož jsou pařížští soukeníci {drapiers} povinni držet noční stráž {guet}. (Ms. de Saint-Victor, fol. 96. — Beugnot, Olim, t. I, fol. 140. — Coll. Lamoignon, t. I, fol. 224.)
+- typ: odstavec
+  de: |-
+    1270. — Arrêt jugeant que la visite des draps sera faite par deux tisserands et deux foulons. (Olim, t. I, fol. 183. — Coll. Lamoignon, t. I, fol. 231.)
+  cs: |-
+    1270. — Nález, podle něhož budou prohlídku {visite} suken vykonávat dva tkalci a dva valcháři {foulons}. (Olim, t. I, fol. 183. — Coll. Lamoignon, t. I, fol. 231.)
+- typ: odstavec
+  de: |-
+    1272. — Arrêt sur le même sujet. (Arch. nat., KK. 1336, fol. 110.)
+  cs: |-
+    1272. — Nález v téže věci. (Arch. nat., KK. 1336, fol. 110.)
+- typ: odstavec
+  de: |-
+    1277. — Arrêt prononçant que : 1° les tisserands ne pourront exercer le métier de teinturier; 2° qu'un fils de maître pourra acquérir la maîtrise sans apprentissage. (Olim, t. II, fol. 36. — Coll. Lamoignon, t. I, fol. 247.)
+  cs: |-
+    1277. — Nález, který vyhlašuje, že: 1° tkalci nesmějí provozovat barvířské řemeslo; 2° syn mistra může získat mistrovství {maîtrise} bez učení {apprentissage}. (Olim, t. II, fol. 36. — Coll. Lamoignon, t. I, fol. 247.)
+- typ: odstavec
+  de: |-
+    1279, juin. — Lettres patentes de Philippe III sur la réclamation des teinturiers contre les tisserands de drap qui prétendaient pouvoir exercer les deux métiers à la fois. Les premiers feront la teinture, les seconds le tissage, sans entreprendre sur l'ouvrage les uns des autres. (Bibl. nat., fr. 24069, fol. 100 v°; fr. 11709, fol. 103 v°.)
+  cs: |-
+    1279, červen. — Patentní listina {Lettres patentes} Filipa III. o stížnosti barvířů {teinturiers} na tkalce sukna, kteří tvrdili, že smějí provozovat obě řemesla zároveň. První budou barvit, druzí tkát, aniž by jedni zasahovali do práce druhých. (Bibl. nat., fr. 24069, fol. 100 v°; fr. 11709, fol. 103 v°.)
+- typ: odstavec
+  de: |-
+    1279. — Arrêt prononçant que les tisserands pourront tisser pour les teinturiers et que ceux-ci pourront teindre les draps leur appartenant en propre, chacun se tenant à son métier. (Coll. Lamoignon, t. I, fol. 251. — Olim, t. II, fol. 48.)
+  cs: |-
+    1279. — Nález, který vyhlašuje, že tkalci smějí tkát pro barvíře a barvíři smějí barvit sukna, která jim vlastně patří, přičemž se každý bude držet svého řemesla. (Coll. Lamoignon, t. I, fol. 251. — Olim, t. II, fol. 48.)
+- typ: odstavec
+  de: |-
+    1285, 24 décembre. — Lettres vidimant celles de Renaut Barbou : «A tous ceus qui ces letres verront, Oudart de la Neuville, garde de la prevosté de Paris..... Nous feismes venir par devant nous Nicholas Ascelin, mestre des tessarens de Paris, et pluseurs des autres grans mestres tessarrens de Paris qui font fere dras par lesdiz menuz mestres, que nous feismes jurer que les choses desusdites furent fetes et acordées entre les parties desusdites par ledit sire Renaut, ou temps qui fut prevost de Paris, et leur en donna letres seellées... Ce fu fet et donné en l'an de grace mil deus cens quatre vint et cinc, le lundi veille de Noël.»
+  cs: |-
+    1285, 24. prosince. — Listina, která vidimuje {vidimant}[^2] listinu Renauta Barbou: „Všem, kdo tento list uvidí, Oudart de la Neuville, správce pařížského prévôtství… Předvolali jsme před sebe Nicholase Ascelina, mistra pařížských tkalců {mestre des tessarens}, a několik dalších velkých mistrů {grans mestres} pařížských tkalců, kteří dávají dělat sukna řečeným drobným mistrům {menuz mestres}, a dali jsme je přísahat, že výše řečené věci byly mezi výše řečenými stranami učiněny a dohodnuty řečeným panem Renautem v době, kdy byl pařížským prévôtem, a že jim o tom dal zapečetěný list… Stalo se a dáno léta Páně tisícího dvoustého osmdesátého pátého, v pondělí, v předvečer Narození Páně.“
+- typ: odstavec
+  de: |-
+    1302. — Arrêt entre les tisserands et teinturiers et leurs valets, relatif à la teinture d'étoffes pour leur usage. (Olim, t. III, fol. 105. — Coll. Lamoignon, t. I, fol. 329.)
+  cs: |-
+    1302. — Nález ve sporu mezi tkalci a barvíři a jejich pacholky {valets} o barvení látek pro jejich vlastní potřebu. (Olim, t. III, fol. 105. — Coll. Lamoignon, t. I, fol. 329.)
+- typ: odstavec
+  de: |-
+    1304, mai, jeudi de la Pentecôte. — Arrêt concernant le pesage des laines. Il y aura trois poids pour servir à cette opération : l'un sera déposé chez les pignaresses et filaresses de laines, l'autre chez les tisserands et le troisième au Châtelet. (Olim, t. II, p. 466.)
+  cs: |-
+    1304, květen, čtvrtek o letnicích. — Nález o vážení vlny. K tomuto úkonu budou sloužit tři závaží {poids}: jedno bude uloženo u česaček a přadlen vlny {pignaresses et filaresses de laines}, druhé u tkalců a třetí v Châteletu. (Olim, t. II, p. 466.)
+- typ: odstavec
+  de: |-
+    1309, 21 avril. — Lettres patentes de Philippe le Bel autorisant le prévôt de Paris à rétablir l'assemblée de la confrérie des drapiers, récemment interdite. (Trésor des chartes, JJ. 94, pièce 1. — Coll. Lamoignon, t. I, fol. 386. — Ordonn. des Rois de France, t. III, p. 581. — Texte ci-dessous, dans les statuts de 1362, pièce III.)
+  cs: |-
+    1309, 21. dubna. — Patentní listina Filipa Sličného, která pařížskému prévôtovi povoluje obnovit nedávno zakázané shromáždění soukenického bratrstva {confrérie des drapiers}. (Trésor des chartes, JJ. 94, pièce 1. — Coll. Lamoignon, t. I, fol. 386. — Ordonn. des Rois de France, t. III, p. 581. — Text níže ve stanovách z roku 1362, listina III.)
+- typ: odstavec
+  de: |-
+    (2) Suivent les lettres de Jean II du 13 avril 1351, autorisant la requête et les articles qui y sont insérés.
+  cs: |-
+    (2) Následuje listina Jana II. z 13. dubna 1351, která schvaluje žádost a články v ní obsažené.
+poznamky:
+- n: 1
+  text: Généraux députés – královští komisaři, jimž Jan II. po velkém nařízení o řemeslech a cenách z roku 1351 svěřil dohled nad jeho prováděním v Paříži.
+- n: 2
+  text: Vidimovat – úředně ověřit opis starší listiny (vidimus); ověřovací listina pak obsahuje plné znění listiny vidimované.

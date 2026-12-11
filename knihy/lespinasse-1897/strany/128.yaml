@@ -1,0 +1,91 @@
+id: '128'
+list: '128'
+strana: verso
+sken: 154
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    que la dicte tainture soit bonne, loyale et marchande, comme aussy à passer draps premièrement taincts en bonne taincture pour iceulx faire plus noirs et les embellir et enrichir.
+  cs: |-
+    že toto barvení bude dobré, poctivé a prodejné; rovněž [smějí] přebarvovat sukna {draps} předtím obarvená trvalou barvou {bonne taincture}, aby je učinili černějšími, zkrášlili je a zhodnotili.
+- typ: odstavec
+  de: |-
+    18. Que pour la conservation des presentes ordonnances il y aura quatre jurez qui seront esleuz par la communauté dudict mestier pardevant nostre procureur audict Chastellet, renouvellez par chacun an comme les jurez des autres mestiers.
+  cs: |-
+    18. Aby byla tato nařízení zachovávána, budou [v řemesle] čtyři přísežní {jurez}, které zvolí cech {communauté} tohoto řemesla {mestier} před naším prokurátorem při řečeném Châteletu a kteří budou každoročně obnovováni jako přísežní ostatních řemesel.
+- typ: odstavec
+  de: |-
+    19. Que les jurez feront toutes visitations necessaires à faire audit mestier, tant en la Ville que faulxbourgs de Paris, sans que, pour visiter ès dits ville et faulxbourgs, ils soient tenuz demander licence aux haults justiciers, aultres que vostre prevost de Paris, quelque privilèges et droits de justice qu'ils ayent, attendu qu'il est question du faict de pollice de laquelle la congnoissance appartient à nostre prevost de Paris et non à autres(1).
+  cs: |-
+    19. Přísežní budou v tomto řemesle konat všechny potřebné prohlídky {visitations}, jak ve Městě, tak na předměstích Paříže, aniž by k prohlídkám v tomto městě a na předměstích museli žádat o svolení vrchní soudní pány {haults justiciers}[^1] kromě vašeho pařížského prévôta {prevost de Paris}, ať mají jakákoli privilegia a soudní práva, neboť jde o věc policie {pollice}[^2], o níž přísluší rozhodovat našemu pařížskému prévôtovi, a nikomu jinému (1).
+- typ: odstavec
+  de: |-
+    (1) Avis de Pierre Seguier, lieutenant de la prévôté de Paris, approuvant les statuts, avec consentement des teinturiers de draps de laine et marchands drapiers, «à la condition que le nombre des maistres dudit mestier sera limité et prefix au nombre de dix ou douze pour le plus, sans qu'ils puissent iceluy nombre exceder, et oultre que les maistres dudit mestier soient subjets à la visitation des maistres jurez teinturiers de draps de laine, auxquels sera enjoint de visiter diligemment lesdits teinturiers de petit teint».
+  cs: |-
+    (1) Dobrozdání Pierra Seguiera, lieutenanta pařížského prévôtství {prévôté de Paris}, který stanovy {statuts} schvaluje se souhlasem barvířů vlněných suken {teinturiers de draps de laine} a soukenických kupců {marchands drapiers}, „pod podmínkou, že počet mistrů {maistres} tohoto řemesla bude omezen a pevně stanoven nejvýše na deset nebo dvanáct, aniž by jej směli překročit, a dále že mistři tohoto řemesla budou podléhat prohlídkám přísežných mistrů barvířů vlněných suken, jimž bude uloženo řečené barvíře netrvalých barev {teinturiers de petit teint} pečlivě prohlížet“.
+- typ: odstavec
+  de: |-
+    Lettres de Henri III approuvant les statuts et érigeant l'état et art de teinturier de petit teint en métier juré, données à Paris, en mai 1575, enregistrées le 8 juillet suivant.
+  cs: |-
+    Listina Jindřicha III., která stanovy schvaluje a povyšuje stav a umění barvíře netrvalých barev na přísežné řemeslo {métier juré}, vydaná v Paříži v květnu 1575 a zapsaná [do registrů] 8. července téhož roku.
+- typ: odstavec
+  de: |-
+    1577, 7 septembre. — Arrêt entre teinturiers de grand et petit teint ordonnant 6 articles sur les teintures :
+  cs: |-
+    1577, 7. září. — Nález {Arrêt} ve sporu mezi barvíři trvalých a netrvalých barev {teinturiers de grand et petit teint}, který o barvení stanoví 6 článků:
+- typ: odstavec
+  de: |-
+    1. Les blanchets et serges de diverses villes seront teints en bon teint de blanc en noir et autres couleurs.
+  cs: |-
+    1. Blanchety {blanchets}[^3] a serže {serges} z různých měst se budou barvit trvalou barvou z bílé na černou a na jiné barvy.
+- typ: odstavec
+  de: |-
+    2-5. Les petits draps de moins de seize sols l'aune iront au petit teint; les draps devront être envoyés aux teinturiers qui les concernent.
+  cs: |-
+    2–5. Laciná sukna za méně než šestnáct sou {sols} za loket {aune} půjdou k netrvalému barvení; sukna se mají posílat těm barvířům, kterým příslušejí.
+- typ: odstavec
+  de: |-
+    6. Les laines de tapis seront teintes en bon teint; les draps de soie, crêpes, etc., seront du bon et petit teint. La surveillance sera faite rigoureusement par les jurés assistés de deux bourgeois non commerçants. (Coll. Lamoignon, t. IX, fol. 42, d'après un Registre des jugés.)
+  cs: |-
+    6. Vlna na koberce se bude barvit trvalou barvou; hedvábné látky {draps de soie}, krepy {crêpes} atd. náležejí k trvalému i netrvalému barvení. Dozor budou přísně vykonávat přísežní za pomoci dvou měšťanů, kteří nejsou obchodníky. (Coll. Lamoignon, t. IX, fol. 42, d'après un Registre des jugés.)
+- typ: odstavec
+  de: |-
+    1599, 13 septembre. — Déclaration portant défense d'apporter dans le royaume la drogue appelée «inde» ou anil et aux teinturiers de s'en servir au lieu de guède ou pastel. (Indiqué dans Blanchard, Compilation chronologique, II, col. 1330.)
+  cs: |-
+    1599, 13. září. — Deklarace, která zakazuje dovážet do království barvivo zvané „inde“ neboli anil[^4] a barvířům je používat místo borytu {guède} neboli pastelu {pastel}. (Indiqué dans Blanchard, Compilation chronologique, II, col. 1330.)
+- typ: odstavec
+  de: |-
+    1604, janvier. — Lettres patentes de Henri IV confirmant simplement les statuts des teinturiers de petit teint. (Arch. nat., Bannières, 9e vol., Y 13, fol. 78. — Coll. Lamoignon, t. X, fol. 327.)
+  cs: |-
+    1604, leden. — Patentní listina {Lettres patentes} Jindřicha IV., která prostě potvrzuje stanovy barvířů netrvalých barev. (Arch. nat., Bannières, 9e vol., Y 13, fol. 78. — Coll. Lamoignon, t. X, fol. 327.)
+- typ: odstavec
+  de: |-
+    1610, 10 mars. — Arrêt du Parlement concernant les teinturiers de toiles, fils, laines et soies : «La Cour ordonne qu'ils pourront mettre perches sortant par les fenestres de leurs maisons et tendre sur rue des toilles, fils, laines, soyes et autres marchandises de leur mestier pour les seicher, pourvu qu'elles n'excedent et passent outre le ruisseau de la rue et qu'elles soient à trois toises près de la terre.» (Coll. Lamoignon, t. X, fol. 592. — Traité de la police, t. IV, p. 338.)
+  cs: |-
+    1610, 10. března. — Nález parlamentu {Arrêt du Parlement} o barvířích plátna, nití, vlny a hedvábí: „Soud nařizuje, že smějí vystrčit z oken svých domů tyče a natahovat nad ulicí plátna {toilles}, nitě, vlnu, hedvábí {soyes} a jiné zboží svého řemesla, aby je sušili, pokud nepřesahují za strouhu uprostřed ulice[^5] a jsou nejméně tři sáhy {toises} nad zemí.“ (Coll. Lamoignon, t. X, fol. 592. — Traité de la police, t. IV, p. 338.)
+- typ: odstavec
+  de: |-
+    1618. — Lettres patentes de Louis XIII confirmant simplement les statuts de mai 1575 pour les teinturiers de petit teint. (Ordonnances, 3e vol. de Louis XIII, X1a 8649, fol. 81. — Coll. Lamoignon, t. X, fol. 1037.)
+  cs: |-
+    1618. — Patentní listina Ludvíka XIII., která prostě potvrzuje stanovy barvířů netrvalých barev z května 1575. (Ordonnances, 3e vol. de Louis XIII, X1a 8649, fol. 81. — Coll. Lamoignon, t. X, fol. 1037.)
+- typ: odstavec
+  de: |-
+    1645, 11 mars. — Arrêt du Parlement défendant aux teinturiers la vente des treillis, canevas, toiles blanches et non teintes, excepté les canevas pour tapisseries. Et en conséquence de la réunion faite du corps des retordeurs de fils et laines avec les teinturiers, ces derniers auront la faculté de vendre toute sorte de fils façonnés et non façonnés. Pourront aussi les toilières-lingères faire le débit des vieux draps blancs, de même que les teinturiers, quand ces draps ne pourront supporter la teinture. (Coll. Lamoignon, t. XII, fol. 549, d'après un imprimé.)
+  cs: |-
+    1645, 11. března. — Nález parlamentu, který barvířům zakazuje prodávat režné plátno {treillis}, kanavu {canevas} a bílá, nebarvená plátna, s výjimkou kanavy na tapiserie. A protože byl cech {corps} soukačů nití a vlny {retordeurs de fils et laines} sloučen s barvíři, budou smět barvíři prodávat všechny druhy nití, upravených i neupravených. Také obchodnice s plátnem a švadleny prádla {toilières-lingères} smějí stejně jako barvíři prodávat stará bílá sukna {vieux draps blancs}[^6], pokud tato sukna nesnesou barvení. (Coll. Lamoignon, t. XII, fol. 549, d'après un imprimé.)
+poznamky:
+- n: 1
+  text: Haut justicier – držitel vrchní soudní pravomoci (haute justice) na určitém území Paříže a předměstí, typicky církevní instituce (opatství Saint-Germain-des-Prés, Sainte-Geneviève, převorství Saint-Martin-des-Champs aj.), na jejichž území se pravomoc prévôta a cechů tradičně nevztahovala.
+- n: 2
+  text: Police – ve starém významu správa veřejného pořádku, obchodu a řemesel; dohled nad řemesly patřil pařížskému prévôtovi v Châteletu.
+- n: 3
+  text: Blanchet – hrubé bílé vlněné sukno (původně nebarvené), používané mimo jiné na podšívky a spodní oděvy.
+- n: 4
+  text: Inde neboli anil – indigo dovážené z Indie a Ameriky; jako konkurent domácího borytu barvířského (guède, pastel; Isatis tinctoria) bylo ve Francii opakovaně zakazováno.
+- n: 5
+  text: Ruisseau – strouha (stoka) vedoucí středem dlážděné ulice. Toise (sáh) = asi 1,95 m.
+- n: 6
+  text: Draps blancs tu mohou znamenat i bílé (lněné) prostěradlo, které prodávaly švadleny prádla; vzhledem k barvení je překládáno jako sukna.

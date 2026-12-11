@@ -1,0 +1,58 @@
+id: '250'
+list: '250'
+strana: verso
+sken: 276
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    maistre qui ainsy sera reçeu pour ladite maistrise, seize sols parisis et trente deux sols parisis auxdits jurez, sans qu'ils puissent prendre ou exiger plus grand sallaire, mesme de ceulx qui liberalement le vouldront offrir, sur peine d'estre privez de leurdit estat de jurés et d'amende arbitraire.
+  cs: |-
+    mistr {maistre}, který bude takto přijat k řečenému mistrovskému právu {maistrise}, šestnáct pařížských sou {sols parisis} a řečeným přísežným {jurez} třicet dva pařížských sou, aniž by přísežní směli brát nebo žádat vyšší odměnu, a to ani od těch, kdo by jim ji chtěli dobrovolně nabídnout, pod trestem ztráty jejich přísežného úřadu a pokuty {amende} podle uvážení [soudu].
+- typ: odstavec
+  de: |-
+    13. Les fils de maistres de ladicte Ville de Paris seront reçeus maistres dudit estat sans faire aulcun chef d'oeuvre, pourveu qu'ils soient trouvez souffisans par lesdits jurez qui, à ceste fin, leur feront faire experience legière; et ce faict, feront le serement pardevant ledit procureur du Roy, comme les aultres maistres de chef d'oeuvre, en paiant moictié des droicts contenus en l'article precedent, tant au Roy qu'auxdits jurez.
+  cs: |-
+    13. Synové mistrů z řečeného města Paříže budou přijati za mistry řečeného stavu bez zhotovení jakéhokoli mistrovského kusu {chef d'oeuvre}, budou-li je řečení přísežní shledávat způsobilými; za tím účelem je přísežní podrobí lehké zkoušce {experience}; potom složí přísahu před řečeným královským prokurátorem {procureur du Roy} jako ostatní mistři s mistrovským kusem a zaplatí polovinu poplatků uvedených v předchozím článku {article}, a to jak králi, tak řečeným přísežným.
+- typ: odstavec
+  de: |-
+    14. Les aprentys et compaignons qui auront esté reprins nottez et convaincus par justice pour leurs malefices, ne seront reçeus maistres audit mestier.
+  cs: |-
+    14. Učni {aprentys} a tovaryši {compaignons}, kteří budou soudem pro své zločiny potrestáni, poznamenáni a usvědčeni, nebudou přijati za mistry řečeného řemesla {mestier}.
+- typ: odstavec
+  de: |-
+    15. Ne pourront les maistres tenir, en la Ville de Paris, que une seule bouticque, soit par eulx ou par personnes interposées, sur ladite peine de dix livres parisis d'amende; et aussy ne pourront porter ne faire contreporter bonnetz ne autres sortes dependans dudit estat pour vendre publiquement par ceste Ville, sur pareille peine que dessus.
+  cs: |-
+    15. Mistři nesmějí mít v městě Paříži víc než jediný krám, ať sami, nebo prostřednictvím jiných osob, pod řečenou pokutou deseti pařížských liber {livres parisis}; a rovněž nesmějí nosit ani dávat roznášet čepice {bonnetz} ani jiné druhy zboží náležející k řečenému stavu, aby je veřejně prodávali po tomto městě, pod stejnou pokutou jako výše.
+- typ: odstavec
+  de: |-
+    16. Seront lesdits maistres tenuz de faire les bonnetz de bonne mère layne et ne les pourront faire que bons, loyaulx et marchans, sur peine de confiscation desdits bonnetz et d'amende telle que dessus.
+  cs: |-
+    16. Řečení mistři jsou povinni dělat čepice z dobré „mateřské vlny“ {mère layne} a smějí je dělat jen dobré, poctivé a prodejné, pod trestem zabavení těchto čepic a pokuty jako výše.
+- typ: odstavec
+  de: |-
+    17. Seront aussi tenus de faire les bonnetz de drap de bon drap neuf, tainct en bonne taincture de guesde et garance, lesquels ils ne pourront faire de deux sortes de draps et les estofferont de bonnes estoffes neufves, sur pareille peine que dessus.
+  cs: |-
+    17. Jsou také povinni dělat suknové čepice {bonnetz de drap} z dobrého nového sukna {drap}, obarveného dobrou barvou z boryte {guesde} a mořeny {garance}[^1]; nesmějí je dělat ze dvou druhů sukna a musí je vybavit dobrým novým materiálem {estoffes} [na podšívku a obšití], pod stejnou pokutou jako výše.
+- typ: odstavec
+  de: |-
+    18. Et si se trouve aulcune malfaçon ès dits bonnetz, comme de cousture, foullage, appareil, taincture et presse, seront tenuz les ouvriers qui auront faict lesdites faultes, paier six sols parisis d'amende pour chacun bonnet, moictié au Roy et moictié aux jurez.
+  cs: |-
+    18. A najde-li se na řečených čepicích jakákoli vada, například v šití, valchování {foullage}, úpravě {appareil}, barvení nebo lisování, jsou dělníci {ouvriers}, kteří tyto chyby způsobili, povinni zaplatit pokutu šest pařížských sou za každou čepici, polovinu králi a polovinu přísežným.
+- typ: odstavec
+  de: |-
+    19. Pourront lesdits maistres faire fouller et appareiller leurs bonnetz en leurs maisons et ailleurs, faire carder leurs laines par qui bon leur semblera.
+  cs: |-
+    19. Řečení mistři smějí dávat své čepice valchovat a upravovat ve svých domech i jinde a dávat svou vlnu mykat {carder}, komu se jim zlíbí.
+- typ: odstavec
+  de: |-
+    20. Pourront aussi lesdits maistres bonnetiers faire taindre leurs bonnetz et denrées, en ladite Ville et faulxbourgs de Paris, en bonne taincture de guesde et garance et bonne escarlate; pareillement pourront faire taindre les petites sortes de bonnets et denrées en rouge de bresil, en petit noir et autres sortes et couleurs de taincture, parce qu'il est permis en faire, à la charge touteffois que lesditz bonnetz de petite sorte seront tous marquez d'une seule contremarque, de laquelle le pourtraict sera mis en la chambre du procureur du Roy, comme des autres, pour iceulx bonnets et denrées de petite sorte estre contremarqués, pour obvier aux abbuz, larrecins et tromperyes qui s'y pourroient commectre, sur pareille peyne de dix livres parisis d'amende.
+  cs: |-
+    20. Řečení čepičářští mistři {maistres bonnetiers} smějí také dávat své čepice a zboží barvit v řečeném městě a na předměstích Paříže dobrou barvou z boryte a mořeny a dobrým šarlatem {escarlate}; stejně tak smějí dávat barvit podřadné druhy čepic a zboží brazilkovou červení {rouge de bresil}, netrvalou černí {petit noir}[^2] a jinými druhy a barvami barviv, jak je to dovoleno, s tou výhradou, že všechny tyto čepice podřadného druhu budou označeny jedinou kontrolní značkou {contremarque}, jejíž otisk bude uložen v kanceláři královského prokurátora jako otisky ostatních značek, aby tyto čepice a zboží podřadného druhu byly kontrolní značkou označeny a aby se tak zabránilo zneužíváním, krádežím a podvodům, k nimž by při tom mohlo docházet, pod stejným trestem pokuty deseti pařížských liber.
+poznamky:
+- n: 1
+  text: Guesde (guède, boryt barvířský, Isatis tinctoria) dával modrou, garance (mořena barvířská, Rubia tinctorum) červenou barvu; obě patřila k trvalým barvivům „velkého barvení“ (grand teint).
+- n: 2
+  text: Rouge de bresil – červeň z brazilského dřeva (brazilka, Caesalpinia), petit noir – čerň netrvalého, „malého“ barvení (petit teint); obě barviva byla méně stálá, proto se směla používat jen u podřadného zboží označeného zvláštní značkou.

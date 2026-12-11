@@ -1,0 +1,61 @@
+id: '253'
+list: '253'
+strana: recto
+sken: 279
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    leur mestier les maistres de la marchandise arrivée, affin que le marchand ait delivrance de sa marchandise et que les maistres qui en vouldront avoir en aient chacun leur lot egallement au pris qu'elle sera vendue.
+  cs: |-
+    svého řemesla {mestier} uvědomit mistry {maistres} o přivezeném zboží, aby kupec mohl své zboží odevzdat a aby mistři, kteří ho budou chtít, dostali každý rovným dílem svůj podíl {lot} za cenu, za niž se bude prodávat.
+- typ: odstavec
+  de: |-
+    36. Et s'il advient que aucun desdits maistres, par avidité trop grande de faire son proufit, eust lui seul achepté toute la marchandise, pourront les autres maistres en avoir et prendre leur lot au pris qu'elle aura esté vendue, pourveu qu'ils le demandent vingt quatre heures après la visitation faicte et advertissement à eulx donné; autrement ils ne seront plus recepvables.
+  cs: |-
+    36. A stane-li se, že by některý z řečených mistrů z přílišné chtivosti po zisku sám skoupil všechno zboží, mohou si ostatní mistři z něho vzít svůj podíl za cenu, za kterou bylo prodáno, požádají-li o to do dvaceti čtyř hodin po vykonané prohlídce {visitation} a po oznámení, které jim bylo dáno; jinak již nebudou vyslyšeni.
+- typ: odstavec
+  de: |-
+    37. Ne pourrront lesdicts marchans forains vendre leur marchandise de bonneterie dans la Ville de Paris, durant les foires de Lendit, Sainct Denis et Sainct Germain, mais les yront vendre en lieux où se tiendront lesdites foires, si bon leur semble; et hors le temps des foires ne pourront tenir vente de leur marchandise que par l'espace de trois jours consecutifs, et lesdits trois jours passez seront contrainctz remballer et renmener leurdite marchandise pour en faire leur prouffict, sur peine de vingt quatre livres parisis d'amende.
+  cs: |-
+    37. Řečení přespolní kupci {marchans forains} nesmějí prodávat své čepičářské zboží {marchandise de bonneterie} v městě Paříži během jarmarků Lendit, Saint-Denis a Saint-Germain, nýbrž je mohou, bude-li se jim chtít, prodávat v místech, kde se tyto jarmarky konají[^1]; a mimo dobu jarmarků smějí své zboží prodávat jen po dobu tří po sobě jdoucích dnů, a po uplynutí těchto tří dnů budou přinuceni své zboží znovu zabalit a odvézt, aby s ním naložili ke svému prospěchu, pod pokutou {amende} dvaceti čtyř pařížských liber {livres parisis}.
+- typ: odstavec
+  de: |-
+    38. Qui mesprendra en aulcun des articles dessus declairez, oultre l'amende sera tenu rembourser les jurez des frais qu'il leur aura convenu faire ès-visitations et autres fourfaictures trouvées sur ses ouvraiges et marchandises, et des amendes qui seront adjugées, le Roy en aura la moictié et les jurez l'autre.
+  cs: |-
+    38. Kdo se proviní proti kterémukoli z výše uvedených článků {articles}, je kromě pokuty povinen nahradit přísežným {jurez} náklady, které museli vynaložit na prohlídky a na jiná provinění zjištěná na jeho výrobcích a zboží; a z uložených pokut dostane polovinu král a druhou polovinu přísežní.
+- typ: odstavec
+  de: |-
+    39. Lesquels jurez seront tenuz, deux ans après qu'ils auront esté faicts jurez, de bailler les presentes ordonnances, avec le livre faict pour les apprentils et autres choses concernant le fait desdites ordonnances, aux autres jurez qui seront esleus en leur lieu, et leur lire et faire entendre lesdites ordonnances, sur peine de soixante sols parisis d'amende, et de payer tous les fraiz qu'il conviendra faire pour recouvrer lesdites ordonnances, et ce pour obvier aux abbus qui se peuvent faire.
+  cs: |-
+    39. Řečení přísežní jsou povinni dva roky poté, co byli ustanoveni přísežnými, předat tato nařízení {ordonnances} spolu s knihou vedenou pro učně {apprentils} a s jinými věcmi týkajícími se těchto nařízení dalším přísežným, kteří budou zvoleni na jejich místo, a přečíst jim je a vysvětlit, pod pokutou šedesáti pařížských sou {sols parisis} a pod povinností zaplatit všechny náklady, které bude třeba vynaložit na opětovné získání řečených nařízení; a to proto, aby se zabránilo zneužitím, k nimž by mohlo dojít.
+- typ: odstavec
+  de: |-
+    40. Lesquels jurez, s'ils contreviennent à aucun des articles cy-dessus declairez, l'amenderont au double plus que les autres maistres non estant jurez(1).
+  cs: |-
+    40. Poruší-li řečení přísežní kterýkoli z výše uvedených článků, zaplatí pokutu dvojnásobnou oproti ostatním mistrům, kteří přísežnými nejsou(1).
+- typ: odstavec
+  de: |-
+    (1) Lettres du Roi renvoyant les articles au prévôt de Paris; autres lettres homologatives de janvier 1550 (nouv. style). Réception et enregistrement au Châtelet, le 2 février suivant.
+  cs: |-
+    (1) Královská listina, kterou se články postupují pařížskému prévôtovi {prévôt de Paris}; další listina, kterou se schvalují, z ledna 1550 (podle nového letopočtu). Přijetí a zápis v Châteletu 2. února téhož roku.
+- typ: odstavec
+  de: |-
+    1554, 12 décembre. — Lettres patentes de Henry II, sur la visite des laines :
+  cs: |-
+    1554, 12. prosince. — Patentní listina {lettres patentes} Jindřicha II. o prohlídce {visite} vlny:
+- typ: odstavec
+  de: |-
+    «Henry, par la grace de Dieu, Roi de France..... Desirant obvier aux fraudes et abbuz et malversations qui se commettent chascun jour en la vente et distribution desdites laines en nostredite Ville de Paris..... Ordonnons que doresnavant y aura visiteurs pour visiter les laines qui seront admenées, vendeues et debitées en nostredite Ville et fauxbourgs, et non celles qui seront portées et conduites hors ladite Ville. Lesquels visiteurs seront, assavoir, l'un bonnetier, l'autre mégissier et le tiers drappier drappant, comme gens qui, pour l'employ et debit desdites laines, se doivent et peuvent mieulx reconnoistre; chascun desquels sera esleu par les maistres jurez de leurs mestiers et instituez en la forme des autres jurez de nostredite Ville de Paris et changez de deux en deux ans; lesquels, pour leurs peine, sallaire et droit de visitation, prendront et pourront prendre six deniers parisis pour chacun cent sur le vendeur. (Arch. nat., 2e cahier neuf, Y 85, fol. 22. — Coll. Lamoignon, t. VII, fol. 529.)
+  cs: |-
+    „Jindřich, z Boží milosti král Francie… Přejíce si zabránit podvodům, zneužitím a nepravostem, které se každý den páchají při prodeji a rozdělování řečené vlny v našem řečeném městě Paříži… Nařizujeme, že napříště budou ustanoveni ohledači {visiteurs}, kteří budou prohlížet vlnu přiváženou, prodávanou a rozprodávanou v našem řečeném městě a na jeho předměstích, nikoli však vlnu, která se bude vynášet a vyvážet mimo řečené město. Těmito ohledači budou totiž jeden čepičář {bonnetier}, druhý jirchář {mégissier} a třetí soukeník-výrobce {drappier drappant}, jakožto lidé, kteří se ve vlně podle jejího použití a odbytu musejí a mohou nejlépe vyznat; každého z nich zvolí přísežní mistři {maistres jurez} jeho řemesla a bude ustanoven stejným způsobem jako ostatní přísežní našeho řečeného města Paříže a budou se střídat každé dva roky; za svou námahu, odměnu a prohlídkové právo budou brát a smějí brát šest pařížských denárů {deniers parisis} z každého sta [liber vlny] od prodávajícího. (Arch. nat., 2e cahier neuf, Y 85, fol. 22. — Coll. Lamoignon, t. VII, fol. 529.)
+- typ: odstavec
+  de: |-
+    1564, mars. — Lettres patentes de Charles IX
+  cs: |-
+    1564, březen. — Patentní listina Karla IX.
+poznamky:
+- n: 1
+  text: Jarmark Lendit se konal v červnu na pláni mezi Paříží a Saint-Denis, jarmark Saint-Denis v říjnu u opatství Saint-Denis a jarmark Saint-Germain na předměstí Saint-Germain-des-Prés od února do Velikonoc.

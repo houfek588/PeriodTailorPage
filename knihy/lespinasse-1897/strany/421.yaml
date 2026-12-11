@@ -1,0 +1,47 @@
+id: '421'
+list: '421'
+strana: recto
+sken: 447
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XXIX. FRIPIERS.
+  cs: TITUL XXIX. VETEŠNÍCI.
+- typ: odstavec
+  de: D'azur, chappé d'or, à trois croissants, deux en chef et un en pointe, de l'un en l'autre (1).
+  cs: V modrém štítě zlatý plášť {chappé d'or}, tři půlměsíce, dva nahoře a jeden dole, střídavých tinktur (1).[^1]
+- typ: odstavec
+  de: |-
+    La friperie occupait une grande place dans le commerce parisien au moyen âge, et, tout en étant surveillée de très près, elle ne subissait pas l'infériorité qu'on lui attribue aujourd'hui. La vente du vieux, revente, regrat, brocante, friperie, se trouvait partout. A côté de chaque métier vendant les produits de son travail, il y avait le trafiquant d'objets défraîchis et revendus après quelques réparations. Ce commerce de vieux s'étendait aux marchandises les plus diverses et surtout aux vêtements d'usage courant. Dès le XIIIe siècle, il constituait une juridiction concédée au grand chambrier, qui resta l'un des derniers fiefs de métier (2).
+  cs: |-
+    Vetešnictví {friperie} zaujímalo ve středověku v pařížském obchodě významné místo, a ačkoli bylo velmi přísně dozorováno, netrpělo méněcenností, jakou se mu přisuzuje dnes. Prodej starého zboží – překupnictví {revente}, drobný překup {regrat}, kramaření {brocante}, vetešnictví – byl k nalezení všude. Vedle každého řemesla {métier}, které prodávalo výrobky své práce, existoval obchodník se zbožím opotřebovaným a po drobných opravách znovu prodávaným. Tento obchod se starým zbožím se týkal nejrůznějšího zboží, především však oděvů běžného užívání. Již od 13. století tvořil zvláštní pravomoc {juridiction} propůjčenou velkému komořímu {grand chambrier}, která zůstala jedním z posledních řemeslných lén {fiefs de métier} (2).
+- typ: odstavec
+  de: |-
+    D'après le Livre des Métiers, la communauté se composait de trois catégories de fripiers: les haubaniers payant un impôt de commerce au roi, et, à ce titre, ayant le pas sur tous les autres; les maîtres fripiers établis en boutique; les fripiers ambulants ou brocanteurs, criant par les rues, n'ayant pas de domicile commercial. Le grand chambrier, alors le comte d'Eu, administrait le métier par l'entremise d'un maire ou intendant chargé de la surveillance directe, remplaçant les jurés élus par ses agents particuliers.
+  cs: |-
+    Podle Livre des Métiers se cech {communauté} skládal ze tří skupin vetešníků {fripiers}: haubanérů {haubaniers}, kteří platili králi obchodní daň a z toho důvodu měli přednost přede všemi ostatními; mistrů vetešníků usazených v krámech; a podomních vetešníků neboli kramářů {brocanteurs}, kteří vyvolávali po ulicích a neměli žádnou obchodní provozovnu. Velký komoří, tehdy hrabě z Eu, spravoval řemeslo prostřednictvím správce {maire} či intendanta pověřeného přímým dozorem, a volené přísežné {jurés} nahrazoval svými vlastními úředníky.
+- typ: odstavec
+  de: |-
+    Les statuts de Boileau (3) furent observés pendant deux siècles à l'aide d'arrêts et de lettres patentes réglementant les places aux halles, les jours et les parcours des fripiers ambulants, les visites. La police sur un métier si nombreux exigeait beaucoup de précautions. Il y eut des difficultés qui furent l'occasion d'un procès jugé en Parlement, le 29 juillet 1441. Le jugement contenait un accord entre le comte de Clermont, grand chambrier, et le métier des fripiers, sur les bases suivantes: assemblée de tous les maîtres, une fois l'an, dans la halle de la friperie, le dimanche des Brandons, pour élire quatre prud'hommes jurés en la présence du maire ou juge de la chambrerie, lesquels auront mission de visiter les magasins et marchandises,
+  cs: |-
+    Boileauovy stanovy {statuts} (3) se dodržovaly po dvě století s pomocí nálezů a patentních listin {lettres patentes}, které upravovaly místa v tržnicích, dny a trasy podomních vetešníků a prohlídky {visites}. Dozor nad tak početným řemeslem vyžadoval mnoho opatrnosti. Vyskytly se potíže, které vedly k procesu rozhodnutému v parlamentu 29. července 1441. Rozsudek obsahoval dohodu mezi hrabětem z Clermontu, velkým komořím, a řemeslem vetešníků na těchto základech: shromáždění všech mistrů {maîtres} jednou do roka ve vetešnické tržnici {halle de la friperie} v Neděli pochodní {dimanche des Brandons}[^2], aby za přítomnosti správce neboli soudce komornictva {chambrerie} zvolili čtyři poctivé muže za přísežné; ti budou mít za úkol prohlížet sklady a zboží,
+- typ: odstavec
+  de: (1) D'Hozier, Armorial, texte, t. XXV, fol. 310; Blasons, t. XXIII, fol. 114.
+  cs: (1) D'Hozier, Armorial, texte, t. XXV, fol. 310; Blasons, t. XXIII, fol. 114.
+- typ: odstavec
+  de: |-
+    (2) La dernière mention du grand chambrier paraît dans les statuts de 1544. Le texte de 1664 n'en parle plus. La suppression du fief de la friperie parisienne a dû avoir lieu entre ces deux dates, et vraisemblablement dans la deuxième moitié du XVIe siècle.
+  cs: |-
+    (2) Velký komoří se naposledy objevuje ve stanovách z roku 1544. Text z roku 1664 už se o něm nezmiňuje. Zrušení léna pařížského vetešnictví muselo proběhnout mezi těmito dvěma daty, pravděpodobně ve druhé polovině 16. století.
+- typ: odstavec
+  de: |-
+    (3) Livre des Métiers, titre LXXVI, p. 159, statuts en 33 articles. Nous renvoyons à l'Introduction, p. 78, pour tous les détails curieux de ces règlements.
+  cs: |-
+    (3) Livre des Métiers, titul LXXVI, s. 159, stanovy o 33 článcích. Pro všechny zajímavé podrobnosti těchto předpisů odkazujeme na Úvod, s. 78.
+poznamky:
+- n: 1
+  text: 'V tisku je nad blasonem vyobrazen erb cechu vetešníků: štít pláštěný (chappé) – modrý klín od horního okraje k patě štítu, po stranách zlatý plášť; dva modré půlměsíce ve zlatém nahoře a jeden zlatý půlměsíc v modrém dole („de l’un en l’autre“ = střídavých tinktur). Vyobrazení nemá v edici samostatný výřez.'
+- n: 2
+  text: 'Dimanche des Brandons – první neděle postní (neděle po Popeleci), kdy se podle starého zvyku zapalovaly pochodně a ohně.'

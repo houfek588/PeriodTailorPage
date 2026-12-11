@@ -1,0 +1,32 @@
+id: '230'
+list: '230'
+strana: verso
+sken: 256
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    5. Sera fourny par la communaulté, à l'enterrement d'un deffunt qui aura eu charge de garde de la drapperie ou de garde de la chausseterie, six torches de cire jaulne du poix de deux livres, chacune torche garnie de deux armoiries des armes d'icelle communaulté (1), comme aussy assisteront quatre desdits gardes vestus de leurs robbes pour porter le poisle; et à la commodité desdits gardes, sera dict et celebré un service complet à l'intention dudict deffunct qui aura eu charge, tant en la drapperie que chausseterie. A cet effet, seront les heritiers advertis par le clerc de ladicte communaulté d'y assister, sy bon leur semble, et la semonce faicte aux anciens, tant drappiers que chaussetiers, pareillement d'y assister.
+  cs: |-
+    5. Na pohřeb zesnulého, který zastával úřad strážce {garde} soukenictví {drapperie} nebo strážce nohavičkářství {chausseterie}, dodá cech {communaulté} šest pochodní ze žlutého vosku o váze dvou liber, každou opatřenou dvěma erby se znakem téhož cechu (1); rovněž se [pohřbu] zúčastní čtyři z řečených strážců, oděni ve svých úředních rouchách {robbes}, aby nesli pohřební sukno {poisle}[^1]. Podle možností řečených strážců bude sloužena a slavena úplná zádušní bohoslužba na úmysl řečeného zesnulého, který zastával úřad, ať v soukenictví, či v nohavičkářství. Za tím účelem uvědomí písař {clerc} řečeného cechu dědice, aby se jí zúčastnili, bude-li se jim to zdát dobré, a obešle dřívější [strážce], soukeníky i nohavičkáře, aby se jí rovněž zúčastnili.
+- typ: odstavec
+  de: |-
+    6. Ceux qui auront faict apprentissaige ou le feront cy après, qui desireront estre reçeus au corps de ladite union, seront tenus faire quelque experience de la chausseterie par devant lesdits gardes, observer les submissions et payer les droits accoustumés.
+  cs: |-
+    6. Ti, kdo se vyučili {apprentissaige} nebo se vyučí v budoucnu a budou si přát být přijati do sboru {corps} řečeného spojení, budou povinni vykonat před řečenými strážci nějakou nohavičkářskou zkoušku {experience}, splnit obvyklé závazky {submissions} a zaplatit obvyklé poplatky.
+- typ: odstavec
+  de: |-
+    7. Le contenu en tous lesquels articles lesdites parties, èsdicts noms, promettent entretenir, garder, observer inviolablement à tousjours sans y contrevenir, pour quelque cause et occasion que ce soit, et pour plus grande approbation, consentent et accordent qu'il soit obtenu lettres patentes du Roy, portant confirmation de ladite union et du contenu au present traicté, et requis l'entherinement d'icelles en ladite Cour, affin de jouir par l'union desdictes deux communaultés de l'effet et execution des choses susdictes. Car ainsy a esté convenu et accordé par et entre lesdites parties, en faisant et passant ces presentes, promettans, obligeans, chacun en droit soy renonçans. Fait et passé à Paris, au bureau des Carneaux sus declaré, l'an mil six cens trente-trois, le jeudy dix septiesme jour de fevrier.
+  cs: |-
+    7. Obsah všech těchto článků slibují řečené strany svým řečeným jménem dodržovat, zachovávat a navždy neporušitelně plnit a z žádné příčiny ani důvodu proti němu nejednat; pro větší stvrzení pak svolují a souhlasí, aby byla vyžádána královská patentní listina {lettres patentes}, která řečené spojení a obsah této smlouvy potvrdí, a aby byl u řečeného soudního dvora {Cour} žádán její zápis {entherinement}, aby spojení obou řečených cechů přineslo účinek a výše řečené věci byly provedeny. Tak se totiž řečené strany mezi sebou dohodly a ujednaly při sepsání a uzavření tohoto listu, slibujíce, zavazujíce se a zříkajíce se [námitek], každý pokud jde o něho[^2]. Učiněno a uzavřeno v Paříži, v kanceláři {bureau} Carneaux výše uvedené, léta tisícího šestistého třicátého třetího, ve čtvrtek sedmnáctého dne února.
+- typ: odstavec
+  de: |-
+    (1) Soit qu'il y eût deux blasons aux mêmes armes, soit que l'un portât le navire de Paris, du premier des Six Corps, et l'autre les cinq pièces de drap sur champ d'or.
+  cs: |-
+    (1) Buď šlo o dva erby s týmž znamením, nebo jeden nesl pařížskou loď jako znamení prvního ze Šesti sborů a druhý pět štůčků sukna ve zlatém poli.
+poznamky:
+- n: 1
+  text: '„Porter le poêle“ – při pohřbu nesli čtyři hodnostáři cípy pohřebního sukna (poêle) rozprostřeného přes rakev; totéž slovo označuje i baldachýn nesený nad panovníkem při slavnostních vjezdech.'
+- n: 2
+  text: 'Zkrácená notářská formule („promettant, obligeant, renonçant“): strany slibují plnění, zavazují k němu svůj majetek a zříkají se všech námitek a výjimek, které by proti smlouvě mohly uplatnit.'

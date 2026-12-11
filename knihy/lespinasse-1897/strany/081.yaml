@@ -1,0 +1,54 @@
+id: 081
+list: '81'
+strana: recto
+sken: 107
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE VI. CORDIERS.
+  cs: TITUL VI. PROVAZNÍCI.
+- typ: odstavec
+  de: D'argent à un pal de gueules, adextré d'un paquet de cordes de même et senestré d'une roue de sable(1).
+  cs: Ve stříbrném štítě červený kůl, provázený vpravo svazkem provazů téže barvy a vlevo černým kolem(1).[^1]
+- typ: odstavec
+  de: Les cordiers avaient inséré leurs statuts au Livre d'Étienne Boileau(2). Dans la grande ordonnance du Roi Jean, de 1351, les cordes sont portées parmi les objets « d'avoir de poids »(3).
+  cs: Provazníci {cordiers} dali své stanovy {statuts} zapsat do knihy Étienna Boileaua(2). Ve velkém nařízení {ordonnance} krále Jana [II.] z roku 1351 jsou provazy uvedeny mezi předměty „zboží na váhu“ {avoir de poids}(3).[^2]
+- typ: odstavec
+  de: Un texte de statuts renouvelant ceux de Boileau leur est accordé par lettres de Jean de Folleville, du 17 janvier 1395, en 14 articles.
+  cs: Nové znění stanov, obnovující stanovy Boileauovy, jim udělil Jean de Folleville listinou ze 17. ledna 1395; má 14 článků.
+- typ: odstavec
+  de: Les droits d'entrée pour l'apprenti s'élèvent à 5 sols, pour la maîtrise d'un parisien à 20 sols et d'un ouvrier étranger à 30 sols parisis. Il fallait quatre ans d'apprentissage. Le travail de nuit était, comme partout, interdit. Les deux jurés du métier avaient une surveillance importante pour les arrivages de cordes; beaucoup de métiers employaient des fils, des ficelles et des cordes d'espèces tout à fait différentes, mais susceptibles d'être appréciées par les cordiers; aussi leurs statuts réclament-ils pour les jurés la visite des ateliers des cordiers d'abord, puis des selliers, bourreliers, épiciers, cordouaniers, savetiers, ferrons, lingères et tous autres(4). Cette faculté, dont les jurés ont usé sans contredit, offrait une réelle garantie pour le public.
+  cs: Vstupní poplatky činily u učně {apprenti} 5 sou {sols}, za mistrovské právo {maîtrise} pro Pařížana 20 sou a pro cizího řemeslníka {ouvrier étranger} 30 pařížských sou {parisis}. Učení {apprentissage} trvalo čtyři roky. Noční práce byla jako všude zakázána. Oba přísežní {jurés} řemesla {métier} vykonávali významný dozor nad dovozem provazů; mnohá řemesla používala nití, motouzů a provazů zcela odlišných druhů, které však provazníci dokázali posoudit. Proto jejich stanovy žádají pro přísežné právo prohlížet {visite} nejprve dílny provazníků, potom sedlářů, chomoutářů, kořenářů, ševců z kordovánu, příštipkářů, obchodníků se železem, švadlen prádla {lingères} a všech ostatních(4). Toto oprávnění, jehož přísežní užívali bez odporu, poskytovalo veřejnosti skutečnou záruku.
+- typ: odstavec
+  de: Aux articles de confection nous ne voyons que les gros cordages, traits de charrette et de charrue, licols, chevestres ou brides, ouvrages à eau ou câbles pour la batellerie. Au Livre des Métiers, ils portent les cordes en tilleul, lin, chanvre, poil et soies.
+  cs: V článcích o výrobě vidíme jen silná lana, postraňky k vozům a pluhům, ohlávky, náhlavky {chevestres} čili uzdy a „vodní výrobky“ {ouvrages à eau} čili lana pro říční plavbu. V Livre des Métiers uvádějí provazy z lipového lýka, lnu, konopí, srsti a hedvábí.[^3]
+- typ: odstavec
+  de: Les cordiers de Paris étaient exonérés de tout impôt, à la condition de fournir les chevestres ou brides des bêtes de somme de la Cour et toutes les cordes nécessaires au fait de la justice royale(5). Vu la fréquence des supplices, ce devait être une forte contribution. Elle est portée dans les statuts de 1395, article 14, et a dû se continuer pendant longtemps, les statuts n'ayant été refaits ni au XVIe siècle, ni dans les temps modernes, mais simplement confirmés.
+  cs: Pařížští provazníci byli osvobozeni od všech daní pod podmínkou, že dodají náhlavky čili uzdy pro soumary královského dvora a všechny provazy potřebné k výkonu královské spravedlnosti(5). Vzhledem k četnosti poprav to musela být značná dávka. Je uvedena ve stanovách z roku 1395 v článku 14 a musela trvat dlouho, protože stanovy nebyly přepracovány ani v 16. století, ani v novější době, nýbrž pouze potvrzovány.
+- typ: odstavec
+  de: Louis XI augmente seulement de 10 à 40 sols les amendes pour mauvaise confection des
+  cs: Ludvík XI. pouze zvyšuje z 10 na 40 sou pokuty {amendes} za špatné zhotovení
+- typ: odstavec
+  de: (1) D'Hozier, Armorial, texte, t. XXV, fol. 540; — Blasons, t. XXIII, fol. 674. Par corruption de langage, ils sont inscrits cordiers craigniers, au lieu de criniers.
+  cs: (1) D'Hozier, Armorial, texte, t. XXV, fol. 540; — Blasons, t. XXIII, fol. 674. Zkomolením jazyka jsou zapsáni jako „cordiers craigniers“ místo „criniers“.
+- typ: odstavec
+  de: (2) Livre des Métiers, titre XIII, p. 35, statuts en 13 articles.
+  cs: (2) Livre des Métiers, titre XIII, p. 35, stanovy o 13 článcích.
+- typ: odstavec
+  de: (3) Métiers de Paris, t. I, p. 23.
+  cs: (3) Métiers de Paris, t. I, p. 23.
+- typ: odstavec
+  de: (4) Art. 13 de 1395.
+  cs: (4) Čl. 13 [stanov] z roku 1395.
+- typ: odstavec
+  de: (5) La redevance des chevestres au XIIIe siècle (Livre des Métiers, p. 35; 2e partie, Péages, p. 239) est remplacée au XVe par la fourniture des cordes de justice.
+  cs: (5) Dávka náhlavek ve 13. století (Livre des Métiers, p. 35; 2e partie, Péages, p. 239) je v 15. století nahrazena dodávkou provazů pro spravedlnost.
+poznamky:
+- n: 1
+  text: 'Pod nadpisem titulu je v tisku vyobrazen erb: štít se svislým šrafovaným (= červeným) kůlem, vlevo od diváka (heraldicky vpravo) provaz stočený do osmičky, vpravo od diváka kolo s osmi paprsky; výřez obrázku v edici není. Kolo je zřejmě provaznické kolo (kolovrat ke stáčení provazů). „Criniers“ (v pozn. 1) jsou zpracovatelé žíní (crin), s nimiž byli provazníci v 17.–18. století spojeni v jeden cech „cordiers-criniers“ (provazníci a žíněníci).'
+- n: 2
+  text: 'Avoir de poids – zboží prodávané na váhu (vážené na veřejné váze), na rozdíl od zboží prodávaného na kusy nebo na míru; nařízení krále Jana II. Dobrého z roku 1351 upravovalo ceny a mzdy v Paříži po morové epidemii.'
+- n: 3
+  text: 'Licol a chevestre (chevêtre) jsou obojí ohlávky (náhlavky) pro koně a soumary; „ouvrages à eau“ jsou lana a provazy pro lodě a plavbu. „Soies“ může v této souvislosti znamenat hedvábí i štětiny (např. vepřové); překlad „hedvábí“ je proto nejistý.'

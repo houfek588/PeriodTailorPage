@@ -1,0 +1,67 @@
+id: '108'
+list: '108'
+strana: verso
+sken: 134
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    14. Item, que nuls tondeurs, drappiers, foulons, presseurs ou autres qui s'entremectent du faict et marchandises de draps, ne puissent mectre doresnavant aucunes essellettes (1) en draps mouilliez et tondus, sur peine d'un marc d'argent pour la première et seconde fois, pour chascune pièce de draps ou l'essellette sera ou aura esté mise, dont les jurez ou accuseurs auront la tierce; et ceulx qui plus de une fois ou de deux seront de ce reprins, l'amenderont d'amende voullentaire.
+  cs: |-
+    14. Item, aby žádní postřihači {tondeurs}, soukeníci {drappiers}, valcháři {foulons}, lisaři {presseurs} ani jiní, kdo se zabývají výrobou suken a obchodem s nimi, nesměli napříště vkládat do namáčených a postřižených suken {draps} žádné dřevěné destičky {essellettes} (1), pod pokutou jedné marky stříbra poprvé a podruhé za každý kus sukna, do něhož bude nebo byla destička vložena, z níž přísežní {jurez} nebo oznamovatelé dostanou třetinu; a ti, kdo při tom budou přistiženi víc než jednou nebo dvakrát, zaplatí pokutu {amende} podle uvážení.
+- typ: odstavec
+  de: |-
+    15. Item, que pour ledit mestier garder bien et lealment, il y aura quatre jurez visiteurs qui y seront establiz de par le prevost de Paris ou son lieutenant, lesquelx feront serement et auront pouvoir de visiter bien diligemment par tous les ouvrouers de Paris et de la banlieue, et par touz les lieux où ilz trouveront draps moulliez et tonduz.....
+  cs: |-
+    15. Item, aby bylo řečené řemeslo {mestier} dobře a poctivě střeženo, budou v něm čtyři přísežní ohledači {jurez visiteurs}, které ustanoví pařížský prévôt {prevost de Paris} nebo jeho zástupce {lieutenant}; ti složí přísahu a budou mít moc velmi pilně ohledávat všechny dílny {ouvrouers} v Paříži a jejím okolí {banlieue} i všechna místa, kde naleznou namáčená a postřižená sukna…
+- typ: odstavec
+  de: |-
+    En tesmoing de ce, nous avons fait mectre à ces lettres le seel de la prevosté de Paris. Ce fu fait le samedi après Quasimodo, le vingtroisiesme jour d'avril, l'an de grace mil trois cens quatre vingts et quatre (2).
+  cs: |-
+    Na svědectví toho jsme dali k tomuto listu přivěsit pečeť pařížského prévôtství. Stalo se v sobotu po Bílé neděli {Quasimodo}, dvacátého třetího dne měsíce dubna léta Páně tisíc tři sta osmdesát čtyři (2).
+- typ: nadpis
+  uroven: 2
+  de: II. 1415, 3 juin.
+  cs: II. 1415, 3. června.
+- typ: odstavec
+  de: |-
+    Règlement du prévôt de Paris entre les maîtres et valets tondeurs de draps.
+  cs: |-
+    Úprava, kterou pařížský prévôt {prévôt de Paris} vydal mezi mistry {maîtres} a pacholky {valets} postřihači sukna {tondeurs de draps}.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre rouge 3ᵉ, Y 3, fol. 87. — Coll. Lamoignon, t. III, fol. 565.
+  cs: |-
+    Arch. nat., Livre rouge 3ᵉ, Y 3, fol. 87. — Coll. Lamoignon, t. III, fol. 565.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces lettres verront, Tanneguy Duchastel, garde de la prevosté de Paris..... declairons de et sur ce que dit est, pour le bien et utillité dudit mestier et de la chose publicque, ce qui s'ensuyt, c'est assavoir :
+  cs: |-
+    Všem, kdo tento list uvidí, Tanneguy Duchastel, správce pařížského prévôtství {prevosté}… prohlašujeme o tom, co bylo řečeno, a k tomu pro dobro a užitek řečeného řemesla i obecného blaha toto:[^1]
+- typ: odstavec
+  de: |-
+    1. Que doresenavant lesdiz varlez ouverront et besongneront à tondre draps devers le soir en la saison de entre la Toussaint et la Chandeleur (3), jusques à cinq heures sonnées à l'orloge du palais et, au seurplus, tant les maistres que les varlez feront selon le contenu dudit arrest.
+  cs: |-
+    1. Že napříště budou řečení pacholci {varlez} v období mezi Všemi svatými a Hromnicemi (3) pracovat a konat práci při postřihování sukna k večeru až do odbití páté hodiny na hodinách paláce a ve všem ostatním se budou mistři i pacholci řídit obsahem řečeného nálezu {arrest}.
+- typ: odstavec
+  de: |-
+    2. Item, quant aux peines et admendes dessus touchées, disons que doresenavant toutes et quantes fois que aucun maistre ou varlet dudit mestier fera ou sera trouvé faisant le contraire des poins et articles desclairez oudit arrest et ordonnance dessusdite, il paiera, c'est assavoir : le maistre, vingt sols parisis d'amende, et le varlet dix sols parisis, dont le Roy aura la moitié, la confrarie dudit mestier le quart et les accusateurs l'autre quart.
+  cs: |-
+    2. Item, pokud jde o výše zmíněné tresty a pokuty, stanovíme, že napříště, kdykoli by některý mistr nebo pacholek řečeného řemesla jednal nebo byl přistižen, že jedná proti bodům a článkům uvedeným v řečeném nálezu a výše řečeném nařízení {ordonnance}, zaplatí, totiž mistr dvacet pařížských sou {sols parisis} pokuty a pacholek deset pařížských sou, z nichž polovinu dostane král, čtvrtinu bratrstvo {confrarie} řečeného řemesla a druhou čtvrtinu oznamovatelé.
+- typ: odstavec
+  de: |-
+    (1) Aisseau, petite lame de bois pour presser les draps avant de les tondre.
+  cs: |-
+    (1) Aisseau – malá dřevěná destička k lisování sukna před postřihováním.
+- typ: odstavec
+  de: |-
+    (2) 1410, 8 avril. — Arrêt accordant aux valets tondeurs de draps une demi-heure, à 9 heures, pour déjeuner, et un salaire de deux sols avec la nourriture ou de trois sols simplement. (Livre rouge 3ᵉ, Y 3, fol. 87. — Coll. Lam., t. III, fol. 532.)
+  cs: |-
+    (2) 1410, 8. dubna. — Nález {Arrêt}, který pacholkům postřihačům sukna přiznává půl hodiny v 9 hodin na snídani a mzdu dvou sou se stravou nebo tří sou bez stravy. (Livre rouge 3ᵉ, Y 3, fol. 87. — Coll. Lam., t. III, fol. 532.)
+- typ: odstavec
+  de: (3) Du 1ᵉʳ novembre au 2 février.
+  cs: (3) Od 1. listopadu do 2. února.
+poznamky:
+- n: 1
+  text: 'Na skenu jsou v listině z roku 1415 (řádky „prevosté de Paris..... declairons“ a „dudit mestier“) tužkové čáry a škrty v exempláři knihovny; text je přesto čitelný a souhlasí s OCR.'

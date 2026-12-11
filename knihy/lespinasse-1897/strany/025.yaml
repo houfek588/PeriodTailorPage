@@ -1,0 +1,72 @@
+id: '025'
+list: '25'
+strana: recto
+sken: 51
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    bonnes et loyalles, seront doresnavant ferrées du petit fer sur les mestiers et tenant aux piennes ou à la lamme (1) de ladite saye, sur peyne de LX sols d'amende (2).
+  cs: |-
+    dobré a poctivé, budou napříště ještě na stavech {mestiers} označeny malým železem {petit fer},[^1] a to u konců osnovy {piennes} nebo na okraji {lamme} (1) sajety {saye}, pod pokutou {amende} šedesáti sou {sols} (2).
+- typ: odstavec
+  de: |-
+    En tesmoing de ce, nous avons faict mectre à ces presentes le seel de la prevosté de Paris. Ce fut fait le jeudy, vingtiesme jour de septembre, mil quatre cens quatre vins et ung (3).
+  cs: |-
+    Na svědectví toho jsme dali k této listině přivěsit pečeť pařížského prévôtství {prevosté de Paris}. Stalo se ve čtvrtek dvacátého dne měsíce září roku tisícího čtyřstého osmdesátého prvního (3).
+- typ: nadpis
+  uroven: 2
+  de: VIII. 1514, novembre.
+  cs: VIII. 1514, listopad.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Louis XII confirmant les statuts des faiseurs de rubans en or, argent et soie, en 25 articles.
+  cs: |-
+    Patentní listina {lettres patentes} Ludvíka XII., která potvrzuje stanovy {statuts} výrobců stuh ze zlata, stříbra a hedvábí {faiseurs de rubans en or, argent et soie} o 25 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre gris, Y 6³, fol. 141 v° (4). — Coll. Lamoignon, t. V, fol. 654. Ordonn. des Rois de France, t. XXI, p. 575. — Recueil des rubaniers de 1718, p. 91.
+  cs: |-
+    Arch. nat., Livre gris, Y 6³, fol. 141 v° (4). — Coll. Lamoignon, t. V, fol. 654. Ordonn. des Rois de France, t. XXI, p. 575. — Recueil des rubaniers de 1718, p. 91.
+- typ: odstavec
+  de: |-
+    Louis, par la grace de Dieu, Roy de France. Sçavoir faisons à tous presens et advenir, Nous avoir reçeu umble supplicacion des faiseurs de rubans, ouvriers de soye, touchans le faict de tistre à la marche et à la tire, au pigne et à la navette, residens et tenans ouvrouers en nostre bonne Ville et cité de Paris, contenant que ilz ont faict certains statuz..... Desquels articles et ordonnance la teneur ensuit :
+  cs: |-
+    Ludvík, z Boží milosti král Francie. Oznamujeme všem nynějším i budoucím, že jsme přijali pokornou prosbu výrobců stuh, hedvábníků {ouvriers de soye}, kteří se zabývají tkaním na šlapadlech a s tahem {à la marche et à la tire}, s paprskem a se člunkem {au pigne et à la navette},[^2] sídlí a mají dílny {ouvrouers} v našem dobrém Městě Paříži, v níž se uvádí, že sepsali jisté stanovy … Znění těchto článků a nařízení {ordonnance} následuje:
+- typ: odstavec
+  de: |-
+    1. Premièrement, que tous les ouvriers dudit mestier qui besongnent en icelle Ville de Paris seront reçeus et passés maistres, s'ils le requièrent, par nostre prevost de Paris, appellé nostre procureur au Chastellet de Paris; et fairont serement de faire bons et loyaulx ouvraiges audit mestier, selon le contenu des ordonnances cy après contenues, et, ce faict, enregistrées ès livres et registre des maistres des aultres mestiers de nostre dite Ville et cité de Paris, estant en la chambre de nostre dit procureur audit Chastellet de Paris, sans faire chef d'oeuvre ny aucune chose paier, sinon leur part des frais.
+  cs: |-
+    1. Předně všichni dělníci {ouvriers} řečeného řemesla {mestier}, kteří pracují v tomto Městě Paříži, budou, požádají-li o to, přijati a povýšeni na mistry {maistres} naším pařížským prévôtem {prevost de Paris} za přítomnosti přizvaného našeho prokurátora {procureur} v pařížském Châteletu; složí přísahu, že budou v řemesle dělat dobré a poctivé výrobky podle obsahu níže uvedených nařízení, a poté budou zapsáni do knih a rejstříku mistrů ostatních řemesel našeho řečeného Města Paříže, uložených v úřadovně našeho řečeného prokurátora v pařížském Châteletu, a to bez zhotovení mistrovského kusu {chef d'oeuvre} a bez placení čehokoli kromě svého podílu na výlohách.
+- typ: odstavec
+  de: |-
+    2. Item, que les apprentifs qui de present sont audit mestier, après qu'ils
+  cs: |-
+    2. Item, učni {apprentifs}, kteří jsou nyní v řemesle, budou po
+- typ: odstavec
+  de: |-
+    (1) Lisière de l'étoffe.
+  cs: |-
+    (1) Okraj látky {lisière}.
+- typ: odstavec
+  de: |-
+    (2) 22. Les jurés feront un rapport sur toutes les mesprentures. 23. Il y aura quatre anciens jurés et deux nouveaux pour l'administration et la marque du sceau du métier sur les pièces d'étoffe. 24. On changera les lettres des marques à chaque mutation de jurés.
+  cs: |-
+    (2) 22. Přísežní {jurés} podají zprávu o všech přestupcích {mesprentures}. 23. Ke správě a k označování kusů látky pečetí řemesla budou čtyři staří a dva noví přísežní. 24. Při každé výměně přísežných se změní písmena značek.
+- typ: odstavec
+  de: |-
+    (3) 1482, 9 juillet. — Lettre de Jacques d'Estouteville, prevôt de Paris, homologative de deux articles pour les tissutiers-rubaniers, relativement à l'apprentissage. 1. En raison des trop fréquents transports d'apprentis d'un maître à un autre, ces transports seront tout à fait interdits. 2. Si l'apprenti s'en va, il perdra son temps et son argent sans pouvoir reprendre le métier. (Arch. nat., Y 5, fol. 8 v°. — Coll. Lamoignon, t. V, fol. 31.)
+  cs: |-
+    (3) 1482, 9. července. — Listina Jacquesa d'Estouteville, pařížského prévôta, schvalující dva články pro stužkaře {tissutiers-rubaniers} o učení {apprentissage}. 1. Protože učni příliš často přecházejí od jednoho mistra k jinému, zakazuje se takové převádění zcela. 2. Odejde-li učeň, ztratí odsloužený čas i peníze a nesmí se k řemeslu vrátit. (Arch. nat., Y 5, fol. 8 v°. — Coll. Lamoignon, t. V, fol. 31.)
+- typ: odstavec
+  de: |-
+    (4) Ce texte est bien au folio 141 verso du Livre gris et non au 137, comme le marquent les Ordonnances. Le nom de fileur d'or, nouvellement employé, indiquerait une spécialité de tissutiers qui ont dû se réunir bientôt à la communauté formée par les rubaniers. Les statuts de 1718 les contiennent.
+  cs: |-
+    (4) Tento text je skutečně na foliu 141 verso Livre gris, a ne na foliu 137, jak uvádějí Ordonnances. Nově užívané označení přadlák zlata {fileur d'or} by ukazovalo na zvláštní obor páskařů {tissutiers}, kteří se nejspíš brzy připojili k cechu {communauté} stužkařů {rubaniers}. Stanovy z roku 1718 je obsahují.
+poznamky:
+- n: 1
+  text: 'Označení „malým železem“ = vyražená nebo vypálená značka (případně olověná plomba) vyznačující, že kus byl shledán dobrým. „Piennes“ (pennes) jsou konce osnovy na začátku a konci kusu, „lamme“ podle editora okraj látky.'
+- n: 2
+  text: '„À la marche“ = na stavu ovládaném šlapadly (nášlapy); „à la tire“ = na tahovém stavu, kde pomocník tahem šňůr zdvihal osnovní nitě pro vzor; „pigne“ (peigne) = paprsek, jímž se přiráží útek; „navette“ = člunek.'

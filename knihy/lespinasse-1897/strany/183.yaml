@@ -1,0 +1,44 @@
+id: '183'
+list: '183'
+strana: recto
+sken: 209
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: II. 1294, 15 février.
+  cs: II. 1294, 15. února.
+- typ: odstavec
+  de: Nouveaux statuts accordés aux tailleurs de robes, en 5 articles.
+  cs: Nové stanovy {statuts} udělené krejčím rouch {tailleurs de robes}, o 5 článcích.
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 168. — Ms. Lamare, fr. 11709, fol. 105 v°. Arch. nat., ms. Châtelet, KK, 1336, fol. 108 v°. — Coll. Lamoignon, t. I, fol. 292.
+  cs: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 168. — Ms. Lamare, fr. 11709, fol. 105 v°. Arch. nat., ms. Châtelet, KK, 1336, fol. 108 v°. — Coll. Lamoignon, t. I, fol. 292.
+- typ: odstavec
+  de: |-
+    Il est acordé et ordené des mestres tailleurs de robes de la Ville de Paris, dont les noms sont ci-après nommez, et de tout l'autre commun desdiz mestres tailleurs de la Ville de Paris et pour le commun proufit du peuple, c'est assavoir de Jehan Victor, tailleur le Roy, Lambert, tailleur madame la Royne, Robert de Sanchevrel, tailleur aus enfanz le Roy, Guillaume Roussel, tailleur monseigneur Challes, Guillaume de Rouanz, tailleur la contesse de Valois, Ymbert, tailleur l'Evesque, Jehan, le tailleur des marmousez (1), et tout l'autre commun (2) du dit mestier, et pour le commun proufit de la Ville de Paris et des habitanz en icelle, que:
+  cs: |-
+    Mistři krejčí rouch {mestres tailleurs de robes} města Paříže, jejichž jména jsou níže uvedena, a celá ostatní obec {commun} uvedených mistrů krejčích města Paříže se k obecnému prospěchu lidu dohodli a ustanovili – totiž Jehan Victor, krejčí krále, Lambert, krejčí paní královny, Robert de Sanchevrel, krejčí královských dětí, Guillaume Roussel, krejčí pana Karla[^1], Guillaume de Rouanz, krejčí hraběnky z Valois, Ymbert, krejčí biskupa, Jehan, krejčí marmousetů {marmousez} (1), a celá ostatní obec (2) uvedeného řemesla {mestier} –, a to k obecnému prospěchu města Paříže a jeho obyvatel, že:
+- typ: odstavec
+  de: |-
+    1. Quicunque voura lever le mestier, en la Ville de Paris, de tailler robes, il ne le pourra lever se n'est du commandement le Roy ou du prevost de Paris.
+  cs: |-
+    1. Kdokoli bude chtít ve městě Paříži provozovat {lever} řemeslo stříhání rouch {tailler robes}, nebude je smět provozovat jinak než z rozkazu krále nebo pařížského prévôta.
+- typ: odstavec
+  de: |-
+    (1) Marmousets, dérivant du bas breton marmous, singe, d'après Ménage, figures grotesques habillées, comme des idoles, magots, mahomets, et aujourd'hui les marionnettes. Il y avait, à chaque bout du barreau de la Grande Chambre du palais, deux petites statuettes de bois appelées marmousets (Richelet). La rue des Marmousets tire son nom de ces statuettes, et notre tailleur de 1294 devait avoir par privilège la spécialité de cette manière de travestissements déjà en usage au XIIIe siècle. Au siècle suivant, les Français, qui ridiculisent tout, appliquèrent ce nom aux conseillers du roi Charles V, devenus puissants sous la démence de Charles VI, et exilés par le duc de Bourgogne quand il se fut emparé du pouvoir, en 1392 (Lalanne). Dans Froissart, c'est le synonyme de favori, courtisan d'un prince. Au XVIe siècle, ils s'appelèrent les mignons. En 1730, de jeunes seigneurs révoltés contre le cardinal de Fleury formèrent une conspiration dite «des marmousets». Aujourd'hui, le mot désigne un jeune garçon présomptueux que l'on traite avec mépris.
+  cs: |-
+    (1) Marmousets, podle Ménage odvozeno z dolnobretonského marmous, opice, byly groteskní oblečené figurky podobné modlám, čínským figurkám {magots} a „mahometům“, dnes loutky. Na každém konci zábradlí soudní lavice {barreau} Velké komory {Grande Chambre} paláce stály dvě malé dřevěné sošky zvané marmousets (Richelet). Ulice des Marmousets má jméno po těchto soškách a náš krejčí z roku 1294 měl zřejmě z výsady svěřenu specialitu tohoto druhu převleků {travestissements}, užívaného již ve 13. století. V následujícím století dali Francouzi, kteří si ze všeho tropí posměch, toto jméno rádcům krále Karla V., kteří nabyli moci za šílenství Karla VI. a byli vyhnáni vévodou burgundským, když se roku 1392 zmocnil vlády (Lalanne). U Froissarta je to synonymum oblíbence, dvořana knížete. V 16. století se jim říkalo mignons (miláčkové). Roku 1730 vytvořili mladí šlechtici vzbouření proti kardinálu de Fleury spiknutí zvané „marmousetů“. Dnes toto slovo označuje domýšlivého mladíka, s nímž se jedná s opovržením.
+- typ: odstavec
+  de: |-
+    (2) Suite des noms de tailleurs: Rogier de la Fonteine, Jehan Lepage, Estienne de Maante, Jehan de Vaubadon, Jehan Moriau de la Magdeleine, Guillaume Lenglois de la Baudroirie, Richart d'Argences, Guillaume de la place Saint-Michiel, Robert Moulin de Galande, Hue le Lorrein, Robert du Pré, Jehan Bridie, Perrot le Lorrein, Guillaume Fresnel le Juenne, Geiffroi l'Engevinz, Nicolas Levesque, Robert de Saint-Aubin, Guillemot le Grant, Thomas de Vandri, Alain Taillefer, Hermant Papelart, Herbert le tailleur du Temple, Guillot de la Prevotaire, Nicholas de la Sançoie, Nicholas de Villeneuve, Huchon Lenglois, Raoul Hurtebise, Guillaume du Sartin, Raoul de Saint-Denis, Symon Brogart, Phelipe le Tailleur, Robert le Boiteus, Jehan de la porte Saint-Martin, Patriz Lescot, Renaut de Hedinc, Richart Blaudin, Richart le Roy, Nicolas le Roy, Jehan Taillefer, Henri de la Huchesce, Phelipe des Oreilles, Henri le Breton, Jaques de Barbec, Robin Lenglois de Guingnenpoist, Robert de Planitre, Pierre de Lahaie, Jehan de Coleville, Thomas Lenglois, Guillaume Espaulart, Guillaume Chauvel, Guillaume de Briole, Robert le Danois, Roger Lenglois, Rogier Houdoyn, Adam de Chambli, Sevestre Salemon, Jehan Olivier, Mati le Tailleur, Jehan d'Avranches, Girart son fils, Robert de Saint-Aubin, Jehan de Sonneceste, Jehan de Sainte-Oportune, Olivier le Brabançon, Nicolas de Canon, Dreue Lenglois, Hue d'Ambre et Guillaume le Tyars.
+  cs: |-
+    (2) Další jména krejčích: Rogier de la Fonteine, Jehan Lepage, Estienne de Maante, Jehan de Vaubadon, Jehan Moriau de la Magdeleine, Guillaume Lenglois de la Baudroirie, Richart d'Argences, Guillaume de la place Saint-Michiel, Robert Moulin de Galande, Hue le Lorrein, Robert du Pré, Jehan Bridie, Perrot le Lorrein, Guillaume Fresnel le Juenne, Geiffroi l'Engevinz, Nicolas Levesque, Robert de Saint-Aubin, Guillemot le Grant, Thomas de Vandri, Alain Taillefer, Hermant Papelart, Herbert, krejčí templářů,[^2] Guillot de la Prevotaire, Nicholas de la Sançoie, Nicholas de Villeneuve, Huchon Lenglois, Raoul Hurtebise, Guillaume du Sartin, Raoul de Saint-Denis, Symon Brogart, Phelipe le Tailleur, Robert le Boiteus, Jehan de la porte Saint-Martin, Patriz Lescot, Renaut de Hedinc, Richart Blaudin, Richart le Roy, Nicolas le Roy, Jehan Taillefer, Henri de la Huchesce, Phelipe des Oreilles, Henri le Breton, Jaques de Barbec, Robin Lenglois de Guingnenpoist, Robert de Planitre, Pierre de Lahaie, Jehan de Coleville, Thomas Lenglois, Guillaume Espaulart, Guillaume Chauvel, Guillaume de Briole, Robert le Danois, Roger Lenglois, Rogier Houdoyn, Adam de Chambli, Sevestre Salemon, Jehan Olivier, Mati le Tailleur, Jehan d'Avranches, Girart, jeho syn, Robert de Saint-Aubin, Jehan de Sonneceste, Jehan de Sainte-Oportune, Olivier le Brabançon, Nicolas de Canon, Dreue Lenglois, Hue d'Ambre a Guillaume le Tyars.
+poznamky:
+- n: 1
+  text: Monseigneur Challes – patrně Karel z Valois (1270–1325), bratr krále Filipa IV. Sličného; „la contesse de Valois“ je jeho choť Markéta z Anjou.
+- n: 2
+  text: „Herbert le tailleur du Temple“ – krejčí pařížského Templu (sídla templářů), případně krejčí ze čtvrti Temple; jména osob v seznamu se nepřekládají.

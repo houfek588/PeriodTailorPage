@@ -1,0 +1,98 @@
+id: '043'
+list: '43'
+strana: recto
+sken: 69
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    tenir le mestier se il n'a esté aprantis IIII ans, tant qu'il saiche faire ledit mestier et les appartenances d'icelli, si n'est fil ou fille de mestre ou de mestresse.
+  cs: |-
+    provozovat řemeslo {mestier}, pokud se mu neučil čtyři roky tak, aby uměl dělat řečené řemeslo a vše, co k němu náleží, ledaže by byl synem nebo dcerou mistra či mistrové.
+- typ: odstavec
+  de: 2. Item, que nus ne nulle dudit mestier ne puisse vendre fille moillié.
+  cs: 2. Dále, že nikdo z řečeného řemesla, muž ani žena, nesmí prodávat mokrou nit {fille moillié}.[^1]
+- typ: odstavec
+  de: 3. Item, que nus filles de chanvre ne soit meslez aveques fille de lin en une pelote, quar ce seroit fausetés.
+  cs: 3. Dále, že konopné nitě se nesmějí v jednom klubku {pelote} mísit s lněnou nití, neboť by to byl podvod.
+- typ: odstavec
+  de: |-
+    4. Item, que nus ne nulle dudit mestier ne comporte fille taint, quels que il soit, aval la Ville de Paris, se les maistres dudit mestier ne l'ont veu souffisant.
+  cs: |-
+    4. Dále, že nikdo z řečeného řemesla, muž ani žena, nesmí po městě Paříži roznášet {comporte} na prodej barvenou nit, ať je jakákoli, pokud ji mistři řečeného řemesla neshledali dostatečnou.
+- typ: odstavec
+  de: |-
+    5. Item, que nus ne nulle dudit mestier ne puisse vendre fille en pellote qu'il ne soit autieux dessouz comme dessus et que nuls ne taingne de molée ne de florée(1).
+  cs: |-
+    5. Dále, že nikdo z řečeného řemesla, muž ani žena, nesmí prodávat nit v klubku, která by nebyla vespod taková jako navrchu, a že nikdo nesmí barvit „molée“ ani „florée“ {molée, florée}(1).[^2]
+- typ: odstavec
+  de: |-
+    9. Derechief les maistres et maistresses dudit mestier pouront vendre et peser au pois, et l'estallon qui leur sera baillié et delivré de par nous ou de nostre commandement, signé à la fleur de liz et justifié à jouste pois et loial.
+  cs: |-
+    9. Dále budou mistři a mistrové řečeného řemesla smět prodávat a vážit na váze a podle cejchovního závaží {estallon}, které jim bude vydáno a předáno od nás nebo na náš rozkaz, označené liliemi a ocejchované na správnou a poctivou váhu.
+- typ: odstavec
+  de: 10. Item que nuls ne nulle ne puisse avoir que une aprantisse à moins de quatre ans.
+  cs: 10. Dále, že nikdo, muž ani žena, nesmí mít více než jednu učednici {aprantisse}, a to nejméně na čtyři roky.
+- typ: odstavec
+  de: |-
+    11. Item que nuls ne nulle ne puisse avoir aprantisse se elle ne tient ouvrouer du mestier, ne mettre autre aprantisse en euvre tant que elle ait cheu(2) à son mestre ou mestresse(3).
+  cs: |-
+    11. Dále, že nikdo, muž ani žena, nesmí mít učednici, pokud nevede dílnu {ouvrouer} řemesla, ani zaměstnat jinou učednici, dokud ta [první] nedoslouží {cheu}(2) u svého mistra či mistrové(3).
+- typ: odstavec
+  de: |-
+    En tesmoin de ce, nous avons mis en ces lettres le seel de la prevosté de Paris, l'an de grace CCC XX, veille de la Toussains(4).
+  cs: |-
+    Na svědectví toho jsme k této listině připojili pečeť pařížského prévôtství, léta Páně [1]320, v předvečer Všech svatých(4).
+- typ: nadpis
+  uroven: 2
+  de: II. 1493, 27 mars.
+  cs: II. 1493, 27. března.
+- typ: odstavec
+  de: |-
+    Lettres du prévôt de Paris contenant les statuts en 10 articles pour les retordeurs de fil et de laine, anciennement nommés filandiers.
+  cs: |-
+    Listina pařížského prévôta {prévôt de Paris} obsahující stanovy o 10 článcích pro soukače nití a vlny {retordeurs de fil et de laine}, dříve zvané přadláci {filandiers}.
+- typ: odstavec
+  de: Arch. nat., Livre bleu, Y 6², fol. 33. — Coll. Lamoignon, t. V, fol. 261.
+  cs: Arch. nat., Livre bleu, Y 6², fol. 33. — Coll. Lamoignon, t. V, fol. 261.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces presentes lettres verront, Jacques d'Estouteville, garde de la prevosté de Paris, salut. Sçavoir faisons que veue..... la requeste des retordeurs de fil de laine, de lin et autres fils, disant que entre autres dès lonc temps a, aient esté faictes certaines ordonnances et constitutions sur le fait dudit mestier
+  cs: |-
+    Všem, kdo tento list uvidí, Jacques d'Estouteville, správce pařížského prévôtství {garde de la prevosté}, pozdrav. Oznamujeme, že vzhledem k..... žádosti soukačů vlněných, lněných a jiných nití, kteří uvádějí, že mimo jiné již před dlouhou dobou byla vydána jistá nařízení a ustanovení o věcech řečeného řemesla
+- typ: odstavec
+  de: |-
+    (1) 6. Prix de maîtrise, 6 sols au Roi, 4 sols aux maîtres.
+  cs: |-
+    (1) 6. Cena mistrovského práva {maîtrise}: 6 sou {sols} králi, 4 sou mistrům.
+- typ: odstavec
+  de: 7. Un ou deux jurés, assermentés devant le prévôt, pour garder le métier.
+  cs: 7. K ochraně řemesla jeden nebo dva přísežní {jurés}, kteří složí přísahu před prévôtem.
+- typ: odstavec
+  de: 8. Amendes de 5 sols, 3 au Roi, 2 aux maîtres.
+  cs: 8. Pokuty {amendes} po 5 sou, 3 králi, 2 mistrům.
+- typ: odstavec
+  de: |-
+    (2) « Cheu », achevé son service à son maître.
+  cs: |-
+    (2) „Cheu“, dokončila službu u svého mistra.
+- typ: odstavec
+  de: |-
+    (3) 12. Amende de dix sols ou privation de l'exercice du métier pour avoir fait un ouvrage faux.
+  cs: |-
+    (3) 12. Za zhotovení falešného výrobku pokuta deset sou nebo zákaz provozovat řemeslo.
+- typ: odstavec
+  de: 13. Si l'apprenti se rachète, le maître n'en prendra pas d'autre avant la fin du terme.
+  cs: 13. Vykoupí-li se učeň {apprenti}, mistr nepřijme jiného před uplynutím lhůty.
+- typ: odstavec
+  de: |-
+    (4) 1350, 16 janvier, Villeneuve-Saint-Georges. — Lettres patentes confirmant les statuts des filandiers. (Ordonnances des Rois de France, t. XII, p. 567.)
+  cs: |-
+    (4) 1350, 16. ledna, Villeneuve-Saint-Georges. — Patentní listina {lettres patentes} potvrzující stanovy přadláků. (Ordonnances des Rois de France, t. XII, p. 567.)
+poznamky:
+- n: 1
+  text: 'Mokrá nit váží víc než suchá; zákaz bránil šizení kupujícího na váze.'
+- n: 2
+  text: 'Molée (moulée) – levné černé barvivo z kalu, který vznikal pod brusnými kameny nožířů (směs kovových pilin, vody a brusného prachu); florée (fleurée) – modré barvivo sbírané jako pěna z povrchu borytové (indigové) kádě. Obě barviva byla pokládána za nestálá a nekvalitní.'

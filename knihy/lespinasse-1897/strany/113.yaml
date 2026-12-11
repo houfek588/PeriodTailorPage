@@ -1,0 +1,43 @@
+id: '113'
+list: '113'
+strana: recto
+sken: 139
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE X. TEINTURIERS.
+  cs: TITUL X. BARVÍŘI.
+- typ: odstavec
+  de: De gueules, à un saint Maurice à cheval, d'argent(1).
+  cs: V červeném štítě stříbrný svatý Mořic na koni(1).[^1]
+- typ: odstavec
+  de: |-
+    Les métiers de la teinture ont formé trois catégories, les teinturiers de grand et bon teint, de petit teint, de soie, laine et fil. Toutes les trois ont eu des phases très variables pendant la durée du régime corporatif ouvrier, et tantôt confondues avec les métiers du tissage, tantôt établies en communauté distincte, elles disparaissent après avoir été florissantes, puis reviennent pour s'effacer encore.
+  cs: |-
+    Barvířská {teinture} řemesla {métiers} tvořila tři skupiny: barvíře trvalých, dobrých barev {teinturiers de grand et bon teint}, barvíře netrvalých barev {de petit teint} a barvíře hedvábí, vlny a příze. Všechny tři prošly za trvání cechovního zřízení řemeslníků velmi proměnlivými obdobími: hned splývaly s tkalcovskými řemesly, hned se ustavovaly jako samostatný cech {communauté}; zanikaly, když předtím vzkvétaly, pak se zase vracely, aby opět zmizely.
+- typ: odstavec
+  de: |-
+    Ces diverses oscillations s'expliquent par la condition même du métier. La teinturerie, en effet, n'est pas un ouvrage isolé, indépendant, passant directement des mains de l'ouvrier au consommateur; elle est intimement liée à la fabrication des étoffes qui exigent, pour être complètes, la double opération du coloris et du tissage. Pour l'avantage du travail, il eût été préférable de grouper ensemble les drapiers, tisserands et teinturiers, mais il fallait compter avec l'idée corporative qui a eu un si long succès parmi la population ouvrière, et les trois communautés n'ont été au fond qu'un seul métier ayant subi l'influence de circonstances particulières. Nous rangeons tous leurs actes sous le même titre, où il sera facile de les reconnaître entre eux.
+  cs: |-
+    Tyto rozmanité výkyvy se vysvětlují samotnou povahou řemesla. Barvířství totiž není samostatná, nezávislá práce, která by přecházela přímo z rukou řemeslníka ke spotřebiteli; je úzce spjato s výrobou látek, jež k tomu, aby byly hotové, vyžadují dvojí úkon – barvení a tkaní. V zájmu práce by bývalo výhodnější sdružit soukeníky {drapiers}, tkalce {tisserands} a barvíře dohromady, bylo však třeba počítat s cechovní myšlenkou, která měla mezi řemeslnickým obyvatelstvem tak dlouhý úspěch, a tak byly tyto tři cechy v podstatě jen jedním řemeslem, na které působily zvláštní okolnosti. Všechny jejich akty řadíme pod týž titul, kde bude snadné je od sebe rozlišit.
+- typ: odstavec
+  de: |-
+    Au XIIIe siècle, d'après le Livre des Métiers, il y a une seule communauté de teinturiers, séparée mais dépendante des tisserands de laine. Les statuts abondent en réclamations réciproques(2), les tisserands prétendant que leur maîtrise donne droit à la teinture, les autres demandant au Roi le tissage et la teinture, puisque les tisserands faisaient leur travail. Un arrêt de 1268, contemporain du Livre des Métiers, rendu en faveur d'un tisserand nommé Michel, lui accorde la teinture en raison de ce qu'il est fils de teinturier(3). La lutte se manifestait à toute occasion, dans les ateliers, dans les statuts, en justice au Châtelet et au Parlement. En fait, on donnait raison tantôt à ceux-ci, tantôt à ceux-là, sans jamais régler définitivement les contestations. La cause principale était le privilège de teinture en bleu accordée par la reine Blanche à deux ateliers de tisserands et le droit pour ceux-ci d'avoir des valets à leur compte dans la maison d'un teinturier.
+  cs: |-
+    Ve 13. století je podle Livre des Métiers jediný cech barvířů, oddělený od tkalců vlny, ale na nich závislý. Stanovy {statuts} oplývají vzájemnými stížnostmi(2): tkalci tvrdili, že jejich mistrovské právo {maîtrise} zakládá nárok na barvení, druzí žádali od krále tkaní i barvení, protože tkalci dělali jejich práci. Nález {arrêt} z roku 1268, současný s Livre des Métiers, vydaný ve prospěch tkalce jménem Michel, mu přiznává barvení z toho důvodu, že je synem barvíře(3). Spor se projevoval při každé příležitosti: v dílnách, ve stanovách i před soudem v Châteletu a v parlamentu. Ve skutečnosti se dávalo za pravdu hned jedněm, hned druhým, aniž by se spory kdy s konečnou platností urovnaly. Hlavní příčinou bylo výsadní právo barvit modře, které královna Blanka[^2] udělila dvěma tkalcovským dílnám, a právo těchto tkalců držet na vlastní účet pacholky {valets} v domě některého barvíře.
+- typ: odstavec
+  de: (1) D'Hozier, Armorial, texte, t. XXV, fol. 549; — Blasons, t. XXXIII, fol. 690.
+  cs: (1) D'Hozier, Armorial, texte, t. XXV, fol. 549; — Blasons, t. XXXIII, fol. 690.
+- typ: odstavec
+  de: (2) Livre des Métiers, Tisserands, titre L, p. 95, art. 19; Teinturiers, titre LIV, p. 111, statuts en dix articles. (Voir aussi Introduction, p. LX.)
+  cs: (2) Livre des Métiers, Tisserands, titre L, p. 95, art. 19; Teinturiers, titre LIV, p. 111, stanovy o deseti článcích. (Viz též Úvod, s. LX.)
+- typ: odstavec
+  de: (3) Olim, t. II, p. 95.
+  cs: (3) Olim, t. II, p. 95.
+poznamky:
+- n: 1
+  text: Nad erbem je v tisku vyobrazen štít s jezdcem (svatý Mořic v plášti na kráčejícím koni, štít šrafovaný svisle = červená); výřez obrázku v edici není.
+- n: 2
+  text: Blanka Kastilská (1188–1252), choť Ludvíka VIII. a matka Ludvíka IX. (Svatého), za jeho nezletilosti a během křížové výpravy regentka.

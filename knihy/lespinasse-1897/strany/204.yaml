@@ -1,0 +1,45 @@
+id: '204'
+list: '204'
+strana: verso
+sken: 230
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    1745, 28 août. — Arrêt du Parlement déclarant qu'un maître tailleur d'habits de la Ville de Paris peut exercer dans la ville de Lyon, sans être reçu à nouveau et sans payer aucun droit de réception. (Recueil de 1763, p. 198.)
+  cs: |-
+    1745, 28. srpna. — Nález parlamentu {arrêt du Parlement}, který prohlašuje, že mistr krejčí oděvů {maître tailleur d'habits} z města Paříže smí provozovat řemeslo ve městě Lyonu, aniž by byl znovu přijímán a platil jakýkoli poplatek za přijetí {droit de réception}. (Recueil de 1763, p. 198.)
+- typ: odstavec
+  de: |-
+    1746, 17 juin. — Sentence de police réservant aux tailleurs d'habits seuls la confection des dominos. (Ibid., p. 206.)
+  cs: |-
+    1746, 17. června. — Policejní rozhodnutí {sentence de police}, které vyhrazuje zhotovování domin {dominos}[^1] výhradně krejčím oděvů. (Ibid., p. 206.)
+- typ: odstavec
+  de: |-
+    1749, 8 mai. — Arrêt du Conseil portant règlement pour l'administration des deniers de la communauté des tailleurs d'habits et reddition des comptes de jurande. (Coll. Lamoignon, t. XXXIX, fol. 32.)
+  cs: |-
+    1749, 8. května. — Nález rady {arrêt du Conseil}, který stanoví řád pro správu peněz cechu {communauté} krejčích oděvů a pro skládání účtů přísežných {comptes de jurande}. (Coll. Lamoignon, t. XXXIX, fol. 32.)
+- typ: odstavec
+  de: |-
+    1751, 21 avril. — Arrêt du Parlement défendant aux tailleurs de faire et employer des boutons de drap, soie ou autres étoffes au préjudice du commerce des boutonniers. (Ibid., t. XL, fol. 27.)
+  cs: |-
+    1751, 21. dubna. — Nález parlamentu, který krejčím zakazuje zhotovovat a používat knoflíky {boutons} ze sukna {drap}, hedvábí či jiných látek na škodu obchodu knoflíkářů {boutonniers}. (Ibid., t. XL, fol. 27.)
+- typ: odstavec
+  de: |-
+    1759, 5 juin. — Arrêt du Conseil d'État autorisant la communauté des tailleurs d'habits à emprunter la somme de 76,000 livres à laquelle elle a été taxée par l'édit d'août 1758, et à recevoir 40 maîtres sans qualité avec droits ordinaires et chef-d'œuvre, au prix de maîtrise de 700 livres, employé, sans aucun divertissement, au payement de partie de la susdite taxe. (Recueil de 1763, p. 232.)
+  cs: |-
+    1759, 5. června. — Nález státní rady {arrêt du Conseil d'État}, který cechu krejčích oděvů povoluje vypůjčit si částku 76 000 liber {livres}, jíž byl zdaněn ediktem ze srpna 1758, a přijmout 40 mistrů bez kvalifikace {maîtres sans qualité} s obvyklými poplatky a mistrovským kusem {chef-d'œuvre} za cenu mistrovství {maîtrise} 700 liber, jež se bez jakéhokoli odčerpání použije na zaplacení části řečené daně. (Recueil de 1763, p. 232.)
+- typ: odstavec
+  de: |-
+    1762, 16 avril. — Ordonnance du Roi défendant aux tailleurs de faire des habits de la livrée royale pour tous autres que ceux qui doivent la porter. (Coll. Lamoignon, t. XLI, fol. 195.)
+  cs: |-
+    1762, 16. dubna. — Královské nařízení {ordonnance du Roi}, které krejčím zakazuje zhotovovat oděvy {habits} v královské livreji {livrée royale} pro kohokoli jiného než pro ty, kdo ji mají nosit. (Coll. Lamoignon, t. XLI, fol. 195.)
+- typ: odstavec
+  de: |-
+    1784, 1er octobre. — Statuts de la communauté nouvelle, depuis 1776, des tailleurs-fripiers en 28 articles (Analysé au titre des fripiers). [Arch. nat., Coll. Rondonneau, AD, XI, 26.]
+  cs: |-
+    1784, 1. října. — Stanovy {statuts} nového cechu krejčích-vetešníků {tailleurs-fripiers}, existujícího od roku 1776, o 28 článcích (rozebráno v titulu o vetešnících). [Arch. nat., Coll. Rondonneau, AD, XI, 26.]
+poznamky:
+- n: 1
+  text: 'Domino – volný maškarní plášť s kapucí (často z hedvábí nebo taftu), nošený na plesech a karnevalech spolu s maskou.'

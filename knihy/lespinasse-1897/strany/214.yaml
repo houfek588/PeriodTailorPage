@@ -1,0 +1,66 @@
+id: '214'
+list: '214'
+strana: verso
+sken: 240
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: III. 1614, mars.
+  cs: III. 1614, březen.
+- typ: odstavec
+  de: |-
+    Statuts et ordonnances sur le fait et police de l'état, métier et marchandise de pourpointerie et juponnerie, en 14 articles, et lettres patentes de Louis XIII confirmatives.
+  cs: |-
+    Stanovy {statuts} a nařízení {ordonnances} o věcech a pořádku stavu, řemesla a obchodu kabátcářského a juponářského {pourpointerie et juponnerie} o 14 článcích a patentní listina {lettres patentes} Ludvíka XIII., která je potvrzuje.
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 1er vol. de Louis XIII, X1a 8647, fol. 504. — Bannières, 12e vol., Y 16, fol. 92. Coll. Lamoignon, t. X, fol. 861.
+  cs: |-
+    Arch. nat., Ordonn., 1er vol. de Louis XIII, X1a 8647, fol. 504. — Bannières, 12e vol., Y 16, fol. 92. Coll. Lamoignon, t. X, fol. 861.
+- typ: odstavec
+  de: |-
+    1. Que nul ne pourra estre reçeu maistre audict mestier qu'il n'ayct servy les maistres et qu'il n'ayt fait chef d'oeuvre, et soit trouvé suffisant et capable, et tel certiffié par les gardes et jurez dudit mestier, en paiant les droictz d'entrée accoustumez.
+  cs: |-
+    1. Nikdo nesmí být přijat za mistra {maistre} v řečeném řemesle {mestier}, nesloužil-li u mistrů, neudělal-li mistrovský kus {chef d'oeuvre} a nebyl-li shledán způsobilým a schopným a jako takový potvrzen strážci a přísežnými {gardes et jurez} řečeného řemesla; přitom zaplatí obvyklé vstupní poplatky {droictz d'entrée}.
+- typ: odstavec
+  de: |-
+    2. Ceulx touteffois qui seront filz de maistres pourront estre reçeuz sans faire experiance, pourveu neantmoings qu'ilz soient suffisants et d'age compectant, qui sera au moings de vingt ans.
+  cs: |-
+    2. Ti však, kdo budou syny mistrů, smějí být přijati bez vykonání zkoušky {experiance}, pokud ovšem budou způsobilí a v náležitém věku, totiž nejméně dvaceti let.
+- typ: odstavec
+  de: |-
+    3. Sera loisible à chascun maistre dudict mestier d'avoir aultant d'apprentis pour tel temps et à tel prix que bon luy semblera.
+  cs: |-
+    3. Každý mistr řečeného řemesla smí mít tolik učňů {apprentis}, na takovou dobu a za takovou cenu, jak uzná za dobré.
+- typ: odstavec
+  de: |-
+    4. Ne pourra neantmoins aulcun maistre prendre à son service aulcun apprenty d'aultruy sans la permission et consentement du maistre auquel ledict apprenty se sera loué.
+  cs: |-
+    4. Žádný mistr však nesmí vzít do svých služeb cizího učně bez dovolení a souhlasu mistra, k němuž se řečený učeň zavázal.
+- typ: odstavec
+  de: |-
+    5. Et quant aux valetz ou compagnons dudict mestier, ilz ne pourront avoir aulcuns ouvriers ou apprentis soubz eux, sur peine de l'amende ordinaire de six sols parisis pour chascun ouvrier ou apprenty qui leur sera trouvé.
+  cs: |-
+    5. Pokud jde o pacholky {valetz} neboli tovaryše {compagnons} řečeného řemesla, ti nesmějí mít pod sebou žádné dělníky {ouvriers} ani učně, pod obvyklou pokutou {amende} šesti pařížských sou {sols parisis} za každého dělníka nebo učně, který u nich bude nalezen.
+- typ: odstavec
+  de: |-
+    6. Ne pourront aussy lesdits valetz ou compagnons dudict mestier travailler en chambre secrètement ou aultrement pour autruy, synon pour les maistres, à peine de confiscation des ouvrages que lesditz valets ou compagnons auroient faicts et de soixante sols parisis d'amende, applicables à la confrairie dudict mestier, sauf neantmoins qu'il sera loisible aux bourgeois d'avoir et faire travailler en leurs maisons lesdits valetz et compagnons, si bon leur semble.
+  cs: |-
+    6. Řečení pacholci neboli tovaryši řečeného řemesla také nesmějí pracovat v komoře {en chambre}, tajně ani jinak, pro jiné lidi než pro mistry, pod trestem zabavení {confiscation} výrobků, které by řečení pacholci nebo tovaryši zhotovili, a pokuty šedesáti pařížských sou, připadající bratrstvu {confrairie} řečeného řemesla; měšťané {bourgeois} však smějí, uznají-li to za dobré, mít řečené pacholky a tovaryše u sebe a dávat jim práci ve svých domech.
+- typ: odstavec
+  de: |-
+    7. Pourront lesdits maistres pourpointiers faire pourpoints, juppes, juppons, mandilles, roupilles(1), sayes, casaques et aultres habits de semblable façon et qualité, anciennement appelez jacquès et houpelandes; ensemble larges garnemens de toutes sortes d'estoffes, soit de soye ou aultre, tant sans mesure que à mesure, et les façonner et enrichir de toutes sortes de mouchetures, decoupures et aultres façons qui se trouveront estre en usage et ainsy que bon leur semblera; et à cest effect sera loisible auxdictz maistres avoir de toutes sortes d'estoffes et
+  cs: |-
+    7. Řečení kabátcářští mistři {maistres pourpointiers} smějí dělat kabátce {pourpoints}, jupy {juppes}, jupony {juppons}, mandily {mandilles}, ropily {roupilles}(1), suknice {sayes}, kazajky {casaques}[^1] a jiné oděvy {habits} podobného střihu a druhu, kdysi nazývané prošívanice {jacquès} a houppelandy {houpelandes}; rovněž široké oděvy {larges garnemens} ze všech druhů látek {estoffes}, ať hedvábných {soye} nebo jiných, jak bez míry, tak na míru {à mesure}, a upravovat je a zdobit všemi druhy probíjení {mouchetures}, prostřihů {decoupures} a jiných úprav,[^2] které budou v oblibě, a jak uznají za dobré; a k tomu účelu smějí řečení mistři mít všechny druhy látek a
+- typ: odstavec
+  de: |-
+    (1) Sorte de manteau court, à la mode espagnole. (Trévoux.)
+  cs: |-
+    (1) Druh krátkého pláště {manteau} na španělský způsob. (Trévoux.)
+poznamky:
+- n: 1
+  text: 'Pánské oděvy počátku 17. století: jupe – delší kabátec se šosy (nejde o sukni), jupon – kratší, přiléhavý kabátec; mandille – volný krátký plášťík či kazajka s rukávy, typický oděv lokajů a pážat; roupille (špan. ropilla) – svrchní kabátec, podle Trévouxu krátký plášť; saie (saye) – krátká suknice, zvl. vojenská; casaque – volný svrchní kabát s širokými rukávy (kazajka), nošený přes ostatní oděv, často u vojáků a jezdců.'
+- n: 2
+  text: Mouchetures – drobné ozdobné průseky nebo vpichy do látky (probíjení); découpures – větší prostřihy (slashing), pod nimiž prosvítala podšívka jiné barvy; typická výzdoba kabátců 16. a počátku 17. století.

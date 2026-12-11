@@ -1,0 +1,66 @@
+id: 089
+list: '89'
+strana: recto
+sken: 115
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    lesdictes anciennes ordonnances et en diminuant icelles en aucuns poins, avons, de et sur tout ce que dit est, fait un nouvel registre ou ordonnance, en la manière qui s'ensuit, c'est assavoir que :
+  cs: |-
+    řečená stará nařízení {ordonnances} a v některých bodech je umenšujíce, vydali jsme o tom všem, co bylo řečeno, nový zápis {registre} čili nařízení tímto způsobem, totiž že:
+- typ: odstavec
+  de: |-
+    1. Quiconques vouldra doresenavant estre faiseur des cardes à Paris, estre le pourra, pourveu qu'il soit souffisant à ce faire et qu'il soit avant examiné et trouvé souffisant et expert par les jurez dudit mestier, et paiera vint sols d'entrée, c'est assavoir quinze sols pour le Roy et cinq sols pour les maistres.
+  cs: |-
+    1. Kdokoli bude napříště chtít být v Paříži výrobcem mykadel {faiseur des cardes}, smí jím být, je-li k tomu způsobilý a byl-li předtím vyzkoušen a přísežnými {jurez} řečeného řemesla {mestier} shledán způsobilým a zkušeným, a zaplatí dvacet sou {sols} vstupného, totiž patnáct sou pro krále a pět sou pro mistry {maistres}.
+- typ: odstavec
+  de: |-
+    2. Item, que aucun dudict mestier ne pourra doresenavant ouvrer ne tenir ouvrouoir d'icelluy mestier à Paris, s'il n'est passé maistre et qu'il ait fait son chief d'euvre d'icelluy mestier, sur peyne de vint sols parisis.
+  cs: |-
+    2. Dále, že nikdo z řečeného řemesla nesmí napříště v Paříži v tomto řemesle pracovat ani mít dílnu {ouvrouoir}, pokud se nestal mistrem a nezhotovil v tomto řemesle svůj mistrovský kus {chief d'euvre}, pod pokutou dvaceti pařížských sou {parisis}.
+- typ: odstavec
+  de: |-
+    3. Item, que le fil d'unz des maistres des faiseurs de cardes de Paris sera passé maistre s'il est à ce souffisant, franchement, sans paier aucuns devoirs d'entrée.
+  cs: |-
+    3. Dále, že syn kteréhokoli z mistrů výrobců mykadel v Paříži bude přijat za mistra, je-li k tomu způsobilý, bezplatně, aniž by platil jakékoli vstupní poplatky.
+- typ: odstavec
+  de: |-
+    4. Item, que chacun ouvrier dudit mestier ne pourra prendre, avoir ne tenir que ung aprentiz, et si ne le pourra tenir à moins de six ans apprentiz, sur peine de l'amende de dix sols parisis.
+  cs: |-
+    4. Dále, že každý řemeslník {ouvrier} řečeného řemesla smí přijmout, mít a držet jen jednoho učně {aprentiz}, a to ne na kratší učení než šest let, pod pokutou {amende} deseti pařížských sou.
+- typ: odstavec
+  de: |-
+    5. Item, que se ung maistre a ung varlet son aloué, et ledit varlet se depart avant son service parfait et va demourer ailleurs, le maistre sur qui il yra paiera dix sols d'amende au Roy, s'il tient ledit varlet depuis qu'il saura qu'il sera aloué à ung aultre maistre, ou que l'en lui aura fait assavoir par les maistres et jurez dudict mestier, et ledict varlet paiera cinq sols d'amende.
+  cs: |-
+    5. Dále, jestliže má některý mistr pacholka {varlet}, který je u něho najat {aloué}, a tento pacholek odejde před dokončením své služby a jde pracovat jinam, zaplatí mistr, k němuž přejde, králi pokutu deseti sou, jestliže řečeného pacholka drží i poté, co se dozví, že je najat u jiného mistra, nebo co mu to oznámí mistři a přísežní řečeného řemesla; a řečený pacholek zaplatí pět sou pokuty.
+- typ: odstavec
+  de: |-
+    6. Item, que se ung faiseur de cardes maistre va de vye à trespassement, delaissée sa femme, icelle femme joira dudit mestier durant son vefvage, pourveu que elle ayt ouvriers souffisans et expers oudit mestier, et ne pourra prendre nouveaulx aprentiz. Et ou cas que elle se remarieroit à homme qui ne feust pas dudict mestier, elle ne pourra tenir ouvrouoir ne avoir aprentiz d'icelluy; mais en porra ouvrer en gaignant ses journées tant seulement et cherra en visitation comme les autres ouvriers dudit mestier.
+  cs: |-
+    6. Dále, jestliže některý výrobce mykadel, mistr, zemře a zanechá po sobě manželku, bude tato žena po dobu vdovství užívat řečeného řemesla, má-li v řemesle dělníky způsobilé a zkušené, nesmí však přijímat nové učně. A v případě, že by se znovu vdala za muže, který by nebyl z řečeného řemesla, nesmí mít v tomto řemesle dílnu ani učně; smí v něm však pracovat, a to jen za denní mzdu, a bude podléhat prohlídce {visitation} jako ostatní dělníci řečeného řemesla.
+- typ: odstavec
+  de: |-
+    7. Item, que se aucun ouvrier dudict mestier est trouvé ouvrant au samedi après le derrenier coup de vespres sonné à l'esglise Nostre Dame de Paris ne aux festes d'apostres, il paiera cinq sols d'amende.
+  cs: |-
+    7. Dále, bude-li některý dělník řečeného řemesla přistižen při práci v sobotu poté, co v kostele Notre-Dame v Paříži odzvonilo poslední zvonění k nešporám, nebo o svátcích apoštolů, zaplatí pět sou pokuty.
+- typ: odstavec
+  de: |-
+    8. Item, se aucun ouvrier dudict mestier, soit estrangier ou autre, ne scet trois sciences du moins dudict mestier, c'est assavoir, croquer, bouter et drecier, il ne sera tenus que pour apprentiz.
+  cs: |-
+    8. Dále, jestliže některý dělník řečeného řemesla, ať cizinec či kdokoli jiný, neovládá alespoň tři umění řečeného řemesla, totiž „croquer, bouter et drecier“, bude považován jen za učně.[^1]
+- typ: odstavec
+  de: |-
+    9. Item, que les ouvriers dudict mestier ne pourront mettre en euvre aucun apprentiz de l'ung d'iceulx ouvriers, se ce n'est par le congé d'icellui à qui il sera apprentiz, ou qu'il ait faict et accomply le temps de son service, ou que ce soit par auctorité de justice, sur peine de ladicte amende de dix sols parisis.
+  cs: |-
+    9. Dále, že řemeslníci řečeného řemesla nesmějí zaměstnat žádného učně jiného z těchto řemeslníků, leda se svolením toho, u něhož je v učení, nebo když vykonal a dokončil dobu své služby, nebo z moci soudu, pod řečenou pokutou deseti pařížských sou.
+- typ: odstavec
+  de: |-
+    10. Item, quiconques vendra cardes de vielz fil pour neuf, il sera privé dudict mestier et l'amendera à la voulenté de justice, et si seront les cardes arses.
+  cs: |-
+    10. Dále, kdokoli bude prodávat mykadla ze starého drátu jako nová, bude zbaven řečeného řemesla a zaplatí pokutu podle uvážení soudu, a mykadla budou spálena.
+poznamky:
+- n: 1
+  text: 'Croquer – zahnout drátěné zuby mykadla (do háčku), bouter – zasadit je do kožené podložky, drecier (dresser) – vyrovnat je do řad; výklad podle smyslu, termíny zůstávají v originále.'

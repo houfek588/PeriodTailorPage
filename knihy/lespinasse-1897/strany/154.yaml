@@ -1,0 +1,102 @@
+id: '154'
+list: '154'
+strana: verso
+sken: 180
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Ce fut fait et publié le jeudi vint quatriesme jour d'aoust, l'an de grace mil trois cens soixante treize.
+  cs: |-
+    Dáno a vyhlášeno ve čtvrtek dvacátého čtvrtého dne srpna léta Páně tisícího třístého sedmdesátého třetího.[^1]
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    qui s'ensuit : c'est assavoir que tous drapiers et drapières demourans et qui demoureront doresnavant ès rues de St Denys, de la Charronnerie et autres quelsconques, estant à Paris, qui ont aultres maisons ou charniers au-devant et à l'opposite de leursdiz ouvrouers, requerant ou qui requerront leurs serpillières devant eulx jusques à aulne et demie prez du rez de chaussée, et faudront autant par dehors leurs maisons, et ne passeront point lesdites serpillières sur rue, l'une plus avant que l'autre, ne dedens n'aura aucuns traversains ou empeschement par quoy l'on ne puisse passer par dessoubs lesdites serpillières, tant à pié comme à cheval, si ce n'estoit que au plus près d'un desdits drapiers ou drapières demourast un pelletier tenant illec son ouvrouer de pelleterie, ouquel cas le drapier pourra mettre entre son ouvrouer et l'ouvrouer dudit pelletier une serpillière de trois quartiers de lè seulement, afin que le poil ou la croye dudit pelletier ne face ou puisse faire prejudice aux draps dudit drapier son voisin..... Ce fut fait oudit Chastellet, l'an de grace mil trois cens quatre vint et onze, le vendredy sixiesme jour d'octobre. » (Arch. nat., Livre rouge vieil, Y 2, fol. 106. — Coll. Lamoignon, t. III, fol. 119. — Traité de la police, t. IV, p. 334.)
+  cs: |-
+    jaký následuje: totiž že všichni soukeníci {drapiers} a soukenice {drapières}, kteří bydlí a napříště budou bydlet v ulicích Saint-Denis, de la Charronnerie a jakýchkoli jiných v Paříži a kteří mají naproti svým dílnám {ouvrouers} jiné domy nebo kůlny {charniers} a žádají nebo budou žádat [o zavěšení] svých plachet {serpillières} před sebou, [je smějí mít] až do půldruhého lokte {aulne} nad zemí, a stejně tak ať končí i venku před jejich domy[^2]; a řečené plachty nebudou přesahovat do ulice jedna dále než druhá a pod nimi nebudou žádné příčné tyče ani jiné překážky, pro něž by nebylo možno pod řečenými plachtami projít pěšky ani projet na koni; leda by v nejbližším sousedství některého z řečených soukeníků nebo soukenic bydlel kožešník {pelletier}, který tam má svou kožešnickou dílnu; v tom případě smí soukeník mezi svou dílnou a dílnou řečeného kožešníka umístit plachtu jen tři čtvrtce široké, aby chlupy nebo křída {croye} řečeného kožešníka nepoškodily nebo nemohly poškodit sukna {draps} řečeného soukeníka, jeho souseda… Dáno v řečeném Châtelet léta Páně tisícího třístého devadesátého prvního, v pátek šestého dne října.“ (Arch. nat., Livre rouge vieil, Y 2, fol. 106. — Coll. Lamoignon, t. III, fol. 119. — Traité de la police, t. IV, p. 334.)
+- typ: odstavec
+  de: |-
+    1393, mars. — Lettres patentes de Charles VI confirmant les lettres de juillet 1362 et février 1365. (Y 2, fol. 151 v°. — Coll. Lamoignon, t. III, fol. 162. — Ordonn. des Rois de France, t. VII, p. 555.)
+  cs: |-
+    1393, březen. — Patentní listina {Lettres patentes} Karla VI. potvrzující listiny z července 1362 a února 1365. (Y 2, fol. 151 v°. — Coll. Lamoignon, t. III, fol. 162. — Ordonn. des Rois de France, t. VII, p. 555.)
+- typ: odstavec
+  de: |-
+    1394, 24 juillet. — Lettres de Charles VI accordant aux vingt-quatre courtiers de draps l'autorisation de fonder une confrérie dédiée à saint André, apôtre, dans l'église Saint-Eustache, de s'y assembler, dîner et faire toutes les solennités religieuses appartenant aux confréries. (Arch. nat., Y 2, fol. 107 v°.)
+  cs: |-
+    1394, 24. července. — Listina Karla VI. udělující dvaceti čtyřem dohodcům sukna {courtiers de draps} povolení založit bratrstvo {confrérie} zasvěcené svatému Ondřeji, apoštolu, v kostele Saint-Eustache, scházet se tam, společně obědvat a konat všechny náboženské slavnosti, které bratrstvům příslušejí. (Arch. nat., Y 2, fol. 107 v°.)
+- typ: odstavec
+  de: |-
+    1396, 19 février. — Règlement sur la qualité des draps vendus dans Paris :
+  cs: |-
+    1396, 19. února. — Nařízení o jakosti suken prodávaných v Paříži:
+- typ: odstavec
+  de: 1. Les draps seront tondus à fin pour n'avoir plus à y retoucher.
+  cs: 1. Sukna budou postřižena do hladka {à fin}, aby se na nich už nemuselo nic upravovat.
+- typ: odstavec
+  de: |-
+    2. Les drapiers seront visités par cinq jurés : un drapier, un tondeur, un foulon, un teinturier, un tailleur de robes.
+  cs: |-
+    2. Soukeníky bude prohlížet {visités} pět přísežných {jurés}: soukeník, postřihač {tondeur}, valchář {foulon}, barvíř {teinturier} a krejčí šatů {tailleur de robes}.
+- typ: odstavec
+  de: |-
+    3. Amende d'un marc d'argent pour vente de draps aisselés, mal teints ou non entresuivants en teinture.
+  cs: |-
+    3. Pokuta jedné hřivny stříbra {marc d'argent} za prodej suken aisselés {aisselés}[^3], špatně barvených nebo v barvě nestejnorodých {entresuivants}.
+- typ: odstavec
+  de: |-
+    4, 5. Défense de vendre des draps teints en moulée, sauf ceux venus du dehors et essorillés, dont la lisière est coupée, et ceux teints selon les mélanges ordonnés par les registres.
+  cs: |-
+    4, 5. Zákaz prodávat sukna barvená mollée {moulée}, vyjma těch, která pocházejí odjinud a jsou „bez ucha“ {essorillés}, tj. mají odstřižený okraj, a těch, která jsou barvena podle směsí nařízených rejstříky.
+- typ: odstavec
+  de: |-
+    6. Teinture de moulée; conditions du règlement donné aux teinturiers le 4 septembre 1364.
+  cs: |-
+    6. Barvení mollée; podmínky nařízení vydaného barvířům 4. září 1364.
+- typ: odstavec
+  de: 7. Les draps cassés de chardons seront vendus sans lisière.
+  cs: 7. Sukna protržená štětkami {cassés de chardons}[^4] se budou prodávat bez okraje {lisière}.
+- typ: odstavec
+  de: |-
+    8. Ceux qui ont des « royes traversaines » seront vendus coupés à chaque raie.
+  cs: |-
+    8. Sukna, která mají „příčné pruhy“ {royes traversaines}, se budou prodávat rozstřižená u každého pruhu.
+- typ: odstavec
+  de: |-
+    9. Les draps « plains ayant royes d'estrange fil » ne seront pas vendus.
+  cs: |-
+    9. Sukna „jednobarevná s pruhy z cizí příze“ se nebudou prodávat.
+- typ: odstavec
+  de: 10. L'aunage se fera par le faîte ou par la lisière du drap.
+  cs: 10. Měření na lokte {aunage} se bude provádět podle hřbetu {faîte} nebo podle okraje sukna.
+- typ: odstavec
+  de: 11. Observation des autres ordonnances sur la draperie.
+  cs: 11. Dodržování ostatních nařízení o soukenictví.
+- typ: odstavec
+  de: (Livre rouge vieil, Y 2, fol. 147. — Coll. Lamoignon, t. III, fol. 211.)
+  cs: (Livre rouge vieil, Y 2, fol. 147. — Coll. Lamoignon, t. III, fol. 211.)
+- typ: odstavec
+  de: |-
+    1400, 28 novembre. — Lettres prescrivant aux drapiers forains d'apporter leurs draps dans les halles, suivant les anciennes ordonnances. (Coll. Lamoignon, t. III, fol. 308.)
+  cs: |-
+    1400, 28. listopadu. — Listina přikazující přespolním soukeníkům {drapiers forains}, aby svá sukna přinášeli do tržnic {halles} podle starých nařízení. (Coll. Lamoignon, t. III, fol. 308.)
+- typ: odstavec
+  de: |-
+    1402, 9 décembre. — « Soit crié de par le Roy..... que aucun quel qu'il soit ne s'entremecte doresenavant dudit fait de corraterie, s'il n'est ad ce esleu et ordonné et du nombre desdiz vint quatre, et s'il n'est aussy souffisamment apleigez, selon les informacions et ordonnances royaulx autreffois sur ce faites (entre autres, 16 avril 1371), c'est assavoir de toute loyaulté, de bonne renommée et de vint marcs d'argent fin..... Et encores pour ce que nous avons entendu que plusieurs marchans de draps vendent et achatent de jour en jour malicieusement draps hors halle, ce qui est ou grant prejudice de ladite marchandise et du commun peuple, et en fraudant le droit du Roy, nous deffendons de par le Roy nostredit seigneur que doresnavant aucuns marchans forains desdites denrées ne vendent ou achetent draps en couvert ou en appert en autres lieux que ès halles et ailleurs ès lieux accoustumez et ordonnez, sur peine d'amende arbitraire.
+  cs: |-
+    1402, 9. prosince. — „Ať je jménem krále vyhlášeno…, aby se nikdo, ať je kdokoli, napříště nezabýval řečeným dohodcovstvím {corraterie}, není-li k tomu zvolen a ustanoven a není-li z počtu řečených dvaceti čtyř a není-li za něj také dostatečně ručeno {apleigez} podle královských šetření a nařízení o tom dříve vydaných (mimo jiné 16. dubna 1371), totiž co do naprosté poctivosti, dobré pověsti a dvaceti hřiven ryzího stříbra… A dále, poněvadž jsme se doslechli, že mnozí kupci se suknem den ze dne zlovolně prodávají a kupují sukna mimo tržnici, což je k velké škodě řečeného obchodu i obecného lidu a ke zkrácení královského práva, zakazujeme jménem krále, našeho řečeného pána, aby napříště žádní přespolní kupci s řečeným zbožím neprodávali ani nekupovali sukna skrytě či zjevně jinde než v tržnicích a na jiných místech obvyklých a určených, pod pokutou podle uvážení {amende arbitraire}.
+- typ: odstavec
+  de: |-
+    « Et neantmoins afin que lesdits vint quatre courratiers appleigez par la manière que dit est soient mieulx congneuz des marchans et autres gens qui en auront à faire, et que ils puissent faire et exercer publiquement ledit fait de corraterie, nous avons fait mettre leurs noms en ceste cedule,
+  cs: |-
+    „A nadto, aby řečení dvacet čtyři dohodci {courratiers}, za něž je ručeno výše řečeným způsobem, byli lépe známi kupcům a jiným lidem, kteří s nimi budou mít co činit, a aby mohli řečené dohodcovství konat a vykonávat veřejně, dali jsme jejich jména zapsat do této listiny {cedule},
+poznamky:
+- n: 1
+  text: Tak v tisku; záhlaví listiny (s. 150) uvádí datum 23. srpna 1373, text listiny 24. srpna.
+- n: 2
+  text: Místo je nejasné („et faudront autant par dehors leurs maisons“); smysl je patrně ten, že plachty (stříšky z hrubé tkaniny před krámy) smějí sahat nejníže půldruhého lokte nad zem, a to stejně na straně krámu i na protější straně, aby se pod nimi dalo projít i projet.
+- n: 3
+  text: Aisselés – význam nejistý; snad sukna přepínaná na napínacím rámu, nebo jinak poškozená. Výraz se opakuje v čl. 21 stanov z roku 1407 (s. 158).
+- n: 4
+  text: Sukno se po valchování česalo štětkami ze suchých plodů štětky soukenické (chardons) k vytažení vlasu; neopatrným česáním se mohlo protrhnout.

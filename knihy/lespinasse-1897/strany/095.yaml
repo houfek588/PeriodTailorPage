@@ -1,0 +1,55 @@
+id: 095
+list: '95'
+strana: recto
+sken: 121
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    heures de travail et des chômages. Pour la visite des ateliers, ils s'adjoignaient deux jurés tisserands.
+  cs: |-
+    pracovní době a dnech volna. K prohlídkám {visite} dílen si přibírali dva přísežné {jurés} tkalce.
+- typ: odstavec
+  de: |-
+    Les foulons formaient à eux seuls une bannière et reçurent de Louis XI, en 1467, quelques articles relatifs à leur confrérie. Les métiers des lainages étant souvent occupés des mêmes travaux, les cardeurs voulaient astreindre à leur confrérie les foulons qui restèrent enrôlés dans leur confrérie particulière.
+  cs: |-
+    Valcháři {foulons} tvořili sami jeden prapor {bannière} a roku 1467 obdrželi od Ludvíka XI. několik článků týkajících se jejich bratrstva {confrérie}. Protože se řemesla {métiers} zpracovávající vlnu často zabývala týmiž pracemi, chtěli mykači {cardeurs} zavázat valcháře ke svému bratrstvu, valcháři však zůstali zapsáni ve svém vlastním bratrstvu.
+- typ: odstavec
+  de: |-
+    C'est le dernier texte concernant l'administration. On les cite encore au 4e rôle des métiers de 1581 comme foulons aplaigneurs, et le métier disparaît en tant que communauté pour devenir une spécialité des drapiers. Les mentions du XVIIIe siècle relatives au foulage des draps ne semblent pas appliquées à une catégorie d'ouvriers indépendants(1). A titre de simple rapprochement, la Taille de Paris de 1292 porte 14 foulons; le tableau de Savary, vers 1750, 18 seulement. En 1776, ils furent réunis aux tondeurs et teinturiers de draps.
+  cs: |-
+    To je poslední text týkající se správy [řemesla]. Ještě ve 4. třídě soupisu řemesel z roku 1581 jsou uvedeni jako valcháři-vyrovnávači {foulons aplaigneurs}, pak řemeslo jako cech {communauté} zaniká a stává se specializací soukeníků {drapiers}. Zmínky z 18. století o valchování suken se zřejmě netýkají nějaké skupiny samostatných dělníků {ouvriers}(1). Jen pro srovnání: Taille de Paris z roku 1292 uvádí 14 valchářů, Savaryho přehled kolem roku 1750 jen 18. Roku 1776 byli spojeni s postřihači {tondeurs} a barvíři {teinturiers} suken.
+- typ: nadpis
+  uroven: 2
+  de: I. 1272, décembre.
+  cs: I. 1272, prosinec.
+- typ: odstavec
+  de: |-
+    Accord entre les maîtres et valets foulons de draps(2).
+  cs: |-
+    Dohoda mezi mistry {maîtres} a pacholky {valets} valchářů sukna(2).[^1]
+- typ: odstavec
+  de: |-
+    Arch. nat., ms. Châtelet, KK, 1336, fol. 110.
+  cs: |-
+    Arch. nat., ms. Châtelet, KK, 1336, fol. 110.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces letres verront, Regnaut Barbou, garde de la prevosté de Paris, salut. Nous fesons à savoir que comme contant feust entre les tesserans de Paris, d'une part, et les folons de Paris, d'autre part, sur la garde des choses qui appartiegnent à leurs mestiers, les parties dessusdites par bien de pès et par le consentement des bonnes genz s'asentirent par devant nous que les tisserans seroient gardes de leur mestier et les foulons seroient gardes du leur, sauf ce que li foulon seroient garde des draps de quant que appartient aux lames des dras que il feront ou feront faire à Paris, soit pour leur user, soit pour vendre, et en ceus dras meismes li tesserans auront la garde en toutes les choses de quant que appartient à leur mestier..... nous deffendismes aus tesserans et aus foulons que nul n'achetast drap escru, de quelque terre que il fust, ne ne vendit à Paris drap paré fait en autre terre. Et se il fesoit encontre ceste deffense, il perdroit le drap; et conmandasmes aus tesserans que se il avoient acun foulon estranger à qui il n'envoyssent des draps pour parer, pour la reson du contenu dessusdit, que il cessassent desoresenavant de la strangeur et que il leur envoiassent de l'euvre aussi comme devant le contenu. Et commandasmes aus deux parties dessus dites que il ouvrassent les uns aus autres, comme si n'eust onques eu plet entre eux; et ces
+  cs: |-
+    Všem, kdo tento list uvidí, Regnaut Barbou, strážce pařížského prévôtství {prevosté}, pozdrav. Oznamujeme, že ježto byl spor mezi pařížskými tkalci {tesserans} na jedné straně a pařížskými valcháři {folons} na straně druhé o dohled nad věcmi, které náležejí k jejich řemeslům {mestiers}, shodly se výše řečené strany pro dobro míru a se souhlasem dobrých lidí před námi na tom, že tkalci budou dozorci svého řemesla a valcháři dozorci svého, s tou výjimkou, že valcháři budou mít dohled nad sukny {draps} ve všem, co přísluší k „lames“ suken, která budou vyrábět nebo dávat vyrábět v Paříži, ať pro vlastní potřebu, nebo na prodej, a na týchž suknech budou mít tkalci dohled ve všech věcech, které přísluší k jejich řemeslu….. Zakázali jsme tkalcům i valchářům, aby kdokoli kupoval surové sukno {drap escru}, z jakékoli země by bylo, nebo prodával v Paříži upravené sukno {drap paré} vyrobené v jiné zemi. A kdyby někdo jednal proti tomuto zákazu, propadne sukno; a přikázali jsme tkalcům, že mají-li nějakého cizího valcháře, jemuž posílali sukna k úpravě kvůli výše řečenému sporu, aby napříště s cizím přestali a posílali jim [pařížským valchářům] práci tak jako před sporem. A přikázali jsme oběma výše řečeným stranám, aby pracovaly jedna pro druhou, jako by mezi nimi nikdy nebylo sporu; a tyto
+- typ: odstavec
+  de: |-
+    (1) Le procédé de foulage employé dans Paris n'est pas énoncé aux règlements; les moulins à foulon installés en France sur toutes les rivières devaient attirer à eux une bonne partie de ce travail.
+  cs: |-
+    (1) Postup valchování {foulage} používaný v Paříži není v řádech {règlements} popsán; valchy {moulins à foulon} zřízené ve Francii na všech řekách na sebe zřejmě strhávaly značnou část této práce.
+- typ: odstavec
+  de: |-
+    (2) Ce texte est emprunté à un vidimus de Hugues Aubriot, du 20 août 1371.
+  cs: |-
+    (2) Tento text je převzat z vidimusu {vidimus} Huguese Aubriota z 20. srpna 1371.
+poznamky:
+- n: 1
+  text: 'Regest editora mluví o dohodě „mezi mistry a pacholky valchářů“, listina sama však upravuje spor mezi tkalci a valcháři (tak ji správně shrnuje i úvod na s. 94); nesoulad je v předloze. V listině je „contant“ / „contenu“ (content) = spor, „par bien de pès“ = pro dobro míru, „drap escru“ = surové, neupravené sukno, „drap paré“ = sukno upravené (valchované, česané a postřihané). „Lames des dras“ – význam nejistý; snad tisková chyba místo „laines“ (vlna suken), proto ponecháno v originále.'

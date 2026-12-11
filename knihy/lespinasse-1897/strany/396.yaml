@@ -1,0 +1,77 @@
+id: '396'
+list: '396'
+strana: verso
+sken: 422
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    16. Item, que nul maistre ceinturier ne pourra prendre aulcun apprenty que ledit maistre n'aye bouticque et l'ait tenue an et jour.
+  cs: |-
+    16. Dále, žádný mistr výrobce opasků {ceinturier} nesmí přijmout žádného učně {apprenty}, nemá-li řečený mistr krám {bouticque} a nedržel-li jej rok a den.
+- typ: odstavec
+  de: |-
+    17. Item, que nul maistre ceinturier ne pourra colporter aulcune marchandise, tant aux foires que aux hostelleries, ny au pallais, ny aux marchans, que premièrement elle ne soit veue et visitée par les jurez, en poine de l'amende de deux escus.
+  cs: |-
+    17. Dále, žádný mistr výrobce opasků nesmí roznášet {colporter} žádné zboží, ať na trhy, do hostinců, do Paláce {pallais}[^1] či obchodníkům, dokud je nejprve neprohlédnou přísežní {jurez}, pod pokutou {amende} dvou écu {escus}.
+- typ: odstavec
+  de: |-
+    18. Item, que nul maistre ceinturier ne pourra travailler de lime ou de marteau que despuis quatre heures du matin jusqu'à huit heures du soir, sur peyne de demy escu d'amende.
+  cs: |-
+    18. Dále, žádný mistr výrobce opasků nesmí pracovat pilníkem nebo kladivem jindy než od čtyř hodin ráno do osmi hodin večer, pod pokutou půl écu.
+- typ: odstavec
+  de: |-
+    19. Item, que tous les compagnons de ceste Ville de Paris ne pourront travailler dedans Paris, sy ce n'est soubz maistre ou maistresse, en peine de l'amende de deux escus et confiscation des oustilz.
+  cs: |-
+    19. Dále, žádní tovaryši {compagnons} tohoto města Paříže nesmějí v Paříži pracovat jinak než u mistra nebo mistrové, pod pokutou dvou écu a konfiskace nástrojů.
+- typ: odstavec
+  de: |-
+    20. Item, que des ferrures de fonte pour demy ceints, le fond sera de bon latton fort, suivant la ferrure brunie et poinsonnée et le fondz tout d'une pièce, sur peine de l'amende.
+  cs: |-
+    20. Dále, u litinového kování {ferrures de fonte} pro polopasy {demy ceints} bude podklad {fond} z dobré silné mosazi, odpovídající leštěnému a puncovanému kování, a podklad bude celý z jednoho kusu, pod pokutou.
+- typ: odstavec
+  de: |-
+    21. Item, que des ferrures de laton plates, le crochet et le playon sera ferré à deux cloudz et brunis, et achevez comme il appartient, le tout de laton fort, sur peine d'amende.
+  cs: |-
+    21. Dále, u plochého mosazného kování budou háček a destička {playon}[^2] připevněny dvěma cvočky, vyleštěny a dokončeny, jak náleží, vše ze silné mosazi, pod pokutou.
+- typ: odstavec
+  de: |-
+    22. Item, que nul maistre ceinturier ne pourra faire demy ceintz de fil de laton qui ne soit tiré à la filière et lesdits demy ceintz bien soudés, achevés et garnis de leurs chaisnes, sur peine de l'amende.
+  cs: |-
+    22. Dále, žádný mistr výrobce opasků nesmí dělat polopasy z mosazného drátu, který by nebyl tažen průvlakem {filière}, a řečené polopasy [musí být] dobře spájené, dokončené a opatřené svými řetízky, pod pokutou.
+- typ: odstavec
+  de: |-
+    23. Item, et ycelles ferrures de fonte, cuivre et laton pour lesdits demy ceintz pourront lesdits ceinturiers monter sur velours, satins, tissus d'or traict et sur toute sorte de tissus, garnis de bon papier fort et doublé de thoille neufve, tout d'une pièce et bien couseue, sur peine de l'amende.
+  cs: |-
+    23. Dále, toto litinové, měděné a mosazné kování pro řečené polopasy smějí řečení výrobci opasků nasazovat na samet {velours}, atlas {satins}, pásky tkané taženým zlatem {tissus d'or traict} a na všechny druhy pásků {tissus}, vyztužené dobrým silným papírem a podšité novým plátnem {thoille}, vše z jednoho kusu a dobře sešité, pod pokutou.
+- typ: odstavec
+  de: |-
+    24. Item, que toute marchandise foraine dependant du mestier de ceinturier sera veue et visitée par les jurés; et sera marquée ladite marchandise de la marque de l'estat pour estre lotie entre tous les maistres, sur peine de l'amende de deux escus.
+  cs: |-
+    24. Dále, všechno přespolní zboží {marchandise foraine} náležející k řemeslu {mestier} výrobců opasků prohlédnou přísežní; a řečené zboží bude označeno značkou stavu {marque de l'estat}, aby bylo rozděleno {lotie} mezi všechny mistry, pod pokutou dvou écu.
+- typ: odstavec
+  de: |-
+    25. Item, que nul maistre ceinturier ne pourra vendre ses ferrures à maistres de l'estat que premièrement il ne les ayt marquées, sur peine de l'amende.
+  cs: |-
+    25. Dále, žádný mistr výrobce opasků nesmí prodávat své kování {ferrures} mistrům stavu {estat}, dokud je nejprve neoznačí, pod pokutou.
+- typ: odstavec
+  de: |-
+    26. Item, que tous compagnons travaillans aux faulxbourgs ne pourront exposer leurs ferrures en vente, ny ceintures faictes aux maistres dudit estat, que premièrement ils ne les portent marquer aux jurez de la marque foraine, sur peine de l'amende.
+  cs: |-
+    26. Dále, žádní tovaryši pracující na předměstích {faulxbourgs} nesmějí vystavovat na prodej své kování ani hotové opasky {ceintures} mistrům řečeného stavu, dokud je nejprve nedonesou přísežným, aby je označili přespolní značkou {marque foraine}, pod pokutou.
+- typ: odstavec
+  de: |-
+    27. Item, que nul maistre ceinturier ne puisse bailler à travailler à compaignon dudit estat que premièrement il ne se soit enquis du maistre d'avec lequel il est sorty, s'il en est contant, et s'il ne luy a poinct faict de tort, en peine de l'amende de quatre escus.
+  cs: |-
+    27. Dále, ať žádný mistr výrobce opasků nedává práci tovaryši řečeného stavu, dokud se nejprve nezeptá mistra, od něhož odešel, zda je s ním spokojen a zda mu neučinil nějakou křivdu, pod pokutou čtyř écu.
+- typ: odstavec
+  de: |-
+    28. Item, qu'au mestier de ceinturier corroyer y aura trois jurez et gardes,
+  cs: |-
+    28. Dále, v řemesle výrobců opasků a řemenářů {ceinturier corroyer} budou tři přísežní a strážci {jurez et gardes},
+poznamky:
+- n: 1
+  text: Palais – pařížský Justiční palác (Palais de la Cité), v jehož galeriích měli krámy obchodníci s galanterií a módním zbožím.
+- n: 2
+  text: Playon – plochá kovová destička (plíšek) kování, kterou se háček připevňoval k látce či kůži polopasu; výraz není v běžných slovnících, překlad podle souvislosti.

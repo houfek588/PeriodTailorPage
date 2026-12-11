@@ -1,0 +1,49 @@
+id: 094
+list: '94'
+strana: verso
+sken: 120
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE VIII. FOULONS DE DRAPS.
+  cs: TITUL VIII. VALCHÁŘI SUKNA.
+- typ: odstavec
+  de: |-
+    Plus encore que les cardeurs et tondeurs de draps, les foulons occupaient de nombreux ouvriers devant rester valets toute leur vie, sans pouvoir aspirer à la maîtrise. C'était la raison d'être un métier turbulent. Il apparaît ainsi dès le XIIIe siècle dans les statuts d'Étienne Boileau(1).
+  cs: |-
+    Ještě více než mykači {cardeurs} a postřihači sukna {tondeurs de draps} zaměstnávali valcháři {foulons} mnoho dělníků {ouvriers}, kteří museli celý život zůstat pacholky {valets}, aniž mohli pomýšlet na mistrovské právo {maîtrise}. Proto to bylo neklidné řemeslo {métier}. Takové se jeví už ve 13. století ve stanovách {statuts} Étienna Boileaua(1).[^1]
+- typ: odstavec
+  de: |-
+    Trois additions de statuts en 1251, 1256 et 1277, annexes du Livre des Métiers, règlent des contestations entre maîtres et valets : garantie de trois sols à fournir par les valets, obéissance et exactitude dans le travail, exercice de la jurande par deux maîtres et deux valets mandataires de leurs camarades à l'effet de débattre les intérêts de chacun, temps de la journée fixé du soleil levant au soleil couchant, sans jamais se prolonger dans la nuit. D'autres difficultés eurent lieu entre tisserands et foulons au sujet de la garde des draps et du travail à envoyer au dehors; il fut convenu en 1272, devant le prévôt, que chacun aurait la responsabilité des objets et que tous les draps tissés dans Paris seraient foulés par les ouvriers parisiens.
+  cs: |-
+    Tři dodatky ke stanovám z let 1251, 1256 a 1277, připojené k Livre des Métiers, upravují spory mezi mistry {maîtres} a pacholky: záruku tří sou {sols}, kterou mají složit pacholci, poslušnost a přesnost v práci, výkon příseženství {jurande} dvěma mistry a dvěma pacholky jako zmocněnci svých druhů, aby hájili zájmy každé strany, a pracovní den stanovený od východu do západu slunce, aniž by se kdy protahoval do noci. Další spory vznikly mezi tkalci {tisserands} a valcháři o dohled nad sukny a o práci zadávanou mimo [Paříž]; roku 1272 se před prévôtem {prévôt} dohodli, že každý ponese odpovědnost za své věci a že všechna sukna utkaná v Paříži budou valchovat pařížští dělníci.
+- typ: odstavec
+  de: |-
+    En 1293, ce sont encore les valets qui réclament aux maîtres le payement du prix intégral qui leur est dû; les maîtres, disent-ils, qui consentent à recevoir un payement en nature et beaucoup trop faible, se retournent contre les ouvriers en les payant mal, et la parure des draps s'en ressent; tout salaire devra être payé « en deniers secs ».
+  cs: |-
+    Roku 1293 jsou to opět pacholci, kdo na mistrech žádají vyplacení celé mzdy, která jim náleží; mistři, kteří podle nich přijímají platbu v naturáliích, a to příliš nízkou, si to vynahrazují na dělnících tím, že jim špatně platí, a úprava suken {parure des draps} tím trpí; veškerá mzda bude muset být vyplácena „v hotových penězích“ {en deniers secs}.
+- typ: odstavec
+  de: |-
+    Les foulons reçurent en 1443, du prévôt Ambroise de Lore, un texte complet de statuts en trente-six articles, réformant les anciennes ordonnances et améliorant l'état du métier. Ils sont très détaillés et très bien compris au point de vue administratif pour une époque aussi ancienne. Les foulons avaient une confrérie établie à l'église Saint-Paul, où l'on versait toutes les recettes du métier; la maîtrise y est fixée à 60 sols et réduite à 20 sols pour les fils de maîtres; les droits d'entrée sont de 10 sols pour les étrangers, et la cotisation de 2 deniers par semaine pour chaque maître et chaque ouvrier travaillant. La louée des ouvriers se faisait sur la place Saint-Gervais; maîtres et valets ne pouvaient s'engager ailleurs. La journée entière, avec intervalles des repas, durait de 6 à 5 heures en hiver, de 5 à 7 heures en été; le salaire devait toujours être en argent et non en nature.
+  cs: |-
+    Roku 1443 obdrželi valcháři od prévôta Ambroise de Lore úplné znění stanov o třiceti šesti článcích, které reformovalo stará nařízení {ordonnances} a zlepšilo stav řemesla. Jsou velmi podrobné a na tak dávnou dobu ze správního hlediska velmi dobře promyšlené. Valcháři měli bratrstvo {confrérie} zřízené v kostele Saint-Paul, kam se odváděly všechny příjmy řemesla; mistrovské právo je v nich stanoveno na 60 sou a pro mistrovské syny sníženo na 20 sou; vstupní poplatek činí 10 sou pro cizince a příspěvek 2 denáry {deniers} týdně od každého mistra a každého pracujícího dělníka. Najímání {louée} dělníků se konalo na náměstí Saint-Gervais; mistři ani pacholci se nesměli smlouvat jinde. Celý pracovní den s přestávkami na jídlo trval v zimě od 6 do 5 hodin, v létě od 5 do 7 hodin; mzda musela být vždy v penězích, a ne v naturáliích.
+- typ: odstavec
+  de: |-
+    Les foulons s'attribuent par leurs statuts le droit de tisser eux-mêmes des draps dans leurs maisons, suivant en cela l'exemple des cardeurs, tondeurs et teinturiers, qui prétendaient être traités sur le même pied que les tisserands drapiers. Les articles 21 à 32 exposent toutes les conditions de qualité pour les draps : ni trop de mouillure, ni cassures faisant disparaître les lisières, ni différences dans la laine d'une tête à l'autre, ni mauvaises laines ou teintures en noir de chaudière. La vente des draps leur appartenait certainement, puisqu'ils payaient 6 sols de hauban pour droit de vente, ainsi qu'une rente annuelle de 34 sols pour location d'étaux à la suite des tisserands dans le marché privilégié des Blancs-Manteaux(2). Les maîtres devaient tous se rendre aux assemblées pour la discussion des affaires communes. La jurande ne se compose plus comme autrefois de deux maîtres et de deux valets, mais les quatre jurés se divisent la besogne, les uns s'occupant spécialement des affaires et les autres des règlements des
+  cs: |-
+    Valcháři si svými stanovami přisvojují právo sami tkát sukna ve svých domech a následují v tom příklad mykačů, postřihačů a barvířů {teinturiers}, kteří se domáhali, aby s nimi bylo zacházeno stejně jako s tkalci-soukeníky {tisserands drapiers}. Články 21 až 32 vykládají všechny podmínky jakosti suken {draps}: ani příliš mnoho vlhkosti, ani přetržení, kvůli nimž mizí okraje {lisières}, ani rozdíly ve vlně od jednoho konce kusu k druhému, ani špatná vlna či barvení na „kotlovou čerň“ {noir de chaudière}. Prodej suken jim nepochybně příslušel, neboť platili 6 sou poplatku „hauban“ za právo prodeje a také roční nájem 34 sou za pronájem pultů {étaux} vedle tkalců na privilegovaném trhu Blancs-Manteaux(2). Mistři se museli všichni dostavovat na shromáždění k projednání společných záležitostí. Příseženství se už neskládá jako dříve ze dvou mistrů a dvou pacholků, ale čtyři přísežní {jurés} si dělí práci: jedni se zabývají zvláště záležitostmi [cechu], druzí předpisy o
+- typ: odstavec
+  de: |-
+    (1) Livre des Métiers, titre LIII, p. 107. Statuts en 22 articles, avec listes de jurés jusqu'en 1336.
+  cs: |-
+    (1) Livre des Métiers, titre LIII, p. 107. Stanovy o 22 článcích se seznamy přísežných do roku 1336.
+- typ: odstavec
+  de: |-
+    (2) Il sera encore parlé de ce marché des Blancs-Manteaux, ci-dessous, Drapiers, titre XI, statuts de 1407, pièce V, art. 7 et 11. Il était l'objet d'un privilège particulier.
+  cs: |-
+    (2) O tomto trhu Blancs-Manteaux bude ještě řeč níže, Soukeníci, titul XI, stanovy z roku 1407, listina V, čl. 7 a 11. Byl předmětem zvláštní výsady.
+poznamky:
+- n: 1
+  text: 'Nad titulem VIII není v tisku vyobrazen erb. Věta „C''était la raison d''être un métier turbulent“ je v tisku zřejmě neúplná (čekali bychom „la raison d''être d''un métier turbulent“ nebo „la raison pour être…“); přeloženo podle smyslu. Hauban – královská dávka, jejímž zaplacením řemeslníci získávali právo svobodně prodávat své zboží v Paříži. Noir de chaudière – laciné černé barvení vařením v kotli (např. s olšovou kůrou a železnými solemi), považované za netrvalé.'

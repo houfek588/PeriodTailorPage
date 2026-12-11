@@ -1,0 +1,51 @@
+id: '285'
+list: '285'
+strana: recto
+sken: 311
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ne pourra venir à chef d'oeuvre ne y estre reçeu, pour avoir et acquerir la maistrise et franchise d'icelluy mestier, que premièrement il n'ayt esté apprentis oudit mestier cinq ans entiers, ou servy quelque maistre pareil espace de cinq ans, soit en la Ville de Paris ou ailleurs; et qu'il en appare à justice ou aux jurez dudit mestier par lettre autenticque ou autrement.
+  cs: |-
+    nesmí přistoupit k mistrovskému kusu {chef d'oeuvre} ani k němu být připuštěn, aby získal a nabyl mistrovského práva {maistrise} a svobody {franchise} tohoto řemesla {mestier}, jestliže předtím nebyl v řečeném řemesle celých pět let učněm {apprentis} nebo nesloužil některému mistrovi {maistre} po stejnou dobu pěti let, ať v městě Paříži, nebo jinde; a ať to prokáže soudu nebo přísežným {jurez} řečeného řemesla hodnověrnou listinou nebo jinak.
+- typ: odstavec
+  de: |-
+    2. Item, que nul ne pourra tenir ne lever ouvrouer en la Ville de Paris, s'il n'a fait chef d'euvre bon et suffisant, et qu'il soit tel rapporté par les jurez et gardes dudit mestier, sur peine de soixante sols parisis d'amende, à applicquer moictié au Roy et l'autre moictié auxdits jurez et à la confrairie dudit mestier.
+  cs: |-
+    2. Item, nikdo nesmí mít ani si zřídit dílnu {ouvrouer} v městě Paříži, nezhotovil-li dobrý a dostatečný mistrovský kus a nebude-li za takový prohlášen přísežnými a strážci {gardes} řečeného řemesla, pod pokutou {amende} šedesáti pařížských sous {sols parisis}, s naložením napůl králi a druhou polovinou řečeným přísežným a bratrstvu {confrairie} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    3. Item, que tous fils de maistres dudit mestier ne seront aucunement tenuz de faire chef d'euvre ne paier aucuns droicts, tant de ladite confrairie que des jurez et gardes dudit mestier, mais seulement seront tenuz de faire serement au Roy nostre sire, et ne pourront lever ouvrouer ne joir dudit privilleige, s'ils ne sont en age competent et qu'ils aient discretion pour ledit mestier gouverner et conduire, et aient frequenté l'ouvrage et operation dudit mestier.
+  cs: |-
+    3. Item, všichni synové mistrů {fils de maistres} řečeného řemesla nebudou nijak povinni dělat mistrovský kus ani platit jakékoli poplatky {droicts}, ať bratrstvu, nebo přísežným a strážcům řečeného řemesla, nýbrž budou povinni jen složit přísahu králi, našemu pánu; a nesmějí si zřídit dílnu ani užívat řečené výsady {privilleige}, nejsou-li v přiměřeném věku a nemají-li rozvahu k řízení a vedení řečeného řemesla a nepoznali-li dobře práci a postupy řečeného řemesla.
+- typ: odstavec
+  de: |-
+    4. Item, que tous maistres dudit mestier, avant qu'ils puissent mectre en besongne leurs apprentiz oudit mestier, ils seront tenuz le venir signifier, dire et porter leurs lettres d'apprentis aux jurez dudit mestier, pour les veoir et enregistrer pardevant eulx; et de paier pour lesdiz apprentis et chascun d'eulx dix sols parisis, à savoir, deus sols au Roy et huit sols à la confrairie dudit mestier, sur peine de trente sols parisis d'amende à applicquer comme dessus.
+  cs: |-
+    4. Item, všichni mistři řečeného řemesla jsou povinni, dříve než budou moci zaměstnat své učně v řečeném řemesle, přijít to oznámit, říci a přinést své učňovské listiny {lettres d'apprentis} přísežným řečeného řemesla, aby je před nimi viděli a zapsali; a zaplatit za řečené učně, za každého z nich, deset pařížských sous, totiž dva sous králi a osm sous bratrstvu řečeného řemesla, pod pokutou třiceti pařížských sous s naložením jako výše.
+- typ: odstavec
+  de: |-
+    5. Item, que nul dudit mestier ne mecte ou face mectre en besongne compaignons venans de dehors demourer en ceste Ville de Paris, sans premièrement le faire assavoir aux jurez dudit mestier, afin de iceulx compaignons et varlets voir besongner, se mestier est, en l'hostel du maistre où il vouldra demourer ou autre part, et qu'en ce faisant, iceulx compaignions ou varlets ne aient premièrement payé dix sols parisis, c'est assavoir, deus sols au Roy et huit sols à la confrairie dudit mestier pour l'entretenement d'icelui, sur peine de vint sols d'amende à appliquer comme dessus.
+  cs: |-
+    5. Item, nikdo z řečeného řemesla nesmí zaměstnat ani dát zaměstnat tovaryše {compaignons}, kteří přicházejí zvenčí bydlet do tohoto města Paříže, aniž by to nejdříve oznámil přísežným řečeného řemesla, aby se na ty tovaryše a pacholky {varlets} mohli podívat při práci, bude-li třeba, v domě mistra, u něhož bude [tovaryš] chtít bydlet, nebo jinde; a ať při tom tito tovaryši nebo pacholci nejdříve zaplatí deset pařížských sous, totiž dva sous králi a osm sous bratrstvu řečeného řemesla na jeho udržování, pod pokutou dvaceti sous s naložením jako výše.
+- typ: odstavec
+  de: |-
+    6. Item, s'il advenoit que une femme vefve d'aulcun maistre dudit mestier, qui doibt joyr durant sa viduité de la franchise d'icelui, se remariast à aulcun qui ne feust maistre dudit mestier, en ce cas, sitost le faict advenu, elle ne joyra plus de ladicte franchise, sur peine de vint sols parisis à applicquer comme dessus.
+  cs: |-
+    6. Item, kdyby se stalo, že by se vdova po některém mistrovi řečeného řemesla, která má po dobu vdovství užívat jeho svobody, znovu provdala za někoho, kdo by nebyl mistrem řečeného řemesla, v tom případě, jakmile se to stane, nebude již řečené svobody užívat, pod pokutou dvaceti pařížských sous s naložením jako výše.
+- typ: odstavec
+  de: |-
+    7. Item, que nuls compaignons ou varletz, voullans besongner et ouvrer dudit mestier en la Ville de Paris, ne pourront ouvrer ne besongner se ce n'est chiez les maistres d'icelui mestier, sur peine de quarante sols parisis d'amende à applicquer comme dessus..... Ce fut fait le samedy vingt deuxiesme jour du moys d'avril, l'an de grace mil quatre cens quatre vintz(1).
+  cs: |-
+    7. Item, žádní tovaryši ani pacholci, kteří chtějí v řečeném řemesle pracovat v městě Paříži, nesmějí pracovat jinde než u mistrů tohoto řemesla, pod pokutou čtyřiceti pařížských sous s naložením jako výše..... Stalo se v sobotu dvacátého druhého dne měsíce dubna léta Páně tisícího čtyřstého osmdesátého(1).
+- typ: odstavec
+  de: |-
+    (1) 1521, 26 septembre. — Sentence pour les chapeliers, sur la réclamation des jurés du métier : «Ordonnons à tous les maistres chapelliers que doresnavant ils n'ayent à estaller hors de leur fermeture
+  cs: |-
+    (1) 1521, 26. září. — Rozhodnutí {sentence} pro kloboučníky na stížnost přísežných řemesla: „Nařizujeme všem mistrům kloboučníkům {maistres chapelliers}, aby napříště nevykládali mimo své uzavřené prostory {fermeture}[^1]
+poznamky:
+- n: 1
+  text: 'Pokračování listiny III z 22. dubna 1480 (začátek na s. 284). Poznámka pod čarou pokračuje na s. 286; slovo „fer-|meture“ rozdělené přes hranici stran je podle zásad edice celé zde.'

@@ -1,0 +1,64 @@
+id: '145'
+list: '145'
+strana: recto
+sken: 171
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: III. 1362, juillet.
+  cs: III. 1362, červenec.
+- typ: odstavec
+  de: |-
+    Lettres patentes du roi Jean, contenant les statuts de la confrérie des drapiers et divers règlements pour les courtiers, en 45 articles.
+  cs: |-
+    Patentní listina {Lettres patentes} krále Jana obsahující stanovy {statuts} bratrstva {confrérie} soukeníků {drapiers} a různá nařízení pro dohodce {courtiers}, ve 45 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre rouge vieil, Y 2, fol. 78 et 151 v°. — Bibl. nat., ms. fr. 24070, fol. 379 (1). Ordonn. des Rois de France, t. III, p. 581. — Coll. Lamoignon, t. II, fol. 279.
+  cs: |-
+    Arch. nat., Livre rouge vieil, Y 2, fol. 78 et 151 v°. — Bibl. nat., ms. fr. 24070, fol. 379 (1). Ordonn. des Rois de France, t. III, p. 581. — Coll. Lamoignon, t. II, fol. 279.
+- typ: odstavec
+  de: |-
+    Jehan, par la grace de Dieu, Roy de France. Savoir faisons à touz presens et avenir que oye la supplicacion à nous faicte par noz bien amez les maistres et confrères de la drapperie de nostre bonne Ville de Paris, contenant comme dez environ l'an mil cent quatre vins et huit, ou moys de decembre, la confrarie de la dicte drapperie ait esté encommencée et depuis continuée et bien honnestement et loyaument, et en l'obbeissance de noz devanciers Roys de France et de nous, tenue et gouvernée. Et combien que aucunes autres confraries de nostre bonne Ville aient esté depuis ledit temps abatues, neantmoins pour le bon estat et gouvernement d'icelle confrarie, et par enqueste deuement sur ce faite, est elle demourée, comme il puet apparoir par lettres royaulx, contenans la fourme qui s'ensuit :
+  cs: |-
+    Jan, z Boží milosti král Francie. Oznamujeme všem nynějším i budoucím, že jsme vyslyšeli prosbu, kterou nám předložili naši milí mistři {maistres} a bratři {confrères} soukenictví {drapperie} našeho dobrého města Paříže a v níž se uvádí, že přibližně od roku tisícího stého osmdesátého osmého, v měsíci prosinci, bylo bratrstvo {confrarie} řečeného soukenictví založeno a od té doby trvá a je vedeno a spravováno řádně, poctivě a věrně a v poslušnosti našich předchůdců, králů Francie, i nás. A ačkoli některá jiná bratrstva našeho dobrého města byla od té doby zrušena, toto bratrstvo přesto pro svůj dobrý stav a správu a na základě šetření o tom řádně vykonaného zůstalo zachováno, jak lze seznat z královského listu tohoto znění:
+- typ: odstavec
+  de: |-
+    Philippus, Dei gratia Francorum rex, preposito parisiensi aut ejus locum tenenti salutem. Cum per inquestam de mandato nostro factam nobis constet confrariam drapperiorum parisius si modo solito teneatur periculosam non esse, mandamus tibi quatenus drapperios ipsos hujus confrariam tenere et exercere modo consueto permictas, non obstante prohibitione per te de mandato nostro super hoc ipsis facta quam de speciali gratia revocamus. Actum apud Canticantum (2), vigesima prima die aprilis, anno domini millesimo trecentesimo nono.
+  cs: |-
+    Filip, z Boží milosti král Franků, pařížskému prévôtovi {preposito parisiensi} nebo jeho zástupci pozdrav. Poněvadž se nám ze šetření vykonaného z našeho rozkazu ukázalo, že bratrstvo pařížských soukeníků, bude-li vedeno obvyklým způsobem, není nebezpečné, přikazujeme ti, abys týmž soukeníkům dovolil toto bratrstvo udržovat a provozovat obvyklým způsobem, bez ohledu na zákaz, který jsi jim v té věci z našeho rozkazu uložil a který ze zvláštní milosti odvoláváme. Dáno v Canticantu (2), dne dvacátého prvního dubna léta Páně tisícího třístého devátého.[^1]
+- typ: odstavec
+  de: |-
+    Et tant dès le temps de l'encommencement de ladicte confrarie, comme depuis et mesmement de nouvel, pour et à l'onneur de Dieu, le bien publique, et obvier aus malices qui chascun jour croissent et multiplient, aient esté par les bonnes gens de ladite confrarie avisez plusieurs bons poins et articles cy-dessouz esclarcis :
+  cs: |-
+    A jak od počátku řečeného bratrstva, tak i později, a zvláště nově, byly k Boží cti, k obecnému dobru a k zamezení zlovolností, které den ze dne rostou a množí se, dobrými lidmi řečeného bratrstva usneseny mnohé dobré body a články {articles}, níže vyložené:
+- typ: odstavec
+  de: |-
+    1. Que de chascun drap ou pièce de drap que le confrère achate, il doit ung denier parisis, lequel est pour achater blé pour faire aulmosne.
+  cs: |-
+    1. Z každého sukna {drap} nebo kusu sukna, který bratr koupí, odvádí jeden pařížský denár {denier parisis}, který je určen na nákup obilí pro almužnu.
+- typ: odstavec
+  de: |-
+    2. Item, le confrère qui ne marchandera doit chascun an huit soulz parisis au gict (3) de Noel pour ladite aumosne.
+  cs: |-
+    2. Item, bratr, který nebude obchodovat, odvádí každý rok osm pařížských sou {soulz parisis} při vánoční dávce {gict} (3) na řečenou almužnu.
+- typ: odstavec
+  de: |-
+    (1) Copie du Livre noir ayant appartenu à la Bibliothèque de Saint-Victor de Paris.
+  cs: |-
+    (1) Opis Livre noir, který náležel knihovně Saint-Victor v Paříži.
+- typ: odstavec
+  de: (2) Cachan, Seine.
+  cs: (2) Cachan, departement Seine.
+- typ: odstavec
+  de: |-
+    (3) Gita, gette, impôt, redevance payée à Noël, comme le hauban et diverses coutumes portées dans les statuts de métiers. (Voir Livre des Métiers, Introd., p. 136.) Dans les Ordonn., t. III, p. 583, on donne de ce mot une interprétation fantaisiste.
+  cs: |-
+    (3) Gita, gette – daň, poplatek placený o Vánocích, podobně jako hauban[^2] a různé dávky uváděné ve stanovách řemesel. (Viz Livre des Métiers, Úvod, s. 136.) V Ordonn., sv. III, s. 583, se tomuto slovu dává smyšlený výklad.
+poznamky:
+- n: 1
+  text: Listina krále Filipa IV. Sličného z 21. dubna 1309, vložená do listiny Jana II. Dobrého z roku 1362.
+- n: 2
+  text: Hauban – poplatek, jímž si řemeslník kupoval od krále výsady (mj. osvobození od některých cel a dávek); upravuje jej Livre des Métiers Étienna Boileaua.

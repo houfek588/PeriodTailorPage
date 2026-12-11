@@ -1,0 +1,44 @@
+id: '400'
+list: '400'
+strana: verso
+sken: 426
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    seront esleus par le corps dudit mestier deux preudhommes pour faire les visitations à ce necessaires, lesquels feront le serment, par devant nostre prevost de Paris ou son lieutenant, en la manière accoustumée, de faire bon et fidèle rapport des faultes qui se commectront audit estat et mestier.
+  cs: |-
+    budou celým řečeným řemeslem {mestier} zvoleni dva bezúhonní muži {preudhommes}, aby konali potřebné prohlídky {visitations}; ti složí obvyklým způsobem před naším pařížským prévôtem {prevost} nebo jeho lieutenantem přísahu, že budou dobře a věrně oznamovat přestupky, jichž se kdo v řečeném stavu a řemesle dopustí.
+- typ: odstavec
+  de: |-
+    13. Item, lesdits maistres qui seront reçeus à Paris pourront estre maistres par toutes les villes de ce royaume; et sortant lesdits jurés dudit mestier hors de charge, seront tenus rendre compte à la première requeste qui leur en sera faite desdites ordonnances aux nouveaulx esleus jurés venant après eulx, sans dispute ny procès et sans que aucun puisse contrevenir aux ordonnances cy dessus desclarées, sur peine de soixante solz parisis envers lesdits jurés.
+  cs: |-
+    13. Item, řečení mistři {maistres}, kteří budou přijati v Paříži, budou moci být mistry ve všech městech tohoto království. Přísežní {jurés} řečeného řemesla budou po odchodu z úřadu povinni na první žádost, která jim bude vznesena, vydat počet z řečených nařízení nově zvoleným přísežným, kteří nastoupí po nich, bez sporu a soudu; a nikdo nesmí jednat proti výše vyhlášeným nařízením pod pokutou šedesáti pařížských sou {solz parisis} ve prospěch řečených přísežných.
+- typ: odstavec
+  de: |-
+    Donné à St Germain en Laye, au mois de decembre, l'an de grace mil cinq cens quatre vingt dix huit et de nostre règne le dixiesme(1).
+  cs: |-
+    Dáno v Saint-Germain-en-Laye v měsíci prosinci léta Páně tisícího pětistého devadesátého osmého a našeho panování desátého(1).
+- typ: odstavec
+  de: (1) Registré au Parlement, le 13 décembre 1599.
+  cs: (1) Zaregistrováno v parlamentu 13. prosince 1599.
+- typ: odstavec
+  de: |-
+    En 1582, au cinquième rang des petits métiers, le «boucletier de ceintures» et le «demi-ceintier», successeurs des ouvriers d'étain.
+  cs: |-
+    Roku 1582 jsou v páté třídě drobných řemesel uvedeni „výrobce přezek na opasky“ {boucletier de ceintures} a „výrobce polopásů“ {demi-ceintier}, nástupci řemeslníků pracujících s cínem.[^1]
+- typ: odstavec
+  de: |-
+    1691, 29 mai. — Déclaration de Louis XIV unissant aux ceinturiers les offices de leurs jurés pour la somme de dix-huit cents livres et permettant de vendre leur argenterie pour huit cent trente-six livres et d'emprunter le surplus; chaque brevet coûtera six livres; la réception à la maîtrise, trois cents livres; les fils de maîtres payeront quatre-vingts livres; pour la jurande, il sera dû cinquante livres, le tout employé à payer les arrérages et le principal. (Coll. Lam., t. XVIII, fol. 189.)
+  cs: |-
+    1691, 29. května. – Deklarace Ludvíka XIV., která připojuje k cechu výrobců opasků {ceinturiers} úřady jejich přísežných {jurés} za částku osmnácti set liber {livres} a dovoluje jim prodat své stříbro za osm set třicet šest liber a zbytek si vypůjčit; každá učební smlouva {brevet} bude stát šest liber, přijetí k mistrovskému právu {maîtrise} tři sta liber, synové mistrů zaplatí osmdesát liber a za přísežný úřad {jurande} se odvede padesát liber; to vše se použije na splácení úroků a jistiny. (Coll. Lam., t. XVIII, fol. 189.)
+- typ: odstavec
+  de: |-
+    1749, 20 juin. — Arrêt du Conseil d'État portant règlement pour l'administration des deniers des ceinturiers et la reddition des comptes de jurande. (Coll. Ibid., t. XXXIX, fol. 46.)
+  cs: |-
+    1749, 20. června. – Nález Státní rady {Conseil d'État} obsahující řád pro správu peněz výrobců opasků a pro skládání účtů přísežného úřadu. (Coll. Ibid., t. XXXIX, fol. 46.)
+poznamky:
+- n: 1
+  text: 'Konec patentní listiny Jindřicha IV. z prosince 1598 pro výrobce cínových opasků (začátek na předchozích stranách); desátý rok panování Jindřicha IV. (od srpna 1589) odpovídá prosinci 1598. Odstavec „En 1582…“ a soupis aktů jsou v tisku součástí poznámky (1) pod čarou ve dvou sloupcích. Rok 1582 odkazuje na královské nařízení o mistrovských právech (1581/1582), které řadilo řemesla do tříd podle poplatku. Demi-ceint byl ženský pás s řetízky, na nichž visely klíče, nůžky a měšec.'

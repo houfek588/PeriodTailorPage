@@ -1,0 +1,59 @@
+id: '251'
+list: '251'
+strana: recto
+sken: 277
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    21. Auront tous lesdicts maistres marque distincte et separée, dont ils seront tenuz de marquer leurs bonnetz, tant de layne que de draps et aultres marchandises deppendans dudit estat, pour les recongnoistre à la taincture et partout ailleurs où il apartiendra; lesquelles marques ils seront tenuz d'apporter en la chambre du procureur du Roy au Chastellet de Paris, dedanz quinzaine après la publication de ces presentes, pour y estre gardées et serrées en lieu à part. Et est deffendu auxdits maistres de contrefaire les marques les ungs des autres, sur peine d'amende arbitraire.
+  cs: |-
+    21. Všichni řečení mistři {maistres} budou mít každý svou zvláštní a odlišnou značku {marque}, kterou budou povinni označovat své čepice {bonnetz}, vlněné i suknové, a jiné zboží náležející k řečenému stavu, aby se daly poznat u barvíře i všude jinde, kde to bude třeba; tyto značky jsou povinni přinést do kanceláře královského prokurátora {procureur du Roy} v pařížském Châteletu do čtrnácti dnů po vyhlášení této listiny, aby tam byly uchovány a uloženy na zvláštním místě. A řečeným mistrům se zakazuje napodobovat značky jeden druhého, pod pokutou {amende} podle uvážení [soudu].
+- typ: odstavec
+  de: |-
+    22. Est deffendu à toutes personnes de tenir, en leurs maisons, fourneaulx à presser bonnetz et iceulx presser ou faire presser, s'ils ne sont maistres en ladicte Ville(1).
+  cs: |-
+    22. Všem osobám se zakazuje mít ve svých domech pece k lisování čepic {fourneaulx à presser bonnetz}[^1] a čepice lisovat nebo dávat lisovat, nejsou-li mistry v řečeném městě(1).
+- typ: odstavec
+  de: |-
+    26. Est pareillement deffendu à tous marchans merciers de ceste Ville de Paris et autres d'exposer en vente et destail bonnetz de laine ou drap, de quelque sorte que ce soit, ne autre chose dependant dudit estat, pour les vendre et destaller pièce à pièce, et ce sur peine de pareille amende de dix livres parisis, ains leur est permis seullement vendre desdits bonnetz les sixains entiers et soubz corde, sans aucun parement ou accoustrement; et si pourront lesdits jurez bonnetiers visiter lesdites marchandises de bonneterie et autres choses deppendans dudit estat, sur lesdits marchans merciers, en appelant touteffois avec eulx deux des maistres de la marchandise de mercerie de Paris, pour porter bon et loial tesmoignaige de verité de la visitation par eulx faicte sur icelle sorte de marchandise; et ce suivant l'arrest de la Court de Parlement, par cy-devant donné entre lesdits maistres bonnetiers et merciers(2).
+  cs: |-
+    26. Rovněž se zakazuje všem kupcům kramářům {marchans merciers} tohoto města Paříže i jiným vystavovat na prodej a v drobném prodeji vlněné nebo suknové čepice jakéhokoli druhu či jiné zboží náležející k řečenému stavu a prodávat je a rozprodávat po kusech, a to pod stejnou pokutou deseti pařížských liber {livres parisis}; je jim dovoleno prodávat z řečených čepic jen celé šestice {sixains} převázané provazem, bez jakékoli ozdoby či úpravy; a řečení přísežní čepičáři {jurez bonnetiers} smějí u řečených kupců kramářů prohlížet {visiter} řečené čepičářské zboží {marchandises de bonneterie} a jiné věci náležející k řečenému stavu, přizvou-li však k sobě dva mistry kramářského obchodu {marchandise de mercerie} z Paříže, aby vydali dobré a poctivé svědectví pravdy o prohlídce, kterou u tohoto druhu zboží vykonali; a to podle nálezu parlamentního soudu {arrest de la Court de Parlement}, dříve vydaného ve sporu mezi řečenými čepičářskými mistry a kramáři(2).
+- typ: odstavec
+  de: |-
+    27. Et pour ce qu'il se trouve ordinairement plusieurs bonnetiers des faulxbourgs Saint-Marcel et autres faulxbourgs, et autres gens incongneus, qui contreportent et exposent en vente, par ladicte Ville de Paris et ès maisons et hostelleries, bonnetz faicts de faulse laine et estoffe..... Est deffendu auxdits bonnetiers desdits faulxbourgs, contreporteurs et gens incongneus, de contreporter ou faire contreporter, par ceste Ville de Paris et hostelleries, aucuns bonnets et autres marchandises dudit estat, pour vendre à quelques personnes que ce soit, sur peine de confiscation desdits bonnets et marchandises, auxquels neantmoings est permis de vendre leursdites marchandises ès dits faulxbourgs, en leurs hostels, à toutes personnes indifferemment.
+  cs: |-
+    27. A protože se obvykle najde mnoho čepičářů z předměstí Saint-Marcel a jiných předměstí a jiných neznámých lidí, kteří po řečeném městě Paříži, v domech a hospodách podomně roznášejí {contreportent} a vystavují na prodej čepice zhotovené z falešné vlny a látky {estoffe}… Řečeným čepičářům z řečených předměstí, podomním obchodníkům {contreporteurs} a neznámým lidem se zakazuje roznášet či dávat roznášet po tomto městě Paříži a po hospodách jakékoli čepice a jiné zboží řečeného stavu a prodávat je komukoli, pod trestem zabavení řečených čepic a zboží; je jim však dovoleno prodávat své zboží na řečených předměstích, ve svých domech, všem lidem bez rozdílu.
+- typ: odstavec
+  de: |-
+    28. Est aussy deffendu à tous frepiers, revendeurs, revauldeurs et tous autres de ne faire aucuns bonnets d'habillement par eulx acheptez et de drap neuf ou
+  cs: |-
+    28. Rovněž se zakazuje všem vetešníkům {frepiers}, překupníkům {revendeurs}, správkařům {revauldeurs}[^2] a všem ostatním, aby nedělali žádné čepice z oděvů, které nakoupili, ani z nového sukna či
+- typ: odstavec
+  de: |-
+    (1) 23. Les merciers et autres marchands ne pourront vendre que des bonnets de drap et seront sujets à la visite des jurés bonnetiers.
+  cs: |-
+    (1) 23. Kramáři {merciers} a jiní kupci smějí prodávat jen suknové čepice a podléhají prohlídce přísežných čepičářů.
+- typ: odstavec
+  de: |-
+    24. Défense d'aller au-devant des marchandises arrivant à Paris.
+  cs: |-
+    24. Zákaz vycházet naproti zboží, které přichází do Paříže.[^3]
+- typ: odstavec
+  de: |-
+    25. Les marchandises seront visitées par les jurés et réparties selon leur qualité.
+  cs: |-
+    25. Zboží budou prohlížet přísežní a rozdělovat je podle jakosti.
+- typ: odstavec
+  de: |-
+    (2) En cas de refus de la part des merciers, les bonnetiers se feront accompagner d'un commissaire au Châtelet.
+  cs: |-
+    (2) Pokud by kramáři [prohlídku] odmítli, přizvou si čepičáři komisaře Châteletu {commissaire au Châtelet}.
+poznamky:
+- n: 1
+  text: Suknové čepice se lisovaly za tepla (podobně jako sukno mezi vyhřátými deskami); „fourneaulx à presser“ jsou pece či kamna k ohřívání lisovacích desek nebo forem.
+- n: 2
+  text: Revaudeur – kdo spravuje a přešívá staré oděvy a obnošené věci znovu prodává; příbuzné vetešníkům (fripiers).
+- n: 3
+  text: Zákaz „vycházet naproti zboží“ (aller au-devant) brání předkupu – skupování zboží na cestě do města dříve, než dorazí na trh a projde prohlídkou a rozdělením mezi mistry.

@@ -1,0 +1,67 @@
+id: '615'
+list: '615'
+strana: recto
+sken: 641
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    7. Le livret sera représenté et vérifié à l'entrée.
+  cs: |-
+    7. Pracovní knížka {livret} bude při nástupu předložena a ověřena.
+- typ: odstavec
+  de: |-
+    8. Il restera entre les mains du maître tout le temps du service.
+  cs: |-
+    8. Po celou dobu služby zůstane v rukou mistra.
+- typ: odstavec
+  de: |-
+    9. Il sera payé 7 sols pour premier enregistrement et 3 sols pour chaque déclaration.
+  cs: |-
+    9. Za první zápis se zaplatí 7 sou {sols} a za každé ohlášení 3 sou.
+- typ: odstavec
+  de: |-
+    10. Le livret perdu pourra être remplacé moyennant trois sols pour fourniture du livret et un sol pour inscription.
+  cs: |-
+    10. Ztracenou knížku lze nahradit za tři sou za dodání knížky a jedno sou za zápis.
+- typ: odstavec
+  de: |-
+    11. Un livret sera délivré gratuitement aux frais de la communauté aux deux cents premiers compagnons.
+  cs: |-
+    11. Prvním dvěma stům tovaryšů {compagnons} bude knížka vydána zdarma na náklady cechu {communauté}.
+- typ: odstavec
+  de: |-
+    12. Le préposé au bureau indiquera sans frais aux maîtres des compagnons, et aux compagnons des boutiques.
+  cs: |-
+    12. Úředník v úřadovně {bureau} bude bezplatně doporučovat mistrům tovaryše a tovaryšům krámy, kde mohou pracovat.
+- typ: odstavec
+  de: |-
+    13. Défense aux compagnons de s'établir dans le quartier de leur ancien maître moins d'un an avant de l'avoir quitté.
+  cs: |-
+    13. Tovaryšům se zakazuje usadit se ve čtvrti svého dřívějšího mistra dříve než za rok poté, co od něho odešli.
+- typ: odstavec
+  de: |-
+    14. Les compagnons exécuteront ces règlements et, en cas de cabales, seront arrêtés par la garde.
+  cs: |-
+    14. Tovaryši budou tyto řády dodržovat a v případě spolčování {cabales}[^1] budou zatčeni stráží.
+- typ: odstavec
+  de: |-
+    15. Les femmes et filles du métier seront soumises aux mêmes règlements.
+  cs: |-
+    15. Ženy a dívky z řemesla {métier} budou podléhat týmž řádům.
+- typ: odstavec
+  de: |-
+    16, 17. Ordre aux syndics de faire des rapports et aux officiers de police d'y tenir la main.
+  cs: |-
+    16, 17. Syndikům {syndics} se nařizuje podávat zprávy a policejním úředníkům dbát na dodržování [těchto řádů].
+- typ: odstavec
+  de: |-
+    1788, 24 septembre. — Arrêt du Conseil d'État en faveur du commerce de la ganterie: «Les peaux megissées n'acquitteront à la sortie du royaume que les droits tels qu'ils estoient anterieurement audit arrêt du 13 avril 1786, et que les gants fabriqués dans le royaume, sans exception, jouiront de la restitution des deux tiers du droit de marque. Fait Sa Majesté defense d'exporter les gants coupés et non cousus.» (Coll. Rondonneau, AD, XI, 19.)
+  cs: |-
+    1788, 24. září. — Nález Státní rady {arrêt du Conseil d'État} ve prospěch obchodu s rukavicemi {ganterie}: „Jirchářsky vydělané kůže {peaux megissées} budou při vývozu z království platit jen takové clo, jaké platily před řečeným nálezem z 13. dubna 1786, a rukavice vyrobené v království bez výjimky budou požívat vrácení dvou třetin značkovného {droit de marque}[^2]. Jeho Veličenstvo zakazuje vyvážet rukavice nastříhané a nesešité.“ (Coll. Rondonneau, AD, XI, 19.)
+poznamky:
+- n: 1
+  text: 'Cabales – tajné spolčování tovaryšů (tovaryšská sdružení, compagnonnages), jimiž si vynucovali mzdy a bojkotovali mistry; policejní řády 18. století je trestaly zatčením.'
+- n: 2
+  text: 'Droit de marque – poplatek vybíraný při úředním označení (kolkování) kůží a koženého zboží, zavedený ve Francii roku 1759; při vývozu rukavic se z něj vracely dvě třetiny. Konec titulu XLII; v edici další strany svazku nejsou.'

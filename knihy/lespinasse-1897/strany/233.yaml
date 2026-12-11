@@ -1,0 +1,69 @@
+id: '233'
+list: '233'
+strana: recto
+sken: 259
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    La maîtrise s'obtenait à 22 ans, sauf pour les filles de maîtresses qui pouvaient s'établir à 16 ans, sans apprentissage, après deux ans de travail chez leur mère (1).
+  cs: |-
+    Mistrovské právo {maîtrise} se získávalo ve 22 letech, kromě dcer mistryň {maîtresses}, které se mohly usadit už v 16 letech, bez učení, po dvou letech práce u své matky (1).
+- typ: nadpis
+  uroven: 2
+  de: I. 1675, 30 mars.
+  cs: I. 1675, 30. března.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Louis XIV confirmant les premiers statuts des couturières, en 12 articles.
+  cs: |-
+    Patentní listina {Lettres patentes} Ludvíka XIV., jíž se potvrzují první stanovy {statuts} švadlen {couturières} o 12 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 18e vol. de Louis XIV, X1a 8672, fol. 74. — Coll. Lamoignon, t. XVI, fol. 409.
+  cs: |-
+    Arch. nat., Ordonn., 18e vol. de Louis XIV, X1a 8672, fol. 74. — Coll. Lamoignon, t. XVI, fol. 409.
+- typ: odstavec
+  de: |-
+    1. Les maistresses cousturières auront la faculté de faire et vendre des robbes de chambre, juppes, justes au corps, manteaux, hongrelines (2), camisolles, corps de juppes et tous autres ouvrages de toutes sortes d'estoffes pour habiller les femmes et filles, à la reserve des corps de robbes et bas de robbes seulement. Dans tous lesquels ouvrages qu'il leur est permis de faire, elles pourront employer de la baleyne et autres choses qu'il conviendra pour la fasson et perfection desdits ouvrages, avec deffenses à toutes filles et femmes qui ne seront point maistresses dudit mestier d'en faire aucune fonction.
+  cs: |-
+    1. Mistryně švadleny {maistresses cousturières} budou mít právo zhotovovat a prodávat domácí župany {robbes de chambre}, sukně {juppes}, justaucorpsy {justes au corps}, pláště {manteaux}, hongreliny {hongrelines} (2), kamizoly {camisolles}, živůtky k sukním {corps de juppes}[^1] a všechny ostatní výrobky ze všech druhů látek {estoffes} k odívání žen a dívek, s jedinou výhradou šněrovaných živůtků šatů {corps de robbes} a sukní dvorských šatů {bas de robbes}. Ve všech výrobcích, které smějí zhotovovat, mohou používat kostice {baleyne} a jiné věci, jichž bude třeba k ušití {fasson} a dokonalému provedení řečených výrobků; všem dívkám a ženám, které nebudou mistryněmi řečeného řemesla {mestier}, se zakazuje cokoli z toho vykonávat.
+- typ: odstavec
+  de: |-
+    2. Les maistresses cousturières ne pourront employer pour faire leurs ouvrages aucuns compagnons tailleurs, ny les maistres tailleurs aucunes filles cousturières; ne pourront aussy les maistresses cousturières faire aucuns habits d'hommes; leur sera neantmoins permis de faire les robbes et tous autres habits d'enfans de l'un et de l'autre sexe jusques à l'age de huict ans.
+  cs: |-
+    2. Mistryně švadleny nesmějí ke své práci zaměstnávat žádné krejčovské tovaryše {compagnons tailleurs}, ani mistři krejčí {maistres tailleurs} žádné švadlenské dívky {filles cousturières}; mistryně švadleny rovněž nesmějí šít žádné mužské oděvy {habits d'hommes}; bude jim však dovoleno šít šatičky {robbes} a všechny ostatní oděvy pro děti obojího pohlaví až do věku osmi let.
+- typ: odstavec
+  de: |-
+    3. Les maistres tailleurs n'auront aucune visite chez les maistresses cousturières ny les cousturières chez les maistres tailleurs.
+  cs: |-
+    3. Mistři krejčí nebudou mít žádné právo prohlídky {visite} u mistryň švadlen ani švadleny u mistrů krejčích.
+- typ: odstavec
+  de: |-
+    4. Après que le nombre des maistresses cousturières dont Sa Majesté veut que la communauté soit composée, aura esté une fois remply, aucune fille ou femme ne sera reçeue maistresse cousturière si elle n'a esté obligée en qualité d'apprentisse chez l'une des maistresses de la communauté pendant trois ans, et qu'après iceux expirés elle n'ayt encore servy deux ans chez quelqu'une des maistresses; après quoy elle pourra se presenter aux jurées pour, sy elle est de bonne vie et moeurs, estre admise à la maistrise en faisant un chef d'oeuvre tel qu'il luy sera ordonné.
+  cs: |-
+    4. Až bude jednou naplněn počet mistryň švadlen, z nichž má podle vůle Jeho Veličenstva cech {communauté} sestávat, nebude žádná dívka ani žena přijata za mistryni švadlenu, pokud nebyla tři roky smluvně zavázána jako učnice {apprentisse} u některé z mistryň cechu a pokud po jejich uplynutí nesloužila ještě dva roky u některé z mistryň; poté se bude moci přihlásit u přísežných {jurées}, aby byla, vede-li dobrý a mravný život, připuštěna k mistrovskému právu {maistrise} zhotovením takového mistrovského kusu {chef d'oeuvre}, jaký jí bude uložen.
+- typ: odstavec
+  de: |-
+    5. Le chef d'oeuvre sera donné par les jurez et sera fait en leur presence, en la maison de l'une d'entre elles, et aussy en la presence de quatre anciennes dudit
+  cs: |-
+    5. Mistrovský kus zadají přísežné {jurez} a bude zhotoven v jejich přítomnosti, v domě jedné z nich, a také v přítomnosti čtyř starších mistryň {anciennes} řečeného
+- typ: odstavec
+  de: |-
+    (1) Deux éditions des statuts : Baudry, 1678, in-4°; Vve Lotin, 1734, in-4°.
+  cs: |-
+    (1) Dvě vydání stanov: Baudry, 1678, in-4°; Vve Lotin, 1734, in-4°.
+- typ: odstavec
+  de: |-
+    Une autre édition de Paulus Dumesnil, Paris, 1734, in-4° de 24 pages, contient les 15 articles de la confrérie des couturières érigée en 1677, en l'église Saint-Gervais; elle est suivie des statuts de 1781 en 19 articles.
+  cs: |-
+    Jiné vydání, Paulus Dumesnil, Paříž, 1734, in-4° o 24 stranách, obsahuje 15 článků bratrstva švadlen zřízeného roku 1677 v kostele Saint-Gervais; za ním následují stanovy z roku 1781 o 19 článcích.
+- typ: odstavec
+  de: |-
+    (2) Chemisettes à grandes basques.
+  cs: |-
+    (2) Kabátky {chemisettes} s velkými šosy {basques}.
+poznamky:
+- n: 1
+  text: '„Corps de jupe“ – živůtek k běžným (domácím) šatům se sukní, na rozdíl od „corps de robe“, pevného šněrovaného živůtku slavnostních šatů, který spolu se sukní dvorských šatů (bas de robe) zůstal vyhrazen krejčím.'

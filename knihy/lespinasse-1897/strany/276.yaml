@@ -1,0 +1,66 @@
+id: '276'
+list: '276'
+strana: verso
+sken: 302
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de Paris pevent mettre en leurs chapiau xautre que noir, de quelconque couleur qu'il soit, soit camelins blans, pers, bièvre ou demie bièvre(1), et touz autres, excepté les noirs chapiaux, appareil raisonnable, necessaire et souffisant, et telle quantité comme il doit et peut appartenir selon mesure; et qui outre mesure en y mettra autrement que dit est, il paiera l'amende dessusdite et les chapiaux seront ars.
+  cs: |-
+    v Paříži smějí do svých klobouků {chapiaux} jiných než černých, ať jsou jakékoli barvy – ať bílé velbloudí {camelins blans}, modrošedé {pers}, bobří {bièvre} nebo polobobří {demie bièvre}(1) –, a do všech ostatních kromě černých klobouků dávat přiměřenou, potřebnou a dostatečnou přípravu {appareil}, a to v takovém množství, jaké má a může náležet podle míry; a kdo jí dá nad míru jinak, než je řečeno, zaplatí výše řečenou pokutu {amende} a klobouky budou spáleny.[^1]
+- typ: odstavec
+  de: |-
+    2. Item, les chapiaux noirs de aignelins auront leur appareil souffisant; c'est assavoir, à demi cent de chapiaux noirs, aura un quart de fleur tant seullement, du plus, plus, du moins, moins.
+  cs: |-
+    2. Item, černé klobouky z jehněčí vlny {aignelins} budou mít svou dostatečnou přípravu, totiž na půl sta černých klobouků bude jen čtvrtina „květu“ {fleur}; na víc klobouků víc, na méně méně.
+- typ: odstavec
+  de: |-
+    3. Item, que nuls chapelier marchanz ne puisse achater chapiaux de bièvre ne de feutre faiz hors de Paris, ne ne les reçoive devant qu'ils soient veuz par les mestres jurez du mestier, sus paine de quarante sols d'amende au Roy et dix sols à la confrarie du mestier.
+  cs: |-
+    3. Item, žádný kloboučník obchodník {chapelier marchanz} nesmí kupovat bobří ani plstěné {feutre} klobouky zhotovené mimo Paříž ani je přijímat, dokud je neprohlédnou přísežní mistři {mestres jurez} řemesla {mestier}, pod pokutou čtyřiceti sous {sols} králi a deseti sous bratrstvu {confrarie} řemesla.
+- typ: odstavec
+  de: |-
+    4. Item, lesdiz maistres auront pour leur paine, de chacun cent de chapiaus qu'il visiteront, douze deniers, et tant en paiera l'achateur comme le vendeur.
+  cs: |-
+    4. Item, řečení mistři {maistres} dostanou za svou námahu z každého sta klobouků, které prohlédnou {visiteront}, dvanáct denárů {deniers}, a stejně tolik zaplatí kupující jako prodávající.
+- typ: odstavec
+  de: |-
+    5. Item, que nuls ne nulle du mestier ne puist vendre, ne achater, ne faire chapiaux à Paris, où il ait poil de connins.
+  cs: |-
+    5. Item, nikdo z řemesla, muž ani žena, nesmí v Paříži prodávat, kupovat ani zhotovovat klobouky, v nichž je králičí srst {poil de connins}.
+- typ: odstavec
+  de: |-
+    6. Item, que nuls ne nulle du mestier ne puisse fourrer chapiaus quiex qu'il soient, dont la fourreure soit d'autel drap dedenz comme dehors, et le facent de tant de couleurs et de pièces comme il leur plera, sanz fraude; et soit ou tout viez ou tout neuf, pour plusieurs ordures que l'en yssent meittre, se ce n'est que aucuns baille les estofes pour fourrer son chapel pour son user, faire le peut à sa volenté, sanz fraude, en chapiaux de brodure ou de soye pour les riches hommes.
+  cs: |-
+    6. Item, nikdo z řemesla, muž ani žena, nesmí podšívat {fourrer} klobouky, ať jsou jakékoli, [jinak než tak,] aby podšívka {fourreure} byla z téhož sukna {drap} uvnitř jako navenek; a ať ji dělají z tolika barev a kusů, kolik se jim zlíbí, bez podvodu; a ať je buď celá stará, nebo celá nová, kvůli mnohému smetí, které se do nich obvykle dávalo.[^2] Ledaže by někdo dodal látky {estofes} na podšití svého klobouku pro vlastní potřebu – pak to smí [řemeslník] udělat podle jeho vůle, bez podvodu, u vyšívaných nebo hedvábných klobouků pro bohaté muže.
+- typ: odstavec
+  de: |-
+    7. Item, quiconques sera garde dudit mestier et il soit trouvé qu'il passe fauce euvre pour bonne, il l'amendera au Roy de vint sols parisis et à l'aumosne de la confrarie de cinq sols parisis.
+  cs: |-
+    7. Item, kdokoli bude strážcem {garde} řečeného řemesla a zjistí se, že pouští špatnou práci za dobrou, zaplatí pokutu dvacet pařížských sous {sols parisis} králi a pět pařížských sous almužně bratrstva.
+- typ: odstavec
+  de: |-
+    8. Item, requièrent lesdiz maistres et communauté dudit mestier, que les amendes contenues ou viez registre cy dessus escript soient doublées de cinq sols à diz sols, et que lesdiz maistres ayent, pour la paine et pour leur travail pour querir lesdites amendes et forfaitures faire venir, [six sols, et](2) au Roy notre sire, quatre solz.
+  cs: |-
+    8. Item, řečení mistři a společenství {communauté} řečeného řemesla žádají, aby pokuty obsažené ve starém registru výše zapsaném byly zdvojeny z pěti sous na deset sous a aby řečení mistři za námahu a za svou práci s vymáháním řečených pokut a propadlého zboží {forfaitures} dostali [šest sous a](2) král, náš pán, čtyři sous.
+- typ: odstavec
+  de: |-
+    9. Quiconques mesprendra ès articles dessusdiz ou en aucun d'iceuz, il sera à dix sols parisis d'amende, six sols au Roy et quatre sols ausdiz maistres..... Et nous, maistre J. Pacot, dessusdiz..... voulons et commandons, de par N. N. S. S. de la Court, que nuls ne soit si hardis desoresenavant que contre cest establissement aille ne face venir.
+  cs: |-
+    9. Kdokoli se proviní proti výše řečeným článkům nebo proti kterémukoli z nich, zaplatí pokutu deset pařížských sous, šest sous králi a čtyři sous řečeným mistrům..... A my, mistr J. Pacot, výše řečený..... chceme a přikazujeme jménem našich pánů ze soudního dvora (N. N. S. S. de la Court)[^3], aby se napříště nikdo neopovážil proti tomuto ustanovení {establissement} jednat ani dát jednat.
+- typ: odstavec
+  de: (1) Le bièvre était un petit animal semblable à la loutre et, comme elle, désignait aussi une couleur. Il fournissait une bonne fourrure très employée dans la chapellerie. On a donné son nom à la rivière «la Bièvre».
+  cs: (1) Bobr {bièvre} bylo malé zvíře podobné vydře a stejně jako ona označovalo také barvu. Poskytovalo dobrou kožešinu, v kloboučnictví {chapellerie} hojně užívanou. Podle něho dostala jméno říčka „Bièvre“.
+- typ: odstavec
+  de: (2) Mots omis dans le texte.
+  cs: (2) Slova v textu vynechaná.
+poznamky:
+- n: 1
+  text: 'Tisk má „chapiau xautre“ – zjevná tisková chyba za „chapiaux autre“; ponecháno podle tisku. Slovo „cha-|peliers“ rozdělené přes hranici stran je podle zásad edice celé na s. 275. „Camelins“ označuje barvu velbloudí srsti (či látku z ní, kamelot); mezi „camelins“ a „blans“ v tisku čárka není, mohou tedy jít i o dvě barvy („velbloudí, bílé“). „Pers“ je modrošedá až tmavomodrá barva. „Výše řečená pokuta“ odkazuje na pokutu, kterou výtah stanov neuvádí.'
+- n: 2
+  text: 'Článek je ve staré francouzštině nejasný: doslova „nesmí podšívat klobouky…, jejichž podšívka je z téhož sukna uvnitř jako navenek“. Editor (s. 273) jej vykládá jako příkaz podšívat týmž suknem uvnitř i navenek a jen celým starým nebo celým novým materiálem; podle toho je přeloženo. „Que l''en yssent meittre“ = „které se obvykle (soulait) dávaly“ – tj. podvodné vycpávky z odpadu.'
+- n: 3
+  text: 'Zkratka „N. N. S. S.“ = „noz seigneurs“ (naši páni); „la Court“ je patrně parlament (královský soudní dvůr).'

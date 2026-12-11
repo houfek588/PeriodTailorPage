@@ -1,0 +1,41 @@
+id: '428'
+list: '428'
+strana: verso
+sken: 454
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ne nus frepiers le prendre ne retenir, sur peine de vingt solz parisis d'amende à mondit Sgr, se ce n'estoit qu'il y eut dol ou fraude de par le maistre, dont il informeroit justice.
+  cs: |-
+    a žádný vetešník {frepiers} ho nesmí přijmout ani zadržet, pod pokutou {amende} dvaceti pařížských sou {solz parisis} mému řečenému pánu, ledaže by šlo o lest nebo podvod ze strany mistra {maistre}, o čemž by [pacholek] zpravil soud.
+- typ: odstavec
+  de: |-
+    11. Item, aucun frepier ne frepière ne pourra doresenavant ne souffrera partir aucuns de ses enffans ne de ses gens et seront tenus aller avec autres frepiers en marchandises qui soient ou achetées en leurs maisons ne ailleurs, jusques qu'ilz soient separez de père ou de mère, ou de maistre ou de maistresse, sur peine de vingt solz parisis d'amende à mondit Sgr le Duc.
+  cs: |-
+    11. Item, žádný vetešník ani vetešnice nesmí napříště dovolit, aby se kdokoli z jeho dětí nebo jeho lidí podílel {partir} s jinými vetešníky na zboží, ať je koupeno v jejich domech, nebo jinde, a [nesmějí] s nimi chodit [na nákupy], dokud se neoddělí od otce či matky nebo od mistra či mistrové, pod pokutou dvaceti pařížských sou mému řečenému pánu vévodovi.[^1]
+- typ: odstavec
+  de: |-
+    12. Item, aucun ne pourra ouvrer ne faire ouvrer, ne vendre chose qui soit ouvrée de nouvel, s'il n'est marchant et ouvrier passé et approuvé par les maistres dudit mestier et reçeu comme dessus est dit, sur peine de perdre les denrées qui seront trouvées en sa possession, et de vingt solz parisis d'amende à appliquer à mondit Sgr le Duc.
+  cs: |-
+    12. Item, nikdo nesmí pracovat ani dávat pracovat, ani prodávat věc nově zhotovenou, není-li kupcem a dělníkem {ouvrier} zkoušeným a schváleným mistry řečeného řemesla {mestier} a přijatým, jak bylo řečeno výše, pod trestem ztráty zboží, které se u něho najde, a pokuty dvaceti pařížských sou ve prospěch mého řečeného pána vévody.
+- typ: odstavec
+  de: |-
+    13. Item, et pource que aucunes manières de gens sont qui se dient haubanniers, qui sont gens dissoluz, dissolues et diffamées, ne leur chault quelle marchandise ilz vendent ne achectent, ne de qui, et n'ont pas esté ne sont tesmoingnez et appleigez ainsi qu'ils doivent avoir esté et qu'il est accoustumé de faire par les anciens registres, et si n'ont obey ne obeissent audit chamberier en aucune manière quant ils ont forfait ledit mestier; mais maintenant que la vertu du hautban est telle que on ne leur peut deffendre la vendicion, et achecter, ouvrer ne faire ouvrer, qui est chose de très grant deshonneur audit mestier et au prejudice du bien commun, ordonné est que doresenavant quant aucun frepier ou autre vouldra estre reçeu doresnavant touchant la frepperie, il informera le juge, maire ou procureur de mondit Sieur, se il est estagier ou herité en la Ville de Paris, preud'homme et souffisant de joyr et user dudit hauban, mestier et marchandise de freperie, et tel tesmoigné par lesdiz jurez de non y commectre faulseté, deception ou mauvaistié, en ce cas et non autrement, il sera reçeu à iceluy hauban en payant les devoirs accoustumés, et de ce en aura lettre de mondit Seigneur le Duc ou de ses commis pour luy (1).
+  cs: |-
+    13. Item, protože jsou jacísi lidé, kteří se nazývají haubanéry {haubanniers}, lidé prostopášní a prostopášné a pověsti špatné, jimž je lhostejné, jaké zboží prodávají či kupují a od koho, a kteří nebyli a nejsou dosvědčeni a zaručeni {appleigez}, jak by měli být a jak je podle starých rejstříků zvykem, a kteří neuposlechli a neposlouchají řečeného komořího {chamberier} nijak, když se proti řečenému řemeslu provinili; a protože nyní je moc haubanu {hautban} taková, že jim nelze zakázat prodávat, kupovat, pracovat ani dávat pracovat, což je řečenému řemeslu k veliké hanbě a obecnému dobru ke škodě: nařizuje se, že napříště, bude-li kterýkoli vetešník či kdokoli jiný chtít být přijat k vetešnictví {frepperie}, zpraví soudce, správce {maire} nebo prokurátora mého řečeného pána, zda je usedlý nebo má dědičný majetek ve městě Paříži, zda je poctivý a způsobilý požívat a užívat řečeného haubanu, řemesla a obchodu s veteší a zda o něm řečení přísežní {jurez} dosvědčí, že se v tom nedopustí falše, klamu ani nepravosti; v tom případě, a jinak ne, bude k tomuto haubanu přijat, zaplatí-li obvyklé poplatky, a dostane o tom list od mého řečeného pána vévody nebo od jeho zmocněnců místo něho (1).
+- typ: odstavec
+  de: |-
+    (1) Lettres patentes de Charles VII, datées de Villefranche, 18 juin 1441, contenant ces statuts, insérées et enregistrées par l'arrêt du 29 juillet suivant.
+  cs: |-
+    (1) Patentní listina {Lettres patentes} Karla VII. datovaná ve Villefranche 18. června 1441, obsahující tyto stanovy {statuts}, vložená do nálezu z 29. července téhož roku a jím zapsaná.
+- typ: odstavec
+  de: |-
+    1450, 27 mars. — Arrêt du Parlement portant que les fripiers ne pourront ouvrer de draps neufs au-dessus du prix de 12 sols parisis l'aune. (Table de Dupré, 1880¹⁰, fol. 337 v°.)
+  cs: |-
+    1450, 27. března. — Nález parlamentu {Arrêt du Parlement}, podle něhož vetešníci nesmějí zpracovávat nová sukna {draps} dražší než 12 pařížských sou za loket {aune}. (Table de Dupré, 1880¹⁰, fol. 337 v°.)
+poznamky:
+- n: 1
+  text: 'Znění článku je v tisku nejasné („ne pourra … ne souffrera partir aucuns de ses enffans ne de ses gens et seront tenus aller avec autres frepiers …“). „Partir“ tu znamená „dělit se, mít podíl“ (srov. čl. 4 „ne peut partir ou vendre … avec les compaignons de frepperie“); editor v úvodu (s. 422) shrnuje článek jako zákaz „nechat děti vzdalovat se z dílny dříve, než se oddělí od otce“. Překlad sleduje smysl zákazu samostatného společného obchodu dětí a čeledi s jinými vetešníky.'

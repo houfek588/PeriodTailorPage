@@ -1,0 +1,154 @@
+id: '614'
+list: '614'
+strana: verso
+sken: 640
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Louis, par la grace de Dieu, Roy de France et de Navarre..... Donné à Paris au mois de mars, l'an de grace mil six cens cinquante six et de nostre règne le treiziesme.
+  cs: |-
+    Ludvík, z Boží milosti král Francie a Navarry..... Dáno v Paříži v měsíci březnu léta Páně tisícího šestistého padesátého šestého a našeho panování třináctého.
+- typ: nadpis
+  uroven: 2
+  de: V. 1778, 16 janvier.
+  cs: V. 1778, 16. ledna.
+- typ: odstavec
+  de: |-
+    Ordonnance de police concernant les garçons gantiers, boursiers, ceinturiers.
+  cs: |-
+    Policejní nařízení {ordonnance de police} o tovaryších {garçons} rukavičkářů, vačkářů {boursiers} a výrobců opasků {ceinturiers}.
+- typ: odstavec
+  de: Arch. nat., Coll. Rondonneau, AD, XI, 19.
+  cs: Arch. nat., Coll. Rondonneau, AD, XI, 19.
+- typ: odstavec
+  de: |-
+    Avant la suppression des corps et communautés rétablis et créés par edit du mois d'aoust 1776, il avoit esté observé differents reglements..... lesquels seront exécutés:
+  cs: |-
+    Před zrušením sborů {corps} a cechů {communautés}, obnovených a zřízených ediktem {edit} z měsíce srpna 1776[^1], se dodržovaly různé řády..... které budou vykonávány:
+- typ: odstavec
+  de: |-
+    1. Tous les compagnons se feront inscrire au bureau dans la quinzaine avec le nom de leur maître, de Paris ou de province.
+  cs: |-
+    1. Všichni tovaryši {compagnons} se do čtrnácti dnů dají zapsat v úřadovně {bureau} se jménem svého mistra, ať pařížského, nebo z venkova.
+- typ: odstavec
+  de: |-
+    2. Le commis leur délivrera un livret où seront inscrits les sorties et les autres actes.
+  cs: |-
+    2. Úředník {commis} jim vydá pracovní knížku {livret}, do níž se budou zapisovat odchody a jiné úkony.
+- typ: odstavec
+  de: |-
+    3. A chaque sortie, le compagnon déclarera les conditions d'entrée chez son nouveau maître.
+  cs: |-
+    3. Při každém odchodu tovaryš ohlásí podmínky, za nichž nastupuje k novému mistrovi.
+- typ: odstavec
+  de: |-
+    4. Le compagnon ne pourra quitter son maître sans le prévenir un mois d'avance et sans faire certifier sur son livret qu'il a fini son temps.
+  cs: |-
+    4. Tovaryš nesmí opustit mistra, aniž by mu to oznámil měsíc předem a aniž by si dal do knížky potvrdit, že si odsloužil svou dobu.
+- typ: odstavec
+  de: |-
+    5. En cas de refus du maître, le compagnon le fera constater par les jurés.
+  cs: |-
+    5. Odmítne-li to mistr, dá to tovaryš zjistit přísežnými {jurés}.
+- typ: odstavec
+  de: |-
+    6. Un maître ne pourra garder le compagnon dont le livret ne sera pas en règle.
+  cs: |-
+    6. Mistr nesmí zaměstnávat tovaryše, jehož knížka nebude v pořádku.
+- typ: odstavec
+  de: |-
+    2. Et de tous les possesseurs de rentes par lettre alphabétique.
+  cs: |-
+    2. a [soupis] všech držitelů rent v abecedním pořádku.[^2]
+- typ: odstavec
+  de: |-
+    3. Il sera fait mention des contrats remboursés.
+  cs: |-
+    3. Zaznamenají se splacené smlouvy.
+- typ: odstavec
+  de: |-
+    4. Rôle de ceux qui payent le droit royal et autres deniers.
+  cs: |-
+    4. Seznam {rôle} těch, kdo platí královský poplatek a jiné peníze.
+- typ: odstavec
+  de: |-
+    5. Les gardes rendront leurs comptes chaque année.
+  cs: |-
+    5. Přísežní {gardes} budou každý rok skládat účty.
+- typ: odstavec
+  de: |-
+    6, 7. Le recouvrement de la capitation sera fait chez les deux gardes.
+  cs: |-
+    6, 7. Daň z hlavy {capitation} se bude vybírat u obou přísežných.
+- typ: odstavec
+  de: |-
+    8. Lorsqu'il y aura diminution ou augmentation des espèces, les gardes convoqueront six anciens.
+  cs: |-
+    8. Dojde-li ke snížení nebo zvýšení hodnoty mincí {espèces}, svolají přísežní šest starších mistrů.
+- typ: odstavec
+  de: |-
+    9. Tous les gants arrivant du dehors seront enregistrés au bureau.
+  cs: |-
+    9. Všechny rukavice přicházející zvenčí budou zapsány v úřadovně.
+- typ: odstavec
+  de: |-
+    10. Les droits accordés par le Roi seront écrits sur un tableau.
+  cs: |-
+    10. Poplatky povolené králem budou vypsány na tabuli.
+- typ: odstavec
+  de: |-
+    11. Droit domanial de 20 livres pour enregistrement des maîtrises.
+  cs: |-
+    11. Domaniální poplatek {droit domanial} 20 liber {livres} za zápis mistrovských práv.
+- typ: odstavec
+  de: |-
+    12. Brevet d'apprentissage porté à 24 livres.
+  cs: |-
+    12. Poplatek za učební smlouvu {brevet d'apprentissage} se zvyšuje na 24 liber.
+- typ: odstavec
+  de: |-
+    13. Les maîtres et gardes se porteront respect les uns aux autres.
+  cs: |-
+    13. Mistři a přísežní budou chovat úctu jedni k druhým.
+- typ: odstavec
+  de: |-
+    (Recueil des gantiers de 1743, p. 56. — Coll. Lamoignon, t. XXVI, fol. 637.)
+  cs: |-
+    (Recueil des gantiers de 1743, p. 56. — Coll. Lamoignon, t. XXVI, fol. 637.)
+- typ: odstavec
+  de: |-
+    1724, 25 avril. — Sentence contenant règlement en faveur des gantiers contre les peaussiers, prétendant qu'ils ne pouvaient en dehors d'eux faire des achats de cuir à la halle. (Coll. Lamoignon, t. XXVIII, fol. 66, d'après le recueil des statuts.)
+  cs: |-
+    1724, 25. dubna. — Rozhodnutí {sentence} obsahující řád ve prospěch rukavičkářů {gantiers} proti kůžařům {peaussiers}, kteří tvrdili, že [rukavičkáři] nesmějí bez nich nakupovat kůže v tržnici. (Coll. Lamoignon, t. XXVIII, fol. 66, d'après le recueil des statuts.)
+- typ: odstavec
+  de: |-
+    1726, 18 mai. — Arrêt du Parlement portant règlement entre les gantiers et les barbiers. (Ibid., fol. 613.)
+  cs: |-
+    1726, 18. května. — Nález parlamentu {arrêt du Parlement} upravující vztah mezi rukavičkáři a lazebníky {barbiers}. (Ibid., fol. 613.)
+- typ: odstavec
+  de: |-
+    1729, 26 juillet. — Arrêt du Conseil portant règlement entre les gantiers-parfumeurs et les éventaillistes. (Ibid., t. XXIX, fol. 597.)
+  cs: |-
+    1729, 26. července. — Nález rady {arrêt du Conseil} upravující vztah mezi rukavičkáři-voňavkáři {gantiers-parfumeurs} a vějířníky {éventaillistes}. (Ibid., t. XXIX, fol. 597.)
+- typ: odstavec
+  de: |-
+    1745, 16 juin. — Arrêt du Conseil d'État unissant seize offices d'inspecteurs des jurés à la communauté des gantiers-parfumeurs pour la somme de 32,000 livres. (Cf. ibid., t. XXXVI, fol. 532.)
+  cs: |-
+    1745, 16. června. — Nález Státní rady {arrêt du Conseil d'État}, kterým se šestnáct úřadů inspektorů přísežných {inspecteurs des jurés} připojuje k cechu rukavičkářů-voňavkářů za částku 32 000 liber. (Cf. ibid., t. XXXVI, fol. 532.)
+- typ: odstavec
+  de: |-
+    1749, 4 mai. — Arrêt du Conseil d'État contenant règlement en 19 articles, pour l'administration des deniers des gantiers-parfumeurs et la reddition des comptes de jurande. (Ibid., t. XXXIX, fol. 26.)
+  cs: |-
+    1749, 4. května. — Nález Státní rady obsahující řád o 19 článcích o správě peněz rukavičkářů-voňavkářů a o skládání účtů přísežnictva {jurande}. (Ibid., t. XXXIX, fol. 26.)
+- typ: odstavec
+  de: |-
+    1755, 3 février. — Arrêt du Parlement ordonnant à tous les messagers du dehors de déposer toutes les ganteries au bureau de la communauté des gantiers. (Arch. nat., Coll. Rondonneau, AD, XI, 19, impr.)
+  cs: |-
+    1755, 3. února. — Nález parlamentu nařizující všem poslům {messagers} přicházejícím zvenčí ukládat veškeré rukavičkářské zboží {ganteries} v úřadovně cechu rukavičkářů. (Arch. nat., Coll. Rondonneau, AD, XI, 19, impr.)
+poznamky:
+- n: 1
+  text: 'Tak v tisku („rétablis et créés“ se gramaticky vztahuje ke sborům a cechům); smysl je patrně „před zrušením starých cechů a před cechy obnovenými a zřízenými ediktem ze srpna 1776“ – Turgotův edikt z února 1776 cechy zrušil, edikt ze srpna 1776 je obnovil v nové podobě (rukavičkáři spojeni s vačkáři a výrobci opasků).'
+- n: 2
+  text: 'Články 2–13 usnesení rukavičkářů z 24. března 1719 a následující soupis aktů pokračují v poznámce (1) ze s. 613. Článek 2 navazuje na článek 1 („Bude sepsán soupis stvrzenek a listin cechu“), proto začíná malým písmenem.'

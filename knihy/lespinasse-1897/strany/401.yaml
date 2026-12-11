@@ -1,0 +1,57 @@
+id: '401'
+list: '401'
+strana: recto
+sken: 427
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XXVIII. BOURSIERS, TASSETIERS, CULOTTIERS.
+  cs: TITUL XXVIII. MĚŠŤÁCI, TAŠNÁŘI, KALHOTÁŘI.
+- typ: odstavec
+  de: |-
+    Coupé au 1 d'or à une gibecière d'azur, et au 2 d'azur à un brayer d'argent entourant une bourse d'or (1).
+  cs: |-
+    Dělený štít, v prvním zlatém poli modrá brašna {gibecière}, ve druhém modrém poli stříbrný kýlní pás {brayer} obtáčející zlatý měšec {bourse} (1).[^1]
+- typ: odstavec
+  de: |-
+    Les bourses ou sacs pendus à la ceinture et désignés sous différents noms étaient très en usage au moyen âge pour mettre des sceaux, de la monnaie, des papiers, des livres d'église, des objets de toilette. On les faisait en cuir ou en étoffes (2), velours, moquette ou serge, simples ou ornées de broderies.
+  cs: |-
+    Měšce {bourses} neboli váčky {sacs} zavěšené u pasu a označované různými jmény se ve středověku velmi užívaly k uložení pečetí, peněz, listin, modlitebních knih a toaletních potřeb. Zhotovovaly se z kůže nebo z látek (2), ze sametu {velours}, mokety {moquette} nebo serže {serge}, prosté nebo zdobené výšivkou.
+- typ: odstavec
+  de: |-
+    Les boursiers occupent un titre dans le Livre d'Étienne Boileau, ouvriers de bourses, brayers ou culottes et autres objets en cuir de cerf, cheval, truie; des brayers en mouton et en vache; le tout en cuir bien corroyé et doublé de part en part. Le métier valait 16 deniers et dépendait du maître des sueurs ou cordonniers, représentant du grand chambellan (3). Dans la Taille de Paris de 1292, on trouve quarante-cinq maîtres boursiers, nombre important qui prouve la grande vogue de ce commerce.
+  cs: |-
+    Měšťáci {boursiers} mají v Livre des Métiers Étienna Boileaua vlastní titul: zhotovují měšce, brayery neboli kalhoty {brayers ou culottes} a jiné předměty z jelenice, koňské a svinské kůže a brayery ze skopovice a hovězí kůže, to vše z dobře vydělané kůže {cuir corroyé} a podšité skrz naskrz. Řemeslo se kupovalo za 16 denárů {deniers} a podléhalo mistru ševců {sueurs ou cordonniers}, zástupci velkého komořího (3). V pařížském daňovém soupisu (Taille) z roku 1292 nacházíme čtyřicet pět mistrů vačkářů, což je značný počet, který dokazuje velkou oblibu tohoto zboží.
+- typ: odstavec
+  de: |-
+    Le prévôt Jehan Loncle renouvelle leurs règlements par lettres du 24 février 1323. Ils déclarent faire des bourses de lièvre et chevrotin fourrées de mouton, des bourses de mouton fourrées de lièvre, des gibecières de lièvre étoffées en belle soie, objets de grand luxe confectionnés avec un art merveilleux, ornés de perles et de pierreries, rappelant le travail des chapelières d'orfroi et des tisserandes de soie. Parmi les vingt maîtres approuvant les statuts, on cite des merciers et des femmes, représentants des métiers de broderie à l'aiguille. Les dorelotiers fournissaient des rubans de fil spéciaux pour employer sur les ouvrages de cuir (4).
+  cs: |-
+    Prévôt Jehan Loncle obnovil jejich řády listinou z 24. února 1323. Uvádějí v ní, že zhotovují měšce ze zaječí kožky a kůzlečiny {chevrotin} podšité skopovicí {mouton}, měšce ze skopovice podšité zaječinou a brašny ze zaječí kožky vypravené krásným hedvábím – předměty velkého přepychu, zhotovované s podivuhodným uměním, zdobené perlami a drahokamy, připomínající práci výrobkyň čelenek ze zlaté výšivky {chapelières d'orfroi} a tkadlen hedvábí. Mezi dvaceti mistry, kteří stanovy schválili, jsou uvedeni kramáři {merciers} a ženy, zástupkyně řemesel vyšívání jehlou. Výrobci stužek {dorelotiers} dodávali zvláštní nitěné stuhy, které se používaly na koženém zboží (4).
+- typ: odstavec
+  de: |-
+    Ils se trouvaient ainsi en rapport avec une série de métiers similaires, empiétant les uns sur les autres, se modifiant ou disparaissant selon les circonstances. Cependant, sous le nom de boursier-colletier, la communauté s'est toujours maintenue, depuis ses premiers statuts remontant à Étienne Boileau jusqu'aux derniers, rendus en 1750.
+  cs: |-
+    Byli tak ve styku s řadou podobných řemesel, která si navzájem zasahovala do práce a podle okolností se proměňovala nebo zanikala. Pod názvem vačkáři-koletáři {boursier-colletier} se však cech {communauté} udržel po celou dobu, od prvních stanov sahajících až k Étiennu Boileauovi po poslední, vydané roku 1750.
+- typ: odstavec
+  de: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 546. Comme on le verra, le métier fit successivement toute une série d'objets en cuirs. Le brayer, tout différent des anciennes braies, est devenu un bandage pour les hernies. (Trévoux.)
+  cs: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 546. Jak uvidíme, řemeslo postupně zhotovovalo celou řadu předmětů z kůže. Brayer, zcela odlišný od dávných braies (spodků), se stal kýlním pásem. (Trévoux.)
+- typ: odstavec
+  de: |-
+    (2) «Marsupia sive bursas de corio, cervino, ovino, etc.» (Jean de Garlande.)
+  cs: |-
+    (2) „Marsupia sive bursas de corio, cervino, ovino etc.“ [měšce čili váčky z kůže jelení, ovčí atd.] (Jan Garlandský.)
+- typ: odstavec
+  de: (3) Titre LXXVII, p. 166.
+  cs: (3) Titul LXXVII, s. 166.
+- typ: odstavec
+  de: |-
+    (4) Voir ci-dessus, Tissutiers de soie, titre I, p. 12; statuts de 1327, art. 6.
+  cs: |-
+    (4) Viz výše Hedvábníci a stužkaři {tissutiers de soie}, titul I, s. 12; stanovy z roku 1327, čl. 6.
+poznamky:
+- n: 1
+  text: 'Pod nadpisem titulu je vyobrazen erb cechu (v datech edice bez výřezu). Na vyobrazení je štít ve skutečnosti polcený (svisle dělený): vpravo heraldicky (vlevo při pohledu) zlaté pole s modrou brašnou, vlevo heraldicky modré pole se stříbrným pásem, který se vine kolem zlatého měšce se šňůrkou; blason editora však říká „coupé“ (dělený vodorovně). Brayer je zde kýlní pás (bandáž na kýlu), který vačkáři zhotovovali; ve středověkém Livre des Métiers znamená brayer kožené spodky či kalhoty. Měšťák = výrobce měšců (ne „měšťan“); tassetier = tašnář, výrobce tašek (tassettes) nošených u pasu.'

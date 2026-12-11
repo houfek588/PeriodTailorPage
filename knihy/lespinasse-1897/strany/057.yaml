@@ -1,0 +1,59 @@
+id: '057'
+list: '57'
+strana: recto
+sken: 83
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: III. 1447, 23 janvier.
+  cs: III. 1447, 23. ledna.
+- typ: odstavec
+  de: |-
+    Lettres du prévôt de Paris contenant 4 articles pour les tisserands de linge.
+  cs: |-
+    Listina pařížského prévôta {prévôt de Paris} obsahující 4 články pro tkalce lněného zboží {tisserands de linge}.[^1]
+- typ: odstavec
+  de: Coll. Lamoignon, t. IV, fol. 322 (1).
+  cs: Coll. Lamoignon, t. IV, fol. 322 (1).
+- typ: odstavec
+  de: |-
+    A touz ceulx qui ces presentes lettres verront, Jacques d'Estouteville, garde de la prevosté de Paris..... En augmentant lesdites anciennes ordonnances (2), avons ordonné, en la presence des dessus nommez, les poins et articles qui s'ensuivent :
+  cs: |-
+    Všem, kdo tento list uvidí, Jacques d'Estouteville, správce pařížského prévôtství {garde de la prevosté de Paris}… Rozšiřujíce řečená stará nařízení {ordonnances} (2), nařídili jsme v přítomnosti výše jmenovaných tyto body a články:
+- typ: odstavec
+  de: |-
+    1. Premièrement, que ung chascun qui doresenavant sera reçeu et passé maistre oudit mestier et tesmoigné souffisant par les jurés d'icelluy par devant nous ou nostre lieutenant et nos successeurs, sera tenu de bailler bons pleiges et caucion suffisant jusques à la somme de xxx livres parisis, comme l'en a accoustumé à faire en icellui mestier, pour avoir, allencontre d'iceulx pleiges, des faultes et mesprentures que pourroient et pourront faire commectre oudit mestier aucun d'iceulx tisserans, pour ce que à plusieurs desditz tisserans l'en a autreffois baillé plusieurs toilles, fil et ouvraige dudit mestier, qui puis les emportoient, vendoient ou engagoient, et n'en pouvoit l'en avoir restitution. Pareillement bailleront caucion jusques à ladicte somme de xxx livres parisis ceulx joyssans dudit mestier qui n'auront baillé ladicte caucion.
+  cs: |-
+    1. Předně, každý, kdo bude napříště přijat a povýšen na mistra {maistre} řečeného řemesla {mestier} a koho přísežní {jurés} tohoto řemesla před námi nebo naším zástupcem {lieutenant} a našimi nástupci osvědčí jako způsobilého, je povinen dát dobré ručitele {pleiges} a dostatečnou kauci {caucion} až do výše xxx pařížských liber {livres parisis}, jak je v tomto řemesle zvykem, aby se bylo možno u těchto ručitelů hojit za chyby a provinění {mesprentures}, jichž by se kterýkoli z těchto tkalců v řečeném řemesle mohl dopustit; neboť několika z řečených tkalců byla dříve svěřena četná plátna, příze a výrobky řečeného řemesla a oni je pak odnášeli, prodávali nebo zastavovali a nebylo možno dosáhnout jejich navrácení. Stejně tak dají kauci až do řečené výše xxx pařížských liber ti, kdo řemeslo již provozují a řečenou kauci dosud nedali.
+- typ: odstavec
+  de: |-
+    2. Item, que nul dudit mestier ne pourra ouvrer ne besongner d'icelui mestier de tisserans, quant au faict de tistre, depuis Pasques jusques à la Saint Remy, deppuis cinq heures du matin, et laisseront l'ouvrer à sept heures du soir, sur peine de six sols parisis d'amende, dont lesdits jurés auront le tiers pour la peine qu'ils ont à garder ledit mestier.
+  cs: |-
+    2. Dále, nikdo z řečeného řemesla nesmí v tomto tkalcovském řemesle, pokud jde o tkaní, pracovat od Velikonoc do svátku svatého Remigia [dříve než] od pěti hodin ráno a práci ukončí v sedm hodin večer, pod pokutou {amende} šesti pařížských sou {sols parisis}, z nichž řečení přísežní dostanou třetinu za námahu, kterou mají se střežením řečeného řemesla.[^2]
+- typ: odstavec
+  de: |-
+    3. Item, pour ce que le temps de present l'en a accoustumé faire et fait l'en plus de deliés ouvraiges dudit mestier que l'en souloit faire ou temps passé, pour quoy les laines ne peuvent servyr à iceulx deliés ouvraiges faire dehors Paris et en lieux ou l'en euvre d'autres laines, qui est ou très grant prejudice dudit mestier, vitupère et deshonneur des bons ouvriers d'iceluy et contre l'interest des bourgois et habitans de cestedicte ville, si avons ordonné que jusques à deux ans les maistres et ouvriers dudit mestier de tisserans de linge pourront ouvrer et besongner dudit mestier en ceste dicte Ville de Paris, en laine de fil, se bon leur semble, comme ils faisoient en laines de laines (3), et comme en autres bonnes villes de ce royaulme l'en fait et à l'en accoustumé faire, sans pour ce encourir en dangier de justice,
+  cs: |-
+    3. Dále, protože se v nynější době v řečeném řemesle obvykle dělá a dělá se více jemných výrobků, než se dělávalo v minulosti, a proto „vlny“ {laines} nemohou sloužit k výrobě těchto jemných výrobků mimo Paříž a v místech, kde se zpracovávají jiné „vlny“, což je k velmi velké škodě řečeného řemesla, k potupě a zneuctění jeho dobrých dělníků {ouvriers} a proti zájmu měšťanů a obyvatel tohoto řečeného města, nařídili jsme, že po dva roky mohou mistři a dělníci řečeného řemesla tkalců lněného zboží v tomto řečeném městě Paříži pracovat a dělat v řečeném řemesle ve „vlně z příze“ {laine de fil}, uznají-li to za dobré, jako to dělali ve „vlnách z vlny“ {laines de laines} (3) a jak se to dělá a je zvykem dělat v jiných dobrých městech tohoto království, aniž by se tím vystavili soudnímu postihu,[^3]
+- typ: odstavec
+  de: |-
+    (1) Copie d'après le premier Livre vert vieil et le Livre des Métiers de la Chambre des Comptes, disparus.
+  cs: |-
+    (1) Opis podle prvního Livre vert vieil a podle Livre des Métiers de la Chambre des Comptes, které se nedochovaly.
+- typ: odstavec
+  de: |-
+    (2) Requête des tisserands de linge, au nombre de soixante-deux, invoquant leurs anciens statuts du 13 juin 1378 et demandant l'homologation d'un nouveau texte.
+  cs: |-
+    (2) Žádost tkalců lněného zboží, v počtu šedesáti dvou, kteří se odvolávají na své staré stanovy {statuts} z 13. června 1378 a žádají o schválení {homologation} nového znění.
+- typ: odstavec
+  de: (3) C'est-à-dire, tisser des toiles et des draps.
+  cs: (3) Tj. tkát plátna i sukna.
+poznamky:
+- n: 1
+  text: 'Listina je datována „le lundy XXIIIe jour du mois de janvier, l’an de grace mil quatre cens quarante six“ (s. 58), tj. podle tehdejšího letopočtu začínajícího Velikonocemi 1446, podle nového stylu 1447.'
+- n: 2
+  text: 'Svátek svatého Remigia (Saint Remy) připadá na 1. října; letní pracovní doba tedy platila od Velikonoc do začátku října. Slovo „dříve než“ doplněno podle smyslu (originál uvádí jen „od pěti hodin ráno“).'
+- n: 3
+  text: 'Výraz „laines“ tu zřejmě označuje přízi a tkaninu obecně; „laine de fil“ a „laines de laines“ editor v pozn. (3) vykládá tak, že tkalci směli tkát plátna i sukna. Podle úvodu (s. 53) jim bylo výjimečně dovoleno po dva roky tkát vlněnou přízi. Smysl věty je v originálu nejasný; překlad drží doslovné znění.'

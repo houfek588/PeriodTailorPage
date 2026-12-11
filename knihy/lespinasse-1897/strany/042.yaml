@@ -1,0 +1,52 @@
+id: '042'
+list: '42'
+strana: verso
+sken: 68
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sans être constituées en métier, comparaissent dans une convention avec les tisserands, datée de 1304(1); il devait convenir aux ouvriers en fils de chanvre et de laine de chercher un point d'appui commun pour se soutenir. Ces règlements présentent les clauses ordinaires aux communautés qui se constituent : maintien des maîtres en exercice, inscription de leurs noms au Châtelet dans la quinzaine de la publication des ordonnances, apprentissage de quatre ans, chef-d'œuvre en fils de laine et de lin, durée de la journée de travail, deux gardes jurés, faculté de vendre des fils avant la teinture.
+  cs: |-
+    aniž by byly ustaveny jako řemeslo, vystupují v dohodě s tkalci z roku 1304(1); řemeslníkům zpracujícím konopné a vlněné nitě se zřejmě hodilo hledat společnou oporu, aby se navzájem podpořili. Tyto předpisy obsahují ustanovení obvyklá u cechů {communautés}, které se teprve ustavují: ponechání mistrů, kteří řemeslo již provozují, zápis jejich jmen u Châteletu do čtrnácti dnů od vyhlášení nařízení {ordonnances}, čtyřleté učení {apprentissage}, mistrovský kus {chef-d'œuvre} z vlněných a lněných nití, délku pracovního dne, dva přísežné strážce {gardes jurés} a možnost prodávat nitě před barvením.
+- typ: odstavec
+  de: |-
+    L'édit de 1581 range ensemble, à la fin des petits métiers, tous les filandiers sous la rubrique de « retordeurs de layne, fil et soye(2) ». Mais il n'existe plus de texte de leurs statuts. Bien plus tard, en 1645(3), un arrêt permet aux lingères et teinturiers de vendre des fils blancs et écrus, en conséquence de la réunion des retordeurs de fil avec les teinturiers. C'est la seule allusion à cette petite communauté qui a dû subsister jusqu'à cette date et n'est plus citée à l'occasion des offices ou des métiers laissés libres en 1776.
+  cs: |-
+    Edikt {édit} z roku 1581 řadí na konci drobných řemesel všechny přadláky {filandiers} společně pod označení „retordeurs de layne, fil et soye“ (soukači vlny, nití a hedvábí)(2). Text jejich stanov se však už nedochoval. Mnohem později, roku 1645(3), povoluje nález {arrêt} švadlenám prádla {lingères} a barvířům {teinturiers} prodávat bílé a režné nitě v důsledku spojení soukačů nití s barvíři. Je to jediná zmínka o tomto malém cechu, který musel přetrvat až do té doby a už se neuvádí ani v souvislosti s úřady {offices}, ani mezi řemesly, která byla roku 1776 ponechána volná.
+- typ: nadpis
+  uroven: 2
+  de: I. 1320, 31 octobre.
+  cs: I. 1320, 31. října.
+- typ: odstavec
+  de: Lettres du prévôt de Paris contenant les statuts des filandiers, en 13 articles(4).
+  cs: Listina pařížského prévôta {prévôt de Paris} obsahující stanovy {statuts} přadláků o 13 článcích(4).
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 16 v°. — Ms. Delamare, fr. 11709, fol. 39. Arch. nat., ms. Châtelet, KK, 1336, fol. 5 v°. Coll. Lamoignon, t. I, fol. 434. — Coll. Delamare, fr. 21794, fol. 192.
+  cs: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 16 v°. — Ms. Delamare, fr. 11709, fol. 39. Arch. nat., ms. Châtelet, KK, 1336, fol. 5 v°. Coll. Lamoignon, t. I, fol. 434. — Coll. Delamare, fr. 21794, fol. 192.
+- typ: odstavec
+  de: |-
+    A touz ceux qui ces lettres verront, Gile Haquin, garde de la prevosté de Paris, salut. Saichent tuit que nous, par l'acort et assentement de tout le commun des fillandriers et fillandières de la Ville de Paris, avons ordené les poins et articles en ycel mestier ci desous esclarciz :
+  cs: |-
+    Všem, kdo tento list uvidí, Gile Haquin, správce pařížského prévôtství {garde de la prevosté}, pozdrav. Vězte všichni, že jsme se svolením a souhlasem veškeré obce přadláků a přadlen {fillandriers et fillandières} města Paříže nařídili v tomto řemesle body a články níže vyložené:
+- typ: odstavec
+  de: 1. Premièrement, que nus ne nulle dudit mestier dores en avant ne puisse
+  cs: 1. Předně, že nikdo z řečeného řemesla, muž ani žena, nesmí odnynějška
+- typ: odstavec
+  de: (1) Voir, ci-dessous, cette pièce annexée aux statuts de 1320.
+  cs: (1) Viz níže tuto listinu připojenou ke stanovám z roku 1320.
+- typ: odstavec
+  de: (2) Métiers de Paris, t. I, p. 94.
+  cs: (2) Métiers de Paris, sv. I, s. 94.
+- typ: odstavec
+  de: (3) Voir ci-dessous, titre V, « Lingères ».
+  cs: (3) Viz níže titul V, „Lingères“ (Švadleny prádla).
+- typ: odstavec
+  de: |-
+    (4) 1304, 21 mai. — Lettres sur les filaresses et tisserands de laine : « Philippe, par la grace de Dieu, Roy de France, au prevost de Paris, salut. Comme ou registre du Chastelet de Paris il soit contenu que, du commun assentement des peigneresses et des fileresses de laine, il fu ordené que nul ne praigne laine a filler a autre poys que au nostre, c'est assavoir, trois livres et un quarteron, et quiconques la prendroit a autre, il paieroit cinq sols d'amende a Nous, et cil qui le baudra dix sols. Et oy le content sur ce meu de nouvel entre les dictes pingneresses et fileresses de Paris, d'une part, et les tisserans de Paris, d'autre, nostre Court, pour le commun proufit, ait ordené et fait faire avec ledit pois ancien poys seingniés souz nostre seing a la fleur de lys, c'est assavoir, l'un d'une livre et l'autre de trois livres, et que toutes ces trois manières de poys soient triplez et fait trois foiz, desquels les dictes femmes auront les uns, et les tisserans les autres, et les tiers demourront au Chastellet a Paris. Nous te mandons et commendons que tu les trois manières de poys dessusdiz faces maintenir et garder, si comme dessus est dit, et fai de par Nous commander et publier que l'en use tant seulement, et de nul autre, sur la paine dessus dicte. Donné à Paris le jeudi après Penthecoste, l'an de grace mil trois cens quatre. » (Bibl. nat., fr. 24069, fol. 197 v°; fr. 11709, fol. 82 v°. — Arch. nat., KK, 1336, fol. 123. — Coll. Lamoignon, t. I, fol. 370.)
+  cs: |-
+    (4) 1304, 21. května. — Listina o přadlenách {filaresses} a tkalcích vlny: „Filip, z Boží milosti král Francie, pařížskému prévôtovi pozdrav. Poněvadž je v registru pařížského Châteletu zapsáno, že se společným souhlasem česaček a přadlen vlny {peigneresses et fileresses de laine} bylo nařízeno, aby nikdo nebral vlnu k předení na jinou váhu {poys} než na naši, totiž tři libry a čtvrtku {quarteron}, a kdo by ji vzal na jinou, zaplatí Nám pět sou pokuty a ten, kdo ji vydá, deset sou; a poněvadž náš soud {Court}, když vyslechl spor, který v té věci nově vznikl mezi řečenými česačkami a přadlenami z Paříže na jedné straně a pařížskými tkalci na straně druhé, pro obecný prospěch nařídil a dal vedle řečené staré váhy zhotovit závaží označená naší značkou s liliemi, totiž jedno o jedné libře a druhé o třech librách, a [nařídil], aby všechny tyto tři druhy závaží byly ztrojeny a zhotoveny třikrát, přičemž jedny dostanou řečené ženy, druhé tkalci a třetí zůstanou v Châteletu v Paříži: přikazujeme ti a nařizujeme, abys výše řečené tři druhy závaží dal zachovávat a dodržovat, jak výše řečeno, a abys naším jménem dal nařídit a vyhlásit, aby se užívalo jedině jich a žádných jiných, pod výše řečenou pokutou. Dáno v Paříži ve čtvrtek po Letnicích léta Páně tisícího třístého čtvrtého.“ (Bibl. nat., fr. 24069, fol. 197 v°; fr. 11709, fol. 82 v°. — Arch. nat., KK, 1336, fol. 123. — Coll. Lamoignon, t. I, fol. 370.)

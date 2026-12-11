@@ -1,0 +1,50 @@
+id: '133'
+list: '133'
+strana: recto
+sken: 159
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XI. DRAPIERS-TISSERANDS DE LAINES.
+  cs: TITUL XI. SOUKENÍCI A TKALCI VLNY.
+- typ: odstavec
+  de: |-
+    D'or à cinq pièces de drap, d'azur, de gueules, d'argent, de sable et de sinople posées en pile l'une sur l'autre, surmontées d'une aune de sable, marquée d'argent, couchée en chef(1).
+  cs: |-
+    Ve zlatém štítě pět kusů sukna {pièces de drap} – modrý, červený, stříbrný, černý a zelený – položených v hranici na sobě, nad nimi v hlavě štítu položený černý loket {aune} se stříbrným dělením (1).[^1]
+- typ: odstavec
+  de: |-
+    L'industrie et le commerce des lainages ont formé dans Paris une association très ancienne et très puissante, divisée en deux branches. La première, instituée sous le nom de confreria draperiorum et attribuée, selon la tradition, à une charte de Louis VII datée de 1188(2), se compose de marchands de draps qui, avec les merciers et autres négociants de la Hanse parisienne, contribuent à la célébrité de la future capitale de la France.
+  cs: |-
+    Výroba vlněných látek a obchod s nimi vytvořily v Paříži velmi staré a velmi mocné sdružení, rozdělené na dvě větve. První, založená pod názvem confreria draperiorum a podle tradice odvozovaná od listiny Ludvíka VII. z roku 1188 (2), sestává z obchodníků se suknem {marchands de draps}, kteří spolu s galanterníky {merciers} a jinými kupci pařížské Hanzy {Hanse parisienne}[^2] přispívají ke slávě budoucího hlavního města Francie.
+- typ: odstavec
+  de: |-
+    La deuxième comprend les tisserands de lange ou de laine qui ont des statuts très détaillés au titre L du Livre des Métiers et paraissent posséder, au XIIIe siècle, une situation prépondérante parmi les gens de métier. Nous verrons pendant assez longtemps ces deux états de marchands et fabricants se suivre côte à côte avec des textes de statuts différents pour la confrérie des drapiers et le métier des tisserands. Un acte presque contemporain du Livre des Métiers, rendu par le prévôt Renaut Barbou, en avril 1270, présente un règlement des prix de façon des diverses espèces de drap. Les parties, c'est-à-dire les drapiers et les tisserands, choisirent quatre délégués pour établir les prix, qui furent ainsi fixés : en hiver, de la Saint-Rémi à la mi-carême, de 16 à 24 sols; en été, 15 sols en moyenne, selon la qualité. On cite «les raiés, marbrés, estanfors, camelins blancs, bruns et rayés, les draps unis». Ceux qui tissaient à plus bas prix ou qui acceptaient le payement en nature, au lieu de «deniers secs», étaient condamnés à l'amende. Le fil de laine devait être employé tel qu'il était livré. La communauté, administrée par un grand maître et quatre jurés élus chaque année, se composait des tisserands de laine appelés «menus maistres», auxquels les drapiers faisaient «faire leurs euvres», distinction d'ailleurs très claire, les uns exécutant les commandes des bourgeois ou des marchands, les
+  cs: |-
+    Druhá zahrnuje tkalce vlněného sukna neboli vlny {tisserands de lange ou de laine}, kteří mají velmi podrobné stanovy {statuts} v titulu L Livre des Métiers a zdá se, že ve 13. století zaujímali mezi řemeslníky přední postavení. Po dosti dlouhou dobu uvidíme, jak tyto dva stavy, kupci a výrobci, kráčejí bok po boku s odlišnými stanovami pro bratrstvo {confrérie} soukeníků {drapiers} a pro řemeslo {métier} tkalců. Listina téměř současná s Livre des Métiers, vydaná prévôtem Renautem Barbou v dubnu 1270, obsahuje sazebník mezd za zhotovení {prix de façon} různých druhů sukna {drap}. Strany, totiž soukeníci a tkalci, zvolily čtyři zástupce, aby mzdy stanovili, a ty byly určeny takto: v zimě, od svatého Remigia do středopostí[^3], 16 až 24 sou {sols}; v létě průměrně 15 sou, podle jakosti. Uvádějí se „pruhovaná, mramorovaná, estanfory {estanfors}, bílé, hnědé a pruhované kamelíny {camelins}[^4], jednobarevná sukna“. Kdo tkal za nižší cenu nebo přijímal platbu v naturáliích místo „hotových peněz“ {deniers secs}, byl potrestán pokutou {amende}. Vlněnou přízi bylo nutno zpracovat tak, jak byla dodána. Cech {communauté}, spravovaný velmistrem {grand maître} a čtyřmi přísežnými {jurés} volenými každý rok, se skládal z tkalců vlny zvaných „drobní mistři“ {menus maistres}, jimž soukeníci dávali „dělat svá díla“ – rozdíl ostatně velmi zřetelný: jedni vyřizovali zakázky měšťanů nebo kupců,
+- typ: odstavec
+  de: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 481; — Blasons, t. XXIII, fol. 512.
+  cs: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 481; — Blasons, t. XXIII, fol. 512.
+- typ: odstavec
+  de: |-
+    En outre, les drapiers, le premier des six Corps, avaient pour armoiries : d'azur, à un navire d'argent flottant sur une mer de même, à bannière de France, un œil en chef, suivant la délibération arrêtée entre les six Corps, le 25 juillet 1629. (Voir Métiers de Paris, Merciers, t. II, p. 240.)
+  cs: |-
+    Kromě toho měli soukeníci jako první z Šesti sborů {six Corps} tento erb: v modrém štítě stříbrná loď plující na stříbrném moři s praporem Francie, v hlavě štítu oko, podle usnesení přijatého mezi Šesti sbory 25. července 1629. (Viz Métiers de Paris, Merciers, t. II, p. 240.)
+- typ: odstavec
+  de: |-
+    (2) Voir le préambule des statuts de 1362, ci-dessous, pièce III.
+  cs: |-
+    (2) Viz preambuli stanov z roku 1362 níže, listina III.
+poznamky:
+- n: 1
+  text: Nad erbem je v tisku vyobrazen štít s pěti na sobě složenými kusy sukna a vodorovně položeným loketním měřítkem v hlavě štítu (barvy naznačeny heraldickým šrafováním). Výřez obrázku edice nemá.
+- n: 2
+  text: Hanse parisienne – pařížská Hanza, sdružení kupců „po vodě“ (marchands de l'eau), z něhož vzešla pařížská městská správa (prévôt des marchands).
+- n: 3
+  text: Svatý Remigius (Saint-Rémi) – 1. října; středopostí (mi-carême) – čtvrtek třetího postního týdne. Rozlišení zimní a letní sazby souviselo s délkou pracovního dne.
+- n: 4
+  text: Estanfort – sukno původně ze Stamfordu v Anglii (později napodobované ve Flandrech a ve Francii); camelin – kamelín, levná látka napodobující tkaninu z velbloudí či kozí srsti.

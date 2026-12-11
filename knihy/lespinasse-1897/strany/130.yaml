@@ -1,0 +1,59 @@
+id: '130'
+list: '130'
+strana: verso
+sken: 156
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    d'être teintes. — 37. Précautions contre les draps mal teints. — 38. Visite et marque des draps. — 41. Draps amenés dans les foires.
+  cs: |-
+    barvením přezkoušejí. — 37. Opatření proti špatně obarveným suknům {draps}. — 38. Prohlídka {Visite} a značení suken. — 41. Sukna přivážená na trhy {foires}.
+- typ: odstavec
+  de: |-
+    44. Police des maîtres et apprentis teinturiers. Apprentissage de quatre ans, compagnonnage de trois ans. — 45 à 50. Brevet d'apprentissage enregistré, chef-d'œuvre, etc. — 51. Maîtrise des teinturiers.
+  cs: |-
+    44. Řád pro mistry {maîtres} a učně {apprentis} barvíře. Učení {Apprentissage} čtyři roky, tovaryšská služba {compagnonnage} tři roky. — 45–50. Zapsaná učební smlouva {Brevet d'apprentissage}, mistrovský kus {chef-d'œuvre} atd. — 51. Mistrovství {Maîtrise} barvířů.
+- typ: odstavec
+  de: |-
+    51 à 53. Le nom du maître sera mis sur chaque pièce. Défense de tirer les draps blancs ou teints; d'employer d'autres graisses que le saindoux de porc. — 54. Les maîtres travaillant à façon ne pourront mettre les draps en gage. — 55-56. Les outils ne pourront être saisis. Transcription des règlements. — 57-59. Les jurés se réuniront les premiers lundis de chaque mois et convoqueront les maîtres pour les affaires. Application des amendes, une moitié au Roi et l'autre aux jurés et aux pauvres. Les gardes et jurés seront assistés par les officiers de police.
+  cs: |-
+    51–53. Na každý kus [sukna] se vyznačí jméno mistra. Zákaz natahovat bílá i obarvená sukna[^1] a používat jiný tuk než vepřové sádlo. — 54. Mistři, kteří pracují ve mzdě {à façon}, nesmějí sukna zastavovat. — 55–56. Nástroje nesmějí být zabaveny {saisis}. Opis předpisů. — 57–59. Přísežní {jurés} se budou scházet každé první pondělí v měsíci a budou svolávat mistry k projednání záležitostí. Rozdělení pokut {amendes}: polovina králi, druhá polovina přísežným a chudým. Strážcům a přísežným {gardes et jurés} budou pomáhat policejní úředníci.
+- typ: odstavec
+  de: |-
+    «Louis, par la grace de Dieu...... Désirant remedier aux abus, Nous aurions ordonné aux maitres et gardes de la marchandise de draperie de nostre bonne Ville de Paris d'en rechercher les moyens et Nous les proposer, à quoy ayant satisfait par les articles en forme de statuts et règlements qu'ils ont dressez, Nous les avons par ces presentes approuvés... Donné à Saint Germain en Laye, au mois d'aoust, l'an de grace 1669.»
+  cs: |-
+    „Ludvík, z Boží milosti… Přejíce si napravit zlořády, nařídili jsme mistrům a strážcům soukenického obchodu {marchandise de draperie} našeho dobrého města Paříže, aby vyhledali prostředky k tomu a předložili Nám je; když tomu vyhověli články v podobě stanov a řádů, které sepsali, schválili jsme je tímto listem… Dáno v Saint-Germain-en-Laye v měsíci srpnu léta Páně 1669.“
+- typ: odstavec
+  de: |-
+    1669, août. — Règlement en forme de statuts pour les teinturiers en soie, laine et fil, et lettres patentes de Louis XIV qui les confirment. Statuts en 98 articles s'appliquant à toutes les villes du royaume, exposant toutes les couleurs de teintures. (Coll. Lamoignon, t. XV, fol. 596 à 633.)
+  cs: |-
+    1669, srpen. — Řád v podobě stanov {statuts} pro barvíře hedvábí, vlny a nití a patentní listina {lettres patentes} Ludvíka XIV., která je potvrzuje. Stanovy o 98 článcích platí pro všechna města království a vykládají všechny barvířské barvy. (Coll. Lamoignon, t. XV, fol. 596 à 633.)
+- typ: nadpis
+  uroven: 2
+  de: X. 1679, décembre.
+  cs: X. 1679, prosinec.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Louis XIV confirmant les statuts des teinturiers de petit teint.
+  cs: |-
+    Patentní listina Ludvíka XIV., která potvrzuje stanovy barvířů netrvalých barev {teinturiers de petit teint}.
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 20e vol. de Louis XIV, X1a 8674, fol. 336. — Coll. Lamoignon, t. XVI, fol. 968.
+  cs: |-
+    Arch. nat., Ordonn., 20e vol. de Louis XIV, X1a 8674, fol. 336. — Coll. Lamoignon, t. XVI, fol. 968.
+- typ: odstavec
+  de: |-
+    Louis, par la grace de Dieu, Roy de France et de Navarre, à tous presens et avenir, salut. Nos bien amez les maistres teinturiers du petit teint de galle, couperose, bois-inde, escorce d'aulne, bresil, oseille et moulée, de nostre bonne Ville de Paris, Nous ont très humblement fait remonstrer que les teinturiers d'estoffes de laines appellés bon teint ayant voulu faire saisir des marchandises teintes en moulées sur les exposants, par sentence en forme de reglement de nostre prevosté de Paris du dix sept novembre 1383, rendu avec le substitut de nostre procureur general, sur l'avis des teinturiers de bon teint, des jurez tisserands, foulons, chapelliers.... et des marchans drappiers, les exposans auroient esté maintenus en la teinture de moulée; et comme dans la suite les maistresses entreprenoient les unes sur les autres, par l'article quatre vingt dix neuf de l'ordonnance du Roy Charles neuviesme du mois de janvier 1560, il auroit esté ordonné que tous marchans artisans et gens de mestier pourroient faire arrester leurs statuts et ordonnances, et icelles faire imprimer après qu'elles auroient esté autorisées par le mesme Roy; en execution de laquelle ordonnance, le quatorze febvrier 1574, le mesme Roy auroit accordé aux exposans des lettres patentes en forme de commission addressantes au prevost de Paris et au substitut de nostre procureur general, pour informer et donner leur advis sur le dit art et mestier et sur les statuts adressés par les exposans, de manière qu'après avoir pris l'advis des marchans
+  cs: |-
+    Ludvík, z Boží milosti král Francie a Navarry, všem nynějším i budoucím pozdrav. Naši milí mistři barvíři netrvalých barev z duběnek {galle}, skalice {couperose}, kampeškového dřeva {bois-inde}, olšové kůry {escorce d'aulne}, brazilského dřeva {bresil}, šťovíku {oseille} a brusného kalu {moulée}[^2] v našem dobrém městě Paříži Nám velmi pokorně předložili, že když barvíři vlněných látek, zvaní barvíři trvalých barev {bon teint}, chtěli dát žadatelům {exposants} zabavit zboží obarvené brusným kalem, byli žadatelé rozsudkem {sentence} našeho pařížského prévôtství {prevosté de Paris} ze sedmnáctého listopadu 1383, vydaným v podobě řádu za účasti zástupce našeho generálního prokurátora po vyslechnutí dobrozdání barvířů trvalých barev, přísežných {jurez} tkalců {tisserands}, valchářů {foulons}, kloboučníků {chapelliers}… a soukenických kupců {marchans drappiers}, zachováni při barvení brusným kalem. A protože později jednotlivá mistrovství zasahovala jedno do druhého[^3], bylo článkem devadesát devět nařízení krále Karla IX. z ledna 1560 ustanoveno, že všichni kupci, řemeslníci a lidé řemesel mohou dát schválit své stanovy {statuts} a řády a vytisknout je poté, co je tentýž král potvrdí. K provedení tohoto nařízení udělil tentýž král čtrnáctého února 1574 žadatelům patentní listinu v podobě pověření, určenou pařížskému prévôtovi a zástupci našeho generálního prokurátora, aby provedli šetření a podali své dobrozdání o řečeném umění a řemesle {mestier} a o stanovách předložených žadateli, takže když si vyžádali dobrozdání kupců
+poznamky:
+- n: 1
+  text: Tirer (les draps) – natahovat sukno na rámech (rames), aby se uměle prodloužilo či rozšířilo; sukno pak po namočení sráželo, proto bylo natahování předpisy zakazováno.
+- n: 2
+  text: Barviva netrvalého barvení – duběnky (galle) a zelená skalice (couperose, síran železnatý) dávaly s tříslovinami černou; bois-inde = kampeškové dřevo (Haematoxylum campechianum), bresil = brazilské (fernambukové) dřevo na červenou. Moulée – černý kal z brusných kamenů nožířů (směs železitého prachu, pískovce a vody), užívaný k levnému černému barvení; podle něj se barvířům netrvalých barev říkalo i „teinturiers de moulée“.
+- n: 3
+  text: V tisku „les maistresses“ – zřejmě ve smyslu „maîtrises“ (mistrovství, tj. jednotlivá řemesla), která si navzájem zasahovala do oborů.

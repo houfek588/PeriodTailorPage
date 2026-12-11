@@ -1,0 +1,61 @@
+id: '268'
+list: '268'
+strana: verso
+sken: 294
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Sa Majesté, soit qu'ils travaillent dans les lieux privilégiés de Paris ou ailleurs, ny par des maitres des autres villes et lieux du royaume, à peine de confiscation et de trois cens livres d'amende.
+  cs: |-
+    Jeho Veličenstva, ať pracují na výsadních místech {lieux privilégiés} Paříže, nebo jinde, ani mistrům z jiných měst a míst království, pod trestem zabavení {confiscation} a pokuty {amende} tři sta liber {livres}.
+- typ: odstavec
+  de: |-
+    3. Ne pourront aussi lesdits maitres bonnetiers au tricot acheter ny faire venir des bas et autres ouvrages faits au mestier des autres villes et lieux du royaume, non plus que des pays etrangers, à peine de confiscation des marchandises de bonnetterie faites au mestier qui se trouveront chez eux sans la marque d'un maitre ou d'un privilegié faiseur de bas au mestier de Paris, à peine aussy de trois cens livres d'amende et de tenir leurs boutiques fermées pendant trois mois.
+  cs: |-
+    3. Řečení mistři čepičáři-pletaři {maitres bonnetiers au tricot} rovněž nesmějí kupovat ani si dávat přivážet punčochy {bas} a jiné výrobky zhotovené na stávku {mestier} z jiných měst a míst království ani z cizích zemí, pod trestem zabavení pleteného zboží ze stávku {marchandises de bonnetterie}, které se u nich najde bez značky {marque} některého mistra nebo výsadního punčocháře na stávku {faiseur de bas au mestier} z Paříže, a rovněž pod pokutou tři sta liber a uzavřením krámů na tři měsíce.
+- typ: odstavec
+  de: |-
+    4. Ne pourront lesdits maistres bonnetiers au tricot avoir chez eux des bas et autres marchandises de bonneterie faites au mestier marquées d'une autre marque que celle d'un des maistres ou privilegiés de Paris, sous les peines cy dessus, à moins que lesdites marchandises n'appartinsent à des marchands bonnetiers et n'eussent esté données par eux à fouler et apprester aux maistres bonnetiers des fauxbourgs, et que ces marchandises ensemble les noms des marchands ou autres qui les auront données à fouler et apprester ne soient escrits sur le registre que lesdits maistres bonnetiers des fauxbourgs doivent tenir suivant la sentence du lieutenant general de police du dix janvier mil six cent quatre vingt dix huit.
+  cs: |-
+    4. Řečení mistři čepičáři-pletaři nesmějí mít u sebe punčochy a jiné pletené zboží ze stávku označené jinou značkou než značkou některého z pařížských mistrů nebo výsadních [výrobců], pod výše uvedenými tresty, ledaže by toto zboží patřilo kupcům čepičářům {marchands bonnetiers} a ti by je mistrům čepičářům z předměstí dali k valchování {fouler} a úpravě {apprester} a toto zboží spolu se jmény kupců nebo jiných osob, které je daly valchovat a upravit, by bylo zapsáno v rejstříku, který mají řečení mistři čepičáři z předměstí vést podle rozhodnutí generálního policejního lieutenanta {lieutenant general de police} z desátého ledna tisícího šestistého devadesátého osmého.[^1]
+- typ: odstavec
+  de: |-
+    5. Les marchands bonnetiers de Paris pourront apprester chez eux et faire apprester par des marchands de leur corps et communauté les bas et autres marchandises de bonneterie de leur commerce.
+  cs: |-
+    5. Pařížští kupci čepičáři mohou u sebe upravovat a dávat upravovat kupcům ze svého sboru {corps} a cechu {communauté} punčochy a jiné pletené zboží, jímž obchodují.
+- typ: odstavec
+  de: |-
+    6. Les maitres faiseurs de bas au mestier pourront apprester chez eux et faire apprester par des maitres de leur communauté des bas et autres ouvrages de leur fabrique.
+  cs: |-
+    6. Mistři punčocháři na stávku mohou u sebe upravovat a dávat upravovat mistrům svého cechu punčochy a jiné výrobky vlastní výroby.
+- typ: odstavec
+  de: |-
+    7. Les maitres bonnetiers au tricot des fauxbourgs pourront fouler et apprester les bas et autres marchandises de bonneterie qui leur seront données à apprester par les marchands bonnetiers et par les maitres faiseurs de bas au mestier ou autres, dont ils tiendront registre suivant ladite sentence du dix janvier 1698, au fur et à mesure que lesdites marchandises et bonneterie leur seront données à apprester.
+  cs: |-
+    7. Mistři čepičáři-pletaři z předměstí mohou valchovat a upravovat punčochy a jiné pletené zboží, které jim k úpravě dají kupci čepičáři, mistři punčocháři na stávku nebo jiní; povedou o tom rejstřík podle řečeného rozhodnutí z 10. ledna 1698, průběžně tak, jak jim bude řečené zboží a pletené zboží dáváno k úpravě.
+- typ: odstavec
+  de: |-
+    8. Et seront au surplus ledit arrest du Conseil du trente mars 1700, portant règlement pour la fabrique des marchandises et bonneterie au mestier, ensemble ledit arrest du Parlement de Paris du sept aoust 1674, portant règlement pour le commerce dans Paris des marchandises de bonneterie au tricot, executés selon leur forme et teneur.
+  cs: |-
+    8. Ve všem ostatním se bude postupovat podle řečeného nálezu královské rady {arrest du Conseil} z třicátého března 1700, který upravuje výrobu zboží a pleteného zboží na stávku, a spolu s ním podle řečeného nálezu pařížského parlamentu {arrest du Parlement} ze sedmého srpna 1674, který upravuje obchod s pleteným zbožím z ruční výroby {bonneterie au tricot} v Paříži, a to podle jejich formy a znění.
+- typ: odstavec
+  de: |-
+    9. Les maitres et gardes des marchands bonnetiers feront quatre visites au moins par an chez les maitres bonnetiers au tricot des fauxbourgs et chez les maitres faiseurs de bas au mestier, ensemble chez les ouvriers faiseurs de bas au mestier non maitres travaillant dans des lieux privilégiés, assistés d'un juré de la la communauté des maitres bonnetiers au tricot et d'un juré de la communauté des maitres faiseurs de bas au mestier, qu'ils manderont à cet effet pour y faire saisir et arrester les marchandises de bonneterie, tant au tricot qu'au mestier, les mestiers et les instruments servant à l'appret et foulage des bas qu'ils trouveront en contravention au present arrest et auxdits reglements, et en poursuivre le jugement suivant lesdits arrest et règlement par devant ledit lieutenant general de police.
+  cs: |-
+    9. Mistři a přísežní {maitres et gardes} kupců čepičářů vykonají nejméně čtyři prohlídky {visites} ročně u mistrů čepičářů-pletařů na předměstích a u mistrů punčochářů na stávku, a rovněž u punčochářů na stávku, kteří nejsou mistry a pracují na výsadních místech, za asistence jednoho přísežného {juré} z cechu mistrů čepičářů-pletařů a jednoho přísežného z cechu mistrů punčochářů na stávku, které si k tomu přivolají, aby tam dali zadržet a obstavit pletené zboží, ruční i ze stávku, stávky a nástroje sloužící k úpravě a valchování punčoch, které najdou v rozporu s tímto nálezem a s řečenými předpisy, a aby o tom vymáhali rozsudek podle řečeného nálezu a předpisu před řečeným generálním policejním lieutenantem.
+- typ: odstavec
+  de: |-
+    10. Pourront encore lesdits maitres et gardes marchands bonnetiers faire seuls des visites extraordinaires chez les marchands de leur corps, chez lesdits maitres bonnetiers des fauxbourgs et chez les maitres et ouvriers non maitres faiseurs de bas au mestier, sur les avis qui leur seront donnés des contraventions qui pourroient se commettre contre le present arrest et contre lesdits règlements, après neantmoins avoir obtenu permission dudit sieur lieutenant general de police pour faire lesdites visites extraordinaires.
+  cs: |-
+    10. Řečení mistři a přísežní kupců čepičářů mohou dále sami konat mimořádné prohlídky u kupců svého sboru, u řečených mistrů čepičářů z předměstí a u mistrů i nemistrů punčochářů na stávku, kdykoli dostanou zprávu o přestupcích, jichž by se někdo mohl dopustit proti tomuto nálezu a řečeným předpisům, ovšem až poté, co k těmto mimořádným prohlídkám dostanou svolení řečeného pana generálního policejního lieutenanta.
+- typ: odstavec
+  de: |-
+    11. Ne pourront les jurés de la communauté des maitres faiseurs de bas au mestier faire seuls aucunes visites chez les maitres bonnetiers au tricot des fauxbourgs, et seront
+  cs: |-
+    11. Přísežní cechu mistrů punčochářů na stávku nesmějí sami konat žádné prohlídky u mistrů čepičářů-pletařů z předměstí a budou
+poznamky:
+- n: 1
+  text: 'Valchování (foulage) a úprava (apprêt) pleteného zboží: vlněné punčochy a čepice se po upletení valchovaly, aby zhoustly, a pak se vypínaly na dřevěné formy a lisovaly. V čl. 9 má tisk zdvojené „de la la communauté“ (na zlomu řádku); v originále ponecháno.'

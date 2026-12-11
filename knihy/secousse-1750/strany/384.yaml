@@ -1,0 +1,37 @@
+id: '384'
+list: '384'
+strana: verso
+sken: 409
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Statuts pour les Tailleurs de la Ville de Troyes.
+  cs: (a) Stanovy pro krejčí města Troyes.
+- typ: odstavec
+  de: CHARLES VI. à Paris, au mois de Mai 1400.
+  cs: Karel VI. V Paříži, v květnu 1400.
+- typ: odstavec
+  de: |-
+    CHARLES, &c. Savoir faisons à tous présens & avenir, Nous avoir veues les Lettres de Nicolas Vigier, Lieutenant de nostre amé & féal Chevalier Loys Seigneur de Thignonville, Bailly de Troyes, contenant la forme qui s'ensuit.
+  cs: |-
+    Karel atd. Všem přítomným i budoucím oznamujeme, že jsme viděli listinu {Lettres} Nicolase Vigiera, zástupce {Lieutenant} našeho milého a věrného rytíře Loyse, pána z Thignonville, bailliho {Bailly} v Troyes, v tomto znění:
+- typ: odstavec
+  de: |-
+    A Tous ceulx qui ces Lettres verront. Nicolas Vigier, Lieutenant de Noble homme Loys de Thignonville, Chevalier, Bailli de Troyes: Salut. Savoir faisons que le jour de la date de ces présentes, se sont comparus par devant Nous, en présence
+  cs: |-
+    Všem, kdo tuto listinu uvidí, Nicolas Vigier, zástupce urozeného muže Loyse de Thignonville, rytíře, bailliho v Troyes: pozdrav. Oznamujeme, že v den, jímž je tato listina datována, se před námi dostavili, v přítomnosti
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: (a) Trésor des Chartres, Registre 156. P. VIIˣˣ VI. (146.)
+  cs: (a) Trésor des Chartres, Registre 156. P. VIIˣˣ VI. (146.)
+- typ: odstavec
+  de: |-
+    Il y a dans ces Lettres des noms d'habillemens, & des termes du métier de Tailleur, sur lesquels on n'a pû rien trouver.
+  cs: |-
+    V této listině se vyskytují názvy oděvů a výrazy krejčovského {Tailleur} řemesla {métier}, o nichž se nepodařilo nic zjistit.
+poznamky: []

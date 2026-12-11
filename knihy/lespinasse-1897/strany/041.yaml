@@ -1,0 +1,72 @@
+id: '041'
+list: '41'
+strana: recto
+sken: 67
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    4 tisserands de linge et 26 cordiers, chiffres notoirement incomplets et qui n'ont d'intérêt que pour signaler des métiers existant à la fin du XIIIe siècle et s'accordant entièrement avec nos statuts.
+  cs: |-
+    4 tkalce prádla {tisserands de linge} a 26 provazníků {cordiers} – čísla zjevně neúplná, která mají význam jen potud, že dokládají řemesla existující na konci 13. století a plně se shodují s našimi stanovami.
+- typ: odstavec
+  de: |-
+    L'année 1485 fut une année de renouvellement de statuts pour les métiers des toiles et fils : le 20 août, lettres patentes accordant 6 articles aux lingères; le 3 septembre, lettres du prévôt de Paris contenant 9 articles pour les liniers; le 3 octobre, sentence du même prévôt prescrivant la distinction entre tisserands de toile et tisserands de laine ou de drap. Il y avait évidemment, de la part des gens de métier, une initiative qui disparaît dès le XVIe siècle.
+  cs: |-
+    Rok 1485 byl pro řemesla pláten a nití rokem obnovy stanov {statuts}: 20. srpna patentní listina {lettres patentes}, která švadlenám prádla {lingères} udělila 6 článků; 3. září listina pařížského prévôta {prévôt de Paris} obsahující 9 článků pro lnáře {liniers}; 3. října rozhodnutí {sentence} téhož prévôta, které nařizovalo rozlišovat tkalce plátna a tkalce vlny nebo sukna {drap}. Řemeslníci tu zjevně projevovali vlastní iniciativu, která od 16. století mizí.
+- typ: odstavec
+  de: |-
+    Les arrivages de lin et de chanvre diminuent progressivement; la vente même des toiles cesse d'être le monopole des anciens métiers, et les communautés autrefois indépendantes perdent, par suite des charges financières qui les accablent, le peu de prestige qu'elles possédaient encore.
+  cs: |-
+    Dovoz lnu a konopí postupně klesá; ani prodej pláten už není monopolem starých řemesel a cechy {communautés}, kdysi nezávislé, ztrácejí kvůli finančním břemenům, která je tíží, i tu trochu vážnosti, kterou ještě měly.
+- typ: odstavec
+  de: |-
+    Dans les époques modernes, le commerce des toiles a pris une immense extension. Les toiles des Indes orientales, en coton, blanches, bleues ou imprimées; les toiles de Hollande, aussi en coton et surtout en lin, remarquables par leur finesse et leur blancheur; les toiles d'Angleterre, moins satisfaisantes, ainsi que celles d'Allemagne et de Suisse, ont cependant fait de grands progrès. Les toiles des Flandres appelées linge ouvré ont donné les plus beaux résultats pour le fini du tissage et la perfection du dessin; c'est le vrai pays du lin. En France, on a fabriqué des toiles dans les provinces de Picardie, Anjou, Bretagne, Normandie et Champagne(1).
+  cs: |-
+    V novější době nabyl obchod s plátny {toiles} nesmírného rozsahu. Plátna z Východní Indie, bavlněná, bílá, modrá nebo potištěná; plátna holandská, rovněž z bavlny, ale hlavně ze lnu, pozoruhodná svou jemností a bělostí; i plátna anglická, méně uspokojivá, stejně jako německá a švýcarská, přesto učinila velký pokrok. Flanderská plátna zvaná „linge ouvré“ (vzorované prádlo) dosáhla nejkrásnějších výsledků v dokonalosti tkaní i vzoru; Flandry jsou pravou zemí lnu. Ve Francii se plátna vyráběla v provinciích Pikardii, Anjou, Bretani, Normandii a Champagni(1).
+- typ: odstavec
+  de: |-
+    L'industrie du tissage nécessitant de prime abord le filage des matières textiles, il s'est formé dans Paris, à l'époque d'indépendance ouvrière du XIIIe siècle, presque autant de communautés de filaresses qu'il y avait de matières, et principalement pour la soie, la laine, le lin et le chanvre, les métaux, or, argent et cuivre. Il y a presque autant d'espèces de fils qu'il y a d'étoffes, ce qui détermina chaque industrie à s'approprier entièrement les procédés de filage et à employer les ouvriers dans les filatures spéciales.
+  cs: |-
+    Protože tkaní předpokládá nejprve spřádání textilních surovin, vzniklo v Paříži v době nezávislosti řemesel ve 13. století téměř tolik cechů přadlen {filaresses}, kolik bylo surovin, především pro hedvábí, vlnu, len a konopí a pro kovy – zlato, stříbro a měď. Druhů nití je téměř tolik jako druhů látek, a proto si každé odvětví zcela osvojilo postupy předení a zaměstnávalo dělníky ve vlastních přádelnách.
+- typ: odstavec
+  de: |-
+    On appelait filandiers les dévideurs et retordeurs de fils de lin et de chanvre, comme on appelait filaresses les ouvrières faisant subir aux soies la même préparation. Le Livre des Métiers n'a pas de titre pour les filandiers, mais leur nom paraît dans une liste des métiers exemptés du guet(2) et dans la Taille de 1292 qui porte cinq maîtres.
+  cs: |-
+    Přadláky {filandiers} se nazývali ti, kdo navíjeli {dévideurs} a soukali {retordeurs} lněné a konopné nitě, tak jako se přadlenami nazývaly dělnice, které stejným způsobem upravovaly hedvábí. Livre des Métiers nemá pro přadláky žádný titul, jejich jméno se však objevuje v seznamu řemesel osvobozených od noční stráže {guet}(2) a v daňovém soupisu Taille z roku 1292, který uvádí pět mistrů.
+- typ: odstavec
+  de: |-
+    Leurs premiers statuts sont du prévôt Giles Haquin, en 1320. On y remarque un apprentissage de quatre ans, un chiffre fixé à 10 livres pour prix de maîtrise et pour amende de toute infraction, deux jurés pour la surveillance du métier. Il était interdit de mélanger le lin et le chanvre dans le même fil, de faire le dessus des pelotes meilleur que le dedans et de vendre par les rues toute sorte de fils non vérifiés par les jurés avant la teinture.
+  cs: |-
+    Jejich první stanovy vydal prévôt Giles Haquin roku 1320. Stanoví čtyřleté učení {apprentissage}, částku 10 liber {livres}[^1] jako cenu mistrovského práva {maîtrise} i jako pokutu {amende} za jakýkoli přestupek a dva přísežné {jurés} k dohledu nad řemeslem. Bylo zakázáno mísit len a konopí v téže niti, dělat povrch klubek lepší než vnitřek a prodávat po ulicích jakékoli nitě, které přísežní před barvením nezkontrolovali.
+- typ: odstavec
+  de: |-
+    Ces statuts furent confirmés en 1350; puis le métier, déjà fort médiocre, cesse d'avoir une existence régulière. En 1420, on voit la mention d'un métier de teinturier de fil et toiles à filandiers(3), certains filandiers jouissant peut-être de la maîtrise du tissage. Dans les Bannières parisiennes de 1467, on cite les teinturiers de toiles « les pigneux et tordeux de laines(4) » qui se rapprochent de nos métiers.
+  cs: |-
+    Tyto stanovy byly potvrzeny roku 1350; potom řemeslo, už tak velmi nevýznamné, přestává mít řádnou existenci. Roku 1420 se objevuje zmínka o řemesle barvíře {teinturier} nití a pláten pro přadláky(3), protože někteří přadláci měli snad i mistrovské právo v tkalcovství. Pařížské Bannières z roku 1467 uvádějí u barvířů pláten „les pigneux et tordeux de laines“ (česače a skrucovače vlny)(4), kteří mají k našim řemeslům blízko.
+- typ: odstavec
+  de: |-
+    Par lettres du 27 mars 1493, des ouvriers reçoivent, sous le nom de retordeurs de fil et de laine, des statuts où ils se reconnaissent les successeurs des filandiers. Les filaresses de laine,
+  cs: |-
+    Listinou z 27. března 1493 dostávají řemeslníci pod názvem soukači nití a vlny {retordeurs de fil et de laine} stanovy, v nichž se hlásí za nástupce přadláků. Přadleny vlny {filaresses de laine},
+- typ: odstavec
+  de: |-
+    (1) Voir, pour plus de détails, l'exposé de Savary, Dict. du Commerce, au mot « toiles ».
+  cs: |-
+    (1) Podrobněji viz Savaryho výklad, Dict. du Commerce, heslo „toiles“.
+- typ: odstavec
+  de: (2) Pièce sans date, de la fin du XIIIe siècle, ms. Lamare, fr. 11709, fol. 143.
+  cs: (2) Nedatovaná listina z konce 13. století, ms. Lamare, fr. 11709, fol. 143.
+- typ: odstavec
+  de: |-
+    (3) La mention seule existe et est portée ci-dessous au titre des teinturiers. Ces statuts de 1420 sont isolés et ne concernent qu'une spécialité insignifiante qui dut fusionner en 1542 avec les teinturiers de soie.
+  cs: |-
+    (3) Existuje pouze zmínka, uvedená níže u titulu barvířů. Tyto stanovy z roku 1420 stojí osamoceně a týkají se jen bezvýznamné specializace, která roku 1542 musela splynout s barvíři hedvábí.
+- typ: odstavec
+  de: (4) Métiers de Paris, t. I, p. 53.
+  cs: (4) Métiers de Paris, sv. I, s. 53.
+poznamky:
+- n: 1
+  text: 'Tak v tisku (10 livres). Stanovy z roku 1320 (níže, [[043|s. 43]], články 6 a 8 v poznámce editora a čl. 12) však uvádějí jako cenu mistrovského práva 6 sou králi a 4 sou mistrům, tedy celkem 10 sou, a pokuty 5 a 10 sou; jde patrně o přehlédnutí editora (livres místo sols).'

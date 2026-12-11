@@ -1,0 +1,56 @@
+id: '184'
+list: '184'
+strana: verso
+sken: 210
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    2. Item, il est ordené que nul ne pourra ouvrer en chambre reposte en sa meson, de tailler ne drecier nul garnement, s'il ne le fet en l'establie de l'ouvroer, desouz a la veue du peuple.
+  cs: |-
+    2. Dále se ustanovuje, že nikdo nesmí ve svém domě ve skryté komoře {chambre reposte} pracovat, stříhat ani upravovat {drecier} žádný kus oděvu {garnement}, nedělá-li to na ponku {establie} své dílny {ouvroer}, dole na očích lidu.
+- typ: odstavec
+  de: |-
+    3. Item, il est ordené que nus ne poura ouvrer a jour de dyemanche ne a jour de feste que commun de ville doie foirier, se ce n'est contre les hautes festes ennieux comme Pasques, Penthecoste, la Mi-Aoust, la Touzsainz, Noel, la Chandeleur.
+  cs: |-
+    3. Dále se ustanovuje, že nikdo nesmí pracovat v neděli ani o svátku, který má obec města světit {foirier}, leda před vysokými výročními svátky {hautes festes ennieux}[^1], jako jsou Velikonoce, Letnice, Nanebevzetí Panny Marie {la Mi-Aoust}, Všech svatých, Vánoce a Hromnice.
+- typ: odstavec
+  de: |-
+    4. Item, il est ordené que nuls ferpiers ne s'entremete de taillier de neuf, ne li tailleur de tailler garnemenz viez, ainz se tendra du tout li ferpier à la ferperie ou au mestier de la taillerie, et li tailleres du tout au mestier de la taillerie. Et s'il estoit ainssi que aucun mespreisist en aucune des choses desus dites, il paiera dix souls parisis d'amende, desquieuls li Rois en aura huit souls et ceuls qui garderont le mestier de par le Roy en auront deus souls por leur peine, et se il i avoit amende qui fust desous dix sols, li juré en auront douze deniers et le Roy le remanant.
+  cs: |-
+    4. Dále se ustanovuje, že žádný vetešník {ferpiers} se nesmí plést do stříhání nového a krejčí {tailleur} do stříhání starých kusů oděvu, nýbrž vetešník se bude držet buď zcela vetešnictví {ferperie}, nebo krejčovského řemesla {mestier de la taillerie}, a krejčí zcela krejčovského řemesla. A kdyby se snad někdo v některé z výše uvedených věcí provinil, zaplatí pokutu deset pařížských sou {souls parisis}, z nichž král dostane osm sou a ti, kdo budou jménem krále dohlížet na řemeslo, dostanou za svou námahu dvě sou; a kdyby byla pokuta nižší než deset sou, dostanou z ní přísežní {juré} dvanáct denárů a král zbytek.
+- typ: odstavec
+  de: |-
+    5. Item, il aura ou dit mestier trois hommes establiz, c'est assavoir un deça les pons, un en la Cité, et l'autre dela les pons, qui seront establiz de par le prevost de Paris pour garder les choses, en la maniere desus dite, lesquieux six preudeshommes ou huit du mestier esliront et les presenteront au prevost de Paris ou à son commandement, qui recevra les seremenz de ceulz qui garderont bien et loyalment le dit mestier pour le proufit commun. Et le prevost de Paris les pourra oster et remuer toutes les foiz que il verra qu'il ne seront proufitables au commun de la ville. Ce fu fet et ordené l'an de grace mil deux cens quatre vingt et treize, le lundi après les Brandons.
+  cs: |-
+    5. Dále budou v uvedeném řemesle ustanoveni tři muži, totiž jeden na této straně mostů, jeden v Cité a třetí za mosty[^2], které ustanoví pařížský prévôt, aby výše uvedeným způsobem dohlíželi na [tyto] věci; zvolí je šest nebo osm počestných mužů {preudeshommes} z řemesla a předvedou je pařížskému prévôtovi nebo tomu, koho k tomu určí, a ten přijme přísahu těch, kdo budou na uvedené řemeslo k obecnému prospěchu dobře a věrně dohlížet. A pařížský prévôt je bude moci sesadit a vyměnit, kdykoli uzná, že nejsou obci města ku prospěchu. Stalo se a ustanoveno léta Páně tisícího dvoustého devadesátého třetího, v pondělí po neděli Brandons.[^3]
+- typ: nadpis
+  uroven: 2
+  de: III. 1358, septembre.
+  cs: III. 1358, září.
+- typ: odstavec
+  de: Lettres patentes de Charles, régent de France, pour les couturiers doubletiers, tailleurs d'habits.
+  cs: Patentní listina {lettres patentes} Karla, regenta Francie, pro šiče-kabátcáře {couturiers doubletiers}, krejčí oděvů {tailleurs d'habits}.
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 273. — Ordonn. des Rois de France, t. III, p. 262. Coll. Lamoignon, t. II, fol. 223.
+  cs: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 273. — Ordonn. des Rois de France, t. III, p. 262. Coll. Lamoignon, t. II, fol. 223.
+- typ: odstavec
+  de: |-
+    Charles, ainsné, filz du Roy de France, regent le Royaume, duc de Normandie et Dalphin de Viennois. Savoir faisons à touz presens et avenir que comme les cousturiers de nostre bonne Ville de Paris se soient trais pardevers nous en donnant à entendre que ce seroit profitable chose et aussi comme necessaire pour le proufit conmun que il peussent faire doublez (1) pour vendre, consideré que le plus des gens usent et se vestent de doublez,
+  cs: |-
+    Karel, prvorozený syn krále Francie, regent království, vévoda normandský a dauphin viennoiský. Oznamujeme všem nynějším i budoucím, že jelikož se šiči {cousturiers} našeho dobrého města Paříže na nás obrátili a dali nám na srozuměnou, že by bylo prospěšné a pro obecný prospěch takřka nezbytné, aby směli zhotovovat kabátce {doublez} (1) na prodej, vzhledem k tomu, že většina lidí kabátce nosí a do kabátců se odívá,
+- typ: odstavec
+  de: |-
+    (1) Les doublets étaient un vêtement pour le corps et aussi une sorte de courtepointe garnie de coton qu'on mettait sous les draps. Le doublet était en drap ou en toile. On les range avec les «materas» et autres objets de literie. (Inventaire de Charles V, p. 386.)
+  cs: |-
+    (1) Doublety byly oděvem na tělo a také jakousi prošívanou přikrývkou {courtepointe} vycpanou bavlnou, která se dávala pod prostěradla. Doublet býval ze sukna nebo z plátna. [V soupisu] se řadí s „materas“ (matracemi) a jinými kusy lůžkovin. (Inventaire de Charles V, p. 386.)
+poznamky:
+- n: 1
+  text: „Ennieux“ – tak v tisku; nejspíše „annuex“ (výroční), tj. velké svátky roku. Práce byla dovolena v předvečer těchto svátků, kdy se šily nové oděvy.
+- n: 2
+  text: „Deça les pons“ – pravý (severní) břeh Seiny, městská čtvrť Ville; Cité – ostrov s královským palácem a katedrálou; „dela les pons“ – levý (jižní) břeh, univerzitní čtvrť.
+- n: 3
+  text: Neděle Brandons (pochodní) – první postní neděle. Editor datuje listinu 15. února 1294 (při tehdejším počítání let od Velikonoc spadaly únor a březen ještě do roku 1293); přepočet na přesný den však není zcela jistý.

@@ -1,0 +1,66 @@
+id: '290'
+list: '290'
+strana: verso
+sken: 316
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    chappeaux tout mauvais air, le tout à peine de bruslement desdictz chapeaux, d'amende et de punition exemplaire.
+  cs: |-
+    klobouků odstranil všechen zlý vzduch, to vše pod trestem spálení řečených klobouků, pokuty {amende} a příkladného potrestání.
+- typ: odstavec
+  de: |-
+    12. Qu'il sera permis neantmoins aux maitres chappeliers de Paris vendans en neuf de racoustrer les chappeaux des bourgeois et autres personnes qu'ilz serviront, en prenant le nom par escript, sur leurs registres, de celuy qui l'aura baillé à racoustrer, sans que lesdicts maistres vendans en neuf puissent mettre en veue ny estaller lesdicts vieux chapeaux qui leur seront baillez à raccomoder, ains seront tenuz iceulx mettre en leurs chambres ou arrières bouticques lorsqu'ils seront raccomodés; et ne pourront lesdits maistres faire teindre aucuns vieux chappeaux ny faire garnir pour les vendre ny mectre en estalage en leurs bouticques, sur peine de vingt livres parisis d'amende et de confiscation desdicts chappeaux; auxquels sera permis de changer lesdicts vieux chappeaux avec les bourgeois qu'ilz serviront ou autres pour iceux vendre aux pauvres maistres sans iceux raccomoder, aux peines que dessus.
+  cs: |-
+    12. Že mistrům kloboučníkům {chappeliers} v Paříži, kteří prodávají nové zboží, bude nicméně dovoleno spravovat klobouky měšťanů a jiných osob, jimž dodávají, přičemž si do svých rejstříků písemně zapíší jméno toho, kdo jim klobouk dal ke spravení; řečení mistři prodávající nové zboží však nesmějí tyto staré klobouky, svěřené jim ke spravení, vystavovat ani vykládat na odiv, nýbrž je po spravení musí uložit ve svých komorách nebo v zadních místnostech krámu. Řečení mistři také nesmějí dávat žádné staré klobouky barvit ani obkládat {garnir}, aby je prodávali nebo vykládali ve svých krámech, pod pokutou dvaceti pařížských liber {livres parisis} a konfiskací řečených klobouků. Je jim však dovoleno vyměňovat řečené staré klobouky s měšťany, jimž dodávají, nebo s jinými lidmi a prodávat je bez spravení chudým mistrům, pod tresty uvedenými výše.
+- typ: odstavec
+  de: |-
+    13. Que pour congnoistre la contravention qui se pourroit faire au reglement cy dessus par les pauvres maistres qui auront opté de travailler en viel, seront tenuz de souffrir les visitations des jurez dudict mestier, lesquels feront rapport à justice des abuz qu'ils trouveront estre faictz par lesdicts pauvres maistres, en la manière accoustumée et aux peines que dessus.
+  cs: |-
+    13. Že aby se daly zjistit přestupky proti výše uvedenému nařízení, jichž by se mohli dopustit chudí mistři, kteří si zvolili práci se starým zbožím, budou tito povinni strpět prohlídky {visitations} přísežných {jurez} řečeného řemesla {mestier}; ti podají soudu zprávu o nepořádcích, které u řečených chudých mistrů zjistí, obvyklým způsobem a pod tresty uvedenými výše.
+- typ: odstavec
+  de: |-
+    27. Que aucun maistre ne pourra faire aucuns chapeaux dicts de castor qu'ils ne soient de pur bièvre et sans y mesler aucune autre estoffe, sur peine de trente livres d'amende applicable comme dessus, et les chappeaux confisqués(1).
+  cs: |-
+    27. Že žádný mistr nesmí dělat žádné takzvané bobří klobouky {chapeaux dicts de castor}, nejsou-li z čistého bobra {bièvre}[^1] bez příměsi jakéhokoli jiného materiálu {estoffe}, pod pokutou třiceti liber, s naložením jako výše, a s konfiskací klobouků(1).
+- typ: nadpis
+  uroven: 2
+  de: VI. 1658, mars.
+  cs: VI. 1658, březen.
+- typ: odstavec
+  de: Statuts des chapeliers en 38 articles et lettres patentes de Louis XIV confirmatives(2).
+  cs: Stanovy {Statuts} kloboučníků o 38 článcích a potvrzující patentní listina {lettres patentes} Ludvíka XIV.(2)
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 6e vol. de Louis XIV, X1a 8660, fol. 481 et 488. — Coll. Rondonneau, AD, XI, 12b. Recueil des chapeliers, in-12 de 1751, p. 1. Coll. Lamoignon, t. XIII, fol. 794. — Coll. Delamare, fr. 21793, fol. 57.
+  cs: |-
+    Arch. nat., Ordonn., 6e vol. de Louis XIV, X1a 8660, fol. 481 et 488. — Coll. Rondonneau, AD, XI, 12b. Recueil des chapeliers, in-12 de 1751, p. 1. Coll. Lamoignon, t. XIII, fol. 794. — Coll. Delamare, fr. 21793, fol. 57.
+- typ: odstavec
+  de: |-
+    Louis, par la grace de Dieu, Roy de France et de Navarre, à tous presens et avenir, salut. Nos chers et bien aimez les gardes, jurez, anciens, bacheliers
+  cs: |-
+    Ludvík, z Boží milosti král Francie a Navarry, všem nynějším i budoucím pozdrav. Naši milí a věrní strážci {gardes}, přísežní, starší, bakaláři {bacheliers}
+- typ: odstavec
+  de: (1) Lettres de Louis XIII, mars 1612, confirmant ces statuts; registrées au Parlement, le 18 mai 1613.
+  cs: (1) Listina Ludvíka XIII. z března 1612, potvrzující tyto stanovy; zapsána u parlamentu 18. května 1613.
+- typ: odstavec
+  de: (2) 1. Apprentissage de cinq ans.
+  cs: (2) 1. Učení {Apprentissage} trvá pět let.
+- typ: odstavec
+  de: 2. Le maître pourra prendre un 2e apprenti la quatrième et dernière année du précédent.
+  cs: 2. Mistr smí přijmout druhého učně {apprenti} ve čtvrtém a posledním roce učení předchozího.
+- typ: odstavec
+  de: 3. Les brevets seront passés par-devant notaire, en présence des jurés.
+  cs: 3. Učební smlouvy {brevets} se budou uzavírat před notářem za přítomnosti přísežných.
+- typ: odstavec
+  de: 4. L'apprenti atteint par justice sera déchu de son temps de service.
+  cs: 4. Učeň, který bude soudně potrestán, ztrácí dosud odsloužený čas.
+- typ: odstavec
+  de: 5. Exécution du chef-d'œuvre.
+  cs: 5. Zhotovení mistrovského kusu {chef-d'œuvre}.
+poznamky:
+- n: 1
+  text: 'Bièvre je staré francouzské slovo pro bobra (lat. biber), castor jeho učenější synonymum. Bobří klobouky se plstily z jemné podsady bobří kožešiny; byly nejdražší a nejtrvanlivější, proto se jejich falšování přimíšením levnější vlny či srsti trestalo.'

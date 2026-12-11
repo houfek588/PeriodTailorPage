@@ -1,0 +1,57 @@
+id: '405'
+list: '405'
+strana: recto
+sken: 431
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    mesprentures, forfaitures et amendes qui y seront faites et trouvées par euls et selonc les poins dessus diz.
+  cs: |-
+    přestupky {mesprentures}, provinění a pokuty, které v něm budou spáchány a jimi zjištěny, a to podle výše uvedených bodů.
+- typ: odstavec
+  de: |-
+    12. Item, que se il avient que aucuns aprentiz dudit mestier se destourne ou defuit de son mestre, nus dudit mestier ne le porra mectre en euvre jusques à tant que il aura parfait son terme à son mestre, sus paine de l'amende dessus dicte.
+  cs: |-
+    12. Item, jestliže se stane, že některý učeň {aprentiz} řečeného řemesla {mestier} od svého mistra odejde nebo uteče, nikdo z řečeného řemesla ho nesmí zaměstnat, dokud svému mistrovi neodslouží celou svou dobu, pod výše uvedenou pokutou.
+- typ: odstavec
+  de: |-
+    Lesqueles choses dessus dictes faites et ordenées comme dit est, Toumas Lenglois, mercier, Renaut Lescot, Richart Langlais autrement dit de Norhanton, Jehan Langlais, Garin Langlais et Alips sa fame, Jehan Lemay, sa fame Jehannete de Dampmartin, Richart de Hatele, Melicent du Roule, Anglaiche Aline la bourcière, Nichole la bourcière, Alips la bourcière, Anglaiche Bietris la mercière, Gilee fame Jehan de Pontoise, Marie fame Robert de la Vigne sergent à cheval, touz ouvriers et ouvrières dudit mestier et demourans à Paris, et qui pour ce furent presens par devant nous, vouldrent et acordèrent, loèrent et greèrent et ratefièrent et pronumtièrent à tenir et garder bien et loialment toutes et chascune par soy.
+  cs: |-
+    Když byly výše uvedené věci takto učiněny a nařízeny, Toumas Lenglois, kramář {mercier}, Renaut Lescot, Richart Langlais jinak zvaný z Norhantonu, Jehan Langlais, Garin Langlais a jeho žena Alips, Jehan Lemay a jeho žena Jehannete de Dampmartin, Richart de Hatele, Melicent du Roule, Anglaiche Aline, vačkářka {bourcière}, Nichole, vačkářka, Alips, vačkářka, Anglaiche Bietris, kramářka {mercière}, Gilee, žena Jehana de Pontoise, a Marie, žena Roberta de la Vigne, jízdního soudního sluhy {sergent à cheval}, všichni řemeslníci a řemeslnice řečeného řemesla bydlící v Paříži, kteří se proto dostavili před nás, chtěli a svolili, schválili a přijali, potvrdili a prohlásili, že budou dobře a věrně zachovávat a dodržovat všechny [body] dohromady i každý zvlášť.[^1]
+- typ: odstavec
+  de: |-
+    En tesmoing de ce, nous avons mis en ces lettres le scel de la prevosté de Paris. Ce fu fait l'an mil CCC vint et deus, le jeudi vint et quatre jours de fevrier. Et nous en ce transcript avons mis le scel de la prevosté de Paris, l'an et jour dessus diz.
+  cs: |-
+    Na svědectví toho jsme k tomuto listu připojili pečeť pařížského prévôtství. Stalo se léta tisícího třístého dvacátého druhého, ve čtvrtek dvacátého čtvrtého dne února. A k tomuto přepisu jsme připojili pečeť pařížského prévôtství léta a dne výše uvedených.[^2]
+- typ: nadpis
+  uroven: 2
+  de: II. 1344, 27 mai.
+  cs: II. 1344, 27. května.
+- typ: odstavec
+  de: |-
+    Lettres du prévôt de Paris contenant les statuts des tassetiers, en 23 articles.
+  cs: |-
+    Listina pařížského prévôta obsahující stanovy {statuts} tašnářů {tassetiers} o 23 článcích.
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 256. — Arch. nat., ms. Châtelet, KK 1336 fol. 69 v°. Coll. Lamoignon, t. II, fol. 49.
+  cs: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 256. — Arch. nat., ms. Châtelet, KK 1336 fol. 69 v°. Coll. Lamoignon, t. II, fol. 49.
+- typ: odstavec
+  de: |-
+    A touz ceux qui verront ces lettres, Guillaume Gourmont, garde de la prevosté de Paris, salut... Ordonons et establissons sur les choses et pour causes dessusdictes les choses et ordenences qui s'ensuivent:
+  cs: |-
+    Všem, kdo tento list uvidí, Guillaume Gourmont, správce pařížského prévôtství {garde de la prevosté}, pozdrav... Ve výše uvedených věcech a z výše uvedených důvodů nařizujeme a ustanovujeme věci a nařízení, které následují:
+- typ: odstavec
+  de: |-
+    1. Premièrement que nulz dores en avant ne puisse lever mestier de taseterie ne estre maistres en ycelui mestier, s'il n'a servi et esté aprantiz oudit mestier en la Ville de Paris ou ailleurs par telle espase de temps que ledit mestier il saiche faire, à l'esgart des maistres ou d'autres que le prevost voudra eslire. Et se aucuns ouvriers venant de dehors voloit estre maistres dudit mestier, ledit ouvrier venent de hors ne peut ouvrer comme maistre ne tenir mestier jusques à tant qu'il ait esté regardé, par lesdiz maistres dudit mestier, se il est suffisans de tenir et exercer ledit mestier. Et pourra avoir un maistre tant d'aprantiz comme il voudra et bon li samblera.
+  cs: |-
+    1. Především, aby nikdo napříště nesměl otevřít tašnářské řemeslo {mestier de taseterie} ani být mistrem {maistres} v tomto řemesle, jestliže nesloužil a nebyl učněm v řečeném řemesle ve městě Paříži nebo jinde po takovou dobu, aby řečené řemeslo uměl, podle posouzení mistrů nebo jiných osob, které prévôt zvolí. A kdyby některý řemeslník {ouvriers} přicházející odjinud chtěl být mistrem řečeného řemesla, nesmí tento řemeslník přišlý odjinud pracovat jako mistr ani provozovat řemeslo, dokud řečení mistři řemesla neposoudí, zda je schopen řečené řemeslo provozovat a vykonávat. A mistr smí mít tolik učňů, kolik bude chtít a kolik uzná za dobré.
+poznamky:
+- n: 1
+  text: 'Jména jsou ponechána v podobě listiny. Příjmení Lenglois / Langlais = „Angličan“, Anglaiche = „Angličanka“ (zde zřejmě přízvisko), Norhanton = snad anglický Northampton; listina tak ukazuje, že mezi pařížskými vačkáři bylo mnoho Angličanů. Bourcière = vačkářka, žena provozující vačkářské řemeslo; mercière = kramářka. Editor (s. 401) uvádí, že stanovy schválilo dvacet mistrů; ve výčtu je jmenováno šestnáct osob.'
+- n: 2
+  text: 'Rok 1322 je počítán podle tehdejšího pařížského zvyku od Velikonoc; 24. února 1322 starého stylu odpovídá 24. únoru 1323 nového stylu (čtvrtek), proto editor datuje listinu rokem 1323. Druhá věta se týká ověřeného přepisu (vidimusu) listiny v prévôtských registrech.'

@@ -1,0 +1,67 @@
+id: '119'
+list: '119'
+strana: recto
+sken: 145
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sols d'amende et en sera osté l'une des lizières, comme dit est; et pour chacune livre de laine mellée qui sera tainte en molée, douze deniers, et du plus, plus, et du moins, moins, à la value... Est entendu que l'en n'aura plus regart doresnavant à la clause faisant mencion dudit noir de chaudière contenue en l'ancien registre desdiz mestiers, dont la teneur s'ensuit(1). En tesmoin de ce nous avons fait mectre à ces presentes le scel de la prevosté de Paris.
+  cs: |-
+    sou {sols} pokuty {amende} a bude z něj odstraněn jeden z okrajů {lizières}, jak řečeno; a za každou libru míšené vlny, která bude barvena moulée {molée}, dvanáct denárů {deniers}, z většího množství více a z menšího méně, podle hodnoty… Rozumí se, že napříště se již nebude brát zřetel na ustanovení o řečené kotlové černi {noir de chaudière}, obsažené ve starém registru řečených řemesel {mestiers}, jehož znění následuje(1). Na svědectví toho jsme k této listině dali připojit pečeť pařížského prévôtství.
+- typ: nadpis
+  uroven: 2
+  de: IV. 1375, 6 juillet.
+  cs: IV. 1375, 6. července.
+- typ: odstavec
+  de: Lettres du prévôt de Paris contenant les statuts des teinturiers, en 15 articles.
+  cs: Listina pařížského prévôta {prévôt de Paris} obsahující stanovy {statuts} barvířů {teinturiers} o 15 článcích {articles}.
+- typ: odstavec
+  de: Coll. Lamoignon, t. II, fol. 543(2).
+  cs: Coll. Lamoignon, t. II, fol. 543(2).
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces lettres verront, Hugues Aubriot..... sur ces choses ont esté d'accort que certain nouvel registre feust faict d'icelluy mestier, ouquel seroient comprins les poins nouvellement advisez à y mectre et ceulx comprins ès anciens registres qui estoient bons et prouffitables..... en la manière qui s'ensuyt:
+  cs: |-
+    Všem, kdo tento list uvidí, Hugues Aubriot… se o těchto věcech dohodli, aby byl pro toto řemeslo pořízen jistý nový registr, do něhož by byly pojaty body nově uvážené k zařazení i ty body ze starých registrů, které byly dobré a prospěšné… způsobem, jak následuje:
+- typ: odstavec
+  de: |-
+    1. Quiconques voudra estre tainturier en la ville et banlieue de Paris, estre le pourra, excepté les texerrans de lange et foulons qui estre ne le pourront; pourveu toutes voies que qui estre le vouldront et lever et tenir ouvrouer de tainture, seront avant tout euvre examinez par les jurez dudit mestier et tesmoignez à ce faire souffisans et convenables; excepté que tous les fils de maistres d'iceluy mestier pourront lever et tenir ledit mestier pour le faire, se ils le savent, ou pour le faire faire pour eulx et à leur prouffit par personnes qui soient connoissans à faire et exercer ledit mestier.
+  cs: |-
+    1. Kdokoli bude chtít být barvířem {tainturier} ve městě Paříži a jejím okolí {banlieue}, může jím být, s výjimkou tkalců vlněného sukna {texerrans de lange}[^1] a valchářů {foulons}, kteří jím být nesmějí; avšak pod podmínkou, že ti, kdo jím budou chtít být a zřídit a vést barvířskou dílnu {ouvrouer}, budou nejprve přezkoušeni přísežnými {jurez} řečeného řemesla a uznáni za k tomu způsobilé a vhodné; vyjma toho, že všichni synové mistrů {maistres} tohoto řemesla budou moci řečené řemeslo zřídit a vést, a to buď je provozovat sami, umějí-li to, nebo je dávat provozovat pro sebe a ve svůj prospěch osobami, které umějí řečené řemeslo dělat a vykonávat.
+- typ: odstavec
+  de: |-
+    2. Item, lesdiz tainturiers pourront avoir tant d'apprentiz et à tel temps et à tel pris comme bon leur semblera.
+  cs: |-
+    2. Rovněž řečení barvíři smějí mít tolik učňů {apprentiz}, na takovou dobu a za takovou cenu, jak se jim bude zdát dobré.
+- typ: odstavec
+  de: |-
+    3. Item, quiconques se mectra apprentif oudit mestier il paiera à l'entrée, à la confrairie dudit mestier dont l'en fait le service divin, cinq sols parisis d'entrée, et chascun maistre, quant il lèvera son mestier, dix sols(3).
+  cs: |-
+    3. Rovněž kdokoli se dá do učení v řečeném řemesle, zaplatí při vstupu bratrstvu {confrairie} řečeného řemesla, z jehož prostředků se konají bohoslužby, pět pařížských sou {sols parisis} vstupného, a každý mistr, když si řemeslo zřídí, deset sou(3).
+- typ: odstavec
+  de: |-
+    5. Item, que lesdits tainturiers pourront ouvrer et mectre en euvre teinture de galine(4), de guesde, de garence, de galoire et d'escorce de noyer, et nulles
+  cs: |-
+    5. Rovněž že řečení barvíři smějí pracovat a používat barvivo z galine(4), borytu {guesde}, mořeny {garence}, galoire a ořechové kůry, a žádná
+- typ: odstavec
+  de: (1) Texte de l'article 29 d'Étienne Boileau. (Livre des Métiers, p. 97.)
+  cs: (1) Znění článku 29 Étienna Boileaua. (Livre des Métiers, p. 97.)
+- typ: odstavec
+  de: |-
+    (2) Ce texte, dont nous n'avons plus que la copie moderne, était au Livre vert ancien et au 2e volume des métiers du Châtelet.
+  cs: |-
+    (2) Tento text, z něhož se nám dochoval už jen novodobý opis, byl zapsán v Livre vert ancien a ve 2. svazku řemesel Châteletu.
+- typ: odstavec
+  de: |-
+    (3) 4. Défense de prendre des valets étrangers non reconnus suffisants par les jurés. L'examen aura lieu pour Paris et les faubourgs. Les amendes seront de 10 et 20 sols ou arbitraires, selon les cas.
+  cs: |-
+    (3) 4. Zákaz přijímat cizí pacholky {valets}, které přísežní neuznali za způsobilé. Zkouška se bude konat pro Paříž i předměstí. Pokuty budou činit 10 a 20 sou nebo budou podle uvážení, podle okolností.
+- typ: odstavec
+  de: (4) Galine ou noix de galle.
+  cs: (4) Galine neboli duběnka.
+poznamky:
+- n: 1
+  text: Lange – vlněná tkanina, vlněné sukno (od lat. lanea); „texerrans de lange“ jsou tedy tkalci vlny, na rozdíl od tkalců plátna.

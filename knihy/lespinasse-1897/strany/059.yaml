@@ -1,0 +1,55 @@
+id: 059
+list: '59'
+strana: recto
+sken: 85
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    mestier et tesmoingné souffizant sera tenu bailler bon pleige et caucion jusques à la somme de trente livres parisis, comme l'on a accoustumé faire en icelluy mestier pour avoir recours, all'encontre d'iceulx plaiges, des faultes et mesprentures qui pourroient faire et commectre audict mestier (1).
+  cs: |-
+    řemesla {mestier} a osvědčen jako způsobilý, je povinen dát dobrého ručitele {pleige} a kauci {caucion} až do výše třiceti pařížských liber {livres parisis}, jak je v tomto řemesle zvykem, aby se bylo možno u těchto ručitelů hojit za chyby a provinění {mesprentures}, jichž by se mohl v řečeném řemesle dopustit (1).
+- typ: odstavec
+  de: |-
+    8. Item, aucun compaignon besongnant chez ung maistre en ceste Ville, faulxbourgs et banlieue de Paris, qui aura prins une pièce de besongne de la main du maistre ou de la maistresse pour la porter en la bouticque, sera tenu et subject de la faire et parfaire bien et deuement sans discontinuer, jusques ad ce que ladite besongne soit faicte et parfaicte. Et où il discontinuera aucune journée, sera tenu et subject paier au maistre pour chascune journée au prorata du quart denier qu'il pourra gaigner sur ladicte pièce de besongne, sur peine de dix livres d'amende, la moitié applicquable au Roy et l'autre moitié pour soustenir les frais du mestier.
+  cs: |-
+    8. Dále, každý tovaryš {compaignon}, který pracuje u mistra {maistre} v tomto městě, předměstích a okolí {Ville, faulxbourgs et banlieue} Paříže a převezme z ruky mistra nebo mistrové kus práce, aby jej odnesl do dílny {bouticque}, je povinen a zavázán jej dobře a řádně udělat a dokončit bez přerušení, dokud nebude řečená práce hotova a dokončena. A přeruší-li [práci] na některý den, je povinen a zavázán zaplatit mistrovi za každý takový den poměrnou čtvrtinu {quart denier} toho, co by si na řečeném kusu práce mohl vydělat,[^1] pod pokutou {amende} deseti liber, z níž polovina připadne králi a druhá polovina na úhradu výdajů řemesla.
+- typ: odstavec
+  de: |-
+    9. Item, que tous maistres tixerans en thoilles de cestedite Ville et banlieue de Paris pourront enjoliver et enrichir sur chacune cheisne qu'ils feront et qu'il plaira aux bourgeois et marchans leur commander.
+  cs: |-
+    9. Dále, všichni mistři tkalci pláten {tixerans en thoilles} tohoto řečeného města a okolí Paříže smějí zdobit a obohacovat [vzorem] každou osnovu {cheisne}, kterou budou dělat, jak se měšťanům a kupcům zalíbí jim poručit.
+- typ: odstavec
+  de: |-
+    10. Item, que nuls ouvriers ou ouvrières ne pourront faire ni faire faire coustilz, droguetz, tissuz de lainnes, cannevas de fil de lin ou de fil de chanvre, tant larges que estroits, s'ils ne sont reçeuz et passez maistres en cestedite Ville, cité et banlieue de Paris.
+  cs: |-
+    10. Dále, žádní dělníci ani dělnice {ouvriers ou ouvrières} nesmějí dělat ani dávat dělat cviliny {coustilz}, droguety {droguetz}, vlněné tkaniny {tissuz de lainnes}, kanavu {cannevas} z lněné nebo konopné příze, ať široké, nebo úzké, nejsou-li přijati a povýšeni na mistry v tomto řečeném městě, Cité a okolí Paříže.
+- typ: odstavec
+  de: |-
+    11. Item, que nulz ouvriers ou ouvrières de cestedicte Ville, cité et banlieue de Paris ne pourront faire ny faire faire aucune thoille de gaze de fil d'espinet, fil de lin ny thoille à jour, s'il n'est maistre reçeu par lesdits jurez tixerans en thoille, et tel rapporté audict Chastellet, et qu'il n'ayt paié pour les droitz du Roy huict sols parisis et les droits des jurez.
+  cs: |-
+    11. Dále, žádní dělníci ani dělnice tohoto řečeného města, Cité a okolí Paříže nesmějí dělat ani dávat dělat žádné gázové plátno {thoille de gaze} z příze espinet {fil d'espinet}[^2] nebo z lněné příze ani prolamované plátno {thoille à jour}, není-li [dotyčný] mistr přijatý řečenými přísežnými {jurez} tkalci pláten a jako takový ohlášený v řečeném Châteletu a nezaplatil-li jako poplatek králi osm pařížských sou {sols parisis} a poplatky přísežným.
+- typ: odstavec
+  de: |-
+    12. Item, que tout l'ouvraige dudit mestier soyt de la moison qui est signée à une verge de fer que les jurez dudit mestier ont accoustumé garder et garderont doresnavant, et dont l'estallon a esté mis en la Chambre du procureur du Roy ou Chastellet de Paris, et sera mesuré l'oeuvre sur le mestier pour garder qu'elle soit de ladicte moison entre le temple (2) et le ros; et contient la verge cinq quartiers de large, en laquelle verge sont seignez les pointz du large dudict mestier; mais si aucuns bourgeois, bourgeoises ou autres gens que les marchans et ouvriers dudit mestier veullent faire faire thoilles pour leur user, nappes, thouailles ou autres ouvraiges dudict mestier de meindre moison que ladite verge, faire le pourront, en affermant que ce soit pour leur user, loyaulment et sans fraulde. Et
+  cs: |-
+    12. Dále, veškerá práce řečeného řemesla má mít míru {moison} vyznačenou na železném prutu {verge de fer}, který přísežní řečeného řemesla obvykle opatrují a budou napříště opatrovat a jehož etalon {estallon} byl uložen v komoře královského prokurátora {procureur du Roy} v pařížském Châteletu; a zboží se bude měřit na stavu, aby se dbalo, že má řečenou míru mezi rozpínkou {temple} (2) a paprskem {ros}; prut měří na šíři pět čtvrtí {cinq quartiers}[^3] a jsou na něm vyznačeny míry šíře řečeného řemesla. Jestliže však někteří měšťané, měšťanky nebo jiní lidé než kupci a dělníci řečeného řemesla chtějí dát dělat plátna pro svou potřebu, ubrusy, ubrousky {thouailles} nebo jiné výrobky řečeného řemesla menší míry, než je řečený prut, smějí tak učinit, prohlásí-li, že je to pro jejich potřebu, poctivě a bez podvodu. A
+- typ: odstavec
+  de: |-
+    (1) 3. Certificat de bonne vie et mœurs pour être admis à la maîtrise. 4. Chef-d'œuvre et serment de l'aspirant. 5. Les fils de maîtres feront une expérience sans payer de droits, sauf le salaire aux jurés. 6. Les veuves jouiront du métier, sauf second mariage. 7. Le compagnon épousant une veuve ou fille de maître sera reçu maître.
+  cs: |-
+    (1) 3. Osvědčení o dobrém životě a mravech k přijetí k mistrovskému právu {maîtrise}. 4. Mistrovský kus {chef-d'œuvre} a přísaha uchazeče {aspirant}. 5. Synové mistrů vykonají zkoušku {expérience} bez placení poplatků, kromě odměny přísežným. 6. Vdovy budou požívat řemesla, ledaže se znovu provdají. 7. Tovaryš {compagnon}, který si vezme vdovu nebo dceru mistra, bude přijat za mistra.[^4]
+- typ: odstavec
+  de: (2) Terme de métier (art. 4 de 1281).
+  cs: (2) Řemeslný termín (čl. 4 z roku 1281).
+poznamky:
+- n: 1
+  text: '„Au prorata du quart denier“ – tovaryš, který práci přerušil, platil mistrovi za každý zameškaný den čtvrtinu toho, co by si za den na rozdělaném kusu vydělal (čtvrtý denár, tj. ¼ výdělku).'
+- n: 2
+  text: 'Fil d’espinet – blíže neurčený druh jemné (patrně lněné) příze pro gázy; význam nejistý.'
+- n: 3
+  text: 'Pět čtvrtí (quartiers) pařížského lokte (aune, ≈ 118,8 cm), tj. 1¼ lokte ≈ 1,49 m – největší dovolená šíře plátna mezi rozpínkou a paprskem.'
+- n: 4
+  text: 'Poznámka (1) tisku shrnuje vynechané články 3–7 stanov z roku 1579 (článek 2 končí odkazem „(1)“); je sázena ve dvou sloupcích.'

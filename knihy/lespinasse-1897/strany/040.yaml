@@ -1,0 +1,76 @@
+id: '040'
+list: '40'
+strana: verso
+sken: 66
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE II. FILANDIERS, RETORDEURS DE FIL.
+  cs: TITUL II. PŘADLÁCI, SOUKAČI NITÍ.
+- typ: odstavec
+  de: |-
+    Au XIIIe siècle, d'après le Livre des Métiers, le commerce des toiles à Paris semble s'être absorbé dans la vente des matières premières : fil, lin, chanvre et toiles toutes faites. Les règlements ne contiennent aucun détail de fabrication; les tisserands de toiles-linge ne figurent pas dans les statuts(1).
+  cs: |-
+    Podle Livre des Métiers se zdá, že ve 13. století se obchod s plátny {toiles} v Paříži omezoval na prodej surovin: nití, lnu, konopí a hotových pláten. Předpisy neobsahují žádné podrobnosti o výrobě; tkalci lněného plátna {tisserands de toiles-linge} se ve stanovách {statuts} nevyskytují(1).
+- typ: odstavec
+  de: |-
+    Les liniers(2) faisaient subir au lin une opération qu'ils appelaient « serancier »; ils proscrivaient, comme défectueux, les lins d'Espagne et de Noyon.
+  cs: |-
+    Lnáři {liniers}(2) podrobovali len úkonu, který nazývali „serancier“ (vochlování); jako vadné zakazovali lny ze Španělska a z Noyonu.
+- typ: odstavec
+  de: |-
+    Les marchands de chanvre et de fils, indiqués comme leveurs de fardeaux et contrôleurs pour l'impôt d'entrée, recevaient simplement les marchandises du dehors(3). Les canevassiers, marchands de grosses toiles dites « canevas », vendaient aux halles les toiles arrivant en pièces de Normandie, des Flandres et autres pays étrangers; les péages des impôts citent dans ce commerce les braies, chemises, draps de lit, nappes et touailles ou serviettes, tous objets de toile qu'ils exposaient sur les étaux et sur des perches et cordes tendues en hauteur pour attirer davantage les regards(4). Ils ont présenté leurs statuts à Étienne Boileau(5), tandis que les lingères, autorisées à vendre des toiles par un privilège déjà ancien au XIIIe siècle, ne figurent pas dans le Livre des Métiers. Ces deux métiers des lingères et des canevassiers bientôt unis se réservèrent le plus longtemps possible le commerce de la lingerie et du blanc, qui fut, dans les temps modernes, absorbé par les grands magasins de nouveautés.
+  cs: |-
+    Obchodníci s konopím a nitěmi, uváděni jako nosiči břemen {leveurs de fardeaux} a kontroloři vstupní daně, pouze přejímali zboží přivážené zvenčí(3). Obchodníci s kanavou {canevassiers}, tedy s hrubými plátny zvanými „canevas“, prodávali v tržnicích {halles} plátna přicházející v celých kusech z Normandie, z Flander a jiných cizích zemí; celní sazebníky {péages} uvádějí v tomto obchodě spodky {braies}, košile, prostěradla, ubrusy a ručníky {touailles} neboli ubrousky, samé předměty z plátna, které vystavovali na pultech a na tyčích a provazech napjatých ve výšce, aby více upoutaly pozornost(4). Své stanovy předložili Étiennu Boileauovi(5), kdežto švadleny prádla {lingères}, které směly prodávat plátna na základě výsady staré již ve 13. století, se v Livre des Métiers nevyskytují. Obě tato řemesla, švadleny prádla a obchodníci s kanavou, se brzy spojila a co nejdéle si vyhrazovala obchod s prádlem a bílým zbožím {blanc}, který v novější době pohltily velké obchodní domy s módním zbožím {grands magasins de nouveautés}.
+- typ: odstavec
+  de: |-
+    Quant aux cordiers employant le fil de chanvre et de tilleul, ils constituaient un métier à part enregistré par Étienne Boileau(6).
+  cs: |-
+    Pokud jde o provazníky {cordiers}, kteří zpracovávali konopné a lipové vlákno, tvořili samostatné řemeslo, které zapsal Étienne Boileau(6).
+- typ: odstavec
+  de: |-
+    Les chanvres et lins sont cités fréquemment dans les péages de coutumes; ils entraient à Paris, soit bruts, soit filés, inscrits comme « toiles-linge » ou « fils de chanvre » pour les distinguer de toiles de lange et des fils de lange. On disait aussi de la « friperie linge, lange et cuirien » pour comprendre toutes les étoffes d'habillement. Les chargements arrivaient encore par « charrettes de chanvre et de cordes » et payaient les droits de rouage ou de chaussée(7).
+  cs: |-
+    Konopí a len se často uvádějí v celních sazebnících; do Paříže přicházely buď surové, nebo spředené a zapisovaly se jako „toiles-linge“ (lněná plátna) nebo „fils de chanvre“ (konopné nitě), aby se odlišily od vlněných pláten {toiles de lange} a vlněných nití {fils de lange}. Říkalo se také „friperie linge, lange et cuirien“ (veteš lněná, vlněná a kožená), aby se tím zahrnuly všechny látky na oděvy. Náklady přicházely také na „vozech konopí a provazů“ {charrettes de chanvre et de cordes} a platily poplatek z kol {rouage} nebo silniční mýto {chaussée}(7).
+- typ: odstavec
+  de: |-
+    Aux halles de Paris, on exposait des toiles « soit de lin ou de chanvre ou d'estouppes, verde, inde, noire, rouge, jaune ou blanche ou escrue(8) » pour être vendues à la pièce de cinq aunes et plus ou au carreau de quatre aunes et demie.
+  cs: |-
+    V pařížských tržnicích se vystavovala plátna „ať lněná, či konopná, či z koudele {estouppes}, zelená, modrá {inde}, černá, červená, žlutá nebo bílá nebo režná {escrue}(8)“, aby se prodávala po kusech {pièce} o pěti a více loktech {aunes} nebo po „čtvercích“ {carreau} o čtyřech a půl loktech.
+- typ: odstavec
+  de: |-
+    La fabrication de la toile n'a jamais prospéré dans Paris : elle a essayé vainement de lutter contre les importations des provinces et de l'étranger; la vente, comme on le verra dans les statuts, a été presque l'unique occupation de ces métiers. La Taille de Paris de 1292 donne pour les métiers des fils et toiles 5 filandiers, 5 lingers, 18 liniers, 5 canevassiers, 2 chanvriers,
+  cs: |-
+    Výroba plátna se v Paříži nikdy nedařila: marně se snažila čelit dovozu z provincií a z ciziny; prodej byl, jak bude vidět ze stanov, téměř jediným zaměstnáním těchto řemesel. Pařížský daňový soupis (Taille de Paris) z roku 1292 uvádí v řemeslech nití a pláten 5 přadláků {filandiers}, 5 prádelníků {lingers}, 18 lnářů, 5 obchodníků s kanavou, 2 konopáře {chanvriers},
+- typ: odstavec
+  de: |-
+    (1) Cependant, à la même époque, ils sont cités parmi les ouvriers tenus d'acheter le métier au Roi. (Livre des Métiers, 2e partie, p. 254.)
+  cs: |-
+    (1) Ve stejné době jsou však uváděni mezi řemeslníky, kteří byli povinni kupovat řemeslo od krále. (Livre des Métiers, 2. část, s. 254.)
+- typ: odstavec
+  de: (2) Titre LVII, p. 117, statuts en 17 articles.
+  cs: (2) Titul LVII, s. 117, stanovy o 17 článcích.
+- typ: odstavec
+  de: (3) Titre LVIII, p. 120, statuts en 9 articles.
+  cs: (3) Titul LVIII, s. 120, stanovy o 9 článcích.
+- typ: odstavec
+  de: (4) Livre des Métiers, 2e partie, p. 267.
+  cs: (4) Livre des Métiers, 2. část, s. 267.
+- typ: odstavec
+  de: |-
+    (5) Titre LIX, p. 121, statuts en 18 articles avec addition de 1293 par le prévôt Jehan de Montigny. Pour les toiles, voir Introduction, p. LXX.
+  cs: |-
+    (5) Titul LIX, s. 121, stanovy o 18 článcích s dodatkem prévôta Jehana de Montigny z roku 1293. O plátnech viz Úvod, s. LXX.
+- typ: odstavec
+  de: (6) Livre des Métiers, titre XIII, p. 35, statuts en 13 articles.
+  cs: (6) Livre des Métiers, titul XIII, s. 35, stanovy o 13 článcích.
+- typ: odstavec
+  de: (7) Ibid., 2e partie, p. 229, 232 et 280.
+  cs: (7) Tamtéž, 2. část, s. 229, 232 a 280.
+- typ: odstavec
+  de: |-
+    (8) Ibid., p. 278. Le coton était déjà en usage, mais pour la bonneterie seulement; les toiles de coton paraissent bien plus tard; les filandiers ou retordeurs ne les mentionnent pas.
+  cs: |-
+    (8) Tamtéž, s. 278. Bavlna se již tehdy používala, avšak jen na pletené zboží {bonneterie}; bavlněná plátna se objevují mnohem později; přadláci ani soukači {retordeurs} je nezmiňují.

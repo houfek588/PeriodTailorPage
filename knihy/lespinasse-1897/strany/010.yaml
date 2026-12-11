@@ -1,0 +1,72 @@
+id: '010'
+list: '10'
+strana: verso
+sken: 36
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    5. Item, nules mestresses ne ouvrières doudit mestier ne pueent ne ne doivent tistre fil avecques soye, ne flourin avecques soye, pour ce que l'euvre est fausse et mauvèse, et doit estre arsse se elle estoit trouvée.
+  cs: |-
+    5. Item, žádná mistrová {mestresses} ani dělnice řečeného řemesla nesmí a nemá tkát lněnou nit {fil} s hedvábím ani floret {flourin}[^1] s hedvábím, protože takové zboží je falešné a špatné a má být spáleno, bude-li nalezeno.
+- typ: odstavec
+  de: |-
+    6. Item, nules mestresses ne ouvrières doudit mestier ne pueent ne ne doivent faire euvre de soye deffilées, dites aumosnières, et bourses sarrazinoises, pour ce que la soye n'est pas filée ne retorse, et en est l'euvre fausse et mauvèse, et doit estre arse se elle estoit trouvée.
+  cs: |-
+    6. Item, žádná mistrová ani dělnice řečeného řemesla nesmí a nemá zhotovovat zboží z nespředeného hedvábí {soye deffilées}, totiž almužnice {aumosnières} a saracénské měšce, protože takové hedvábí není spředené ani skané, a zboží z něho je proto falešné a špatné a má být spáleno, bude-li nalezeno.
+- typ: odstavec
+  de: |-
+    7. Item, que ne puet ne ne doit mettre que bon or sus le chief de soye, et quiconque fera telle euvre, elle doit estre arsse, car elle est fausse et mauvèse.
+  cs: |-
+    7. Item, na hedvábný „chief“ {chief}[^2] se smí a má dávat jen dobré zlato; kdo by udělal jiné zboží, má být spáleno, neboť je falešné a špatné.
+- typ: odstavec
+  de: |-
+    8. Item, que nules mestresses ne ouvrières doudit mestier ne pueent ne ne doivent fère euvre de bone soye fillée ou retorse où il ait or de Luques, fors que fin or, quar l'œuvre en est fausse et doit estre arsse se elle estoit trouvée.
+  cs: |-
+    8. Item, žádná mistrová ani dělnice řečeného řemesla nesmí a nemá zhotovovat zboží z dobrého spředeného nebo skaného hedvábí, v němž by bylo lucké zlato {or de Luques}, nýbrž jen ryzí zlato; takové zboží je totiž falešné a má být spáleno, bude-li nalezeno.
+- typ: odstavec
+  de: |-
+    9. Item, que nules mestresses ne ouvrières doudit mestier ne pueent ne ne doivent fortraire ne retenir autrui ouvrières, ne autrui aprentices en leur hostel, puis que èles soient alouées ou aconvenanciées, sus paine de l'amende paier.
+  cs: |-
+    9. Item, žádná mistrová ani dělnice řečeného řemesla nesmí a nemá přetahovat ani zdržovat ve svém domě cizí dělnice ani cizí učnice {aprentices}, jakmile jsou [u jiné] najaty nebo smluveny, pod pokutou {amende}.
+- typ: odstavec
+  de: |-
+    10. Item, nules mestresses ne ouvrières de ce mestier, puis que elle aura fet son terme, ne se puet ne ne doibt alouer à personne nule, quèle qu'elle soit, se la dame n'est mestresse doudit mestier; mès elles pueent bien prandre euvre à ouvrer de qui elles voudront et qu'il leur plera.
+  cs: |-
+    10. Item, žádná mistrová ani dělnice tohoto řemesla, jakmile vykoná svou učební dobu {terme}, se nesmí a nemá nechat najmout od nikoho, ať je to kdokoli, není-li ta paní mistrovou řečeného řemesla; mohou však přijímat práci ke zpracování od koho chtějí a jak se jim zlíbí.
+- typ: odstavec
+  de: |-
+    11. Item, il est ordené oudit mestier que toutes les mestresses qui envoieront hors de la ville fère euvre, la monstreront à ceus ou à celles qui seront establiz pour le mestier garder, pour savoir se il y a nules mesprantures.
+  cs: |-
+    11. Item, v řečeném řemesle se nařizuje, že všechny mistrové, které budou posílat zboží zhotovovat mimo město, je ukážou těm, kdo budou ustanoveni k dozoru nad řemeslem, aby se zjistilo, zda v něm nejsou nějaké vady.
+- typ: odstavec
+  de: |-
+    12. Item, que nules mestresses ne ouvrières de ce mestier ne ouvreront point au jour de feste que conmun de vile foire.
+  cs: |-
+    12. Item, žádná mistrová ani dělnice tohoto řemesla nebude pracovat v den svátku, který světí celé město.
+- typ: odstavec
+  de: |-
+    13. Et quiconques mesprandra en aucun des articles dessusdis, et elle est trouvée, elle paiera dis sols parisis d'amende toutes fois que elles seront reprises, c'est assavoir, cinc sols parisis pour le Roy et quatre sols aus gardes doudit mestier, por leur paines et por lor travail qu'il auront doudit mestier garder, et douze deniers parisis aus serjans le Roy, por ce fère fermement tenir et acomplir enterignement et por les gardes doudit mestier à ce fère establiz garder de forces, de injures et de violences qui lor porroient estre fêtes oudit servise fesant.
+  cs: |-
+    13. A která by se provinila proti některému z výše řečených článků a byla přistižena, zaplatí deset sou pařížských {sols parisis} pokuty pokaždé, když bude přistižena, a to pět sou pařížských králi, čtyři sou přísežným {gardes} řečeného řemesla za jejich námahu a práci, kterou budou mít s dozorem nad řemeslem, a dvanáct denárů pařížských {deniers parisis} královským soudním sluhům {serjans le Roy}, aby to pevně dodržovali a plně vykonávali a aby přísežné řečeného řemesla, k tomu ustanovené, chránili před násilím, urážkami a křivdami, které by se jim mohly stát při výkonu řečené služby.
+- typ: odstavec
+  de: |-
+    14. Et seront establiz les gardes doudit mestier par la volenté au prevost de Paris; et par leurs seremenz, toutes foys que mestier en sera, il feront assavoir au prevost de Paris ou à son commandement, à leur povoir, toutes les mesprentures qui seront fêtes oudit mestier doresenavant.
+  cs: |-
+    14. Přísežní řečeného řemesla budou ustanovováni z vůle pařížského prévôta {prevost de Paris} a pod svou přísahou, kdykoli bude třeba, oznámí pařížskému prévôtovi nebo tomu, koho on určí, podle svých sil všechna provinění, k nimž v řečeném řemesle napříště dojde.
+- typ: odstavec
+  de: |-
+    Ce fu fet et acordé en la presence de nos diz clers, l'an de grace mil deus cens quatre vins dis et nuef, ou moys de mars.
+  cs: |-
+    Toto bylo učiněno a ujednáno v přítomnosti našich řečených písařů léta Páně tisícího dvoustého devadesátého devátého, v měsíci březnu.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Flourin, fleurin – floret (fleuret), hedvábí horší jakosti spředené z odpadu a ze zámotků, z nichž nelze hedvábí navíjet; stanovy zakazují mísit je s dobrým hedvábím.
+- n: 2
+  text: |-
+    Smysl slova „chief“ (chef, chiés) tu není jistý: snad horní okraj (hlava) almužnice, nebo hedvábné jádro, které se ovíjí zlatem. Editor na s. 13 (pozn. 1) odvozuje „chef, chiés“ od lat. caput ve smyslu kraje či konce látky; ve stanovách z roku 1327 se „chiés“ jeví jako druh (horšího) materiálu.
+- n: 3
+  text: |-
+    Březen 1299 podle tehdejšího počítání let od Velikonoc odpovídá březnu 1300 dnešního počítání; proto Lespinasse listinu datuje „1300, mars“.

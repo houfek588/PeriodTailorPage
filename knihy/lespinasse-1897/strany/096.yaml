@@ -1,0 +1,77 @@
+id: 096
+list: '96'
+strana: verso
+sken: 122
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    choses dessusdites les parties devant dites promistrent pardevant nous tenir et acomplir..... Ce fu fait l'an de l'incarnation Nostre Seigneur mil cc soixante douze, ou mois de decembre (1).
+  cs: |-
+    výše uvedené věci se řečené strany před námi zavázaly zachovávat a plnit… Stalo se léta od vtělení Pána našeho tisíc dvě stě sedmdesát dva, v měsíci prosinci (1).
+- typ: nadpis
+  uroven: 2
+  de: II. 1293, octobre.
+  cs: II. 1293, říjen.
+- typ: odstavec
+  de: Articles ajoutés aux statuts des foulons par le prévôt de Paris.
+  cs: Články, které pařížský prévôt {prévôt de Paris} připojil ke stanovám {statuts} valchářů {foulons}.
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 120. — Ms. Lamare, fr. 11709, fol. 46. Arch. nat., KK, 1336, fol. 79 v°. — Coll. Lamoignon, t. I, fol. 289.
+  cs: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 120. — Ms. Lamare, fr. 11709, fol. 46. Arch. nat., KK, 1336, fol. 79 v°. — Coll. Lamoignon, t. I, fol. 289.
+- typ: odstavec
+  de: |-
+    En l'an de grace mil deux cens quatre vins treize, ou mois d'octoubre, par Guillaume de Hangest..... fu adjoint cest nouvel establissement avecques l'autre desusdit :
+  cs: |-
+    Léta Páně tisíc dvě stě devadesát tři, v měsíci říjnu, připojil Guillaume de Hangest… toto nové ustanovení k onomu výše řečenému:
+- typ: odstavec
+  de: |-
+    1. Pour ce que pluseurs fraudes et malices estoient faites ou mestier de la foulerie,
+  cs: |-
+    1. Protože se v řemesle {mestier} valchářském {foulerie} dálo mnoho podvodů a zlovolností
+- typ: odstavec
+  de: |-
+    (1) 1251. — Quatre articles de statuts pour les foulons : un maître n'aura que deux apprentis; le valet devra posséder trois «soudées de robbes»; les journées et vêprées resteront les mêmes; les heures de travail seront aussi acceptées sans réplique; l'amende des valets sera de dix sols, et celle des maîtres de quarante sols.
+  cs: |-
+    (1) 1251. — Čtyři články stanov pro valcháře: mistr {maître} smí mít jen dva učně {apprentis}; pacholek {valet} musí mít šaty v hodnotě tří sou {soudées de robbes}[^1]; denní i večerní práce {journées et vêprées} zůstanou stejné; rovněž pracovní doba bude přijata bez odmluv; pokuta {amende} pacholků bude deset sou, pokuta mistrů čtyřicet sou.
+- typ: odstavec
+  de: |-
+    1256, juillet. — Lettres sur les foulons : «A tous ceux qui ces lettres verront, Eudes Le Roux et Hervé d'Ierres, gardes de la prevosté de Paris, salut. Nous faisons assavoir que pardevant nous vindrent les maistres foulons de Paris et leurs varlets pour content qui estoit entre eulx, et apportèrent un escrit qui avoit été fait par l'acort des deux parties, pardevant le chatelain du Louvre et pardevant sire Gaultier le Maistre et Guernes de Verberie qui estoient prevost de Paris, et pardevant Eudes Popin et Eudes Le Roux.»
+  cs: |-
+    1256, červenec. — List o valcházích: „Všem, kdo tento list uvidí, Eudes Le Roux a Hervé d'Ierres, správci pařížského prévôtství {prevosté}, pozdrav. Oznamujeme, že před nás předstoupili pařížští mistři valcháři a jejich pacholci {varlets} kvůli sporu, který mezi nimi byl, a přinesli spis, který byl sepsán ve shodě obou stran před kastelánem Louvru a před panem Gaultierem le Maistre a Guernesem de Verberie, kteří byli pařížskými prévôty, a před Eudesem Popinem a Eudesem Le Roux.“
+- typ: odstavec
+  de: 'Résumé des articles :'
+  cs: 'Obsah článků:'
+- typ: seznam
+  de:
+  - 1. Les femmes ne travailleront pas au métier.
+  - 2. Le prévôt sera juge pour les cas de fuite d'apprenti.
+  - 3 et 4. Pour remplir les fonctions de jurés, il y aura deux maîtres et deux valets.
+  - 5. Amendes pour contraventions.
+  cs:
+  - 1. Ženy nebudou v řemesle pracovat.
+  - 2. V případech útěku učně bude soudcem prévôt.
+  - 3 a 4. Úřad přísežných {jurés} budou zastávat dva mistři a dva pacholci.
+  - 5. Pokuty za přestupky.
+- typ: odstavec
+  de: |-
+    1277, novembre. — «A tous ceulx qui ces lettres verront, Guy Dumex, garde de la prevosté de Paris, salut. Comme content et discort fust entre les maistres foulons de Paris et les varlets... c'est assavoir, que ils disoient que les maistres les tenoient trop tard de leurs vesprées à euvre. Lesdits maistres foulons disans encontre et requerans à nous que une lettre seellée du seel de la prevosté faite dès le temps la Royne madame Blanche leur fust enterinée... deismes notre dit en la manière qui s'ensuit :
+  cs: |-
+    1277, listopad. — „Všem, kdo tento list uvidí, Guy Dumex, správce pařížského prévôtství, pozdrav. Protože byl spor a nesvár mezi pařížskými mistry valcháři a pacholky… totiž [pacholci] tvrdili, že je mistři drží při večerní práci příliš dlouho. Řečení mistři valcháři to popírali a žádali nás, aby jim byl potvrzen list zpečetěný pečetí prévôtství, vydaný již za času paní královny Blanky… vynesli jsme svůj výrok takto:
+- typ: odstavec
+  de: |-
+    «C'est assavoir, que ladite lettre en laquelle ceste presente est annexée sera tenue et gardée. Ce adjousté que lesdits varlets venront tous les jours ouvrables à heure de soleil levant, à leur loyal povoir et feront leur journée jusques aux vespres, et la vesprée durera jusqu'au soleil couchant. Et ordonnons du consentement desdites parties, pour le commun prouffit, que nul desdits ouvriers dudit mestier, ne maistre, ne varlet, ne apprentis, ne ouverront dudit mestier par nuit. Et quiconques d'icelles parties seroit trouvée ouvrant par nuit, il seroit tenu envers le Roy de l'amende contenue en la lettre. En tesmoing de ce, nous avons mis le seel de la prevosté de Paris, l'an de grâce M IIᶜ LXXVII, ou mois de novembre.»
+  cs: |-
+    „Totiž že řečený list, k němuž je tento připojen, bude zachováván a dodržován. S tím dodatkem, že řečení pacholci budou přicházet každý pracovní den v hodinu východu slunce, jak nejlépe budou moci, a budou konat svou denní práci až do nešpor, a večerní práce {vesprée} potrvá až do západu slunce. A se souhlasem řečených stran nařizujeme pro obecný prospěch, aby nikdo z dělníků {ouvriers} řečeného řemesla, ať mistr, pacholek nebo učeň, nepracoval v řečeném řemesle v noci. A kdokoli z těchto stran by byl přistižen při práci v noci, propadne králi pokutou uvedenou v listu. Na svědectví toho jsme přivěsili pečeť pařížského prévôtství, léta Páně 1277, v měsíci listopadu.“
+- typ: odstavec
+  de: |-
+    Ces trois pièces douteuses sont transcrites dans la Collection Lamoignon (t. I, fol. 219, 221 et 248) d'après le Livre vert ancien, aujourd'hui perdu. Elles sont imprimées dans les ordonnances relatives aux métiers par Depping, p. 397.
+  cs: |-
+    Tyto tři pochybné listiny jsou opsány v Collection Lamoignon (t. I, fol. 219, 221 a 248) podle dnes ztracené Livre vert ancien. Otiskl je Depping v nařízeních týkajících se řemesel, s. 397.
+poznamky:
+- n: 1
+  text: 'Soudée (od sou) je dobový výraz pro hodnotu jednoho sou; „trois soudées de robbes“ tedy patrně znamená oděv v hodnotě tří sou, který musel pacholek vlastnit (doklad, že není nuzák a může se zaručit). Výklad není jistý.'

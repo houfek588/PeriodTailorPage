@@ -1,0 +1,132 @@
+id: '263'
+list: '263'
+strana: recto
+sken: 289
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    6. Un seul apprenti par maître, sauf la quatrième et dernière année.
+  cs: |-
+    6. Každý mistr {maître} smí mít jen jednoho učně {apprenti}, s výjimkou čtvrtého a posledního roku [učení].
+- typ: odstavec
+  de: |-
+    7. Défense de transporter l'apprenti d'un maître à un autre sans autorisation des jurés.
+  cs: |-
+    7. Zákaz převádět učně od jednoho mistra k jinému bez svolení přísežných {jurés}.
+- typ: odstavec
+  de: |-
+    8. Les fils de maîtres seront admis à la maîtrise après une légère expérience; ils ne compteront pas comme apprentis, à moins qu'ils soient dans l'atelier d'un autre maître que leur père.
+  cs: |-
+    8. Synové mistrů budou přijati k mistrovskému právu {maîtrise} po lehké zkoušce {expérience}; nepočítají se za učně, ledaže by byli v dílně jiného mistra než svého otce.
+- typ: odstavec
+  de: |-
+    9. Les veuves continueront le métier pendant leur veuvage.
+  cs: |-
+    9. Vdovy mohou po dobu vdovství pokračovat v řemesle {métier}.
+- typ: odstavec
+  de: |-
+    10. Elles pourront faire achever le temps des apprentis; si elles se remarient, les jurés mettront les apprentis chez un autre maître.
+  cs: |-
+    10. Mohou dát učňům dokončit jejich učební dobu; jestliže se znovu provdají, umístí přísežní učně k jinému mistrovi.
+- typ: odstavec
+  de: |-
+    11. Elles ne prendront pas de nouveaux apprentis.
+  cs: |-
+    11. Nové učně přijímat nebudou.
+- typ: odstavec
+  de: |-
+    12. Défense de se soustraire les apprentis sans consentement entre les maîtres.
+  cs: |-
+    12. Mistři si nesmějí navzájem přetahovat učně bez souhlasu [druhého mistra].
+- typ: odstavec
+  de: |-
+    13. Le serviteur devra terminer son temps avant de se louer à un autre.
+  cs: |-
+    13. Čeledín {serviteur} musí dosloužit svou dobu, než se najme k jinému.
+- typ: odstavec
+  de: |-
+    14. Défense d'employer des prévenus de larcins ou autres mauvais cas, avant qu'ils aient purgé leur peine.
+  cs: |-
+    14. Zákaz zaměstnávat osoby obviněné z krádeže nebo jiných zlých skutků, dokud si neodpykají trest.
+- typ: odstavec
+  de: |-
+    15. Les condamnés ne seront jamais admis à la maîtrise.
+  cs: |-
+    15. Odsouzení nebudou nikdy připuštěni k mistrovskému právu.
+- typ: odstavec
+  de: |-
+    16. Un compagnon ayant travaillé quatre ans, s'il épouse la fille d'un maître, parviendra à la maîtrise au même prix que les enfants de maître.
+  cs: |-
+    16. Tovaryš {compagnon}, který pracoval čtyři roky, dosáhne mistrovského práva, ožení-li se s dcerou mistra, za stejnou cenu jako mistrovské děti.
+- typ: odstavec
+  de: |-
+    17. Défense à tous autres que les maîtres de tenir boutique du métier.
+  cs: |-
+    17. Zákaz komukoli kromě mistrů mít krám {boutique} tohoto řemesla.
+- typ: odstavec
+  de: |-
+    18. « Item, que aulcun ne pourra achepter pour vendre en ladicte Ville de Paris aulcunes vieilles ouvraiges de marchandises de chausses de soye ou d'estame, coeffe de soye ou aultre chose appartenant audict mestier, ny le mettre en oeuvre, en quelque façon que ce soit, s'il n'est maistre experimenté et reçeu, sur peyne de deux escus d'amende aplicable moictié au Roy et l'autre moitié à la confrairie dudit mestier.
+  cs: |-
+    18. „Dále, že nikdo nesmí v řečeném městě Paříži kupovat za účelem prodeje žádné staré výrobky z oboru hedvábných nohavic {chausses de soye} nebo nohavic z česané vlny {estame}, hedvábné čepce {coeffe} ani jinou věc náležející k řečenému řemeslu {mestier}, ani je jakkoli zpracovávat, není-li zkušeným a přijatým mistrem {maistre}, pod pokutou {amende} dvou tolarů {escus}, z níž připadne polovina králi a druhá polovina bratrstvu {confrairie} řečeného řemesla.[^1]
+- typ: odstavec
+  de: |-
+    19. « Item, que lesdits maistres pourront et leur sera loisible, pour le bien et commodité de la chose publique, reediffier tous bas de soye et estame et y faire tout ce qui sera necessaire pour la conservation et durée desdictz bas de chausses, y mectre passemens, semelles, rehaussemens et rempiessemens, et faire toutes choses appartenantes audit mestier, comme racoustrer coiffe de soye, bourse de soye et estame, et aultres semblables ouvrages, le tout de bonne soye, laine et estoffes loyalles et marchandes.
+  cs: |-
+    19. „Dále, že řečení mistři mohou a smějí pro dobro a pohodlí obecné věci obnovovat všechny hedvábné punčochy {bas de soye} a punčochy z česané vlny a dělat na nich vše, co bude nutné k zachování a trvanlivosti řečených punčoch {bas de chausses}, nasazovat na ně prýmky {passemens}, chodidla {semelles}, nástavce {rehaussemens} a záplaty {rempiessemens} a dělat všechny věci náležející k řečenému řemeslu, jako spravovat hedvábné čepce, hedvábné měšce a měšce z česané vlny {bourse} a jiné podobné výrobky, to vše z dobrého hedvábí, vlny a poctivých a prodejných látek.[^2]
+- typ: odstavec
+  de: |-
+    20. « Item, les pièces d'estame seront rentresses de mesme estoffe et coulleur, et la chenette sera rapportée l'une à l'autre; et seront les rubans cousus de soye, tant en bas d'estame que bas de soye.
+  cs: |-
+    20. „Dále, záplaty z česané vlny se mají zapošívat {rentresses} stejnou látkou a barvou a řetízek {chenette} [ok] se má navázat jeden na druhý; a stuhy {rubans} se budou přišívat hedvábím, jak na punčochách z česané vlny, tak na hedvábných punčochách.
+- typ: odstavec
+  de: |-
+    21. « Item, que lesdits racoustreurs de bas de chausses pourront vendre ou changer en destail ce qui est de leur mestier pour leur commodité et usance.
+  cs: |-
+    21. „Dále, že řečení správkaři punčoch {racoustreurs de bas de chausses} mohou podle své potřeby a zvyklosti prodávat nebo vyměňovat v drobném to, co patří k jejich řemeslu.
+- typ: odstavec
+  de: |-
+    22. « Item, ils pourront, pour le faict et provision dudit mestier, achepter, partir et lotir avecq toutes personnes qui auront achepté ou achepteront ouvrages vieilles dudit mestier en toutes foires et lieux publicques, soit aux halles de la Ville de Paris ou autres lieux, en payant et acquittant les droictz et debvoirs deubz au Roy et à tous autres qu'il appartient.
+  cs: |-
+    22. „Dále, mohou pro potřebu a zásobení řečeného řemesla kupovat, dělit se a losem rozdělovat {lotir} zboží se všemi osobami, které koupily nebo koupí staré výrobky řečeného řemesla na všech jarmarcích a veřejných místech, ať v tržnicích {halles} města Paříže, nebo jinde, pokud zaplatí a vyrovnají poplatky a dávky náležející králi a všem ostatním, jimž přísluší.
+- typ: odstavec
+  de: |-
+    23. « Item, que deffenses soient faictes à tous maistres bonnetiers de ceste Ville de Paris et faulxbourgs et à tous aultres de racoustrer lesdits bas de soye, estame et tous autres ouvrages dudit mestier. »
+  cs: |-
+    23. „Dále, aby bylo všem mistrům čepičářům {bonnetiers} tohoto města Paříže a předměstí i všem ostatním zakázáno spravovat řečené hedvábné punčochy, punčochy z česané vlny a všechny ostatní výrobky řečeného řemesla.“
+- typ: odstavec
+  de: |-
+    24. Le métier sera administré par quatre jurés, dont deux seront élus le 18 juillet de chaque année. La confrérie des faiseurs de bas était dédiée à saint Louis, le 25 août.
+  cs: |-
+    24. Řemeslo budou spravovat čtyři přísežní, z nichž dva se zvolí každoročně 18. července. Bratrstvo {confrérie} punčochářů {faiseurs de bas} bylo zasvěceno svatému Ludvíkovi (25. srpna).
+- typ: odstavec
+  de: |-
+    25. Ils visiteront tout d'abord les ateliers pour faire recevoir du métier tous ceux qui en travaillent.
+  cs: |-
+    25. Nejprve prohlédnou dílny, aby do řemesla dali přijmout všechny, kdo v něm pracují.
+- typ: odstavec
+  de: |-
+    26. S'ils contreviennent aux règlements, ils payeront double amende.
+  cs: |-
+    26. Poruší-li [přísežní sami] předpisy, zaplatí dvojnásobnou pokutu.
+- typ: odstavec
+  de: |-
+    27. Ils n'entameront pas un procès sans avoir reçu avis de le faire par l'assemblée des maîtres.
+  cs: |-
+    27. Nezahájí žádný soudní spor, aniž by k tomu dostali souhlas shromáždění mistrů.
+- typ: odstavec
+  de: |-
+    « Les articles cy dessus ont esté registrés au Chastellet, le samedy vingt troisiesme jour de juing, l'an mil cinq cens quatre vingt quatre.
+  cs: |-
+    „Výše uvedené články byly zapsány v Châteletu v sobotu dvacátého třetího dne června léta tisícího pětistého osmdesátého čtvrtého.
+- typ: odstavec
+  de: |-
+    « Ce fut fait et extraict audict Chastellet, le samedi sixiesme jour de mars mil six cens trente huit. Registrées, ouy ce consentant le procureur general du Roy, pour jouir par les
+  cs: |-
+    „Toto bylo vyhotoveno a vytaženo v řečeném Châteletu v sobotu šestého dne března tisícího šestistého třicátého osmého. Zapsáno se souhlasem královského generálního prokurátora {procureur general du Roy}, aby
+poznamky:
+- n: 1
+  text: 'Články 18–23 cituje editor doslova ze stanov z roku 1584 (každý článek uvozuje v tisku uvozovka „«“, uzavírací je až za čl. 23); ostatní články jen shrnuje. Écu (tolar) = zlatá, později stříbrná mince; roku 1584 měl zlatý écu hodnotu 60 sou. Chausses de soye zde znamená punčochy (bas de chausses), nikoli středověké nohavice.'
+- n: 2
+  text: 'Passemens = prýmky, lemovky; semelles = chodidla (spodní díl punčochy); rehaussemens = nástavce do výšky (srov. čl. 2 na s. 262); rempiessemens = vsazené záplaty.'

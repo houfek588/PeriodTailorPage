@@ -1,0 +1,79 @@
+id: '123'
+list: '123'
+strana: recto
+sken: 149
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de bidaul(1) aucune thoille neufve ou vielle ou fil aussi(2), et si ne pourra empeser thoilles ne treillis qu'elles ne soient bien et deuement taintes, comme il apartient pour calendrer, sur peine de quarante sols parisis.
+  cs: |-
+    sazemi {bidaul}(1) žádné nové ani staré plátno {thoille} ani také přízi(2); a také nebude smět škrobit plátna ani mřížkovinu {treillis}, nebudou-li dobře a řádně obarvena, jak se náleží před kalandrováním {calendrer}, pod pokutou čtyřiceti pařížských sou {sols parisis}.
+- typ: odstavec
+  de: |-
+    16. Item, que aulcun maistre dudit mestier ne pourra bresiller(3) thoilles taintes en pers, tant neufves que vieilles, si elles ne sont tainctes en cuves de pers bien et deuement, sur peine de quarante sols parisis d'amende.
+  cs: |-
+    16. Rovněž žádný mistr {maistre} řečeného řemesla {mestier} nebude smět brazilkou přibarvovat {bresiller}(3) plátna obarvená namodro {pers}, jak nová, tak stará, nejsou-li dobře a řádně obarvena v modrých kádích, pod pokutou {amende} čtyřiceti pařížských sou.
+- typ: odstavec
+  de: |-
+    17. Item, que aulcun maistre dudit mestier ne pourra vendre fil taint en noir pour fil taint en cuve de Paris, parce que la tainture n'est digne à celle de cuve, là ou l'experience des ouvriers et maistres dudit mestier sont experimentez; ains sera seullement appellé fil à esguillettes et coutouères et non autrement, sur peine de quarante sols parisis d'amende.
+  cs: |-
+    17. Rovněž žádný mistr řečeného řemesla nebude smět prodávat přízi obarvenou načerno za přízi barvenou v pařížské kádi, protože takové barvení se nevyrovná barvení v kádi, v němž se osvědčuje zkušenost dělníků a mistrů řečeného řemesla; nýbrž bude se nazývat jen přízí na tkanice {esguillettes} a coutouères[^1], a nijak jinak, pod pokutou čtyřiceti pařížských sou.
+- typ: odstavec
+  de: |-
+    18. Item, que aulcun maistre dudit mestier ne pourra vendre thoille neufve ne vieille, ne thoilles de quelque coulleur que ce soit, que la pièce desdites thoilles ou treillis ne contiennent quatre aulnes et quatre poulces pour le moings de longueur(4), sur peine de vingt sols parisis.
+  cs: |-
+    18. Rovněž žádný mistr řečeného řemesla nebude smět prodávat nové ani staré plátno ani plátna jakékoli barvy, nemá-li kus řečených pláten nebo mřížkoviny na délku nejméně čtyři lokty {aulnes} a čtyři palce {poulces}(4), pod pokutou dvaceti pařížských sou.
+- typ: odstavec
+  de: |-
+    19. Item, que aulcun desdits maistres ny aultres ne pourront vendre fil noir de chaudière ne droict noir ny soye noire à couldre qui soient puant, ne de mauvaise huille corrompue, et aussy ne pourront vendre soye grasse ne savonnée de savon noir, parce que lesdits fils de soye sont choses qui se mectent en la bouche et pourroient engendrer poison ou infecture au corps et en la bouche(5), et ce sur peine de cent sols parisis d'amende.
+  cs: |-
+    19. Rovněž žádný z řečených mistrů ani nikdo jiný nebude smět prodávat přízi kotlové černi {noir de chaudière} ani pravé černi {droict noir} ani černé hedvábí na šití, které by páchly nebo byly napuštěny špatným zkaženým olejem; a také nebudou smět prodávat hedvábí mastné nebo namydlené černým mýdlem, protože řečené hedvábné nitě jsou věci, které se berou do úst, a mohly by způsobit otravu nebo nákazu těla a úst(5); a to pod pokutou sto pařížských sou.
+- typ: odstavec
+  de: |-
+    20. Item, que aulcun maistre dudit mestier, ne aultre quelqu'il soit, ne pourra mectre soye de Boulongne avecques des soyes de Millan et de Paris, ne soye de Venise à frange avecques soye de Boulongne, ne soye d'Avignon avecques soye fine d'Armenye ou de Boullongne, pour les vendre plus cher et y commectre abbuz, sur peyne de cent sols parisis d'amende.
+  cs: |-
+    20. Rovněž žádný mistr řečeného řemesla ani nikdo jiný, ať je kdokoli, nebude smět mísit boloňské hedvábí[^2] s hedvábím milánským a pařížským, ani benátské hedvábí na třásně s boloňským, ani avignonské hedvábí s jemným hedvábím arménským nebo boloňským, aby je prodával dráž a páchal tím zneužití, pod pokutou sto pařížských sou.
+- typ: odstavec
+  de: |-
+    21. Item, que aulcun dudit mestier ni aultres ne pourront mectre ne faire mectre carryer, ne faire autre tour ou pliz aux fils de soie venduz en la Ville de Paris, ains demourront ès pliz qu'elles ont quant on les aporte d'estranges pais, par ce que le plus souvent on les mect au pliz de Paris pour les vendre plus cher, et ce sur peine de cent sols parisis d'amende.
+  cs: |-
+    21. Rovněž nikdo z řečeného řemesla ani jiní nebudou smět dávat ani nechat dávat hedvábným nitím prodávaným ve městě Paříži carryer[^3] ani jiné stočení či složení {tour ou pliz}, nýbrž nitě zůstanou ve složení, jaké mají, když se přivážejí z cizích zemí, protože se nejčastěji překládají na pařížský způsob, aby se mohly prodat dráž; a to pod pokutou sto pařížských sou.
+- typ: odstavec
+  de: |-
+    22. Item, que aucun maistre dudit mestier ne pourra tenir poix ne balances à peser la marchandise audit mestier, sinon que le poidz soit de marc et ladite balance à cloud carré, le tout bon et juste, comme il apartient, sur peine de cent sols parisis d'amende(6).
+  cs: |-
+    22. Rovněž žádný mistr řečeného řemesla nebude smět mít závaží ani váhy k vážení zboží v řečeném řemesle, leda by závaží bylo podle marky {marc} a řečené váhy se čtyřhranným čepem {cloud carré}, vše dobré a správné, jak náleží, pod pokutou sto pařížských sou(6).
+- typ: odstavec
+  de: (1) «Bidauct», suie de cheminée, employée pour les teintes foncées.
+  cs: (1) „Bidauct“ – komínové saze, užívané na tmavé odstíny.
+- typ: odstavec
+  de: (2) Addition de 1559, «qu'il n'ait pied de galles».
+  cs: |-
+    (2) Dodatek z roku 1559: „nemá-li [látka] základ z duběnek“.
+- typ: odstavec
+  de: (3) Teindre en brésil et aussi rendre friables des étoffes qui doivent rester souples.
+  cs: (3) Barvit brazilským dřevem {brésil}, a také činit křehkými látky, které mají zůstat vláčné.
+- typ: odstavec
+  de: (4) Addition «estant plyée en bougran».
+  cs: |-
+    (4) Dodatek: „je-li složen jako bukram {bougran}“.
+- typ: odstavec
+  de: |-
+    (5) «Et d'avantage, à cause des huilles ou gresses, lesdites denrées augmenteroient du pois accoustumé, qui seroit larecin manifeste.»
+  cs: |-
+    (5) „A navíc by se řečenému zboží kvůli olejům nebo tukům zvýšila obvyklá váha, což by byla zjevná krádež.“
+- typ: odstavec
+  de: |-
+    (6) 23, de 1559. «Item, quelque personne, de quelque estat que ce soit, ne pourra tenir chauldières
+  cs: |-
+    (6) 23, z roku 1559. „Rovněž žádná osoba, ať je jakéhokoli stavu, nebude smět mít kotle {chauldières}
+poznamky:
+- n: 1
+  text: Esguillettes – tkanice s kovovými hroty (agletami), jimiž se šněrovaly a připínaly části oděvu (např. nohavice ke kabátci). „Coutouères“ nedokážu spolehlivě určit; snad jde o nitě k šití (couture) nebo k prošívání, ponechávám v originální podobě.
+- n: 2
+  text: Soye de Boulongne – hedvábí z Bologni (franc. Boulogne-la-Grasse), v 16. století vyhlášené italské hedvábí; nejde o Boulogne-sur-Mer.
+- n: 3
+  text: Carryer – nejasný technický termín, zřejmě jiný způsob soukání nebo navíjení přadena (snad od carre, „čtvercové“ složení); smysl článku je, že se hedvábí z ciziny nesmí přeskládat na pařížský způsob, aby se zakrýval původ a zvyšovala cena.

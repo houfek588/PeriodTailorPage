@@ -1,0 +1,74 @@
+id: '006'
+list: '6'
+strana: verso
+sken: 32
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    à leur arrivée dans Paris; ils régularisent la situation des compagnons et l'élection des jurés, en revenant toujours aux statuts de 1585.
+  cs: |-
+    po jeho příchodu do Paříže; upravují postavení tovaryšů {compagnons} a volbu přísežných {jurés} a vždy se přitom vracejí ke stanovám z roku 1585.
+- typ: odstavec
+  de: |-
+    Un privilège royal accorda pour douze années la concession d'une manufacture d'étoffes de soie et or, de grande largeur, en août 1603 (1). Les ouvriers qui y furent formés en quelques années, s'inspirant sans doute de l'ancienne communauté d'Étienne Boileau, celle des draps et velours (2), se réunirent en métier et s'appelèrent ouvriers en drap d'or de la Place-Royale. A l'expiration de la concession, sur les instances des tissutiers-rubaniers, ils consentirent à ne former qu'un seul métier pour la grande et la petite navette, et leurs délibérations furent approuvées par lettres patentes de février 1655.
+  cs: |-
+    Královské privilegium udělilo v srpnu 1603 na dvanáct let koncesi manufaktuře na hedvábné a zlaté látky velké šíře (1). Dělníci, kteří se v ní během několika let vyučili, se – nepochybně podle vzoru starého cechu z doby Étienna Boileaua, totiž cechu výrobců [hedvábných] suken a sametů (2) – sdružili v řemeslo a nazvali se tkalci zlatohlavu {ouvriers en drap d'or} z Place-Royale. Když koncese vypršela, svolili na naléhání stužkařů {tissutiers-rubaniers}, že vytvoří jediné řemeslo pro velký i malý člunek {navette}[^1], a jejich usnesení byla schválena patentní listinou {lettres patentes} z února 1655.
+- typ: odstavec
+  de: |-
+    Les mêmes difficultés qu'autrefois se présentèrent bientôt; un arrêt du Parlement, daté du 8 avril 1666, délimita définitivement l'ouvrage de chacun, en interdisant aux rubaniers tout ce qui dépassait un tiers d'aune en largeur, comme aux ouvriers de draps d'or tout ce qui était inférieur à cette mesure. Les deux communautés restèrent désormais distinctes et n'empiétèrent plus réciproquement sur leurs ouvrages. Il fallait la haute suprématie du Parlement pour obtenir ce résultat.
+  cs: |-
+    Brzy se objevily tytéž potíže jako dříve; nález parlamentu {arrêt du Parlement} z 8. dubna 1666 definitivně vymezil práci každého z nich, když stužkařům zakázal vše, co přesahovalo šíři jedné třetiny lokte {aune}, a tkalcům zlatohlavu naopak vše, co bylo užší. Oba cechy pak zůstaly oddělené a už si vzájemně do práce nezasahovaly. K dosažení tohoto výsledku byla zapotřebí nejvyšší autorita parlamentu.
+- typ: odstavec
+  de: |-
+    Les autres actes concernent les unions des diverses charges de communauté créées en offices: jurés, auditeurs des comptes, trésoriers-payeurs, greffiers d'apprentissage, inspecteurs des jurés, puis les rappels à l'observation des règlements. Les brevets et entrées dans le métier, les prix des maîtrises, les réceptions des maîtres sans qualité, l'achat des charges, sont aussi onéreux que pour les autres communautés, mais les documents ne font pas paraître chez les rubaniers une situation financière trop obérée. Avant la création des offices, la communauté se trouvait chargée d'une seule rente de 400 livres. Les jurés lui coûtent 16,000 livres; mais, pour gager cet emprunt, elle obtient l'autorisation d'augmenter les droits de chaque grade (3). Les emprunts successifs de 13,000 livres en 1702 pour les trésoriers-payeurs, de 10,000 livres pour les visiteurs de poids et mesures en 1707, et d'autres encore qui nous ont échappé dans la confusion des taxes d'offices, ont tous été répartis directement entre les maîtres, sans atteindre l'ensemble du métier, soit par la dette commune, soit par un nombre exagéré de maîtrises sans qualité.
+  cs: |-
+    Ostatní listiny se týkají připojení {unions} různých cechovních funkcí zřízených jako [kupované] úřady {offices}[^2] – přísežných, revizorů účtů, pokladníků-plátců, písařů učňovských smluv a inspektorů přísežných –, dále připomínek, aby se dodržovaly řády. Učební smlouvy {brevets} a poplatky za vstup do řemesla, ceny mistrovského práva {maîtrises}, přijímání mistrů „bez kvalifikace“ {maîtres sans qualité}[^3] a výkup úřadů jsou stejně nákladné jako u ostatních cechů, listiny však neukazují, že by stužkaři byli příliš zadluženi. Před zřízením úřadů byl cech zatížen jen jedinou rentou ve výši 400 liber {livres}. Úřady přísežných ho stojí 16 000 liber; aby však mohl tuto půjčku zajistit, dostává povolení zvýšit poplatky za každý stupeň (3). Další půjčky – 13 000 liber v roce 1702 na úřady pokladníků-plátců, 10 000 liber na úřady ohledačů vah a měr v roce 1707 a ještě jiné, které nám v změti poplatků za úřady unikly – byly všechny rozvrženy přímo mezi mistry, aniž by zatížily řemeslo jako celek, ať už společným dluhem, nebo nadměrným počtem mistrovství udělených bez kvalifikace.
+- typ: odstavec
+  de: |-
+    Dans le tableau des métiers, vers 1750, Savary compte 735 tissutiers-rubaniers, 318 ouvriers d'étoffes d'or, 20 découpeurs-égratigneurs de soie, plus les ouvriers en draps d'or. Si l'on y ajoute les ouvriers en soie, comme les passementiers portés à 530, les brodeurs à 265, et enfin tous les métiers de la toilette et les merciers, on voit combien l'industrie de la soie était considérable dans Paris.
+  cs: |-
+    V přehledu řemesel kolem roku 1750 napočítává Savary 735 stužkařů, 318 tkalců zlatých látek, 20 vystřihovačů a rýhovačů hedvábí {découpeurs-égratigneurs de soie}[^4] a k tomu tkalce zlatohlavu. Připočteme-li další hedvábníky, například prýmkaře {passementiers}, jichž bylo 530, vyšívače {brodeurs} v počtu 265, a konečně všechna řemesla zabývající se toaletou a kramáře {merciers}, vidíme, jak významné bylo v Paříži hedvábnictví.
+- typ: odstavec
+  de: |-
+    En 1776, à la réorganisation des communautés dissoutes par Turgot, les tissutiers-rubaniers entrèrent pour la première fois dans les Six Corps, où ils occupèrent le cinquième rang, sous le nom de fabricants d'étoffes et gazes de soie, tissutiers-rubaniers. Leur maîtrise fut fixée à 600 livres.
+  cs: |-
+    Roku 1776, při obnově cechů zrušených Turgotem[^5], vstoupili stužkaři poprvé do Šesti sborů {Six Corps}, kde zaujali páté místo, a to pod názvem výrobci hedvábných látek a gáz, stužkaři {fabricants d'étoffes et gazes de soie, tissutiers-rubaniers}. Poplatek za jejich mistrovské právo byl stanoven na 600 liber.
+- typ: odstavec
+  de: |-
+    Les passementiers-boutonniers, déjà unis en 1776 aux brodeurs-chasubliers, fusionnèrent à nouveau en 1784 avec les rubaniers (4), en formant ainsi un seul et même Corps de tous les ouvriers travaillant l'or et la soie dans toutes leurs applications. Les passementiers s'étaient séparés des rubaniers au XVIe siècle, par leurs statuts de 1558, et, comme tant de métiers ainsi érigés par l'administration de la Renaissance, ils se réunirent à la fin du XVIIIe siècle, où le groupement de plusieurs métiers en une importante communauté paraissait, à tort où à raison, plus en faveur.
+  cs: |-
+    Prýmkaři-knoflíkáři {passementiers-boutonniers}, spojení již roku 1776 s vyšívači kasulí {brodeurs-chasubliers}, se roku 1784 sloučili ještě se stužkaři (4) a vytvořili tak jediný sbor {Corps} všech řemeslníků zpracovávajících zlato a hedvábí ve všech jejich podobách. Prýmkaři se od stužkařů oddělili v 16. století svými stanovami z roku 1558 a jako tolik jiných řemesel, která takto ustavila renesanční správa, se znovu spojili koncem 18. století, kdy se – ať právem, či neprávem[^6] – dávala přednost seskupování více řemesel do jednoho velkého cechu.
+- typ: odstavec
+  de: (1) Métiers de Paris, t. II, titre XIII, p. 286.
+  cs: (1) Métiers de Paris, sv. II, titul XIII, s. 286.
+- typ: odstavec
+  de: (2) Livre des Métiers, titre XL, p. 76.
+  cs: (2) Livre des Métiers, titul XL, s. 76.
+- typ: odstavec
+  de: (3) Ci-dessous, déclaration du 12 janvier 1692.
+  cs: (3) Níže, deklarace z 12. ledna 1692.
+- typ: odstavec
+  de: (4) Métiers de Paris, t. II, Brodeurs, p. 185.
+  cs: (4) Métiers de Paris, sv. II, Brodeurs (Vyšívači), s. 185.
+poznamky:
+- n: 1
+  text: |-
+    Velký člunek (grande navette) – tkaní širokých látek (sukna, samety, zlatohlav); malý člunek (petite navette) – tkaní úzkého zboží (stuhy, pásky, prýmky).
+- n: 2
+  text: |-
+    Od konce 17. století zřizovala koruna z fiskálních důvodů v cechách dědičné kupované úřady (offices) – přísežné, revizory účtů, pokladníky aj.; cechy je obvykle samy vykupovaly a „připojovaly“ (unir) k cechu, aby si zachovaly samosprávu, a zadlužovaly se přitom.
+- n: 3
+  text: |-
+    Maîtres sans qualité – mistři přijatí do cechu bez předepsaného vyučení a mistrovského kusu, jen za zaplacení poplatku (často při mimořádných prodejích mistrovství ve prospěch koruny).
+- n: 4
+  text: |-
+    Découpeurs-égratigneurs – řemeslníci, kteří hedvábné látky zdobili vystřihováním (découper) a rýhováním či vyrýváním vzorů horkým železem (égratigner).
+- n: 5
+  text: |-
+    Ministr financí Anne Robert Jacques Turgot zrušil ediktem z února 1776 pařížské cechy; po jeho pádu je edikt ze srpna 1776 obnovil v pozměněné podobě (Šest sborů a 44 cechů, mnohé sloučené).
+- n: 6
+  text: |-
+    „À tort où à raison“ – v tisku chybně „où“ místo „ou“; ponecháno podle předlohy.

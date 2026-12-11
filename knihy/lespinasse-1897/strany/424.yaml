@@ -1,0 +1,71 @@
+id: '424'
+list: '424'
+strana: verso
+sken: 450
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    enfin, sans prix de maîtrise et comme profession rendue libre, les «fripiers-brocanteurs, achetant et vendant dans les rues, halles et marchés et non en place fixe».
+  cs: |-
+    a konečně, bez poplatku za mistrovské právo {maîtrise} a jako svobodnou živnost, „vetešníky-kramáře {fripiers-brocanteurs}, kteří kupují a prodávají v ulicích, tržnicích a na trzích, a ne na stálém místě“.
+- typ: odstavec
+  de: |-
+    Bientôt après, ces derniers se rétablirent en corporation avec des règlements spéciaux transcrits dans la déclaration royale du 29 mars 1778; puis les tailleurs-fripiers, par lettres patentes du 1er octobre 1784, rédigèrent des statuts où ils résument tous les privilèges anciens de la communauté: monopole de la vente des vêtements réparés, dominos et travestissements de bal, vêtements de corps, fournitures des obsèques, dégraissage et teinture des étoffes; l'administration par les syndics et adjoints restant à peu près dans les mêmes conditions (1).
+  cs: |-
+    Brzy nato se tito poslední znovu ustavili jako korporace se zvláštními předpisy, zapsanými v královské deklaraci z 29. března 1778; poté krejčí-vetešníci {tailleurs-fripiers} na základě patentní listiny {lettres patentes} z 1. října 1784 sepsali stanovy {statuts}, v nichž shrnují všechny staré výsady cechu {communauté}: výhradní prodej opravených oděvů, domin a plesových maškarních kostýmů {travestissements de bal}, spodního oblečení {vêtements de corps}, potřeb k pohřbům, odmašťování a barvení látek; správa prostřednictvím syndiků {syndics} a jejich pomocníků {adjoints} zůstala zhruba za stejných podmínek (1).[^1]
+- typ: nadpis
+  uroven: 2
+  de: I. 1441, 29 juillet.
+  cs: I. 1441, 29. července.
+- typ: odstavec
+  de: Accord entre le duc de Bourbon, grand chambrier de France, et la communauté des fripiers, contenant leurs statuts en 14 articles (2).
+  cs: Dohoda mezi vévodou Bourbonským, velkým komořím Francie {grand chambrier de France}, a cechem vetešníků {fripiers}, obsahující jejich stanovy o 14 článcích (2).
+- typ: odstavec
+  de: Arch. nat., Livre jaune petit, Y 5, fol. 130. — Coll. Lamoignon, t. IV, fol. 271. Coll. Delamare, ms. fr. 21795, fol. 73.
+  cs: Arch. nat., Livre jaune petit, Y 5, fol. 130. — Coll. Lamoignon, t. IV, fol. 271. Coll. Delamare, ms. fr. 21795, fol. 73.
+- typ: odstavec
+  de: |-
+    Accordé est, s'il plaist au Roy nostre sire, et à sa court de Parlement, entre Mgr le duc de Bourbon, comte de Clermont et chambrier de France, d'une
+  cs: |-
+    Ujednáno jest, ráčí-li to králi, našemu pánu, a jeho parlamentnímu soudu, mezi jeho Milostí vévodou Bourbonským, hrabětem z Clermontu a komořím Francie, na jedné
+- typ: odstavec
+  de: |-
+    (1) Statuts, ordonnances et règlements des fripiers de Paris, 1695, in-4°. — Grou, 1735, in-4°. — Paulus Dumesnil, 1751, in-4° de 126 pages. — Valade, 1772, in-12.
+  cs: |-
+    (1) Statuts, ordonnances et règlements des fripiers de Paris, 1695, in-4°. — Grou, 1735, in-4°. — Paulus Dumesnil, 1751, in-4°, 126 stran. — Valade, 1772, in-12.
+- typ: odstavec
+  de: |-
+    M. Georges Villain a présenté, en 1892, au Conseil municipal de Paris, un rapport très documenté sur la friperie et le marché du Temple.
+  cs: |-
+    Pan Georges Villain předložil roku 1892 pařížské obecní radě velmi důkladně doloženou zprávu o vetešnictví {friperie} a o tržišti Temple {marché du Temple}.
+- typ: odstavec
+  de: |-
+    (2) 1279, janvier. — Lettres portant règlement sur les places que doivent occuper dans les halles de Paris les vendeurs de cuirs et souliers, les lingères et les fripiers. (Trésor des chartes, Reg. 99, pièce 127. — Ord. des R. de France, t. V, p. 107.)
+  cs: |-
+    (2) 1279, leden. — Listina upravující místa, která mají v pařížských tržnicích zaujímat prodavači kůží a obuvi, švadleny prádla {lingères} a vetešníci. (Trésor des chartes, Reg. 99, pièce 127. — Ord. des R. de France, t. V, p. 107.)
+- typ: odstavec
+  de: |-
+    1303. — Arrêt du Parlement (en latin) prononçant que les fripiers-colporteurs ne pourront demeurer devant les boutiques des fripiers et charrons, dans la rue de la Charronnerie, mais qu'ils seront tenus d'aller et venir, excepté si l'on marchande un de leurs objets. (Coll. Lamoignon, t. I, fol. 352.) Autre ordonnance sur même défense. (Ibid., t. II, fol. 460.)
+  cs: |-
+    1303. — Nález parlamentu {Arrêt du Parlement} (latinsky), podle něhož podomní vetešníci {fripiers-colporteurs} nesmějí postávat před krámy vetešníků a kolářů v ulici de la Charronnerie, nýbrž musejí chodit sem a tam, ledaže se někdo smlouvá o některé jejich zboží. (Coll. Lamoignon, t. I, fol. 352.) Další nařízení o témž zákazu. (Ibid., t. II, fol. 460.)
+- typ: odstavec
+  de: |-
+    1331, 6 mai. — Lettres patentes de Philippe VI faisant défense aux crieurs et crieuses fripières de s'arrêter rue Saint-Denis, depuis la rue de la Heaumerie jusqu'à l'église des Saints-Innocents, et rue des Lombards, depuis la rue de la Vieille-Monnaie jusqu'à l'église Sainte-Opportune. (Coll. Lamoignon, t. II, fol. 17. — Ordonn., t. IV, p. 82.)
+  cs: |-
+    1331, 6. května. — Patentní listina Filipa VI., kterou se vyvolávačům a vyvolávačkám vetešnického zboží {crieurs et crieuses fripières} zakazuje zastavovat se v ulici Saint-Denis od ulice de la Heaumerie až ke kostelu Neviňátek a v ulici des Lombards od ulice de la Vieille-Monnaie až ke kostelu Sainte-Opportune. (Coll. Lamoignon, t. II, fol. 17. — Ordonn., t. IV, p. 82.)
+- typ: odstavec
+  de: |-
+    1331, 8 juin. — Sentence du prévôt et lettres de mars 1335 sur le même objet. (Coll. Lamoignon, t. II, fol. 19 et 29.)
+  cs: |-
+    1331, 8. června. — Rozhodnutí prévôta {prévôt} a listina z března 1335 o téže věci. (Coll. Lamoignon, t. II, fol. 19 et 29.)
+- typ: odstavec
+  de: |-
+    1356, 17 août. — Texte des statuts des fripiers par Étienne Boileau, vidimé simplement par ces
+  cs: |-
+    1356, 17. srpna. — Znění stanov vetešníků podle Étienna Boileaua, vidimované {vidimé} pouze těmito
+poznamky:
+- n: 1
+  text: 'Pod tímto odstavcem je v tisku vyobrazen jeton cechu vetešníků (líc a rub; v edici bez samostatného výřezu). Líc: poprsí Ludvíka XV. s vavřínovým věncem, opis LUD. XV. REX OPT. & CHRISTIANISS. (Ludvík XV., nejlepší a nejkřesťanštější král). Rub: na oblacích sedící postava s křížem a praporcem, k níž se sklání ženská postava se svatozáří; opis CLEMENTIA · AMOR · F…MEN (konec opisu není na skenu spolehlivě čitelný; Clementia, Amor = shovívavost, láska), v exergu COMMUNAUTÉ DES MARCHANDS FRIPIERS a letopočet 176[3?] (poslední číslice nejistá) – Cech kupců vetešníků.'

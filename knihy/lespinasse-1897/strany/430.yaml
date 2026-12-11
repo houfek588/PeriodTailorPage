@@ -1,0 +1,54 @@
+id: '430'
+list: '430'
+strana: verso
+sken: 456
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: III. 1544, juin.
+  cs: III. 1544, červen.
+- typ: odstavec
+  de: Lettres patentes de François Ier confirmant les statuts des fripiers, en 21 articles.
+  cs: Patentní listina {Lettres patentes} Františka I. potvrzující stanovy {statuts} vetešníků {fripiers} o 21 článcích.
+- typ: odstavec
+  de: Arch. nat., Ordonn., 1er vol. de Charles IX, X1a 8624, fol. 40. — Coll. Lamoignon, t. VI, fol. 802. Coll. Delamare, ms. fr. 21795, fol. 99.
+  cs: Arch. nat., Ordonn., 1er vol. de Charles IX, X1a 8624, fol. 40. — Coll. Lamoignon, t. VI, fol. 802. Coll. Delamare, ms. fr. 21795, fol. 99.
+- typ: odstavec
+  de: |-
+    Françoys..... après que, par permission et ordonnance de nostre très cher et très amé fils Charles, duc d'Orleans, pair et grand chambrier de France, les maistres fripiers de nostredite Ville et banlieue de Paris ont esté assemblés et, par l'avids de plusieurs grans et notables personnages de son conseil, ont esté certains articles concernant ledit mestier de friperie extraits des anciennes ordonnances et redigés par escrit, Nous, inclinans liberalement à la supplicacion et requeste de nostredit très cher et très amé fils et grand chambrier de France, qu'il Nous a pour cest effect aujourd'hui faite..... ordonnons que lesdis fripiers en usent en la forme et manière qui s'ensuit (1):
+  cs: |-
+    František..... poté co se se svolením a z nařízení našeho velmi drahého a velmi milého syna Karla, vévody orleánského, pera a velkého komořího Francie {grand chambrier de France}, shromáždili mistři vetešníci {maistres fripiers} našeho řečeného města a předměstí Paříže a co byly na radu několika vznešených a významných osob z jeho rady vybrány ze starých nařízení a sepsány jisté články týkající se řečeného vetešnického řemesla {mestier de friperie}, My, ochotně nakloněni prosbě a žádosti našeho řečeného velmi drahého a velmi milého syna a velkého komořího Francie, kterou Nám za tím účelem dnes přednesl,..... nařizujeme, aby se řečení vetešníci jimi řídili v této formě a tímto způsobem (1):
+- typ: odstavec
+  de: |-
+    4. Que tous lesdits maistres fripiers consentiront et confesseront le droit de visitation de leurdit mestier appartenir au grand chambrier de France, à cause de ladite grande chambrerie, laquelle visitation se fera en la manière qui s'ensuit: c'est à savoir qu'une fois l'an, le lundi prochain et preceddent le jour des Cendres, tous les maistres fripiers s'assembleront en la halle de la friperie à Paris, et là seront esleus par eulx, après serment solennel par eulx fait, deux preud'hommes jurés et gardes dudit mestier, en la presence du maire, juge de ladite chambrerie de France pour ledit grand chambrier, pour par lesdits deux esleus exercer l'estat de jurez dudit mestier, avec deux anciens qui demeureront par chascun an. Lesquels jurés et gardes auront pouvoir de visiter toutes denrées et marchandises, tous les ouvriers et marchans d'iceulx. Et des faultes et malfaçons qu'ils trouveront avoir esté faictes et commises en iceux mestier et marchandise, faire leurs rapports par devant ledit grand chambrier ou son commis (2).
+  cs: |-
+    4. Že všichni řečení mistři vetešníci svolí a uznají, že právo prohlídky {visitation} jejich řečeného řemesla náleží velkému komořímu Francie z titulu řečeného velkého komornictva {grande chambrerie}. Tato prohlídka se bude konat takto: totiž jednou do roka, v pondělí bezprostředně předcházející Popeleční středě {jour des Cendres}, se všichni mistři vetešníci shromáždí ve vetešnické tržnici {halle de la friperie} v Paříži a tam si po slavnostní přísaze, kterou složí, zvolí dva poctivé muže za přísežné a strážce {jurés et gardes} řečeného řemesla, za přítomnosti správce {maire}, soudce řečeného komornictva Francie za řečeného velkého komořího, aby tito dva zvolení vykonávali úřad přísežných řečeného řemesla spolu se dvěma staršími {anciens}, kteří zůstanou každý rok. Tito přísežní a strážci budou mít moc prohlížet všechno zboží a všechny jeho dělníky {ouvriers} a kupce. A o chybách a vadném zhotovení {malfaçons}, které shledají, že byly v řečeném řemesle a obchodu učiněny a spáchány, podají zprávu před řečeným velkým komořím nebo jeho zmocněncem (2).
+- typ: odstavec
+  de: (1) 1. Il faudra acheter le métier de fripier du grand chambrier de France.
+  cs: (1) 1. Vetešnické řemeslo bude třeba koupit od velkého komořího Francie.
+- typ: odstavec
+  de: 2. Deux apprentis par maître à trois ans de service et à dix sols d'entrée.
+  cs: 2. Dva učni {apprentis} na mistra, se tříletou službou a vstupním poplatkem deset sou {sols}.
+- typ: odstavec
+  de: 3. Pour être reçu maître, il faudra être de bonne vie et renommée, avoir fait son temps d'apprentissage, son chef-d'œuvre en présence des jurés et payer un demi-marc d'argent.
+  cs: 3. K přijetí za mistra bude třeba být dobrého života a pověsti, mít odbytou učební dobu {apprentissage}, zhotovit mistrovský kus {chef-d'œuvre} v přítomnosti přísežných a zaplatit půl hřivny stříbra {demi-marc d'argent}.
+- typ: odstavec
+  de: (2) 5. Les sergents et officiers de la grande chambrerie pourront saisir directement les denrées défectueuses des colporteurs.
+  cs: (2) 5. Soudní sluhové {sergents} a úředníci velkého komornictva smějí přímo zabavovat {saisir} vadné zboží podomních obchodníků {colporteurs}.
+- typ: odstavec
+  de: 6, 7. Défense aux fripiers d'acheter aucunes marchandises volées ou incertaines, à peine de se voir privés du métier.
+  cs: 6, 7. Vetešníkům se zakazuje kupovat jakékoli zboží kradené nebo nejistého původu, pod trestem ztráty řemesla {métier}.
+- typ: odstavec
+  de: 8. Il faudra être maître fripier pour vendre des objets neufs ou réparés.
+  cs: 8. K prodeji nových nebo opravených věcí je třeba být mistrem vetešníkem.
+- typ: odstavec
+  de: 9. Les jurés pourront saisir toutes étoffes chez les personnes autres que les fripiers.
+  cs: 9. Přísežní smějí zabavovat všechny látky u jiných osob než vetešníků.
+- typ: odstavec
+  de: 10. Défense aux colporteurs de lotir dans les arrivages avec les maîtres fripiers.
+  cs: 10. Podomním obchodníkům se zakazuje losovat o podíly na dovezeném zboží {lotir dans les arrivages} spolu s mistry vetešníky.
+- typ: odstavec
+  de: 11. Les colporteurs ne pourront vendre aucunes friperies les trois jours de marché, mercredi,
+  cs: 11. Podomní obchodníci nesmějí prodávat žádnou veteš {friperies} ve tři tržní dny, ve středu,

@@ -1,0 +1,51 @@
+id: 099
+list: '99'
+strana: recto
+sken: 125
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sanz que iceulx foulons les puissent prendre ne louer hors ladicte place, ne aussi iceulx ouvriers eulx louer hors d'icelle place qui se tient tantost après la messe de ladicte confrarie, sur peine de quinze sols parisis, c'est assavoir, dix sols parisis le maistre et cinq sols parisis le varlet, à applicquer comme dessus.
+  cs: |-
+    a valcháři {foulons} je nesmějí brát ani najímat mimo řečené náměstí a ani dělníci {ouvriers} se nesmějí dávat najímat mimo toto náměstí, kde se [nábor] koná hned po mši řečeného bratrstva {confrarie}, pod pokutou patnácti pařížských sou {sols parisis}, totiž deset pařížských sou mistr a pět pařížských sou pacholek {varlet}, k rozdělení jako výše.
+- typ: odstavec
+  de: |-
+    12. Item, que tous iceulx varletz ouvriers vendront et seront tenuz entrer et venir en besongne chacun jour oudit mestier ès hostels de leurs maistres, c'est assavoir, depuis la Saint-Remy jusques aux Brandons, à six heures du matin, et laisseront l'ouvrouer à cinq heures du soir, et depuis les Brandons jusques à ladicte Saint-Remy entreront chacun jour en besongne à cinq heures du matin et laisseront l'ouvrouer à sept heures du soir; et ne pourront ouvrer dudit mestier outre lesdictes heures, quant au fait de fouler et laver, sur peine de cinq sols parisis. Mais pourront parachever à laver l'ouvrage qu'ils auront encommencé sur aucuns draps, sans pour ce encourir en quelque offence (1).
+  cs: |-
+    12. Item, že všichni tito pacholci dělníci přijdou a jsou povinni nastoupit a přicházet do práce v řečeném řemesle {mestier} každý den do domů svých mistrů {maistres}, totiž od svatého Remigia do první neděle postní {Brandons}[^1] v šest hodin ráno a dílnu {ouvrouer} opustí v pět hodin večer, a od první neděle postní do řečeného svatého Remigia nastoupí do práce každý den v pět hodin ráno a dílnu opustí v sedm hodin večer; a mimo tyto hodiny nesmějí v řečeném řemesle pracovat, pokud jde o valchování a praní, pod pokutou pěti pařížských sou. Smějí však dokončit praní práce, kterou na některých suknech {draps} započali, aniž by se tím čehokoli provinili (1).
+- typ: odstavec
+  de: |-
+    15. Item, ne pourront ouvrer d'aucunes des appartenances dudit mestier ès vigilles des festes qui s'ensuyvent, depuis une heure sonnée de midy, c'est assavoir, ès vigilles de Pasques, l'Ascension nostre Seigneur, la Penthecouste, du Sᵗ Sacrement, de la Saint Jehan Baptiste, de l'Assumption nostre Dame, la Toussains et de la Nativité nostre Seigneur, en peine de cinq solz parisis à appliquer la moictié auxdiz jurez et l'autre moictié à la dicte confrarie.
+  cs: |-
+    15. Item, v předvečer níže uvedených svátků nesmějí od odbití jedné hodiny odpolední konat žádnou práci náležející k řečenému řemeslu, totiž v předvečer Velikonoc, Nanebevstoupení Páně, Letnic, Božího těla, svatého Jana Křtitele, Nanebevzetí Panny Marie, Všech svatých a Narození Páně, pod pokutou pěti pařížských sou, z níž polovina připadne řečeným přísežným {jurez} a druhá polovina řečenému bratrstvu.
+- typ: odstavec
+  de: |-
+    16. Item, nulz maistres foulons ne pevent ne ne doivent prandre en paiement denrées, quelles que elles soient, pour leurs salaires des draps qu'ils aient foulez ou lavez, fors deniers comptans, à ce qu'ils puissent mieulx paier et contenter les ouvriers qu'ils auront mis en besongne et aussy que l'euvre soit mieulx faicte, sur peine de dix sols parisis d'amende, à appliquer comme dessus, c'est assavoir les deux parts au Roy et le tiers auxdits jurez.
+  cs: |-
+    16. Item, žádní mistři valcháři nesmějí ani nemají brát jako mzdu za sukna, která vyvalchovali nebo vyprali, zboží, ať je jakékoli, nýbrž jen hotové peníze, aby mohli lépe platit a uspokojovat dělníky, které zaměstnali, a také aby práce byla lépe odvedena, pod pokutou {amende} deseti pařížských sou k rozdělení jako výše, totiž dvě třetiny králi a třetina řečeným přísežným.
+- typ: odstavec
+  de: |-
+    17. Item deux maistres dudit mestier ne pourront ouvrer ne besongner dudit mestier en ung ouvrouer, ensemble à commun prouffit, pour eschener et remedier à plusieurs inconveniens qui s'en pourroient ensuyr, sur peine de vint sols parisis à appliquer les deux parts au Roy et le tiers aux jurez.
+  cs: |-
+    17. Item, dva mistři řečeného řemesla nesmějí pracovat ani konat práci řečeného řemesla v jedné dílně společně na společný zisk, aby se předešlo a odpomohlo mnoha nepříjemnostem, které by z toho mohly vzejít, pod pokutou dvaceti pařížských sou, z níž dvě třetiny připadnou králi a třetina přísežným.
+- typ: odstavec
+  de: |-
+    18. Item, les compaignons varletz ouvriers dudit mestier, qui auront esté apprentiz, acquis ou gaigné la franchise dudit mestier en ceste dicte Ville de Paris, seront louez, mis en euvre et en besongne par iceulx maistres paravant ceulx qui n'auront pas acquis la franchise, en faisant aussi bon compte de leurs peines et salaires, comme les autres, sur la dicte peine de vint sols parisis à appliquer les deux parts au Roy et le tiers aux jurez.
+  cs: |-
+    18. Item, tovaryši {compaignons}, pacholci a dělníci řečeného řemesla, kteří se v tomto řečeném městě Paříži vyučili {apprentiz} a nabyli či si vysloužili právo řemesla {franchise}, budou mistry najímáni a zaměstnáváni přednostně před těmi, kdo toto právo nenabyli, a jejich práce a mzda jim bude zúčtována stejně dobře jako ostatním, pod řečenou pokutou dvaceti pařížských sou, z níž dvě třetiny připadnou králi a třetina přísežným.
+- typ: odstavec
+  de: |-
+    19. Item, tous les foulons de draps de la Ville de Paris doivent et sont tenuz paier chascun d'eulx par chascun an, au Roy nostre Seigneur ou à son receveur à Paris, six sols parisis de hauban, et par ce sont quictes et francs de tout tonlieu
+  cs: |-
+    19. Item, všichni valcháři sukna {foulons de draps} města Paříže mají a jsou povinni platit každý z nich každý rok králi, našemu pánu, nebo jeho výběrčímu v Paříži šest pařížských sou hauban {hauban}[^2], a tím jsou prosti a osvobozeni od veškerého tržního cla {tonlieu}
+- typ: odstavec
+  de: (1) 13-14. Défense de travailler la nuit et les jours de fête.
+  cs: (1) 13–14. Zákaz pracovat v noci a ve svátky.
+poznamky:
+- n: 1
+  text: 'Svatý Remigius (Saint-Remy) se slavil 1. října; „Brandons“ (dimanche des Brandons, neděle pochodní) je první neděle postní. Zimní pracovní doba tedy platila zhruba od října do začátku postu.'
+- n: 2
+  text: 'Hauban – starobylý roční poplatek placený králi některými pařížskými řemeslníky (haubaniers), který je osvobozoval od části tržních poplatků; podrobně o něm Livre des Métiers Étienna Boileaua.'

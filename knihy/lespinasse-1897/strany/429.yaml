@@ -1,0 +1,62 @@
+id: '429'
+list: '429'
+strana: recto
+sken: 455
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: II. 1467, 24 juin.
+  cs: II. 1467, 24. června.
+- typ: odstavec
+  de: Lettres patentes de Louis XI confirmant les statuts des fripiers et y ajoutant 3 articles.
+  cs: Patentní listina {Lettres patentes} Ludvíka XI., která potvrzuje stanovy {statuts} vetešníků {fripiers} a připojuje k nim 3 články.
+- typ: odstavec
+  de: Arch. nat., Livre jaune petit, Y 5, fol. 130. — Coll. Lamoignon, t. IV, fol. 518.
+  cs: Arch. nat., Livre jaune petit, Y 5, fol. 130. — Coll. Lamoignon, t. IV, fol. 518.
+- typ: odstavec
+  de: |-
+    Loys, par la grace de Dieu, Roy de France..... octroyons joindre auxdits articles (de 1441) les poins et articles qui s'ensuivent, c'est assavoir:
+  cs: |-
+    Ludvík, z Boží milosti král Francie..... povolujeme připojit k řečeným článkům (z roku 1441) tyto body a články, totiž:
+- typ: odstavec
+  de: |-
+    1. Que desoremais homme ne femme soy entremectant dudit mestier et marchandise ne pourra, ès jours de mercredi, vendredi et samedi, vendre ne debiter aucunes desdites denrées, en quelque manière que ce soit, sur la peyne autrefois et par les anciens statuz dudit mestier en tel cas introduite et ordonnée, qui est de quarante solz parisis à applicquer, moictié à Nous et l'autre moictié à la confrairie et bannière dudit mestier.
+  cs: |-
+    1. Že napříště žádný muž ani žena, kteří se zabývají řečeným řemeslem {mestier} a obchodem, nesmějí ve středu, v pátek a v sobotu prodávat ani rozprodávat jakékoli řečené zboží, jakýmkoli způsobem, pod trestem, který byl pro takový případ již dříve zaveden a nařízen starými stanovami řečeného řemesla, totiž [pokutou] čtyřiceti pařížských sou {solz parisis}, z níž připadne polovina Nám a druhá polovina bratrstvu {confrairie} a korouhvi {bannière} řečeného řemesla.[^1]
+- typ: odstavec
+  de: |-
+    2. Item, et pour ce que ung chascun maistre dudit mestier à sa reception en icelle est tenu faire ung disner à tous ceulx dudit mestier, qui est de grant coust et despense, Nous voulons et ordonnons que doresnavant ceulx qui seront reçeuz et passez maistres au mestier dessusdit ne feront aucun disner aux autres maistres; mais paiera chascun qui vouldra estre passé maistre, huit livres parisis au lieu dudit disner; lesquels huit livres seront convertiz et employez ès affaires et necessitez dudit mestier, et ès frais de la bannière d'icelluy; au paiement desquelz huit livres n'entendons et ne voulons estre comprins les fils de maistres dudit mestier.
+  cs: |-
+    2. Item, protože každý mistr {maistre} řečeného řemesla je povinen při svém přijetí vystrojit hostinu všem z řečeného řemesla, což je spojeno s velkými náklady a výdaji, chceme a nařizujeme, aby napříště ti, kdo budou přijati a prohlášeni za mistry výše řečeného řemesla, nevystrojovali ostatním mistrům žádnou hostinu, nýbrž aby každý, kdo bude chtít být prohlášen mistrem, zaplatil místo řečené hostiny osm pařížských liber {livres parisis}; těchto osm liber bude obráceno a vynaloženo na záležitosti a potřeby řečeného řemesla a na výdaje jeho korouhve. Do placení těchto osmi liber nemíníme a nechceme zahrnout syny mistrů řečeného řemesla.
+- typ: odstavec
+  de: |-
+    3. Item, que doresnavant les quatre jurez et clerc dudit mestier, et aussy les principal et soubz principal de leur bannière, seront frans, durant le temps qu'ils auront lesdites charges du guet, de quatorze deniers, duquel nous les affranchissons et exceptons par ces presentes.
+  cs: |-
+    3. Item, že napříště budou čtyři přísežní {jurez} a písař {clerc} řečeného řemesla, jakož i velitel a podvelitel jejich korouhve, po dobu, kdy budou zastávat řečené úřady, osvobozeni od noční stráže {guet} [a od poplatku] čtrnácti denárů {deniers}, od nichž je touto listinou osvobozujeme a vyjímáme.[^2]
+- typ: odstavec
+  de: |-
+    Donné à Chartres, le vingt quatriesme jour du mois de juing, l'an de grace mil quatre cens soixante sept et de nostre regne le sixiesme (1).
+  cs: |-
+    Dáno v Chartres dvacátého čtvrtého dne měsíce června léta Páně tisícího čtyřstého šedesátého sedmého a našeho panování šestého (1).
+- typ: odstavec
+  de: |-
+    (1) 1474, avril. — Lettres patentes de Louis XI confirmant celles accordées en 1188 aux femmes qui ont coutume de vendre de la friperie et autres marchandises, proche les halles et le cimetière des Saints-Innocents, et celles de 1303. (Arch. nat., Y 5, fol. 146. — Coll. Lamoignon, t. IV, fol. 621.)
+  cs: |-
+    (1) 1474, duben. — Patentní listina Ludvíka XI. potvrzující listinu udělenou roku 1188 ženám, které mají ve zvyku prodávat veteš {friperie} a jiné zboží u tržnic a u hřbitova Neviňátek, a listinu z roku 1303. (Arch. nat., Y 5, fol. 146. — Coll. Lamoignon, t. IV, fol. 621.)
+- typ: odstavec
+  de: |-
+    1485, 5 mai. — Ordonnance de police qui défend aux fripiers-colporteurs de ne rien déposer sur la place de la friperie, ni d'embarrasser la voie publique. (Arch. nat., Y 5, fol. 137 v°. — Coll. Lamoignon, t. V, fol. 96.)
+  cs: |-
+    1485, 5. května. — Policejní nařízení {Ordonnance de police}, které podomním vetešníkům {fripiers-colporteurs} zakazuje cokoli odkládat na vetešnickém tržišti a zatarasovat veřejnou cestu. (Arch. nat., Y 5, fol. 137 v°. — Coll. Lamoignon, t. V, fol. 96.)
+- typ: odstavec
+  de: |-
+    1531, 7 et 14 décembre. — Arrêt du Parlement réglant la visite des fripiers: «Visitation sera faite une fois le mois sur les fripiers par un maitre drapier, un maitre juré cousturier, un maitre juré pourpointier et un maitre juré fripier». (Coll. Lamoignon, t. VI, fol. 245, d'après un registre des matinées du Parlement.)
+  cs: |-
+    1531, 7. a 14. prosince. — Nález parlamentu {Arrêt du Parlement} upravující prohlídku {visite} u vetešníků: „Prohlídka se u vetešníků bude konat jednou měsíčně, a to mistrem soukeníkem {drapier}, přísežným mistrem krejčím {cousturier}, přísežným mistrem kabátcářem {pourpointier} a přísežným mistrem vetešníkem.“ (Coll. Lamoignon, t. VI, fol. 245, d'après un registre des matinées du Parlement.)
+poznamky:
+- n: 1
+  text: 'Zákaz prodeje ve středu, pátek a sobotu se týká prodeje mimo vetešnickou tržnici; editor v úvodu (s. 422) shrnuje článek jako soustředění veškerého prodeje do tržnice v tyto tři dny.'
+- n: 2
+  text: 'Čtrnáct denárů byl poplatek spojený s noční stráží (guet), který museli řemeslníci platit nebo za něj konat strážní službu; listina od něj osvobozuje přísežné a hodnostáře korouhve po dobu jejich úřadu.'

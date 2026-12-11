@@ -1,0 +1,58 @@
+id: '219'
+list: '219'
+strana: recto
+sken: 245
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    eulx, et pour ce que quiconques sera trouvé vendant ycelluy jour, se il n'a son tour comme dit est, il l'amendera de vint solz parisis toutes foiz que repris en sera, dont le Roy nostre sire aura les quinze solz et les gardes du mestier cinq sols pour leur peine; et avecques ce rendra et restitura à celuy qui vendra ou devra vendre iceluy dymenche à son tour le prouffit et emolument qui pourra avoir en yceluy jour pour cause dudit mestier.
+  cs: |-
+    nich, [žádají,] aby proto každý, kdo bude přistižen, že v ten den prodává, aniž je na řadě, jak bylo řečeno, zaplatil pokutu {amende} dvaceti pařížských sou {solz parisis}, kolikrát při tom bude přistižen, z nichž král, náš pán, dostane patnáct sou a strážci {gardes} řemesla {mestier} pět sou za svou námahu; a kromě toho vydá a nahradí tomu, kdo bude nebo měl být oné neděle na řadě s prodejem, zisk a výnos, jaký by v ten den z řečeného řemesla mohl mít.
+- typ: odstavec
+  de: |-
+    5. Item, que nulz desditz ouvriers ou marchans de ladite Ville de Paris ou d'ailleurs ne puisse porter ne faire comporter par ladite Ville chauces neuves, pour plusieurs fraudes et decevances qui sont telx; c'est assavoir que quant les comporteurs ne sont congneux et il vendent leurs chauces vieilles aucunes fois pour neuves, et entraités couvertement, ou estoffées de fausses estoffes, et les achateurs cuident avoir acheté bonnes denrées et ne pevent trouver leurs vendeurs ou comporteurs, et ainsi perdent leur argent et se voient deçeulz, et ce ne feroient-il pas ès ouvrouers desditz marchans. Et pour ce, quiconques sera trouvé portant ne comportant nulles des chauces dessusdictes, il seront forfaites, et l'amendera de vint solz toutes foiz et quantes foiz que repris en sera, dont le Roy en aura les quinze sols et les gardes dudit mestier cinq pour leur peine.
+  cs: |-
+    5. Item, aby žádný z řečených řemeslníků {ouvriers} nebo kupců {marchans} z řečeného města Paříže nebo odjinud nesměl roznášet ani dávat roznášet po řečeném městě nové nohavice {chauces}, kvůli četným podvodům a klamům, které jsou tyto: když totiž podomní prodavači {comporteurs} nejsou známí, prodávají někdy své staré nohavice za nové, a to skrytě sešívané {entraités}[^1] nebo vyplněné falešnými materiály {estoffes}, a kupující se domnívají, že koupili dobré zboží, a nemohou své prodavače nebo podomní prodavače najít, a tak přicházejí o peníze a vidí se oklamáni; což by se jim v dílnách {ouvrouers} řečených kupců nestalo. A proto, kdokoli bude přistižen, že nosí nebo roznáší některé z výše řečených nohavic, [nohavice] propadnou a [on] zaplatí pokutu dvaceti sou, kolikrát koli při tom bude přistižen, z nichž král dostane patnáct sou a strážci řečeného řemesla pět za svou námahu.
+- typ: odstavec
+  de: |-
+    6. Item, que nuls chauciers de ladicte Ville de Paris ne puisse ne ne doie mectre ne vendre chauces vielles avecques les neuves pour les fraudes et decevances qui en pevent despendre, nonobstant qu'il aient le mestier de freperie, sur peine de forfaire toutes les neuves qui avecques iceles vielles seroient trouvées et de l'amende envers le Roy nostre sire de vint solz parisis, dont il en aura les quinze sols et les gardes cinq pour leur peine.
+  cs: |-
+    6. Item, aby žádný nohavičkář {chauciers} z řečeného města Paříže nesměl a neměl vystavovat ani prodávat staré nohavice spolu s novými kvůli podvodům a klamům, které z toho mohou vzejít, i kdyby měl [zároveň] vetešnické řemeslo {mestier de freperie}, pod trestem propadnutí všech nových [nohavic], které by byly nalezeny spolu se starými, a pokuty dvaceti pařížských sou králi, našemu pánu, z nichž on dostane patnáct sou a strážci pět za svou námahu.
+- typ: odstavec
+  de: |-
+    7. Item, que nul ne fournisse ne ne mette riens viel tainct ne cousu esdites chauces neuves, en quelque lieu que ce soit, suz peine de les forfaire et d'estre arses devant son huys, et de l'amende de vint sols toutes fois que repris en sera, dont le Roy nostre sire en aura quinze et les gardes cinq pour leur peine.
+  cs: |-
+    7. Item, aby nikdo do řečených nových nohavic nevyplňoval {fournisse} ani nevkládal nic starého, přebarveného {tainct} ani [již] šitého, na jakémkoli místě, pod trestem jejich propadnutí a spálení před jeho dveřmi a pokuty dvaceti sou, kolikrát při tom bude přistižen, z nichž král, náš pán, dostane patnáct a strážci pět za svou námahu.
+- typ: odstavec
+  de: |-
+    8. Item, que nuls desdiz marchans ne puissent porter ne faire porter hors de ladite Ville de Paris nulles chauces neuves quelles qu'elles soient, pour vendre à quelques foire ou marchié que ce soit, jusques à tant que les gardes et jurez dudit mestier les aient veues et visitées, assavoir mon se ilz sont souffisanz et se il y a riens à reprendre, à peine de vint sols, dont le Roy nostre sire en aura quinze et les gardes cinq pour leur peine, toutes fois que repris en seront.
+  cs: |-
+    8. Item, aby žádný z řečených kupců nesměl vynášet ani dávat vynášet z řečeného města Paříže jakékoli nové nohavice na prodej na kterýkoli výroční trh {foire} nebo trh {marchié}, dokud je strážci a přísežní {gardes et jurez} řečeného řemesla neuvidí a neprohlédnou, totiž zda jsou dostatečné a zda je na nich něco k vytknutí, pod pokutou dvaceti sou, z nichž král, náš pán, dostane patnáct a strážci pět za svou námahu, kolikrát při tom budou přistiženi.
+- typ: odstavec
+  de: |-
+    9. Item, que chascun face œuvre souffisamment moillié et fournye à trois doyes florie dessus, sus peine d'estre couppées au rez desdicts trois doyes, si comme autrefois a esté accoustumé.
+  cs: |-
+    9. Item, aby každý dělal výrobek dostatečně namočený {moillié} a s přídavkem {fournye} tří prstů {doyes}, nahoře „florie“,[^2] pod trestem, že [nohavice] budou odstřiženy v úrovni řečených tří prstů, jak bylo dříve zvykem.
+- typ: odstavec
+  de: |-
+    10. Item, que lesdiz marchans puissent faire et vendre chauces et chauçons de drap bons et loyaus, de toutes couleurs et de toutes moisons, males(1) de drap et de cuir, besaces de toilles doubles et sengles(2) et garnyes de cuir, si leur
+  cs: |-
+    10. Item, aby řečení kupci směli dělat a prodávat dobré a poctivé suknové {de drap} nohavice a ponožky {chauçons} všech barev a všech velikostí {moisons}, vaky {males}(1) ze sukna a z kůže, mošny {besaces} z dvojitého i jednoduchého {sengles}(2) plátna {toilles} a obšité kůží, bude-li se jim
+- typ: odstavec
+  de: |-
+    (1) Malles ou sacs de voyage.
+  cs: |-
+    (1) Kufry {malles} neboli cestovní vaky.
+- typ: odstavec
+  de: |-
+    (2) Sengle, singula, simple.
+  cs: |-
+    (2) Sengle, [lat.] singula = jednoduchý.
+poznamky:
+- n: 1
+  text: Entraités – patrně „entraites“, tj. sešívané z kusů (sestavené ze starých dílů) tak, aby to nebylo vidět; jiný výklad „natažené“ (na formu). Smysl je zřejmý – staré nohavice upravené tak, aby vypadaly jako nové.
+- n: 2
+  text: Článek 9 je nejasný. Pravděpodobný výklad – sukno na nohavice má být dostatečně namočené (sražené, aby se výrobek po vyprání nesrazil) a nohavice mají mít nahoře přídavek („fournie“) tří prstů; „florie dessus“ snad znamená úpravu (lem, olemování) horního okraje. Nesplňuje-li výrobek tuto míru, odstřihne se v úrovni tří prstů. Doie (doigt) = prst jako délková míra.

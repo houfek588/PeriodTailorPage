@@ -1,0 +1,52 @@
+id: '380'
+list: '380'
+strana: verso
+sken: 406
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XXVII. COURROYERS-CEINTURIERS.
+  cs: TITUL XXVII. ŘEMENÁŘI A VÝROBCI OPASKŮ.
+- typ: odstavec
+  de: D'azur, à une bande d'or, accostée de deux couteaux à pied (1).
+  cs: V modrém štítě zlaté pokosné břevno provázené dvěma řemenářskými noži {couteaux à pied} (1).[^1]
+- typ: odstavec
+  de: |-
+    Les ceintures, très à la mode au moyen âge (2), occupaient plusieurs corps de métiers, principalement les courroyers-ceinturiers, les boucliers et merciers, établis dans le même quartier des Halles, soumis aux mêmes impôts et à diverses conditions semblables. Les statuts donnés aux courroyers par Étienne Boileau (3) constatent le genre des ceintures de cuir cousues en soie, ornées de clous et de plaques de métal. Le métier employait des femmes à la couture; il avait une confrérie bien organisée comme caisse de secours, et trois jurés pour faire exécuter les règlements. D'après la Taille de 1292, il y avait dans Paris quatre-vingt-un maîtres courroyers-ceinturiers.
+  cs: |-
+    Opasky {ceintures}[^2], ve středověku velmi módní (2), zaměstnávaly několik cechů {corps de métiers}, především řemenáře a výrobce opasků {courroyers-ceinturiers}, přezkaře {boucliers} a galanteristy {merciers}, usazené v téže čtvrti u tržnic {Halles} a podléhající týmž daním a různým podobným podmínkám. Stanovy {statuts}, které řemenářům {courroyers} dal Étienne Boileau (3), dokládají, jaké byly kožené opasky šité hedvábím a zdobené cvočky a kovovými plíšky. Řemeslo zaměstnávalo při šití ženy; mělo dobře organizované bratrstvo {confrérie} sloužící jako podpůrná pokladna a tři přísežné {jurés}, kteří dbali na dodržování předpisů. Podle daňového soupisu Taille z roku 1292 bylo v Paříži osmdesát jedna mistrů řemenářů a výrobců opasků.
+- typ: odstavec
+  de: |-
+    Les manuscrits du Livre des Métiers sont couverts de ratures et d'additions faites au XIVe siècle, mais, en réalité, il n'y eut de nouveaux statuts que par les lettres du prévôt Hugues Aubriot, du 23 septembre 1371. Les conditions d'admission à la maîtrise étaient l'apprentissage de six années, le don de 3 sols à la confrérie, le chef-d'œuvre et le consentement des jurés. Les maîtres devaient observer le temps de la journée d'ouvrage, les chômages, l'ordre d'aller aux foires dans la halle de la mercerie (4).
+  cs: |-
+    Rukopisy Livre des Métiers jsou plné škrtů a dodatků ze 14. století, ve skutečnosti však nové stanovy vznikly až listinou prévôta Huguese Aubriota z 23. září 1371. Podmínkou přijetí za mistra {maîtrise} bylo šestileté učení {apprentissage}, dar 3 sou bratrstvu, mistrovský kus {chef-d'œuvre} a souhlas přísežných. Mistři museli dodržovat délku pracovního dne, dny pracovního klidu {chômages} a povinnost chodit na trhy {foires} do galanterní tržnice {halle de la mercerie} (4).
+- typ: odstavec
+  de: |-
+    On prenait de grandes précautions pour l'exécution fine et délicate des ceintures; les coutures étaient en soie ou en laine, entièrement faites par le courroyer. Les cuirs, de la meilleure qualité, devaient toujours être d'une seule pièce. On interdisait les clous d'étain, plomb, épautre, coquille de poisson ou bois; on rejetait les moules à boucles et à fermoirs, considérés comme matières de qualité inférieure et laissés à un métier appelé ceinturiers-mouleurs de menus ouvrages d'étain. Il y avait trois jurés et un grand garde. Le 29 mai 1372, le même prévôt, en exécution des statuts, fait saisir et casser des moules à boucles trouvés
+  cs: |-
+    Na jemné a pečlivé provedení opasků se velmi dbalo; švy byly z hedvábí nebo z vlny a celé je musel zhotovit sám řemenář. Kůže nejlepší jakosti musely být vždy z jednoho kusu. Zakazovaly se cvočky z cínu, olova, cínové slitiny {épautre}, mušlí {coquille de poisson} nebo dřeva; odmítaly se formy na přezky {boucles} a spony {fermoirs}, považované za [výrobu z] méněcenných materiálů a přenechané řemeslu zvanému výrobci opasků a lijci drobného cínového zboží {ceinturiers-mouleurs de menus ouvrages d'étain}. Byli tu tři přísežní a jeden velký přísežný {grand garde}. Dne 29. května 1372 dal týž prévôt na základě stanov zabavit a rozbít formy na přezky nalezené
+- typ: odstavec
+  de: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 538; Blasons, t. XXIII, fol. 668.
+  cs: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 538; Blasons, t. XXIII, fol. 668.
+- typ: odstavec
+  de: |-
+    (2) Jean de Garlande cite des ceints, stipata, et des boucles à ceinture, pluscula. [Voir aussi de Laborde, Glossaire, p. 195 (Ceintures).]
+  cs: |-
+    (2) Jan z Garlandie uvádí pasy {ceints}, latinsky stipata, a přezky k opaskům, pluscula. [Viz též de Laborde, Glossaire, p. 195 (Ceintures).]
+- typ: odstavec
+  de: (3) Livre des Métiers, tit. LXXXVII, p. 188; statuts en 41 articles.
+  cs: (3) Livre des Métiers, tit. LXXXVII, p. 188; stanovy o 41 článcích.
+- typ: odstavec
+  de: |-
+    (4) Les courroyers sont cités dans une liste des métiers tenus d'aller aux Halles en 1372. (Arch. nat., Y. 2, fol. 77.)
+  cs: |-
+    (4) Řemenáři jsou uvedeni v seznamu řemesel, která byla roku 1372 povinna chodit [prodávat] do tržnic. (Arch. nat., Y. 2, fol. 77.)
+poznamky:
+- n: 1
+  text: 'V tisku je nad textem vyobrazen erb cechu (štít s šrafurou pro modrou, pokosné břevno tečkované pro zlato, po stranách dva nože se srpovitou čepelí a rukojetí); soubor s výřezem v edici není. Couteau à pied je půlměsícový řemenářský a sedlářský nůž na krájení kůže.'
+- n: 2
+  text: 'Ceinture – opasek, pás; v glosáři edice je ceinture uvedeno jako „pásek“ (oděvní), u středověkých kožených a kovem zdobených opasků je přiléhavější „opasek“, odpovídající i názvu řemesla „výrobce opasků“ v zadání knihy.'

@@ -1,0 +1,57 @@
+id: '023'
+list: '23'
+strana: recto
+sken: 49
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    lieux; et seront tenuz lesdits jurez, par chascun an, de rendre compte audit mestier des amendes et autres choses qu'ils auroient reçeues pour ledit mestier..... Ce fut fait et passé le mercredy vingtiesme jour de decembre, l'an de grace mil quatre cens soixante quinze.
+  cs: |-
+    místa se dosadí dva jiní; a řečení přísežní {jurez} jsou povinni každý rok složit řemeslu {mestier} účet z pokut {amendes} a jiných věcí, které pro řemeslo přijali … Stalo se a sepsáno ve středu dvacátého dne měsíce prosince léta Páně tisícího čtyřstého sedmdesátého pátého.
+- typ: nadpis
+  uroven: 2
+  de: VII. 1481, 20 septembre.
+  cs: VII. 1481, 20. září.
+- typ: odstavec
+  de: |-
+    Lettres du prévôt de Paris contenant les statuts des sayetteurs, en 24 articles.
+  cs: |-
+    Listina pařížského prévôta obsahující stanovy {statuts} sajetářů {sayetteurs} o 24 článcích.[^1]
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre jaune petit, Y 5, fol. 4. — Bannières, 1er vol., Y 7, fol. 209. Coll. Lamoignon, t. V, fol. 6.
+  cs: |-
+    Arch. nat., Livre jaune petit, Y 5, fol. 4. — Bannières, 1er vol., Y 7, fol. 209. Coll. Lamoignon, t. V, fol. 6.
+- typ: odstavec
+  de: |-
+    A touz ceulx qui ces presentes lettres verront, Jaques d'Estouteville..... en la presence et du consentement de tous les ouvriers dudit mestier dessus nommez et de plusieurs autres en grant nombre, pour ce presens devant nous, qui le contenu cy après ont promis et juré par serement entretenir et accomplir, sans enfraindre, sur les peines qui s'ensuivent, avons statué ordonné et establi, statuons, ordonnons et establissons :
+  cs: |-
+    Všem, kdo tento list uvidí, Jaques d'Estouteville … v přítomnosti a se souhlasem všech výše jmenovaných dělníků {ouvriers} řečeného řemesla a mnoha jiných ve velkém počtu, kteří se k tomu před námi dostavili a slíbili a pod přísahou odpřisáhli, že to, co je níže obsaženo, budou zachovávat a plnit a neporuší to, pod tresty, které následují, jsme ustanovili, nařídili a zřídili a ustanovujeme, nařizujeme a zřizujeme:
+- typ: odstavec
+  de: |-
+    1. Que, avant que aulcun ne soyt reçeu à faire faict de maistre de sayeterie, en ceste Ville de Paris, qu'il n'ayt esté aprantis oudit mestier soubz ung maistre par le tems et espace de trois anz, et qu'il soyt reçeu par les maistres jurez dudict mestier et paié les drois de vint sols parisis, à applicquer, c'est assavoir : quatorze sols au Roy, nostre sire, et six sols aus jurez et gardes dudit mestier, se ainsi n'est qu'il soyt filz de maistre qui ne paieront que la moitié desdiz vint sols parisis, à appliquer comme dessus (1).
+  cs: |-
+    1. Předtím, než bude kdokoli v tomto Městě Paříži připuštěn k vykonávání mistrovství v sajetářství {sayeterie}, musí být v řečeném řemesle učněm {aprantis} u některého mistra {maistre} po dobu tří let, musí ho přijmout přísežní mistři {maistres jurez} řemesla a musí zaplatit poplatky {drois} ve výši dvaceti pařížských sou {sols parisis}, rozdělených takto: čtrnáct sou králi, našemu pánu, a šest sou přísežným a strážcům {gardes} řemesla; leda by byl synem mistra – ti zaplatí jen polovinu řečených dvaceti pařížských sou, rozdělenou jako výše (1).
+- typ: odstavec
+  de: |-
+    7. Item, que les maistres dudit mestier seront tenuz de faire les chaynes des soyes de dix-huit cens fils, sur peine de LX sols parisis d'amende, à applicquer comme dessus, et de non estre marquées et seellées des sceaux dudict mestier comme non loialles.
+  cs: |-
+    7. Item, mistři řemesla jsou povinni dělat osnovy {chaynes} tkanin {soyes}[^2] o osmnácti stech nitích, pod pokutou {amende} šedesáti pařížských sou, rozdělenou jako výše, a pod trestem, že tkaniny nebudou označeny a zapečetěny pečetěmi řemesla jako nepoctivé.
+- typ: odstavec
+  de: |-
+    8. Item, est deffendu aux ouvriers et besongnans dudict mestier qu'ils ne mectent ez cheynes divers fillez et ne tixent de plus gros filz en ung bout que en l'autre, sur peine de coupper l'ouvrage et separer ce qu'il seroit trouvé souffisant
+  cs: |-
+    8. Item, dělníkům a pracujícím v řemesle se zakazuje dávat do osnov různé příze a tkát na jednom konci silnější nití než na druhém, pod trestem rozstříhání výrobku a oddělení toho, co by bylo shledáno dobrým,
+- typ: odstavec
+  de: |-
+    (1) 2. Les veuves pourront conserver la maison, si elles sont du métier. 3. Les apprentis, avant d'être admis, se présenteront aux jurés, prêteront serment et payeront 10 sols d'entrée. 4. Ils devront s'engager pour trois années de service. 5. Il n'y aura qu'un seul apprenti par atelier. 6. L'apprenti ne changera pas d'atelier, pendant son service, sans l'autorisation des jurés.
+  cs: |-
+    (1) 2. Vdovy smějí podržet dílnu, jsou-li z řemesla. 3. Učni se před přijetím představí přísežným, složí přísahu a zaplatí 10 sou vstupného. 4. Musí se zavázat ke třem letům služby. 5. V jedné dílně smí být jen jeden učeň. 6. Učeň nesmí během své služby bez svolení přísežných změnit dílnu.
+poznamky:
+- n: 1
+  text: 'Sajetáři (sayetteurs) vyráběli sajety (saye, sayette), lehké kepry podobné serži z česané vlny, někdy s příměsí hedvábí.'
+- n: 2
+  text: 'V tisku „soyes“ (hedvábí); podle souvislosti (čl. 9–10 a 19–21: „sayes“) jde nejspíš o sajety, případně hedvábné sajety. Proto neutrálně „tkaniny“.'

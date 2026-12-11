@@ -1,0 +1,32 @@
+id: '420'
+list: '420'
+strana: verso
+sken: 446
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    mois de decembre, l'an de grace mil six cens cinquante neuf et de nostre regne le dix septiesme.
+  cs: |-
+    měsíci prosinci léta Páně tisícího šestistého padesátého devátého a našeho panování sedmnáctého.
+- typ: odstavec
+  de: 'Sur les statuts de 1659, nous relevons les seules différences suivantes :'
+  cs: 'Oproti stanovám {statuts} z roku 1659 zaznamenáváme jen tyto rozdíly:'
+- typ: odstavec
+  de: 2. Quatre jurés au lieu de trois.
+  cs: 2. Čtyři přísežní {jurés} místo tří.
+- typ: odstavec
+  de: |-
+    9. L'expérience des compagnons étrangers sera: «une bourse à jettons de velours bien et duement estoffée, avec une gibecière bien et duement faite, fermante à serrure ou ressort, ou un brayer brisé.»
+  cs: |-
+    9. Zkouškou {expérience} cizích tovaryšů {compagnons} bude: „měšec na početní žetony {bourse à jettons} ze sametu {velours}, dobře a řádně vybavený, s brašnou {gibecière} dobře a řádně zhotovenou, zavírající se na zámek nebo na péro, nebo kloubový kýlní pás {brayer brisé}[^1].“
+- typ: odstavec
+  de: |-
+    Le reste des statuts contient une longue description de tous les objets fabriqués, avec plus de détails, mais conformes à ceux déjà mentionnés dans les statuts précédents. (Coll. Rondonneau, AD, XI, 19, impr.)
+  cs: |-
+    Zbytek stanov obsahuje dlouhý popis všech zhotovovaných výrobků, podrobnější, ale v souladu s tím, co uváděly už předchozí stanovy. (Coll. Rondonneau, AD, XI, 19, impr.)
+poznamky:
+- n: 1
+  text: 'Brayer brisé – kýlní pás složený ze dvou částí spojených kloubem (ohebný), na rozdíl od pevného pásu.'

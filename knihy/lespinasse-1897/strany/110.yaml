@@ -1,0 +1,82 @@
+id: '110'
+list: '110'
+strana: verso
+sken: 136
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    maistre sera content d'icelui varlet, sur peine de soixante sols parisis d'amende à appliquer moitié au proufit du Roy et l'autre moitié à la confrairie et jurez dudit mestier.
+  cs: |-
+    mistr {maistre} s tímto pacholkem {varlet} spokojen, pod pokutou {amende} šedesáti pařížských sou {sols parisis}, z níž polovina připadne ve prospěch krále a druhá polovina bratrstvu {confrairie} a přísežným {jurez} řečeného řemesla {mestier}.
+- typ: odstavec
+  de: |-
+    2. Item, que nul maistre dudit mestier ne puisse mectre en besongne aucun varlet mal saint ou renommé, après que deffense aura esté faite oudit maistre, par justice, de non plus tenir ledit varlet mal saint ou renommé, sur ladite peine à appliquer comme dessus, et dont lesdits jurez seront tenus informer justice.
+  cs: |-
+    2. Item, aby žádný mistr řečeného řemesla nesměl zaměstnat žádného pacholka nemocného nebo pochybné pověsti[^1], když mu soud zakáže řečeného nemocného nebo pochybného pacholka dále držet, pod řečenou pokutou k rozdělení jako výše; a řečení přísežní jsou povinni o tom soud zpravit.
+- typ: odstavec
+  de: |-
+    3. Item, que doresnavant chacun maistre dudit mestier sera tenu d'avoir marque de laquelle ilz seront tenus marquer chacune pièce de drap qu'ils tondront ou feront tondre, sur ladite peine.
+  cs: |-
+    3. Item, že napříště je každý mistr řečeného řemesla povinen mít značku, kterou jsou povinni označit každý kus sukna {drap}, který postřihují nebo dávají postřihovat, pod řečenou pokutou.
+- typ: odstavec
+  de: |-
+    4. Item, que nul maistre dudit mestier ne puisse doresnavant tondre ne faire tondre aucuns draps marquez à la marque d'un autre maistre dudit mestier, sur ladite peine de soixante sols parisis à appliquer comme dit est.
+  cs: |-
+    4. Item, aby žádný mistr řečeného řemesla nesměl napříště postřihovat ani dávat postřihovat sukna označená značkou jiného mistra řečeného řemesla, pod řečenou pokutou šedesáti pařížských sou k rozdělení, jak bylo řečeno.
+- typ: odstavec
+  de: |-
+    ..... Et consentent iceulx articles estre adjoustez et joincts en leurs ordonnances pour estre gardez, entretenus, enterinés et accomplis de point en point. Ce fut fait le mercredy vingt quatriesme jour de septembre, l'an mil quatre cens quatre vingt trois (1).
+  cs: |-
+    … A svolují, aby tyto články byly přidány a připojeny k jejich nařízením {ordonnances}, aby byly bod po bodu zachovávány, dodržovány, potvrzeny a plněny. Stalo se ve středu dvacátého čtvrtého dne měsíce září léta tisíc čtyři sta osmdesát tři (1).
+- typ: odstavec
+  de: |-
+    (1) 1484, juillet. — Lettres de Charles VIII contenant le texte des présents statuts et de ceux du 23 avril 1384. (Arch. nat., Y 5, fol. 96. — Coll. Lamoignon, t. V, fol. 61.)
+  cs: |-
+    (1) 1484, červenec. — Listina Karla VIII. obsahující text těchto stanov {statuts} a stanov z 23. dubna 1384. (Arch. nat., Y 5, fol. 96. — Coll. Lamoignon, t. V, fol. 61.)
+- typ: odstavec
+  de: |-
+    1489, 3 août. — Sentence du prévôt de Paris contenant 4 articles pour les tondeurs de draps :
+  cs: |-
+    1489, 3. srpna. — Rozhodnutí pařížského prévôta {Sentence du prévôt de Paris} o 4 článcích pro postřihače sukna {tondeurs de draps}:
+- typ: odstavec
+  de: 1. Apprentissage de trois ans pour avoir droit d'être admis à la maîtrise.
+  cs: 1. Tříletá učňovská doba {apprentissage} jako podmínka práva na přijetí k mistrovskému právu {maîtrise}.
+- typ: odstavec
+  de: 2. Le maître n'aura qu'un apprenti, fils de maître ou autre.
+  cs: 2. Mistr smí mít jen jednoho učně {apprenti}, ať mistrovského syna, nebo jiného.
+- typ: odstavec
+  de: 3. Défense de tondre et de travailler en secret.
+  cs: 3. Zákaz postřihovat a pracovat potají.
+- typ: odstavec
+  de: |-
+    4. De la Saint-Rémi à la Chandeleur, on travaillera de six heures du matin à sept heures du soir et non plus.
+  cs: |-
+    4. Od svatého Remigia do Hromnic se bude pracovat od šesti hodin ráno do sedmi hodin večer a ne déle.
+- typ: odstavec
+  de: |-
+    Le compagnon qui prend une pièce de drap pour faire son chef-d'œuvre devra le terminer dans les deux jours. (Arch. nat., Livre jaune petit, Y 5, fol. 186. — Coll. Lamoignon, t. V, fol. 196.)
+  cs: |-
+    Tovaryš {compagnon}, který si vezme kus sukna, aby na něm zhotovil mistrovský kus {chef-d'œuvre}, ho musí dokončit do dvou dnů. (Arch. nat., Livre jaune petit, Y 5, fol. 186. — Coll. Lamoignon, t. V, fol. 196.)
+- typ: odstavec
+  de: |-
+    1490, 26 janvier. — Arrêt du Parlement sur le salaire des valets tondeurs : «Veus les arrests du 8 avril 1410 et 3 juin 1415, ordonne que lesdits maistres jurez et autres maistres dudit mestier de tondeur prefereront et seront tenus preferer lesdits varlets qui ont esté apprentis oudit mestier en icelle Ville de Paris qui seront à la place accoustumée, pour estre louez devant les varlets estrangers, et que pour sallaire ils leur bailleront le tant ordonné et tauxé par les anciennes ordonnances confermez par ledit arrest, c'est assavoir, deux sols et leurs despens de bouche, par chacun jour qu'ils besongneront. Et ordonne icelle Court que iceulx varlets seront tenus de besongner, si bon ne leur semble, outre l'heure ordonnée par lesdites anciennes ordonnances, ainsi qu'ils faisoient au temps de l'appel par eulx naguères interjeté de certaines ordonnances nouvelles faictes par ledit prevost de Paris ou son lieutenant.....» (Coll. Lamoignon, t. V, fol. 228, d'après un registre du Conseil.)
+  cs: |-
+    1490, 26. ledna. — Nález parlamentu {Arrêt du Parlement} o mzdě pacholků postřihačů {valets tondeurs}: „Po prohlédnutí nálezů z 8. dubna 1410 a 3. června 1415 [soud] nařizuje, že řečení přísežní mistři {maistres jurez} a ostatní mistři řečeného postřihačského řemesla budou dávat a jsou povinni dávat přednost těm pacholkům, kteří se řečenému řemeslu vyučili {apprentis} v tomto městě Paříži a budou na obvyklém místě, a najímat je před cizími pacholky, a že jim jako mzdu budou dávat tolik, kolik nařídila a stanovila stará nařízení {ordonnances} potvrzená řečeným nálezem, totiž dva sou a stravu za každý den, kdy budou pracovat. A tento Dvůr nařizuje, že tito pacholci nejsou povinni pracovat nad hodinu stanovenou řečenými starými nařízeními, ledaže by sami chtěli[^2], tak jak to činili v době odvolání, které nedávno podali proti jistým novým nařízením vydaným řečeným pařížským prévôtem nebo jeho zástupcem {lieutenant}…“ (Coll. Lamoignon, t. V, fol. 228, d'après un registre du Conseil.)
+- typ: odstavec
+  de: |-
+    1493, 8 juin. — Arrêt du Parlement interdisant aux tondeurs de draps d'avoir des tables à tondre ailleurs qu'en un lieu ouvert. (Arch. nat., Livre gris, Y 6³, fol. 94. — Coll. Lamoignon, t. V, fol. 273.)
+  cs: |-
+    1493, 8. června. — Nález parlamentu, který postřihačům sukna zakazuje mít postřihačské stoly {tables à tondre} jinde než na otevřeném místě. (Arch. nat., Livre gris, Y 6³, fol. 94. — Coll. Lamoignon, t. V, fol. 273.)
+- typ: odstavec
+  de: |-
+    1495, 3 juin. — Arrêt du Parlement sur les valets tondeurs de draps : «Sur la demande des varlets jurés et gardes des heures du mestier de tondeurs de draps..... ordonne nostredite Cour que doresnavant aucun maistre tondeur de ceste Ville de Paris ne pourra louer à l'année varletz estrangers pour besongner dudit mestier de tondeur, que premièrement tous lesdits varletz apprentis de la ville n'ayent esté allouez à l'année pour le prix et somme de vingt livres parisis par an, et en ce faisant ils seront tenus les preferer auxdits varletz estrangers; et au cas que tous lesdits
+  cs: |-
+    1495, 3. června. — Nález parlamentu o pacholcích postřihačích sukna: „Na žádost pacholků přísežných {varlets jurés} a strážců pracovní doby {gardes des heures} postřihačského řemesla… nařizuje náš řečený Dvůr, že napříště žádný mistr postřihač v tomto městě Paříži nesmí najímat na rok cizí pacholky k práci v řečeném postřihačském řemesle, dokud nebudou nejprve na rok najati všichni řečení pacholci vyučení ve městě, a to za cenu a částku dvaceti pařížských liber {livres parisis} ročně, a při tom jsou povinni dávat jim přednost před řečenými cizími pacholky; a kdyby všichni řečení
+poznamky:
+- n: 1
+  text: '„Mal saint ou renommé“ – doslova „nezdravý nebo [špatně] pověstný“; míněn je patrně pacholek stižený nakažlivou nemocí nebo pacholek se špatnou pověstí.'
+- n: 2
+  text: 'Tisk má „seront tenus de besongner, si bon ne leur semble, outre l''heure ordonnée“; podle smyslu (a podle editorova úvodu na s. 105, který mluví o „dobrovolných přesčasových hodinách“) jde o to, že práce nad stanovenou dobu je pro pacholky dobrovolná. Překládáno podle smyslu.'

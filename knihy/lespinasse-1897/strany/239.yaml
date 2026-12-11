@@ -1,0 +1,87 @@
+id: '239'
+list: '239'
+strana: recto
+sken: 265
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    exercées par les jurées successivement en charge..... Fait au Conseil d'Etat du Roy tenu à Versailles, le 21 septembre 1745 (1).
+  cs: |-
+    vykonávat postupně úřadující přísežné {jurées} … Dáno v Královské státní radě {Conseil d'Etat du Roy} konané ve Versailles 21. září 1745 (1).
+- typ: nadpis
+  uroven: 2
+  de: III. 1781, 19 février. Versailles.
+  cs: III. 1781, 19. února. Versailles.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Louis XVI portant nouveaux statuts pour les couturières-découpeuses, en 19 articles.
+  cs: |-
+    Patentní listina {Lettres patentes} Ludvíka XVI., jíž se vydávají nové stanovy {statuts} pro švadleny-vystřihovačky {couturières-découpeuses}[^1], o 19 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Coll. Rondonneau, AD, XI, 16, pièce 64 impr.
+  cs: |-
+    Arch. nat., Coll. Rondonneau, AD, XI, 16, pièce 64 impr.
+- typ: odstavec
+  de: |-
+    Louis, par la grâce de Dieu, Roi de France et de Navarre..... Homologuons lesdits statuts et reglemens contenant 19 articles; voulons qu'ils soient executés de point en point selon leur forme et teneur, ainsy qu'il suit :
+  cs: |-
+    Ludvík, z Boží milosti král Francie a Navarry … Schvalujeme {Homologuons} řečené stanovy a řády obsahující 19 článků; chceme, aby byly do písmene prováděny podle své formy a znění, jak následuje:
+- typ: odstavec
+  de: |-
+    1. Les maitresses composant la communauté des couturières découpeuses de la Ville de Paris, créée et rétablie par édit du mois d'août 1776, jouiront seules, et à l'exclusion de tous autres, du droit d'entreprendre, tailler, coudre, garnir et vendre toutes sortes de robes et d'habillemens neufs de femmes, filles et enfans; elles auront aussi, concurremment avec les maitres tailleurs-fripiers, le droit de raccommoder, retailler et recoudre les vieilles robes et autres vieux vetemens de femmes, filles et enfans, pour les personnes qui les leur commanderont et sans pouvoir en faire commerce.
+  cs: |-
+    1. Mistryně {maitresses}, které tvoří cech {communauté} švadlen-vystřihovaček města Paříže, zřízený a obnovený ediktem ze srpna 1776, budou mít samy a s vyloučením všech ostatních právo přijímat zakázky na všechny druhy nových šatů {robes} a oděvů {habillemens} pro ženy, dívky a děti a stříhat je, šít, zdobit {garnir} a prodávat. Souběžně s mistry krejčími-vetešníky {maitres tailleurs-fripiers} budou mít také právo spravovat, přestříhávat a přešívat staré šaty a jiné staré oděvy žen, dívek a dětí pro osoby, které si to u nich objednají, aniž by s nimi směly obchodovat.
+- typ: odstavec
+  de: |-
+    2. Le droit de faire et vendre des dominos pour les bals, à l'usage des hommes et des femmes, appartiendra à ladite communauté, concurremment avec celle des tailleurs-fripiers et exclusivement à tous autres. Lesdites maitresses jouiront aussi, concurremment avec les maitres tailleurs-fripiers, du droit de faire les corps, corsets et paniers baleinés, ainsi que les robes de chambre d'hommes; et enfin du droit d'appliquer toutes sortes de garnitures sur les robes et dominos, et ce, concurremment avec les marchandes de modes, lorsque les garnitures ne seront pas de la même étoffe que la robe ou le domino; comme aussi de faire toutes découpures à ce necessaires et généralement tout ce qui concerne l'état du découpeur (2).
+  cs: |-
+    2. Právo zhotovovat a prodávat plesová domina {dominos}[^2] pro muže i ženy bude náležet řečenému cechu souběžně s cechem krejčích-vetešníků a s vyloučením všech ostatních. Řečené mistryně budou mít souběžně s mistry krejčími-vetešníky také právo zhotovovat šněrovačky {corps}, korzety {corsets} a panýry {paniers} vyztužené kosticemi {baleinés}, jakož i pánské domácí župany {robes de chambre}; a konečně právo nasazovat na šaty a domina ozdoby {garnitures} všeho druhu, a to souběžně s modistkami {marchandes de modes}, nebudou-li ozdoby ze stejné látky {étoffe} jako šaty nebo domino; jakož i zhotovovat všechny k tomu potřebné výstřižky {découpures} a vůbec vše, co náleží k živnosti vystřihovače {découpeur} (2).
+- typ: odstavec
+  de: |-
+    8. La communauté étant composée d'un très grand nombre de maitresses, elle
+  cs: |-
+    8. Protože cech sestává z velmi velkého počtu mistryň, bude
+- typ: odstavec
+  de: |-
+    (1) 1749, 12 juin. — Arrêt du Conseil portant règlement pour l'administration des deniers de la communauté des couturières et reddition des comptes de jurande. (Coll. Lam., t. XXXIX, fol. 38.)
+  cs: |-
+    (1) 1749, 12. června. — Nález rady {Arrêt du Conseil}, jímž se vydává řád pro správu peněz cechu švadlen a pro skládání účtů z příseženského úřadu {jurande}. (Coll. Lam., t. XXXIX, fol. 38.)
+- typ: odstavec
+  de: |-
+    (2) Articles analysés :
+  cs: |-
+    (2) Obsah dalších článků:
+- typ: odstavec
+  de: |-
+    3. Défense aux personnes sans qualité de s'associer avec une maîtresse.
+  cs: |-
+    3. Osobám bez kvalifikace {sans qualité} se zakazuje sdružovat se s mistryní.
+- typ: odstavec
+  de: |-
+    4. Défense aux maîtresses couturières de tenir et vendre en leurs boutiques des étoffes en pièces.
+  cs: |-
+    4. Mistryním švadlenám {maîtresses couturières} se zakazuje držet a prodávat ve svých krámech látky v celých štůčcích {étoffes en pièces}.
+- typ: odstavec
+  de: |-
+    5. Les maîtresses seront responsables des malfaçons ou infidélités.
+  cs: |-
+    5. Mistryně budou odpovídat za vadnou práci {malfaçons} či nepoctivost.
+- typ: odstavec
+  de: |-
+    6. Les députées chargées de représenter la communauté seront choisies parmi celles qui ont dix ans de maîtrise.
+  cs: |-
+    6. Delegátky {députées} pověřené zastupováním cechu budou vybírány z těch, které jsou mistryněmi alespoň deset let.
+- typ: odstavec
+  de: |-
+    7. Les arbitres seront choisies parmi les maîtresses députées.
+  cs: |-
+    7. Rozhodčí {arbitres} budou vybírány z mistryň delegátek.
+poznamky:
+- n: 1
+  text: 'Švadleny-vystřihovačky (couturières-découpeuses): po Turgotově reformě a obnovení cechů ediktem ze srpna 1776 byly švadleny spojeny s vystřihovači (découpeurs), kteří zhotovovali ozdobné vystřihované, vroubkované a perforované lemy a nášivky z látky.'
+- n: 2
+  text: 'Domino – volný maškarní plášť s kápí a širokými rukávy, nošený na plesech a maškarádách obvykle s polomaskou.'

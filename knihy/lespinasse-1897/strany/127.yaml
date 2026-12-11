@@ -1,0 +1,108 @@
+id: '127'
+list: '127'
+strana: recto
+sken: 153
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    par vostre prevost de Paris et autres officiers de vostre Chastellet, dès l'an mil trois cens quatre vingt trois, le dix septiesme novembre(1), et obtenu sentence à leur prouffict portant règlement de leur mestier. Neantmoins, soubs umbre que les supplians n'auroient obtenu lettres de confirmation de vostre Majesté pour leur dit mestier, plusieurs particuliers gens du tout ignorans au faict de la teinture entrepreignent de teindre draps en petit teint et moullée et faire le mestier des supplians, qui pis est, dont le publicq reçoit dommaige et perte grande, commectent plusieurs abbus et faussetez en leurs teintures qui tournent au scandale et deshonneur du publicq. A ceste cause, pour obvier aux faultes, abbus et tromperies que dessus et mectre ordre, que la police et reglement donnez audit mestier par cy devant soit gardé et entretenu, lesdits supplians auroient esté conseillés, suivant certains articles des ordonnances faites aux estats d'Orleans, de rediger par escript et presenter à vostre Majesté les articles qui ensuivent:
+  cs: |-
+    vaším pařížským prévôtem {prevost de Paris} a jinými úředníky vašeho Châteletu již léta tisícího třístého osmdesátého třetího, sedmnáctého listopadu(1), a získali ve svůj prospěch rozhodnutí {sentence}, které upravuje jejich řemeslo {mestier}. Nicméně pod záminkou, že prosebníci {supplians} nezískali od Vašeho Veličenstva pro své řečené řemeslo potvrzující listinu, se mnozí jednotlivci, lidé v barvířství naprosto nezběhlí, odvažují barvit sukna {draps} netrvalými barvami {petit teint} a moulée {moullée} a provozovat řemeslo prosebníků; a co hůř, dopouštějí se při svém barvení mnoha zneužití a podvodů, které jsou obecnosti k pohoršení a hanbě, a obecnost tím utrpí škodu a velkou ztrátu. Z té příčiny, aby se zabránilo výše uvedeným chybám, zneužitím a podvodům, zjednal pořádek a zachovával a dodržoval policejní řád {police} a předpisy řečenému řemeslu dříve dané, bylo řečeným prosebníkům poraděno, aby podle jistých článků nařízení vydaných na stavech v Orléansu[^1] sepsali a Vašemu Veličenstvu předložili články, které následují:
+- typ: odstavec
+  de: |-
+    1. Premièrement, que doresnavant nul ne sera reçeu maistre audit mestier, tant en la Ville et faulxbourgs, s'il n'a esté apprentif en la dicte Ville de Paris soubz les maistres dudit mestier le temps et espace de quatre ans et qu'il n'ait faict chef d'œuvre(2).
+  cs: |-
+    1. Především, že napříště nikdo nebude přijat za mistra {maistre} řečeného řemesla, ať ve městě, či na předměstích, nebyl-li v řečeném městě Paříži v učení {apprentif} u mistrů řečeného řemesla po dobu čtyř let a nezhotovil-li mistrovský kus {chef d'œuvre}(2).
+- typ: odstavec
+  de: |-
+    16. Item, que tous compaignons dudict mestier, lesquels seront trouvez avoir esté sans maistres trois jours consecutifs, seront amenez prisonniers ès prisons du Chastellet de Paris, suivant l'ordonnance faicte par les deputez de la police generale de la Ville de Paris.
+  cs: |-
+    16. Rovněž všichni tovaryši {compaignons} řečeného řemesla, o nichž se zjistí, že byli tři dny po sobě bez mistra, budou jako vězni odvedeni do vězení pařížského Châteletu podle nařízení {ordonnance}, které vydali deputovaní generální policie města Paříže.
+- typ: odstavec
+  de: |-
+    17. Item, que les supplians et autres qui cy après seront reçeuz audit mestier pourront ouvrer licitement, en la Ville et faulxbourgs de Paris, de la dicte tainture de moullée et petit tainct, denrées et marchandises, en la manière qui s'ensuit, c'est assavoir: ès chesnes à faire draps gris et filetz pour faire tapis, en chappeaux de feustre et de bièvre et en aulmusettes neufves et vieilles, en fusteynes brouellées et serges de Bonneval, en vieilles robbes, en gros bureau d'Auvergne, en gros draps blanchets dont l'aulne ne passe point vingt sols parisis et en serges pour leur taincture de chambres, camelotz pour vestir gens de religion, pourveu neantmoins
+  cs: |-
+    17. Rovněž prosebníci a jiní, kteří budou napříště do řečeného řemesla přijati, budou smět ve městě a na předměstích Paříže dovoleně pracovat s řečeným barvením moulée a netrvalými barvami na zboží a výrobcích, a to takto: na osnovách k výrobě šedých suken a na přízi k výrobě koberců, na plstěných a bobřích kloboucích a na nových i starých almužkách {aulmusettes}, na barchetech brouellées {fusteynes brouellées} a seržích z Bonnevalu, na starých šatech {robbes}, na hrubém auvergneském suknu bureau {bureau}, na hrubých bílých suknech {draps blanchets}, jejichž loket {aulne} nestojí víc než dvacet pařížských sou {sols parisis}, a na seržích k barvení čalounění komnat a kamelotu {camelotz} k odívání řeholníků, avšak pod podmínkou,
+- typ: odstavec
+  de: |-
+    (1) Ci-dessus, pièce IV, note 6.
+  cs: |-
+    (1) Výše, akt IV, pozn. 6.[^2]
+- typ: odstavec
+  de: |-
+    (2) 2. Certificat de bonne vie et mœurs pour l'aspirant.
+  cs: |-
+    (2) 2. Osvědčení o řádném životě a mravech pro uchazeče.
+- typ: odstavec
+  de: |-
+    3. Rapport des jurés après le chef-d'œuvre fait.
+  cs: |-
+    3. Zpráva přísežných {jurés} po zhotovení mistrovského kusu.
+- typ: odstavec
+  de: |-
+    4. L'aspirant payera 16 sols à chaque juré.
+  cs: |-
+    4. Uchazeč zaplatí každému přísežnému 16 sou.
+- typ: odstavec
+  de: |-
+    5. Pour exercer, il faut être reçu maître.
+  cs: |-
+    5. K provozování řemesla je nutné být přijat za mistra.
+- typ: odstavec
+  de: |-
+    6. Apprentis pour 4 ans, et un seul par atelier.
+  cs: |-
+    6. Učni na 4 roky, a jen jeden na dílnu.
+- typ: odstavec
+  de: |-
+    7. Les fils de maîtres ne tiendront pas lieu d'apprentis.
+  cs: |-
+    7. Synové mistrů se nepočítají za učně.
+- typ: odstavec
+  de: |-
+    8. Les veuves continueront le métier, sauf le cas de second mariage.
+  cs: |-
+    8. Vdovy budou v řemesle pokračovat, vyjma případu druhého sňatku.
+- typ: odstavec
+  de: |-
+    9. Les jurés ne feront aucun procès sans avis de la communauté.
+  cs: |-
+    9. Přísežní nezahájí žádný soudní spor bez souhlasu cechu {communauté}.
+- typ: odstavec
+  de: |-
+    10. Les veuves garderont leurs apprentis jusqu'à la fin de l'apprentissage et n'en prendront pas d'autres.
+  cs: |-
+    10. Vdovy si ponechají své učně do konce učení a nové nepřijmou.
+- typ: odstavec
+  de: |-
+    11. Il n'y aura qu'un seul maître par atelier.
+  cs: |-
+    11. V každé dílně bude jen jeden mistr.
+- typ: odstavec
+  de: |-
+    12. Le compagnon étranger qui devient gendre d'un maître pourra être admis à la maîtrise après cinq ans de service.
+  cs: |-
+    12. Cizí tovaryš {compagnon étranger}, který se stane zetěm mistra, může být po pěti letech služby připuštěn k mistrovskému právu {maîtrise}.
+- typ: odstavec
+  de: |-
+    13. L'ouvrier étranger ne sera choisi qu'à défaut de ceux de la ville.
+  cs: |-
+    13. Cizí dělník {ouvrier} bude zaměstnán jen tehdy, nejsou-li k dispozici místní.
+- typ: odstavec
+  de: |-
+    14. L'ouvrier fournira un certificat de son dernier maître.
+  cs: |-
+    14. Dělník předloží potvrzení od svého posledního mistra.
+- typ: odstavec
+  de: |-
+    15. L'ouvrier condamné devra purger sa peine avant d'être mis en ouvrage.
+  cs: |-
+    15. Odsouzený dělník si musí odpykat trest dříve, než bude zaměstnán.
+poznamky:
+- n: 1
+  text: Míněno nařízení vydané po zasedání generálních stavů v Orléansu (1560–1561), tzv. Ordonnance d'Orléans z ledna 1561, která se mimo jiné týkala cechů a bratrstev.
+- n: 2
+  text: Odkaz míří na rozhodnutí pařížského prévôta ze 17. listopadu 1383, otištěné v poznámce (2) na [[120|s. 120]] a dokončené na [[121|s. 121]]; číslo „note 6“ zřejmě počítá poznámky aktu IV průběžně přes obě strany.

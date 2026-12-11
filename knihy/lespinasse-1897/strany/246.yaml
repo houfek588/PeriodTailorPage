@@ -1,0 +1,72 @@
+id: '246'
+list: '246'
+strana: verso
+sken: 272
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    un an; et si ne pourront alouer l'ouvrier ou le vallet devant un mois devant leur terme.
+  cs: |-
+    jeden rok; a dělníka {ouvrier} ani pacholka {vallet} nesmějí najmout dříve než měsíc před koncem jeho lhůty.
+- typ: odstavec
+  de: |-
+    7. Item, que nulz maistres forains ne varlez, soit de Paris ne d'ailleurs, ne pourra tenir le mestier ne ouvrer tant que il ait fait le serement et achaté le mestier trois sols, deux solz au Roy, douze deniers aux maistres qui ad ce seront commis et souffisans. Et se l'en ne trouvoit celui qui la fausse euvre aura faite, celui sur qui elle seroit paieroit ladicte amende, et si seroit l'euvre arse.
+  cs: |-
+    7. Dále, že žádný přespolní mistr {maistres forains} ani pacholek, ať z Paříže, nebo odjinud, nesmí řemeslo {mestier} provozovat ani v něm pracovat, dokud nesloží přísahu a nekoupí si řemeslo za tři sou {sols}: dva sou pro krále a dvanáct denárů {deniers} pro mistry, kteří k tomu budou ustanoveni a jsou k tomu způsobilí. A kdyby se nenašel ten, kdo vadnou práci {fausse euvre} zhotovil, zaplatí řečenou pokutu {amende} ten, u koho by byla nalezena, a práce bude spálena.
+- typ: odstavec
+  de: |-
+    8. Item, que nulz dudit mestier ne pourra ouvrer au samedi, ès vegilles Nostre Dame ne à feste d'apostre, ne aux dymenches, ne à jour de feste, que commun de ville foire; et quiconques mesprendra en aucuns des poins et articles, il paiera l'amende dessusdicte. Le prevost de Paris ou son lieutenant doit faire ardoir la fausse euvre; et doit sept souls d'amende celui qui la fausse euvre aura faicte, cins qoulz au Roy et deux pour les gardes du mestier.
+  cs: |-
+    8. Dále, že nikdo z řečeného řemesla nesmí pracovat v sobotu[^1], v předvečer svátků Panny Marie ani o svátcích apoštolů, v neděli ani ve sváteční den, který světí celé město; a kdo se proviní proti kterémukoli z bodů a článků {articles}, zaplatí výše uvedenou pokutu. Pařížský prévôt {prevost de Paris} nebo jeho zástupce {lieutenant} má dát vadnou práci spálit; a ten, kdo vadnou práci zhotovil, platí pokutu sedm sou, pět sou {cins qoulz}[^2] králi a dva strážcům {gardes} řemesla.
+- typ: odstavec
+  de: |-
+    9. Item, quiconques est chappelier de gans de laine ou de bonnet, il puet ouvrer de laine et de poil de coton, et ne doit riens de chose qui vende de son mestier.
+  cs: |-
+    9. Dále, kdo je kloboučníkem vlněných rukavic čili bonnetu {chappelier de gans de laine ou de bonnet}, smí pracovat s vlnou a bavlněným vláknem {poil de coton} a z ničeho, co ze svého řemesla prodá, nic neplatí.
+- typ: odstavec
+  de: |-
+    10. Item, que nulz gantier de laine ne doit riens de chose qu'il achate de son mestier, se il n'est pesé au pois-le-roy. Et se il est pesé, il doit deux deniers du cent de pesage; ne il n'est tenu de peser, se il ne lui plaist, ains l'achatera en tache, ou il querra le vendeur du pois, se il lui plaist.
+  cs: |-
+    10. Dále, že žádný vlněný rukavičkář {gantier de laine} nic neplatí z ničeho, co pro své řemeslo koupí, není-li to váženo na královské váze {pois-le-roy}. A je-li to váženo, platí dva denáry za sto [liber] vážného; a není povinen dát vážit, nechce-li, nýbrž to koupí vcelku {en tache}, anebo, bude-li chtít, vyhledá prodávajícího u váhy.[^3]
+- typ: odstavec
+  de: |-
+    11. Item, que chappeliers de gans de laine pevent vendre leurs denrées au jour de marchiez, en leurs maisons et sur sepmainne, ne n'est pas tenu d'aler au marchié-le-roy, se il ne lui plaist.
+  cs: |-
+    11. Dále, že kloboučníci vlněných rukavic smějí prodávat své zboží v trhové dny ve svých domech i během týdne a žádný z nich není povinen chodit na královský trh {marchié-le-roy}, nechce-li.
+- typ: odstavec
+  de: |-
+    12. Item, chappeliers de gans de lainne de bonnet qui va ou marchié-le-roy, se il met à estal, il doit paier son estalage, et se il ne met à estal, il ne doit riens; ains puet porter franchement en son panier les denrées par le marchié.
+  cs: |-
+    12. Dále, kloboučník vlněných rukavic z bonnetu, který jde na královský trh: vyloží-li zboží na stůl {estal}, má zaplatit stánkovné {estalage}, a nevyloží-li je, neplatí nic, nýbrž smí volně nosit zboží v koši po trhu.
+- typ: odstavec
+  de: |-
+    13. Item, chappeliers de gans de lainne dehors Paris qui vient vendre ses denrées à Paris, a la mesme franchise de vendre à Paris ou marchié ou hors marchié, ainsi comme ceulz de Paris.
+  cs: |-
+    13. Dále, kloboučník vlněných rukavic zvenčí, který přichází do Paříže prodávat své zboží, má tutéž svobodu prodávat v Paříži na trhu i mimo trh jako ti pařížští.
+- typ: odstavec
+  de: |-
+    14. Item, chappeliers de gans de lainne ou de bonnet ne puet ouvrer de lainne, for que de droite lainne tondue ou pelisse de droite saison, c'est assavoir de la mi-aoust jusques à la Toussains, car se il ouvroient d'autre lainne, si comme de gans, l'euvre et le fille qui en seroit fais seroit arsse, et si seroit cils qui l'auroit fait, en l'amende dessusdicte.
+  cs: |-
+    14. Dále, kloboučník vlněných rukavic či bonnetu nesmí pracovat s jinou vlnou než s pravou vlnou stříhanou nebo kožešinovou {pelisse}[^4] z pravé doby, totiž od poloviny srpna do Všech svatých; neboť kdyby pracovali s jinou vlnou, například z rukavic, výrobek i příze {fille} z ní zhotovené by byly spáleny a ten, kdo je zhotovil, by propadl výše uvedené pokutě.
+- typ: odstavec
+  de: |-
+    15(1). Item, le lundi jour de Saint Michiel, l'an mil trois cens et quinze, ordena et establi le prevoz de Paris, par le conseil de ses bones genz, que nuls ne mette tainture aucune ès chappiaux de bonnet ne ès gans de leine, pour ce que il honnissent
+  cs: |-
+    15(1). Dále, v pondělí na den svatého Michaela léta tisícího třístého patnáctého nařídil a ustanovil pařížský prévôt s radou svých dobrých mužů, aby nikdo nedával žádné barvivo do klobouků z bonnetu ani do vlněných rukavic, protože to poškozuje
+- typ: odstavec
+  de: |-
+    (1) Cet article est inséré seul et comme addition, dans le ms. Lamare, fr. 11709, fol. 22 v°; dans le ms. Châtlet, KK, 1336, fol. 45; Coll. Lamoignon, t. I, fol. 413; Ordon. des Rois de France, t. IV, p. 705. Le texte, assez obscur, prescrit la laine écrue ou de très bonne teinture.
+  cs: |-
+    (1) Tento článek je samostatně, jako dodatek, vložen do ms. Lamare, fr. 11709, fol. 22 v°; do ms. Châtlet, KK, 1336, fol. 45; Coll. Lamoignon, t. I, fol. 413; Ordon. des Rois de France, t. IV, p. 705. Dosti nejasný text předepisuje vlnu nebarvenou, nebo barvenou velmi dobrým barvivem.
+poznamky:
+- n: 1
+  text: Zákaz práce „v sobotu“ se ve středověkých stanovách obvykle vztahuje k sobotnímu odpoledni (od nešpor); text to zde výslovně neuvádí. Výraz „que commun de ville foire“ (= fêre, slaví) znamená svátek světěný celým městem.
+- n: 2
+  text: „cins qoulz“ – tisková chyba za „cinq soulz“ (pět sou); ponecháno podle tisku. Součet 5 + 2 = 7 sou souhlasí.
+- n: 3
+  text: Konec článku je nejasný. „En tache“ (en tâche) patrně znamená koupi v celku, bez vážení; „querra le vendeur du pois“ snad znamená, že si kupující může nechat prodávajícího zavolat k veřejné váze. Překlad je doslovný.
+- n: 4
+  text: Lainne tondue ou pelisse – vlna stříhaná z živých ovcí, nebo vlna získaná z kůží (stažených ovčích kožešin). „De gans“ (z rukavic) patrně míní vlnu znovu získanou z rozpáraných starých rukavic, která byla podřadná.

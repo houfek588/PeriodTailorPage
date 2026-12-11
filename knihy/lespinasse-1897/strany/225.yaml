@@ -1,0 +1,58 @@
+id: '225'
+list: '225'
+strana: recto
+sken: 251
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    6. Item, et ne pourront les maistres dudit mestier ne les fils desdits maistres asseoir ne accompaigner avec eulx aucuns autres compaignons dudit mestier pour tenir ouvrouer dudit mestier, se ledit maistre n'est resident et demeurant audit hostel, et que l'ouvrouer et l'ouvraige soit du tout à son prouffit, sur peine de dix livres parisis d'amende, la moictié au Roy et l'autre moictié à la confrairie dudit mestier.
+  cs: |-
+    6. Item, mistři řečeného řemesla {mestier} ani synové řečených mistrů nesmějí k sobě usazovat ani přibírat žádné jiné tovaryše {compaignons} řečeného řemesla, aby [s nimi] vedli dílnu {ouvrouer} řečeného řemesla, pokud řečený mistr nesídlí a nebydlí v řečeném domě a pokud dílna i práce nejsou zcela k jeho prospěchu, a to pod pokutou {amende} deseti liber pařížských {livres parisis}, z níž polovina připadne králi a druhá polovina bratrstvu {confrairie} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    7. Item, aussy nul fils de maistres, pendant le temps qu'ils demourront en l'ostel et domicille de leurs mères, ne pourront faire ne tenir aucuns apprentis, sur peine de dix livres parisis à applicquer comme dessus, se ainsy n'est que l'ouvrouer soit du tout tenu en leur nom.
+  cs: |-
+    7. Item, rovněž žádní synové mistrů nesmějí, dokud budou bydlet v domě a příbytku svých matek, přijímat ani držet žádné učně {apprentis}, pod pokutou deseti liber pařížských, jež se rozdělí jako výše, leda by dílna byla vedena zcela na jejich jméno.
+- typ: odstavec
+  de: |-
+    Ce fu fait le samedi premier jour de juing, l'an mil quatre cens vingz et treize (1).
+  cs: |-
+    Stalo se v sobotu prvního dne června léta tisícího čtyřstého devadesátého třetího[^1] (1).
+- typ: nadpis
+  uroven: 2
+  de: V. 1572, août.
+  cs: V. 1572, srpen.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Charles IX confirmant 8 articles de statuts pour les chaussetiers.
+  cs: |-
+    Patentní listina {Lettres patentes} Karla IX., jíž se potvrzuje 8 článků stanov {statuts} pro nohavičkáře {chaussetiers}.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre nair neuf, Y 6⁶ (2), fol. 15. — Ordonn., 7e vol. de Charles IX, X1a 8630, fol. 153. Coll. Lamoignon, t. VIII, fol. 703.
+  cs: |-
+    Arch. nat., Livre nair neuf, Y 6⁶ (2), fol. 15. — Ordonn., 7e vol. de Charles IX, X1a 8630, fol. 153. Coll. Lamoignon, t. VIII, fol. 703.
+- typ: odstavec
+  de: |-
+    Charles, par la grace de Dieu, Roy de France, à tous presens et advenir, salut..... Si donnons en mandement au prevost de Paris ou son lieutenant que
+  cs: |-
+    Karel, z Boží milosti král Francie, všem nynějším i budoucím pozdrav … Pročež přikazujeme pařížskému prévôtovi {prevost de Paris} nebo jeho zástupci {lieutenant}, aby
+- typ: odstavec
+  de: |-
+    (1) 1524, 3 mars. — Requête des chaussetiers : Supplient humblement «Phelippe Auboust, Pierre Barne, Jehan Garelle et Gillet du Four, jurez et gardes de la chausseterie de la Ville de Paris..... Comme par ordonnances et criz jà piecà faictz par justice soit et ayt esté prohibé et deffendu à tous maistres chaussetiers de ladicte Ville, vendans et debitans chausses en la halle de la chausseterie de Paris, leurs serviteurs, compaignons et couseurs de chausses, de ne sortir hors des ouvrouers estans en ladicte halle où lesdictz maistres ont accoustumé de vendre chausses à jours de marchez, pour tirer et precipiter gens et marchans allans et venans en ladicte halle pour marchander et achapter chausses, à entrer esdits ouvrouers; et semblablement ausdits serviteurs, compaignons et couseurs, de ne porter poignartz, dagues ne autres bastons..... Dont souvent sont advenuz et adviennent plusieurs debatz, noises, oultraiges et bateries qui sont voyes de faict scandalleuses et à reprimer, pour le bien de la marchandise et chose publicque..... et de ne bailler à tailler, dresser, bastir ne couldre chausses à compaignons, cameristes et couseurs tenans chambres et logis en ville, sinon ès maisons et ouvrouers d'iceulx maistres, pour obvier aux grandes et mauvaises façons, cousaiges et abbuz qui se font..... Ordonné a esté que deffenses seront faictes à tous les maistres chaussetiers de la Ville de Paris, leurs serviteurs, compaignons, couseurs de chausses et autres qu'il appartiendra, de ne fère aucune chose au prejudice desdits supplians..... Fait soubz nostre seignet, le jeudi tiers jour de mars, l'an mil cinq cens et vingt trois. (Arch. nat., Livre gris, Y 6³, fol. 128-124, nouv. cote.)
+  cs: |-
+    (1) 1524, 3. března. — Žádost nohavičkářů: Pokorně žádají «Phelippe Auboust, Pierre Barne, Jehan Garelle a Gillet du Four, přísežní {jurez} a strážci {gardes} nohavičkářství {chausseterie} města Paříže … Ježto nařízeními a vyhláškami, které soud již dávno vydal, bylo a jest zakázáno a zapovězeno všem mistrům nohavičkářům řečeného Města, kteří prodávají a rozprodávají nohavice {chausses} v nohavičkářské tržnici {halle de la chausseterie} v Paříži, i jejich čeledínům, tovaryšům a šičům nohavic {couseurs de chausses} vycházet z krámů stojících v řečené tržnici, kde řečení mistři v trhové dny obvykle prodávají nohavice, a tahat a vlékat lidi a kupce, kteří do řečené tržnice přicházejí a z ní odcházejí, aby smlouvali a kupovali nohavice, do řečených krámů; a podobně [bylo zakázáno] řečeným čeledínům, tovaryšům a šičům nosit dýky, kordíky či jiné zbraně … Odtud často vznikalo a vzniká mnoho sporů, hádek, urážek a rvaček, což jsou pohoršlivé násilnosti, jež je třeba potlačit pro dobro obchodu a obecné věci … a [dále bylo zakázáno] dávat nohavice stříhat, upravovat, stehovat či šít tovaryšům, fušerům {cameristes}[^2] a šičům, kteří mají světnice a příbytky ve městě, jinak než v domech a dílnách těchto mistrů, aby se předešlo velkým a špatným pracím, šitím a zlořádům, které se dějí … Bylo nařízeno, že všem mistrům nohavičkářům města Paříže, jejich čeledínům, tovaryšům, šičům nohavic a jiným, jichž se to týká, bude zakázáno činit cokoli na újmu řečených žadatelů … Dáno pod naší pečetí {seignet}, ve čtvrtek třetího dne března léta tisícího pětistého dvacátého třetího.[^3] (Arch. nat., Livre gris, Y 6³, fol. 128-124, nouv. cote.)
+- typ: odstavec
+  de: |-
+    (2) Le Livre noir neuf, fol. 15 et suivants, transcrit des lettres de Louis XI, avril 1474, et de Philippe VI, avril 1346, ci-dessus, pièces I et III, d'après les mss. de la Sorbonne et des Bannières; les lettres de Charles IX et les nouveaux articles viennent à la suite et finissent au folio 21.
+  cs: |-
+    (2) Livre noir neuf na fol. 15 a následujících přepisuje listiny Ludvíka XI. z dubna 1474 a Filipa VI. z dubna 1346, otištěné výše jako listiny I a III podle rukopisů Sorbonny a Bannières; listiny Karla IX. a nové články následují za nimi a končí na fol. 21.
+poznamky:
+- n: 1
+  text: 'Tisk má „l’an mil quatre cens vingz et treize“ (doslova „tisíc čtyři sta dvacet a třináct“); vypadlo „quatre“ („quatre cens quatre vingz et treize“ = 1493). Rok 1493 udává nadpis listiny a 1. června 1493 skutečně připadlo na sobotu.'
+- n: 2
+  text: '„Cameristes“ (jinde „chambrelans“) byli řemeslníci, kteří nebyli mistry cechu a pracovali načerno ve svých pronajatých světnicích (chambres); cechy je stíhaly jako fušery (partače).'
+- n: 3
+  text: 'Datum je podle tehdejšího počítání roku od Velikonoc: 3. března 1523 starého stylu odpovídá 3. březnu 1524 nového stylu, jak udává editor (a to byl skutečně čtvrtek).'

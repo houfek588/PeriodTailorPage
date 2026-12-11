@@ -1,0 +1,66 @@
+id: '370'
+list: '370'
+strana: verso
+sken: 396
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: I. 1369, 27 mars.
+  cs: I. 1369, 27. března.
+- typ: odstavec
+  de: |-
+    Lettres du prévôt de Paris contenant vidimus de l'accord passé devant la Cour de Parlement entre le duc de Bourbon, grand chambrier de France, et les pelletiers (1).
+  cs: |-
+    Listina pařížského prévôta {prévôt de Paris} obsahující vidimus {vidimus}[^1] dohody uzavřené před parlamentním soudem {Cour de Parlement} mezi vévodou Bourbonským, velkým komořím Francie {grand chambrier de France}, a kožešníky {pelletiers} (1).
+- typ: odstavec
+  de: Arch. nat., Livre rouge vieil, Y 2, fol. 130-139 v°.
+  cs: Arch. nat., Livre rouge vieil, Y 2, fol. 130-139 v°.
+- typ: odstavec
+  de: |-
+    Accordé est, s'il plaist au Roy nostre Sire et à sa Court de Parlement, entre Mgr le duc de Bourbon, comte de Clermont et chambrier de France, d'une part, et les pelletiers de Paris, d'autre..... en la manière qui s'ensuit :
+  cs: |-
+    Ujednáno jest, ráčí-li s tím souhlasit král, náš pán, a jeho parlamentní soud, mezi jeho Milostí vévodou Bourbonským, hrabětem z Clermontu a komořím Francie, na straně jedné, a pařížskými kožešníky na straně druhé….. takto:
+- typ: odstavec
+  de: |-
+    1. Un chacun an, le dimenche après la Trinité, tous les pelletiers de la Ville de Paris se assembleront en la halle de la pelleterie aux Cheneteaux, comme il est accoustumé d'ancienneté, et là sera le maire de la chambererie ordonné par mondit Sgr de Bourbon, et lors par les pelletiers seront esleuz quatre souffisans pelletiers qui seront maistres et regars sur ledit mestier pour faire la visitacion avec ledit maire pour tout l'an ensuivant. Et seront tenuz, sitost qu'ilz seront esleuz, de jurer audit maire de bien et loyalment faire prendre, en faisant ladite visitacion, toute la pelleterie qu'ilz verront qui sera à prendre et où il aura souspeçon de malfaçon, et de bien et loyaument jugier celle qui sera prinse en visitant ou autrement; et seront tenuz lesdiz quatre esleuz, les trois ou au moins les deux d'eulz et aussi jureront de venir au mandement dudit maire toutes les fois qu'il les mandera, s'ilz n'ont loyal essoine, pour venir visiter et jugier la pelleterie qui aura esté prinse. Et ladicte pelleterie, si tost comme elle aura esté prinse pour souspeçon de malefasson, elle sera seellée, en la presence desdiz jurez et esleuz, du seel de la chambererie et du seel d'un desdiz jurez, et sera mise en garde sur le plus prouchain voisin pelletier de cellui où elle aura esté prinse, jusques au lendemain ou le jour ensuivant, après icellui lendemain que ledit maire les mandera pour en faire jugement au regart desdiz jurez.
+  cs: |-
+    1. Každého roku v neděli po svátku Nejsvětější Trojice se všichni kožešníci města Paříže shromáždí v kožešnické tržnici u Cheneteaux, jak je odedávna zvykem, a bude tam přítomen správce komořího úřadu {maire de la chambererie}[^2] ustanovený řečeným panem Bourbonským; kožešníci tehdy zvolí čtyři způsobilé kožešníky, kteří budou po celý následující rok mistry a dozorci {regars} nad řečeným řemeslem {mestier} a budou s řečeným správcem konat prohlídky {visitacion}. Ihned po zvolení budou povinni přísahat řečenému správci, že při prohlídce dají dobře a poctivě zabavit všechny kožešiny {pelleterie}, které uvidí a které bude třeba zabavit nebo u nichž bude podezření z nepoctivé práce {malfaçon}, a že dobře a poctivě posoudí to, co bude zabaveno při prohlídce nebo jinak; řečení čtyři zvolení, z nich tři nebo aspoň dva, budou rovněž povinni a přísahají, že se dostaví na předvolání řečeného správce, kdykoli je předvolá, nemají-li řádnou omluvu {essoine}, aby zabavené kožešiny prohlédli a posoudili. A jakmile budou řečené kožešiny zabaveny pro podezření z nepoctivé práce, budou v přítomnosti řečených přísežných {jurez} a zvolených zapečetěny pečetí komořího úřadu a pečetí jednoho z řečených přísežných a dány do úschovy nejbližšímu sousedovi-kožešníkovi toho, u koho byly zabaveny, až do druhého dne nebo do dalšího dne po onom druhém dni, kdy je řečený správce předvolá, aby o nich rozhodl podle úsudku řečených přísežných.
+- typ: odstavec
+  de: |-
+    2. Item, que ledit maire, appellez à ce lesdiz jurez, comme dit est, visitera lui
+  cs: |-
+    2. Dále, že řečený správce, přizvav k tomu, jak bylo řečeno, řečené přísežné, prohlédne sám
+- typ: odstavec
+  de: |-
+    (1) Ce texte est inséré dans l'arrêt du Parlement, ainsi que deux autres lettres de Hugues Aubriot, prévôt de Paris, des 1er et 2 mars 1368 (vieux style), le tout vidimé par autres lettres du 27 mars de la même année.
+  cs: |-
+    (1) Tento text je vložen do nálezu parlamentu {arrêt du Parlement} spolu se dvěma dalšími listinami Huguese Aubriota, pařížského prévôta, z 1. a 2. března 1368 (starého stylu)[^3], a vše je vidimováno další listinou z 27. března téhož roku.
+- typ: odstavec
+  de: 'Quelques pièces précèdent celle-ci :'
+  cs: 'Této listině předchází několik jiných:'
+- typ: odstavec
+  de: |-
+    1367, 23 décembre. — Arrêt du Parlement énonçant que les pelletiers-étaliers iront aux Halles les mercredi et samedi de chaque semaine et ne pourront pas vendre en leurs maisons. (Arch. nat., Y 2, fol. 66 v°.)
+  cs: |-
+    1367, 23. prosince. — Nález parlamentu stanovící, že kožešníci se stánky {pelletiers-étaliers} budou chodit do tržnic {Halles} každý týden ve středu a v sobotu a nesmějí prodávat ve svých domech. (Arch. nat., Y 2, fol. 66 v°.)
+- typ: odstavec
+  de: |-
+    1368, 22 mai. — Arrêt du Parlement entre les pelletiers et le duc de Bourbon, grand chambrier, portant que les visites des ateliers de pelletiers seront faites sur l'ordre du prévôt de Paris. (Arch. nat., Y 2, fol. 66 v°.)
+  cs: |-
+    1368, 22. května. — Nález parlamentu ve sporu mezi kožešníky a vévodou Bourbonským, velkým komořím, podle něhož se prohlídky kožešnických dílen budou konat na příkaz pařížského prévôta. (Arch. nat., Y 2, fol. 66 v°.)
+- typ: odstavec
+  de: |-
+    1369, 12 janvier. — Lettres patentes de Charles V en faveur du duc de Bourbon, comte de Clermont, grand chambrier de France, prescrivant aux conseillers à la Cour de Parlement de prendre une décision «afin que doresenavant nostredit frère et ses successeurs chamberiers de France puissent joir paisiblement de la visitation desdiz pelletiers». (Ibid., fol. 131.)
+  cs: |-
+    1369, 12. ledna. — Patentní listina {lettres patentes} Karla V. ve prospěch vévody Bourbonského, hraběte z Clermontu, velkého komořího Francie, ukládající radům parlamentního soudu, aby rozhodli, „aby náš řečený bratr[^4] a jeho nástupci, komoří Francie, mohli napříště nerušeně požívat práva prohlídek u řečených kožešníků“. (Ibid., fol. 131.)
+poznamky:
+- n: 1
+  text: 'Vidimus – úředně ověřený opis starší listiny, vložený do nové listiny („viděli jsme“).'
+- n: 2
+  text: 'Správce (maire) komořího úřadu (chambrerie) – úředník, jehož velký komoří ustanovoval k dozoru nad podřízenými řemesly a k vybírání svých poplatků.'
+- n: 3
+  text: 'Starý styl – rok začínal o Velikonocích; březen 1368 starého stylu odpovídá březnu 1369 podle dnešního počítání, proto je listina datována 27. března 1369.'
+- n: 4
+  text: 'Ludvík II. Bourbonský byl bratrem královny Jany Bourbonské, choti Karla V., tedy králův švagr; „bratr“ je dobové oslovení.'

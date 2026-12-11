@@ -1,0 +1,26 @@
+id: '051'
+list: '51'
+strana: recto
+sken: 77
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de les faire compter des droits à elle attribués par l'edit de leur creation, ainsi que de leur administration, Nous suppliant, conformement audit acte de deliberation, de leur permettre de faire payer à l'avenir par chacune maistresse de leur communauté trois livres par chacun an, pour acquitter la finance desdits offices desdites jurées, et ce jusqu'à ce qu'elles soient entièrement acquittées; lequel droit sera perçeu par deux jurées en charge, dont seroit fait mention par l'une d'elles sur un registre paraphé par nostre procureur au Chastelet de nostre bonne Ville de Paris, dont il seroit rendu compte tous les ans pardevant lui. Et voulant traiter favorablement ladite communauté des maitresses filassières, a ces causes, Nous avons, par le present edit, supprimé et supprimons les quatre offices de jurées de ladite communauté des linières (1), permettant aux maistresses de proceder à l'election et nomination de leurs jurées conformement à leurs statuts..... Donné à Versailles, au mois d'avril, l'an de grace 1728 et de nostre règne le treizième (2).
+  cs: |-
+    je přimějí vyúčtovat poplatky, které jim byly přiznány ediktem {edit} o zřízení [těchto úřadů], jakož i jejich správu; a prosí nás, abychom jim v souladu s řečeným usnesením dovolili napříště vybírat od každé mistrové {maistresse} jejich cechu {communauté} tři libry {livres} ročně na splacení kupní ceny {finance}[^1] řečených úřadů řečených přísežných {jurées}, a to dokud nebudou zcela splaceny. Tento poplatek budou vybírat dvě úřadující přísežné {jurées en charge}, z nichž jedna jej zapíše do rejstříku parafovaného naším prokurátorem v Châteletu našeho dobrého města Paříže, a z toho se před ním každoročně složí účty. A chtějíce řečenému cechu mistrová vochlařek {filassières} prokázat přízeň, z těchto příčin jsme tímto ediktem zrušili a rušíme čtyři úřady přísežných řečeného cechu lnářek {linières} (1) a dovolujeme mistrovým přistoupit k volbě a jmenování svých přísežných podle svých stanov {statuts}… Dáno ve Versailles v měsíci dubnu léta Páně 1728 a našeho panování třináctého (2).
+- typ: odstavec
+  de: (1) Elles évitèrent les autres offices.
+  cs: (1) Ostatním [nově zřizovaným] úřadům se [lnářky] vyhnuly.[^2]
+- typ: odstavec
+  de: |-
+    (2) 1731, 8 juin. — Mémoire des liniers-chanvriers contre les cordiers et porteurs de grains, pour le maintien de leurs places des halles et de leur droit de visite sur les marchandises foraines de leur métier, invoquant leurs privilèges et statuts depuis ceux d'Étienne Boileau jusqu'à ce jour. (Bibl. nat., Coll. Delamare, fr. 21796, fol. 27.)
+  cs: |-
+    (2) 1731, 8. června. — Memoriál lnářů-konopářů {liniers-chanvriers} proti provazníkům {cordiers} a nosičům obilí za zachování jejich míst v tržnicích {halles} a jejich práva ohledávat {droit de visite} přespolní {foraines} zboží jejich řemesla {métier}, který se odvolává na jejich privilegia a stanovy od stanov Étienna Boileaua až do dnešního dne. (Bibl. nat., Coll. Delamare, fr. 21796, fol. 27.)
+poznamky:
+- n: 1
+  text: 'Finance – částka, kterou nabyvatel zaplatil královské pokladně za koupi úřadu; cech ji musel úředním přísežným nahradit, aby úřady mohly být zrušeny.'
+- n: 2
+  text: 'Tj. cech se vyhnul nákupu dalších úřadů, které koruna od konce 17. století zřizovala a vnucovala cechům (auditoři účtů, inspektoři přísežných apod.). Touto stranou končí titul III (lnáři-konopáři); na protější s. 52 začíná titul IV.'

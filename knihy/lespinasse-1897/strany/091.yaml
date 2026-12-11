@@ -1,0 +1,96 @@
+id: 091
+list: '91'
+strana: recto
+sken: 117
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: II. 1691, 22 juin.
+  cs: II. 1691, 22. června.
+- typ: odstavec
+  de: |-
+    Statuts des cardeurs de laine en 32 articles et lettres patentes de Louis XIV qui les confirment.
+  cs: |-
+    Stanovy {statuts} mykačů vlny {cardeurs de laine} o 32 článcích a patentní listina {lettres patentes} Ludvíka XIV., která je potvrzuje.
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 31e vol. de Louis XIV, X1a 8685, fol. 265. — AD, XI, 14, pièce 4. Statuts des cardeurs de 1739, p. 4(1). — Coll. Lamoignon, t. XVII, fol. 616.
+  cs: |-
+    Arch. nat., Ordonn., 31e vol. de Louis XIV, X1a 8685, fol. 265. — AD, XI, 14, pièce 4. Statuts des cardeurs de 1739, p. 4(1). — Coll. Lamoignon, t. XVII, fol. 616.
+- typ: odstavec
+  de: |-
+    10(2). Aucun ne sera reçeu maistre qu'il ne soit apprentis de la Ville de Paris et n'ait servy les maistres pendant une année au moins en qualité de compagnon.
+  cs: |-
+    10(2). Nikdo nebude přijat za mistra {maistre}, pokud se nevyučil {apprentis} v městě Paříži a nesloužil mistrům alespoň jeden rok jako tovaryš {compagnon}.
+- typ: odstavec
+  de: |-
+    11. Tous ceux qui seront admis pour entrer en ladite maistrise ayant qualité seront tenus et obligez de faire le chef d'œuvre qui leur sera prescrit par les jurez dudit mestier et de trois des anciens qui seront pour ce mandez chacun à leur tour, à la reserve des fils de maistres qui ne feront aucun chef d'oeuvre.
+  cs: |-
+    11. Všichni, kdo budou s náležitou kvalifikací {ayant qualité} připuštěni ke vstupu do řečeného mistrovství {maistrise}, budou povinni a zavázáni zhotovit mistrovský kus {chef d'œuvre}, který jim předepíší přísežní {jurez} řečeného řemesla {mestier} a tři ze starších {anciens}, kteří k tomu budou povoláni, každý v pořadí, vyjma synů mistrů, kteří žádný mistrovský kus dělat nebudou.
+- typ: odstavec
+  de: |-
+    12. Sera payé par ceux qui seront reçeus maistres aux trois jurez à chacun trois livres, et aux trois anciens qui assisteront au chef d'œuvre trente sols chacun, et à l'esgart des fils de maistres ils ne payeront que demy droit.
+  cs: |-
+    12. Ti, kdo budou přijati za mistry, zaplatí každému ze tří přísežných tři libry {livres} a každému ze tří starších, kteří budou přítomni mistrovskému kusu, třicet sou {sols}; pokud jde o syny mistrů, ti zaplatí jen poloviční poplatek.
+- typ: odstavec
+  de: |-
+    13. Comme aussy sera payé par les maistres de chef d'œuvre, lorsqu'ils seront reçeus, la somme de trente livres, pour estre employé aux affaires de la communauté, et quinze livres pour les fils de maistres.
+  cs: |-
+    13. Rovněž zaplatí mistři s mistrovským kusem při svém přijetí částku třiceti liber, která bude použita na záležitosti cechu {communauté}, a synové mistrů patnáct liber.
+- typ: odstavec
+  de: |-
+    14. Pourront lesdits maistres carder, peigner, arsonner laine et coton, coupper poil et filer laine, coton et lumignon, le tout sans meslange de vieux avec le neuf, à peine de confiscation et de vingt livres d'amende applicables comme dessus.
+  cs: |-
+    14. Řečení mistři smějí mykat, česat a načechrávat lukem {arsonner} vlnu a bavlnu, stříhat srst a spřádat vlnu, bavlnu a knotovou přízi {lumignon}, to vše bez míchání starého s novým, pod trestem zabavení a pokuty {amende} dvaceti liber, jež se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    15. Pourront pareillement lesdits maistres coupper toutes sortes de poils comme castor, lapins, lièvres et autres, le tout sans meslange, aux peines du precedent article.
+  cs: |-
+    15. Řečení mistři smějí rovněž stříhat všechny druhy srsti, jako bobří, králičí, zaječí a jiné, to vše bez míchání, pod tresty předchozího článku.
+- typ: odstavec
+  de: |-
+    16. Comme aussy vendre les draps qui seront faits en leur maison, en payant le droit deubs à Sa Majesté.
+  cs: |-
+    16. Rovněž [smějí] prodávat sukna {draps}, která budou zhotovena v jejich domě, zaplatí-li poplatek náležející Jeho Veličenstvu.
+- typ: odstavec
+  de: |-
+    17. Sera permis à tous les maistres dudit mestier de taindre et faire taindre en leur maison lainne en coulleur, sçavoir noire, musque et brune, comme ils ont toujours fait jusqu'à present.
+  cs: |-
+    17. Všem mistrům řečeného řemesla bude dovoleno barvit a dávat barvit ve svém domě vlnu na barvu, totiž černou, pižmovou a hnědou, jak to až dosud vždy činili.[^1]
+- typ: odstavec
+  de: |-
+    18. Chacun desdits maistres pourra faire faire et faire en son particulier, en sa
+  cs: |-
+    18. Každý z řečených mistrů smí dávat dělat i sám pro sebe dělat ve svém
+- typ: odstavec
+  de: |-
+    (1) Paris, Vve Valleyre, 1739, in-4°, 32 pages.
+  cs: |-
+    (1) Paříž, vdova Valleyre, 1739, in-4°, 32 stran.
+- typ: odstavec
+  de: |-
+    (2) 1. Trois jurés élus pour deux ans.
+  cs: |-
+    (2) 1. Tři přísežní volení na dva roky.
+- typ: odstavec
+  de: |-
+    2. Deux seront élus chaque année et le troisième, qui sera maître de confrérie, l'autre année.
+  cs: |-
+    2. Dva budou voleni v jednom roce a třetí, který bude mistrem bratrstva {maître de confrérie}, v roce druhém.[^2]
+- typ: odstavec
+  de: |-
+    3, 4 et 5. Quatre visites régulières par an payées cinq sols chaque; les jurés rendront leurs comptes un mois après leur sortie. Ils seront reçus avec respect lors des visites.
+  cs: |-
+    3, 4 a 5. Čtyři řádné prohlídky {visites} ročně, placené po pěti sou; přísežní složí účty měsíc po odchodu z úřadu. Při prohlídkách budou přijímáni s úctou.
+- typ: odstavec
+  de: |-
+    6, 7, 8 et 9. Un seul apprenti par boutique; obligation pour trois ans, en présence des jurés; droit de confrérie de trois livres; défense de transporter les apprentis d'un maître à l'autre.
+  cs: |-
+    6, 7, 8 a 9. Jen jeden učeň {apprenti} na krám {boutique}; učební závazek {obligation} na tři roky, uzavřený za přítomnosti přísežných; poplatek bratrstvu {confrérie} tři libry; zákaz převádět učně od jednoho mistra k druhému.
+poznamky:
+- n: 1
+  text: 'Musque (musc) – pižmová barva, tmavě hnědá barva pižma; vedle černé a hnědé šlo o tmavé „malé“ barvy, které směli mykači barvit sami, ostatní barvení příslušelo barvířům. Lumignon (čl. 14) – hrubá bavlněná nebo vlněná příze na knoty svíček a lamp.'
+- n: 2
+  text: 'Poznámka editora shrnuje vynechané články 1–9 stanov. Smysl bodu 2 je zřejmě ten, že přísežní (volení na dva roky) se obměňovali střídavě: jeden rok se volili dva noví, druhý rok třetí, který zároveň spravoval bratrstvo.'

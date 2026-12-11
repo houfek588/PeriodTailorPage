@@ -1,0 +1,66 @@
+id: '105'
+list: '105'
+strana: recto
+sken: 131
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    par divers arrêts, la fixation du prix de la journée à 2 sols, plus la nourriture, avec heures supplémentaires facultatives, et à 20 livres les gages de l'année, sans morte-saison, les maîtres s'engageant à ne pas prendre les étrangers quand les Parisiens consentaient à ces prix. On voit qu'au XVᵉ siècle, les ouvriers usaient aussi de la faculté de discuter les prix et la durée de la journée, avec chance d'obtenir gain de cause.
+  cs: |-
+    několika nálezy {arrêts} stanovení denní mzdy na 2 sou {sols} a stravu, s dobrovolnými přesčasovými hodinami, a roční mzdy na 20 liber {livres} bez mrtvé sezony, přičemž se mistři {maîtres} zavázali nebrat cizince, pokud Pařížané na tyto ceny přistoupí. Vidíme tedy, že už v 15. století dělníci {ouvriers} využívali možnosti vyjednávat o mzdě a délce pracovního dne a měli naději uspět.
+- typ: odstavec
+  de: |-
+    Au XVIᵉ siècle, les tondeurs se fondent sur le luxe des étoffes et la difficulté de réussir les variétés de draps pour fixer l'apprentissage à trois ans; mais, à part quelques arrêts relatifs aux réceptions de maîtres, on ne voit pas de texte de statuts. Nous retrouvons la communauté des tondeurs avec les offices de jurés, dont elle obtient l'union pour 4,800 livres, chiffre indiquant un métier relativement important.
+  cs: |-
+    V 16. století se postřihači {tondeurs} odvolávají na přepych látek a na obtížnost dobrého zpracování různých druhů sukna, aby stanovili učňovskou dobu {apprentissage} na tři roky; kromě několika nálezů o přijímání mistrů však žádný text stanov {statuts} nenacházíme. Cech {communauté} postřihačů se znovu objevuje v souvislosti s úřady přísežných {offices de jurés}, jejichž připojení k cechu získává za 4 800 liber – částka svědčí o poměrně významném řemesle {métier}.
+- typ: odstavec
+  de: |-
+    Les autres actes font entièrement défaut. Les tondeurs figurent cependant au tableau donné par Savary et, à la réorganisation de 1776, ils forment une communauté avec les autres apprêteurs d'étoffes de laine, au prix de maîtrise de 500 livres. Ils avaient une confrérie dédiée à l'assomption de la Sainte Vierge et établie dans l'église des Augustins (1).
+  cs: |-
+    Ostatní listiny zcela chybějí. Postřihači však figurují v přehledu, který podává Savary, a při reorganizaci roku 1776 tvoří jeden cech s ostatními upravovači vlněných látek {apprêteurs d'étoffes de laine}, s poplatkem za mistrovské právo {maîtrise} 500 liber. Měli bratrstvo {confrérie} zasvěcené Nanebevzetí Panny Marie a zřízené v kostele augustiniánů (1).
+- typ: odstavec
+  de: |-
+    Les règlements des manufactures de lainages, d'août 1669 (2), interdisent, pour l'ensimage des étoffes, l'emploi des graisses médiocres et n'acceptent que le saindoux le plus blanc. Le couchage des draps et serges devait être fait à l'aide des chardons à foulon et non avec des cardes. Ces prescriptions s'appliquaient aux divers métiers du tissage.
+  cs: |-
+    Řády manufaktur na vlněné látky ze srpna 1669 (2) zakazují k mazání {ensimage} látek používat podřadné tuky a připouštějí jen nejbělejší sádlo. Urovnávání vlasu {couchage} suken a serží {serges} se mělo dělat soukenickými štětkami {chardons à foulon}, a ne mykadly {cardes}. Tyto předpisy platily pro různá tkalcovská řemesla.
+- typ: nadpis
+  uroven: 2
+  de: I. 1384, 23 avril.
+  cs: I. 1384, 23. dubna.
+- typ: odstavec
+  de: |-
+    Sentence du prévôt de Paris homologative des premiers statuts des tondeurs de draps, en 15 articles.
+  cs: |-
+    Rozhodnutí pařížského prévôta {prévôt de Paris}, kterým se schvalují první stanovy postřihačů sukna {tondeurs de draps} o 15 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre jaune petit, Y 5, fol. 96. — Livre rouge neuf, Y 6⁴, fol. 171. Bannières, 2ᵉ vol., Y 8, fol. 281. — JJ. 125, pièce 271. — Coll. Lamoignon, t. III, fol. 1. Ordonn. des Rois de France, t. VII, p. 98 (3).
+  cs: |-
+    Arch. nat., Livre jaune petit, Y 5, fol. 96. — Livre rouge neuf, Y 6⁴, fol. 171. Bannières, 2ᵉ vol., Y 8, fol. 281. — JJ. 125, pièce 271. — Coll. Lamoignon, t. III, fol. 1. Ordonn. des Rois de France, t. VII, p. 98 (3).
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces presentes lettres verront, Audouyn Chauveron, garde de la prevosté de Paris, salut..... Nous avons fait venir et assembler ou Chastellet de Paris, plusieurs foiz et à diverses journées, la plus grant et saine partie des tondeurs de draps à table seiche,..... ouquel mestier n'avoit oncques eu aucun registre dont l'en peust avoir congnoissance..... et finablement avons faict et ordenné, sur ledit mestier et sur ce qui en deppend, les poins et articles qui s'ensuivent :
+  cs: |-
+    Všem, kdo tento list uvidí, Audouyn Chauveron, správce pařížského prévôtství {prevosté}, pozdrav… Dali jsme do pařížského Châteletu několikrát a v různých dnech předvolat a shromáždit větší a rozumnější část postřihačů sukna „na suchém stole“ {à table seiche}[^1],… v kterémžto řemesle {mestier} nikdy nebyl žádný rejstřík, z něhož by se dalo něco zjistit…, a nakonec jsme o řečeném řemesle a o tom, co k němu náleží, učinili a nařídili body a články, které následují:
+- typ: odstavec
+  de: |-
+    1. Quiconques vouldra lever ledit mestier à Paris et tenir ovrouer, ou en la banlieue, il sera ad ce reçeu, pourveu qu'il soit trouvé a ce souffisant expert et convenable par les jurez visiteurs d'icelui mestier, et qu'il soit avant experimenté
+  cs: |-
+    1. Kdokoli bude chtít v Paříži nebo v jejím okolí {banlieue} provozovat řečené řemeslo a vést dílnu {ovrouer}, bude k tomu přijat, jestliže ho přísežní ohledači {jurez visiteurs} tohoto řemesla shledají k tomu dostatečně zkušeným a způsobilým a jestliže bude předem vyzkoušen
+- typ: odstavec
+  de: |-
+    (1) D'après Savary, t. IV, col. 1046. Le Livre des confréries, fol. 175, signale celle dédiée à Sᵗ Michel, en l'église Sᵗ-Hippolyte, au faubourg Sᵗ-Marcel.
+  cs: |-
+    (1) Podle Savaryho, t. IV, sl. 1046. Livre des confréries, fol. 175, uvádí bratrstvo zasvěcené svatému Michalovi v kostele Saint-Hippolyte na předměstí Saint-Marcel.
+- typ: odstavec
+  de: (2) Art. 53, voir Savary, au mot «Tondeurs».
+  cs: (2) Čl. 53, viz Savary, heslo „Tondeurs“.
+- typ: odstavec
+  de: (3) Les lettres du prévôt sont homologuées par lettres patentes de Charles VI de même date.
+  cs: (3) Listinu prévôta potvrdila patentní listina {lettres patentes} Karla VI. téhož data.
+poznamky:
+- n: 1
+  text: '„Tondeurs de draps à table sèche“ – postřihači, kteří stříhali vlas na suchém (nenamočeném) suknu rozloženém na postřihačském stole; jejich pařížský cech nesl tento název až do 18. století.'

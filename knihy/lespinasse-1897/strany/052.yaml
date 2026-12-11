@@ -1,0 +1,46 @@
+id: '052'
+list: '52'
+strana: verso
+sken: 78
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE IV. TISSERANDS DE LINGE ET DE TOILES.
+  cs: TITUL IV. TKALCI LNĚNÉHO ZBOŽÍ A PLÁTEN.
+- typ: odstavec
+  de: |-
+    D'azur à une navette d'argent en pal, la bobine garnie de sable (1).
+  cs: |-
+    V modrém štítě stříbrný tkalcovský člunek {navette} postavený na kůl, s černou cívkou (1).[^1]
+- typ: odstavec
+  de: |-
+    De tout temps, on a appliqué le mot toile à divers genres d'étoffe en y ajoutant un qualificatif pour l'expliquer, comme toile cirée, toile d'or et d'argent, toile de soie, toile à voiles, toile à matelas, etc. Au moyen âge, on accolait généralement les deux termes, tisserands de linge, toiles-linge, tisserands de lange et draps de lange, chaque fil de lin et de laine ayant donné son nom à l'étoffe de linge et de lainage. Le chanvre a aussi donné son nom à la grosse toile dite «chanevas et canevas», qui est encore en usage pour les doublures et fonds de tapisseries faites à la main.
+  cs: |-
+    Slovo plátno {toile} se odjakživa užívalo pro různé druhy látek s přívlastkem, který je blíže určoval, například voskované plátno {toile cirée}, zlaté a stříbrné plátno {toile d'or et d'argent}, hedvábné plátno {toile de soie}, plachtovina {toile à voiles}, matracovina {toile à matelas} atd. Ve středověku se oba výrazy zpravidla spojovaly: tkalci lněného zboží {tisserands de linge}, lněná plátna {toiles-linge}, tkalci vlněného zboží {tisserands de lange} a vlněná sukna {draps de lange}, neboť vlákno lnu a vlny dalo jméno lněné i vlněné látce.[^2] Také konopí {chanvre} dalo jméno hrubému plátnu zvanému „chanevas a canevas“, které se dosud užívá na podšívky {doublures} a jako podklad ručně šitých tapiserií.
+- typ: odstavec
+  de: |-
+    Les fabricants de toiles ou linge sont les véritables tisserands, les seuls ainsi désignés aujourd'hui. Au XIIIe siècle et pendant longtemps, les fabricants de draps de laine s'appelèrent tisserands de lange et quelquefois drapiers «drapans», pour se distinguer des «drapiers marchandans»; leur communauté, fort puissante par le nombre et par la richesse, domina l'industrie du tissage et laisse dans l'ombre les tisserands de linge qui, sous Étienne Boileau, formaient une simple spécialité du métier sans avoir de statuts particuliers. Dans les péages du hauban, on lit : «Cil qui achate le mestier de toisserans de lange puet estre toisserans de linge ou tapisiers (2).»
+  cs: |-
+    Výrobci pláten neboli lněného zboží jsou praví tkalci {tisserands}, jediní, kdo se tak označují ještě dnes. Ve 13. století a dlouho potom se výrobci vlněných suken {draps de laine} nazývali tkalci vlněného zboží a někdy soukeníci „drapans“ {drapiers drapans}, aby se odlišili od soukeníků-obchodníků {drapiers marchandans}; jejich cech {communauté}, velmi mocný počtem i bohatstvím, ovládl tkalcovství a zastínil tkalce lněného zboží, kteří za Étienna Boileaua tvořili jen zvláštní odvětví řemesla {métier} bez vlastních stanov {statuts}. V oddíle o clech a haubanu {péages du hauban}[^3] čteme: „Kdo koupí řemeslo tkalců vlněného zboží, může být tkalcem lněného zboží nebo tapisérem (2).“
+- typ: odstavec
+  de: |-
+    Cette situation cessa bientôt, grâce à l'entremise d'un prévôt de Paris, successeur de Boileau, qui accorda, par lettres du 9 octobre 1281, des statuts particuliers à la «texeranderie de linge». Les questions ouvrières, telles que la durée de la journée, le travail de nuit, les chômages, la bonne conduite, les ouvriers étrangers, le nombre d'apprentis, la présence à l'atelier, les conditions des ouvrages, sont exposées en style naïf, comme dans le Livre des Métiers, mais plus clair et plus complet, témoignant d'un réel progrès dans le langage administratif. Il y a quatre jurés chargés de la surveillance et des affaires du métier. Le bourgeois achetait lui-même la matière première aux liniers et chanvriers des halles, quelquefois même il faisait venir l'ouvrier tisserand qui installait son métier chez lui, comme cela se pratique encore dans certaines provinces. Ils fabriquaient du linge ouvré ou plain, c'est-à-dire uni, des nappes, des serviettes
+  cs: |-
+    Tento stav brzy skončil díky zákroku jednoho pařížského prévôta {prévôt de Paris}, Boileauova nástupce, který listinou z 9. října 1281 udělil „texeranderie de linge“ (tkalcovství lněného zboží) zvláštní stanovy. Pracovní otázky, jako délka pracovního dne, noční práce, dny pracovního klidu {chômages}, dobré chování, cizí dělníci {ouvriers}, počet učňů {apprentis}, přítomnost v dílně, podmínky zhotovování výrobků, jsou v nich vyloženy prostým slohem jako v Livre des Métiers, ale jasněji a úplněji, což svědčí o skutečném pokroku úředního jazyka. Dohled a záležitosti řemesla mají na starosti čtyři přísežní {jurés}. Měšťan sám nakupoval surovinu u lnářů a konopářů {liniers et chanvriers} v tržnicích {halles}, někdy si dokonce povolal tkalce, který si u něho postavil svůj stav {métier}, jak se to v některých krajích dělá dosud. Tkalci vyráběli vzorované {ouvré} nebo hladké {plain}, tj. jednoduché, prádlo, ubrusy, ubrousky
+- typ: odstavec
+  de: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 521; — Blasons, t. XXIII, fol. 630. — La bobine manque sur le blason peint.
+  cs: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 521; — Blasons, t. XXIII, fol. 630. — Na malovaném erbu cívka chybí.
+- typ: odstavec
+  de: (2) Livre des Métiers, 2e partie, Péages, p. 255.
+  cs: (2) Livre des Métiers, 2e partie, Péages, p. 255.
+poznamky:
+- n: 1
+  text: 'Nad erbovním popisem je v tisku vyobrazen erb: štít šrafovaný vodorovně (heraldicky modrá) se svisle postaveným stříbrným tkalcovským člunkem, v jehož středu je oválná cívka. Samostatný výřez obrázku v edici není. Tkalcovský člunek (navette) nese útkovou nit, cívka (bobine) je v něm vložená.'
+- n: 2
+  text: 'Slovní hříčka originálu: „linge“ (lněné zboží, prádlo) od „lin“ (len), „lange“ (vlněné zboží) od „laine“ (vlna). Proto je „tisserands de linge“ překládáno „tkalci lněného zboží“, nikoli „tkalci prádla“.'
+- n: 3
+  text: 'Hauban – roční dávka, kterou členové některých pařížských řemesel platili králi a která je osvobozovala od části cel a poplatků; Livre des Métiers Étienna Boileaua o ní pojednává spolu s cly (péages) ve své 2. části.'

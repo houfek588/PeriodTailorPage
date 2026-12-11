@@ -1,0 +1,80 @@
+id: '388'
+list: '388'
+strana: verso
+sken: 413
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    seront tous lesdis jaques poins à part sur le baston, bien & souffisamment; & qui autrement le ᵃ fere, l'euvre sera descousue, & rendue les estouffes à l'ouvrier, & paiera XX Sols d'admende pour chascune fois, à appliquier comme dessus.
+  cs: |-
+    uvedené jaky {jaques} budou prošity zvlášť na tyči {baston}[^1], dobře a náležitě. Kdo ᵃ by jednal jinak, tomu se výrobek rozpáře a koudel {estouffes} se vrátí řemeslníkovi {ouvrier}; a zaplatí pokutu {admende} 20 sou {Sols} za každý případ, s níž se naloží jako výše.
+- typ: odstavec
+  de: |-
+    (13) Item. Qui vouldra faire ouvrage trait de laine, faire le pourra, mais qu'elle soit fillée & mis l'enseigne au colet du garnement; & qui fera le contraire, il paiera dix Solz Tournois à appliquier comme dessus.
+  cs: |-
+    (13) Item. Kdo bude chtít zhotovit výrobek vycpaný vlnou {trait de laine}[^2], smí tak učinit, jen musí být [vlna] spředená a na límci {colet} [tohoto] kusu oděvu {garnement} musí být umístěno označení {enseigne}. Kdo by jednal opačně, zaplatí deset sou tourských {Solz Tournois}, s nimiž se naloží jako výše.
+- typ: odstavec
+  de: |-
+    (14) Item. Lesdits ouvriers seront tenus de faire tous gippons & jaquettes, & tous autres ouvraiges desdiz mestiers, bons & loyaulx, & eulx payer de leurs salaires raisonnablement; & si seront tenus de faire les envers desdits gippons pour vendre, doublés de deux toiles neufves ou viez ᵇ du faux du corps, en aval, pourveu qu'elles soient bonnes & souffisantes; & aussi de garnir iceux gippons tous de coton neuf, retailles de toille, de fustaine ou boucacin neufs, ou tous de bourre neufve, sans y mettre bourre ou coton viez, ne l'un avec l'autre; & au vendre seront tenus de dire aux Marchans de quoi seront iceulx gippons garnis; de bourre ou de coton, viez ou neuf, sur peine de dix Solz Tournois d'amende sur chacun, & pour chascune fois & cas qu'ils y mesprendront, à appliquier comme dessus, & reprandre l'ouvrage, en rendant l'argent à l'acheteur, & ses intérestz, s'aucuns en y avoit.
+  cs: |-
+    (14) Item. Uvedení řemeslníci budou povinni zhotovovat všechny jupky {gippons} a kazajky {jaquettes} i všechny jiné výrobky uvedených řemesel {mestiers} dobře a poctivě a dávat si za ně platit přiměřenou mzdu {salaires}. Dále budou povinni dělat rub jupek určených k prodeji ᵇ od pasu {faux du corps} dolů podšitý dvěma vrstvami plátna {toiles}, novými nebo starými, pokud budou dobré a vyhovující; a také vycpávat tyto jupky buď celé novou bavlnou, [novými] odstřižky {retailles} plátna, barchetu {fustaine} nebo boucassinu {boucacin}, nebo celé novým odpadem {bourre}, aniž by do nich dávali starý odpad nebo starou bavlnu, ani jedno s druhým [smíšené]. Při prodeji budou povinni říci kupcům {Marchans}, čím jsou tyto jupky vycpány, zda odpadem nebo bavlnou, starou nebo novou, pod pokutou {amende} deset sou tourských pro každého a za každý případ, kdy se v tom proviní, s níž se naloží jako výše; a [budou povinni] vzít výrobek zpět, vrátit kupujícímu peníze a nahradit mu škodu, pokud nějaká vznikla.
+- typ: odstavec
+  de: |-
+    (15) Item. Pourront faire lesdits ᶜ ouvriers passez tous ouvrages bons & loyaulx pour autruy, & non mie pour vendre, telz que ilz leur seront requis, non obstant les choses dessus dictes, & sans pour raison de ce payer aucune amende; & avec ce, pourront tous les ouvriers & ouvrières dudit mestier, aler ouvrer ès hostelz & pour les manans & habitans en ladicte Ville & ès fourbours, (h) & ailleurs, non ouvriers dudit mestier, tailler & faire ouvrages telz qu'il plaira à ceulx qui les mettront en euvre pour eulx, & non pour autres; posé que iceulx ouvriers soient passez par lesdits Maistres ou non, sans répréhension aucune.
+  cs: |-
+    (15) Item. Uvedení ᶜ uznaní řemeslníci {ouvriers passez} smějí zhotovovat pro jiné, a nikoli na prodej, jakékoli dobré a poctivé výrobky, jaké si od nich vyžádají, bez ohledu na výše uvedená ustanovení a aniž by za to platili nějakou pokutu. Kromě toho smějí všichni řemeslníci a řemeslnice {ouvrières} uvedeného řemesla chodit pracovat do domů {hostelz} obyvatel a usedlíků uvedeného města a předměstí (h) i jinde, kteří nejsou řemeslníky tohoto řemesla, a pro ně stříhat a zhotovovat takové výrobky, jaké se zalíbí těm, kdo jim práci zadají pro sebe, a ne pro jiné; a to bez jakékoli výtky, ať už tito řemeslníci byli uvedenými mistry {Maistres} uznáni, či nikoli.
+- typ: odstavec
+  de: |-
+    (16) Item. Se pour les choses dessus dictes deuement exécuter, aucuns refus ᵈ ou désobéissance, en seront punis d'admende pour chascune fois, au prouffit du Roy, selon la qualité du meffait, par ledit Mons. le Bailli ou le Prévost de Troies, ou leurs Lieuxtenans, ou autres Officiers à qui il appartendroit.
+  cs: |-
+    (16) Item. Kdyby se někdo zdráhal ᵈ nebo byl neposlušný při řádném provádění výše uvedeného, bude za to pokaždé potrestán pokutou ve prospěch krále, podle povahy přestupku, a to uvedeným panem bailliem {Bailli} nebo prévôtem {Prévost} v Troyes, jejich zástupci {Lieuxtenans} nebo jinými úředníky, jimž by to příslušelo.
+- typ: odstavec
+  de: |-
+    (17) Item. Seront tenus lesdis ouvriers tenant ouvroirs, & qui des-or-en-avant tenront ouvroir en la dicte Ville & fourbours, d'estre aux honneurs l'un de l'autre; c'est assavoir, ou cas que aucun d'iceulx ouvriers tenant ouvroirs, se marieroit, chascun ouvrier tenant ouvroir illec, seront tenus de estre avec lui le jour de ses nôces à aler à l'Eglise; & aussi ou cas que aucun chief d'ostel desdits ouvriers yront de vie à trespassement, seront tenus pareillement d'estre à mettre à terre le corps, & d'estre à l'Eglise tant que le service se mettra à faire, à peine de dix Deniers Tournois d'admende, sur chacun qui y fauldroit, lesquelx seront mis en la boîte pour convertir en l'augmentacion de la dicte Confrarie & Messe; & se lesdis ouvriers n'y povoient estre, ils y envoyeroient leurs femmes, sur pareille pene, pourveu toutes voyes que cellui à qui il appartendra desdictes nôces ou mortailles, le fera deuement sçavoir ausdiz ouvriers; & ou cas que aucuns desdiz ouvriers mesprendroit trop souvent à son sceu ès choses devant dictes ou aucunes d'icelles, il en seroit plus griefment pugnis que cy-dessus n'est contenu.
+  cs: |-
+    (17) Item. Uvedení řemeslníci, kteří mají dílny {ouvroirs}, i ti, kdo budou napříště mít dílnu v uvedeném městě a předměstích, budou povinni prokazovat si navzájem čest, totiž: kdyby se někdo z těchto řemeslníků, kteří mají dílny, ženil, bude každý řemeslník, který tam má dílnu, povinen být s ním v den jeho svatby a jít [s ním] do kostela. Stejně tak, kdyby některý hospodář {chief d'ostel} z řad uvedených řemeslníků zemřel, budou povinni být při pohřbu těla a zůstat v kostele, dokud se bude konat bohoslužba, pod pokutou deseti tourských denárů {Deniers Tournois} pro každého, kdo by tam chyběl; ty se vloží do pokladnice {boîte} a použijí se na rozmnožení uvedeného bratrstva {Confrarie} a mše. Kdyby tam uvedení řemeslníci nemohli být, pošlou tam své manželky, pod stejnou pokutou, ovšem jen tehdy, když jim ten, komu ona svatba nebo pohřeb přísluší, dá o tom náležitě vědět. A kdyby se někdo z uvedených řemeslníků vědomě příliš často provinil proti výše uvedeným ustanovením nebo proti některému z nich, bude potrestán přísněji, než je výše stanoveno.
+- typ: odstavec
+  de: |-
+    (18) Item. Lesdis Maistres seront tenus de bailler par escript, ou rapporter de bouche au Prévost de Troyes, ou à son Lieutenant, lesdictes amendes; c'est assavoir, la porcion qui en compettra au Roy, & la cause d'icelle, pour le faire lever au prouffit dudit Seigneur, par le rapport d'iceux quatre Maistres, sanz autre preuve, à peine de dix Solz d'amende sur chascun, à appliquier audit Seigneur.
+  cs: |-
+    (18) Item. Uvedení mistři budou povinni podat písemně nebo ústně ohlásit prévôtovi v Troyes nebo jeho zástupci uvedené pokuty, totiž podíl, který z nich přísluší králi, a jejich důvod, aby jej dal vybrat ve prospěch uvedeného pána, a to na základě hlášení těchto čtyř mistrů bez dalšího důkazu; [to vše] pod pokutou deseti sou pro každého [z nich], která připadne uvedenému pánu.
+- typ: odstavec
+  de: |-
+    (19) Et se en aucuns desdiz articles avoit aucune ᵉ obculté ᶠ tuchans lesdiz ouvraiges, lesdiz Maistres le rapporteront audit Mons. le Bailli, au Prévost de Troyes, ou leurs Lieuxtenans, & en auront yceulx Maistres l'interprétation ou déclaracion, & si seront
+  cs: |-
+    (19) A kdyby v některém z uvedených článků {articles} byla nějaká ᵉ nejasnost ᶠ týkající se uvedených výrobků, uvedení mistři to ohlásí uvedenému panu bailliovi, prévôtovi v Troyes nebo jejich zástupcům a tito mistři od nich obdrží výklad nebo vysvětlení; a budou
+- typ: odstavec
+  de: ᵃ fera.
+  cs: ᵃ učiní [fere].
+- typ: odstavec
+  de: ᵇ de la ceinture en bas.
+  cs: ᵇ od pasu dolů [du faux du corps, en aval].
+- typ: odstavec
+  de: ᶜ reçus ouvriers.
+  cs: ᶜ přijatí řemeslníci [ouvriers passez].
+- typ: odstavec
+  de: ᵈ supp. font.
+  cs: ᵈ doplň font (činí).
+- typ: odstavec
+  de: ᵉ obscurité.
+  cs: ᵉ nejasnost [obculté].
+- typ: odstavec
+  de: ᶠ touchant.
+  cs: ᶠ týkající se [tuchans].
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: |-
+    (h) Et ailleurs, &c.] Je crois que cela signifie que ceux mêmes qui ne seront point reçus ouvriers, pourront aller travailler hors la ville & les fauxbourgs.
+  cs: |-
+    (h) Et ailleurs atd.] Domnívám se, že to znamená, že i ti, kdo nebudou přijati za řemeslníky {ouvriers}, mohou chodit pracovat mimo město a předměstí.
+poznamky:
+- n: 1
+  text: „Poins à part sur le baston“ – poins = points, prošité; míní se zřejmě prošití vycpávky jak každého kusu zvlášť, napjatého na tyči nebo rámu (baston). Čtení i výklad jsou nejisté, editor je nevysvětluje.
+- n: 2
+  text: „Ouvrage trait de laine“ – výraz je nejasný; trait snad znamená „protažený, vycpaný“ (vlnou), případně „tažený“ z vlny. Smysl článku je, že vlna smí být užita jen spředená a oděv musí nést na límci označení.

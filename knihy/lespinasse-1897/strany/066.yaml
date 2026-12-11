@@ -1,0 +1,84 @@
+id: '066'
+list: '66'
+strana: verso
+sken: 92
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    En tesmoing de ce, nous avons mis en ces lettres le seel de la prevosté de Paris, l'an de grace mil trois cens et deus, le vendredi devant les Brandons (1).
+  cs: |-
+    Na svědectví toho jsme k tomuto listu přivěsili pečeť pařížského prévôtství, léta Páně tisícího třístého druhého, v pátek před nedělí Brandons (1).[^1]
+- typ: nadpis
+  uroven: 2
+  de: II. 1396, 4 mars.
+  cs: II. 1396, 4. března.
+- typ: odstavec
+  de: |-
+    Lettres de Jean de Folleville, prévôt de Paris, contenant les statuts des canevassiers, en 20 articles.
+  cs: |-
+    Listina Jeana de Folleville, pařížského prévôta {prévôt de Paris}, obsahující stanovy {statuts} obchodníků s kanavou {canevassiers} o 20 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Bannières, 3e vol., Y 9, fol. 144. — Coll. Lamoignon, t. III, fol. 216 (2).
+  cs: |-
+    Arch. nat., Bannières, 3e vol., Y 9, fol. 144. — Coll. Lamoignon, t. III, fol. 216 (2).
+- typ: odstavec
+  de: |-
+    1. Quiconques veult estre cannevacier à Paris estre le peult franchement sans payer aulcune droicture ou redevance.
+  cs: |-
+    1. Kdokoli chce být v Paříži obchodníkem s kanavou {cannevacier}, smí jím být svobodně, aniž by platil jakýkoli poplatek nebo dávku.
+- typ: odstavec
+  de: |-
+    2. Item, tous cannevaciers forains doibvent de chacune pièce de toille qu'ils vendent ou acheptent en gros à Paris, si elle passe cinq aulnes, maille de coustume; et si elle contient moins de cinq aulnes, ils n'en doibvent aulcune chose.
+  cs: |-
+    2. Dále, všichni přespolní {forains} obchodníci s kanavou platí z každého kusu plátna {toille}, který v Paříži prodají nebo koupí ve velkém, přesahuje-li pět loket {aulnes}, půldenár {maille} cla {coustume}; obsahuje-li méně než pět loket, neplatí z něj nic.
+- typ: odstavec
+  de: |-
+    3. Item, les canevaciers de Paris ne doibvent point de coustumes des toilles qu'ils vendent à destail ès halles de Paris, fors seullement le samedy, auquel jour chascun cannevacier, quand ils vendent, doibvent maille de coustume.
+  cs: |-
+    3. Dále, pařížští obchodníci s kanavou neplatí žádné clo z plátna, které prodávají v drobném v pařížských tržnicích {halles}, kromě soboty; toho dne platí každý obchodník s kanavou, když prodává, půldenár cla.
+- typ: odstavec
+  de: |-
+    4. Item, que toutes manières de toille de quelque pays que l'on les ameyne à Paris, soit à charette, chevaulx ou aultrement, doibvent venir tout droict et descendre ez halles de Paris, et non ailleurs, sur peine de forfaiture et de quarente sols parisis d'amende pour la première fois; pour la seconde, de quatre livres parisis, et pour la tierce, d'amende voluntaire, dont au Roy en appartient les deux tiers et aux jurez du mestier le tiers.
+  cs: |-
+    4. Dále, všechny druhy plátna, ať je do Paříže přivezou z jakékoli země, na káře, na koních nebo jinak, musí jet přímo do pařížských tržnic a tam se složit, a nikam jinam, pod trestem propadnutí [zboží] {forfaiture} a pokuty {amende} čtyřiceti pařížských sou {sols parisis} poprvé; podruhé čtyř pařížských liber {livres parisis} a potřetí pokuty podle uvážení {amende voluntaire}, z níž náležejí dvě třetiny králi a třetina přísežným {jurez} řemesla {mestier}.
+- typ: odstavec
+  de: |-
+    5. Item, quiconque sera trouvé avoir achepté à Paris d'aulcuns marchans forains aucunes toilles hors halles, il sera en la peine et amende dessusdite à applicquer comme dessus.
+  cs: |-
+    5. Dále, kdo bude přistižen, že v Paříži koupil od některých přespolních obchodníků jakékoli plátno mimo tržnice, propadne výše řečenému trestu a pokutě, jež se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    6. Item, chacun marchant forain qui descendra ès halles de Paris debvra de hallage, pour chacun chariot chargé de toille, quatre sols; pour chacune charette, deux sols, et pour chacun cheval, douze deniers.
+  cs: |-
+    6. Dále, každý přespolní obchodník, který se složí v pařížských tržnicích, zaplatí tržné {hallage}: za každý vůz naložený plátnem čtyři sou, za každou káru dvě sou a za každého koně dvanáct denárů {deniers}.
+- typ: odstavec
+  de: |-
+    7. Item, que nuls marchans forains ne pourront livrer leurs toilles qu'ils auront
+  cs: |-
+    7. Dále, žádní přespolní obchodníci nesmějí vydat plátno, které
+- typ: odstavec
+  de: |-
+    (1) 1368, mars. — Lettres patentes de Charles V confirmant purement et simplement les privilèges accordés aux lingères en 1188 et 1303. (Livre jaune petit, Y 5, fol. 146. — Ordonn., t. V, p. 106. — Coll. Lamoignon, t. II, fol. 357, mention.)
+  cs: |-
+    (1) 1368, březen. — Patentní listina {lettres patentes} Karla V., jíž prostě a bez výhrad potvrzuje výsady udělené švadlenám prádla {lingères} v letech 1188 a 1303. (Livre jaune petit, Y 5, fol. 146. — Ordonn., t. V, p. 106. — Coll. Lamoignon, t. II, fol. 357, mention.)
+- typ: odstavec
+  de: |-
+    1452, février. — Lettres patentes de Charles VII portant la même confirmation.
+  cs: |-
+    1452, únor. — Patentní listina Karla VII. se stejným potvrzením.
+- typ: odstavec
+  de: |-
+    1484, juillet. — Lettres patentes de Charles VIII portant la même confirmation. (Les deux, Y 5, fol. 146, et Coll. Lamoignon, t. IV, fol. 340, et t. V, fol 60.)
+  cs: |-
+    1484, červenec. — Patentní listina Karla VIII. se stejným potvrzením. (Les deux, Y 5, fol. 146, et Coll. Lamoignon, t. IV, fol. 340, et t. V, fol 60.)
+- typ: odstavec
+  de: |-
+    (2) Ces lettres de Jean de Folleville sont copiées dans la collection Lamoignon, d'après le Livre vert ancien, aujourd'hui disparu. Elles se retrouvent dans le texte d'une confirmation de François Ier du 1er juillet 1539, sur lequel celui-ci a été établi.
+  cs: |-
+    (2) Tato listina Jeana de Folleville je opsána ve sbírce Lamoignon podle Livre vert ancien, který se dnes nedochoval. Je obsažena také v textu potvrzení Františka I. z 1. července 1539, podle něhož byl pořízen zde otištěný text.
+poznamky:
+- n: 1
+  text: 'Les Brandons – první neděle postní (dimanche des Brandons, podle ohňů a pochodní zapalovaných toho dne). Rok 1302 je uveden podle starého stylu (rok začínal Velikonocemi), podle nového stylu jde o rok 1303; editor listinu datuje k 24. únoru 1303.'

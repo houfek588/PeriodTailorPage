@@ -1,0 +1,54 @@
+id: '367'
+list: '367'
+strana: recto
+sken: 393
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XXVI. PELLETIERS-FOURREURS.
+  cs: TITUL XXVI. KOŽEŠNÍCI.
+- typ: odstavec
+  de: |-
+    D'azur à un agneau pascal passant, la tête couronnée d'un cercle de lumière, portant une croix d'or, dont la banderolle de gueules est croisée d'argent(1).
+  cs: |-
+    V modrém štítě kráčející Beránek Boží {agneau pascal} s hlavou ovenčenou svatozáří, nesoucí zlatý kříž, jehož červený praporec je označen stříbrným křížem(1).[^1]
+- typ: odstavec
+  de: |-
+    Les pelletiers n'ont pas présenté leurs statuts à Étienne Boileau, bien que l'importance du commerce des fourrures fût considérable au moyen âge. Plusieurs professions ainsi omises au Livre des Métiers se trouvent dans la 2e partie, traitant des impôts. Les marchands pelletiers devaient chaque année 6 sols 8 deniers de hauban au Roi(2). La «peleterie» et le «cuirien cru» payaient 3 deniers la douzaine au passage du Petit Pont; c'était l'agneau, la sauvagine sans pelleterie faite, «les œuvres de testes et de ventresches», les peaux d'orle, les peaux blanches et de morine; puis toutes les pelleteries comme les menus vairs, écureuils, lièvres, lapins; les loirs et rosereuils, sorte de fouines se vendant avec ou sans queue; le faine, le chat sauvage, la luberne, martrine et genette, et aussi le chat privé appelé «chat de foyer». Quand les peaux étaient cousues en vêtement ou, comme on disait, en garnement de mouton, de vair, de sauvagine, elles n'acquittaient pas l'impôt au cent ou à la douzaine, mais selon la valeur de l'objet. Un chapitre entier est consacré au tonlieu des pelleteries(3).
+  cs: |-
+    Kožešníci {pelletiers} nepředložili své stanovy {statuts} Étiennu Boileauovi, ačkoli obchod s kožešinami {fourrures} měl ve středověku značný význam. Několik povolání, která byla takto v Livre des Métiers opomenuta, se nachází v jeho 2. části, pojednávající o daních. Kupci kožešníci {marchands pelletiers} odváděli každoročně králi 6 sou {sols} 8 denárů {deniers} haubanu {hauban}(2). „Kožešiny“ {peleterie} a „surové kůže“ {cuirien cru} platily při průchodu přes Petit Pont 3 denáry z tuctu; šlo o jehněčí kožky, nevydělané kožky divoké zvěře {sauvagine}, „výrobky z hlav a z břišních kožek“ {œuvres de testes et de ventresches}, kožky „d'orle“, bílé kožky a kožky z uhynulých zvířat {morine};[^2] dále o všechny kožešiny jako popelčina {menus vairs},[^3] veverky, zajíce, králíky; plchy a „rosereuils“, druh kun prodávaný s ocasem i bez něho; kunu skalní {faine}, divokou kočku, rysa {luberne}, kunu {martrine} a ženetku {genette} a také kočku domácí, zvanou „kočka od krbu“ {chat de foyer}. Byly-li kožky sešity v oděv, nebo jak se říkalo, v „garnement“ {garnement} z beraniny, popelčiny či divoké zvěře, neplatila se z nich daň od sta či od tuctu kusů, nýbrž podle hodnoty předmětu. Clu {tonlieu} z kožešin je věnována celá kapitola(3).
+- typ: odstavec
+  de: |-
+    La grande consommation de peaux et fourrures pour vêtement, chez les gens de toute condition, donnait un essor considérable à ce commerce. Les inventaires comme les poèmes décrivent à tout propos les vêtements de fourrures. Le Livre de la Taille de Paris, en 1292, accuse deux cent quatorze maîtres pelletiers, chiffre des plus importants du recensement de cette époque(4).
+  cs: |-
+    Velká spotřeba kůží a kožešin na oděvy u lidí všech stavů dávala tomuto obchodu značný rozmach. Inventáře i básně při každé příležitosti popisují kožešinové oděvy. Pařížská daňová kniha Livre de la Taille vykazuje roku 1292 dvě stě čtrnáct mistrů kožešníků, což je jedno z nejvyšších čísel tehdejšího soupisu(4).
+- typ: odstavec
+  de: |-
+    Il y avait deux communautés distinctes : les pelletiers-haubaniers, marchands de peaux, les pelletiers-fourreurs d'habits qui cousaient, bordaient et doublaient les vêtements; ils ont chacun
+  cs: |-
+    Existovaly dva samostatné cechy {communautés}: kožešníci-haubaníři {pelletiers-haubaniers}, kupci s kůžemi, a kožešníci-podšívači oděvů {pelletiers-fourreurs d'habits}, kteří oděvy šili, lemovali a podšívali [kožešinou]; každý z nich má
+- typ: odstavec
+  de: (1) D'Hozier, Armorial, texte, t. XXIII, fol. 426; Blasons, t. XXIV, fol. 1494.
+  cs: (1) D'Hozier, Armorial, texte, t. XXIII, fol. 426; Blasons, t. XXIV, fol. 1494.
+- typ: odstavec
+  de: (2) Le hauban était un abonnement annuel à l'impôt de vente. (Livre des Métiers, p. 254.)
+  cs: (2) Hauban byl roční paušál placený místo daně z prodeje. (Livre des Métiers, s. 254.)
+- typ: odstavec
+  de: |-
+    (3) Ibid., 2e partie, p. 281, titre XXX : «del tonlieu de peleterie nueve et viés».
+  cs: |-
+    (3) Tamtéž, 2. část, s. 281, titul XXX: „del tonlieu de peleterie nueve et viés“ („o clu z nových a starých kožešin“).
+- typ: odstavec
+  de: |-
+    (4) Géraud compare les chiffres de la Taille à une statistique du commerce parisien en 1823, qui donne seulement 68 magasins de fourrures. Savary, en 1750, ne présente pas le nombre des Six Corps dont faisaient partie les pelletiers. Ils devaient déjà être très réduits.
+  cs: |-
+    (4) Géraud srovnává čísla daňového soupisu Taille se statistikou pařížského obchodu z roku 1823, která uvádí jen 68 obchodů s kožešinami. Savary roku 1750 neuvádí počet členů Šesti sborů {Six Corps}, k nimž kožešníci patřili. Těch muselo být už velmi málo.
+poznamky:
+- n: 1
+  text: 'V tisku je nad blasonem vyobrazen erb cechu (bez samostatného výřezu v edici): ve vodorovně šrafovaném (modrém) štítě kráčející beránek se svatozáří kolem hlavy, který nese dlouhou křížovou žerď s praporcem označeným křížkem.'
+- n: 2
+  text: 'Výčet zboží podléhajícího mýtu přejímá editor z Livre des Métiers (2. část). Některé výrazy nejsou jisté: „peaux d''orle“ (snad kožky s lemem či okrajové kousky), „morine“ = kůže a vlna ze zvířat uhynulých nemocí, „rosereuils“ – podle editora druh kun. Ve významu se řídíme jeho výkladem.'
+- n: 3
+  text: 'Vair (popelčina, menu vair) = kožešina sibiřské veverky, šedý hřbet a bílé břicho, ve středověku nejoblíbenější podšívka šlechtických oděvů; „gros vair“ = hrubší, větší kousky. Luberne = kožešina rysa (případně levharta); martrine = kuní kožešina.'

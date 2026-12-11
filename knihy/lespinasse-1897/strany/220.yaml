@@ -1,0 +1,70 @@
+id: '220'
+list: '220'
+strana: verso
+sken: 246
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    plaist, et ouvrer dudit mestier de nuyt et de jour, et coudre de fil double et à double cousture, ainsi qu'ils ont accoustumé et que raison est.
+  cs: |-
+    líbit, a pracovat v řečeném řemesle {mestier} v noci i ve dne a šít dvojitou nití a dvojitým švem {double cousture}, jak jsou zvyklí a jak je správné.
+- typ: odstavec
+  de: |-
+    11. Item, que les marchans et ouvriers dessusdiz elisent trois preudeshommes les plus souffisans dudit mestier pour garder et visiter yceluy toutes foiz que il verront que mestier en sera; et lesquiex trois preudeshommes facent le serement au prevost de Paris ou à son lieutenant que bien et loyalment il garderont les ordenances dudit mestier, et que il rapporteront les amendes et forfaitures que il trouverront en ycelui mestier à celui à qui il seront deues, pour le temps present et avenir; et que il n'en recelleront riens d'yceulx drois et amendes pour amour ne pour faveur qu'il aient à nuly. Nous adecertes, toutes les choses dessusdictes et chascunes d'ycelles, si comme en ladicte requeste dessus transcripte sont plus à plain contenues, ayans fermes et estables, ycelles voulons, louons, greons, ratiffions, et de nostre autorité royal et grace especiale, par la teneur de ces lettres, les confirmons, sauf en autres choses nostre droit et en toutes l'autruy. Et afin que ce soit ferme chose et estable à tousjours, avons fait mectre nostre seel à ces presentes lettres. Ce fu fait à Saint-Germain-en-Laye, l'an de grace mil CCC quarante et six, ou moys d'avril(1).
+  cs: |-
+    11. Item, aby výše řečení kupci {marchans} a řemeslníci {ouvriers} volili tři nejzpůsobilejší poctivé muže {preudeshommes} z řečeného řemesla, aby je střežili a prohlíželi, kdykoli uznají, že je toho třeba; a tito tři poctiví muži ať přísahají pařížskému prévôtovi {prevost de Paris} nebo jeho zástupci {lieutenant}, že budou dobře a věrně střežit nařízení {ordenances} řečeného řemesla a že pokuty {amendes} a propadlé zboží {forfaitures}, které v tomto řemesle zjistí, odvedou tomu, komu náležejí, nyní i v budoucnu; a že z těchto poplatků a pokut nic nezatají z lásky ani z přízně k někomu. My tedy, majíce všechny výše řečené věci a každou z nich, jak jsou podrobněji obsaženy ve výše přepsané žádosti, za pevné a stálé, je chceme, chválíme, schvalujeme a potvrzujeme a svou královskou mocí a ze zvláštní milosti je obsahem tohoto listu stvrzujeme, s výhradou našeho práva v jiných věcech a práva kohokoli jiného ve všech. A aby to bylo pevné a stálé navždy, dali jsme k tomuto listu přivěsit naši pečeť. Stalo se v Saint-Germain-en-Laye léta Páně tisícího třístého čtyřicátého šestého, v měsíci dubnu(1).
+- typ: odstavec
+  de: |-
+    (1) 1299, 2 février. — Sentence du prévôt entre chaussiers et fripiers :
+  cs: |-
+    (1) 1299, 2. února. — Rozhodnutí prévôta ve sporu mezi nohavičkáři {chaussiers} a vetešníky {fripiers}:
+- typ: odstavec
+  de: |-
+    «Item, comme plet feust meus pardevant nous entre les chauciers de la Ville de Paris, d'une part, et les ferpiers de ladicte Ville, d'autre, sus ce que lesdiz ferpiers fesoient chauces de vielles robes et les apointoient tout de lonc et signoient et mestoient en presse, laquele chose il ne le pouvoient fère, si comme lesdiz chauciers disoient, pour ce que leur apparoit que moult de gens cuidoient que elles feussent neuves, et que il ne les povoient par la decevance que il metoient, et que ce estoit en domage du commun, nous, Guillaume Thiboust, prevost de Paris, oyes et diligemment entendues leurs resons; tout ce que l'une partie volt dire contre l'autre, eu sur ce conseil des sages hommes, ordenasmes que les ferpiers fesans chauces viez ne puissent ploier ne atachier, ne mettre en presse ne seigner, ne mettre en fourme de chauces neuves les viez chauces qui funt de vielles robes, ainçois les atachent au lonc à une seule atache, pour pendre à la perche, et que il ne les puissent mettre en leur estaux pour vendre fors que à la perche et à la corde. Et se il est trouvé autrement, il poieront pour l'amende quatre sols et douze deniers ez mestres qui gardent le mestier. Ce fut fet l'an de grâce mil deux cens quatre vingt dix huit, le vendredi devant les Brandons.» (Bibl. nat., ms. Sorbonne, fr., 24069, fol. 115. — Ms. Lamare, fr., 11709, fol. 27 v°. — Arch. nat., KK, 1336, fol. 77.)
+  cs: |-
+    „Item, protože byl před námi veden spor mezi nohavičkáři {chauciers} města Paříže na jedné straně a vetešníky {ferpiers} řečeného města na druhé straně o to, že řečení vetešníci dělali nohavice {chauces} ze starých šatů {robes}, upravovali {apointoient} je po celé délce, označovali je a dávali do lisu {presse}, což podle tvrzení řečených nohavičkářů dělat nesměli, neboť bylo zjevné, že mnoho lidí se domnívalo, že jsou nové, a že je [vetešníci] nemohli [prodat jinak než] díky klamu, jehož se dopouštěli,[^1] a že to bylo ke škodě obce, my, Guillaume Thiboust, pařížský prévôt, vyslechnuvše a pečlivě uváživše jejich důvody a vše, co chtěla jedna strana říci proti druhé, a poradivše se o tom s moudrými muži, nařídili jsme, že vetešníci, kteří dělají staré nohavice, nesmějí staré nohavice zhotovené ze starých šatů skládat ani sešpendlovat {atachier}, dávat do lisu ani označovat, ani upravovat do podoby nových nohavic, nýbrž ať je po délce připevní jedinou sponou {atache}, aby visely na tyči; a ať je nesmějí mít na svých stáncích {estaux} na prodej jinak než na tyči a na provaze. A zjistí-li se, že je tomu jinak, zaplatí jako pokutu čtyři sou a dvanáct denárů {deniers} mistrům, kteří řemeslo střeží. Stalo se léta Páně tisícího dvoustého devadesátého osmého, v pátek před nedělí Brandons.“[^2] (Bibl. nat., ms. Sorbonne, fr., 24069, fol. 115. — Ms. Lamare, fr., 11709, fol. 27 v°. — Arch. nat., KK, 1336, fol. 77.)
+- typ: odstavec
+  de: |-
+    1323, circa. — Lettres du prévôt de Paris contenant règlement pour les braliers de fil : «A touz ceux qui ces letres verront, Jehan Loncle, garde de la prevosté de Paris, salut. Saichent tuit que par devant nous vindrent touz les ouvriers de faire braieux de fil à Paris, et voudrent et acordèrent les poins et les articles qui s'ensuivent, les queux il veulent garder fermement, si comme ils disent, c'est assavoir, Guillaume le Prieur, Pierre le Braelier, Jaquet son fil, Gautier Aumont, Adam Tontain :
+  cs: |-
+    1323, kolem. — Listina pařížského prévôta obsahující řád pro spodkáře z nitě {braliers de fil}: „Všem, kdo tento list uvidí, Jehan Loncle, správce pařížského prévôtství {garde de la prevosté de Paris}, pozdrav. Vězte všichni, že před nás předstoupili všichni řemeslníci, kteří v Paříži dělají spodky z nitě {braieux de fil}, a chtěli a schválili body a články, které následují a které chtějí, jak říkají, pevně dodržovat, totiž Guillaume le Prieur, Pierre le Braelier, Jaquet, jeho syn, Gautier Aumont, Adam Tontain:
+- typ: odstavec
+  de: |-
+    «Qui volt estre braieliers de fil à Paris estre le puet, puis que il euvre as us et as coustumes du mestier qui tieus sont :
+  cs: |-
+    „Kdo chce být v Paříži spodkářem z nitě {braieliers de fil}, smí jím být, pokud pracuje podle zvyklostí a obyčejů řemesla, které jsou tyto:
+- typ: odstavec
+  de: |-
+    «Cest assavoir, qu'il fera bone euvre blainche et de fil blanc et que elle soit ouverte pour veoir qu'il aura dedens, et l'autre euvre qui sera dedens soit roié de fil taint parmi de colour.
+  cs: |-
+    „Totiž, že bude dělat dobrou bílou práci, a to z bílé nitě, a ta bude otevřená, aby bylo vidět, co bude uvnitř; a jiná práce, která bude uvnitř, ať je protkána proužky {roié} z nitě barvené do barvy.[^3]
+- typ: odstavec
+  de: |-
+    «Item, que nus ne face riens a feste d'apostre ne as IIII festes Nostre Dame.
+  cs: |-
+    „Item, ať nikdo nepracuje o svátku apoštola ani o čtyřech svátcích Panny Marie.
+- typ: odstavec
+  de: |-
+    «Item, que nus n'oura de nuiz ne fera ouvrer puis que cueurefeu sera soné.
+  cs: |-
+    „Item, ať nikdo nepracuje v noci ani nedává pracovat poté, co bude odzvoněna večerka {cueurefeu}.
+- typ: odstavec
+  de: |-
+    «Quiconques mesprendra contre ceste ordenance, il paiera II sols au Roy et XII deniers à celui qui gardera le mestier.
+  cs: |-
+    „Kdokoli se proviní proti tomuto nařízení {ordenance}, zaplatí II sou {sols} králi a XII denárů tomu, kdo bude řemeslo střežit.
+- typ: odstavec
+  de: |-
+    «Item, nuz maistres dudit mestier ne puet avoir
+  cs: |-
+    „Item, žádný mistr {maistres} řečeného řemesla nesmí mít
+poznamky:
+- n: 1
+  text: Místo „et que il ne les povoient par la decevance que il metoient“ je v textu porušené (chybí sloveso); doplňujeme podle smyslu.
+- n: 2
+  text: Neděle Brandons (dimanche des Brandons) – první postní neděle (Invocavit), kdy se zapalovaly pochodně (brandons). Listina je datována ještě podle starého stylu (rok začínal Velikonocemi), proto ji editor řadí do roku 1299.
+- n: 3
+  text: Smysl článku – spodky mají být z bílé lněné nitě; vložka nebo podšívka („l'autre euvre qui sera dedens“) musí být protkána barevnými proužky, aby se nedala vydávat za bílou práci a aby kupující viděl, z čeho je výrobek zhotoven.

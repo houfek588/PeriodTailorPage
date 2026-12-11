@@ -1,0 +1,101 @@
+id: '419'
+list: '419'
+strana: recto
+sken: 445
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de chamois, escarcelles de draps d'or et d'argent, buffles, maroquins, cuir noir et blanc et autres estoffes generalement quelconques..... Donné à Toulouze, au
+  cs: |-
+    z jelenice {chamois}, tobolek {escarcelles} ze zlatohlavu a stříbrohlavu {draps d'or et d'argent}, z buvolí kůže, marokénu {maroquins}, černé a bílé kůže a ze všech jiných látek vůbec..... Dáno v Toulouse, v
+- typ: odstavec
+  de: 18. Les compagnons épousant des filles de maîtres ne seront tenus qu'à faire expérience.
+  cs: 18. Tovaryši {compagnons}, kteří se ožení s dcerou mistra, budou povinni vykonat jen zkoušku {expérience}.
+- typ: odstavec
+  de: 19. Les veuves de maîtres continueront à tenir boutique pendant leur veuvage.
+  cs: 19. Vdovy po mistrech {maîtres} mohou po dobu vdovství dál vést krám.
+- typ: odstavec
+  de: 20. Les marchandises foraines ne pourront être amenées que pendant les foires pour être visitées par les jurés.
+  cs: 20. Přespolní {foraines} zboží se smí přivážet jen v době trhů, aby je mohli prohlédnout přísežní {jurés}.
+- typ: odstavec
+  de: 21. Aucun maître ne pourra transporter hors de sa maison des objets non visités par les jurés.
+  cs: 21. Žádný mistr nesmí ze svého domu vynášet výrobky, které přísežní neprohlédli.
+- typ: odstavec
+  de: 22. Exécution de tous les objets du métier.
+  cs: 22. Zhotovování všech výrobků řemesla {métier}.
+- typ: odstavec
+  de: 23. Défense de colporter les objets.
+  cs: 23. Zákaz podomního prodeje výrobků.
+- typ: odstavec
+  de: 24. Defense d'attirer les clients d'un voisin.
+  cs: 24. Zákaz přetahovat zákazníky sousedovi.
+- typ: odstavec
+  de: 25. Chômage des dimanches et fêtes et des patrons de la confrérie, saint Brieuc et Notre-Dame de la Fontaine.
+  cs: 25. Zákaz práce v neděli a o svátcích a o svátcích patronů bratrstva {confrérie}, svatého Brieuca a Panny Marie od Pramene.
+- typ: odstavec
+  de: 26. Défense de vendre aucunes bourses faites hors de Paris.
+  cs: 26. Zákaz prodávat jakékoli měšce {bourses} zhotovené mimo Paříž.
+- typ: odstavec
+  de: 27, 28. Ils continueront à fabriquer des ouvrages de soie à points fins et de taffetas.
+  cs: 27, 28. Budou nadále zhotovovat výrobky z hedvábí {soie} jemnými stehy a z taftu {taffetas}.
+- typ: odstavec
+  de: 29. Même durée de journée de travail.
+  cs: 29. Stejná délka pracovního dne.
+- typ: odstavec
+  de: 30. Ils fabriqueront toutes sortes de bourses avec leurs pendants et ceintures de même étoffe.
+  cs: 30. Budou zhotovovat všechny druhy měšců se závěsnými řemínky {pendants} a pásky {ceintures} z téže látky.
+- typ: odstavec
+  de: |-
+    31 à 48. Confection de demi-ceints; de bourses plates; de bourses à jetons, de velours ou taffetas doublé de cuir et brodé d'or et d'argent; de collets, chaussons, caleçons de chamois; de gibecières et fauconnières de cuir; de brayers garnis de bon cuir, toile ou futaine; de sacs de velours à mettre les papiers; de sacs de velours à mettre les livres et bréviaires; de sacs de cuir bien corroyé; de tabliers à bourses et ceintures à porter l'or; de sacs de nuit en serge et autres étoffes; de gibecières et bourses à ressorts en argent, cuivre et fer; de gibecières de chasse; de porte-lettres, étuis à livres, baudriers et cartouches en fer et en bois; étuis à pistolets et autres.
+  cs: |-
+    31 až 48. Zhotovování polopásů {demi-ceints}[^1]; plochých měšců; měšců na početní žetony {bourses à jetons} ze sametu {velours} nebo taftu podšitých kůží a vyšívaných zlatem a stříbrem; koletů {collets}, papučí {chaussons} a spodků {caleçons} z jelenice; brašen {gibecières} a sokolnických brašen {fauconnières} z kůže; kýlních pásů {brayers} opatřených dobrou kůží, plátnem {toile} nebo barchetem {futaine}; sametových vaků na listiny; sametových vaků na knihy a breviáře; vaků z dobře vydělané kůže; zástěr s kapsami a pásů na nošení zlata; nočních vaků {sacs de nuit} ze serže {serge} a jiných látek; brašen a měšců s pérovým uzávěrem ze stříbra, mědi a železa; loveckých brašen; náprsních tašek na dopisy {porte-lettres}, pouzder na knihy, závěsníků {baudriers} a nábojnic {cartouches} ze železa a ze dřeva; pouzder na pistole a jiných.
+- typ: odstavec
+  de: 49. Privilège des jurés.
+  cs: 49. Výsady přísežných.
+- typ: odstavec
+  de: 1664, 8 avril. — Arrêt du Parlement homologuant les lettres patentes de décembre 1659 pour les statuts des boursiers. (Coll. Lamoignon, t. XIII, fol. 1140), d'après Recueil de 1733.
+  cs: 1664, 8. dubna. — Nález parlamentu {Arrêt du Parlement} schvalující patentní listinu {lettres patentes} z prosince 1659 o stanovách {statuts} vačkářů {boursiers}. (Coll. Lamoignon, t. XIII, fol. 1140), podle Recueil de 1733.
+- typ: odstavec
+  de: 1682, 29 avril; 1684, 11 août; 1690, 7 juillet. — Arrêts confirmant la sentence qui règle les professions de boursiers et gantiers. (Ibid., t. XVII, fol. 11, 215 et 926.)
+  cs: 1682, 29. dubna; 1684, 11. srpna; 1690, 7. července. — Nálezy potvrzující rozsudek, který vymezuje řemesla vačkářů a rukavičkářů {gantiers}. (Ibid., t. XVII, fol. 11, 215 et 926.)
+- typ: odstavec
+  de: |-
+    1690, 3 août. — Arrêt du Parlement permettant aux boursiers «de faire et enjoliver toute sorte de bonnets, sans neanmoings qu'ils puissent vendre en destail aucunes des marchandises y ayant servi, ni vendre d'autres bonnets que ceux qui auront esté faits par eux». (Arch. nat., Coll. Rondonneau, AD, XI, 19.)
+  cs: |-
+    1690, 3. srpna. — Nález parlamentu, který vačkářům povoluje „zhotovovat a zdobit všechny druhy čepic {bonnets}, aniž by však směli v drobném prodeji prodávat jakékoli zboží, které k tomu použili, nebo prodávat jiné čepice než ty, které sami zhotovili“. (Arch. nat., Coll. Rondonneau, AD, XI, 19.)
+- typ: odstavec
+  de: |-
+    1691, 24 juillet. — Déclaration de Louis XIV unissant aux boursiers les trois offices de leurs jurés pour la somme de 3,000 livres. Chaque maître payera 5 sols par semaine. La réception à la maîtrise coûtera 200 livres en plus des droits. (31e vol. de Louis XIV, X1a 8685, fol. 358. — Coll. Lamoignon, t. XVIII, fol. 323.)
+  cs: |-
+    1691, 24. července. — Deklarace Ludvíka XIV., kterou se k cechu vačkářů připojují tři úřady {offices} jejich přísežných za částku 3 000 liber {livres}. Každý mistr bude platit 5 sou {sols} týdně. Přijetí k mistrovskému právu {maîtrise} bude stát 200 liber navíc k poplatkům. (31e vol. de Louis XIV, X1a 8685, fol. 358. — Coll. Lamoignon, t. XVIII, fol. 323.)
+- typ: odstavec
+  de: 1712, 30 avril et 7 mai. — Arrêt du Parlement entre les boursiers et peaussiers au sujet de leurs fonctions. (Coll. Lamoignon, t. XXV, fol. 84.)
+  cs: 1712, 30. dubna a 7. května. — Nález parlamentu ve sporu mezi vačkáři a koželuhy-kůžaři {peaussiers} o rozsah jejich řemesel. (Coll. Lamoignon, t. XXV, fol. 84.)
+- typ: odstavec
+  de: 1737, 23 janvier. — Arrêt du Parlement autorisant les boursiers-gibeciers et les tailleurs-pourpointiers à faire concurremment des bourses à cheveux. (Ibid., t. XXXII, fol. 284. — Recueil des tailleurs de 1743, p. 77.)
+  cs: 1737, 23. ledna. — Nález parlamentu, který vačkářům-brašnářům {boursiers-gibeciers} a krejčím-kabátcářům {tailleurs-pourpointiers} povoluje souběžně zhotovovat vlasové sáčky {bourses à cheveux}[^2]. (Ibid., t. XXXII, fol. 284. — Recueil des tailleurs de 1743, p. 77.)
+- typ: odstavec
+  de: 1743, 18 mars. — Arrêt du Parlement qui autorise les boursiers à faire des culottes de cuir au même titre que les pourpointiers-tailleurs. (Coll. Lamoignon, t. XXXV, fol. 154. — Recueil des tailleurs de 1743, p. 99.)
+  cs: 1743, 18. března. — Nález parlamentu, který vačkářům povoluje zhotovovat kožené kalhoty {culottes de cuir} stejným právem jako kabátcářům-krejčím. (Coll. Lamoignon, t. XXXV, fol. 154. — Recueil des tailleurs de 1743, p. 99.)
+- typ: odstavec
+  de: 1745, 22 mai. — Arrêt du Conseil d'État portant réunion à la communauté des boursiers de six offices d'inspecteurs des jurés pour la somme de 6,000 livres. (Coll. Lamoignon, t. XXXVI, fol. 291.)
+  cs: 1745, 22. května. — Nález Státní rady {Arrêt du Conseil d'État} o připojení šesti úřadů inspektorů přísežných k cechu {communauté} vačkářů za částku 6 000 liber. (Coll. Lamoignon, t. XXXVI, fol. 291.)
+- typ: odstavec
+  de: 1746, 1er février. — Arrêt du Conseil d'État fixant le montant des droits pour l'apprentissage et la réception à la maîtrise des boursiers. (Ibid., t. XXXVII, fol. 348.)
+  cs: 1746, 1. února. — Nález Státní rady stanovící výši poplatků za učení {apprentissage} a za přijetí k mistrovskému právu u vačkářů. (Ibid., t. XXXVII, fol. 348.)
+- typ: odstavec
+  de: 1749, 21 janvier. — Arrêt du Conseil d'État portant règlement pour l'administration des deniers et la reddition des comptes de jurande de la communauté des boursiers. (Ibid., t. XXXVIII, fol. 574.)
+  cs: 1749, 21. ledna. — Nález Státní rady, kterým se upravuje správa peněz a skládání účtů příseženstva {jurande} cechu vačkářů. (Ibid., t. XXXVIII, fol. 574.)
+- typ: odstavec
+  de: |-
+    1750, avril. — Statuts et règlements des boursiers, colettiers, calottiers, culottiers, caleçonniers, seuls faiseurs de brayers, bonnets, calottes de cuir, bustes, guêtres, bas de chamois, gibecières, mascarines, escarcelles de draps d'or, d'argent, soie, maroquin, cuir noir et blanc, tanné en huile et autres étoffes, en quarante-sept articles, reproduits de ceux promulgués en 1659.
+  cs: |-
+    1750, duben. — Stanovy a řády vačkářů, koletářů {colettiers}, čepečkářů {calottiers}, kalhotářů {culottiers} a výrobců spodků {caleçonniers}, jediných výrobců kýlních pásů, čepic, kožených čepečků {calottes de cuir}, živůtků {bustes}, kamaší {guêtres}, punčoch z jelenice, brašen, škraboškek {mascarines} a tobolek ze zlatohlavu, stříbrohlavu, hedvábí, marokénu, černé a bílé kůže, kůže vyčiněné olejem a z jiných látek, o čtyřiceti sedmi článcích, převzatých ze stanov vyhlášených roku 1659.
+poznamky:
+- n: 1
+  text: 'Demi-ceint – polopás, ženský pás, z jehož přední části visel na řetízku nebo řemínku klíč, nožík, měšec apod.'
+- n: 2
+  text: 'Bourse à cheveux – sáček z černého taftu, do něhož se v 18. století zastrkoval cop paruky nebo vlasů (odtud „perruque à bourse“).'

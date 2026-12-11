@@ -1,0 +1,52 @@
+id: '054'
+list: '54'
+strana: verso
+sken: 80
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    œuvre qui soit et la meilleur. L'en peut bien ouvrer chiez fame veve en sa veveté, qui a eté fame à mestre, tant come ele est veve tant seulement.
+  cs: |-
+    zboží, jaké jen může být, a nejlepší. Smí se ovšem pracovat u vdovy, která byla ženou mistra {mestre}, po dobu jejího vdovství, avšak jen dokud je vdovou.
+- typ: odstavec
+  de: |-
+    4. Nus ne nulle ne doit ouvrer ne fère ouvrer œuvre du mestier desusdit qui ne soit de la moison qui est saignée en une verge de fer que li preudomme du mestier desusdit ont gardée et gardent encore dès le tans au bon Roi Phelippe, et doit l'en mesurer l'uevre, tandis comme elle est sur le mestier, et garder que ele soit de la moison de cele verge entre la temple et le ros; le lonc de cele verge contient le lé du ros des napes de la table lou Roi. En cele verge est saignée le point de toutes autres œuvres, soient napes, touailles ou œuvre plaine; car autrement nus ne les puet faire, se ensi n'est que il les face pour son user, tant seulement du mains de ce point et non du plus. Et convient que cil ou cele qui le fet fère se face creable que ce soit pour son user. Et ce ont establi li preudomme du mestier desusdit pour ce que aucunes genz en fesoient fère de plus estroites que ce point et les vendoient à marcheanz dont cilz marcheant estoient deçeuz, et meesmement les preudommes dudit mestier, desqueles toutes œuvres li preudommes dudit mestier maintienent les fuers, si comme il a esté usé oudit mestier dès le tans au Roy Phelippe.
+  cs: |-
+    4. Nikdo, muž ani žena, nesmí dělat ani dávat dělat zboží {œuvre} výše řečeného řemesla {mestier}, které by nemělo míru {moison} vyznačenou na železném prutu {verge de fer}, jejž poctiví mužové {preudomme} výše řečeného řemesla opatrovali a dosud opatrují od časů dobrého krále Filipa; a zboží se má měřit, dokud je na stavu, a dbát, aby mělo míru toho prutu mezi rozpínkou {temple} a paprskem {ros}[^1]; délka toho prutu odpovídá šíři {lé} paprsku na ubrusy pro královský stůl. Na tom prutu je vyznačena míra {point} všech ostatních výrobků, ať ubrusů, ubrousků {touailles}, nebo hladkého zboží {œuvre plaine}; neboť jinak je nikdo dělat nesmí, leda by je dělal pro svou potřebu, a to jen užší, než je tato míra, a ne širší. A ten nebo ta, kdo je dává dělat, musí věrohodně prokázat, že je to pro jeho potřebu. A to ustanovili poctiví mužové výše řečeného řemesla proto, že někteří lidé dávali dělat [zboží] užší, než je tato míra, a prodávali je kupcům, kteří tím byli klamáni, stejně jako poctiví mužové řečeného řemesla, neboť u všech těchto výrobků poctiví mužové řečeného řemesla udržují sazby {fuers}, jak bylo v řečeném řemesle zvykem od časů krále Filipa.[^2]
+- typ: odstavec
+  de: |-
+    5. Nuls ne nule ne les doit fère por mains et avec touz ses fuers li preudomme dudit mestier prennent et ont usé à prendre seze deniers parisis de quarante aunes; du plus, plus et du mains, mains, de quelque œuvre que ce soit, soient ouvrées ou plaines. Et les prennent por querre sui et bren et por ourdir, tramer et conreer ces quarante aunes d'euvre, car nus ne nulle ne le doit fère autrement. Et ce est establi por ce que, ou tans desusdit, les bones gens qui fesoient fère leur œuvre apportoient chiez eus le conroi à conreer leur œuvres.
+  cs: |-
+    5. Nikdo, muž ani žena, je nesmí dělat za méně; a podle všech těchto sazeb berou a bývali zvyklí brát poctiví mužové řečeného řemesla šestnáct pařížských denárů {deniers parisis} za čtyřicet loket {aunes}; za víc víc a za míň míň, ať jde o jakékoli zboží, vzorované {ouvrées}, nebo hladké {plaines}. A berou je za to, že obstarají lůj a otruby {sui et bren}[^3] a že těch čtyřicet loket zboží nasnují, protkají útkem a upraví {ourdir, tramer et conreer}; neboť nikdo to nesmí dělat jinak. A to je stanoveno proto, že ve výše řečené době dobří lidé, kteří si dávali dělat své zboží, přinášeli [tkalcům] do domu prostředky k úpravě {conroi} svého zboží.
+- typ: odstavec
+  de: |-
+    6. Nus ne nule ne doit tistre de nuiz à chandoile oudit mestier se l'en ne puet veoir clerement à ouvrer de la veue du jour, soit à soir ou soit à matin, en un des mestiers de l'ouvroir ou l'en ouverra, car l'en ne puet fère œuvre à chandoile oudit mestier si bone ne si loyal comme cele qui est fête de la lumière du jour.
+  cs: |-
+    6. Nikdo, muž ani žena, nesmí v řečeném řemesle tkát v noci při svíčce, nedá-li se aspoň u jednoho ze stavů {mestiers} dílny {ouvroir}, kde se pracuje, jasně vidět na práci při denním světle, ať večer, nebo ráno; neboť při svíčce nelze v řečeném řemesle udělat zboží tak dobré a tak poctivé jako to, které se dělá za denního světla.
+- typ: odstavec
+  de: |-
+    7. Nus ne nulle ou mestier dessusdit ne doit fère œuvre en son ouvroir qui a esté ourdie en autre ouvroir que au sien, se emi n'estoit que cil ou cele chiez qui l'uevre a esté ourdie ou son certain mesage ne li aporte. Et ce ont esgardé li preudomme dudit mestier pour les perius qui en sont avenuz, car aucune foiz est avenu oudit mestier que quant un larron ou laronnesse avoit emblée un œuvre ourdie, il l'aportoit à fère où il vouloit et ensi ne povoit-il estre atains ne consenz de son larrecin.
+  cs: |-
+    7. Nikdo, muž ani žena, ve výše řečeném řemesle nesmí ve své dílně dělat zboží, které bylo nasnováno {ourdie} v jiné dílně než v jeho vlastní, ledaže mu je přinese ten nebo ta, u něhož bylo zboží nasnováno, nebo jeho spolehlivý posel.[^4] A to ustanovili poctiví mužové řečeného řemesla kvůli nebezpečím, k nimž z toho docházelo; neboť se v řečeném řemesle několikrát stalo, že když zloděj nebo zlodějka ukradli nasnované zboží, donesli je dodělat, kam chtěli, a tak nemohl být dopaden ani usvědčen ze své krádeže.
+- typ: odstavec
+  de: |-
+    8. Nus ne nule ne doit tenir deus ouvroirs en sa meson se il ne puet aler de l'un à l'autre sanz istre hors sur la voie.
+  cs: |-
+    8. Nikdo, muž ani žena, nesmí mít ve svém domě dvě dílny, nemůže-li chodit z jedné do druhé, aniž by vyšel ven na ulici.
+- typ: odstavec
+  de: |-
+    9. Nus ne nule dudit mestier ne doit avoir que un aprentis ne si ne le doit prendre à mains de cinq anz de service et xx sols parisis ou à six ans, sans argent et se il avenoit que aucun ouvrier de plain vousist aprendre l'uevre ouvrée, nuls
+  cs: |-
+    9. Nikdo, muž ani žena, z řečeného řemesla nesmí mít víc než jednoho učně {aprentis} a nesmí ho přijmout na méně než pět let služby a xx pařížských sou {sols parisis}, nebo na šest let bez peněz; a kdyby se stalo, že by se některý tkadlec hladkého zboží {ouvrier de plain} chtěl naučit vzorované zboží, žádný
+poznamky:
+- n: 1
+  text: 'Temple (rozpínka) – tkalcovská pomůcka, která drží tkaninu na stavu napnutou na plnou šíři; ros (paprsek, hřeben) – rám s mezerami pro osnovní nitě, který přiráží útek. Míra šíře se tedy brala na tkanině mezi rozpínkou a paprskem. Moison = míra, rozměr; point = (vyznačená) míra.'
+- n: 2
+  text: 'Král Filip – patrně Filip II. August (1180–1223) nebo Filip III. Smělý (1270–1285), za něhož byly stanovy (1281) vydány. Konec věty („et meesmement les preudommes … maintienent les fuers“) je v originálu nejasně stavěný; překlad vychází z toho, že úzké zboží poškozovalo i poctivé mistry, kteří udržovali pevné ceny.'
+- n: 3
+  text: 'Lůj (sui, suif) a otruby (bren, bran) – suroviny k přípravě šlichty, jíž se napouštěla osnova, aby se při tkaní netřepila; „conroi“ = úpravní prostředky, „conreer“ = upravit (šlichtovat).'
+- n: 4
+  text: 'Tisk má „se emi n’estoit“ – tisková chyba za „se ensi n’estoit“ (ledaže by tomu bylo tak, že…); v originále ponecháno. „Consenz“ (tisk) patrně za „convaincuz“ (usvědčen).'

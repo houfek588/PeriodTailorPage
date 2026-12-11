@@ -1,0 +1,72 @@
+id: '122'
+list: '122'
+strana: verso
+sken: 148
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    2. Item, que si aulcun se presente pour estre aprentiz dudit mestier et il est au dessoubz de l'aage de douze ans, il sera tenu de servyr cinq ans oudit aprentissage, et s'il a douze ans passez, ne sera tenu servyr que quatre ans pour acquerir la maistrise dudit mestier, et s'il ne veult faire forme d'apprentissage, sera tenu servyr huit ans en icelluy mestier; et ne pourront lesdits serviteurs ou apprentiz susdiz lever ledit mestier sans, premièrement, estre examinez et experimentez par les quatre jurez et gardes dudit mestier et marchandise, et qu'ils saichent faire et asseoir une cuve de flerée ou de indée(1) et user la cuve bien et deuement; et après leursditz chefs d'oeuvres faictz de tous poinctz, seront montrez aux maistres jurez et gardes dudit mestier, lesquels, après avoir iceulx veuz et trouvez bons, en feront leur raport en la manière acoustumée, dedanz vingt quatre heures après la visitation faicte; et ceulx qui ainsy seront reçeuz maistres oudit mestier paieront au Roy ou à son recepveur vingt cinq sols tournoys, en la manière acoustumée(2).
+  cs: |-
+    2. Rovněž přihlásí-li se někdo, aby byl učněm {aprentiz} řečeného řemesla {mestier}, a je mladší dvanácti let, bude povinen sloužit v řečeném učení {aprentissage} pět let; má-li dvanáct let dovršeno, bude povinen sloužit jen čtyři roky, aby nabyl mistrovského práva {maistrise} řečeného řemesla; a nechce-li se podrobit řádnému učení, bude povinen sloužit v tomto řemesle osm let. Řečení služebníci či učni nebudou smět řečené řemeslo zřídit, aniž by je nejprve přezkoušeli a vyzkoušeli čtyři přísežní a strážci {jurez et gardes} řečeného řemesla a obchodu a aniž by uměli připravit a nasadit káď fleurée nebo indée(1) a s kádí dobře a náležitě zacházet. Když budou jejich mistrovské kusy {chefs d'oeuvres} ve všech bodech hotovy, budou předloženy mistrům přísežným a strážcům řečeného řemesla, kteří je prohlédnou, a shledají-li je dobrými, podají o nich obvyklým způsobem zprávu do dvaceti čtyř hodin po provedené prohlídce {visitation}; a ti, kdo budou takto přijati za mistry řečeného řemesla, zaplatí králi nebo jeho výběrčímu obvyklým způsobem dvacet pět tourských sou {sols tournoys}(2).
+- typ: odstavec
+  de: |-
+    12. Item, que aucun tainturier de ladite Ville de Paris ne pourra taindre en taintures de georget(3) nuz draps de soye, parce que ladite tainture est faulce et pourroit consommer et brusler lesdits draps de soye, et aussy que ladite tainture de georget est seullement faicte et ordonnée pour taindre les viez draps de laynes et autres doubleures de frepperie, et seroit chose contraire aux soyes qui doibvent estre taintes de bonnes taintures, bonnes drogues et estoffes fines, comme il appartient à soyes qui sont ordinairement vendues aux princes et gentilz hommes, et ce sur peine de cent sols parisis d'amende.
+  cs: |-
+    12. Rovněž žádný barvíř {tainturier} řečeného města Paříže nebude smět barvit barvami georget(3) žádné hedvábné látky {draps de soye}, protože řečené barvení je falešné a mohlo by řečené hedvábné látky rozežrat a spálit, a také proto, že řečené barvení georget je zavedeno a určeno jen k barvení starých vlněných suken a jiných podšívek {doubleures} vetešnického zboží {frepperie}; a bylo by to v rozporu s povahou hedvábí, které má být barveno dobrými barvami, dobrými barvivy a jemnými přísadami, jak náleží hedvábí, jež se obvykle prodává knížatům a šlechticům; a to pod pokutou {amende} sto pařížských sou {sols parisis}.
+- typ: odstavec
+  de: |-
+    13. Item, que aucun marchant forain ne pourra vendre en balles ny en bottes, en ladite Ville de Paris, aucun fil de soye grasse ny huillée ne savonnée en savon noir, que premièrement elles n'aient esté veues et visitées par les maistres et jurez dudit mestier; et ce sur peine de cent sols parisis d'amende.
+  cs: |-
+    13. Rovněž žádný přespolní {forain} kupec nebude smět ve městě Paříži prodávat v žocích ani ve svazcích žádnou hedvábnou přízi mastnou, naolejovanou nebo namydlenou černým mýdlem, dokud ji nejprve neprohlédnou a nezkontrolují mistři a přísežní řečeného řemesla; a to pod pokutou sto pařížských sou.
+- typ: odstavec
+  de: |-
+    14. Item, que aucun maistre dudit mestier ne pourra faire fil droict noir que il ne soit bien et deuement taint en bonne tainture comme il appartient, et le corroier(4) bien et deuement, sur peine de quarante sols parisis.
+  cs: |-
+    14. Rovněž žádný mistr {maistre} řečeného řemesla nebude smět vyrábět přízi pravé černi {fil droict noir}, aniž by byla dobře a řádně obarvena dobrou barvou, jak náleží, a aniž by ji dobře a řádně upravil {corroier}(4), pod pokutou čtyřiceti pařížských sou.
+- typ: odstavec
+  de: |-
+    15. Item, que aulcun maistre d'icelluy mestier ne pourra taindre ne emprimer
+  cs: |-
+    15. Rovněž žádný mistr tohoto řemesla nebude smět barvit ani napouštět {emprimer}
+- typ: odstavec
+  de: (1) «Fleurée», pastel et indigo, teintures en bleu.
+  cs: (1) „Fleurée“ [a „indée“] – pastel a indigo, modrá barviva.
+- typ: odstavec
+  de: (2) 3. Maîtrise gratuite des fils de maîtres.
+  cs: (2) 3. Bezplatné mistrovské právo pro syny mistrů.
+- typ: odstavec
+  de: 4. Le maître ne tiendra qu'un seul apprenti.
+  cs: 4. Mistr smí mít jen jednoho učně {apprenti}.
+- typ: odstavec
+  de: 5. L'apprenti qui renonce au métier pourra être remplacé.
+  cs: 5. Učeň, který se řemesla vzdá, smí být nahrazen.
+- typ: odstavec
+  de: 6. La veuve perdra le métier en se remariant à un ouvrier étranger.
+  cs: 6. Vdova ztrácí právo na řemeslo, provdá-li se znovu za dělníka, který k řemeslu nepatří.
+- typ: odstavec
+  de: 7. Le rachat de l'apprenti n'interrompra pas pour le maître la durée de l'engagement.
+  cs: 7. Vykoupí-li se učeň [ze zbytku učení], nepřerušuje to pro mistra běh závazku.
+- typ: odstavec
+  de: 8. L'apprenti qui s'enfuit ne devra pas être repris.
+  cs: 8. Učeň, který uteče, nesmí být přijat zpět.
+- typ: odstavec
+  de: 9. L'apprenti ne passera pas d'un maître à un autre pendant son service.
+  cs: 9. Učeň nesmí během své služby přejít od jednoho mistra k jinému.
+- typ: odstavec
+  de: 10. Le serviteur, en se louant, fournira un certificat du maître qu'il aura quitté.
+  cs: 10. Služebník předloží při najímání potvrzení od mistra, od něhož odešel.
+- typ: odstavec
+  de: 11. Il devra accomplir tout son temps de louage.
+  cs: 11. Musí si odsloužit celou dobu, na kterou se najal.
+- typ: odstavec
+  de: |-
+    (3) Teinture médiocre dite «petit bleu», qui occupait les ouvriers dits «georgetiers», spécialité de teinturiers.
+  cs: |-
+    (3) Podřadné barvení zvané „petit bleu“ (malá modř), jímž se zabývali řemeslníci zvaní „georgetiers“, zvláštní obor barvířů.
+- typ: odstavec
+  de: |-
+    (4) L'expression corroyer s'appliquait aux étoffes comme aux cuirs dans le sens d'apprêter.
+  cs: |-
+    (4) Výraz corroyer se užíval u látek stejně jako u kůží ve smyslu „upravovat“ (apretovat).

@@ -1,0 +1,54 @@
+id: '118'
+list: '118'
+strana: verso
+sken: 144
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: III. 1364, 4 septembre.
+  cs: III. 1364, 4. září.
+- typ: odstavec
+  de: |-
+    Lettres du prévôt de Paris pour les tisserands de draps et teinturiers, sur l'emploi du noir de chaudière.
+  cs: |-
+    Listina pařížského prévôta {prévôt de Paris} pro tkalce sukna {tisserands de draps} a barvíře {teinturiers} o užívání kotlové černi {noir de chaudière}.
+- typ: odstavec
+  de: Arch. nat., KK. 1336, fol. 72. — Coll. Lamoignon, t. II, fol. 304.
+  cs: Arch. nat., KK. 1336, fol. 72. — Coll. Lamoignon, t. II, fol. 304.
+- typ: odstavec
+  de: |-
+    A tous ceuls qui ces lettres verront, Jehan Bernier... Savoir faisons que l'an de grace mil CCCLXIV, le mercredi quatriesme jour de septembre, furent presens en jugement, par devant nous ou Chastellet de Paris, Jehan de Lyons, maistre Gaucher Giraume et Pierre Menessier, jurez du Roy, nostre Sire, ou mestier des tixerans de la Ville de Paris(1)... ordenons que en iceuls mestiers doresenavant aucun ne mecte ne face mectre ès villes de Paris, de Saint Marcel et ès autres forbours d'icelle ville, ne ailleurs en la banlieue de Paris, noir de chaudière que l'on appelle à present molée, fors en la manière et par la forme qui s'ensuit:
+  cs: |-
+    Všem, kdo tento list uvidí, Jehan Bernier… Oznamujeme, že léta Páně MCCCLXIV, ve středu čtvrtého dne září, se dostavili k soudu před nás do pařížského Châteletu Jehan de Lyons, mistr Gaucher Giraume a Pierre Menessier, přísežní {jurez} krále, našeho pána, v řemesle {mestier} tkalců {tixerans} města Paříže(1)… nařizujeme, aby v těchto řemeslech napříště nikdo nepoužíval ani nedával používat ve městech Paříži a Saint-Marcel, v ostatních předměstích téhož města ani jinde v pařížském okolí {banlieue} kotlovou čerň, které se nyní říká moulée {molée}, leda způsobem a v podobě, jak následuje:
+- typ: odstavec
+  de: |-
+    C'est assavoir, en et sur chaisnes de seze et diz huit cens en laine plate, sur lesquelles sera mise titure de laine blanche et noire neifve, avecques le tiers de violet taint en guesde et en garence; et aussi en et sur chaisne à trois piez de quinze cens en laine ronde, dont l'en fait petis draps et gros appelez gacheis, sur quoy se mettra tisture de laine blanche et noire neifve, sans aucune colour, et oultre ordenons que aucun ne melle laine tainte en ladite molée avecques autre laine. Et quiconques fera le contraire des choses dessus ordennées, comme dit est, il paiera pour un drap de vingt aulnes trente sols d'amende, et sera l'une des lisières dudit drap ostée; et pour le drap de quinze aulnes, il paiera quinze
+  cs: |-
+    Totiž v osnovách {chaisnes} o šestnácti a osmnácti stech [nití] z ploché vlny {laine plate}, do nichž se dá útek {titure} z bílé a přirozeně černé vlny s třetinou fialové, barvené borytem {guesde} a mořenou {garence}; a také v osnově tři stopy {piez} široké o patnácti stech [nití] z kulaté vlny {laine ronde}, z níž se dělají malá a hrubá sukna zvaná gacheis, do níž se dá útek z bílé a přirozeně černé vlny bez jakékoli barvy[^1]. A dále nařizujeme, aby nikdo nemísil vlnu barvenou řečenou moulée s jinou vlnou. Kdokoli učiní opak toho, co bylo výše nařízeno, jak řečeno, zaplatí za sukno {drap} o dvaceti loktech {aulnes} třicet sou {sols} pokuty {amende} a z řečeného sukna bude odstraněn jeden z okrajů {lisières}; a za sukno o patnácti loktech zaplatí patnáct
+- typ: odstavec
+  de: |-
+    Lorenz de Torci, Lorenz Le Champenois, Nicholas de Mossi, Jehan Sarrazin, Jehan Le Musnier, Jehan Dalonne, Pierre du Solier, Guiot Le Camus, Gervese de la Ruelle, Jehan Lebiau, Jehan de Mesons, Guillaume de Mauregart, Jehannin de Gouvrines, Dares de Puiseus, Gieffroy Boschet, Basile de Fontenay.
+  cs: |-
+    Lorenz de Torci, Lorenz Le Champenois, Nicholas de Mossi, Jehan Sarrazin, Jehan Le Musnier, Jehan Dalonne, Pierre du Solier, Guiot Le Camus, Gervese de la Ruelle, Jehan Lebiau, Jehan de Mesons, Guillaume de Mauregart, Jehannin de Gouvrines, Dares de Puiseus, Gieffroy Boschet, Basile de Fontenay.[^2]
+- typ: odstavec
+  de: |-
+    1359, 31 mars. — Lettres patentes de Charles, régent de France, sur la teinture des draps:
+  cs: |-
+    1359, 31. března. — Patentní listina {Lettres patentes} Karla, regenta Francie, o barvení sukna:
+- typ: odstavec
+  de: |-
+    «Charles ainsné, filz du Roy de France... vous mandons et, se mestier est, commectons que vous deffendez et faites deffendre, sur painnes de grosses amendes à appliquier à Mgr et à nous, que aucuns tisseranz de la Ville de Paris ne porte ne face porter dores en avant aucuns draps, lainnes ne filles, hors de ladite Ville de Paris, pour taindre, mais soient portez au tainturiers demourans en ladite ville, où cas que il les vaudront taindre à bonne tainture et loyal, par bon et juste pris si comme il est contenu par l'accort fait sur ce, contenu oudit registre, en corrigant et pugnissant lesdis tisserrans en tant que il ont enffraint et enffraindront lesdites ordenances en amendes volentaires, jouxte leur obligation ou de leurs ancesseurs contenus oudit registre; et contraigniez les gens dudit mestier à eslire personnes convenables, lesquels esleus, par leurs seremens fais pardevant vous, prenderont garde et visiteront les draps sur les taintures, tant ès poulies comme ailleurs... Donné à Paris, le derrain jour de mars, l'an de grace mil trois cens cinquante huit.» (Bibl. nat., ms. Sorbonne, 24069, fol. 252; Coll. Lamoignon, t. II, fol. 240.)
+  cs: |-
+    „Karel, prvorozený syn krále Francie… vám nařizujeme a, je-li třeba, pověřujeme vás, abyste pod hrozbou vysokých pokut, připadajících Jeho Milosti [králi][^3] a nám, zakázali a dali zakázat, aby žádný tkadlec města Paříže napříště nevynášel ani nedával vynášet žádná sukna, vlnu ani přízi z řečeného města Paříže k barvení, nýbrž aby je nosili barvířům sídlícím v řečeném městě, pokud je budou chtít barvit dobrou a poctivou barvou za dobrou a spravedlivou cenu, jak to stojí v dohodě o tom učiněné a zapsané v řečeném registru; řečené tkalce, pokud řečená nařízení porušili a poruší, napravujte a trestejte pokutami podle uvážení, v souladu s jejich závazkem či závazkem jejich předků zapsaným v řečeném registru; a přinuťte lidi řečeného řemesla zvolit vhodné osoby, které takto zvoleny a pod přísahou složenou před vámi budou na sukna u barvířů dohlížet a prohlížet je, jak na napínacích rámech {poulies}, tak jinde… Dáno v Paříži posledního dne března léta Páně tisícího třístého padesátého osmého.“ (Bibl. nat., ms. Sorbonne, 24069, fol. 252; Coll. Lamoignon, t. II, fol. 240.)
+- typ: odstavec
+  de: (1) Noms de plusieurs tisserands, teinturiers et foulons de Paris et du faubourg Saint-Marcel.
+  cs: (1) Jména několika tkalců, barvířů a valchářů {foulons} z Paříže a z předměstí Saint-Marcel.
+poznamky:
+- n: 1
+  text: Technické údaje o tkanině – osnova o 1 600 a 1 800 nitích (u sukna z vlny „ploché“, tj. dlouhovlasé česané), resp. o 1 500 nitích při šíři 3 stopy (vlna „kulatá“, krátká mykaná); útek z bílé a přirozeně černé (nebarvené) vlny – barvení moulée tedy bylo povoleno jen na levná, převážně šedá sukna. Gacheis – hrubé lidové sukno, bližší význam nejistý.
+- n: 2
+  text: Tento a následující dva odstavce pokračují v poznámce pod čarou (1) ze s. 117 (seznam mistrů barvířů, kteří r. 1292 složili přísahu, a soupis dalšího aktu z r. 1359).
+- n: 3
+  text: Mgr (Monseigneur) – král Jan II. Dobrý, otec regenta Karla (pozdějšího Karla V.), v té době v anglickém zajetí. Rok 1358 je počítán starým stylem, odtud datace 31. března 1359.

@@ -1,0 +1,64 @@
+id: 038
+list: '38'
+strana: verso
+sken: 64
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    eslu, lesquels droits perçus par les deux anciens jurés seront employés au paiement de la dette et de la rente ancienne de quatre cens livres..... » (Coll. Lamoignon, t. XVIII, fol. 558.)
+  cs: |-
+    který bude zvolen; tyto poplatky, vybírané dvěma staršími přísežnými {jurés}, budou použity na splacení dluhu a staré renty {rente} ve výši čtyř set liber {livres}.....“ (Coll. Lamoignon, t. XVIII, fol. 558.)
+- typ: odstavec
+  de: |-
+    1692, 1er mars. — Arrêt du Conseil d'État interdisant aux tissutiers-rubaniers de prendre la qualité de fileurs d'or, sur la requête des tireurs et fileurs d'or invoquant un même arrêt du 4 janvier précédent. (Ibid., t. XVIII, fol. 636.)
+  cs: |-
+    1692, 1. března. — Nález Státní rady {Conseil d'État}, který stužkařům {tissutiers-rubaniers} zakazuje užívat titulu předačů zlata {fileurs d'or}, vydaný na žádost tahačů a předačů zlata {tireurs et fileurs d'or}, kteří se dovolávali obdobného nálezu ze 4. ledna téhož roku. (Ibid., t. XVIII, fol. 636.)
+- typ: odstavec
+  de: |-
+    1700, 20 janvier. — Sentence de police sur les tissutiers-rubaniers : « Disons que les ouvrages de gallons d'or et d'argent fin seront faits sur pure soye, sans aucun melange de fil ny de soye appellée de Tours, fleuret ou filoselle; que neantmoins lesdits tissutiers rubanniers frangers pourront faire les guides, bridons, tresses et cordons de soye apparens et de couleur avec ladite soye appellée de Tours, fleuret ou filoseille, quand mesme il y entreroit quelque brin d'or ou d'argent, laquelle soye appellée de Tours ils pourront pareillement faire entrer dans les galons de livrées, quoique enrichies d'or et d'argent fin, pourveu toutes fois que ladite soye de Tours soit apparente et de couleur convenable auxdites livrées, sans que lesdits tissutiers rubanniers puissent faire aucune livrée de la qualité susdite si elles ne leur sont expressement commandées, mesme par escrit, auquel cas la moitié de l'eschantillon du gallon demeurera entre les mains de celluy qui l'aura commandée et l'autre moitié entre les mains du maistre qui aura donné ordre de le faire, laquelle moitié d'echantillon ensemble ledict ordre seront portés par ledit maistre tissutier rubannier aux jurez en charge qui en feront mention sur leur registre et l'attacheront à la marge d'iceluy, si mieux n'aime le maistre qui sera chargé de faire ledit ouvrage prendre une permission expresse et particulière. » (Collection Lamoignon, t. XX, fol. 658.)
+  cs: |-
+    1700, 20. ledna. — Policejní rozhodnutí {sentence de police} o stužkařích: „Pravíme, že výrobky z prýmků {gallons} z ryzího zlata a stříbra budou dělány na čistém hedvábí bez jakékoli příměsi nití nebo hedvábí zvaného tourské {soye appellée de Tours}, floretu {fleuret} nebo filozelu {filoselle}; že nicméně řečení stužkaři a třásníci {frangers} smějí z řečeného hedvábí zvaného tourské, floretu nebo filozelu dělat otěže {guides}, uzdičky {bridons}, pletence {tresses} a šňůry {cordons} z viditelného a barevného hedvábí, i kdyby do nich vešlo nějaké vlákno zlata nebo stříbra; toto hedvábí zvané tourské smějí rovněž vpracovávat do livrejových prýmků {galons de livrées}, ačkoli jsou zdobené ryzím zlatem a stříbrem, pokud však bude řečené tourské hedvábí viditelné a v barvě odpovídající řečeným livrejím; přitom řečení stužkaři nesmějí dělat žádné livrejové [prýmky] výše uvedené jakosti, pokud jim nebudou výslovně objednány, a to písemně; v takovém případě zůstane polovina vzorku {eschantillon} prýmku v rukou toho, kdo jej objednal, a druhá polovina v rukou mistra, který dal pokyn k jeho zhotovení; tuto polovinu vzorku spolu s řečenou objednávkou odnese řečený mistr stužkař úřadujícím přísežným {jurez en charge}, kteří to zaznamenají do svého registru a vzorek připevní na jeho okraj, ledaže by mistr, který bude pověřen zhotovením řečeného výrobku, raději požádal o výslovné a zvláštní povolení.“ (Collection Lamoignon, t. XX, fol. 658.)
+- typ: odstavec
+  de: |-
+    1700, 24 avril. — Sentence de police portant défense aux tissutiers-rubaniers « de colporter leurs marchandises dans les hostelleries, sauf sur la demande des particuliers, auquel cas seront tenus de les porter cachées et enveloppées sans les pouvoir montrer ny exposer par les rues; les marchandises auront des étiquettes quand elles ne sont pas conformes aux règlements..... » (Ibid., fol. 740.)
+  cs: |-
+    1700, 24. dubna. — Policejní rozhodnutí, které stužkařům zakazuje „podomně nabízet {colporter} své zboží v hostincích, leda na žádost soukromých osob; v takovém případě je budou povinni nosit skryté a zabalené a nesmějí je na ulicích ukazovat ani vystavovat; zboží, které neodpovídá předpisům, bude opatřeno štítky.....“ (Ibid., fol. 740.)
+- typ: nadpis
+  uroven: 2
+  de: XIII. 1705, 28 juillet.
+  cs: XIII. 1705, 28. července.
+- typ: odstavec
+  de: |-
+    Déclaration du Roi confirmant l'hérédité des offices d'auditeurs et unissant les trésoriers-payeurs à la communauté des frangers-tissutiers-rubaniers.
+  cs: |-
+    Královská deklarace {déclaration du Roi}, která potvrzuje dědičnost úřadů {offices} auditorů {auditeurs} a připojuje [úřady] pokladníků-plátců {trésoriers-payeurs} k cechu {communauté} třásníků a stužkařů {frangers-tissutiers-rubaniers}.
+- typ: odstavec
+  de: Arch. nat., Ordonn., X1a 8700, fol. 166. — Coll. Lamoignon, t. XXII, fol. 683.
+  cs: Arch. nat., Ordonn., X1a 8700, fol. 166. — Coll. Lamoignon, t. XXII, fol. 683.
+- typ: odstavec
+  de: |-
+    Jouissance des droits et quatre cents livres de gages par an, à la charge de payer treize mille treize cents livres, compris les deux sols pour livre, à répartir, ainsi qu'une somme de trois cent cinquante livres pour frais, entre les maîtres sous forme de prêt :
+  cs: |-
+    [Cech bude] požívat poplatky a čtyři sta liber služného {gages} ročně, s povinností zaplatit třináct tisíc tři sta liber včetně dvou sou z libry {deux sols pour livre},[^1] které se spolu s částkou tři sta padesáti liber na výlohy rozvrhnou mezi mistry formou půjčky:
+- typ: odstavec
+  de: 1° L'aspirant payera cent livres;
+  cs: 1. Uchazeč {aspirant} zaplatí sto liber;
+- typ: odstavec
+  de: |-
+    2° Il sera levé une livre par an sur chaque maître pour la confrérie, suivant arrêt du 14 juin 1702 pour les fondeurs;
+  cs: |-
+    2. Na každém mistrovi se ročně vybere jedna libra pro bratrstvo {confrérie}, podle nálezu ze 14. června 1702 vydaného pro slévače {fondeurs};
+- typ: odstavec
+  de: |-
+    3° Les assemblées se composeront de vingt anciens et les élections de jurés se feront au mois d'avril;
+  cs: |-
+    3. Shromáždění budou sestávat z dvaceti starších {anciens} a volby přísežných se budou konat v dubnu;
+- typ: odstavec
+  de: 4° Les visites pourront se faire en tous
+  cs: 4. Prohlídky {visites} se budou smět konat na všech
+poznamky:
+- n: 1
+  text: 'Deux sols pour livre – přirážka ve výši 2 sou z každé libry (tj. 10 %), kterou královská pokladna vybírala navíc k ceně prodávaných úřadů a k jiným poplatkům.'

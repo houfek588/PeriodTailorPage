@@ -1,0 +1,89 @@
+id: '075'
+list: '75'
+strana: recto
+sken: 101
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: V. 1645, mars.
+  cs: V. 1645, březen.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Louis XIV confirmant les statuts des lingères canevassières, en 25 articles.
+  cs: |-
+    Patentní listina {lettres patentes} Ludvíka XIV. potvrzující stanovy {statuts} švadlen prádla a obchodnic s kanavou {lingères canevassières}, o 25 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 1er vol. de Louis XIV, X1a 8656, fol. 399. — Coll. Rondonneau, AD, XI, 20. Coll. Lamoignon, t. XII, fol. 553. — Statuts des lingères de 1714, in-4°.
+  cs: |-
+    Arch. nat., Ordonn., 1er vol. de Louis XIV, X1a 8656, fol. 399. — Coll. Rondonneau, AD, XI, 20. Coll. Lamoignon, t. XII, fol. 553. — Statuts des lingères de 1714, in-4°.
+- typ: odstavec
+  de: |-
+    1. Que nulle ne pourra estre reçeue marchande maistresse toillière, lingère, canevassière en ceste Ville de Paris, ni tenir boutique, qu'elle ne soit de bonne vie et mœurs et qu'elle ne fasse profession de la religion catholique, apostolique et romaine, et n'ait esté apprentisse sous les maistresses de ceste Ville le temps et espace de quatre ans et servy deux ans comme fille de boutique chez les maistresses et payant aussi, pour parvenir à ladite maistrise, les drois portés par les reglemens.
+  cs: |-
+    1. Žádná nesmí být v tomto městě Paříži přijata za obchodnici a mistrovou {marchande maistresse} – obchodnici s plátnem, švadlenu prádla a obchodnici s kanavou – ani mít krám, pokud není dobrého života a mravů, nevyznává katolické, apoštolské a římské náboženství, nebyla po dobu čtyř let učnicí {apprentisse} u mistrových tohoto města, nesloužila dva roky u mistrových jako krámská dívka {fille de boutique} a nezaplatila také k dosažení řečeného mistrovství {maistrise} poplatky stanovené předpisy.
+- typ: odstavec
+  de: |-
+    2. Seront tenus les apprentisses, ledit temps d'apprentissage fait, fini et expiré, servir lesdits deux ans comme fille de boutique chez l'une des maistresses dudit estat, et non ailleurs, pour après pouvoir estre (comme dit est) reçeues marchandes et maistresses en iceluy, sans pouvoir servir aucuns marchans merciers ni autres que les maistresses dudit estat, à peine d'estre decheues de la maistrise et affranchissement d'icelle.
+  cs: |-
+    2. Učnice jsou povinny po vykonání a uplynutí řečené učňovské doby {apprentissage} sloužit řečené dva roky jako krámské dívky u některé z mistrových řečeného stavu {estat}, a nikde jinde, aby pak (jak řečeno) mohly být v tomto stavu přijaty za obchodnice a mistrové; nesmějí sloužit u žádných kupců kramářů {marchans merciers} ani u jiných než u mistrových řečeného stavu, pod trestem ztráty mistrovství a svobod s ním spojených {affranchissement}.
+- typ: odstavec
+  de: |-
+    3. Que les seules femmes mariées ne pourront estre reçeues apprentisses (1).
+  cs: |-
+    3. Jedině vdané ženy nemohou být přijímány za učnice (1).
+- typ: odstavec
+  de: |-
+    6. Item, pourront lesdites marchandes maistresses toillières et lingères vendre tant en gros qu'en detail toutes sortes de toilles de lin, chanvre, batiste, linon, Cambray, Hollande, canevas gros et fin, treillis blanc et jaune (2), draps vieux et
+  cs: |-
+    6. Dále, řečené obchodnice a mistrové, obchodnice s plátnem a švadleny prádla {marchandes maistresses toillières et lingères}, smějí prodávat ve velkém i v drobném všechny druhy plátna {toilles} lněného a konopného, batist, linon, kambrik {Cambray}, holandské plátno {Hollande}, kanavu {canevas} hrubou i jemnou, hrubé plátno {treillis} bílé i žluté (2), prostěradla {draps}[^1] stará a
+- typ: odstavec
+  de: |-
+    comme étant un accessoire du fond de leurs marchandises, tels que des nœuds et rubans. (Coll. Lamoignon, t. XI, fol. 607, d'après les statuts imprimés.)
+  cs: |-
+    jakožto příslušenství k základu jejich zboží, jako jsou mašle {nœuds} a stuhy {rubans}.[^2] (Coll. Lamoignon, t. XI, fol. 607, d'après les statuts imprimés.)
+- typ: odstavec
+  de: |-
+    1638, 20 mars. — Arrêt autorisant les jurées lingères à visiter gratuitement les toiles des forains et à exiger l'inscription des arrivages. (Ibid., t. XI, fol. 878, mention.)
+  cs: |-
+    1638, 20. března. — Nález {arrêt} opravňující přísežné švadleny prádla {jurées lingères} bezplatně prohlížet {visiter} plátno přespolních {forains} a požadovat zapisování dovozů. (Ibid., t. XI, fol. 878, mention.)
+- typ: odstavec
+  de: |-
+    1640, 5 mai. — Arrêt qui maintient les lingères jurées en charge, suivant leurs statuts, sans qu'à l'avenir aucun mari desdites maîtresses lingères puisse être nommé ni élu garde de ladite marchandise. (Ibid., t. XII, fol. 13.)
+  cs: |-
+    1640, 5. května. — Nález, který ponechává přísežné švadleny prádla v úřadě podle jejich stanov s tím, že v budoucnu nesmí být žádný manžel řečených mistrových švadlen prádla jmenován ani zvolen strážcem {garde} řečeného obchodu. (Ibid., t. XII, fol. 13.)
+- typ: odstavec
+  de: |-
+    1642, 2 décembre. — Arrêt du Parlement portant que, lors des élections des jurées lingères, il sera élu une femme et une fille. (Ibid., t. XII, fol. 274.)
+  cs: |-
+    1642, 2. prosince. — Nález parlamentu {arrêt du Parlement}, podle něhož bude při volbách přísežných švadlen prádla zvolena jedna vdaná žena a jedna svobodná dívka. (Ibid., t. XII, fol. 274.)
+- typ: odstavec
+  de: |-
+    1643, 29 mai. — Sentence de police ordonnant que les brevets d'apprentissage seront passés au bureau de la communauté des lingères et que l'admission d'une fille à la maîtrise aura lieu après l'avis des anciennes jurées. (Coll. Lamoignon, t. XII, fol. 328, mention.)
+  cs: |-
+    1643, 29. května. — Policejní rozhodnutí {sentence de police} nařizující, aby učební smlouvy {brevets d'apprentissage} byly uzavírány v kanceláři cechu {communauté} švadlen prádla a aby dívka byla přijímána k mistrovství {maîtrise} po vyjádření bývalých přísežných. (Coll. Lamoignon, t. XII, fol. 328, mention.)
+- typ: odstavec
+  de: |-
+    1645, 11 mars. — Arrêt du Parlement autorisant les lingères et teinturiers à vendre toutes sortes de fils blancs et écrus, en conséquence de la réunion des retordeurs de fil avec les teinturiers. (Ibid., t. XII, fol. 549. Ces quatre documents cités d'après des mémoires joints au Recueil des statuts.)
+  cs: |-
+    1645, 11. března. — Nález parlamentu opravňující švadleny prádla a barvíře {teinturiers} prodávat všechny druhy bílé i surové příze v důsledku spojení soukačů příze {retordeurs de fil} s barvíři. (Ibid., t. XII, fol. 549. Tyto čtyři dokumenty jsou citovány podle podání připojených k Recueil des statuts.)
+- typ: odstavec
+  de: |-
+    (1) 4. Les filles de maîtresses seront reçues en payant les droits.
+  cs: |-
+    (1) 4. Dcery mistrových budou přijímány po zaplacení poplatků.
+- typ: odstavec
+  de: |-
+    5. Une seule apprentie par atelier. Elles ne seront admises que si elles sont de bonne vie et mœurs et de la religion catholique.
+  cs: |-
+    5. Jedna učnice na dílnu. Přijímány budou jen tehdy, jsou-li dobrého života a mravů a katolického vyznání.
+- typ: odstavec
+  de: (2) Espèce de grosse toile à doublure.
+  cs: (2) Druh hrubého plátna na podšívky {doublure}.
+poznamky:
+- n: 1
+  text: Draps zde ve významu ložní prostěradla (lněné či konopné zboží švadlen prádla), nikoli sukno; článek pokračuje na další straně („draps vieux et neufs“ – prostěradla stará a nová).
+- n: 2
+  text: Tento blok je pokračováním poznámky pod čarou z předchozí strany (soupis aktů k listině IV, položka 1634, 20. května); v tisku stojí v dolní části strany před poznámkami (1) a (2) k listině V.

@@ -1,0 +1,61 @@
+id: '016'
+list: '16'
+strana: verso
+sken: 42
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    appelez flourin de Montpellier. Et qui autrement le fera, l'euvre sera arse et encherra cellui ou celle sur qui elle sera trouvé, en admende de vint sols parisis, moitié au Roy, nostre sire, et l'autre à la confrairie et aux maistres; mais se ils veulent, ils pourront bien faire de chiefs ou de filz chascun par soy.
+  cs: |-
+    nazývané floret z Montpellieru {flourin de Montpellier}.[^1] Kdo to učiní jinak, výrobek bude spálen a ten nebo ta, u koho bude nalezen, propadne pokutě {admende} dvaceti pařížských sou {sols parisis}, napůl králi, našemu pánu, a napůl bratrstvu {confrairie} a mistrům {maistres}; chtějí-li však, mohou [třásně] klidně dělat z konců {chiefs} nebo z nití, každé zvlášť.
+- typ: odstavec
+  de: |-
+    15. Item, que nul ou nulle dudit mestier ne pourra faire doresnavant rubans ne franges de fil qui soit couvert de fil de laiton, pour ce que l'ouvrage est faulx, mauvais et deceptif pour le bien publique. Et le pourroit-on bien vendre pour or de Chippre, dont on pourroit faire grans fraudes et y decevoir moult grandement les acheteurs contre le bien publique. Et qui sera trouvé faisant le contraire, l'ouvrage sera ars, et encherra cellui ou celle sur qui il sera trouvé, en l'amende de soixante sols parisis, à appliquer quarante sols au Roy, nostre sire, et vint sols, moitié à la confrairie et moitié aux maistres dudit mestier.
+  cs: |-
+    15. Item, nikdo z řemesla {mestier}, muž ani žena, nesmí napříště dělat stuhy {rubans} ani třásně {franges} z nití ovinutých mosazným drátem {fil de laiton}, protože takový výrobek je falešný, špatný a klamný k újmě obecného dobra. Dal by se totiž snadno prodávat za kyperské zlato {or de Chippre},[^2] čímž by se mohly páchat velké podvody a kupující by tím byli velmi těžce klamáni proti obecnému dobru. Kdo bude přistižen, že činí opak, výrobek bude spálen a ten nebo ta, u koho bude nalezen, propadne pokutě šedesáti pařížských sou, z čehož čtyřicet sou připadne králi, našemu pánu, a dvacet sou napůl bratrstvu a napůl mistrům řemesla.
+- typ: odstavec
+  de: |-
+    16. Item, un chascun dudit mestier qui vouldra doresnavant faire petis rubans de fil pour lier cheveux et envelopes, sera tenuz de les faire de cinq aulnes de long, et les peut-on bien faire de fil sengle, pourveu qu'il n'y ait que trois liches et quatre filz, et non plus. Et qui autrement sera trouvé faisant le contraire, il encourra en l'amende de vint sols parisis, à appliquer dix sols au Roy et les autres dix sols, moitié à la confrairie et moitié aux maistres.
+  cs: |-
+    16. Item, každý z řemesla, kdo bude napříště chtít dělat úzké nitěné stužky k vázání vlasů a k převazování balíčků {envelopes}, je povinen dělat je o délce pěti loket {aulnes}; smějí se klidně dělat i z jednoduché nitě {fil sengle}, pokud mají jen tři prameny {liches}[^3] a čtyři nitě, a ne víc. Kdo bude přistižen, že jedná jinak, propadne pokutě dvaceti pařížských sou, z čehož deset sou připadne králi a zbylých deset sou napůl bratrstvu a napůl mistrům.
+- typ: odstavec
+  de: |-
+    17. Item, que tout ruban de fil pour custodes sera doresnavant de fil retors et de six aulnes de long. Et qui fera le contraire, il encherra en l'amende de dix sols parisis, six sols au Roy, nostre sire, et quatre sols à la confrairie et aux maistres.
+  cs: |-
+    17. Item, každá nitěná stuha na závěsy {custodes}[^4] bude napříště ze skané nitě {fil retors} a dlouhá šest loket. Kdo učiní opak, propadne pokutě deseti pařížských sou: šest sou králi, našemu pánu, a čtyři sou bratrstvu a mistrům.
+- typ: odstavec
+  de: |-
+    18. Item, que doresnavant les cordes, pates et rubans disposez à tendre chambres seront des longueurs qui s'ensuivent, c'est assavoir : les rubans de cinq aulnes et les pates de cinq aulnes, les patons de trois quartiers et les cordes de dix aulnes et de la groisseur qui s'ensuit, c'est assavoir : les pates de douze liches et trois fils en la broche du moings, et la grant corde à tendre chambre de dixhuit liches et de quatre fils la broche, tout de bon file de chanvre bué senz estouppes. Et qui autrement le fera, encherra en admende de dix sols parisis, six sols au Roy et quatre sols à la confrairie et aux maistres; et qui y mettra fil d'estouppes ne fil escreu, ladite euvre sera arse.
+  cs: |-
+    18. Item, šňůry, poutka {pates} a stuhy určené k vyvěšování čalounění v komnatách {à tendre chambres}[^5] budou napříště v těchto délkách: stuhy pět loket, poutka pět loket, malá poutka {patons} tři čtvrtiny [lokte] a šňůry deset loket; a v této síle: poutka nejméně o dvanácti pramenech a třech nitích na vřeteno {broche}, velká šňůra k vyvěšování čalounění v komnatě o osmnácti pramenech a čtyřech nitích na vřeteno, vše z dobré vyvářené konopné příze {file de chanvre bué} bez koudele {estouppes}. Kdo to učiní jinak, propadne pokutě deseti pařížských sou: šest sou králi a čtyři sou bratrstvu a mistrům; a kdo do nich vloží koudelovou nebo surovou přízi {fil escreu}, takový výrobek bude spálen.
+- typ: odstavec
+  de: |-
+    19. Item, pareillement les franges de laine seront de fil retors et contendront six aulnes de long ou cas que on les vouldra vendre pour pièce entière, sur paine de l'amende de quinze sols, à appliquer dix sols au Roy et cinq sols à la confrairie et aux maistres.
+  cs: |-
+    19. Item, rovněž vlněné třásně budou ze skané příze a budou měřit šest loket, mají-li se prodávat jako celý kus, pod pokutou patnácti sou, z čehož deset sou připadne králi a pět sou bratrstvu a mistrům.
+- typ: odstavec
+  de: |-
+    20. Item, semblablement les coustouères de fil seront de fil retors et de la longueur de cinq aulnes; et qui autrement le fera, il encherra en ladicte amende de dix sols, à appliquer six sols au Roy, nostre sire, et quatre sols à la confrairie et aux maistres.
+  cs: |-
+    20. Item, stejně tak nitěné tkanice {coustouères}[^6] budou ze skané nitě a dlouhé pět loket; kdo to učiní jinak, propadne zmíněné pokutě deseti sou, z čehož šest sou připadne králi, našemu pánu, a čtyři sou bratrstvu a mistrům.
+- typ: odstavec
+  de: |-
+    21. Item, aussi tous rubans à mectre en chazubles seront de fil retors et de
+  cs: |-
+    21. Item, také všechny stuhy, které se mají našívat na kasule {chazubles}, budou ze skané nitě a
+poznamky:
+- n: 1
+  text: 'Florin (flourin, florin, později fleuret) je floretové hedvábí, levnější příze spředená z odpadového hedvábí a z nesmotatelných zámotků. Článek 14 zakazuje přimíchávat ho do třásní z jemného hedvábí. „Chiefs“ jsou nejspíš konce a odpadky hedvábné příze (srov. pozn. editora k čl. 17 na s. 13: „chef“ = okraj, hlava látky).'
+- n: 2
+  text: 'Kyperské zlato (or de Chypre) byla drahá zlatá nit: na hedvábné jádro se ovíjel tenký zlacený proužek. Napodobenina z mosazi se mohla vydávat za pravou.'
+- n: 3
+  text: 'Liches: dobový výraz pro pramen či vlákno, z nichž se stužka nebo šňůra skládá. Výklad není jistý; překlad „pramen“ je přibližný.'
+- n: 4
+  text: 'Custodes: závěsy (opony) kolem lože nebo oltáře.'
+- n: 5
+  text: '„Tendre une chambre“ = vyzdobit komnatu nástěnným čalouněním nebo tapiseriemi; šňůry, poutka (pates, zdrobněle patons) a stuhy sloužily k jejich zavěšení. „Trois quartiers“ = tři čtvrtiny lokte.'
+- n: 6
+  text: 'Coustouère (cousturière, costoière): úzká tkanice či šňůrka, mj. k šněrování (srov. „coustouère à lacier“ v čl. 2 na s. 14).'

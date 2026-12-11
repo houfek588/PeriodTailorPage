@@ -1,0 +1,46 @@
+id: 008
+list: '8'
+strana: verso
+sken: 34
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    pour ouvrer, pour labourer ou pour filer à bourre de soie, et aportoient en leu de la bonne soie à celui qui la leur avoit baillée pour ouvrer, pour labourer ou pour filer, et disoient que ce estoit de leur soie, laquele chose est contre droit et contre raison, ne n'est pas à souffrir; car c'est griez et damage au commun des merciers de la Ville de Paris.
+  cs: |-
+    ke zpracování, k práci nebo ke spředení, za hedvábný odpad {bourre de soie}[^1] a ten pak přinášely místo dobrého hedvábí tomu, kdo jim je ke zpracování, k práci nebo ke spředení dal, a tvrdily, že je to jeho hedvábí; to je proti právu i proti rozumu a nelze to trpět, neboť je to křivda a škoda pro obec kramářů města Paříže.
+- typ: odstavec
+  de: |-
+    Derechief, quant il avoient vendue ou engagié icelle soie que l'en leur avoit baillé pour labourer et pour filer, et cilz qui la leur avoit baillée pour filer venoit à eus et leur demandoit sa soie, il disoient qu'il l'avoient perdue et adirée, et que volentiers leur rendroient et paieroient l'argent que ele valoit après leur vies, et que il n'avoient de quoy paier, pour laquele cilz qui si li avoit baillée la soie pour labourer et pour filer les traient en cause par devant nous, et estoient plaintiz d'eles et leur demandoient icele soie, et elles respondoient que il l'avoient adirée et que il n'avoient de coi payer la valour.
+  cs: |-
+    Dále: když hedvábí, které jim bylo dáno k práci a ke spředení, prodaly nebo zastavily a ten, kdo jim je ke spředení dal, k nim přišel a žádal své hedvábí zpět, tvrdily, že je ztratily a založily a že mu rády vrátí a zaplatí peníze, kolik hedvábí stálo, až jak jim to jejich živobytí dovolí[^2], a že nemají čím zaplatit. Proto ti, kdo jim hedvábí k práci a ke spředení dali, je pohnali před nás k soudu, stěžovali si na ně a žádali od nich to hedvábí zpět, ony však odpovídaly, že je založily a že nemají čím jeho hodnotu zaplatit.
+- typ: odstavec
+  de: |-
+    Pour lesqueus griez nous feismes defendre de par le Roy que il n'y eust juif ne lombart, tant fust hardiz seur corps et seur avoir, qui prestast deniers seur soie escrue ne sur soie tainte à nulle des ouvrières dessus dictes, ne que l'en leur changast bourre pour soie, ne bonne soie à mauvaise.
+  cs: |-
+    Pro tyto křivdy jsme jménem krále dali zakázat, aby se nikdo, žid ani lombard, pod trestem na těle i statku neodvážil půjčovat peníze na surové {soie escrue} ani na barvené hedvábí žádné z výše řečených dělnic ani jim vyměňovat odpad za hedvábí nebo dobré hedvábí za špatné.
+- typ: odstavec
+  de: |-
+    Nuz juif de la Ville de Paris ne peut ne ne doit acheter soie escrue ne tainte quelle que ele soit, se ce n'est de marchant convenable et souffisant, ne que nuz ne nulle ne puisse acheter ne vendre bourre de soie, se elle n'est bouillie, pour les grans griés dessus diz. Nous feismes venir le commun des filleresses de soie pardevant nous et leur deffendismes de par le Roy et sur poine d'estre bannies que il n'y eust ouvrière nulle, tant feust hardie, qui dores en avant meist point de soie que l'en leur baillast pour labourer, pour ouvrer ou pour filler, en gages ne n'en vendist ne ne changast point. Et se il l'engagoient ou changoient ou vendoient puis le jourd'huy en avant, nous les bannirions de la Ville de Paris jusques à tant que gré et satisfaccion fust faite à celui qui lor auroit baillé la soie pour labourer et pour filer. Et se il avenoit que il venissent en la Ville de Paris, puis que elles auroient esté bannies, avant que grez eust esté fait à celui qui ladite soie lor auroit baillée, nous les mettrions au pilori par deus jours. En tesmoing de ce, nous avons mis en ces lettres le scel de la prevosté de Paris, l'an de l'Incarnation Nostre Seigneur, mil deux cent soixante et quinze, ou mois de juing (1).
+  cs: |-
+    Žádný žid města Paříže nesmí a nemá kupovat surové ani barvené hedvábí jakéhokoli druhu, leda od řádného a spolehlivého kupce; a nikdo, muž ani žena, nesmí kupovat ani prodávat hedvábný odpad, pokud není vyvařený, a to pro velké křivdy výše řečené. Dali jsme předvolat před nás obec přadlen hedvábí {filleresses de soie} a jménem krále a pod trestem vyhnání jsme jim zakázali, aby se žádná dělnice napříště neodvážila dávat do zástavy hedvábí, které jí bylo dáno k práci, ke zpracování nebo ke spředení, ani je prodávat či vyměňovat. A kdyby je ode dneška zastavovaly, vyměňovaly nebo prodávaly, vyhostíme je z města Paříže, dokud nebude dána plná náhrada a zadostiučinění tomu, kdo jim hedvábí k práci a ke spředení dal. A kdyby se stalo, že by po vyhoštění přišly do města Paříže dříve, než bude dáno zadostiučinění tomu, kdo jim řečené hedvábí dal, postavíme je na dva dny na pranýř. Na svědectví toho jsme k tomuto listu přivěsili pečeť pařížského prévôtství, léta od vtělení Pána našeho tisícího dvoustého sedmdesátého pátého, v měsíci červnu (1).
+- typ: odstavec
+  de: |-
+    (1) 1283, 9 octobre. — Vidimus des lettres de Renaut Barbou : « A tous chaus qui ches lettres verront, Gile de Compiegne, garde de la prevosté de Paris, salut. Sachent tuit que nous, l'an de grace mil deus chens quatre-vins et trois, le jour de la saint Remi, veismes unes lettres en cheste fourme : « A tous ceus, etc... « Et nous ce transcrit avons seelé du scel de la prevosté de Paris, sauf le droit de chascun, l'an et jour dessus dis. » (Fr. 24069, fol. 54.)
+  cs: |-
+    (1) 1283, 9. října. — Vidimus {vidimus}[^3] listu Renauta Barbou: „Všem, kdo tento list uvidí, Gile de Compiegne, správce pařížského prévôtství, pozdrav. Vězte všichni, že jsme léta Páně tisícího dvoustého osmdesátého třetího, v den svatého Remigia[^4], viděli list tohoto znění: ‚Všem, kdo… atd.‘ A tento opis jsme zpečetili pečetí pařížského prévôtství, s výhradou práva každého, léta a dne výše řečeného.“ (Fr. 24069, fol. 54.)
+poznamky:
+- n: 1
+  text: |-
+    Bourre de soie – hedvábný odpad (buretové hedvábí): krátká vlákna ze svrchní vrstvy a ze zbytků zámotků, méně hodnotná než dobré (navíjené) hedvábí; nevyvařený odpad ještě obsahoval sericin a dal se snadno vydávat za lepší zboží.
+- n: 2
+  text: |-
+    „Après leur vies“ – doslova „po svých životech“; smysl není zcela jistý (snad „podle svých možností / jak budou živy“, nebo „až po své smrti“).
+- n: 3
+  text: |-
+    Vidimus – ověřený opis listiny pořízený a zpečetěný úřadem, který originál „viděl“ (lat. vidimus = viděli jsme).
+- n: 4
+  text: |-
+    Svátek sv. Remigia (Remi) připadá na 1. října; editor však vidimus datuje 9. října; rozpor nevysvětluje.

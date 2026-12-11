@@ -1,0 +1,69 @@
+id: '385'
+list: '385'
+strana: recto
+sken: 411
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    17. Item, nul corroyer ne doit riens de coustume pour chose qu'il vende ne qu'il achète, appartenant à son mestier, se ce n'est pour les cens de leurs estaux des halles.
+  cs: |-
+    17. Dále, žádný řemenář {corroyer} nemusí platit žádné clo {coustume} z věci, kterou prodává nebo kupuje a která náleží k jeho řemeslu {mestier}, leda činži {cens} ze svých stánků {estaux} v halách.
+- typ: odstavec
+  de: |-
+    18. Item, que quiconque est ou sera corroyer à Paris, ou euvre ou euvrera de lime ou de martel, de quelque matire qui vende, il ne doit que six deniers pour son estat à la foire de Saint Ladre. Et s'il comporte, il ne doit riens se il n'a estal.
+  cs: |-
+    18. Dále, kdokoli je nebo bude v Paříži řemenářem anebo pracuje či bude pracovat pilníkem nebo kladivem, ať prodává cokoli, platí za svůj stánek na trhu u Saint-Ladre {foire de Saint Ladre}[^1] jen šest denárů. A nosí-li zboží po trhu {comporte}, neplatí nic, nemá-li stánek {estal}.
+- typ: odstavec
+  de: |-
+    19. Item, que toutes denrées appartenans audit mestier de corroyer, saintures ou sains de cuir, de fil, de soye ou de laine ou d'autre matière que ce soit, qui vendront de dehors Paris, soient visitées par lesdis maistres d'icelui mestier avant que elles soient desliées ou mises en vente, sur peine d'estre forfaites au Roy et l'amende dessus dite.
+  cs: |-
+    19. Dále, všechno zboží náležející k řečenému řemenářskému řemeslu, opasky {saintures} nebo pasy {sains} z kůže, z nitě, z hedvábí, z vlny nebo z jakéhokoli jiného materiálu, které přijde zvenčí Paříže, ať je prohlédnuto {visitées} řečenými mistry tohoto řemesla dříve, než bude rozbaleno nebo dáno na prodej, pod trestem propadnutí králi a výše řečené pokuty {amende}.
+- typ: odstavec
+  de: |-
+    20. Item, que toutes denrées et euvres dudit mestier, qui seront tenues pour bonnes et loyaulx par les maistres de Paris dudit mestier, soient tenues semblablement pour bonnes et loyaulx par tout le royaume.
+  cs: |-
+    20. Dále, všechno zboží a výrobky řečeného řemesla, které pařížští mistři řečeného řemesla uznají za dobré a poctivé, ať jsou stejně tak uznávány za dobré a poctivé v celém království.
+- typ: odstavec
+  de: |-
+    21. Item, que nul ne face saintures ne sains de mouton ou bazenne pource qu'il ne sont bonnes ne loyaul, sur paine de ladite amende.
+  cs: |-
+    21. Dále, ať nikdo nedělá opasky ani pasy z ovčí kůže {mouton} nebo z bazény {bazenne}[^2], protože nejsou dobré ani poctivé, pod řečenou pokutou.
+- typ: odstavec
+  de: |-
+    22. Item, se les maistres dudit mestier tiennent aucunes saintures ou sains qui ne soient souffisamment faites, ceulx sur qui elles seront trouvées seront tenus de les admender et refaire et de paier quinze souls parisis d'amende, dont le Roy aura dix souls et les jurés du mestier cinq souls.
+  cs: |-
+    22. Dále, zadrží-li mistři řečeného řemesla nějaké opasky nebo pasy, které nejsou dostatečně dobře udělány, ti, u nichž budou nalezeny, budou povinni je opravit a předělat a zaplatit patnáct pařížských sou {souls parisis} pokuty, z nichž král dostane deset sou a přísežní {jurés} řemesla pět sou.
+- typ: odstavec
+  de: |-
+    23. Item, que toutes saintures ou sains de soye ou de fil soient toutes de soye ou toutes de fil; et se ils ne sont point toutes de soye ou toutes de fil, elles seront arses, et en paiera celui sur qui elles seront trouvées l'amende dessus dite.
+  cs: |-
+    23. Dále, všechny opasky nebo pasy z hedvábí nebo z nitě ať jsou buď celé z hedvábí, nebo celé z nitě; a nebudou-li celé z hedvábí nebo celé z nitě, budou spáleny a ten, u koho budou nalezeny, zaplatí výše řečenou pokutu.
+- typ: odstavec
+  de: |-
+    24. Item, les courroyers qui auront passé soixante ans ne devront point le guet que l'en fait aux carrefours de Paris et ou Chastellet, c'est assavoir de l'ancien guet.
+  cs: |-
+    24. Dále, řemenáři {courroyers}, kteří překročí šedesát let, nebudou povinni noční stráží {guet}, kterou se drží na pařížských křižovatkách a v Châteletu, totiž starou stráží {ancien guet}[^3].
+- typ: odstavec
+  de: |-
+    25. Item, et est assavoir que en ce mestier doit avoir trois preud'hommes, que li preud'hommes du mestier eslisent, et viennent par devant nous jurer qu'ils garderont le mestier bien et loyaument selon les poins cy-dessus divisez, et y garderont la droiture le Roy.
+  cs: |-
+    25. Dále je třeba vědět, že v tomto řemesle mají být tři poctiví muži {preud'hommes}, které volí poctiví muži řemesla a kteří přicházejí před nás přísahat, že budou nad řemeslem bdít dobře a poctivě podle výše rozepsaných bodů a že v něm budou hájit královo právo {droiture le Roy}.
+- typ: odstavec
+  de: |-
+    26. Item, et ces trois maistres eslisent chascun an trois prud'hommes par le consentement et accord de tout le commun.
+  cs: |-
+    26. Dále, tito tři mistři volí každý rok tři poctivé muže se souhlasem a svolením celé obce {commun} [řemesla].
+- typ: odstavec
+  de: |-
+    27. Item, et iceux trois prud'hommes eslisent un homme que ils admènent devant nous jurer que il prenra bien garde et diligemment, par la Ville de Paris et d'ailleurs, des entreprises et forfaitures du mestier, et rapportera par son serment, aus trois maistres ou à l'un d'eulx, des forfaitures et mesprentures dudit mestier, et ces trois maistres condampneront l'euvre mauvaise si elle l'est, et y garderont la droiture le Roy. Lesquelles ordennances nous avons aujourd'huy fait publier en jugement ou Chastellet de Paris, en la presence des jurés et de plusieurs des gens dudit mestier, et neantmoins nous avons ordené et ordenons que elles seront
+  cs: |-
+    27. Dále, tito tři poctiví muži volí jednoho muže, kterého přivedou před nás, aby přísahal, že bude dobře a pilně dohlížet po městě Paříži i jinde na neoprávněné počínání {entreprises} a přestupky {forfaitures} v řemesle a že pod svou přísahou bude oznamovat třem mistrům nebo jednomu z nich přestupky a provinění v řečeném řemesle; a tito tři mistři odsoudí špatné dílo, bude-li špatné, a budou v tom hájit královo právo. Tato nařízení {ordennances} jsme dnes dali vyhlásit při soudním zasedání v pařížském Châteletu za přítomnosti přísežných a mnoha lidí z řečeného řemesla, a přesto jsme nařídili a nařizujeme, aby byla
+poznamky:
+- n: 1
+  text: Trh u Saint-Ladre (foire Saint-Lazare) – výroční trh u leprosária svatého Lazara na severním okraji Paříže (předměstí Saint-Denis).
+- n: 2
+  text: Basane (bazenne) – ovčí kůže vyčiněná tříslem, měkká a málo pevná; na opasky se považovala za nepoctivý materiál.
+- n: 3
+  text: Guet des métiers (také guet assis) – noční stráž, kterou střídavě držela pařížská řemesla; od královské placené stráže (guet royal) se odlišovala jako „starý“ cechovní guet. Starším šedesáti let povinnost odpadala.

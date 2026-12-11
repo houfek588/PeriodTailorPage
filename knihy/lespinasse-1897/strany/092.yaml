@@ -1,0 +1,88 @@
+id: 092
+list: '92'
+strana: verso
+sken: 118
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    maison, tous les ouvrages dudit mestier, comme carder, arsonner, peigner laine et coton, couper poil, faire draps, carder et filer toutes sortes de laines, coton et lumignon(1), le tout ensemble.
+  cs: |-
+    domě všechny práce řečeného řemesla {mestier}, jako mykat, načechrávat lukem {arsonner} a česat vlnu a bavlnu, stříhat srst, vyrábět sukna {draps}, mykat a spřádat všechny druhy vlny, bavlnu a knotovou přízi {lumignon}(1), to vše dohromady.
+- typ: odstavec
+  de: |-
+    19. Tous les maistres dudit mestier pourront vendre tant en gros qu'en destail toutes sortes d'ouvrages et marchandises de leur mestier, à la reserve des draps qu'ils ne pourront vendre qu'en gros(2).
+  cs: |-
+    19. Všichni mistři {maistres} řečeného řemesla smějí prodávat ve velkém i v malém všechny druhy výrobků a zboží svého řemesla, vyjma suken, která smějí prodávat jen ve velkém(2).
+- typ: odstavec
+  de: |-
+    23. Les maistres dudit mestier ne pourront ni ne feront travailler les jours de dimanche et festes commandés, mesme les jours et festes de Saint Blaize et Saint Roch, patrons de la confrairie dudit mestier.
+  cs: |-
+    23. Mistři řečeného řemesla nesmějí pracovat ani dávat pracovat v neděli a o zasvěcených svátcích, ani ve dny svátků svatého Blažeje a svatého Rocha, patronů bratrstva {confrairie} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    24. Les filles de maistres auront droit de franchise et ceux qui les epouseront, qui seront dudit mestier, seront reçeus comme les fils de maistres, faisant apparoir auxdits jurez de leur contrat de mariage et en les avertissant auparavant.
+  cs: |-
+    24. Dcery mistrů budou mít právo osvobození {franchise} a ti, kdo si je vezmou a budou z řečeného řemesla, budou přijati jako synové mistrů, prokáží-li řečeným přísežným {jurez} svou svatební smlouvu a uvědomí-li je předem.
+- typ: odstavec
+  de: |-
+    25. S'il arrive à Paris et fauxbourgs quelques ouvriers qui puissent travailler dudit mestier, ils en pourront travailler chez les maistres en qualité de troupiers, en paiant par chascun an vingt sols de reconnoissance pour l'entretien de la confrairie, lesquels seront payés par les maistres ou vefves chez lesquels ils travailleront, en cas que lesdits troupiers ne les payent.
+  cs: |-
+    25. Přijdou-li do Paříže a na předměstí nějací dělníci {ouvriers}, kteří by mohli pracovat v řečeném řemesle, smějí v něm pracovat u mistrů jako „troupiers“ a budou každý rok platit dvacet sou {sols} uznávacího poplatku na udržování bratrstva; ten zaplatí mistři nebo vdovy, u nichž budou pracovat, pokud jej řečení troupiers nezaplatí sami.
+- typ: odstavec
+  de: |-
+    26. Aucunes personnes ne pourront s'immiscer de faire ni faire faire en leurs maisons aucuns ouvrages desdits maistres cardeurs pour vendre et trafiquer, à peine de confiscation au profit de la communaulté et de trente livres d'amende applicable comme dessus.
+  cs: |-
+    26. Žádné osoby se nesmějí odvažovat dělat ani dávat dělat ve svých domech jakékoli výrobky řečených mistrů mykačů {cardeurs} k prodeji a obchodu, pod trestem zabavení ve prospěch cechu {communaulté} a pokuty {amende} třiceti liber {livres}, jež se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    27. Sera payé par chascun an vingt sols par chacun maistre et veufve dudit mestier, pour le droit de confrairie.
+  cs: |-
+    27. Každý mistr a každá vdova řečeného řemesla zaplatí ročně dvacet sou jako poplatek bratrstvu.
+- typ: odstavec
+  de: |-
+    28. Tous les maistres et veufves dudit mestier seront obligez de rendre chacun à leur tour le pain beni les jours et festes de Saint Blaise et de Saint Roch.
+  cs: |-
+    28. Všichni mistři a vdovy řečeného řemesla budou povinni každý v pořadí obstarat svěcený chléb ve dny svátků svatého Blažeje a svatého Rocha.
+- typ: odstavec
+  de: |-
+    29. Les maistres jurez qui auront la charge de la confrairie feront dire, chanter et celebrer une messe haute et les vespres, les jours et festes de Saint Blaize et de Saint Roch, patrons de la confrairie.
+  cs: |-
+    29. Mistři přísežní, kteří budou mít na starosti bratrstvo, dají sloužit, zpívat a slavit zpívanou mši a nešpory ve dny svátků svatého Blažeje a svatého Rocha, patronů bratrstva.
+- typ: odstavec
+  de: |-
+    30. Advenant le decez de l'un des maistres, les maistres jurez seront tenus de faire dire et celebrer un service pour le repos de l'ame du defunt, auquel service seront tous les maistres dudit mestier mandez.
+  cs: |-
+    30. Zemře-li některý z mistrů, budou mistři přísežní povinni dát sloužit a slavit zádušní bohoslužbu za odpočinutí duše zesnulého, na niž budou povoláni všichni mistři řečeného řemesla.
+- typ: odstavec
+  de: |-
+    31. Les papiers et titres concernant les affaires de la communauté seront mis dans un coffre qui demeurera en la garde de l'un des anciens maistres de la communauté qui sera nommé lors de chacune election, et les clefs seront mises ès mains des deux anciens jurez en charge.
+  cs: |-
+    31. Listiny a doklady týkající se záležitostí cechu {communauté} budou uloženy v truhle, která zůstane v opatrování jednoho ze starších mistrů {anciens maistres} cechu, jenž bude jmenován při každé volbě, a klíče budou svěřeny do rukou dvou starších přísežných v úřadě.
+- typ: odstavec
+  de: |-
+    32. Toutes les assemblées qui se feront pour les affaires de la communauté se tiendront en la maison dudit ancien maistre, qui sera gardien du coffre et chez
+  cs: |-
+    32. Všechna shromáždění, která se budou konat kvůli záležitostem cechu, se budou konat v domě řečeného staršího mistra, který bude strážcem truhly, a u
+- typ: odstavec
+  de: |-
+    (1) Pour les chandeliers de cire, voir t. I, p. 553.
+  cs: |-
+    (1) O svíčkařích {chandeliers de cire} viz sv. I, s. 553.
+- typ: odstavec
+  de: |-
+    (2) 20. Les marchandises foraines seront loties entre les maîtres.
+  cs: |-
+    (2) 20. Přespolní {foraines} zboží se rozdělí losem {loties} mezi mistry.
+- typ: odstavec
+  de: |-
+    21. Défense de donner du travail au dehors.
+  cs: |-
+    21. Zákaz zadávat práci mimo dílnu.
+- typ: odstavec
+  de: |-
+    22. Les veuves continueront le métier et l'apprentissage en épousant un compagnon.
+  cs: |-
+    22. Vdovy budou pokračovat v řemesle i v učení [učňů], provdají-li se za tovaryše {compagnon}.

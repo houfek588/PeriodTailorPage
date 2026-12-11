@@ -1,0 +1,74 @@
+id: '371'
+list: '371'
+strana: recto
+sken: 397
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et lesdiz jurez toute pelleterie en la Ville de Paris, ès termes et selon la teneur du registre du Chastellet de Paris, c'est assavoir, toute pelleterie estant aux estaulx, gardes robes et aumoires des pelletiers de Paris, preste et mise en estat de vendre, et seront tenuz lesdiz pelletiers de la monstrer ausdiz maire et jurez, et s'ilz en sont reffusans, ilz seront amendables au regart desdiz maire et jurez (1).
+  cs: |-
+    spolu s řečenými přísežnými {jurez} všechny kožešiny {pelleterie} ve městě Paříži v mezích a podle znění rejstříku pařížského Châteletu {Chastellet}, totiž všechny kožešiny, které jsou na stáncích {estaulx}, v šatnách {gardes robes} a skříních {aumoires} pařížských kožešníků {pelletiers} připravené a upravené k prodeji; řečení kožešníci budou povinni je řečenému správci {maire} a přísežným ukázat, a pokud to odmítnou, propadnou pokutě podle uvážení řečeného správce a přísežných (1).
+- typ: odstavec
+  de: |-
+    5. Item, que nul ne pourra estre pelletier ne vendre pelleterie à destail en la Ville de Paris ne faire ouvrer pelleterie quelconque se il n'est haultbannier selon l'ordonnance des anciens registres du Chastellet de Paris, sanz ce que par ce present accort aucun prejudice soit fait ausdiz registres ne au droit du Roy, mais demourront en leur force et vertu; et s'aucun est trouvé faisant le contraire, il l'amendera au regart desdiz maire et jurez. Et ne pourra nulz estre haultbannier s'il n'est estaigiez dedens la Ville ou banlieue de Paris.
+  cs: |-
+    5. Dále, že nikdo nesmí být kožešníkem ani prodávat kožešiny v drobném ve městě Paříži ani dávat zpracovávat jakékoli kožešiny, není-li haubanířem {haultbannier} podle nařízení starých rejstříků pařížského Châteletu, aniž by se touto dohodou jakkoli ujmulo řečeným rejstříkům nebo právu krále, nýbrž zůstanou v plné síle a platnosti; a bude-li kdo přistižen, že jedná naopak, zaplatí pokutu podle uvážení řečeného správce a přísežných. A nikdo nesmí být haubanířem, není-li usedlý {estaigiez} ve městě nebo v předměstí {banlieue} Paříže.
+- typ: odstavec
+  de: |-
+    6. Item, nulz pelletiers ne pourront vendre peaulx pour la façon de Paris se elles n'en sont, et ou cas qu'il sera trouvé le contraire, le vendeur perdra entièrement toute la penne ainsi vendue, et sera tenu de restituer incontinent le pris à l'acheteur.
+  cs: |-
+    6. Dále, žádní kožešníci nesmějí prodávat kůže jako pařížskou práci {façon de Paris}, nejsou-li jí; zjistí-li se opak, prodavač zcela ztratí celou takto prodanou kožešinovou podšívku {penne}[^1] a bude povinen neprodleně vrátit kupci cenu.
+- typ: odstavec
+  de: |-
+    7. Item, un pelletier ne pourra vendre ne exposer en vente nulle pelleterie ensaussée (2), sur peine de la perdre, laquelle sera arse devant sa maison, et si l'amendera au regart desdiz maire et jurez.
+  cs: |-
+    7. Dále, kožešník nesmí prodávat ani vystavovat na prodej žádnou kožešinu louhovanou ve vápně {ensaussée} (2) pod trestem její ztráty; bude spálena před jeho domem a on navíc zaplatí pokutu podle uvážení řečeného správce a přísežných.
+- typ: odstavec
+  de: |-
+    8. Item, s'aucune pelleterie est trouvée tainte, cellui sur qui elle sera trouvée sera amendable au regart desdiz maire et jurez, et si restituera le dommaige à qui elle aura esté vendue, se vendue l'a.
+  cs: |-
+    8. Dále, bude-li nalezena nějaká barvená kožešina, ten, u koho bude nalezena, propadne pokutě podle uvážení řečeného správce a přísežných a nahradí škodu tomu, komu ji prodal, pokud ji prodal.
+- typ: odstavec
+  de: |-
+    9. Item, que nul pelletier ne mette avec menuz vairs, escureux ne poupres (3) ou peaulx d'autres bestes que de menu vair, ne avec gros vair, poupres ne autres bestes que de vair; et ou cas que telle pelleterie sera trouvée, cellui sur qui elle sera trouvée sera amendable au regart desdiz maire et jurez, et restituera le dommaige à celui qui l'aura achetée, se vendue l'a.
+  cs: |-
+    9. Dále, že žádný kožešník nesmí k drobné popelčině {menuz vairs} přidávat veverky {escureux}, pourpre {poupres} (3) ani kůže jiných zvířat než drobné popelčiny, ani k hrubé popelčině {gros vair} pourpre či jiná zvířata než popelčinu; a bude-li taková kožešina nalezena, ten, u koho bude nalezena, propadne pokutě podle uvážení řečeného správce a přísežných a nahradí škodu tomu, kdo ji koupil, pokud ji prodal.
+- typ: odstavec
+  de: |-
+    10. Item, que nul pelletier ne mette avec connins nostrez, connins d'Espaigne ne autres bestes que de connins nottrez. Et ou cas que telle pelleterie sera trouvée, le pelletier sur qui elle aura esté prinse sera amendable au regart desdiz maire et jurez, et rendra le dommaige à l'acheteur, se vendue l'a.
+  cs: |-
+    10. Dále, že žádný kožešník nesmí k domácím králíkům {connins nostrez} přidávat španělské králíky {connins d'Espaigne} ani jiná zvířata než domácí králíky.[^2] A bude-li taková kožešina nalezena, kožešník, u něhož byla zabavena, propadne pokutě podle uvážení řečeného správce a přísežných a nahradí kupci škodu, pokud ji prodal.
+- typ: odstavec
+  de: |-
+    11. Item, semblablement que nul pelletier ne mette avec aigneaulx blans ou noirs peaulx de mouton ou de chevreau, se ce n'est ou pourfil de dessoubz, sur peine d'estre amendable, comme ès autres deux cas precedans (4).
+  cs: |-
+    11. Dále, že podobně žádný kožešník nesmí k bílé nebo černé jehněčině přidávat kůže skopové nebo kůzlečí, leda na spodní lem {pourfil de dessoubz}, pod trestem pokuty jako v obou předchozích případech (4).
+- typ: odstavec
+  de: |-
+    (1) 3. Les pelleteries foraines devront être visitées, qu'elles soient aux pelletiers ou aux fripiers, sauf celles vendues, non déliées, en public.
+  cs: |-
+    (1) 3. Přespolní {foraines} kožešiny musejí být prohlédnuty, ať patří kožešníkům, nebo vetešníkům {fripiers}, kromě těch, které se prodávají veřejně nerozbalené.
+- typ: odstavec
+  de: |-
+    4. Les pelletiers qui n'ont ni étal ni armoires seront, quand même, tenus de montrer leurs pelleteries.
+  cs: |-
+    4. Kožešníci, kteří nemají stánek ani skříně, jsou přesto povinni své kožešiny ukázat.
+- typ: odstavec
+  de: (2) Qui a passé dans un bain d'eau de chaux.
+  cs: (2) Která prošla lázní ve vápenné vodě.
+- typ: odstavec
+  de: |-
+    (3) «Poupre» et «porpre» désignent ordinairement une espèce de drap; ici, c'est une sorte de fourrure assez commune.
+  cs: |-
+    (3) „Poupre“ a „porpre“ obvykle označují druh sukna {drap}; zde jde o druh dosti obyčejné kožešiny.
+- typ: odstavec
+  de: (4) Amende envers le chambrier pour toute autre malfaçon.
+  cs: (4) Pokuta komořímu za jakoukoli jinou nepoctivou práci.
+poznamky:
+- n: 1
+  text: 'Penne (panne) – ve staré francouzštině sešitá kožešina, kožešinová podšívka určená do oděvu (srov. heraldické „pennes“, kožešiny).'
+- n: 2
+  text: 'Tisk má podruhé „connins nottrez“ místo „nostrez“ – zřejmě tisková chyba; ponecháno podle předlohy. Článek 12 edice v textu vynechala a shrnula ho jen v poznámce (4).'

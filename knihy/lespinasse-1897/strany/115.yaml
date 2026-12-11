@@ -1,0 +1,62 @@
+id: '115'
+list: '115'
+strana: recto
+sken: 141
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    les autres commerçants pour vendre les étoffes devaient leur avoir donné une façon de vêtement. L'administration du métier était confiée à quatre jurés; la confrérie était dédiée depuis longtemps à saint Maurice(1). Peu d'années après, en 1559, ce métier reçut encore une confirmation de Henri II, accompagnée du texte des mêmes articles.
+  cs: |-
+    ostatní obchodníci směli látky prodávat jen tehdy, když z nich předtím zhotovili oděv. Správa řemesla {métier} byla svěřena čtyřem přísežným {jurés}; bratrstvo {confrérie} bylo od dávných dob zasvěceno svatému Mořici(1). O několik let později, v roce 1559, obdrželo toto řemeslo ještě potvrzení od Jindřicha II. spolu s textem týchž článků {articles}.
+- typ: odstavec
+  de: |-
+    A la suite de ces teinturiers supérieurs, les ouvriers de teintures médiocres, principalement celle dite «noir de chaudière ou moulée», obtinrent leur érection en métier juré sous le nom de teinturiers de petit teint, par lettres de mai 1575. Ils adressent au Roi une requête aux termes de laquelle ayant déjà eu gain de cause en 1383 pour l'indépendance de leur métier qu'ils ont toujours exercé depuis, ils demandent instamment des statuts qui les soutiendront contre l'envahissement des étrangers. Leurs teintures sont la noix de galle, la couperose, l'écorce d'aulne, le brésil et la moulée, toutes appliquées aux étoffes communes du mobilier, du vêtement et pour les reteints.
+  cs: |-
+    Po těchto barvířích vyššího řádu dosáhli řemeslníci podřadného barvení, především toho, které se nazývá „kotlová čerň neboli moulée“, listinou z května 1575 ustavení v přísežné řemeslo {métier juré} pod názvem barvíři netrvalých barev {teinturiers de petit teint}. Obracejí se na krále s žádostí, v níž uvádějí, že už roku 1383 dosáhli uznání nezávislosti svého řemesla, které od té doby vždy provozovali, a naléhavě žádají o stanovy {statuts}, jež je ochrání před vpádem cizích. Jejich barviva jsou duběnky, skalice {couperose}, olšová kůra, brazilské dřevo {brésil} a moulée, vesměs používané na obyčejné látky k bytovému zařízení a na oděvy a k přebarvování[^1].
+- typ: odstavec
+  de: |-
+    Les teinturiers de laine ne purent s'opposer à l'érection de ce métier; ils obtinrent cependant sa réduction à douze maîtres au plus et se réservèrent la haute main en exigeant pour leurs jurés le droit de visite des ateliers. Ils répartirent en 1577 les différents ouvrages de chacun par espèce de teintures et par nature d'étoffes.
+  cs: |-
+    Barvíři {teinturiers} vlny nedokázali ustavení tohoto řemesla zabránit; dosáhli však jeho omezení nejvýše na dvanáct mistrů {maîtres} a vyhradili si navrch tím, že pro své přísežné vymohli právo prohlídky {visite} dílen. Roku 1577 rozdělili práce jednotlivých řemesel podle druhu barviv a podle povahy látek.
+- typ: odstavec
+  de: |-
+    L'édit de 1581 sur les maîtrises vient confirmer ces divers actes en inscrivant au premier rôle les teinturiers de draps, au deuxième les teinturiers de soies et au quatrième les teinturiers de petit teint ou de moulée(2). Ces trois catégories, déjà séparées par le fait des ouvrages, le seront désormais administrativement par des statuts indépendants.
+  cs: |-
+    Edikt z roku 1581 o mistrovských právech {maîtrises} tyto rozličné akty potvrzuje, když zapisuje barvíře sukna {draps} do první třídy, barvíře hedvábí do druhé a barvíře netrvalých barev neboli moulée do čtvrté(2)[^2]. Tyto tři skupiny, oddělené už povahou svých prací, budou od nynějška odděleny i správně, samostatnými stanovami.
+- typ: odstavec
+  de: |-
+    Au XVIIe siècle, les grandes manufactures ont encore sensiblement modifié l'état des teinturiers. Il paraît en 1669, pour Paris et le royaume, deux grands règlements dus à l'initiative des drapiers; le premier est une liste des diverses teintures admises dans les fabriques, l'autre rétablit la condition des teinturiers de grand et de petit teint, telle qu'elle avait été arrêtée dans le principe. On en verra le résumé des articles; ils concernent uniquement les laines et draps pour lesquels nous n'avons ni actes ni statuts depuis le XIVe siècle; ils offrent aussi un caractère de généralité qui semble dépasser les limites d'un métier parisien.
+  cs: |-
+    V 17. století postavení barvířů dále citelně změnily velké manufaktury. Roku 1669 vycházejí pro Paříž i pro celé království dva velké řády {règlements}, vydané z podnětu soukeníků {drapiers}; první je seznam rozličných barev povolených v továrnách, druhý obnovuje postavení barvířů trvalých a netrvalých barev {de grand et de petit teint} tak, jak bylo původně stanoveno. Shrnutí jejich článků uvidíme dále; týkají se výhradně vlny a sukna, pro něž od 14. století nemáme ani akty, ani stanovy, a mají též obecnou povahu, jež jako by přesahovala meze pařížského řemesla.
+- typ: odstavec
+  de: |-
+    A la suite de ce règlement, les teinturiers de petit teint recherchés par les teinturiers de laine s'adressent au Roi en invoquant l'acte de 1383, les statuts de 1575 et les confirmations de Henri IV et de Louis XIII pour en obtenir une nouvelle en décembre 1679. Une législation aussi ancienne méritait d'être écoutée; elle était plus intéressante que celle des teinturiers de laine placés, dans les temps modernes, sous la dépendance entière des fabricants de draps.
+  cs: |-
+    Po tomto řádu se barvíři netrvalých barev, stíhaní barvíři vlny, obracejí na krále, dovolávají se aktu z roku 1383, stanov z roku 1575 a potvrzení Jindřicha IV. a Ludvíka XIII. a v prosinci 1679 dosahují nového potvrzení. Tak staré zákonodárství si zasloužilo sluchu; bylo zajímavější než zákonodárství barvířů vlny, kteří se v novější době ocitli v naprosté závislosti na výrobcích sukna.
+- typ: odstavec
+  de: |-
+    A l'époque des unions d'offices, nous voyons la communauté des teinturiers de soies, laines et fils acquitter les jurés pour 12,000 livres, les auditeurs des comptes pour même somme et les inspecteurs des jurés, en 1745, pour 25,000 livres. Déjà en 1707, en renouvelant ses statuts, elle avait porté les droits de maîtrise à 600 livres et augmenté tous les autres en conséquence, mais elle se maintint en bonne situation et comptait deux cent quarante maîtres dans Paris, d'après la statistique de Savary en 1750. On suit très bien sa trace depuis les premiers statuts de 1542. Les offices de jurés donnent encore au profit des teinturiers de grand teint l'union d'un seul juré pour la somme de 1,000 livres, en déclarant que la communauté se compose seulement de six maîtres. Le tableau de Savary les porte à neuf maîtres et les ouvriers de petit teint à quatorze maîtres dans Paris. Un nombre aussi infime témoigne que ces communautés se trouvaient à peu près délaissées. Les fabriques ont joint à leurs ateliers de tissage
+  cs: |-
+    V době slučování úřadů[^3] vidíme, jak cech {communauté} barvířů hedvábí, vlny a příze vykupuje úřady přísežných za 12 000 liber {livres}, úřady revizorů účtů za stejnou částku a roku 1745 úřady inspektorů přísežných za 25 000 liber. Už v roce 1707 při obnovení svých stanov zvýšil poplatky za mistrovské právo na 600 liber a úměrně tomu zvýšil i všechny ostatní, přesto se udržel v dobrém stavu a podle Savaryho statistiky z roku 1750 čítal v Paříži dvě stě čtyřicet mistrů. Jeho stopu lze velmi dobře sledovat od prvních stanov z roku 1542. Úřady přísežných vedou ještě ve prospěch barvířů trvalých barev ke sloučení jediného úřadu přísežného za částku 1 000 liber, přičemž se prohlašuje, že cech má pouze šest mistrů. Savaryho přehled jich uvádí devět a řemeslníků netrvalých barev čtrnáct mistrů v Paříži. Tak nepatrný počet svědčí o tom, že tyto cechy byly téměř opuštěné. Továrny připojily ke svým tkalcovským dílnám
+- typ: odstavec
+  de: |-
+    (1) L'une à l'église du St Sépulcre, le 22 septembre, pour les soies et toiles, l'autre à l'église St Barthélemi, le 24 juin. (Lebeuf, t. II, p. 242.)
+  cs: |-
+    (1) Jedno v kostele Saint-Sépulcre (Svatého hrobu), 22. září, pro [barvíře] hedvábí a plátna, druhé v kostele Saint-Barthélemy, 24. června. (Lebeuf, t. II, p. 242.)
+- typ: odstavec
+  de: |-
+    (2) Métiers de Paris, t. I, p. 94. En 1606, métiers suivant la Cour: 4 teinturiers, probablement de petit teint, pour étoffes à reteindre. (Ibid., p. 105.)
+  cs: |-
+    (2) Métiers de Paris, t. I, p. 94. Roku 1606 řemeslníci následující dvůr[^4]: 4 barvíři, pravděpodobně netrvalých barev, na látky k přebarvení. (Ibid., p. 105.)
+poznamky:
+- n: 1
+  text: Duběnky (noix de galle) a skalice (couperose, síran železnatý nebo měďnatý) dávaly černou, olšová kůra hnědou až černou, brazilské dřevo (brésil, z rodu Caesalpinia) červenou. „Reteints“ = látky a oděvy dávané přebarvit.
+- n: 2
+  text: Edikt Jindřicha III. z prosince 1581 rozdělil řemesla podle významu do tříd (rôles), od nichž se odvíjely poplatky za mistrovské právo.
+- n: 3
+  text: Od konce 17. století koruna z fiskálních důvodů zřizovala v cechech dědičné a prodejné úřady (přísežných, revizorů účtů, inspektorů aj.); cechy je hromadně vykupovaly a „slučovaly“ (union) se svou organizací, aby si zachovaly samosprávu.
+- n: 4
+  text: Métiers suivant la Cour – řemeslníci s výsadou dodávat královskému dvoru, nezávislí na pařížských cechových mistrovstvích.

@@ -1,0 +1,77 @@
+id: '055'
+list: '55'
+strana: recto
+sken: 81
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    mestre ne le doit aprendre pour mainz de vingt sols parisis et prendre boin gage ou boin argent, ne ne li est tenuz de riens à fère courtoisie.
+  cs: |-
+    mistr {mestre} ho to nesmí naučit za méně než dvacet pařížských sou {sols parisis} a má si vzít dobrou zástavu nebo dobré peníze; a není povinen mu nic slevit.
+- typ: odstavec
+  de: |-
+    10. L'en puet bien avoir oudit mestier un aprentis de sa char ou de la char sa fame avec l'aprentis desusdit, mais il convient que cil ou cele qui les auront se facent creables que cil qui est de sa char li appartiegne à lui ou à sa fame, et se il avenoit que il vendist son aprentis qu'il a pour fuer sec, il ne doit avoir autre tant que son terme soit cheuz.
+  cs: |-
+    10. V řečeném řemesle {mestier} je ovšem dovoleno mít kromě výše řečeného učně {aprentis} ještě učně ze svého těla nebo z těla své ženy, avšak ten nebo ta, kdo je budou mít, musí věrohodně prokázat, že ten, kdo je z jeho těla, náleží jemu nebo jeho ženě. A kdyby se stalo, že by svého učně, kterého má, prodal za hotové {pour fuer sec}[^1], nesmí mít jiného, dokud neuplyne jeho lhůta.
+- typ: odstavec
+  de: |-
+    11. Nus ne nule oudit mestier ne doit tistre ne ourdir à jour de feste commandée à garder à seinte yglise, l'en puet bien à feste où fours cuisent et estuves chaufent communement s'uevre apparellier sans tistre et sans ourdir.
+  cs: |-
+    11. Nikdo, muž ani žena, nesmí v řečeném řemesle tkát ani snovat ve sváteční den, který svatá církev přikazuje světit; ve svátek, kdy se obecně peče v pecích a topí v lázních, si však smí každý své zboží připravit, avšak bez tkaní a bez snování.[^2]
+- typ: odstavec
+  de: |-
+    12. Nus ne nule dudit mestier ne doit porter œvre fète chiez celui qui ele est ou chiez cele qui la fet fère a toute la laine, por le peril qui i est. Car il est avenu aucune fois que aucun mauvez ou mauvese en ont porté l'uevre a toute la laine.
+  cs: |-
+    12. Nikdo, muž ani žena, z řečeného řemesla nesmí nosit hotové zboží k tomu, komu patří, nebo k té, která je dává dělat, i s veškerou vlnou {a toute la laine}, kvůli nebezpečí, které v tom je. Neboť se několikrát stalo, že někteří zlí muži nebo zlé ženy zboží i s vlnou odnesli.[^3]
+- typ: odstavec
+  de: |-
+    13. Il est ordené entre les preudommes desusdiz que se aucuns ou aucune engagoit autruy file ou pelote ou en chaine, il doit estre estrangiés dudit mestier, jusques à tant que il ayt paié dix sols parisis por l'amende, c'est assavoir six sols au Roi et quatre sols aus gardes du mestier.
+  cs: |-
+    13. Mezi výše řečenými poctivými muži {preudommes} je ustanoveno, že kdyby někdo, muž nebo žena, zastavil cizí přízi {file} v klubku {pelote} nebo v osnově {chaine}, má být z řečeného řemesla vyloučen, dokud nezaplatí deset pařížských sou pokuty {amende}, totiž šest sou králi a čtyři sou strážcům {gardes} řemesla.
+- typ: odstavec
+  de: |-
+    14. Item, li preudomme dudit mestier ont acordé que se il avenoit que aucuns ou aucunes fust plaintis de meffaçon de s'uevre qui ne fust faite si souffisamment comme ele deust, cil qui sont gardes dudit mestier doivent mander les preudommes du mestier et doivent regarder se cele œuvre est fète si souffisaument comme l'en la doit faire et en doivent prendre deux sols por leur paines, c'est assavoir douze deniers de chascune partie avant qu'il en jugent riens.
+  cs: |-
+    14. Dále, poctiví mužové řečeného řemesla se usnesli, že kdyby si někdo, muž nebo žena, stěžoval na vadné provedení {meffaçon} svého zboží, které by nebylo uděláno tak řádně, jak mělo být, ti, kdo jsou strážci řečeného řemesla, mají svolat poctivé muže řemesla a posoudit, zda je to zboží uděláno tak řádně, jak se dělat má; a mají si za to vzít dva sou za svou námahu, totiž dvanáct denárů {deniers} od každé strany, dříve než o věci cokoli rozhodnou.
+- typ: odstavec
+  de: |-
+    15. Item, il ont acordé oudit mestier que l'en ne doit estre tenuz à respondre d'uevre, fors tant come ele est escrue tant seulement, se il n'i a aucune convenences entre les parties.
+  cs: |-
+    15. Dále se v řečeném řemesle usnesli, že nikdo není povinen ručit za zboží jinak než jen ve stavu nebíleném {escrue}, nejsou-li mezi stranami nějaké [zvláštní] úmluvy.
+- typ: odstavec
+  de: |-
+    16. Item, il ont acordé oudit mestier que se aucun ouvrier qui venist de hors amenoit avec lui fame por ouvrer oudit mestier, il ne doit estre reçeuz à ouvrer devant que il se soit fès creables par boins tesmoins ou par creableté de sainte yglise que il ait espousé la fame, et meesmement houlier du mestier qui tient sa putain aux chans. Et se il en decevoit les gardes du mestier, il est tenuz à paier l'amende, por qu'il soit prouvé contre lui.
+  cs: |-
+    16. Dále se v řečeném řemesle usnesli, že kdyby některý dělník {ouvrier}, který by přišel odjinud, přivedl s sebou ženu, aby pracovala v řečeném řemesle, nesmí být k práci připuštěn, dokud dobrými svědky nebo osvědčením svaté církve věrohodně neprokáže, že se s tou ženou oženil; a totéž platí o zhýralci {houlier} z řemesla, který chová svou děvku venku za městem.[^4] A kdyby tím strážce řemesla oklamal, je povinen zaplatit pokutu, bude-li mu to dokázáno.
+- typ: odstavec
+  de: |-
+    17. Nus ne nule qui soit eslongiés de son pais por mauvès caz l'en ne le doit recevoir oudit mestier.
+  cs: |-
+    17. Nikoho, muže ani ženu, kdo byl pro zlý čin vypovězen ze své země, nelze do řečeného řemesla přijmout.
+- typ: odstavec
+  de: |-
+    18. Nus ne nule ne doit tenir homme ne fame qui soit convenanciée a autrui devant qu'il ait pacefié a son mestre ou a sa mestresse.
+  cs: |-
+    18. Nikdo, muž ani žena, nesmí zaměstnávat muže ani ženu, kteří jsou smluvně zavázáni {convenanciée} jinému, dokud se neurovnali se svým mistrem nebo se svou mistrovou {mestresse}.
+- typ: odstavec
+  de: |-
+    19. Item, ils ont esgardé que se nus ne nule aloit encontre aucunes de ces articles, il doit six sols parisis por l'amende, c'est assavoir quatre sols au Roi et deux sols à ceus qui gardent le mestier.
+  cs: |-
+    19. Dále ustanovili, že kdyby kdokoli, muž nebo žena, jednal proti některému z těchto článků, zaplatí šest pařížských sou pokuty, totiž čtyři sou králi a dva sou těm, kdo řemeslo střeží.
+- typ: odstavec
+  de: |-
+    20. Et pour toutes les choses desus nommées acomplir, li preudommes du mestier
+  cs: |-
+    20. A aby byly všechny výše jmenované věci dodržovány, poctiví mužové řemesla
+poznamky:
+- n: 1
+  text: '„Prodat učně za hotové“ (pour fuer sec) – tj. propustit ho za peněžité odstupné před koncem učební lhůty; mistr pak nesměl přijmout jiného učně, dokud by lhůta prvního neuplynula. Stejné ustanovení zná Livre des Métiers u jiných řemesel.'
+- n: 2
+  text: 'Svátky, „kdy se obecně peče v pecích a topí v lázních“ – menší svátky, kdy byla obvyklá práce dovolena (na rozdíl od velkých svátků, kdy byly zavřené i pekárny a lázně).'
+- n: 3
+  text: '„A toute la laine“ – smysl nejasný (v lněném tkalcovství); snad jde o hotové zboží odnášené i se zbylou přízí, nebo o dobový obrat „se vším všudy“. Pravidlo má zřejmě zabránit tomu, aby tkadlec či jeho lidé svěřené zboží cestou zpronevěřili.'
+- n: 4
+  text: 'Houlier – zhýralec, kuplíř; „aux chans“ (doslova „na polích“) – mimo město, mimo dohled. Slovo „mestier“ rozdělené na konci strany („mes-|tier“) je podle zásad edice ponecháno celé na této straně.'

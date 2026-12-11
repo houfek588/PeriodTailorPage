@@ -1,0 +1,99 @@
+id: '146'
+list: '146'
+strana: verso
+sken: 172
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    3. Item, ladite confrarie doit seoir le premier dimenche après les estrainnes (1), se celle de Nostre-Dame (2) ny escheoit, demandé sur ce et obtenu congié de nostre prevost de Paris et à ycellui siége appellé nostre procureur.
+  cs: |-
+    3. Item, řečené bratrstvo {confrarie} má zasedat první neděli po Novém roce {estrainnes} (1), nepřipadne-li na ten den slavnost bratrstva Panny Marie (2), když si k tomu vyžádá a obdrží svolení našeho pařížského prévôta {prevost de Paris}; a k tomuto zasedání {siége}[^1] bude přizván náš prokurátor {procureur}.
+- typ: odstavec
+  de: |-
+    4. Item, l'en ne puet donner, le jour du siège, d'aucune viande de ladite confrairie pour envoier hors.
+  cs: |-
+    4. Item, v den zasedání se nesmí z pokrmů bratrstva nic dávat k odeslání ven.
+- typ: odstavec
+  de: |-
+    5. Item, le jour du siège, doivent estre tous les pauvres de l'Ostel-Dieu de Paris repeuz chascun d'un pain, d'une pinte de vin et d'une pièce de char, buef ou porc (3), et chascune acouchiée dudit Hostel-Dieu doit avoir ung mez entier.
+  cs: |-
+    5. Item, v den zasedání mají být všichni chudí v pařížském špitále Hôtel-Dieu nasyceni, každý jedním chlebem, pintou vína a kusem masa, hovězího nebo vepřového (3), a každá šestinedělka v řečeném Hôtel-Dieu má dostat celou porci {mez}.
+- typ: odstavec
+  de: |-
+    6. Item, tous lez prisonniers du Chastellet de Paris doivent avoir chascun ung pain, une quarte de vin et une pièce de char, telle comme dessus. Et s'il y a gentilhomme prisonnier oudit Chastellet, il doit avoir double mez.
+  cs: |-
+    6. Item, všichni vězni pařížského Châtelet mají dostat každý jeden chléb, kvartu {quarte} vína a kus masa jako výše. A je-li v řečeném Châtelet vězněn šlechtic, má dostat dvojitou porci.
+- typ: odstavec
+  de: 7. Item, le Roy nostre sire doit avoir son mez entier.
+  cs: 7. Item, král, náš pán, má dostat svou celou porci.
+- typ: odstavec
+  de: |-
+    8. Item, touz les frères Jacobins et les frères Cordelliers (4) doivent avoir chascun ung pain d'un denier fort, le jour dudit siège.
+  cs: |-
+    8. Item, všichni bratři jakobíni a bratři kordelieři (4) mají v den řečeného zasedání dostat každý chléb za jeden silný denár {denier fort}.[^2]
+- typ: odstavec
+  de: |-
+    9. Item, chascun pauvre qui vient à l'aumosne, le jour dudit siège, doit avoir ung pain ou une bonne maille, se le pain fault.
+  cs: |-
+    9. Item, každý chudý, který v den řečeného zasedání přijde k almužně, má dostat chléb, anebo dobrou maille {maille}[^3], nedostává-li se chleba.
+- typ: odstavec
+  de: |-
+    10. Item, toutes les maladeries et Hostelz-Dieu de la banlieue de Paris, se ilz requièrent le bien fait le jour dudit siège, doivent avoir le pain et le vin du demourant.
+  cs: |-
+    10. Item, všechny útulky pro malomocné {maladeries} a špitály v pařížském okolí {banlieue}, požádají-li v den řečeného zasedání o dobrodiní, mají dostat zbylý chléb a víno.
+- typ: odstavec
+  de: |-
+    11. Item, les sains et les oings de ladite confrarie sont donnez aux religieuses de Vauprofonde (5).
+  cs: |-
+    11. Item, sádlo a tuk {sains et oings} [zbylé po hostině] řečeného bratrstva se dávají jeptiškám z Vauprofonde (5).
+- typ: odstavec
+  de: |-
+    12. Item, que aucun confrère ne peut donner le denier Dieu de sa marchandise autre part que à ladite aulmosne; et se il donne, il le doit restablir du sien, et est tenuz à ramentevoir à l'acheteur de le baillier, et tout est converty à ladite aulmosne.
+  cs: |-
+    12. Item, žádný bratr {confrère} nesmí dát boží denár {denier Dieu}[^4] ze svého obchodu jinam než na řečenou almužnu; a dá-li jej jinam, musí jej nahradit ze svého; je povinen připomenout kupujícímu, aby jej odevzdal, a vše se obrací na řečenou almužnu.
+- typ: odstavec
+  de: |-
+    13. Item, que les drappiers qui firent et ordonnèrent ceste confrarie, ceulx qui puis le temps estoient, qui depuis ont esté et qui à present sont, ont eue et ont entencion de fonder une chapellenie et hospital pour faire le divin service et pour les euvres de misericorde acomplir. Et pour ce faire ont acheté rente amortye.
+  cs: |-
+    13. Item, soukeníci {drappiers}, kteří toto bratrstvo založili a zřídili, ti, kteří byli po nich, kteří byli později i kteří jsou nyní, měli a mají v úmyslu založit kaplanské obročí {chapellenie} a špitál, aby se tam konala bohoslužba a vykonávaly skutky milosrdenství. A za tím účelem koupili amortizovanou rentu {rente amortye}.[^5]
+- typ: odstavec
+  de: |-
+    14. Item, comme nous devons avoir, si comme noz predecesseurs ont eu depuis le temps de ladicte ordennance, de chacun drap vendu entier ès halles d'en hault de Paris, six deniers du vendeur, et six deniers de l'acheteur, pour revendre; et de chacun drap de douze ou de treize aunes vendu ès dites halles, sept deniers,
+  cs: |-
+    14. Item, poněvadž máme mít, jak to měli naši předchůdci od doby řečeného nařízení, z každého sukna {drap} prodaného vcelku v horních tržnicích {halles d'en hault} Paříže šest denárů {deniers} od prodávajícího a šest denárů od kupujícího, [který kupuje] k dalšímu prodeji; a z každého sukna o dvanácti nebo třinácti loktech {aunes} prodaného v řečených tržnicích sedm denárů,
+- typ: odstavec
+  de: |-
+    (1) Bien que l'année commençât à Pâques, on avait conservé en France le nom et l'usage des étrennes au 1er janvier, suivant la tradition romaine.
+  cs: |-
+    (1) Ačkoli rok začínal Velikonocemi, zachoval se ve Francii podle římské tradice název i zvyk novoročních darů (étrennes) k 1. lednu.
+- typ: odstavec
+  de: |-
+    (2) Il s'agit de la célèbre confrérie de Notre-Dame fondée en 1168, confrérie de dévotion qui admettait les femmes ainsi que tous les fidèles sans distinction d'état ou de métier, comme celles de nos statuts.
+  cs: |-
+    (2) Jde o proslulé bratrstvo Panny Marie {confrérie de Notre-Dame} založené roku 1168, zbožné bratrstvo, které přijímalo ženy i všechny věřící bez rozdílu stavu či řemesla, podobně jako bratrstva, o nichž jednají naše stanovy.
+- typ: odstavec
+  de: '(3) Var. : « beuf ou porceau ».'
+  cs: '(3) Var.: „beuf ou porceau“ [hovězí nebo vepřové].'
+- typ: odstavec
+  de: |-
+    (4) Les cordeliers étaient chargés du service de la confrérie à Sainte-Marie-Égyptienne. Leurs archives furent, pour cette raison, réunies à celles des drapiers. Ce fonds ne contient d'ailleurs que des résidus. (Arch. nat., Q, 1169.)
+  cs: |-
+    (4) Kordelieři obstarávali bohoslužby bratrstva v kostele Sainte-Marie-Égyptienne. Z toho důvodu byl jejich archiv spojen s archivem soukeníků. Tento fond ostatně obsahuje jen zbytky. (Arch. nat., Q, 1169.)
+- typ: odstavec
+  de: |-
+    (5) Ancienne abbaye de femmes, aujourd'hui Valprofond (Seine-et-Oise). Cet article est omis dans le ms. de Saint-Victor.
+  cs: |-
+    (5) Bývalé ženské opatství, dnes Valprofond (Seine-et-Oise). Tento článek v rukopise ze Saint-Victor chybí.
+poznamky:
+- n: 1
+  text: Siège (od seoir, zasedat) – výroční shromáždění bratrstva spojené se společnou hostinou a rozdáváním almužen, jak je popisují následující články.
+- n: 2
+  text: Jakobíni = pařížští dominikáni (podle kláštera u kostela Saint-Jacques), kordelieři = františkáni. Silný denár (denier fort) – denár plné hodnoty, na rozdíl od znehodnocené mince.
+- n: 3
+  text: Maille – drobná mince v hodnotě půl denáru.
+- n: 4
+  text: Boží denár (denier Dieu) – drobná mince, kterou kupující dával při uzavření obchodu na znamení jeho platnosti; tradičně připadal na zbožné účely.
+- n: 5
+  text: Amortizovaná renta – renta, z níž byl zaplacen poplatek panovníkovi za převod do „mrtvé ruky“ (amortissement), takže ji mohla trvale držet církevní nadace.

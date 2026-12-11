@@ -1,0 +1,63 @@
+id: '164'
+list: '164'
+strana: verso
+sken: 190
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de Paris afflue et est admenée en icelle ville de nos villes de Rouen, Bayeux, Lisieux, Monsteviller (1), Saint Lô, Vernay et autres lieux et villes de nostre pays et duché de Normandie; et pareillement de nos villes de Bourges, Yssodun, Orleans et d'autres villes de nostre royaume qui sont principalement fondées sur le fait de ladite drapperie, parce que en icelle drapperie qui se fait en nostredite Ville de Paris monte très peu de chose et ne pourroit comme riens fournir ladite marchandise, esquelles villes la plus part des draps qui y sont faiz et amenez, venduz et distribuez en nostredite Ville de Paris, sont pressez et esselez et tels les ont vendus, et vendent les marchans desdites villes, tant en nostredite Ville de Paris comme ès foires du Landit, Saint Laurent et autres... Nous suppliant leur donner et quicter toutes les amendes esquelles à cause de ce on les pourroit dire estre encourrues pour avoir venduz lesdits draps et autres pressés et essellés, comme ès autres villes dessusdites. Oyes lesquelles remonstrances, Nous, inclinans à leur requeste, bien memoratif de leursdits services et bonnes loyaultez et obeissances qu'ils ont eu et ont encores envers Nous... Donné à Paris, le xxviiie jour de janvier quatre cens soixante quatorze et de nostre règne le treiziesme.
+  cs: |-
+    Paříži prodává a rozprodává, sem plyne a je přiváženo z našich měst Rouenu, Bayeux, Lisieux, Monstevilleru (1), Saint-Lô, Vernay[^1] a dalších míst a měst naší země a vévodství normandského, a rovněž z našich měst Bourges, Issoudunu, Orléansu a jiných měst našeho království, jejichž obživa stojí především na výrobě sukna {drapperie}; neboť sukno, které se vyrábí v našem řečeném městě Paříži, činí jen velmi málo a takové zboží by sotva vůbec mohlo stačit. V těchto městech je většina sukna {draps}, které se tam vyrábí a odtud se přiváží, prodává a rozprodává v našem řečeném městě Paříži, lisovaná a proložená deskami {esselez} a kupci z řečených měst je tak prodávali a prodávají jak v našem řečeném městě Paříži, tak na trzích v Landitu, u Svatého Vavřince[^2] a jinde... Prosíce nás, abychom jim darovali a prominuli všechny pokuty {amendes}, které by snad z toho důvodu mohli propadnout za to, že prodávali řečená i jiná sukna lisovaná a proložená deskami, jako je tomu ve výše řečených jiných městech. Vyslechnuvše tyto předložené důvody, My, nakloněni jejich prosbě a dobře pamětlivi jejich řečených služeb a dobré věrnosti a poslušnosti, kterou nám prokazovali a dosud prokazují... Dáno v Paříži 28. dne ledna [léta] čtyřistého sedmdesátého čtvrtého[^3], našeho kralování třináctého.
+- typ: nadpis
+  uroven: 2
+  de: IX. 1479, 11 novembre.
+  cs: IX. 1479, 11. listopadu.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Louis XI contenant rappel des articles de 1407 pour les draps fabriqués dans les villes du royaume et arrivant dans Paris.
+  cs: |-
+    Patentní listina {Lettres patentes} Ludvíka XI., která připomíná články z roku 1407 o suknech vyráběných v městech království a přivážených do Paříže.
+- typ: odstavec
+  de: |-
+    Arch. nat., Bannières, 1er vol., Y 7, fol. 181. — Coll. Lamoignon, t. IV, fol. 698. Bibl. nat., ms. fr. 24070, fol. 131.
+  cs: |-
+    Arch. nat., Bannières, 1er vol., Y 7, fol. 181. — Coll. Lamoignon, t. IV, fol. 698. Bibl. nat., ms. fr. 24070, fol. 131.
+- typ: odstavec
+  de: |-
+    Loys, par la grace de Dieu, Roy de France..... voulons, ordonnons, declairons et statuons les poinctz et articles (2) cy-après specifiez, c'est assavoir :
+  cs: |-
+    Ludvík, z Boží milosti král Francie..... chceme, nařizujeme, prohlašujeme a ustanovujeme níže uvedené body a články (2), totiž:
+- typ: odstavec
+  de: |-
+    1. Que doresnavant nulz de quelque estat ou condition qu'ils soient, demourans en nostredit royaulme, ne pourront tirer ne faire tirer à polies ne autres engins les draps de laine qu'ils auront ou feront faire.
+  cs: |-
+    1. Že napříště nikdo, ať je jakéhokoli stavu nebo postavení a sídlí v našem řečeném království, nesmí natahovat ani dát natahovat na kladkách {polies} ani jiných zařízeních vlněná sukna {draps de laine}, která má nebo si dá zhotovit[^4].
+- typ: odstavec
+  de: |-
+    2. Item, que aucun ne vende ne expose en vente draps à l'aulne, soit en ville, foire ou marché, se il ne sont moullez, tonduz, retraiz et pretz à mectre en euvre.
+  cs: |-
+    2. Dále, že nikdo nesmí prodávat ani vystavovat k prodeji sukna na lokty {aulne}, ať ve městě, na výroční pouti nebo na trhu, nejsou-li namočená, postřižená {tonduz}, sražená a připravená ke zpracování[^5].
+- typ: odstavec
+  de: |-
+    3. Item, que plus ne presseront ne feront presser à excessives presses aucuns draps ne y mectront feulletz de boys, arain, gresses ne aultres mistions, dont par cy devant on a usé en plusieurs villes de nostre royaulme, mais après la tainture et tonture desdits draps et pour coucher la layne, ils les pourront mectre et faire mectre en presse et entre deux ploiz ung papier tant seulement, sans aultre
+  cs: |-
+    3. Dále, že již nebudou lisovat ani dávat lisovat žádná sukna v nepřiměřeném lisu a nebudou do nich vkládat dřevěné ani mosazné desky, tuky ani jiné přísady, jak se dosud užívalo v několika městech našeho království; po barvení a postřihování řečených suken je však mohou, aby se vlas uložil, dát nebo nechat dát do lisu a mezi každé dva přehyby vložit pouze papír, bez jakéhokoli jiného
+- typ: odstavec
+  de: |-
+    (1) Montivilliers, arr. du Havre (Seine-Inférieure). — (2) Ces articles commencent au milieu du folio 182 v°.
+  cs: |-
+    (1) Montivilliers, arrondissement Le Havre (Seine-Inférieure). — (2) Tyto články začínají uprostřed folia 182 v°.
+poznamky:
+- n: 1
+  text: 'Monsteviller = Montivilliers (viz pozn. 1 editora); Vernay je nejspíš Vernon nebo Bernay v Normandii (v originále Vernay), Yssodun = Issoudun v Berry.'
+- n: 2
+  text: 'Lendit (Landit) – velký výroční trh na rovině mezi Paříží a Saint-Denis v červnu; trh u Saint-Laurent se konal v srpnu na pařížském předměstí Saint-Laurent.'
+- n: 3
+  text: 'Datum podle velikonočního začátku roku: 28. leden „1474“ odpovídá 28. lednu 1475 (proto datum v nadpisu). Rok je v tisku uveden bez slova „mil“ (tisíc).'
+- n: 4
+  text: 'Natahováním mokrého sukna na rámu nebo kladkami se sukno uměle prodlužovalo a rozšiřovalo; po namočení se pak sráželo, proto to stanovy zakazovaly.'
+- n: 5
+  text: 'Moullez, retraiz – sukno namočené (zmáčené) a tím sražené na konečnou míru, aby se po ušití už nesráželo.'

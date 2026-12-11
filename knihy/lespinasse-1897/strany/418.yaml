@@ -1,0 +1,103 @@
+id: '418'
+list: '418'
+strana: verso
+sken: 444
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    poincts, praticques, chaisnettes, coudre de soye à deux chefs et autres inventions necessaires, ainsy que les ouvraiges le requerront, sans que autres puissent entreprendre de faire et estopher lesdits ouvraiges cy dessus declairez (1).
+  cs: |-
+    stehy {poincts}, ozdobné a řetízkové stehy {chaisnettes}, šít hedvábím {soye} dvojitou nití {à deux chefs} a dělat jiné potřebné ozdoby, jak si to výrobky vyžádají, aniž by se jiní směli podjímat zhotovování a vybavování výše uvedených výrobků (1).
+- typ: odstavec
+  de: |-
+    Charles, par la grace de Dieu, Roy de France..... Donné à Paris le 18e jour de juillet, l'an de grace mil cinq cens soixante douze et de nostre regne le douziesme (2).
+  cs: |-
+    Karel, z Boží milosti král Francie..... Dáno v Paříži 18. dne července léta Páně tisícího pětistého sedmdesátého druhého a našeho panování dvanáctého (2).
+- typ: nadpis
+  uroven: 2
+  de: VI. 1659, décembre.
+  cs: VI. 1659, prosinec.
+- typ: odstavec
+  de: Statuts des boursiers en 49 articles et lettres patentes de Louis XIV qui les confirment (3).
+  cs: Stanovy vačkářů {boursiers} o 49 článcích a patentní listina Ludvíka XIV., která je potvrzuje (3).
+- typ: odstavec
+  de: Coll. Lamoignon, t. XIII, fol. 1140. — Recueil de 1713, in-4°.
+  cs: Coll. Lamoignon, t. XIII, fol. 1140. — Recueil de 1713, in-4°.
+- typ: odstavec
+  de: |-
+    Louis, par la grace de Dieu, Roy de France et de Navarre. Nos chers et bien amez les jurez, anciens, bacheliers et maistres de la communaulté des boursiers, colletiers et faiseurs de brayers, gibecières, mascarines, caleçons et camisolles
+  cs: |-
+    Ludvík, z Boží milosti král Francie a Navarry. Naši drazí a milí přísežní {jurez}, starší {anciens}, bakaláři {bacheliers} a mistři {maistres} cechu {communaulté} vačkářů, koletářů {colletiers} a výrobců kýlních pásů {brayers}, brašen {gibecières}, škraboškek {mascarines}, spodků {caleçons} a kamizol {camisolles}
+- typ: odstavec
+  de: (1) 26. Chômage des fêtes annuelles et des fêtes de saint Brieuc et Notre-Dame de la Fontaine, patrons de la confrérie.
+  cs: (1) 26. Zákaz práce o výročních svátcích a o svátcích svatého Brieuca a Panny Marie od Pramene {Notre-Dame de la Fontaine}, patronů bratrstva {confrérie}.
+- typ: odstavec
+  de: 27. Les marchandises arrivant dans Paris seront visitées par les jurés.
+  cs: 27. Zboží přicházející do Paříže prohlédnou {visitées} přísežní.
+- typ: odstavec
+  de: |-
+    (2) 1641, 31 août. — Arrêt du Parlement en faveur des boursiers, colletiers: «Fait deffenses aux megissiers-gantiers et à tous autres qui ne sont boursiers, de faire, vendre, debiter ny colporter aucunes pochettes de cuir, à peine de confiscation d'icelles». (Recueil de 1713, p. 14.)
+  cs: |-
+    (2) 1641, 31. srpna. — Nález parlamentu {Arrêt du Parlement} ve prospěch vačkářů a koletářů: „Zakazuje jirchářům-rukavičkářům {megissiers-gantiers} a všem ostatním, kdo nejsou vačkáři, zhotovovat, prodávat, rozprodávat nebo podomně roznášet jakékoli kožené kapsičky {pochettes de cuir}, pod trestem jejich zabavení.“ (Recueil de 1713, p. 14.)
+- typ: odstavec
+  de: '(3) Résumé des articles :'
+  cs: '(3) Obsah článků:'
+- typ: odstavec
+  de: |-
+    1. Confirmation des statuts accordés en 1342, en 1388, 1er mars 1414, en 1514, et le 18 juillet 1574. Ces dates ne sont pas absolument exactes et correspondent à 1344, 1399, 1415 mars et 1572. Manque la confirmation pure et simple de 1514.
+  cs: |-
+    1. Potvrzení stanov {statuts} udělených roku 1342, 1388, 1. března 1414, roku 1514 a 18. července 1574. Tato data nejsou zcela přesná a odpovídají letům 1344, 1399, březen 1415 a 1572. Chybí prosté potvrzení z roku 1514.
+- typ: odstavec
+  de: 2. Trois jurés élus chaque année.
+  cs: 2. Každý rok se volí tři přísežní.
+- typ: odstavec
+  de: 3. Ils feront leurs visites quatre fois par an dans les maisons et magasins.
+  cs: 3. Prohlídky {visites} budou konat čtyřikrát do roka v domech a skladech.
+- typ: odstavec
+  de: 4. Apprentissage de quatre années avec brevet et droit de vingt livres.
+  cs: 4. Učení {Apprentissage} trvá čtyři roky, s učební smlouvou {brevet} a poplatkem dvacet liber {livres}.
+- typ: odstavec
+  de: 5. Un seul aprenti par atelier.
+  cs: 5. Jen jeden učeň {aprenti} na dílnu.
+- typ: odstavec
+  de: 6. Compagnonnage de trois années avant d'être admis à la maîtrise.
+  cs: 6. Před přijetím k mistrovskému právu {maîtrise} tři roky tovaryšské služby {Compagnonnage}.
+- typ: odstavec
+  de: 7. Les apprentis et compagnons méritant d'être poursuivis pour mauvaises actions le seront aux frais de la communauté.
+  cs: 7. Učni a tovaryši {compagnons}, kteří si za špatné skutky zaslouží stíhání, budou stíháni na náklady cechu {communauté}.
+- typ: odstavec
+  de: 8. Les compagnons étrangers ne seront admis que sur une expérience et avec les droits ordinaires, après trois ans de service chez un maître.
+  cs: 8. Cizí tovaryši budou přijímáni jen po zkoušce {expérience} a s obvyklými poplatky, po třech letech služby u mistra.
+- typ: odstavec
+  de: 9. Chaque apprenti payera trois livres à l'hôpital général des pauvres en prenant son brevet.
+  cs: 9. Každý učeň zaplatí při uzavření učební smlouvy tři libry Všeobecnému špitálu pro chudé {hôpital général}.
+- typ: odstavec
+  de: 10. Les fils de maîtres seront admis sur simple expérience, avec droit réduit à dix livres payables au métier, trois livres à la confrérie, vingt sols à l'hôpital général.
+  cs: 10. Synové mistrů budou přijímáni po pouhé zkoušce, se sníženým poplatkem deset liber placených řemeslu {métier}, tři libry bratrstvu a dvacet sou {sols} Všeobecnému špitálu.
+- typ: odstavec
+  de: 11. L'aspirant devra faire un chef-d'œuvre et prêter serment.
+  cs: 11. Uchazeč {aspirant} musí zhotovit mistrovský kus {chef-d'œuvre} a složit přísahu.
+- typ: odstavec
+  de: 12. Pour l'exécution du chef-d'œuvre, on se conformera au texte du septième article de 1574. (Voir ci-dessus, p. 412.)
+  cs: 12. Při zhotovení mistrovského kusu se postupuje podle znění sedmého článku z roku 1574. (Viz výše, s. 412.)
+- typ: odstavec
+  de: 13. L'aspirant payera trois livres à chaque juré assistant au chef-d'œuvre.
+  cs: 13. Uchazeč zaplatí tři libry každému přísežnému, který je přítomen zhotovení mistrovského kusu.
+- typ: odstavec
+  de: 14. Tous les maîtres payeront chaque année le droit de haut ban.
+  cs: 14. Všichni mistři budou každý rok platit poplatek haut ban {haut ban}[^1].
+- typ: odstavec
+  de: 15. Les maîtres pourront faire travailler leurs ouvriers à toutes bourses, gibecières et brayers en cuir, étoffe et autres choses.
+  cs: 15. Mistři smějí dávat svým dělníkům {ouvriers} zhotovovat všechny měšce {bourses}, brašny a kýlní pásy z kůže, látky a jiných materiálů.
+- typ: odstavec
+  de: 16. Défense d'aller au-devant des marchandises hors de Paris.
+  cs: 16. Zákaz vycházet zboží naproti za hranice Paříže.
+- typ: odstavec
+  de: 17. Les marchandises trouvées défectueuses seront saisies et brûlées.
+  cs: 17. Zboží shledané vadným bude zabaveno a spáleno.
+poznamky:
+- n: 1
+  text: 'Haut ban (hauban) – starobylá královská dávka, jejímž zaplacením získával řemeslník výsady (mimo jiné osvobození od některých jiných poplatků); srov. „haubaniers“ u vetešníků na s. 421–427.'

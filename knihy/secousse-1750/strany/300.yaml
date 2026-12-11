@@ -1,0 +1,65 @@
+id: '300'
+list: '300'
+strana: verso
+sken: 325
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    œuvre dudit mestier, s'il ne l'a ᵃ oudie ou fait (c) ourdir, se ce n'est par le congié & licence de Justice, des Gardes dudit mestier, ou de celui qui l'aura ourdie, sur paine de dix Solz Tournois d'Amende, dont le Roy nostre S. aura les deux pars, & les Gardes le tiers.
+  cs: |-
+    výrobek řečeného řemesla {mestier}, pokud ho sám ᵃ nesnoval nebo (c) nedal snovat {ourdir}, leda se svolením a povolením soudu, strážců {Gardes} řečeného řemesla nebo toho, kdo ho snoval, pod pokutou {Amende} deseti sou {Solz} tourských, z níž král, náš pán, dostane dvě třetiny a strážci třetinu {tiers}.
+- typ: odstavec
+  de: |-
+    (14) Item. Nul dudit mestier ne pourra ne devra ouvrer dudit mestier, au Samedi après None, au Dimenche, au cinq Festes de Nostre-Dame, aux jours de Festes d'Appostres, de Toussains, de Pasques, de l'Ascencion, de la Pentecouste, aux vegilles des Festes dessus dictes, ne à autre Feste solempnel, sur peine de cinq Solz Tournois d'Amende au Roy nostre S. & deux Solz six Deniers aux Gardes dudit mestier, pour chacune fois qu'il y sera trouvé, dont les diz Gardes seront creuz par leurs rappors & relacion.
+  cs: |-
+    (14) Item. Nikdo z řečeného řemesla nesmí ani nemá v řečeném řemesle pracovat v sobotu po nóně, v neděli, o pěti mariánských svátcích, o svátcích apoštolů, o Všech svatých, o Velikonocích, o Nanebevstoupení, o Letnicích, v předvečer výše řečených svátků ani o jiném slavném svátku, pod pokutou pěti sou tourských pro krále, našeho pána, a dvou sou a šesti denárů {Deniers} pro strážce řečeného řemesla za každý případ, kdy při tom bude přistižen; a řečeným strážcům se v tom bude věřit na jejich zprávu a oznámení.
+- typ: odstavec
+  de: |-
+    (15) Item. Tous ceulx dudit mestier seront tenus de user d'un pois & d'une aulne ordonnée sur le fait dudit mestier, sur peine de dix Solz Tournois d'Amende, dont le Roy nostre S. aura les deux pars, & les Gardes dudit mestier, le tiers.
+  cs: |-
+    (15) Item. Všichni z řečeného řemesla budou povinni užívat jedné váhy {pois} a jednoho lokte {aulne} stanovených pro řečené řemeslo, pod pokutou deseti sou tourských, z níž král, náš pán, dostane dvě třetiny a strážci řečeného řemesla třetinu.
+- typ: odstavec
+  de: |-
+    (16) Item. Nul dudit mestier ne pourra ou devra mettre en œuvre aucun ouvrier alloué d'autruy, jusques à ce qu'il aura acomply son service ou louage, se ce n'est du consentement ou octroy d'icellui qui aura alloué ledit ouvrier, sur peine de dix Solz Tournois d'Amende, les deux pars au Roy nostre S. & le tiers aux Gardes dudit mestier.
+  cs: |-
+    (16) Item. Nikdo z řečeného řemesla nesmí ani nemá zaměstnat žádného řemeslníka {ouvrier} najatého {alloué} někým jiným, dokud ten nedokončí svou službu nebo nájem, leda se souhlasem nebo svolením toho, kdo řečeného řemeslníka najal, pod pokutou deseti sou tourských, z níž dvě třetiny připadnou králi, našemu pánu, a třetina strážcům řečeného řemesla.
+- typ: odstavec
+  de: |-
+    (17) Item. Pour le bien & utilité de la chose publique, & avoir congnoissance des choses dessus dictes, seront esleuz par le Conseil des gens dudit mestier, quatre Preudes hommes, bons & loiaulx, Maistres dudit mestier, au terme de Nouel, lesquelz seront commis de par le Roy, & jurez devant Justice qu'ilz feront tenir & garder les Ordonnances dessus dictes & déclairées, par la maniere que dit est, & ᵇ le rapporteront à nous & à noz successeurs Bailliz de Rouen, toutes les amendes, mauvaistiez, faulx ouvrages, offenses & mesprentures que ilz trouveront être faictes, ou avoir esté commises en ycellui mestier, pour en ordener si comme il appartendra; & auront iceulx Gardes toute la visitacion & pouvoir de garder & visiter sur tout l'ouvrage dudit mestier, & sur les circonstances & deppendances d'icellui, par toute la Ville, Banlieue & Viconté de Rouen, tant en lieux exemps que non exemps; & seront tenus yceulx Gardes visiter une fois la sepmaine au ᶜ mains, à tel jour ou jours comme il leur plaira & comme bon leur semblera, & le plus sagement & secrettement que faire se pourra, & seront creuz iceulx quatre Jurez, les trois ou les deux ensemble, par leurs seremens, de ce qu'ilz rapporteront devant nous & noz successeurs Bailliz de Rouen, des choses touchans ledit mestier & les articles dessus dis; & tout l'ouvrage qui par lesdiz Jurez & Gardes sera trouvé mauvais, sera traittié à Amende selon ceste presente Ordonnance; & tous ceulx dudit mestier sur qui le mauvais ouvrage sera trouvé, paieront dix Solz d'Amende au Roy nostre S. & deux Solz six Deniers Tournois, aux Jurez & Gardes dudit mestier.
+  cs: |-
+    (17) Item. Pro dobro a užitek obecného blaha a k dohledu nad výše řečenými věcmi budou radou lidí řečeného řemesla v termínu o Vánocích zvoleni čtyři bezúhonní muži {Preudes hommes}, dobří a poctiví, mistři {Maistres} řečeného řemesla, kteří budou ustanoveni jménem krále a před soudem odpřisáhnou, že budou dbát na dodržování a zachovávání výše řečených a vyhlášených nařízení {Ordonnances} způsobem, jak bylo řečeno, a že ᵇ oznámí nám a našim nástupcům, rouenským bailliům {Bailliz}, všechny pokuty, nepoctivosti, falešné výrobky, provinění a přestupky {mesprentures}, které shledají spáchanými nebo které byly v tomto řemesle spáchány, abychom o nich naložili, jak bude náležet. A tito strážci budou mít veškeré právo prohlídky {visitacion} a moc dohlížet na všechnu práci řečeného řemesla i na vše, co k němu patří a s ním souvisí, a prohlížet ji, po celém městě Rouenu, jeho předměstském okrsku {Banlieue} a vikomtství {Viconté}, a to v místech vyňatých [z obecné pravomoci] i nevyňatých; a tito strážci budou povinni konat prohlídky nejméně ᶜ jednou týdně, v takový den či dny, jak se jim zlíbí a jak uznají za dobré, a co nejobezřetněji a nejtajněji to půjde; a těmto čtyřem přísežným {Jurez}, třem nebo i dvěma společně, se bude na jejich přísahu věřit ve všem, co oznámí před námi a našimi nástupci, rouenskými baillii, o věcech týkajících se řečeného řemesla a výše řečených článků {articles}. A za všechny výrobky, které řečení přísežní a strážci shledají špatnými, bude uložena pokuta podle tohoto nařízení; a všichni z řečeného řemesla, u nichž bude špatný výrobek nalezen, zaplatí deset sou pokuty králi, našemu pánu, a dva sou a šest denárů tourských přísežným a strážcům řečeného řemesla.
+- typ: odstavec
+  de: |-
+    Toutes lesquelles Ordonnances dessus dictes & devisées, & chacune d'icelles, nous voulons & ordonnons être faites, tenues, enterinées & gardées de point en point sans enfraindre, sur lesdictes paines; & quiconque fera le contraire, il encherra en ycelles paines par tant de fois comme il lui avendra, lesquelles peines desincontinant & pour lors nous déclairons commises, & ycelles voulons & ordonnons estre exécutées, levées & exploitées sur les transgresseurs & faiseurs à l'encontre de ceste présente Ordonnance, sans ce que nul en soit espargnié. En tesmoing desquelles choses, Nous avons seellées ces Lettres du grant Séel aux Causes desdis Bailliages, l'an de grace mil CCC IIII.ˣˣ & dix-huit, le jeudi XXX.ᵉ jour du mois de May.
+  cs: |-
+    Všechna tato výše řečená a vyložená nařízení i každé z nich chceme a nařizujeme plnit, dodržovat, uskutečňovat a zachovávat bod po bodu bez porušení, pod řečenými tresty; a kdokoli učiní opak, propadne těm trestům tolikrát, kolikrát se mu to stane; tyto tresty prohlašujeme za propadlé hned a již nyní a chceme a nařizujeme, aby byly vykonány, vybrány a vymoženy na přestupnících a na těch, kdo jednají proti tomuto nařízení, aniž by byl kdokoli ušetřen. Na svědectví toho jsme tuto listinu zpečetili velkou soudní pečetí {grant Séel aux Causes} řečených bailliagů {Bailliages}, léta Páně 1398, ve čtvrtek 30. dne měsíce května.
+- typ: nadpis
+  uroven: 3
+  de: Suite des Lettres de Charles VI.
+  cs: Pokračování listiny Karla VI.
+- typ: odstavec
+  de: |-
+    Lesquelles Lettres dessus transcriptes, & tout le contenu en ycelles, Nous avons fermes, estables & aggréables, & ycelles louons, approuvons, ratiffions, & par ces
+  cs: |-
+    Tuto výše přepsanou listinu i všechen její obsah máme za pevnou, stálou a milou, chválíme ji, schvalujeme, ratifikujeme a
+- typ: odstavec
+  de: ᵃ corr. ourdie.
+  cs: ᵃ oprav na „ourdie“ [oudie].
+- typ: odstavec
+  de: ᵇ Cet article paroît inutile.
+  cs: ᵇ Tento člen se zdá nadbytečný [le].
+- typ: odstavec
+  de: ᶜ moins.
+  cs: ᶜ nejméně [au mains].
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: |-
+    (c) Ourdir.] Suivant le Dict. du Commerce par Savary, ce mot signifie préparer les fils de la chaîne d'une étoffe, afin de la tisser. Par conséquent le mot entreprendre, ne doit signifier ici qu'achever un ouvrage qui étoit déjà commencé par un autre.
+  cs: |-
+    (c) Ourdir.] Podle Dict. du Commerce od Savaryho toto slovo znamená připravit nitě osnovy látky, aby se mohla tkát (snovat). Slovo „entreprendre“ tu proto může znamenat jen dokončit práci, kterou již začal někdo jiný.

@@ -1,0 +1,47 @@
+id: '192'
+list: '192'
+strana: verso
+sken: 218
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    21. Item, aucun maistre ne pourra achever aucune besongne ou ouvrage dudit mestier qui sera encommencé par aultre, sinon par le congé et consentement desdits gardes jurez. Et qui fera le contraire, Nous voullons qu'il encoure l'amende de ung escu applicable moictié à Nous et moictié à ladite confrairie, et ung quart d'escu ausditz gardes et jurez dudict mestier pour leurs peines et travail desdictes visitations.
+  cs: |-
+    21. Dále: žádný mistr {maistre} nesmí dokončit žádnou práci nebo výrobek řečeného řemesla {mestier}, kterou začal jiný, leda s povolením a souhlasem řečených přísežných strážců {gardes jurez}. Kdo by jednal opačně, chceme, aby propadl pokutě {amende} jednoho écu {escu}, připadající napolovic Nám a napolovic řečenému bratrstvu {confrairie}, a čtvrt écu řečeným strážcům a přísežným řemesla za jejich námahu a práci při řečených prohlídkách {visitations}.
+- typ: odstavec
+  de: |-
+    22. Item, que nul ne recele malicieusement et pour fraulder ledict mestier aucuns d'icelluy mestier besongnant en sa maison, se ce n'est pour luy ou pour ses gens, sur peine de soixante sols parisis d'amende, applicable moictié à Nous et l'autre moictié à la confrairie.
+  cs: |-
+    22. Dále: nikdo nesmí zlovolně a ke škodě řečeného řemesla skrývat ve svém domě někoho z téhož řemesla, kdo by tam pracoval, leda pro něho samého nebo pro jeho čeleď, pod pokutou šedesáti pařížských sou {sols parisis}, připadající napolovic Nám a druhou polovicí bratrstvu.
+- typ: odstavec
+  de: |-
+    23. Item, en faisant par lesdits maistres jurez visitation dudit mestier ou reffus ou delay de leur faire ouverture par malice ou aultrement pour empescher, retarder ou delayer leurdite visitation, et ce pendant musser ou latiter lesdits habillemens, taillez ou encommencez à tailler et faictz à mesure ou aultrement, lesdits jurez pourront faire faire ladicte ouverture par ung commissaire, en presence de tesmoings, affin de veoir, visiter, faire, prendre et enlever par lesdits jurez tous lesdits habitz ou habillemens qu'ils trouverront taillés, faictz et encommencez à tailler ou à faire au prejudice de ladicte ordonnance et contre la forme et teneur d'icelle.
+  cs: |-
+    23. Dále: když řečení přísežní mistři {maistres jurez} konají prohlídku řečeného řemesla a někdo jim ze zlovůle nebo z jiného důvodu odmítne otevřít nebo otevření odkládá, aby jejich prohlídce zabránil, zdržel ji nebo oddálil, a mezitím řečené oděvy {habillemens} – ať už nastříhané, nebo teprve rozstříhávané, a ušité na míru či jinak – schovává nebo ukrývá, mohou řečení přísežní dát otevřít prostřednictvím komisaře {commissaire} za přítomnosti svědků, aby mohli všechny řečené šaty {habitz} nebo oděvy, které najdou nastříhané, ušité nebo rozpracované ke škodě řečeného nařízení {ordonnance} a proti jeho formě a znění, prohlédnout, ohledat, zajistit, zabrat a odnést.
+- typ: odstavec
+  de: |-
+    24. Item, que tous apprentilz seront tenuz et obligez de servir leurs maistres par trois ans entiers et consecutifs; aultrement ne pourront estre passez maistres dudit mestier en ceste Ville de Paris.
+  cs: |-
+    24. Dále: všichni učni {apprentilz} jsou povinni a zavázáni sloužit svým mistrům tři celé a po sobě jdoucí roky; jinak nemohou být v tomto městě Paříži povýšeni na mistry řečeného řemesla.
+- typ: odstavec
+  de: |-
+    25. Item, lesdits maistres dudit mestier ne pourront avoir qu'un apprentil chacun en leur service et maison, lesquels maistres desdits apprentilz seront tenuz, incontinent qu'ils auront prins à leur service ledit apprentil, apporter le brevet dudit apprentissage auxdits maistres jurez et gardes dudict mestier, pour estre immatriculez en leur livre, en la manière acoustumée, que lesdits varlets dudit mestier seront tenuz de faire apparoir de leurdit brevet d'apprentissaige auparavant que de pouvoir estre reçeuz maistres dudit mestier; neantmoings est permis auxdits maistres, après les deux premières années dudit apprentissaige faict, prendre ung autre apprentil qui s'obligera pour trois ans, comme dessus est dict.
+  cs: |-
+    25. Dále: řečení mistři řemesla smějí mít ve své službě a ve svém domě každý jen jednoho učně. Mistři těchto učňů jsou povinni, jakmile učně přijmou do služby, přinést učební smlouvu {brevet dudit apprentissage} řečeným přísežným mistrům a strážcům řemesla, aby byla obvyklým způsobem zapsána do jejich knihy; řečení pacholci {varlets} řemesla pak budou povinni svou učební smlouvu předložit dříve, než mohou být přijati za mistry řečeného řemesla. Mistrům je však dovoleno, když uplynou první dva roky řečeného učení {apprentissaige}, vzít si dalšího učně, který se zaváže na tři roky, jak bylo řečeno výše.
+- typ: odstavec
+  de: |-
+    26. Enjoignons à tous serviteurs et varlets dudit mestier, incontinent qu'ils seront arrivez en ceste Ville et faulxbourgs de Paris, de chercher maistre pour servyr ou se retirer par devers le clerc dudit mestier pour les pourveoir, sur peine de pugnition corporelle.
+  cs: |-
+    26. Přikazujeme všem čeledínům {serviteurs} a pacholkům {varlets} řečeného řemesla, aby si, jakmile přijdou do tohoto města Paříže a jeho předměstí, hledali mistra, u něhož by sloužili, nebo se obrátili na písaře {clerc} řemesla, aby jim [místo] obstaral, pod trestem na těle.
+- typ: odstavec
+  de: |-
+    27. Deffendons très expressement à tous serviteurs et varlets dudit mestier de faire aucune assemblée devant le logis du clerc dudit mestier ny ailleurs, ny porter aucunes espées, dagues ny autres armes dans ladite Ville et faulxbourgs, sur peine de pugnition corporelle.
+  cs: |-
+    27. Co nejpřísněji zakazujeme všem čeledínům a pacholkům řečeného řemesla scházet se před příbytkem písaře řemesla nebo kdekoli jinde a nosit v řečeném městě a předměstích jakékoli meče, dýky nebo jiné zbraně, pod trestem na těle.
+- typ: odstavec
+  de: |-
+    28. Ne pourront lesdits maistres dudit mestier prendre aucuns serviteurs,
+  cs: |-
+    28. Řečení mistři řemesla nesmějí přijmout žádné čeledíny,

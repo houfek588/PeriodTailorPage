@@ -1,0 +1,47 @@
+id: 049
+list: '49'
+strana: recto
+sken: 75
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    jurez preud'hommes et jurées y trouveront, ils en feront leur raport à justice pour pugnir les delinquans.
+  cs: |-
+    přísežní poctiví mužové {jurez preud'hommes} a přísežné ženy {jurées} při tom najdou, podají zprávu soudu, aby byli provinilci potrestáni.
+- typ: odstavec
+  de: |-
+    12. Item, et pour garder et conserver les institucions et ordonnances dessusdites et ledict mestier et marchandise, seront commis, creez et ordonnez au tesmoignage, nommination et eslection, et par le consentement de tous et de la plus grant partie des preud'hommes et maistresses jurées dudit mestier, par le procureur du Roy nostre sire oudit Chastellet, deux jurez et jurées dudit mestier, lesquels feront le serment solempnel de bien et loyaulment garder ledit mestier et de visiter souvent les ouvraiges, denrées et marchandises d'iceluy mestier, et de rapporter diligemment à nous et à nos successeurs, audit procureur du Roy, toutes les fautes et mesprentures qu'ils sçauront estre faictes et commises au mestier et marchandises d'iceluy contre lesdites ordonnances, pour faire pugnition des delinquans telle que de raison et comme au cas appartiendra, et les amendes qui viendront par le moyen de leurs rapports et debvoirs se appliqueront comme dessus, moitié au Roy et l'autre moitié à la confrairie des jurez et jurées dudit mestier.
+  cs: |-
+    12. Dále, aby byla výše uvedená ustanovení a nařízení {ordonnances} i řečené řemeslo {mestier} a obchod střeženy a zachovávány, ustanoví, zřídí a určí prokurátor krále, našeho pána, {procureur du Roy} v řečeném Châteletu na svědectví, jmenování a volbu a se souhlasem všech, nebo větší části poctivých mužů a přísežných mistrová {maistresses jurées} řečeného řemesla dva přísežné muže a přísežné ženy řečeného řemesla. Ti složí slavnostní přísahu, že budou řečené řemeslo dobře a věrně střežit, často ohledávat {visiter} výrobky, potraviny a zboží tohoto řemesla a pilně oznamovat nám a našim nástupcům, [totiž] řečenému královskému prokurátorovi, všechny chyby a provinění {mesprentures}, o nichž se dozvědí, že byly v řemesle a při jeho zboží spáchány proti řečeným nařízením, aby byli provinilci potrestáni, jak je náležité a jak bude případu příslušet; a pokuty {amendes}, které vzejdou z jejich hlášení a [z výkonu jejich] povinností, se rozdělí jako výše, napůl králi a napůl bratrstvu {confrairie} přísežných mužů a žen řečeného řemesla.
+- typ: odstavec
+  de: |-
+    Henry, par la grace de Dieu, Roy de France et de Poloigne..... avons reçeu l'humble suplication de nos chers et bien amez les jurez preud'hommes gardes et maistresses jurées linières et chanvrières, contenant les status qui leur ont esté confirmés par feuz noz très honnorez seigneurs père et frère, les roys Henry et Charles, derniers deceddez..... pour ce que depuis nostre advenement à la couronne ils doubtent qu'on leur voulsit cy-après empescher en la jouissance d'iceulx privilleiges..... voulons qu'ils et leurs successeurs en joyssent doresnavant, tant et si avant et par la forme et manière qu'ils en ont cy-devant joy et usé..... Donné à Paris, ou moys de mars, l'an de grace mil cinq cens soixante dix-huit.
+  cs: |-
+    Jindřich, z Boží milosti král Francie a Polska… přijali jsme pokornou prosbu našich milých a věrných přísežných poctivých mužů strážců {gardes} a přísežných mistrová lnářek a konopářek {linières et chanvrières}, obsahující stanovy {status}, které jim potvrdili naši zesnulí velmi ctění páni otec a bratr, králové Jindřich a Karel, naposledy zesnulí… protože se od našeho nastoupení na trůn obávají, že by jim někdo mohl napříště bránit v požívání těchto privilegií… chceme, aby jich oni i jejich nástupci napříště požívali v takové míře a takovou formou a způsobem, jak jich dosud požívali a užívali… Dáno v Paříži v měsíci březnu léta Páně tisícího pětistého sedmdesátého osmého.[^1]
+- typ: nadpis
+  uroven: 2
+  de: IV. 1666, février.
+  cs: IV. 1666, únor.
+- typ: odstavec
+  de: |-
+    Statuts des linières-chanvrières et filassières, en 15 articles, et lettres patentes de Louis XIV confirmatives (1).
+  cs: |-
+    Stanovy lnářek-konopářek a vochlařek {filassières}[^2] o 15 článcích a patentní listina {lettres patentes} Ludvíka XIV., která je potvrzuje (1).
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 11e vol. de Louis XIV, X1a 8665, fol. 127. — Bannières, 13e vol., Y 17, fol. 17 v°. Coll. Lamoignon, t. XIV, fol. 1065.
+  cs: |-
+    Arch. nat., Ordonn., 11e vol. de Louis XIV, X1a 8665, fol. 127. — Bannières, 13e vol., Y 17, fol. 17 v°. Coll. Lamoignon, t. XIV, fol. 1065.
+- typ: odstavec
+  de: |-
+    (1) Analyse des articles : 1. Pour être maîtresse, il faut quatre ans d'apprentissage et deux ans de service dans un atelier. 2. La maîtrise sera de 4 livres parisis et gratuite pour les filles de maîtres. 3. 4. Une seule apprentie par atelier et à quatre ans d'intervalle. 5. Aucune apprentie du métier de linier ne pourra servir chez les merciers. 6. Défense de se soustraire les apprenties.
+  cs: |-
+    (1) Rozbor článků: 1. Aby se [žena] stala mistrovou, musí mít čtyři roky učení {apprentissage} a dva roky služby v dílně. 2. [Poplatek za] mistrovské právo {maîtrise} bude činit 4 pařížské libry {livres parisis}; pro dcery mistrů bude bezplatné. 3. 4. Jen jedna učednice {apprentie} v dílně, a to s odstupem čtyř let. 5. Žádná učednice lnářského {linier} řemesla nesmí sloužit u kramářů {merciers}. 6. Zákaz přetahovat si navzájem učednice.
+poznamky:
+- n: 1
+  text: 'Konec potvrzovací listiny Jindřicha III. (král francouzský 1574–1589, předtím 1573–1574 zvolený polský král, odtud titul „král Francie a Polska“). Otcem a bratrem jsou míněni Jindřich II. a Karel IX. Pět teček (.....) jsou vynechávky editora.'
+- n: 2
+  text: 'Filassière – žena, která připravovala a prodávala vochlované vlákno lnu a konopí (filasse) určené k předení; překládáno „vochlařka“.'

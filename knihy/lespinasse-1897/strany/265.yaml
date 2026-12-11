@@ -1,0 +1,102 @@
+id: '265'
+list: '265'
+strana: recto
+sken: 291
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de quatre brins, et seront tenus les ouvriers de remonter les talons et les bords sur le mestier, mesme d'eviter avec soin que les talons ne soient cousus, ou qu'il ne se trouve des mailles doubles et des points fillets dans leurs ouvrages.
+  cs: |-
+    než ze čtyř pramenů {brins}, a dělníci {ouvriers} budou povinni nahazovat paty {talons} a okraje {bords} znovu na stávek {mestier} a pečlivě se vyhýbat tomu, aby paty byly šité nebo aby se v jejich výrobcích vyskytovala dvojitá oka {mailles doubles} a přetažená očka {points fillets}.[^1]
+- typ: odstavec
+  de: |-
+    3. Les antures seront au moins de quatre mailles, la couture double, les ouvrages bien proportionnez et suffisamment estoffez.
+  cs: |-
+    3. Napojení {antures} budou mít nejméně čtyři oka, šev {couture} bude dvojitý, výrobky dobře úměrné a dostatečně hutné.[^2]
+- typ: odstavec
+  de: |-
+    4. La soye preparée pour des bas que l'on voudra teindre en noir ne sera teinte qu'après que les bas seront achevez et tirez du mestier.
+  cs: |-
+    4. Hedvábí {soye} připravené na punčochy {bas}, které se mají barvit načerno, se obarví teprve tehdy, až budou punčochy dokončeny a sňaty ze stávku.
+- typ: odstavec
+  de: |-
+    5. Les bas de soye pour hommes pezeront au moins trois onces et demie, à peine de confiscation et 150 livres d'amende.
+  cs: |-
+    5. Hedvábné punčochy pro muže budou vážit nejméně tři a půl unce {onces}, pod trestem zabavení {confiscation} a pokuty {amende} 150 liber {livres}.[^3]
+- typ: odstavec
+  de: |-
+    6. Dans le nombre des ouvriers travaillant dans le château de Madrid à la manufacture des bas et autres ouvrages de soye, il en sera choisi dans trois ans, à commencer du jour et date de la declaration du Roy, par les personnes que Nous commettrons à cet effet, jusques à cent des plus capables, pour estre faits maistres de l'art et former la communauté, ausquels il sera expedié des lettres de maistrise, en raportant leurs obligez et certificats de service signés des interessez en la manufacture, ausquels ils s'obligeront par ecrit pour lesdites trois années entières et se feront enregistrer sur le livre de ladite manufacture, sans qu'à l'avenir aucun puisse acquerir ny parvenir à la maistrise que par la voye du chef d'œuvre, en la manière qui sera cy-après expliquée.
+  cs: |-
+    6. Z dělníků, kteří pracují na zámku Madrid v manufaktuře na punčochy a jiné hedvábné výrobky, vyberou osoby, které k tomu ustanovíme, do tří let ode dne a data královské deklarace až sto nejschopnějších, aby byli učiněni mistry {maistres} tohoto umění a vytvořili cech {communauté}; těm budou vyhotoveny mistrovské listy {lettres de maistrise}, jakmile předloží své smluvní závazky {obligez} a potvrzení o službě podepsané podílníky {interessez} manufaktury, k nimž se písemně zaváží na celé řečené tři roky, a dají se zapsat do knihy řečené manufaktury; napříště však nikdo nesmí mistrovské právo {maistrise} nabýt ani ho dosáhnout jinak než cestou mistrovského kusu {chef d'œuvre}, způsobem, který bude vyložen níže.
+- typ: odstavec
+  de: |-
+    7. Les quatre plus agez de ceux qui auront esté ainsi choisis seront pour cette première fois jurez de la communauté; sçavoir, les deux plus anciens pour deux ans, et les deux plus jeunes pour une année seulement, sauf dans la suite du temps à les eslire par la pluralité des suffrages, en la forme qui sera aussi cy-après prescrite(1).
+  cs: |-
+    7. Čtyři nejstarší z takto vybraných budou pro tentokrát přísežnými {jurez} cechu, a to dva nejstarší na dva roky a dva nejmladší jen na jeden rok; v budoucnu se pak budou volit většinou hlasů způsobem, který bude rovněž předepsán níže(1).
+- typ: odstavec
+  de: |-
+    17. Pour experience, le compagnon montera un mestier avec toutes ses pièces, sur lequel il fera un bas de soye tourné aux coings.
+  cs: |-
+    17. Jako zkoušku {experience} sestaví tovaryš {compagnon} stávek se všemi jeho součástmi a uplete na něm hedvábnou punčochu s vypracovanými klínky {coings}.[^4]
+- typ: odstavec
+  de: |-
+    18. Nul compagnon ne sera reçeu maistre qu'il ne sache bien monter et entretenir son mestier; en sorte, aucunes coupures, serrures, ouvertures, arrachures, coups de presse, portes et autre travail imparfait. Et de plus, qu'il n'ait fait pour chef d'œuvre, dans la chambre de la communauté, en presence des jurez et de
+  cs: |-
+    18. Žádný tovaryš nebude přijat za mistra, neumí-li dobře sestavit a udržovat svůj stávek, [a to] tak, [aby nevznikaly] žádné prořezy {coupures}, stažená místa {serrures}, díry {ouvertures}, vytržená oka {arrachures}, vady od lisovací lišty {coups de presse}, „portes“ ani jiná nedokonalá práce. A kromě toho, pokud nezhotoví jako mistrovský kus v cechovní síni {chambre de la communauté} za přítomnosti přísežných a
+- typ: odstavec
+  de: |-
+    (1) 8. Chaque maître pourra tenir deux apprentis pendant douze ans; après lesquels, un seulement.
+  cs: |-
+    (1) 8. Každý mistr smí po dvanáct let mít dva učně {apprentis}, potom jen jednoho.
+- typ: odstavec
+  de: |-
+    9. Brevet passé devant notaire et enregistré au bureau.
+  cs: |-
+    9. Učební smlouva {Brevet} se uzavře před notářem a zapíše v [cechovní] úřadovně {bureau}.
+- typ: odstavec
+  de: |-
+    10. L'apprenti qui s'en ira sera ramené et prorogé du temps qu'il aura perdu.
+  cs: |-
+    10. Učeň, který uteče, bude přiveden zpět a jeho učení se prodlouží o zameškanou dobu.
+- typ: odstavec
+  de: |-
+    11. Un mois après l'absence de l'apprenti, le maître pourra en prendre un autre.
+  cs: |-
+    11. Měsíc po učňově zmizení může mistr přijmout jiného.
+- typ: odstavec
+  de: |-
+    12. Sauf cause légitime, l'apprenti ainsi absent devra recommencer à nouveau son temps d'apprentissage.
+  cs: |-
+    12. Neměl-li k tomu oprávněný důvod, musí takto nepřítomný učeň začít svou učební dobu {apprentissage} znovu.
+- typ: odstavec
+  de: |-
+    13. L'ouvrier, avant de quitter son maître, achèvera le travail monté sur le métier et rendra le métier garni de toutes pièces.
+  cs: |-
+    13. Dělník před odchodem od svého mistra dokončí práci nahozenou na stávku a vrátí stávek se všemi součástmi.
+- typ: odstavec
+  de: |-
+    14. Les maîtres, avant de retenir un ouvrier, devront s'enquérir du service qu'il a fait et seront responsables des dettes qu'il aura contractées auparavant.
+  cs: |-
+    14. Mistři se musí před přijetím dělníka informovat o jeho dosavadní službě a ručí za dluhy, které dříve nadělal.
+- typ: odstavec
+  de: |-
+    15. Compagnonnage de deux ans, après apprentissage, pour être reçu maître.
+  cs: |-
+    15. K přijetí za mistra je po vyučení třeba dvou let tovaryšské služby {compagnonnage}.
+- typ: odstavec
+  de: |-
+    16. L'aspirant présentera aux jurés ses brevet et certificat.
+  cs: |-
+    16. Uchazeč {aspirant} předloží přísežným svou učební smlouvu a potvrzení [o službě].
+poznamky:
+- n: 1
+  text: 'Konec čl. 2 stanov z roku 1672 (začátek na předchozí straně: hedvábí se nesmí používat slabší než ze čtyř pramenů). Pata a horní okraj (lem) punčochy se na stávku pletly zvlášť; požadavek „remonter sur le mestier“ znamená nahodit hotovou část znovu na jehly stávku a dopletit ji, nikoli ji přišít. „Points fillets“ (points filés) jsou zřejmě místa, kde nit jen přeběhla bez zapletení do oka.'
+- n: 2
+  text: 'Antures (entures) = místa, kde se napojují díly nebo nová nit; přesah nejméně čtyř ok měl zabránit párání. Výklad není jistý.'
+- n: 3
+  text: 'Unce (once) = 1/16 pařížské libry (poids de marc), asi 30,6 g; tři a půl unce ≈ 107 g.'
+- n: 4
+  text: 'Ze shrnutí čl. 8–16 v poznámce pod čarou plyne, že edice otiskuje celé jen články 1–7 a 17–34, ostatní shrnuje. Názvy vad v čl. 18 jsou dobové odborné výrazy punčochářů na stávku; „coups de presse“ jsou zřejmě vady způsobené lisovací lištou (presse) stávku, význam slova „portes“ se nepodařilo spolehlivě určit (snad „pertes“ = ztracená, spadlá oka), proto je v překladu ponecháno v originále.'

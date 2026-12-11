@@ -1,0 +1,41 @@
+id: 093
+list: '93'
+strana: recto
+sken: 119
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    lequel se tiendront les comptes par les maistres jurez en charge, un mois après qu'ils en seront sortis, ainsi qu'il est dit par le quatriesme article(1).
+  cs: |-
+    něhož budou mistři přísežní {maistres jurez} v úřadě skládat účty měsíc poté, co z úřadu odejdou, jak je řečeno ve čtvrtém článku(1).
+- typ: odstavec
+  de: |-
+    (1) Lettres patentes de Louis XIV, Versailles, septembre 1688. Registrées en Parlement le 22 juin 1691.
+  cs: |-
+    (1) Patentní listina {lettres patentes} Ludvíka XIV., Versailles, září 1688. Zapsána v parlamentu 22. června 1691.
+- typ: odstavec
+  de: |-
+    1692, 3 juillet. — Déclaration du Roi : « Louis ...unissons à la communauté des maistres cardeurs, peigneurs, acheveurs de laine, de cotton, drappiers drappans, coupeurs de poil, fileurs de lumignons et cardiers, les offices de leurs jurés en payant la somme de trois cens livres, permettons de lever trois livres par brevet, vingt livres par maistre de chef d'œuvre, dix sols par visite. » (Ordonn., 32e vol. de Louis XIV, X1a 8686, fol. 417. — Coll. Lamoignon, t. XVIII, fol. 920.)
+  cs: |-
+    1692, 3. července. — Královská deklarace: „Ludvík… připojujeme k cechu {communauté} mistrů mykačů {cardeurs}, česačů, dokončovačů vlny a bavlny, soukeníků-tkalců {drappiers drappans}, stříhačů srsti, přadláků knotové příze {lumignons} a výrobců mykadel {cardiers} úřady jejich přísežných {jurés}, zaplatí-li částku tři sta liber {livres}; dovolujeme vybírat tři libry za učební smlouvu {brevet}, dvacet liber od mistra s mistrovským kusem {chef d'œuvre} a deset sou {sols} za prohlídku {visite}.“ (Ordonn., 32e vol. de Louis XIV, X1a 8686, fol. 417. — Coll. Lamoignon, t. XVIII, fol. 920.)
+- typ: odstavec
+  de: |-
+    1694, 2 janvier. — Arrêt du Parlement sur la saisie faite sur François Cottereau, chapelier, de trois mannequins « dans lesquels il y avoit quatre livres de poil de lapin coupé, treize peaux non coupées de mesme poil, quatre couteaux, une paire de cizeaux servant à couper le poil, et une pierre à repasser... La Cour deboute les maistres chapelliers de leur requeste et opposition par eux formée à l'execution de l'arrest du vingt un juin 1691, portant enregistrement des statuts de la communauté des cardeurs, et ayant esgard à leur requeste du 31 juillet 1693, fait deffenses auxdits chapelliers de couper ny faire couper les poils dont ils se servent pour faire des chapeaux ailleurs que dans leurs maisons... » (Recueil des cardeurs de 1739, p. 15. — Coll. Lamoignon, t. XIX, fol. 244. — Coll. Rondonneau, AD, XI, 14.)
+  cs: |-
+    1694, 2. ledna. — Nález parlamentu {arrêt du Parlement} o zabavení {saisie} tří košů {mannequins} u kloboučníka {chapelier} Françoise Cottereaua, „v nichž byly čtyři libry ostříhané králičí srsti, třináct neostříhaných kožek s touž srstí, čtyři nože, jedny nůžky {cizeaux} ke stříhání srsti a brousek… Soud zamítá žádost a odpor mistrů kloboučníků, který vznesli proti výkonu nálezu z dvacátého prvního června 1691, jímž byly zapsány stanovy {statuts} cechu mykačů, a se zřetelem k jejich [mykačů] žádosti z 31. července 1693 zakazuje řečeným kloboučníkům stříhat nebo dávat stříhat srst, kterou používají k výrobě klobouků, jinde než ve svých domech…“ (Recueil des cardeurs de 1739, p. 15. — Coll. Lamoignon, t. XIX, fol. 244. — Coll. Rondonneau, AD, XI, 14.)[^1]
+- typ: odstavec
+  de: |-
+    1730, 5 septembre et 1739, 29 mai. — Sentence de police en faveur des cardeurs contre un pelletier fourreur, faisant « defense à ce dernier de couper aucune sorte de poils de ses fourrures pour les vendre et debiter à part ». (Arch. nat., Coll. Rondonneau, AD, XI, 14.)
+  cs: |-
+    1730, 5. září a 1739, 29. května. — Policejní rozhodnutí {sentence de police} ve prospěch mykačů proti kožešníkovi {pelletier fourreur}, jímž se „tomuto kožešníkovi zakazuje stříhat jakýkoli druh srsti ze svých kožešin, aby ji zvlášť prodával a odbýval“. (Arch. nat., Coll. Rondonneau, AD, XI, 14.)
+- typ: odstavec
+  de: |-
+    1749, 19 juin. — Arrêt du Conseil portant règlement pour l'administration des deniers des cardeurs de laine et reddition des comptes de jurande. (Coll. Lamoignon, t. XXXIX, fol. 44.)
+  cs: |-
+    1749, 19. června. — Nález královské rady {arrêt du Conseil} upravující správu peněz mykačů vlny a skládání účtů přísežných {jurande}. (Coll. Lamoignon, t. XXXIX, fol. 44.)
+poznamky:
+- n: 1
+  text: 'Editor uvádí zápis stanov v parlamentu k 22. červnu 1691 (pozn. 1 a nadpis listiny II), citovaný nález z roku 1694 však mluví o nálezu „z dvacátého prvního června 1691“; nesoulad je v předloze a v překladu je ponechán. Mannequin – koš (proutěná nůše) na zboží. Pierre à repasser – brousek k ostření nožů.'

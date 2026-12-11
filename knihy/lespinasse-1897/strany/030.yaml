@@ -1,0 +1,63 @@
+id: '030'
+list: '30'
+strana: verso
+sken: 56
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    se pourra relouer à ung autre jusques ad ce que le terme soit expiré; et il est deffendu à tous autres maistres de le relouer, sur peyne auxdits maistres de quarente sols parisis et vingt sols parisis au compaignon, applicables comme dessus.
+  cs: |-
+    nesmí najmout k jinému, dokud lhůta neuplyne; a všem ostatním mistrům {maistres} se zakazuje ho najímat, pod pokutou čtyřiceti pařížských sou {sols parisis} pro řečené mistry a dvaceti pařížských sou pro tovaryše {compaignon}, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    19. Item, que nul compaignon dudit mestier ne pourra laisser son maistre, où il aura commencé une pièce d'ouvraige, qu'icelle pièce d'ouvraige ne soit premièrement achevée et advertir ledict maistre huit jours auparavant que de s'en aller, sur peyne de quarente sols parisis d'amende.
+  cs: |-
+    19. Item, žádný tovaryš řemesla {mestier} nesmí opustit svého mistra, u něhož začal kus práce, dokud tento kus nedokončí, a musí mistrovi oznámit svůj odchod osm dní předem, pod pokutou {amende} čtyřiceti pařížských sou.
+- typ: odstavec
+  de: |-
+    20. Item, que aucun maistre ne pourra substraire compaignon d'autruy sans prealablement savoir si ledit compaignon a contenté son dit maistre, sur peyne de quarente sols parisis à applicquer comme dessus.
+  cs: |-
+    20. Item, žádný mistr nesmí přetáhnout cizího tovaryše, aniž se předem přesvědčí, zda tovaryš svého mistra uspokojil, pod pokutou čtyřiceti pařížských sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    21. Item, que les ouvraiges dudit mestier, de quelque sorte qu'ils soient, et qu'ils feront ou distribueront en ladicte Ville, cité et faulxbourgs de Paris, doivent estre loiaulx, non fardés ne fourrez d'estoffes pires en ung endroit qu'en l'autre, sur peyne que l'ouvrage soit ars comme faulx, et neantmoings les contrevenans condempnez en quarente sols d'amende applicable comme dessus.
+  cs: |-
+    21. Item, výrobky řemesla jakéhokoli druhu, které budou zhotovovat nebo rozprodávat v řečeném Městě, v Cité a na předměstích Paříže, musí být poctivé, ne přikrášlené {fardés} ani vycpané horším materiálem {estoffes} na jednom místě než na jiném, pod trestem spálení výrobku jako falešného, a mimoto budou provinilci odsouzeni k pokutě čtyřiceti sou, rozdělené jako výše.
+- typ: odstavec
+  de: |-
+    22. Item, il est deffendu de user d'estoffes de faulces tainctures et de vendre tissus, rubans ou autres espèces d'ouvraiges de soye vermeille pour cramoisye, ne vendre à faulx pois ny à faulses mesures, sur les mesmes peynes.
+  cs: |-
+    22. Item, zakazuje se užívat materiálu s falešným barvením a prodávat pásky {tissus}, stuhy {rubans} či jiné druhy výrobků z hedvábí barveného na rumělkovou červeň {soye vermeille} za karmínové {cramoisye} a prodávat na falešnou váhu nebo falešnou míru, pod týmiž tresty.
+- typ: odstavec
+  de: |-
+    23. Item, s'il se faict ouvraige qui ne soit de vrai or, argent ou soye, à tels ouvraiges qu'il soit mises lizières ou autres marques, tellement qu'il seroit facile aux achepteurs de pouvoir distinguer tel ouvraige d'avecq ceulx qui sont de vraye estophe, et ce sur peyne de confiscation des ouvraiges et de dix livres parisis d'amende applicable comme dessus.
+  cs: |-
+    23. Item, zhotoví-li se výrobek, který není z pravého zlata, stříbra nebo hedvábí, ať se na takové výrobky dají okraje {lizières} nebo jiné značky, aby kupující mohli takový výrobek snadno rozeznat od výrobků z pravého materiálu, a to pod trestem zabavení výrobků a pokutou deseti pařížských liber {livres parisis}, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    24. Item, ne pourront estre meslés l'or et l'argent faulx avec le fin, soit que l'or ou l'argent soit fillé ou non filé, ains seront les ouvraiges faicts d'estophes du tout fines ou du tout faulces, sur les mesmes peynes que dessus (1).
+  cs: |-
+    24. Item, nepravé zlato a stříbro se nesmí mísit s pravým, ať je zlato či stříbro spředené, nebo nespředené, nýbrž výrobky se budou zhotovovat buď zcela z pravého, nebo zcela z nepravého materiálu, pod týmiž tresty jako výše (1).
+- typ: odstavec
+  de: |-
+    29. Item, auront lesdits jurez droit de visitation en tous les lieux où il y aura ouvraiges dudit mestier en la Ville, faulxbours et banlieue, comme ès-maisons et ouvrouers des tapissiers, merciers, chasubliers, selliers, chapelliers et tous autres qui usent des ouvraiges dudit mestier.
+  cs: |-
+    29. Item, řečení přísežní {jurez} budou mít právo prohlídky {droit de visitation} na všech místech ve Městě, na předměstích a v předměstském okrsku {banlieue}, kde budou výrobky řemesla, jako v domech a dílnách {ouvrouers} čalouníků {tapissiers}, galanterníků {merciers}, výrobců kasulí {chasubliers}, sedlářů, kloboučníků {chapelliers} a všech ostatních, kdo výrobků řemesla užívají.
+- typ: odstavec
+  de: |-
+    30. Item, pourront lesdits jurez arrester, prendre et lever tous faulx et maulvais ouvraiges qu'ils pourront trouver en faisant leurs visitations sur les marchans de ceste Ville ou sur les forains.
+  cs: |-
+    30. Item, řečení přísežní smějí zabavit, vzít a odnést všechny falešné a špatné výrobky, které naleznou při svých prohlídkách u kupců tohoto Města nebo u přespolních {forains}.
+- typ: odstavec
+  de: |-
+    31. Item, il est deffendu à tous maistres de ne ouvrer ou faire ouvrer par jour de dimanches ou festes annuelles commandées de l'Eglise, sur peyne de quarente sols parisis d'amende applicable comme dessus.
+  cs: |-
+    31. Item, všem mistrům se zakazuje pracovat nebo dávat pracovat v neděli a o výročních svátcích přikázaných církví, pod pokutou čtyřiceti pařížských sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    (1) 25. Les marchandises amenées du dehors seront visitées par les jurés dans les trois jours de l'arrivée. 26. Serment des jurés. 27. Ils n'entameront pas un procès sans le consentement de la communauté. 28. Ils feront un rapport au Châtelet sur les ouvrages défectueux.
+  cs: |-
+    (1) 25. Zboží přivezené zvenčí přísežní prohlédnou do tří dnů od jeho příchodu. 26. Přísaha přísežných. 27. Nezahájí soudní spor bez souhlasu cechu {communauté}. 28. O vadných výrobcích podají zprávu v Châteletu.

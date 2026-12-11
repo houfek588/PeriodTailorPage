@@ -1,0 +1,50 @@
+id: '212'
+list: '212'
+strana: verso
+sken: 238
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    qu'elle soit fillée et mis l'enseigne de la laine au collet du garnement; et qui fera le contraire, il paiera dix sols à appliquer comme dessus.
+  cs: |-
+    musí být spředená a u límce {collet} oděvu {garnement} musí být umístěno označení {enseigne} vlny; kdo učiní opak, zaplatí deset sou {sols}, rozdělených jako výše.
+- typ: odstavec
+  de: |-
+    14. Item, que nuls varletz à loyer ne taille besongne ne face l'ouvrouer de son maistre, durant le louaige qu'il aura fait à son maistre, sans le congié et licence de son maistre; et qui autrement le fera, il paiera pour chacun garnement dix sols d'amende à appliquer comme dessus.
+  cs: |-
+    14. Item, ať žádný najatý pacholek {varletz à loyer} po dobu, na kterou se svému mistrovi {maistre} najal, nestříhá ani nedělá práci [mimo] dílnu {ouvrouer} svého mistra[^1] bez jeho souhlasu a svolení; kdo to udělá jinak, zaplatí za každý oděv pokutu {amende} deseti sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    15. Item, quiconques fera faire houppelandes ou autres larges garnemens de soie ou de camelos ou d'autres draps appartenans audit mestier, pour vendre, faire le pourra, mais qu'il y mette contrendroit en ceulx qui seront fourés de coton entre le coton et la couverture des dessus; et en ceulx où il n'aura point de coton, l'en mettra une toille de la couleur entre la toille et la couverture de dessus. Et ou cas qu'ils seront fourez de pane, l'en y mettra contrendroit et de la couleur du garnement. Et qui autrement le fera, il paiera dix sols d'amende à appliquer comme dessus, et sera descousue l'euvre, et rendra les estoffes à l'ouvrier.
+  cs: |-
+    15. Item, kdokoli dá dělat na prodej houppelandy {houppelandes} nebo jiné široké oděvy {larges garnemens} z hedvábí {soie}, z kamelotu {camelos} nebo z jiných látek {draps} náležejících k řečenému řemeslu {mestier}, smí tak činit, ale do těch, které budou vycpané bavlnou {coton}, musí mezi bavlnu a vrchní látku {couverture des dessus} vložit mezivrstvu pod lícem {contrendroit}; a do těch, v nichž bavlna nebude, se mezi plátno {toille} a vrchní látku vloží plátno barvy [oděvu]. A budou-li podšité kožešinou {pane},[^2] vloží se do nich mezivrstva pod lícem, a to v barvě oděvu. Kdo to udělá jinak, zaplatí pokutu deseti sou, rozdělenou jako výše, výrobek bude rozpárán a materiály {estoffes} se vrátí dělníkovi {ouvrier}.
+- typ: odstavec
+  de: |-
+    16. Item, que nul ne mecte vielle besongne avec la neufve se ce ne sont bourdures de draps, de quoy l'en bourde les garnemens et robes de soye ou de camelot bonnes et convenables, que pourront acheter d'aucun ou d'aucuns seigneurs qui les pourront faire vendre; et iceulx pourront l'en mettre en besongnes quant ils n'ont guères esté portées, en mectant bon contrendroit de la couleur du drap; sur peine de dix sols à appliquer comme dessus.
+  cs: |-
+    16. Item, ať nikdo nespojuje starou práci s novou, leda jde-li o suknové lemy {bourdures de draps}, jimiž se lemují oděvy a hedvábné nebo kamelotové šaty {robes}, [pokud jsou] dobré a vhodné; ty si smějí koupit od některého pána či pánů, kteří je dají prodat, a smějí se dát do práce, jestliže byly [šaty] jen málo nošené, s tím, že se pod ně vloží dobrá mezivrstva v barvě sukna {drap}; pod pokutou deseti sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    17. Item, que l'on puisse faire jacqués de soye à une fois, de quatre ou de cinq lieves d'estoffes bonnes et souffisans de bourre de soye prins sur le mestier, et y mectra contrenvers et contrendroit. Et qui fera le contraire, il paiera dix sols à appliquer comme dessus; et sera l'oeuvre descousue, et rendues les estoffes à l'ouvrier.
+  cs: |-
+    17. Item, smějí se dělat hedvábné jednovrstvé {à une fois} prošívanice {jacqués} se čtyřmi nebo pěti librami {lieves}[^3] dobré a dostatečné výplně z odpadového hedvábí {bourre de soye} sňatého ze stavu {prins sur le mestier}, a vloží se do nich mezivrstva pod rubem {contrenvers} i pod lícem. Kdo učiní opak, zaplatí deset sou, rozdělených jako výše; a výrobek bude rozpárán a materiály vráceny dělníkovi.
+- typ: odstavec
+  de: |-
+    18. Item, qu'il y aura trois maistres jurez et ordonnez pour visiter, de par le Roy, nostredit seigneur, tous les ouvrages de pourpoincterie et jupponnerie, et les mesprentures rapportées faitz en la Ville de Paris. Lesquels maistres seront renouvellez chascun an, se mestier en est, par nous et nos successeurs prevoz de Paris ou nos deputez, et esleu par le commun dudit mestier. Et feront leurs rapports des mesprentures que ils trouveront pour y garder le droit du Roy, et au prouffit de la chose publique.
+  cs: |-
+    18. Item, budou tři mistři přísežní {maistres jurez}, ustanovení k tomu, aby jménem krále, našeho řečeného pána, prohlíželi všechny kabátcářské a juponářské výrobky {ouvrages de pourpoincterie et jupponnerie} a oznamovali přestupky {mesprentures} spáchané v městě Paříži. Tito mistři budou každý rok, bude-li toho třeba, obnovováni námi a našimi nástupci, pařížskými prévôty {prevoz de Paris}, nebo našimi zástupci a voleni pospolitostí {commun} řečeného řemesla. A budou podávat zprávy o přestupcích, které naleznou, aby byla zachována práva krále a k prospěchu obecné věci.
+- typ: odstavec
+  de: |-
+    19. Item, que nul ouvriers forain ne marchand forain ne puisse vendre ou faire vendre à Paris aucunes denrées de pourpointerie et jupponnerie, plustost et jusques ad ce qu'elles aient esté veues et visitées par les jurez, se elles sont bonnes et loyaulx, sur peine de perdre l'ouvrage, s'il n'est tel qu'il ne se puisse bien admender des estoffes dont il sera. Et semblablement aucun marchant de Paris, dudit mestier, ne puisse achecter telles denrées, sur ladite peine; et l'ouvrage que les forains perdront sera acquis au Roy, et le marchant de Paris paiera autant
+  cs: |-
+    19. Item, žádný přespolní {forain} dělník ani přespolní kupec nesmí v Paříži prodávat ani dávat prodávat žádné kabátcářské a juponářské zboží dříve, než je přísežní {jurez} uvidí a prohlédnou, zda je dobré a poctivé, pod trestem ztráty výrobku, ledaže by se dal z materiálů, z nichž je, dobře opravit. A stejně tak žádný pařížský kupec z řečeného řemesla nesmí takové zboží kupovat, pod týmž trestem; výrobek, který přespolní ztratí, připadne králi a pařížský kupec zaplatí
+poznamky:
+- n: 1
+  text: Doslova „nestříhá práci ani nedělá dílnu svého mistra“; smysl je patrně ten, že najatý pacholek nesmí bez svolení mistra přijímat a zpracovávat zakázky na vlastní účet mimo mistrovu dílnu (srov. zákaz práce „v komoře“ v listině Ludvíka XI. z r. 1467, s. 213).
+- n: 2
+  text: Pane (panne) – ve středověké francouzštině kožešina užívaná jako podšívka oděvu (srov. úvod editora, s. 206, „fourrée de panne“).
+- n: 3
+  text: Tisk má „lieves“, zřejmě chyba za „livres“ (libry; srov. „quatre livres d'estoffes“ v čl. 9); překládáme „librami“.

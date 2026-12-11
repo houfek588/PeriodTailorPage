@@ -1,0 +1,135 @@
+id: '435'
+list: '435'
+strana: recto
+sken: 461
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    frippiers d'achepter aucuns meubles, hardes, linges, ni marchandises de larron, ny de larronnesse, dont il aura cognoissance, ny dans les lieux publicqs ou tavernes,
+  cs: |-
+    vetešníkům {frippiers} kupovat jakékoli movitosti {meubles}, šatstvo {hardes}, prádlo či zboží od zloděje nebo zlodějky, o nichž budou vědět, ani na veřejných místech nebo v krčmách,
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et mesures et de greffier des brevets d'apprentissage, pour 40,000 livres. Permission d'emprunter ou d'imposer sur les maîtres avec intérêt au denier vingt. (Coll. Lamoignon, t. XXIII, fol. 85, d'après un imprimé.)
+  cs: |-
+    a měr a úřad písaře učebních smluv {greffier des brevets d'apprentissage} za 40 000 liber {livres}. Povoluje se vypůjčit si peníze nebo je rozvrhnout na mistry s úrokem dvacátého denáru {au denier vingt}[^1]. (Coll. Lamoignon, t. XXIII, fol. 85, d'après un imprimé.)
+- typ: odstavec
+  de: |-
+    1711, 18 décembre. — Arrêt du Parlement réglant les professions de fripiers, merciers et verriers-faïenciers. (Ibid., t. XXV, fol. 182.)
+  cs: |-
+    1711, 18. prosince. — Nález parlamentu {arrêt du Parlement} upravující vztah řemesel vetešníků, kramářů {merciers} a sklářů-fajánsníků {verriers-faïenciers}. (Ibid., t. XXV, fol. 182.)
+- typ: odstavec
+  de: |-
+    1726, 9 août. — Sentence concernant les professions de fripiers par rapport à celle des miroitiers. (Ibid., t. XXVIII, fol. 640. — Recueil, p. 59.)
+  cs: |-
+    1726, 9. srpna. — Rozhodnutí {sentence} o řemesle vetešníků ve vztahu k řemeslu zrcadlářů {miroitiers}. (Ibid., t. XXVIII, fol. 640. — Recueil, p. 59.)
+- typ: odstavec
+  de: |-
+    1731, 3 août. — Sentence prescrivant aux fripiers de répondre aux convocations faites par leurs jurés. (Ibid., t. XXX, fol. 330. — Recueil, p. 43.)
+  cs: |-
+    1731, 3. srpna. — Rozhodnutí ukládající vetešníkům dostavovat se na svolání svých přísežných {jurés}. (Ibid., t. XXX, fol. 330. — Recueil, p. 43.)
+- typ: odstavec
+  de: |-
+    1735, 4 octobre. — Déclaration interdisant aux fripiers de faire le commerce des ouvrages de chaudronnerie. (Ibid., t. XXXI, fol. 534, d'après un registre du juré crieur.)
+  cs: |-
+    1735, 4. října. — Deklarace {déclaration} zakazující vetešníkům obchodovat s kotlářskými výrobky {ouvrages de chaudronnerie}. (Ibid., t. XXXI, fol. 534, d'après un registre du juré crieur.)
+- typ: odstavec
+  de: |-
+    1741, 16 janvier et 15 août 1742. — Arrêts du Conseil d'État déclarant que, chez les fripiers, les droits de visites, réceptions à la maîtrise, jurande et autres seront perçus par les jurés et le syndic, suivant déclaration du 12 juin 1691 et février 1705. (Ibid., t. XXXIV, fol. 649. — Recueil de 1751, p. 103.)
+  cs: |-
+    1741, 16. ledna, a 15. srpna 1742. — Nálezy Státní rady {arrêts du Conseil d'État}, podle nichž budou u vetešníků poplatky za prohlídky {visites}, za přijetí k mistrovskému právu {maîtrise}, za přísežnictví {jurande} a jiné vybírat přísežní a syndik {syndic} podle deklarace z 12. června 1691 a z února 1705. (Ibid., t. XXXIV, fol. 649. — Recueil de 1751, p. 103.)
+- typ: odstavec
+  de: |-
+    1744, 18 juin. — Arrêt du Parlement autorisant les fripiers et crieurs de corps et de vins à fournir concurremment les habits de deuil pour les jours des obsèques. (Ibid., t. XXXVI, fol. 44.)
+  cs: |-
+    1744, 18. června. — Nález parlamentu, který vetešníkům a vyvolávačům úmrtí a vín {crieurs de corps et de vins}[^2] souběžně povoluje dodávat smuteční oděvy {habits de deuil} na dny pohřbů. (Ibid., t. XXXVI, fol. 44.)
+- typ: odstavec
+  de: |-
+    1745, 22 mai. — Arrêt du Conseil d'État unissant 14 offices d'inspecteurs des jurés à la communauté des fripiers pour la finance de 70,000 livres. (Ibid., fol. 312.)
+  cs: |-
+    1745, 22. května. — Nález Státní rady, kterým se 14 úřadů inspektorů přísežných {inspecteurs des jurés} připojuje k cechu {communauté} vetešníků za kupní cenu {finance} 70 000 liber. (Ibid., fol. 312.)
+- typ: odstavec
+  de: |-
+    1748, 31 mars. — Ordonnance interdisant aux fripiers de faire aucun commerce d'uniformes militaires. (Ibid., t. XXXVIII, fol. 397. — Recueil de 1751, p. 116.)
+  cs: |-
+    1748, 31. března. — Nařízení {ordonnance} zakazující vetešníkům jakýkoli obchod s vojenskými stejnokroji. (Ibid., t. XXXVIII, fol. 397. — Recueil de 1751, p. 116.)
+- typ: odstavec
+  de: |-
+    1749, 14 août. — Arrêt du Conseil d'État contenant règlement des deniers des fripiers et la reddition des comptes de jurande. (Coll. Lamoignon, t. XXXIX, fol. 77.)
+  cs: |-
+    1749, 14. srpna. — Nález Státní rady obsahující řád o hospodaření s penězi vetešníků a o skládání účtů přísežnictva. (Coll. Lamoignon, t. XXXIX, fol. 77.)
+- typ: odstavec
+  de: |-
+    1749, 26 août. — Arrêt du Parlement portant règlement entre les fripiers et tailleurs d'habits. (Ibid., fol. 86.)
+  cs: |-
+    1749, 26. srpna. — Nález parlamentu, kterým se upravuje vztah mezi vetešníky a krejčími {tailleurs d'habits}. (Ibid., fol. 86.)
+- typ: odstavec
+  de: |-
+    1759, 22 mai, 19 juin et 3 septembre. — Sentence homologuant une délibération des fripiers sur les assemblées. — Arrêt portant règlement des grands et petits jurés fripiers. (Coll. Lamoignon, t. XL, fol. 627 et 637.)
+  cs: |-
+    1759, 22. května, 19. června a 3. září. — Rozhodnutí schvalující usnesení vetešníků o shromážděních. — Nález upravující postavení velkých a malých přísežných vetešníků. (Coll. Lamoignon, t. XL, fol. 627 et 637.)
+- typ: odstavec
+  de: |-
+    1761, 28 avril. — Arrêt du Parlement interdisant à tous fripiers de s'immiscer dans l'arrangement des cérémonies funèbres, ni d'y faire aucune fourniture, contre le privilège de la communauté des jurés crieurs. (Arch. nat., Coll. Rondonneau, AD, XI, 26, pièce 44.)
+  cs: |-
+    1761, 28. dubna. — Nález parlamentu zakazující všem vetešníkům vměšovat se do pořádání pohřebních obřadů nebo k nim cokoli dodávat, proti výsadě cechu přísežných vyvolávačů {jurés crieurs}. (Arch. nat., Coll. Rondonneau, AD, XI, 26, pièce 44.)
+- typ: odstavec
+  de: |-
+    1764, 18 juin. — Autre arrêt ordonnant qu'à l'avenir les jurés crieurs et les fripiers feront concurremment la fourniture des habits de deuil le jour des obsèques et pompes funèbres. (Ibid., pièce 46.)
+  cs: |-
+    1764, 18. června. — Jiný nález nařizující, aby napříště přísežní vyvolávači a vetešníci souběžně dodávali smuteční oděvy v den pohřbů a pohřebních slavností. (Ibid., pièce 46.)
+- typ: odstavec
+  de: |-
+    1778, 29 mars. — Déclaration du Roi portant règlement sur les fripiers-brocanteurs, en 8 articles: inscription sur les livres de la police; médaille de cuivre portant leur numéro; payement d'un droit de 6 livres; les anciens maîtres fripiers seront admis de préférence; ils pourront acheter toutes friperies, mais sans les étaler; défense de trafiquer des objets neufs, des armes, des matières d'or; ils n'auront ni boutiques, ni ouvriers; les règlements de police sur les effets de hasard seront exécutés. (Coll. Rondonneau, AD, XI, 26, pièce 52. — Imprimé in extenso, p. 201; rapport de M. Georges Villain au Conseil municipal, en 1892.)
+  cs: |-
+    1778, 29. března. — Královská deklarace obsahující řád pro vetešníky-handlíře {fripiers-brocanteurs}[^3], o 8 článcích: zápis do policejních knih; měděná známka s jejich číslem; zaplacení poplatku 6 liber; přednostně budou přijímáni bývalí mistři vetešníci; smějí kupovat jakékoli vetešnické zboží {friperies}, ale nesmějí je vystavovat; zakazuje se jim obchodovat s novými předměty, zbraněmi a zlatem; nebudou mít krámy ani dělníky {ouvriers}; budou se dodržovat policejní předpisy o zboží z druhé ruky {effets de hasard}. (Coll. Rondonneau, AD, XI, 26, pièce 52. — Imprimé in extenso, p. 201; rapport de M. Georges Villain au Conseil municipal, en 1892.)
+- typ: odstavec
+  de: |-
+    1784, 1er octobre. — Lettres patentes portant règlement de la communauté des tailleurs-fripiers, en 28 articles:
+  cs: |-
+    1784, 1. října. — Patentní listina {lettres patentes} obsahující řád cechu krejčích-vetešníků {tailleurs-fripiers}[^4], o 28 článcích:
+- typ: odstavec
+  de: |-
+    1-3. Les tailleurs-fripiers pourront seuls faire et réparer les vêtements d'hommes, femmes et enfants. Défense à tous autres de s'en mêler, sauf les couturières et les fripiers-brocanteurs.
+  cs: |-
+    1–3. Jedině krejčí-vetešníci smějí šít a opravovat oděvy pro muže, ženy a děti. Všem ostatním se zakazuje do toho zasahovat, kromě švadlen {couturières} a vetešníků-handlířů.
+- typ: odstavec
+  de: |-
+    4. La vente des dominos et autres habillements de bal leur sera réservée.
+  cs: |-
+    4. Prodej domin {dominos}[^5] a jiných plesových oděvů bude vyhrazen jim.
+- typ: odstavec
+  de: |-
+    5. Les tailleurs-fripiers et les jurés crieurs se réservent d'un commun accord la location des vêtements pour obsèques.
+  cs: |-
+    5. Krejčí-vetešníci a přísežní vyvolávači si po vzájemné dohodě vyhrazují půjčování oděvů k pohřbům.
+- typ: odstavec
+  de: |-
+    6. Ils loueront, ainsi que les jurés crieurs, les vêtements pour obsèques.
+  cs: |-
+    6. Oděvy k pohřbům budou půjčovat oni i přísežní vyvolávači.
+- typ: odstavec
+  de: |-
+    7. Ils ne vendront pas d'étoffe à la pièce.
+  cs: |-
+    7. Nebudou prodávat látku po celých kusech {à la pièce}.
+- typ: odstavec
+  de: |-
+    8. Défense aux colporteurs et autres d'aller au-devant des acheteurs; de se prendre entre eux leurs enseignes; d'annoncer leurs marchandises par billets imprimés avec indication de prix.
+  cs: |-
+    8. Podomním obchodníkům {colporteurs} a jiným se zakazuje vycházet kupcům naproti, brát si navzájem vývěsní štíty {enseignes} a ohlašovat své zboží tištěnými lístky s udáním cen.
+poznamky:
+- n: 1
+  text: 'Au denier vingt – úrok ve výši dvacetiny jistiny, tj. 5 % ročně.'
+- n: 2
+  text: 'Crieurs de corps et de vins (jurés crieurs) – přísežní vyvolávači, kteří v Paříži ohlašovali na ulicích úmrtí a pohřby a měli výsadu dodávat k pohřbům smuteční výzdobu a oděvy; původně vyvolávali i ceny vína v krčmách.'
+- n: 3
+  text: 'Fripiers-brocanteurs – drobní obchodníci s obnošenými věcmi bez krámu, zapsaní u policie a označení číslovanou známkou; reforma cechů z roku 1776 je oddělila od cechu, který se spojil s krejčími (tailleurs-fripiers).'
+- n: 4
+  text: 'Tailleurs-fripiers – cech vzniklý po reformě z roku 1776 sloučením krejčích a vetešníků.'
+- n: 5
+  text: 'Domino – maškarní plášť s kápí, nošený na plesech spolu s maskou.'

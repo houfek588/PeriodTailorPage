@@ -1,0 +1,61 @@
+id: '222'
+list: '222'
+strana: verso
+sken: 248
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Ce fu fait en jugement, oudit Chastellet, en la presence dudit procureur, d'une part, et des chaussetiers dessus nommez, d'autre part, le mardi Ve jour de novembre, l'an de grace mil trois cens quatre vins et dix huit(1).
+  cs: |-
+    Stalo se na soudu v řečeném Châteletu za přítomnosti řečeného prokurátora {procureur}[^1] na jedné straně a výše jmenovaných nohavičkářů {chaussetiers} na straně druhé, v úterý V. dne listopadu léta Páně tisícího třístého devadesátého osmého(1).
+- typ: nadpis
+  uroven: 2
+  de: III. 1474, avril.
+  cs: III. 1474, duben.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Louis XI confirmant les statuts des chaussetiers, avec 5 nouveaux articles.
+  cs: |-
+    Patentní listina {lettres patentes} Ludvíka XI. potvrzující stanovy {statuts} nohavičkářů s 5 novými články.
+- typ: odstavec
+  de: |-
+    Arch. nat., Bannières, 1er vol., Y 7, fol. 136. — Coll. Lamoignon, t. IV, fol. 624. Coll. Delamare, fr. 21793, fol. 143. — Ordonn. des Rois de France, t. XVIII, p. 1.
+  cs: |-
+    Arch. nat., Bannières, 1er vol., Y 7, fol. 136. — Coll. Lamoignon, t. IV, fol. 624. Coll. Delamare, fr. 21793, fol. 143. — Ordonn. des Rois de France, t. XVIII, p. 1.
+- typ: odstavec
+  de: |-
+    Loys, par la grace de Dieu, Roy de France, sçavoir faisons à tous presens et à venir, Nous avoir reçeu l'umble supplication de nos chers et bien amez les maistres et jurez de la marchandise et mestier de la chausseterie(2)..... lesquels requièrent qu'il leur seroit bien expedient et necessaire avoir, oultre leursdits privilleiges, statuz et ordonnances, les articles qui s'ensuivent :
+  cs: |-
+    Ludvík, z Boží milosti král Francie, oznamujeme všem nynějším i budoucím, že jsme obdrželi pokornou prosbu našich drahých a milých mistrů {maistres} a přísežných {jurez} nohavičkářského obchodu a řemesla {marchandise et mestier de la chausseterie}(2)..... kteří žádají, že by pro ně bylo velmi užitečné a nutné mít vedle svých řečených výsad, stanov a nařízení {ordonnances} následující články:
+- typ: odstavec
+  de: |-
+    1. C'est assavoir que nulle personne, quelle qu'elle soyt, de ladite Ville de Paris ou de dehors, ne puisse lever estal ou ouvrouer par bas, par hault ne autrement, en quelque manière que ce soyt, ne exposer en vente chausses, chaussons ou aultres ouvraiges dudit mestier, ne aussy tailler, cueuldre ou faire de drap neuf aulcun ouvrage dudit mestier, ne aussi tenir varlets ne apprentis, ne faire quelque autre fait de maistre dudit mestier en ladicte Ville de Paris, s'il n'a esté apprentis en icelle par temps suffisant, et que il soit habile et expert pour le faire et esprouvé par chef d'oeuvre sur ce, et qu'il soit trouvé souffisant par les maistres jurez et gardes dudit mestier, appelés avecques eulx aucuns des bacheliers et maistres d'icellui mestier, et aussi qu'il ayt paié les droits cy après declairez, s'il n'est fils de maistres, lequel ne doit riens, sur peine de forfaire et de confisquer toutes les denrées dont il seront trouvés saisis et de vingt sols parisis d'amende, à appliquer les trois quarts au Roy nostre sire et l'autre quart auxdits jurés et gardes dudit mestier pour leur peine.
+  cs: |-
+    1. Totiž, aby nikdo, ať je kdokoli, z řečeného města Paříže nebo odjinud, nesměl zřídit krám {estal} nebo dílnu {ouvrouer} v přízemí, v patře ani jinak, jakýmkoli způsobem, ani vystavovat na prodej nohavice {chausses}, ponožky {chaussons} nebo jiné výrobky řečeného řemesla {mestier}, ani stříhat, šít nebo dělat z nového sukna {drap} jakýkoli výrobek řečeného řemesla, ani mít pacholky {varlets} nebo učně {apprentis}, ani konat jakýkoli jiný mistrovský úkon řečeného řemesla v řečeném městě Paříži, nebyl-li v tomto městě po dostatečnou dobu učněm a není-li k tomu způsobilý a zkušený a v tom mistrovským kusem {chef d'oeuvre} vyzkoušený a nebyl-li shledán způsobilým přísežnými mistry a strážci {maistres jurez et gardes} řečeného řemesla, kteří k sobě přizvou některé z bakalářů {bacheliers} a mistrů tohoto řemesla, a nezaplatil-li také poplatky níže uvedené – ledaže je synem mistra, který neplatí nic –, pod trestem propadnutí a zabavení veškerého zboží, které u nich bude nalezeno, a pokuty {amende} dvaceti pařížských sou {sols parisis}, z níž tři čtvrtiny připadnou králi, našemu pánu, a zbylá čtvrtina řečeným přísežným a strážcům řečeného řemesla za jejich námahu.
+- typ: odstavec
+  de: |-
+    2. Item, que quiconques sera fait et reçeu maistre dudit mestier, il paiera vingt et cinq sols parisis d'entrée, à appliquer, c'est assavoir, les vingt sols au Roy
+  cs: |-
+    2. Item, kdokoli bude ustanoven a přijat za mistra řečeného řemesla, zaplatí dvacet pět pařížských sou vstupného {entrée}, a to tak, že dvacet sou připadne králi,
+- typ: odstavec
+  de: |-
+    (1) 1402, 25 septembre. — Lettres de Guillaume de Tignouville, prévôt de Paris, interdisant aux chaussetiers de vendre des chausses teintes en molée (noir de chaudière), comme étant contre les ordonnances. (Bibl. nat., ms. Saint-Victor, fr., 24070, fol. 37.)
+  cs: |-
+    (1) 1402, 25. září. — Listina pařížského prévôta Guillauma de Tignouville,[^2] jíž se nohavičkářům zakazuje prodávat nohavice barvené „en molée“ (kotlovou černí {noir de chaudière}), protože je to proti nařízením. (Bibl. nat., ms. Saint-Victor, fr., 24070, fol. 37.)
+- typ: odstavec
+  de: |-
+    1425, 10 mai. — Ordonnance interdisant aux chaussetiers, à leurs valets, femmes et apprentis, de sortir de leurs boutiques pour aller au-devant des acheteurs et les attirer dans leurs étaux. (Bibl. nat., ms. Saint-Victor, fr. 24070, fol. 39 v°. — Coll. Lamoignon, t. IV, fol. 189.)
+  cs: |-
+    1425, 10. května. — Nařízení, jímž se nohavičkářům, jejich pacholkům {valets}, ženám a učňům zakazuje vycházet z krámů, chodit naproti kupujícím a lákat je ke svým stánkům {étaux}. (Bibl. nat., ms. Saint-Victor, fr. 24070, fol. 39 v°. — Coll. Lamoignon, t. IV, fol. 189.)
+- typ: odstavec
+  de: |-
+    (2) Vidimus des lettres de Philippe VI, d'avril 1346.
+  cs: |-
+    (2) Vidimus listiny Filipa VI. z dubna 1346.
+poznamky:
+- n: 1
+  text: Jde o královského prokurátora v Châteletu, zmíněného v části rozhodnutí, kterou editor vypustil (na s. 221 vynechávka „.....“ za královskou listinou).
+- n: 2
+  text: Obvyklá podoba jména je Guillaume de Tignonville (pařížský prévôt 1401–1408); tisk má „Tignouville“.

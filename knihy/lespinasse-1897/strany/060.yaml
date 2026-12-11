@@ -1,0 +1,55 @@
+id: '060'
+list: '60'
+strana: verso
+sken: 86
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sera le maistre qui fera l'ouvraige tenu le denoncer aux jurez, sur peine de deux escus d'amende.
+  cs: |-
+    mistr {maistre}, který bude práci dělat, je povinen to oznámit přísežným {jurez}, pod pokutou {amende} dvou écu {escus}.
+- typ: odstavec
+  de: |-
+    13. Item, que les ouvriers dudit mestier seront tenuz rendre leur ouvraige par poidz quant l'ouvraige est escreu seullement, pour le dechet qui y est en ouvrant, et autrement, s'il y a faulte, ils l'amenderont de ladite amende de seize sols parisis et oultre s'ils en font coustume; et sera la thoille poisée au mesme poidz ou aura esté poisé le fil.
+  cs: |-
+    13. Dále, dělníci {ouvriers} řečeného řemesla {mestier} jsou povinni odevzdávat svou práci na váhu, jen dokud je zboží nebílené {escreu}, kvůli úbytku {dechet}, k němuž dochází při práci; a jinak, bude-li v tom schodek, zaplatí za to řečenou pokutu šestnácti pařížských sou {sols parisis}, a ještě víc, budou-li to dělat opakovaně;[^1] a plátno {thoille} se bude vážit na téže váze, na níž byla vážena příze.
+- typ: odstavec
+  de: |-
+    14. Item, s'il y a ouvraiges où il y ait malfaçon dont aucuns soient plainctifs, les ouvraiges seront veuz par les jurez dudit mestier, appellez avecq eulx des ouvriers souffizans dudit mestier, et, s'il y a faulte, les jurez d'iceluy mestier aviseront quelle faulte et quel dommaige il y aura; et celuy qui aura fait ces ouvraiges sera tenu rendre le dommaige à partie et avec ce paier les jurez de leur visitation pour chascune pièce qu'ils visiteront, selon la taxe qui en sera faite par justice.
+  cs: |-
+    14. Dále, budou-li výrobky vadně provedeny {malfaçon} a někdo si na to stěžuje, prohlédnou je přísežní řečeného řemesla, kteří k sobě přizvou způsobilé dělníky řečeného řemesla; a je-li tu chyba, přísežní tohoto řemesla posoudí, jaká je to chyba a jaká škoda; a ten, kdo ty výrobky udělal, je povinen nahradit straně škodu a k tomu zaplatit přísežným za ohledání {visitation} každého kusu, který ohledají, podle sazby, kterou k tomu stanoví soud.
+- typ: odstavec
+  de: |-
+    15. Item, si les jurez dudit mestier trouvent aulcuns d'icelluy mestier qui ayent aulnes ou poidz qui ne soient bons, loiaulx et souffizans, selon ce qu'ilz doibvent estre, lesdiz jurez seront tenuz les prendre et apporter à justice, et en seront pugniz ceulx qui en seront trouvez garniz.
+  cs: |-
+    15. Dále, najdou-li přísežní řečeného řemesla někoho z tohoto řemesla, kdo má lokty {aulnes} nebo závaží {poidz}, které nejsou dobré, poctivé a správné, jak mají být, jsou řečení přísežní povinni je zabavit a odnést soudu, a ti, u nichž budou nalezeny, za to budou potrestáni.
+- typ: odstavec
+  de: |-
+    16. Item, nul maistre dudit mestier ne pourra travailler et ouvrer aux jours de dimanches et aultres festes commandées de l'Église, sur peine d'estre banny et interdict du mestier et d'amende arbitraire.
+  cs: |-
+    16. Dále, žádný mistr řečeného řemesla nesmí pracovat a dělat v neděli a v jiné svátky přikázané církví, pod trestem vypovězení a zákazu řemesla a pokuty podle uvážení soudu {amende arbitraire}.
+- typ: odstavec
+  de: |-
+    17. Item, ung maistre ou maistresse ne pourra tenir que six mestiers, sur peine de dix livres parisis d'amende, la moictié applicable au Roy et l'aultre moictié aux jurez; et ne pourra tenir deux ouvrouers et bouticques si elles ne sont contigues et attenans l'ung l'autre, et que l'on puisse entrer de l'ung en l'autre (1).
+  cs: |-
+    17. Dále, mistr nebo mistrová {maistresse} smí mít jen šest stavů {mestiers}, pod pokutou deseti pařížských liber {livres parisis}, z níž polovina připadne králi a druhá polovina přísežným; a nesmí mít dvě dílny {ouvrouers} a krámy {bouticques}, nejsou-li sousední a navzájem přiléhající, tak aby se dalo vejít z jedné do druhé (1).
+- typ: odstavec
+  de: |-
+    Henry, par la grace de Dieu, Roy de France et de Pologne..... sçavoir faisons Nous avoir reçeu l'humble suplicacion de noz chers et bien amez les maistres jurez et ouvriers du mestier de tixerans en thoilles, canevas et linge de nostre bonne Ville de Paris, contenans que, à cause du grand nombre de marchandise et grand trafficq qui se fait, il est besoing d'establir leurdit mestier juré, comme
+  cs: |-
+    Jindřich, z Boží milosti král Francie a Polska… oznamujeme, že jsme přijali pokornou prosbu našich milých a věrných mistrů přísežných {maistres jurez} a dělníků řemesla tkalců pláten, kanavy a lněného zboží {tixerans en thoilles, canevas et linge} našeho dobrého města Paříže, v níž uvádějí, že pro velké množství zboží a velký obchod, který se tu provozuje, je třeba ustanovit jejich řečené řemeslo jako přísežné řemeslo {mestier juré}[^2], jako
+- typ: odstavec
+  de: |-
+    (1) 18. Apprentissage de quatre ans. 19. Le brevet sera enregistré au Châtelet. 20. L'apprenti qui se rachète se bornera à faire payer son travail jusqu'à la fin de son terme. 21. Les fils de maîtres ne compteront pas comme apprentis. 22. L'apprenti qui s'enfuit sera rayé pour toujours du métier. 23. Le maître n'aura que deux apprentis, et trois après l'âge de 50 ans. 24. Les compagnons tenant boutique seront maintenus maîtres en faisant le chef-d'œuvre et en payant les droits. 25. Quatre jurés pour administrer le métier. 26. 27. Ils visiteront les marchandises amenées à Paris. 28. Ils obligeront les ouvriers à travailler chez un maître ou à se faire recevoir. 29. Défense de se soustraire les ouvriers ou d'en prendre sans connaître les motifs de départ.
+  cs: |-
+    (1) 18. Učení {apprentissage} v délce čtyř let. 19. Učební smlouva {brevet} bude zapsána v Châteletu. 20. Učeň {apprenti}, který se vykoupí, smí až do konce své lhůty pracovat jen za mzdu. 21. Synové mistrů se nebudou počítat mezi učně. 22. Učeň, který uteče, bude navždy vyškrtnut z řemesla. 23. Mistr smí mít jen dva učně, po padesátém roce věku tři. 24. Tovaryši {compagnons}, kteří mají krám, budou ponecháni jako mistři, zhotoví-li mistrovský kus {chef-d'œuvre} a zaplatí poplatky. 25. Čtyři přísežní ke správě řemesla. 26. 27. Budou ohledávat {visiteront} zboží přivážené do Paříže. 28. Budou nutit dělníky, aby pracovali u mistra, nebo se dali přijmout [za mistry]. 29. Zákaz přetahovat si navzájem dělníky nebo je přijímat, aniž je znám důvod jejich odchodu.[^3]
+poznamky:
+- n: 1
+  text: 'Článek přebírá čl. 19 stanov z roku 1378 (s. 56), odtud odkaz na „řečenou“ pokutu šestnácti sou, která v těchto stanovách dříve uvedena není (mohla být v článcích 3–7 shrnutých jen editorem).'
+- n: 2
+  text: 'Métier juré (přísežné řemeslo) – řemeslo s vlastními stanovami potvrzenými králem a s přísežnými, kteří na něj dohlížejí; opakem je svobodné řemeslo (métier libre).'
+- n: 3
+  text: 'Poznámka (1) tisku, sázená ve dvou sloupcích, shrnuje vynechané články 18–29 stanov z roku 1579. Výklad čl. 20 („se bornera à faire payer son travail“) je nejistý: učeň, který se vykoupil z učení, zřejmě nesměl do konce původní lhůty pracovat jinak než jako najatý dělník za mzdu.'

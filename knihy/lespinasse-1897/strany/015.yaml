@@ -1,0 +1,60 @@
+id: '015'
+list: '15'
+strana: recto
+sken: 41
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    leur chef d'œuvre en icelluy devant les maistres, tels que dessus est decleré, et paié les devoirs devant diz. Et qui autrement le fera, il paiera cent sols parisis d'amende, à appliquer, c'est assavoir : soixante sols au Roy, vint sols à la confrairie et vint sols aux jurez dudit mestier.
+  cs: |-
+    v řemesle před mistry {maistres} svůj mistrovský kus {chef d'œuvre}, jak je výše vyloženo, a nezaplatí výše řečené poplatky {devoirs}. Kdo by jednal jinak, zaplatí sto sou pařížských {sols parisis} pokuty {amende}, která připadne takto: šedesát sou králi, dvacet sou bratrstvu {confrairie} a dvacet sou přísežným {jurez} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    7. Item, pareillement tous ouvriers et ouvrières estranges qui vouldront lever et tenir ouvrouer en la Ville de Paris, seront tenuz de faire leur chief d'œuvre et paier leurs devoirs, tels et par la manière que dessus est decleré, avant ce que ilz puissent tenir ou lever ouvrouer ne vendre aucun ouvrage dudit mestier. Et quiconque fera le contraire, il paiera six livres parisis d'amende, à appliquer, c'est assavoir : quatre livres parisis au Roy, vint sols à la confrairie et vint sols aux jurez dudit mestier.
+  cs: |-
+    7. Item, stejně tak budou všichni přespolní {estranges} dělníci a dělnice, kteří budou chtít v městě Paříži založit a provozovat dílnu {ouvrouer}, povinni vykonat svůj mistrovský kus a zaplatit své poplatky tak a takovým způsobem, jak je výše vyloženo, dříve než budou smět dílnu provozovat nebo založit či prodávat jakýkoli výrobek řečeného řemesla. Kdo by jednal proti tomu, zaplatí šest liber pařížských {livres parisis} pokuty, která připadne takto: čtyři libry pařížské králi, dvacet sou bratrstvu a dvacet sou přísežným řečeného řemesla.
+- typ: odstavec
+  de: |-
+    8. Item, aucun ne pourra doresnavant ouvrer dudit mestier en son hostel ne ailleurs, se il n'est souffisant et que il n'ait fait son chief d'œuvre, comme dit est, sur paine de soixante sols d'amende, à appliquer quarante sols au Roy, dix sols à la confrairie et dix sols aux jurez.
+  cs: |-
+    8. Item, nikdo nesmí napříště pracovat v řečeném řemesle ve svém domě ani jinde, není-li způsobilý a nevykonal-li svůj mistrovský kus, jak bylo řečeno, pod pokutou šedesáti sou, která připadne takto: čtyřicet sou králi, deset sou bratrstvu a deset sou přísežným.
+- typ: odstavec
+  de: |-
+    9. Item, quiconques vouldra faire franges de soye faire le pourra, pourveu que icelles franges contiengnent la pièce entière, six aulnes de long. Et qui autrement le fera, il encherra en amende de vint sols parisis, à applicquer, c'est assavoir : dix sols au Roy, nostre sire, cinq sols à la confrairie et cinq sols aux maistres d'icellui mestier.
+  cs: |-
+    9. Item, kdo chce dělat hedvábné třásně, smí tak činit, pokud budou mít tyto třásně v celém kuse šest loktů {aulnes} délky. Kdo by to dělal jinak, propadne pokutě dvaceti sou pařížských, která připadne takto: deset sou králi, našemu pánu, pět sou bratrstvu a pět sou mistrům téhož řemesla.
+- typ: odstavec
+  de: |-
+    10. Item, quiconques vouldra faire rubans de soye faire le pourra, pourveu que ils soient tramez de canette ou de soye, qui vouldra, et que ilz contiengnent cinq aulnes de long et non autrement, sur peine de vint sols parisis d'amende à appliquer comme dessus.
+  cs: |-
+    10. Item, kdo chce dělat hedvábné stuhy, smí tak činit, pokud budou mít útek z „canette“ {canette}[^1] nebo z hedvábí, jak kdo chce, a pokud budou dlouhé pět loktů, a ne jinak, pod pokutou dvaceti sou pařížských, která připadne jako výše.
+- typ: odstavec
+  de: |-
+    11. Item, semblablement qui vouldra faire coustouères de soye faire le pourra, pourveu que elles contiengnent cinq aulnes de long. Et quiconque aura mis fil parmi la soye ou en l'ouvrage, ycellui ouvrage sera ars, et encourront ceulx qui seront trouvez couppables en l'amende de vint sols parisis, à appliquer, c'est assavoir : seize sols parisis au Roy, nostre sire, et le seurplus à la confrairie et aux maistres dudit mestier.
+  cs: |-
+    11. Item, podobně kdo chce dělat hedvábné šněrovací tkanice {coustouères}, smí tak činit, pokud budou dlouhé pět loktů. A kdo by mezi hedvábí nebo do výrobku přimísil lněnou nit, takový výrobek bude spálen a ti, kdo budou shledáni vinnými, propadnou pokutě dvaceti sou pařížských, která připadne takto: šestnáct sou pařížských králi, našemu pánu, a zbytek bratrstvu a mistrům řečeného řemesla.
+- typ: odstavec
+  de: |-
+    12. Item, tous rubans d'or de Luques et de soye parmi contendront doresnavant cinq aulnes de long. Et qui autrement le fera, il encherra l'amende de dix sols parisis, à appliquer, c'est assavoir : six sols au Roy, nostre sire, deux sols à la confrairie et deux sols aux maistres.
+  cs: |-
+    12. Item, všechny stuhy z luckého zlata {or de Luques} smíšeného s hedvábím budou napříště dlouhé pět loktů. Kdo by to dělal jinak, propadne pokutě deseti sou pařížských, která připadne takto: šest sou králi, našemu pánu, dvě sou bratrstvu a dvě sou mistrům.
+- typ: odstavec
+  de: |-
+    13. Item, que aucun ne pourra doresnavant mesler or ou argent de Luques en rubans parmi or ou argent de Chippre. Et qui autrement le fera, l'ouvrage sera ars et encherra en l'amende de vint sols parisis, à appliquer moitié au Roy et moitié à la confrairie et aux maistres.
+  cs: |-
+    13. Item, nikdo nesmí napříště ve stuhách mísit lucké zlato nebo stříbro s kyperským zlatem nebo stříbrem {or ou argent de Chippre}. Kdo by to dělal jinak, výrobek bude spálen a on propadne pokutě dvaceti sou pařížských, která připadne napolovic králi a napolovic bratrstvu a mistrům.
+- typ: odstavec
+  de: |-
+    14. Item, que nul ne nulle dudit mestier ne soit doresnavant si osé ne si hardi de mettre en franges de soye fine fil ne chiefs meslés parmi, anciennement
+  cs: |-
+    14. Item, ať se nikdo z řečeného řemesla, muž ani žena, napříště neopováží ani neodváží přimísit do třásní z jemného hedvábí lněnou nit ani „chiefs“ {chiefs}[^2], odedávna
+poznamky:
+- n: 1
+  text: |-
+    „Canette“ – doslova cívka (útková cívka v člunku); zde patrně druh útkové příze, snad levnější hedvábí navíjené na cívky. Smysl není zcela jistý.
+- n: 2
+  text: |-
+    „Chiefs“ (chiés) – patrně odpadový materiál z konců osnovy; viz poznámku editora na s. 13 a [[012|stanovy z roku 1327, čl. 2 a 7]].

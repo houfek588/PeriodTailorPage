@@ -1,0 +1,62 @@
+id: '383'
+list: '383'
+strana: recto
+sken: 409
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: I. 1371, 23 septembre.
+  cs: I. 1371, 23. září.
+- typ: odstavec
+  de: |-
+    Sentence du prévôt de Paris, homologative des statuts des courroyers en 27 articles.
+  cs: |-
+    Rozhodnutí {sentence} pařížského prévôta {prévôt de Paris}, kterým se schvalují stanovy {statuts} řemenářů {courroyers} o 27 článcích.
+- typ: odstavec
+  de: Arch. nat., KK 1336, fol. 66 v°. — Coll. Lamoignon, t. II, fol. 454.
+  cs: Arch. nat., KK 1336, fol. 66 v°. — Coll. Lamoignon, t. II, fol. 454.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces presentes lettres verront, Hugues Aubriot..... Avons ordené en ajoutant aux anciens registres dudit metier ce qui s'ensuit :
+  cs: |-
+    Všem, kdo tento list uvidí, Hugues Aubriot….. Nařídili jsme, doplňujíce staré rejstříky řečeného řemesla {metier}, toto:
+- typ: odstavec
+  de: |-
+    1. C'est assavoir, que quiconques vouldra estre courroier à Paris et faire le saura, estre le pourra, c'est assavoir, se il a ouvré à Paris ou ailleurs six ans ou plus aux us et aux costumes, ou qu'il soit trouvé expert et souffisant par les maistres du mestier, et par eulx examiné, par paiant, à l'entrée de son mestier, trois souls à la confrarie dudit mestier. Et ne sera tenus de paier les trois souls devant qu'il ait tenu son mestier an et jour. Et sera tenus cellui qui ainsi vouldra ouvrer comme maistre, de faire un chef d'oeuvre devant les maistres d'icelui mestier en l'ostel de l'un d'iceulx. Et se par yceux maistres est trouvé qu'il soit suffisant, eulx le passeront comme maistre courroier.
+  cs: |-
+    1. Totiž, že kdokoli bude chtít být v Paříži řemenářem {courroier} a bude to umět, smí jím být, a to pracoval-li v Paříži nebo jinde šest let nebo déle podle zvyků a obyčejů, nebo shledají-li ho mistři řemesla znalým a způsobilým a přezkoušejí ho, a zaplatí-li při nástupu do řemesla tři sou {souls} bratrstvu {confrarie} řečeného řemesla. A nebude povinen platit tři sou dříve, než bude řemeslo provozovat rok a den. A ten, kdo bude chtít takto pracovat jako mistr, bude povinen zhotovit mistrovský kus {chef d'oeuvre} před mistry téhož řemesla v domě jednoho z nich. A shledají-li tito mistři, že je způsobilý, uznají ho za mistra řemenáře.
+- typ: odstavec
+  de: |-
+    2. Item, les courroiers pourront prendre et avoir tant d'apprentis à tel temps et pour tel pris qu'il leur plaira; et devra l'apprenti, à son commencement, cinq sols à ladite confrarie, qu'il paiera à ycelle avant ce qu'il commence son mestier. Et seront tenus les trois maistres dudit mestier de pourveoir icellui apprentis et assigner au lieu où il puisse aprandre son mestier, se cependant son maistre allast de vie à trespassement ou ne l'eut de quoy tenir.
+  cs: |-
+    2. Dále, řemenáři smějí brát a mít tolik učňů {apprentis}, na tak dlouhou dobu a za takovou cenu, jak se jim bude líbit; a učeň bude na počátku povinen [zaplatit] pět sou řečenému bratrstvu, a to dříve, než začne s řemeslem. A tři mistři řečeného řemesla budou povinni se o takového učně postarat a umístit ho tam, kde by se mohl vyučit svému řemeslu, kdyby mezitím jeho mistr zemřel nebo neměl z čeho ho živit.
+- typ: odstavec
+  de: |-
+    3. Item, l'apprentis ne peut toucher au mestier de courroierie devant qu'il ait payé les cinq sols à la confrairie.
+  cs: |-
+    3. Dále, učeň se nesmí dotknout řemenářského řemesla {mestier de courroierie}, dokud nezaplatí bratrstvu pět sou.
+- typ: odstavec
+  de: |-
+    4. Item, que nul corroyer, se il n'est reçeu pour maistre, ne puisse tenir le mestier ne prenre apprentis.
+  cs: |-
+    4. Dále, že žádný řemenář {corroyer}, není-li přijat za mistra, nesmí provozovat řemeslo ani brát učně.
+- typ: odstavec
+  de: |-
+    5. Item, se aucun orphelin est povre et soit enfant d'un corroier, et il vueille apprenre le mestier, yceulx maistres seront tenus de le pourveoir oudit mestier, et pour ce ont les maistres les trois souls d'entrée et les cinq souls de l'apprentis.
+  cs: |-
+    5. Dále, je-li nějaký sirotek chudý a je dítětem řemenáře a chce se řemeslu vyučit, budou tito mistři povinni ho v řečeném řemesle zaopatřit; k tomu mají mistři tři sou vstupného a pět sou od učňů.
+- typ: odstavec
+  de: |-
+    6. Item, que nul corroier ne puist vendre son apprentis s'il ne va oultre mer ou se il n'est en maladie de langueur, ou se il ne veult le mestier delaissier du tout. Et ont ce establi les prud'hommes pour les garçons qui s'enorgueillissoient ains qu'ils eussent ou ayent fait la moitié de leur terme ou le quart, et nommement pour ce que les ouvriers ne soustreissent ou soustraient l'apprenti à l'autre.
+  cs: |-
+    6. Dále, že žádný řemenář nesmí prodat svého učně[^1], leda by odcházel za moře nebo trpěl vleklou nemocí, nebo chtěl řemeslo zcela opustit. A to ustanovili bezúhonní muži {prud'hommes} kvůli chlapcům, kteří zpychli dříve, než odsloužili polovinu nebo čtvrtinu své doby, a zvláště proto, aby si řemeslníci {ouvriers} navzájem nepřetahovali učně.
+- typ: odstavec
+  de: |-
+    7. Item, que nul apprentis ne se puist racheter de son maistre, se il ne forjure le mestier à tous jours pour les raisons devant dites, et nommeement pour ce que li apprentis ne feissent à leurs maistres ennuis, pourquoi les maistres leur souffreississent à racheter leur service.
+  cs: |-
+    7. Dále, že žádný učeň se nesmí od svého mistra vykoupit, leda by se řemesla navždy odřekl přísahou {forjure}, a to z výše uvedených důvodů, a zvláště proto, aby učni nečinili svým mistrům potíže, kvůli nimž by jim mistři dovolili vykoupit se ze služby.
+poznamky:
+- n: 1
+  text: '„Prodat učně“ – postoupit za úplatu jinému mistrovi práva z učební smlouvy (zbytek učební doby). Ustanovení článků 6 a 7 přebírají znění stanov řemenářů z Livre des Métiers Étienna Boileaua.'

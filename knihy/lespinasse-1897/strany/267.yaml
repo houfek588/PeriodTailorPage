@@ -1,0 +1,76 @@
+id: '267'
+list: '267'
+strana: recto
+sken: 293
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ne pourront acheter, prendre à gages, ny en payement des ouvriers et domestiques des maistres, aucunes soyes ni ouvrages de soye, à peine d'estre reputez complices du vol et divertissement qui en aura esté fait, et d'estre punis suivant la rigueur des ordonnances(1).
+  cs: |-
+    nesmějí od dělníků {ouvriers} a čeledi mistrů {maistres} kupovat, brát do zástavy ani přijímat jako platbu žádné hedvábí {soyes} ani hedvábné výrobky, pod trestem, že budou pokládáni za spoluviníky krádeže a zpronevěry, k nimž došlo, a potrestáni podle přísnosti nařízení(1).
+- typ: odstavec
+  de: |-
+    34. Les maistres seront tenus d'avoir chacun dans leurs boutiques un tableau où seront ecrits entièrement les presens statuts et ordonnances, à ce que nul n'en pretende cause d'ignorance.
+  cs: |-
+    34. Mistři jsou povinni mít každý ve svém krámu tabuli, na níž budou celé vypsány tyto stanovy {statuts} a nařízení, aby se nikdo nemohl vymlouvat na jejich neznalost.
+- typ: odstavec
+  de: |-
+    Fait à Saint-Germain-en-Laye, en fevrier mil six cens soixante et douze(2).
+  cs: |-
+    Dáno v Saint-Germain-en-Laye v únoru tisícího šestistého sedmdesátého druhého(2).
+- typ: nadpis
+  uroven: 2
+  de: III. 1701, 17 mai.
+  cs: III. 1701, 17. května.
+- typ: odstavec
+  de: |-
+    Arrêt du Conseil portant règlement entre les bonnetiers au tricot et les maîtres ouvriers en bas au métier.
+  cs: |-
+    Nález královské rady {Arrêt du Conseil}, který stanoví úpravu mezi čepičáři-pletaři {bonnetiers au tricot} a mistry punčocháři na stávku {maîtres ouvriers en bas au métier}.
+- typ: odstavec
+  de: Coll. Lamoignon, t. XXI, fol. 88-101.
+  cs: Coll. Lamoignon, t. XXI, fol. 88-101.
+- typ: odstavec
+  de: |-
+    1. Pourront les maistres bonnetiers au tricot des fauxbourgs de Paris continuer, suivant la possession et usage où ils sont, de vendre et débiter des bas et autres ouvrages de bonneterie au mestier faits par des maistres de la communauté des maistres faiseurs de bas au mestier de Paris, ou par des particuliers ayant permission expresse et lettres de privilèges de Sa Majesté pour faire des bas et autres marchandises de bonneterie au mestier dans Paris, et marqués de la marque particulière desdits maistres faiseurs de bas au mestier ou desdits particuliers privilégiés conformément audit arrest du Conseil du trente mars mil sept cent.
+  cs: |-
+    1. Mistři čepičáři-pletaři {maistres bonnetiers au tricot} z pařížských předměstí mohou podle držby a zvyklosti, v nichž se nacházejí, nadále prodávat a rozprodávat punčochy {bas} a jiné pletené zboží ze stávku {ouvrages de bonneterie au mestier} zhotovené mistry cechu {communauté} pařížských mistrů punčochářů na stávku {faiseurs de bas au mestier} nebo soukromými osobami, které mají výslovné povolení a výsadní listinu {lettres de privilèges} Jeho Veličenstva k výrobě punčoch a jiného pleteného zboží na stávku v Paříži, a označené zvláštní značkou {marque} řečených mistrů punčochářů na stávku nebo řečených výsadních soukromníků, v souladu s řečeným nálezem rady z třicátého března tisícího sedmistého.[^1]
+- typ: odstavec
+  de: |-
+    2. Ne pourront lesdits maistres au tricot des fauxbourgs de Paris faire faire directement ny indirectement des bas et autres ouvrages de bonneterie au mestier par des ouvriers non maitres ou n'ayant point de privilège de
+  cs: |-
+    2. Řečení mistři pletaři z pařížských předměstí nesmějí přímo ani nepřímo dávat zhotovovat punčochy a jiné pletené zboží na stávku dělníkům, kteří nejsou mistry nebo nemají výsadu
+- typ: odstavec
+  de: |-
+    (1) Ces mêmes précautions sont déjà énoncées dans les règlements des filaresses de soie, dès le XIIIe siècle. (Voir Livre des Métiers, titre XXXV, p. 68.)
+  cs: |-
+    (1) Tatáž preventivní opatření obsahují už ve 13. století řády přadlen hedvábí {filaresses de soie}. (Viz Livre des Métiers, titul XXXV, s. 68.)
+- typ: odstavec
+  de: (2) Registré le 19 juillet 1673.
+  cs: (2) Zapsáno 19. července 1673.
+- typ: odstavec
+  de: |-
+    1691, 17 juillet. — Déclaration du Roi sur les ouvriers de bas au métier : « Louis..... unissons à la communauté des ouvriers en bas et autres ouvrages au mestier les quatre offices de jurés, en payant la somme de deux mille quatre cens livres, et autorisons qu'il soit payé par chaque maitre vingt sols par métier à eux appartenant, dont la recette sera faite de quartier en quartier par l'ancien juré ». (Coll. Lamoignon, t. XVIII, fol. 317.)
+  cs: |-
+    1691, 17. července. – Královská deklarace {Déclaration du Roi} o punčochářích na stávku: „Ludvík..... připojujeme k cechu výrobců punčoch a jiných výrobků na stávku čtyři úřady přísežných {offices de jurés} za zaplacení částky dvou tisíc čtyř set liber {livres} a povolujeme, aby každý mistr platil dvacet sou {sols} z každého stávku, který mu patří; vybírat je bude čtvrtletně starší přísežný {ancien juré}.“ (Coll. Lamoignon, t. XVIII, fol. 317.)
+- typ: odstavec
+  de: |-
+    1700, 30 mars. — Arrêt du Conseil qui ordonne que les maîtres faiseurs de bas et autres ouvrages de soie, laine, fil et coton au métier, établis à Paris et dans diverses villes du royaume, continueront d'y travailler suivant les statuts de l'année 1672; soit un texte de 34 articles renouvelant ces prescriptions. (Coll. Lamare, fr. 21792, fol. 142, impr. — Arch. nat., AD, XI, 13.)
+  cs: |-
+    1700, 30. března. – Nález královské rady, podle něhož mistři výrobci punčoch a jiných výrobků z hedvábí, vlny, nitě a bavlny na stávku, usazení v Paříži a v různých městech království, budou tam nadále pracovat podle stanov z roku 1672; jde o text o 34 článcích, který tyto předpisy obnovuje. (Coll. Lamare, fr. 21792, fol. 142, impr. — Arch. nat., AD, XI, 13.)
+- typ: odstavec
+  de: |-
+    1701, 14 janvier. — Sentence de police : « Faisons défenses à toutes revendeuses, ravaudeuses, racoutreurs et racoutreuses de bas, d'acheter, vendre ny debiter aucuns bas neufs, à peine de saisie et confiscation. » (Coll. Lamoignon, t. XXI, fol. 8.)
+  cs: |-
+    1701, 14. ledna. – Policejní rozhodnutí {Sentence de police}: „Zakazujeme všem překupnicím {revendeuses}, látačkám {ravaudeuses}, správkařům a správkařkám punčoch {racoutreurs et racoutreuses de bas} kupovat, prodávat nebo rozprodávat jakékoli nové punčochy, pod trestem zadržení a zabavení.“ (Coll. Lamoignon, t. XXI, fol. 8.)
+- typ: odstavec
+  de: |-
+    1701, 5 février. — Sentence de police fixant, sur la requête de la communauté des maîtres ouvriers en bas au métier, le nombre des métiers existant dans les endroits privilégiés. (Ibidem, fol. 22.)
+  cs: |-
+    1701, 5. února. – Policejní rozhodnutí, které na žádost cechu mistrů punčochářů na stávku stanoví počet stávků {métiers} provozovaných na výsadních místech {endroits privilégiés}. (Ibidem, fol. 22.)
+poznamky:
+- n: 1
+  text: 'Konec stanov punčochářů na stávku z února 1672 (Saint-Germain-en-Laye) a začátek nálezu z 17. května 1701; editor v úvodu (s. 262) uvádí, že otiskuje jeho 11 článků. „Bonneterie“ v 18. století označuje veškeré pletené zboží (punčochy, čepice, kamizoly, rukavice), proto zde „pletené zboží“.'

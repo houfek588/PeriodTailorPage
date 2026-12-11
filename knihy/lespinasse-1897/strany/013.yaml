@@ -1,0 +1,80 @@
+id: '013'
+list: '13'
+strana: recto
+sken: 39
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    13. Item, quiconques vendra pièces de franges de XII aunes ou de VI, et il ne le sont, il sera en l'amende du Roy.
+  cs: |-
+    13. Item, kdo by prodával kusy třásní jako dvanáctiloketní nebo šestiloketní {de XII aunes ou de VI}, a ony takové nebyly, propadne královské pokutě {amende du Roy}.
+- typ: odstavec
+  de: |-
+    14. Item, quiconques prendra aprentiz et le mestre n'ait esté aprentiz ou mestier en la manière qu'il est contenu ou registre, le mestre paiera l'amende du Roy et si perdra l'aprentiz.
+  cs: |-
+    14. Item, kdo by přijal učně {aprentiz}, ačkoli sám jako mistr {mestre} nebyl v řemesle učněm tak, jak je obsaženo v rejstříku, zaplatí ten mistr královskou pokutu a učně ztratí.
+- typ: odstavec
+  de: |-
+    15. Item, que filz ne fille de mestre ne puisse prendre aprentiz tant come il sont en la subjeccion de son père et de sa mère. Et quiconques sera trouvé faisant le contraire, il paiera l'amende au Roy.
+  cs: |-
+    15. Item, syn ani dcera mistra nesmí přijmout učně, dokud jsou v moci svého otce a své matky. A kdo bude přistižen, že jedná proti tomu, zaplatí pokutu králi.
+- typ: odstavec
+  de: |-
+    16. Item, quiconques voudra faire franges de laine, faire les puet toutes pures de laine et de coton, se il veult avec et l'ourture de fil. Et qui autrement le fera, il sera en l'amende du Roy.
+  cs: |-
+    16. Item, kdo chce dělat vlněné třásně, smí je dělat celé z čisté vlny, a chce-li, i s bavlnou, a osnovu {ourture} z lněné nitě. Kdo by to dělal jinak, propadne královské pokutě.
+- typ: odstavec
+  de: |-
+    17. Item, que queuvètes (1) soient mises par toutes euvres en tramant.
+  cs: |-
+    17. Item, ať se do všech výrobků při protahování útku vkládají „queuvètes“ {queuvètes} (1).
+- typ: odstavec
+  de: |-
+    18. Item, se aucuns dudit mestier va contre aucuns poins ou articles dessus escripts, il sera à VII sols parisis d'amende, c'est assavoir : V sols au Roy nostre sire et II sols aus mestres ou gardes dudit mestier por leur paine et por leur travail.
+  cs: |-
+    18. Item, provinil-li by se někdo z řečeného řemesla proti některému z výše zapsaných bodů nebo článků, zaplatí 7 sou pařížských {sols parisis} pokuty, a to 5 sou králi, našemu pánu, a 2 sou mistrům neboli přísežným {gardes} řečeného řemesla za jejich námahu a práci.
+- typ: odstavec
+  de: |-
+    En tesmoing de ce, nous, à la requeste de ceus dudit mestier, avons mis en ces lettres le seel de la prevosté de Paris.
+  cs: |-
+    Na svědectví toho jsme na žádost lidí řečeného řemesla přivěsili k tomuto listu pečeť pařížského prévôtství.
+- typ: nadpis
+  uroven: 2
+  de: IV. 1404, 4 janvier.
+  cs: IV. 1404, 4. ledna.
+- typ: odstavec
+  de: |-
+    Lettres du prévôt de Paris contenant les statuts des rubaniers, en 37 articles.
+  cs: |-
+    List pařížského prévôta {prévôt de Paris} obsahující stanovy stužkařů {rubaniers} o 37 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre rouge vieil, Y 2, fol. 210. — Coll. Lamoignon, t. III, fol. 347. Coll. Delamare, fr. 21798, fol. 197.
+  cs: |-
+    Arch. nat., Livre rouge vieil, Y 2, fol. 210. — Coll. Lamoignon, t. III, fol. 347. Coll. Delamare, fr. 21798, fol. 197.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces lettres verront, Guillaume de Tignouville, garde de la prevosté de Paris..... Pour ce que les ouvriers et ouvrières du mestier de franges et rubans, tant de soye comme de fil, anciennement appellé les mestiers de dorelotiers à Paris, dont les noms sont cy-dessous subscripts, nous a esté par plusieurs et iteratives foiz insinué et exposé que, depuis vingt cinq ans en ça, ledit mestier estoit et est grandement et en plusieurs manières diversifié, mué et changié (2).....avons fait les ordonnances qui s'ensuivent :
+  cs: |-
+    Všem, kdo tento list uvidí, Guillaume de Tignonville[^1], správce pařížského prévôtství {garde de la prevosté de Paris}….. Jelikož nám dělníci a dělnice řemesla třásní a stuh, jak hedvábných, tak lněných, odedávna v Paříži nazývaného řemeslem dorelotiérů {dorelotiers}, jejichž jména jsou níže podepsána, mnohokrát a opakovaně oznámili a vyložili, že od pětadvaceti let sem bylo a je řečené řemeslo velmi a mnoha způsoby rozrůzněno, proměněno a změněno (2)….. vydali jsme nařízení {ordonnances}, která následují:
+- typ: odstavec
+  de: |-
+    1. Quiconques vouldra doresenavant tenir en la Ville de Paris le mestier de franges et rubans, tant de soye comme de fil, et des appartenances anciennes,
+  cs: |-
+    1. Kdo bude chtít napříště provozovat v městě Paříži řemeslo třásní a stuh, jak hedvábných, tak lněných, i toho, co k němu odedávna náleží,
+- typ: odstavec
+  de: |-
+    (1) Ce terme de métier, non porté dans les statuts suivants, doit être pris dans le sens de lisières ou tête de l'étoffe, du mot latin caput, qui a formé « chef, chiés, queuvaize », etc. Les statuts de 1585, article 36, contiennent la même prescription.
+  cs: |-
+    (1) Tento řemeslný termín, který se v následujících stanovách nevyskytuje, je třeba chápat ve smyslu krajů {lisières} nebo hlavy {tête} látky, od latinského slova caput, z něhož vzniklo „chef, chiés, queuvaize“ atd. Stanovy z roku 1585 obsahují v článku 36 tentýž předpis.
+- typ: odstavec
+  de: |-
+    (2) Liste de 65 noms d'hommes et femmes du métier de frangers-dorelotiers.
+  cs: |-
+    (2) Seznam 65 jmen mužů a žen z řemesla třásnařů-dorelotiérů {frangers-dorelotiers}.
+poznamky:
+- n: 1
+  text: |-
+    Tisk píše „Tignouville“ (tak i v úvodu na s. 3); v překladu je užita obvyklá podoba jména pařížského prévôta Guillaume de Tignonville (prévôtem 1401–1408).

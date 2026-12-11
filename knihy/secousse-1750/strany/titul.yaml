@@ -1,0 +1,40 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 7
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: ORDONNANCES DES ROIS DE FRANCE DE LA TROISIEME RACE,
+  cs: NAŘÍZENÍ FRANCOUZSKÝCH KRÁLŮ TŘETÍHO RODU,
+- typ: odstavec
+  de: RECUEILLIES PAR ORDRE CHRONOLOGIQUE.
+  cs: SEBRANÁ V ČASOVÉM POŘADÍ.[^1]
+- typ: odstavec
+  de: HUITIE'ME VOLUME,
+  cs: SVAZEK OSMÝ,
+- typ: odstavec
+  de: |-
+    Contenant les Ordonnances de Charles VI, données depuis le commencement de l'année 1395, jusqu'à la fin de l'année 1403.
+  cs: |-
+    obsahující nařízení Karla VI. vydaná od počátku roku 1395 do konce roku 1403.
+- typ: odstavec
+  de: |-
+    Par M.r SECOUSSE Ancien Avocat au Parlement, & Pensionnaire de l'Académie Royale des Inscriptions & Belles Lettres.
+  cs: |-
+    Vydal pan SECOUSSE, bývalý advokát při parlamentu a pensionnaire Královské akademie nápisů a krásné literatury.[^2]
+- typ: odstavec
+  de: A PARIS, DE L'IMPRIMERIE ROYALE. M. DCCL.
+  cs: V PAŘÍŽI, V KRÁLOVSKÉ TISKÁRNĚ. 1750.
+poznamky:
+- n: 1
+  text: |-
+    „Třetí rod“ (*troisième race*) jsou Kapetovci – po Merovejcích a Karlovcích třetí dynastie francouzských králů.
+    Uprostřed titulního listu je mědiryt s erbem francouzských králů (tři lilie pod korunou, obtočené řetězy řádů
+    sv. Michala a sv. Ducha) a razítko daru Bibliothèque nationale (DON …).
+- n: 2
+  text: |-
+    *Pensionnaire* – řádný (placený) člen Académie royale des inscriptions et belles-lettres, nejvyšší třída členů
+    akademie.

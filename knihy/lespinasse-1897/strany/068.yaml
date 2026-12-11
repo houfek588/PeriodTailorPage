@@ -1,0 +1,38 @@
+id: '068'
+list: '68'
+strana: verso
+sken: 94
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    chaque marchant forain, pour chacun compte que ils aulneront, six deniers parisis, et non plus.
+  cs: |-
+    každého přespolního obchodníka {marchant forain} za každý kus {compte}, který přeměří, šest pařížských denárů {deniers parisis}, a ne více.
+- typ: odstavec
+  de: |-
+    17. Item, que nul marchant forain ne vende toille rompue, tirée ne appointée, sur peine, pour chacune rompue, tirée ou appointée, de douze deniers parisis d'amande, moictié au Roy et moictié aux jurez et gardes du mestier, lesquels jurez, sans faveur, seront tenuz d'en faire leur relation pour y garder le droict dudict seigneur, et se telles toiles estoient vendues et les faultes dessusdites y estoient trouvées, l'achepteur ne sera point tenu de les prendre se il ne lui plaist ou rabatre par lesdits jurez.
+  cs: |-
+    17. Dále, žádný přespolní obchodník nesmí prodávat plátno {toille} přetržené, natahované ani sešívané {rompue, tirée, appointée},[^1] pod pokutou {amande} dvanácti pařížských denárů za každý přetržený, natahovaný nebo sešívaný [kus], napůl králi a napůl přísežným a strážcům {jurez et gardes} řemesla {mestier}; tito přísežní jsou povinni o tom bez stranění podat hlášení, aby byla zachována práva řečeného pána; a kdyby takové plátno bylo prodáno a byly na něm shledány výše řečené vady, kupec není povinen je převzít, nechce-li, ledaže by mu řečení přísežní dali [cenu] snížit.
+- typ: odstavec
+  de: |-
+    18. Item, que pour le mestier et marchandise dessusdit seront chascun an une foys esleus deux preudeshommes jurez et gardes d'iceluy, lesquels feront devant le prevost de Paris serement de bien et loyaulment et diligemment garder ledit mestier et marchandise dessusdit et tous les articles dessus contenus, et de faire leurs rapports et relations, par devant ledit prevost de Paris ou le procureur du Roy, de toutes les mesprentures que ils y trouveront, lesquels seront quictes de guet tant comme ils seront jurez dudit mestier.
+  cs: |-
+    18. Dále, pro výše řečené řemeslo a obchod budou každý rok jednou zvoleni dva bezúhonní muži {preudeshommes} za jeho přísežné a strážce; ti složí před pařížským prévôtem {prevost de Paris} přísahu, že budou dobře, poctivě a pečlivě střežit výše řečené řemeslo a obchod a všechny výše obsažené články a že budou podávat svá hlášení a zprávy řečenému pařížskému prévôtovi nebo královskému prokurátorovi {procureur du Roy} o všech přestupcích {mesprentures}, které zjistí; po dobu, kdy budou přísežnými řemesla, budou osvobozeni od noční stráže {guet}.
+- typ: odstavec
+  de: |-
+    19. Item, que tous ceulx dudit mestier et marchandises qui auront soixante ans d'aage ne paieront point de guet, ne ceulx à qui leurs femmes gisent d'enffans, tant comme elles gisent; lesquels seront tenuz de le faire sçavoir à ceulx qui seront establiz à livrer ledit guet.
+  cs: |-
+    19. Dále, všichni z řečeného řemesla a obchodu, kterým bude šedesát let, nebudou povinni noční stráží, ani ti, jejichž ženy leží v šestinedělí, dokud leží; ti jsou povinni oznámit to těm, kdo budou ustanoveni k rozvrhování řečené stráže.
+- typ: odstavec
+  de: |-
+    20. Tous lesquels poins et articles dessus declairez, et chascun d'iceulx, chacun qui en icelluy mestier et marchandise vouldra entrer, ou d'iceulx s'en entremectra, sera tenu de jurer sur l'Evangile ez mains des jurez qui pour l'année seront tenuz garder et observer, tant comme d'iceulx il s'en entremectra, sans enfraindre ne aller ou venir à l'encontre en aucune manière, sur les peines dessusdites. Tous lesquels poins et articles après ce que les dessus nommez et chascun d'eulx nous ont esté tesmoignez par leurs seremens faits solempnellement aux sains Euvangiles de Dieu estre bons et prouffitables, pour le bien et utillité de la chose publicque et dudit mestier et marchandise, nous avons voulu, declairé et ordonné..... En tesmoing de ce, nous avons fait mectre à ces presentes le scel de ladite prevosté de Paris. Ce fut fait le jeudy quatriesme jour de mars, l'an de grace mil troys cens quatre vingts et quinze.
+  cs: |-
+    20. Všechny tyto výše vyhlášené body a články, každý z nich, je povinen každý, kdo bude chtít do tohoto řemesla a obchodu vstoupit nebo se jimi zabývat, odpřisáhnout na evangelium do rukou přísežných, kteří budou pro ten rok [v úřadě], že je bude zachovávat a dodržovat, dokud se jimi bude zabývat, a nebude je porušovat ani jakkoli proti nim jednat, pod výše řečenými tresty. Poté co nám výše jmenovaní, každý z nich, svými přísahami slavnostně složenými na svatá Boží evangelia dosvědčili, že všechny tyto body a články jsou dobré a prospěšné pro dobro a užitek obce {chose publicque} i řečeného řemesla a obchodu, chtěli jsme, vyhlásili a nařídili jsme… Na svědectví toho jsme dali k tomuto listu připojit pečeť řečeného pařížského prévôtství. Stalo se ve čtvrtek čtvrtého dne měsíce března léta Páně tisícího třístého devadesátého pátého.[^2]
+poznamky:
+- n: 1
+  text: 'Vady plátna: rompue = přetržené (s přetrženými nitěmi), tirée = natahované (za mokra vytažené do délky, po vyprání se srazí), appointée = sešívané či sepjaté (složené kusy spojené stehy nebo špendlíky, takže vady a nestejná šíře nejsou při prodeji vidět). Takové zboží patřilo k vetešnictví.'
+- n: 2
+  text: Rok 1395 podle starého stylu (rok začínal Velikonocemi), tj. 4. března 1396 podle nového stylu; tak listinu datuje editor.

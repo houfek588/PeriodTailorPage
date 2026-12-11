@@ -1,0 +1,37 @@
+id: 083
+list: '83'
+strana: recto
+sken: 109
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: 3. Item, que le cordier ne pourra tenir ne avoir que ung apprenty à une fois et à quatre ans, et non à moins de tems; fors tant que quant l'apprenty aura servy, le maistre en pourra reprendre ung autre nouvel avecques le premier, affin que quant le premier se partira de son maistre et aura parfait ses quatre ans, le second saiche aucune chose pour servir son maistre; et seront tenuz les apprentis de paier au Roy cinq solz d'entrée et, à la fin de leur apprentissage, cinq sols aux jurez.
+  cs: 3. Dále, že provazník {cordier} smí držet a mít jen jednoho učně {apprenty} najednou, a to na čtyři roky a ne na kratší dobu; s tou výjimkou, že když učeň [část doby] odslouží, může si mistr {maistre} vedle prvního vzít ještě jiného, nového, aby až první od svého mistra odejde a dokončí své čtyři roky, druhý už něco uměl a mohl mistrovi sloužit; a učni budou povinni zaplatit králi pět sou {solz} vstupného a na konci svého učení {apprentissage} pět sou přísežným {jurez}.
+- typ: odstavec
+  de: 4. Item, que aucun cordier d'icelle Ville et banlieue de Paris ne puisse ouvrer à jour de feste que commun de ville foire, sur peine de cinq solz d'amende, les deux parts au Roy et aux jurez dudit mestier le demeurant.
+  cs: 4. Dále, že žádný provazník z tohoto města a předměstí Paříže nesmí pracovat ve sváteční den, který obec obecně světí, pod pokutou {amende} pěti sou, dvě části králi a zbytek přísežným řečeného řemesla {mestier}.
+- typ: odstavec
+  de: 5. Item, que aucun cordier ne face ouvrage de piez de chanvrières(1), car ils ne valent riens et sont trop courts, et si est le peuple deçeu, sur peine de cinq solz, les deux parts comme dessus et la tierce auxdiz jurez.
+  cs: 5. Dále, že žádný provazník nesmí vyrábět zboží z takzvaných „piez de chanvrières“(1), neboť za nic nestojí a jsou příliš krátké, a lid je tím klamán, pod pokutou pěti sou, dvě části jako výše a třetí řečeným přísežným.[^1]
+- typ: odstavec
+  de: 6. Item, que aucun dudit mestier ne face faire ouvrage d'icellui mestier qu'il ne soit bon et souffisant, et de bonne moison, c'est à savoir, traiz à charete filez et traiz à charrue à douze fils, licols et chevestres à huict fils, et tous les autres ouvrages à l'equipollent et equivallent, sur la peine de cinq sols à appliquer comme dessus.
+  cs: 6. Dále, že nikdo z řečeného řemesla nesmí dát zhotovit výrobek tohoto řemesla, který by nebyl dobrý, náležitý a správné míry {moison}, totiž postraňky k vozu ze spředené příze a postraňky k pluhu o dvanácti pramenech {fils}, ohlávky {licols} a náhlavky {chevestres} o osmi pramenech, a všechny ostatní výrobky v témž poměru a obdobně, pod pokutou pěti sou, jež se rozdělí jako výše.
+- typ: odstavec
+  de: 7. Item, qu'aucun ne face ouvrage à eaue, où il y ait chanvre mouillié ou ressuyé, et qu'il n'y soit autel dessus comme dessoubz, et dedens comme dehors, sur peine de perdre l'ouvrage et l'amende de dix sols, les deux parts comme dessus et le revenant auxdits jurez.
+  cs: 7. Dále, že nikdo nesmí vyrábět „vodní výrobky“ {ouvrage à eaue}, v nichž by bylo namočené nebo [znovu] oschlé konopí, ani takové, které by nebyly nahoře stejné jako dole a uvnitř stejné jako navrchu, pod trestem ztráty výrobku a pokuty deseti sou, dvě části jako výše a zbytek řečeným přísežným.
+- typ: odstavec
+  de: 8. Item, que aucun ne face licol de poil où il n'ait du fil de chanvre, car il en vault mieulx, s'il n'en est requiz, sur la peine de cinq sols d'amende à appliquer comme dessus.
+  cs: 8. Dále, že nikdo nesmí vyrábět ohlávku ze srsti, v níž by nebyla konopná nit, neboť je pak lepší, ledaže by o to [kupující] žádal, pod pokutou pěti sou, jež se rozdělí jako výše.
+- typ: odstavec
+  de: 9. Item, que aucun forain ou autre n'apporte ou admeine à Paris denrées quelconques appartenant oudit mestier, se il ne les descend premièrement en la halle ou place à ce ordonnée, ne que il la puisse vendre ou exposer en vente jusques à ce que par les jurez dudit mestier elles aient esté visitées, sur peine de perdre les denrées et de cinq sols d'amende, les deux parts comme dessus et la tierce aux jurez.
+  cs: 9. Dále, že žádný přespolní {forain} ani nikdo jiný nesmí přinést nebo přivézt do Paříže jakékoli zboží náležející k řečenému řemeslu, aniž je nejprve složí v tržnici {halle} nebo na místě k tomu určeném, a že je nesmí prodávat ani vystavovat k prodeji, dokud je přísežní řečeného řemesla neprohlédnou {visitées}, pod trestem ztráty zboží a pokuty pěti sou, dvě části jako výše a třetí přísežným.
+- typ: odstavec
+  de: 10. Item, que aucun cordier ne puisse ouvrer de nuit oudit mestier, pour la deception que l'en y pourroit commectre et pour la veue qui n'en est pas si certaine
+  cs: 10. Dále, že žádný provazník nesmí v řečeném řemesle pracovat v noci, pro podvod, jehož by se při tom mohl dopustit, a protože zrak není [v noci] tak jistý
+- typ: odstavec
+  de: '(1) Autre jugement sur le même objet : 1371, 12 avril. — Sentence du Châtelet « sur ce que les jurez du mestier des cordiers avoient pris, en visitant plusieurs pièces de cordes appelez piez de chanvre, sur aucuns desdits cordiers, lequel ouvrage estoit faus et mauvais.... veus les registres dudit mestier et veues lesdites cordes et tout consideré, avons condempné lesdites cordes à ardoir comme fausses et mauvaises et eulx à payer l''amende le Roy; et que toutes cordes soient auteles dedans comme dehors, sans y mectre aucun fardement..... Fait le samedi après Pasques, l''an mil trois cens soissante et onze. » (Ms. Châtelet, KK, 1336, fol. 82. — Coll. Lam., t. II, fol. 440.)'
+  cs: '(1) Jiný rozsudek v téže věci: 1371, 12. dubna. — Rozsudek Châteletu „o tom, že přísežní řemesla provazníků zabavili při prohlídce u některých z řečených provazníků několik kusů provazů zvaných piez de chanvre, kterýžto výrobek byl falešný a špatný…. shlédnuvše rejstříky řečeného řemesla a prohlédnuvše řečené provazy a vše uváživše, odsoudili jsme řečené provazy ke spálení jako falešné a špatné a je k zaplacení pokuty králi; a [nařizujeme], aby všechny provazy byly uvnitř stejné jako navrchu, bez jakéhokoli zakrývání….. Dáno v sobotu po Velikonocích léta tisícího třístého sedmdesátého prvního.“ (Ms. Châtelet, KK, 1336, fol. 82. — Coll. Lam., t. II, fol. 440.)'
+poznamky:
+- n: 1
+  text: '„Piez de chanvrières“ (v pozn. 1 „piez de chanvre“) – doslova „konopné nožky“; zřejmě provazy stáčené z krátkých, méněcenných kusů konopí, které se snadno trhaly. Přesný význam termínu není jistý, proto je ponechán v originále.'

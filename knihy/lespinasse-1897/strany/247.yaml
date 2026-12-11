@@ -1,0 +1,70 @@
+id: '247'
+list: '247'
+strana: recto
+sken: 273
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    les bones gens; ainçois demeurt la laine de telle couleur comme elle vient des bestes; ou se elle n'est tainte de bone couleur vive et loyal, qui ne se puisse destaindre, et autrement elle seroit arsse.
+  cs: |-
+    dobré lidi; nýbrž ať vlna zůstane v takové barvě, v jaké pochází od zvířat, anebo ať je obarvena dobrou, živou a poctivou barvou, která nepouští; jinak bude spálena.
+- typ: odstavec
+  de: |-
+    16. Quiconques mesprendra aux poins et articles dessusdiz, il paiera l'amende dessusdicte.
+  cs: |-
+    16. Kdo se proviní proti výše uvedeným bodům a článkům {articles}, zaplatí výše uvedenou pokutu {amende}.
+- typ: odstavec
+  de: |-
+    Si donnons en mandement..... Donné à Paris, ou moys de fevrier, l'an de grace mil trois cens soissante six et de nostre regne le tiers(1).
+  cs: |-
+    Pročež nařizujeme… Dáno v Paříži v měsíci únoru léta Páně tisícího třístého šedesátého šestého a našeho panování třetího(1).[^1]
+- typ: nadpis
+  uroven: 2
+  de: II. 1479, 10 mars.
+  cs: II. 1479, 10. března.
+- typ: odstavec
+  de: |-
+    Sentence du prévôt de Paris augmentant les amendes des bonnetiers aumussiers.
+  cs: |-
+    Rozhodnutí {sentence} pařížského prévôta {prévôt de Paris}, kterým se zvyšují pokuty čepičářů-almuciářů {bonnetiers aumussiers}.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre jaune petit, Y 5, fol. 173 v°; — Livre vert neuf, Y 6¹, fol. 24. Coll. Lamoignon, t. IV, fol. 714.
+  cs: |-
+    Arch. nat., Livre jaune petit, Y 5, fol. 173 v°; — Livre vert neuf, Y 6¹, fol. 24. Coll. Lamoignon, t. IV, fol. 714.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces presentes lettres verront, Jacques d'Estouteville..... Avons consenty et accordé que pour les causes desusdites au lieu desdiz cent solz parisis d'amende, soient et seront mises lesdites peines qui s'ensuivent, c'est assavoir, que se aucun maistre bonnetier à Paris fait ou fait faire bonnets et aumuses qui ne soient d'aussy bonne laine dedans comme dehors, il l'amendera de vint livres parisis pour la première fois, pour la seconde quarante livres parisis et pour la tierce seront privés dudit mestier. Et les jurés
+  cs: |-
+    Všem, kdo tento list uvidí, Jacques d'Estouteville… Svolili jsme a povolili, aby z výše uvedených důvodů byly místo řečené pokuty sto pařížských sou {solz parisis} ukládány tyto tresty: totiž zhotoví-li nebo dá-li zhotovit některý čepičářský mistr {maistre bonnetier} v Paříži čepice {bonnets} a almucie {aumuses}, které nejsou uvnitř z tak dobré vlny jako navrchu, zaplatí poprvé pokutu dvacet pařížských liber {livres parisis}, podruhé čtyřicet pařížských liber a potřetí budou [provinilci] zbaveni řečeného řemesla {mestier}. A přísežní {jurés}
+- typ: odstavec
+  de: |-
+    (1) 1380, février. — Lettres patentes de Charles VI, confirmant les statuts des bonnetiers et les lettres de 1366. (Coll. Lamoignon, t. II, fol. 611. — Ord. des Rois de France, t. VI, p. 559.)
+  cs: |-
+    (1) 1380, únor. — Patentní listina {lettres patentes} Karla VI., kterou se potvrzují stanovy {statuts} čepičářů a listina z roku 1366. (Coll. Lamoignon, t. II, fol. 611. — Ord. des Rois de France, t. VI, p. 559.)
+- typ: odstavec
+  de: |-
+    1467, 7 décembre. — Arrêt qui défend aux bonnetiers, mitainiers, aumussiers et chapeliers de visiter les objets de leur métier venus du dehors pour le compte des merciers, mais seulement ceux fabriqués dans Paris. (Arch. nat., Livre rouge neuf, Y 6⁴, fol. 37 v°. — Coll. Lamoignon, t. IV, fol. 562.)
+  cs: |-
+    1467, 7. prosince. — Nález {arrêt}, který čepičářům, palčákářům {mitainiers}, almuciářům a kloboučníkům {chapeliers} zakazuje prohlížet výrobky jejich řemesla přivezené zvenčí na účet kramářů {merciers} a dovoluje jim prohlížet jen výrobky zhotovené v Paříži. (Arch. nat., Livre rouge neuf, Y 6⁴, fol. 37 v°. — Coll. Lamoignon, t. IV, fol. 562.)
+- typ: odstavec
+  de: |-
+    1469, 29 janvier. — Sentence du Châtelet qui fait défenses aux bonnetiers de faire ni vendre des bonnets de deux laines. (Arch. nat., Y 3, fol. 68 v°. — Coll. Lamoignon, t. IV, fol. 582.)
+  cs: |-
+    1469, 29. ledna. — Rozhodnutí Châteletu, které čepičářům zakazuje vyrábět a prodávat čepice ze dvou druhů vlny. (Arch. nat., Y 3, fol. 68 v°. — Coll. Lamoignon, t. IV, fol. 582.)
+- typ: odstavec
+  de: |-
+    1473, 24 mars. — Arrêt du Parlement sur la dépense des chefs-d'œuvre des bonnetiers :
+  cs: |-
+    1473, 24. března. — Nález parlamentu {arrêt du Parlement} o nákladech na mistrovské kusy {chefs-d'œuvre} čepičářů:
+- typ: odstavec
+  de: |-
+    «..... Deffendons aux jurez bonnetiers que doresenavant ils ne facent faire à ceulx dudit mestier qui leur requerront chef d'euvre despences extraordinaires et deraisonnables pour leur bailler chef d'euvre et pour les recevoir à la maistrise dudit mestier; et mesmement que pour le disner ou despence d'icellui que lesdits nouveaulx maistres dudit mestier feront ou vouldront faire après leur reception à ladicte maistrise, que lesdiz jurez et maistres dudit mestier ne les contraingnent ou puissent contraindre de despendre ou frayer pour ledict disner oultre la somme de huit livres parisis tout au plus; et oultre disons que lesdiz jurez ne pourront d'uy en avant bailler à faire à ceulx qui vouldront estre reçeuz et passez maistres dudit mestier chef d'euvre qui vaille et leur couste plus que la somme de quatre livres parisis, lequel chef d'euvre sera de bonnets, aumusses ou autres denrées et marchandises dudit mestier dont en usera et qui auront cours au tems que se fera ledit chef d'euvre, et non d'autres choses ou denrées d'icellui mestier non ayans cours. (Arch. nat., Y 3, fol. 68. — Coll. Lamoignon, t. IV, fol. 603.)
+  cs: |-
+    „… Zakazujeme přísežným čepičářům, aby napříště od těch z řečeného řemesla, kteří je požádají o mistrovský kus, nežádali mimořádné a nepřiměřené výdaje za to, že jim mistrovský kus zadají a přijmou je k mistrovskému právu {maistrise} řečeného řemesla; a zvláště aby řečení přísežní a mistři řemesla nenutili ani nesměli nutit nové mistry řečeného řemesla vydat či vynaložit na hostinu, kterou po svém přijetí k řečenému mistrovskému právu vystrojí nebo budou chtít vystrojit, anebo na náklady s ní spojené, víc než nanejvýš osm pařížských liber; a dále pravíme, že řečení přísežní nesmějí ode dneška zadávat těm, kdo budou chtít být přijati a uznáni za mistry řečeného řemesla, mistrovský kus, který by měl větší cenu a stál je víc než čtyři pařížské libry; tento mistrovský kus bude z čepic, almucií nebo jiného zboží a výrobků řečeného řemesla, jichž se užívá a které budou v oběhu v době, kdy se bude mistrovský kus zhotovovat, a ne z jiných věcí či zboží téhož řemesla, které se už nenosí. (Arch. nat., Y 3, fol. 68. — Coll. Lamoignon, t. IV, fol. 603.)
+poznamky:
+- n: 1
+  text: Únor 1366 podle tehdejšího letopočtu, který začínal rok o Velikonocích, odpovídá únoru 1367 podle dnešního počítání (třetí rok vlády Karla V., korunovaného 1364); proto editor listinu datuje rokem 1367 a v poznámce mluví o „listině z roku 1366“.

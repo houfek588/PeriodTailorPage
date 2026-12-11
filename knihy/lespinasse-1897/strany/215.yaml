@@ -1,0 +1,63 @@
+id: '215'
+list: '215'
+strana: recto
+sken: 241
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    marchandises, soit de soye, drapperie ou aultres que bon leur semblera, à la pièce ou aultrement, pour en travailler et employer en leurdict art et mestier.
+  cs: |-
+    zboží, ať hedvábí {soye}, sukna {drapperie} nebo jiné, jak uznají za dobré, v celých kusech {à la pièce} nebo jinak, aby je zpracovávali a užívali ve svém řečeném umění a řemesle {mestier}.
+- typ: odstavec
+  de: |-
+    8. Ausquelz ouvrages et habits seront tenuz lesdictz maistres emploier de bonnes et loyalles estoffes, sans fraude, tant pour les doublures, fournitures et garnitures que pour les dessus, sans qu'il leur soit loisible d'y mettre de vieilles estoffes, ou qui auroient servi ailleurs, soit au dehors, soit au dedans, à peine à l'encontre de celuy qui commendra, de l'amende de trente sols parisis, et en oultre sera son ouvrage bruslé devant sa maison.
+  cs: |-
+    8. Na tyto výrobky a oděvy {habits} jsou řečení mistři {maistres} povinni užívat dobré a poctivé látky {estoffes} bez podvodu, a to jak na podšívky {doublures}, výplně {fournitures} a vybavení {garnitures},[^1] tak na vrchní díly {dessus}, aniž by do nich směli dávat staré látky nebo látky, které už sloužily jinde, ať zvenčí, nebo uvnitř, pod pokutou {amende} třiceti pařížských sou {sols parisis} pro toho, kdo [tento zákaz] poruší,[^2] a jeho výrobek bude navíc spálen před jeho domem.
+- typ: odstavec
+  de: |-
+    9. Et à fin d'empescher plus facilement telles fraudes, abus et malversation, il y aura quatre maistres jurez et gardes qui seront esleuz et renouvellez par chascun an par la communaulté dudict mestier, lesquels visiteront les habits et ouvrages faicts par ceulx dudict mestier; et feront rapport des fraudes et abus qu'ils auroient trouvez, pour estre proceddé contre les coulpables par les peines et amendes cy dessus(1).
+  cs: |-
+    9. A aby bylo možno takovým podvodům, zlořádům a nepoctivostem snáze zabránit, budou čtyři přísežní mistři a strážci {maistres jurez et gardes}, které bude cech {communaulté} řečeného řemesla každý rok volit a obnovovat; ti budou prohlížet oděvy a výrobky zhotovené příslušníky řečeného řemesla a podávat zprávy o podvodech a zlořádech, které naleznou, aby se proti viníkům postupovalo podle výše uvedených trestů a pokut(1).
+- typ: odstavec
+  de: |-
+    13. Et à ce que lesdictz maistres marchands pourpointiers puissent plus facilement avoir le debit et vente de leurs marchandises et ouvrages, il leur sera loisible d'aller aux foires et y transporter leursditz ouvrages, à la charge neantmoins de les faire prealablement visiter par lesditz jurez pour savoir s'ils sont de la bonté et qualité requise, à peine contre les contrevenans de confiscation de leursdictz ouvrages et oultre d'amende arbitraire.
+  cs: |-
+    13. A aby řečení mistři, kupci-kabátcáři {maistres marchands pourpointiers}, mohli své zboží a výrobky snáze odbývat a prodávat, smějí jezdit na trhy {foires} a vozit tam své řečené výrobky, s povinností dát je však předem prohlédnout řečeným přísežným {jurez}, aby se zjistilo, zda mají požadovanou jakost a kvalitu; proti těm, kdo by tomu jednali, pod trestem zabavení {confiscation} řečených výrobků a navíc libovolné pokuty {amende arbitraire}.
+- typ: odstavec
+  de: |-
+    Louis, par la grace de Dieu, Roy de France et de Navarre..... voulons que lesdits statuts et ordonnances soient doresnavant, par tous lesdictz exposans maistres jurez et gardes dudict mestier de marchandise de pourpointerie et jupponnerie et aultres, inviolablement gardez et observez..... Donné à Paris, au mois de mars, l'an de grace mil six cens quatorze et de nostre regne le quatriesme(2).
+  cs: |-
+    Ludvík, z Boží milosti král Francie a Navarry..... chceme, aby řečené stanovy {statuts} a nařízení {ordonnances} byly napříště všemi řečenými žadateli {exposans}, přísežnými mistry a strážci řečeného řemesla a obchodu kabátcářského a juponářského {pourpointerie et jupponnerie} i jinými neporušitelně zachovávány a dodržovány..... Dáno v Paříži v měsíci březnu léta Páně tisícího šestistého čtrnáctého a našeho panování čtvrtého(2).
+- typ: odstavec
+  de: |-
+    (1) 10. Les jurés saisiront les pourpoints en étoffes neuves chez les fripiers.
+  cs: |-
+    (1) 10. Přísežní budou u vetešníků {fripiers} zabavovat kabátce {pourpoints} z nových látek.
+- typ: odstavec
+  de: |-
+    11. Les forains feront visiter leurs marchandises et subiront la perte et l'amende, s'il y a lieu.
+  cs: |-
+    11. Přespolní {forains} dají své zboží prohlédnout a ponesou případně ztrátu [zboží] a pokutu.
+- typ: odstavec
+  de: |-
+    12. Même lorsqu'ils vendent à des pourpointiers de Paris.
+  cs: |-
+    12. Totéž platí, i když prodávají pařížským kabátcářům.
+- typ: odstavec
+  de: |-
+    (2) Registré à Paris, au Parlement, le 17 mars 1614.
+  cs: |-
+    (2) Zapsáno v Paříži v parlamentu 17. března 1614.
+- typ: odstavec
+  de: |-
+    1639, 2 juillet. — Arrêt du Parlement concernant les compagnons pourpointiers : «Ordonne que les jurés pourpointiers ne pourront à l'avenir recevoir aucun maistre dudit mestier qu'il n'ait esté apprenty trois ans entiers en nostre Ville de Paris, par brevet passé devant notaires, duquel il fera apparoir, et servi les maistres dudit mestier de pourpointier par le temps et espace de cinq ans, compris son apprentissage, à peine de nullité des receptions.» (Coll. Lamoignon, t. XI, fol. 1023.)
+  cs: |-
+    1639, 2. července. — Nález parlamentu {arrêt du Parlement} týkající se kabátcářských tovaryšů {compagnons pourpointiers}: „Nařizuje, že přísežní kabátcáři nesmějí napříště přijmout za mistra řečeného řemesla nikoho, kdo by nebyl učněm {apprenty} plné tři roky v našem městě Paříži na základě učební smlouvy {brevet} uzavřené před notáři, kterou předloží, a kdo by nesloužil mistrům řečeného kabátcářského řemesla po dobu pěti let, včetně své učňovské doby {apprentissage}, pod trestem neplatnosti přijetí.“ (Coll. Lamoignon, t. XI, fol. 1023.)
+poznamky:
+- n: 1
+  text: Fournitures – výplně a výztuhy oděvu (vata, plátno, bukram apod.); garnitures – vybavení a ozdoby (knoflíky, prýmky, stuhy, lemy).
+- n: 2
+  text: Tisk má „à l'encontre de celuy qui commendra“; zřejmě tisková chyba za „contreviendra“ (kdo poruší [nařízení]) – překládáme podle smyslu.

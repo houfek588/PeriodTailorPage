@@ -1,0 +1,41 @@
+id: '026'
+list: '26'
+strana: verso
+sken: 52
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    auront achevé leur temps à quoy ils seront obligés, seront reçeus maistres oudit mestier sans faire chef d'euvre, en paiant la somme de soixante solz tournois, à applicquer vingt sols à Nous, vint sols aux jurez, sans autre chose, et les autres vingt sols à la confrairie dudit mestier.
+  cs: |-
+    skončení doby, ke které budou zavázáni, přijati za mistry {maistres} řemesla {mestier} bez zhotovení mistrovského kusu {chef d'euvre}, zaplatí-li částku šedesáti tourských sou {solz tournois}, z čehož dvacet sou připadne Nám, dvacet sou přísežným {jurez}, a nic jiného, a zbylých dvacet sou bratrstvu {confrairie} řemesla.
+- typ: odstavec
+  de: |-
+    3. Item, que doresnavant aucun desdits maistres ne pourront avoir que deux apprentifs à la fois, si ce n'estoit les apprentifs qu'ils ont de pieça pris, auquel cas, si ledit maistre en avoit deja trois ou quatre, il les pourra tenir leur temps, et sera tenu ledit maistre bailler les noms desdits apprentifs en la chambre de nostre dit procureur.
+  cs: |-
+    3. Item, žádný z řečených mistrů nesmí napříště mít více než dva učně {apprentifs} najednou, leda by šlo o učně, které přijal již dříve; má-li v takovém případě mistr již tři nebo čtyři, smí je podržet do konce jejich učební doby a je povinen nahlásit jména těchto učňů v úřadovně {chambre} našeho řečeného prokurátora.
+- typ: odstavec
+  de: |-
+    4. Item, et que doresnavant les maistres dudit mestier prendront les apprentifs à quatre ans et non à moings, et paiera le maistre dudit apprentiz, dedans la huitaine ensuivant de l'obligation, six sols parisis à Nous et quatre sols parisis à ladite confrairie, sur peine, au maistre faisant le contraire, de vint sols parisis d'amende, à appliquer moitié à Nous et l'autre moitié à ladite confrairie et jurez dudit mestier. Et s'il y a enfans nés en loyal mariage, il les pourra tenir avec les apprentifs et leur monstrer et enseigner ledit mestier franchement.
+  cs: |-
+    4. Item, mistři řemesla budou napříště přijímat učně na čtyři roky a ne na méně a mistr takového učně zaplatí do osmi dnů od uzavření učební smlouvy {obligation} šest pařížských sou {sols parisis} Nám a čtyři pařížská sou řečenému bratrstvu; mistr, který učiní opak, zaplatí pokutu {amende} dvaceti pařížských sou, z níž polovina připadne Nám a druhá polovina řečenému bratrstvu a přísežným řemesla. Má-li děti zrozené v řádném manželství, smí je mít u sebe spolu s učni a bezplatně je řemeslu ukazovat a učit.
+- typ: odstavec
+  de: |-
+    5. Item, que doresnavant aucun qui aura esté apprentif et aura appris son mestier en ladite Ville de Paris ne sera reçeu maistre dudit mestier s'il n'a esté ledit temps apprentif et qu'il soit de bonne vye et honneste conversation, et qu'il soit experimenté [à filer et faire tout, tant or, argent que soye] (1), et qu'il face un chef d'oeuvre qui lui sera baillé par les jurés, en l'hostel de l'un d'iceulx, tel qu'il verront estre à faire, par raison, à sçavoir, ou à la marche ou à la tire, et qu'il face son harnois, ou qu'il mecte à point son mestier luy mesme sans qu'aucun y touche, et face sur iceluy deux aulnes de l'ouvrage qui lui sera baillé par iceulx jurez; et si ledit ouvrage est trouvé bon et souffisant et tel rapporté par lesdits jurez à nostre dit prevost de Paris ou à nostre procureur audit Chastellet, il sera reçeu et passé maistre, en paiant huit livres parisis, à appliquer en ceste manière, c'est assavoir, seize sols parisis à Nous, à la confrairie trente deux sols parisis et aux jurés dudit mestier, pour leurs peines et vaccations d'assister et aller voir faire ledit chef d'oeuvre, à chascun d'eux quatre sols parisis, et le reste sera converti pour donner à disner aux jurés et maistres dudit mestier.
+  cs: |-
+    5. Item, nikdo, kdo byl učněm a vyučil se svému řemeslu v řečeném Městě Paříži, nebude napříště přijat za mistra řemesla, nebyl-li učněm po řečenou dobu, není-li dobrého života a počestných mravů, není-li zběhlý [v předení a ve zhotovování všeho, jak ze zlata, stříbra, tak z hedvábí] (1) a nezhotoví-li v domě některého z přísežných mistrovský kus, který mu přísežní zadají podle toho, co uznají za rozumné, totiž buď na šlapadlech, nebo s tahem {à la marche ou à la tire}; musí si sám připravit postroj stavu {harnois} neboli sám seřídit svůj stav {mestier}, aniž by na něj kdo sáhl, a utkat na něm dva lokte {aulnes} práce, kterou mu přísežní zadají; bude-li tato práce shledána dobrou a dostatečnou a podají-li o tom přísežní takovou zprávu našemu řečenému pařížskému prévôtovi nebo našemu prokurátorovi v řečeném Châteletu, bude přijat a povýšen na mistra, zaplatí-li osm pařížských liber {livres parisis}, rozdělených takto: šestnáct pařížských sou Nám, bratrstvu třicet dva pařížská sou a přísežným řemesla za jejich námahu a čas strávený přítomností a dohledem nad zhotovováním mistrovského kusu každému z nich čtyři pařížská sou; zbytek bude vynaložen na hostinu {disner} pro přísežné a mistry řemesla.
+- typ: odstavec
+  de: |-
+    6. Item, si aucuns compaignons venoient de dehors, pour besongner dudit mestier en ladite ville, ils ny pourront besongner que quinze jours s'ils ne font apparoir, par lettres ou tesmoins, du lieu de leur apprentissage en lieu ou ledit mestier est estably; et qu'il soit suffisant, si le compagnon a appris son mestier en lieu auquel ledit mestier n'est juré, et en payant dix sols ou environ, sçavoir, à Nous et à la confrairie dudit mestier, sur peine de vint sols parisis à appliquer moitié à Nous et l'autre moitié aux jurez et confrères dudit mestier.
+  cs: |-
+    6. Item, kdyby přišli tovaryši {compaignons} odjinud, aby v řečeném městě pracovali v řemesle, smějí tu pracovat jen patnáct dní, neprokážou-li listinami nebo svědky, že se učili v místě, kde je řemeslo zřízeno; a [musí být shledán] způsobilým, jestliže se tovaryš vyučil v místě, kde řemeslo není přísežné {juré},[^1] a zaplatí deset sou nebo zhruba tolik, totiž Nám a bratrstvu řemesla, pod pokutou dvaceti pařížských sou, z níž polovina připadne Nám a druhá polovina přísežným a spolubratřím {confrères} řemesla.
+- typ: odstavec
+  de: |-
+    (1) Mots qui manquent à la leçon du Livre gris.
+  cs: |-
+    (1) Slova, která v textu Livre gris chybějí.
+poznamky:
+- n: 1
+  text: '„Métier juré“ = řemeslo organizované v cechu se stanovami a přísežnými, na rozdíl od řemesla volného. Věta je v originále neúplná a nejasná; doplněk v hranatých závorkách vychází ze smyslu (tovaryš z místa bez cechu musí prokázat svou způsobilost).'

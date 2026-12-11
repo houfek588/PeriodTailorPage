@@ -1,0 +1,51 @@
+id: '020'
+list: '20'
+strana: verso
+sken: 46
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: VI. 1475, 20 décembre.
+  cs: VI. 1475, 20. prosince.
+- typ: odstavec
+  de: |-
+    Lettres du prévôt de Paris contenant les statuts des tissutiers, en 21 articles.
+  cs: |-
+    Listina pařížského prévôta obsahující stanovy {statuts} páskařů {tissutiers} o 21 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre jaune petit, Y 5, fol. 54. — Bannières, 1er vol., Y 7, fol. 156 v°. Coll. Lamoignon, t. IV, fol. 658.
+  cs: |-
+    Arch. nat., Livre jaune petit, Y 5, fol. 54. — Bannières, 1er vol., Y 7, fol. 156 v°. Coll. Lamoignon, t. IV, fol. 658.
+- typ: odstavec
+  de: |-
+    A touz ceulx qui ces presentes lettres verront, Robert d'Estouteville..... puis naguères et de nouvel, Jehan Loys, Robert Paillart (1)..... tous ouvriers de faire tixus à Paris..... Comme plusieurs fraudes, abbus, faultes et malices infinies ont esté faites et commises, et pourroient encores estre, tant ez estoffes de soyes dont se font lesdits tixus comme esdis ouvrages..... requerans sur ce, leur voulsissions baillier reigle et ordonnance prouffitable et utile, comme aux autres mestiers de ladite Ville de Paris, selon laquelle ils se puissent doresnavant mieux conduire, ou faict dudit mestier..... Nous, à la requeste des dessus nommez, avons fait, touchant icelui mestier de tixus à Paris, les statuz et ordonnances qui s'ensuivent :
+  cs: |-
+    Všem, kdo tento list uvidí, Robert d'Estouteville … nedávno a nově, Jehan Loys, Robert Paillart (1) … vesměs dělníci {ouvriers}, kteří vyrábějí pásky {tixus} v Paříži … Jelikož bylo spácháno a dopuštěno, a mohlo by se ještě dít, nesčetně podvodů, zlořádů, provinění a zlovolností, jak v hedvábných látkách {estoffes de soyes}, z nichž se řečené pásky dělají, tak v řečených výrobcích … žádajíce o to, abychom jim dali prospěšný a užitečný řád a nařízení, jako jiným řemeslům {mestiers} řečeného Města Paříže, podle něhož by se napříště mohli ve věcech řemesla lépe řídit … My jsme na žádost výše jmenovaných vydali o tomto řemesle pásků v Paříži tyto stanovy a nařízení {ordonnances}:
+- typ: odstavec
+  de: |-
+    1. Et premièrement, que tous les ouvriers et ouvrières qui tiennent ouvrouer à Paris dudit mestier et aussi tous les ouvriers et ouvrières d'icelui mestier qui ne tiennent ouvrouer, dont les noms sont cy dessus declairez, seront reçeuz et passez maistres et maistresses dudit mestier, s'ils le requièrent, par nous ou noz successeurs prevostz de Paris, apellé ad ce le procureur du Roy, nostre sire, oudit Chastellet; et feront le serement de faire bons et loyaulx ouvraiges dudit mestier selon le contenu des ordonnances cy-après contenues; et paieront à leur nouvelle entrée de maistrise, chascun d'eulx, douze sols parisis au Roy seulement.
+  cs: |-
+    1. Předně všichni dělníci a dělnice tohoto řemesla, kteří mají v Paříži dílnu {ouvrouer}, a také všichni dělníci a dělnice téhož řemesla, kteří dílnu nemají a jejichž jména jsou výše uvedena, budou, požádají-li o to, přijati a povýšeni na mistry {maistres} a mistryně {maistresses} řečeného řemesla námi nebo našimi nástupci, pařížskými prévôty {prevostz de Paris}, za přítomnosti k tomu přizvaného prokurátora krále, našeho pána {procureur du Roy}, v řečeném Châteletu; složí přísahu, že budou dělat dobré a poctivé výrobky podle obsahu níže uvedených nařízení; a každý z nich zaplatí při nastoupení do mistrovství {maistrise} pouze dvanáct pařížských sou {sols parisis} králi.
+- typ: odstavec
+  de: |-
+    2. Item, que les aprentilz qui de present sont oudit mestier, après ce que ilz auront achevé leur temps à quoy ilz sont obligez, seront reçeuz maistres oudit mestier sans faire chef-d'oeuvre, en paiant la somme de quarente sols parisis, à appliquer en la manière cy après contenue.
+  cs: |-
+    2. Item, učni {aprentilz}, kteří jsou nyní v řemesle, budou po skončení doby, ke které jsou zavázáni, přijati za mistry řemesla bez zhotovení mistrovského kusu {chef-d'oeuvre}, zaplatí-li částku čtyřiceti pařížských sou, rozdělenou způsobem uvedeným níže.
+- typ: odstavec
+  de: |-
+    3. Item, que doresnavant aucuns desdiz maistres ne pourra avoir que deux apprentilz à la foiz, se ce n'estoient les apprentilz qu'ils ont despieça prins, ouquel cas se le maistre en auroit ja trois ou quatre, ils les pourra tenir leur temps.
+  cs: |-
+    3. Item, žádný z řečených mistrů nesmí napříště mít více než dva učně najednou, leda by šlo o učně, které přijal již dříve; má-li v takovém případě mistr již tři nebo čtyři, smí je podržet do konce jejich učební doby.
+- typ: odstavec
+  de: |-
+    4. Item, et que doresnavant les maistres dudit mestier prendront leurs apprentilz à quatre ans et non plus tost; toutesvoies, se lesdiz aprentilz se vouloient
+  cs: |-
+    4. Item, mistři řemesla budou napříště přijímat své učně na čtyři roky a ne na kratší dobu; kdyby se však řečení učni chtěli
+- typ: odstavec
+  de: |-
+    (1) Ce préambule cite 49 noms de maîtres tissutiers et, en constatant comme dans les autres communautés, le désordre du métier, il dit qu'ils n'ont jamais eu de statuts. Ceux de Boileau, donnés aux tissus de soie et vidimés en 1425, avaient été oubliés. La fin du préambule et les deux premiers articles manquent dans le Livre jaune petit, où un feuillet a été coupé.
+  cs: |-
+    (1) Tato preambule uvádí 49 jmen mistrů páskařů, a když jako u jiných cechů {communautés} konstatuje nepořádky v řemesle {métier}, praví, že nikdy neměli stanovy. Boileauovy stanovy, vydané pro hedvábné pásky a vidimované roku 1425, upadly v zapomnění. Konec preambule a první dva články chybějí v Livre jaune petit, z něhož byl vyříznut jeden list.

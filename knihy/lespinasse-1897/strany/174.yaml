@@ -1,0 +1,50 @@
+id: '174'
+list: '174'
+strana: verso
+sken: 200
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    4. Seront les brevets d'apprentissage passez pardevant deux notaires du Chastelet de Paris, et huitaine après la passation d'iceulx, seront apportez auxdits maistres et gardes en leur bureau, pour estre par eux paraphez et inserez sur le registre desdits apprentissages.
+  cs: |-
+    4. Učební smlouvy {brevets d'apprentissage} se budou uzavírat před dvěma notáři pařížského Châtelet a do týdne po jejich uzavření se předloží řečeným mistrům {maistres} a přísežným {gardes} v jejich úřadovně {bureau}, aby je parafovali a zapsali do knihy učňů.
+- typ: odstavec
+  de: |-
+    5. Les brevets d'apprentissage non registrés seront nuls, et qui aura reçeu l'apprentif et aura manqué de le presenter dans la huitaine, payera la somme de vingt livres à la boeste de la confrairie de Saint Nicolas, sans qu'il puisse estre dechargé de ladite peine, supposé mesme qu'il presentast ledit brevet peu de jours après ladite huitaine.
+  cs: |-
+    5. Nezapsané učební smlouvy budou neplatné, a kdo přijme učně {apprentif} a nepředloží smlouvu do týdne, zaplatí částku dvaceti liber {livres} do pokladnice {boeste} bratrstva {confrairie} svatého Mikuláše, aniž by mohl být tohoto trestu zproštěn, i kdyby řečenou smlouvu předložil jen několik dní po uplynutí řečené lhůty.
+- typ: odstavec
+  de: |-
+    6. Si le dit brevet est presenté et registré dans la huitaine, il vaudra du jour de la date d'iceluy, et s'il est presenté hors ladite huitaine, il n'aura effet que du jour de l'enregistrement; et sera tenu l'apprentif servir en ladite qualité trois ans entiers après l'enregistrement et deux autres années ensuite, comme il est porté au premier article.
+  cs: |-
+    6. Bude-li řečená smlouva předložena a zapsána do týdne, platí ode dne, kterým je datována; bude-li předložena po uplynutí této lhůty, platí teprve ode dne zápisu, a učeň je pak povinen sloužit jako učeň celé tři roky od zápisu a potom další dva roky, jak stanoví první článek.
+- typ: odstavec
+  de: |-
+    7. Les trois ans d'apprentissage estant parachevez, le marchand sera tenu, quinzainne après la fin desdits trois années, rapporter ledit brevet d'apprentissage pour estre dechargé par les maistres et gardes et la decharge registrée; et à faute de ce faire dans ladite quinzaine, le marchand payera la somme de vingt livres, applicable à ladite confrairie de Saint Nicolas, et le temps du service desdites deux années qui doit suivre ledit apprentissage ne commencera à courir que du jour de ladite decharge.
+  cs: |-
+    7. Po dokončení tří let učení {apprentissage} je kupec povinen do čtrnácti dnů po uplynutí těchto tří let předložit řečenou učební smlouvu, aby ji mistři a přísežní kvitovali a kvitance byla zapsána; neučiní-li to v této lhůtě, zaplatí kupec částku dvaceti liber, která připadne řečenému bratrstvu svatého Mikuláše, a doba služby oněch dvou let, které mají po učení následovat, začne běžet teprve ode dne řečené kvitance.
+- typ: odstavec
+  de: |-
+    8. Si l'apprentif sort de la boutique de son maistre avant que les trois années de son apprentissage soient parachevées entièrement, ledit maistre sera tenu, huitaine après ladite sortie, en faire sa declaration au bureau pour estre aussy inserée sur ledit registre, soubz la mesme peine de vingt livres applicable comme dessus.
+  cs: |-
+    8. Odejde-li učeň z krámu svého mistra dříve, než zcela dokončí tři roky učení, je řečený mistr povinen do týdne po jeho odchodu to ohlásit v úřadovně, aby se to rovněž zapsalo do řečené knihy, a to pod stejným trestem dvaceti liber, který připadne jako výše.
+- typ: odstavec
+  de: |-
+    9. Les brevets d'apprentissage pour moindre temps que de trois ans n'auront aucun effet pour entrer dans le corps de la drapperie, et neantmoins les marchands qui auront reçeu des apprentifs sur des brevets de cette qualité ne laisseront de faire registrer lesdits brevets, sous pareille peine de vingt livres applicable à ladite confrairie.
+  cs: |-
+    9. Učební smlouvy na kratší dobu než tři roky nebudou mít žádnou platnost pro vstup do soukenického sboru {corps de la drapperie}; kupci, kteří přijmou učně na smlouvy tohoto druhu, je však přesto musí dát zapsat, pod stejným trestem dvaceti liber, který připadne řečenému bratrstvu.
+- typ: odstavec
+  de: |-
+    10. Tous les marchans dudit corps, quinzaine après la signification qui leur sera faite du present reglement, rapporteront au bureau dudit corps les brevets des apprentissages estant maintenus en leurs boutiques, pour estre veus, paraphez et enregistrés par lesdits maistres et gardes, à peine de vingt livres d'aumosne contre chacun desdits marchands defaillans et de nullité desdits brevets qui ne seront point registrez.
+  cs: |-
+    10. Všichni kupci řečeného sboru předloží do čtrnácti dnů od doby, kdy jim bude toto ustanovení oznámeno, v úřadovně řečeného sboru smlouvy učňů, kteří jsou nyní v jejich krámech, aby je řečení mistři a přísežní prohlédli, parafovali a zapsali; každý kupec, který to zanedbá, zaplatí dvacet liber jako almužnu[^1], a smlouvy, které nebudou zapsány, budou neplatné.
+- typ: odstavec
+  de: |-
+    11. Et neantmoins lesdits brevets estant presentés et registrés dans ladite quinzaine, ils auront effet du jour de la date desdits brevets, et s'ils sont presentés après ladite quinzaine, le temps de l'apprentissage n'aura cours que du temps de l'enregistrement.
+  cs: |-
+    11. Budou-li však řečené smlouvy předloženy a zapsány v této čtrnáctidenní lhůtě, platí ode dne, kterým jsou datovány; budou-li předloženy po jejím uplynutí, poběží doba učení teprve od zápisu.
+poznamky:
+- n: 1
+  text: 'Pokuta „d''aumosne“ – peněžitý trest určený na almužnu, tj. na dobročinné účely bratrstva (pokladnici bratrstva svatého Mikuláše).'

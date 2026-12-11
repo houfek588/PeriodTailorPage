@@ -1,0 +1,66 @@
+id: '300'
+list: '300'
+strana: verso
+sken: 326
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: II. 1659, 16 juin.
+  cs: II. 1659, 16. června.
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 7e vol. de Louis XIV, X1a 8661, fol. 258. — Bannières, 12e vol., Y 16, fol. 190. Coll. Rondonneau, AD, XI, 25. Coll. Lamoignon, t. XIII, fol. 1050. — Coll. Delamare, fr. 21798, fol. 167.
+  cs: |-
+    Arch. nat., Ordonn., 7e vol. de Louis XIV, X1a 8661, fol. 258. — Bannières, 12e vol., Y 16, fol. 190. Coll. Rondonneau, AD, XI, 25. Coll. Lamoignon, t. XIII, fol. 1050. — Coll. Delamare, fr. 21798, fol. 167.
+- typ: odstavec
+  de: Statuts des plumassiers-panachers, en 44 articles, et lettres de Louis XIV qui les confirment.
+  cs: Stanovy {Statuts} péřníků-chocholářů {plumassiers-panachers} o 44 článcích a listina Ludvíka XIV., která je potvrzuje.
+- typ: odstavec
+  de: |-
+    Articles, statutz, ordonnances et reglemens des gardes jurés, anciens bachelliers et marchandz, maistres de la communaulté des plumassiers, panachers, bouquetiers et enjolliveurs de cette Ville, fauxbourgs, banlieue, prevosté et vicomté de Paris, tirez des anciens statutz de ladicte communaulté, accordez par le feu Roy Henry quatriesme de glorieuse memoire, au mois de juillet mil cinq cens quatre vingt dix neuf, registrez au Chastellet de Paris, sur l'advis du procureur de Sa Majesté en icelluy, le huictiesme mars mil six cens ung(1).
+  cs: |-
+    Články, stanovy, nařízení a řády strážců přísežných {gardes jurés}, starých bakalářů {anciens bachelliers} a obchodníků, mistrů cechu {communaulté} péřníků {plumassiers}, chocholářů {panachers}, kytkářů {bouquetiers} a zdobníků {enjolliveurs} tohoto města, předměstí, okolí, prévôtství a vikomtství Paříže, vybrané ze starých stanov řečeného cechu, které udělil zesnulý král Jindřich Čtvrtý slavné paměti v měsíci červenci tisícího pětistého devadesátého devátého a které byly na doporučení prokurátora Jeho Veličenstva při pařížském Châteletu zapsány v témže Châteletu osmého března tisícího šestistého prvního(1).
+- typ: odstavec
+  de: |-
+    5. Les maistres de ladite communaulté pourront faire toutes sortes de pannaches, tant pour la personne de Sa Majesté que des princes du sang, grands seigneurs, gentilshommes et aultres generallement quelconques, comme aussy toutes ouvrages de combatz, ornemens de teste, chappeaux, mascarades, bonnets, tocques, guirlandes et autres gentillesses deppendantes de l'industrie dudict art, pour hommes, femmes et enfans; ensemble tous carrouselle, course de dague, combat de barrières, ballet, panache de lict, esgrettes, cappelinne, bouqués de heron, et toutes aultres sortes de plumes generallement quelconques, et de telle façon et qualité qu'elles puissent estre. Pourront pareillement taindre lesdites plumes en toutes sortes de couleurs et les bouquetz de fleurs pour mectre sur les autels des esglises, sur les buffetz et sur les lictz des personnes de condition, les enrichir et enjoliver d'or et d'argent fin ou faux, à la discretion de ceux qui les commanderont, mesme de telle estoffe et avecq les embellissemens que l'on leur prescrira, sans en pouvoir estre recherchez ny troublez, ainsy qu'il s'est jusques à present praticqué.
+  cs: |-
+    5. Mistři řečeného cechu smějí dělat všechny druhy chocholů {pannaches}, ať pro osobu Jeho Veličenstva, nebo pro knížata královské krve, velmože, šlechtice a vůbec pro kohokoli jiného, jakož i všechny výrobky pro rytířské hry {ouvrages de combatz}, ozdoby hlavy {ornemens de teste}, klobouky, maškary, čepice, barety {tocques}, girlandy a jiné drobné ozdoby {gentillesses}, které náležejí k dovednosti řečeného umění, pro muže, ženy i děti; spolu s tím vše pro karusely {carrouselle}, běh s dýkou {course de dague}, boj u bariér {combat de barrières},[^1] balety, chocholy na lůžka {panache de lict}, egrety {esgrettes}, kapelíny {cappelinne},[^2] volavčí kytice {bouqués de heron} a všechny ostatní druhy peří vůbec, ať jsou jakéhokoli provedení a jakosti. Smějí rovněž barvit řečené peří všemi barvami a kytice z květin, které se dávají na oltáře kostelů, na kredence a na lůžka vznešených osob, bohatě zdobit a vyšperkovat pravým či falešným zlatem a stříbrem podle uvážení těch, kdo si je objednají, i takovým materiálem {estoffe} a s takovými ozdobami, jaké jim budou předepsány, aniž by za to mohli být stíháni nebo obtěžováni, jak se to až dosud praktikovalo.
+- typ: odstavec
+  de: |-
+    6(2). Deffenses seront faictes ausdits maistres d'employer ny adjouster aucunes
+  cs: |-
+    6(2). Řečeným mistrům bude zakázáno používat nebo přidávat jakákoli
+- typ: odstavec
+  de: (1) 1. Ils seront traduits au Châtelet en première instance et au Parlement en appel.
+  cs: (1) 1. Budou souzeni v první instanci v Châteletu a v odvolání u parlamentu.
+- typ: odstavec
+  de: 2. Deux jurés, dont l'un élu tous les ans.
+  cs: 2. Dva přísežní {jurés}, z nichž jeden se volí každý rok.
+- typ: odstavec
+  de: 3. Ils visiteront les chambres et magasins.
+  cs: 3. Budou prohlížet komory a sklady.
+- typ: odstavec
+  de: 4. Les privilégiés seront visités suivant le règlement de 1625.
+  cs: 4. Privilegovaní [řemeslníci] budou prohlíženi podle řádu z roku 1625.
+- typ: odstavec
+  de: (2) 7. La maîtrise ne sera obtenue qu'après six ans d'apprentissage avec brevet passé devant notaire.
+  cs: (2) 7. Mistrovské právo {maîtrise} se získá až po šesti letech učení {apprentissage} s učební smlouvou {brevet} uzavřenou před notářem.
+- typ: odstavec
+  de: 8. L'apprenti payera trois livres à la confrérie, le jour de son obligation.
+  cs: 8. Učeň {apprenti} zaplatí bratrstvu {confrérie} tři libry v den, kdy se zaváže.
+- typ: odstavec
+  de: 9. Le maître pourra prendre un second apprenti après la quatrième année du précédent.
+  cs: 9. Mistr smí přijmout druhého učně po čtvrtém roce učení předchozího.
+- typ: odstavec
+  de: 10. Si l'apprenti s'absente plus d'un mois, il sera déchu de son engagement.
+  cs: 10. Bude-li učeň nepřítomen déle než měsíc, pozbude svého místa.
+- typ: odstavec
+  de: 11. Le maître prendra un autre apprenti en place du fugitif.
+  cs: 11. Mistr přijme místo uprchlého jiného učně.
+poznamky:
+- n: 1
+  text: 'Karusel, běh s dýkou (course de dague, druh běhu k cíli) a boj u bariér (combat de barrière, šermířský souboj pěších rytířů přes dřevěnou přepážku) byly dvorské rytířské hry 16.–17. stol., při nichž účastníci i koně nosili okázalé péřové chocholy.'
+- n: 2
+  text: 'Capeline (cappelinne): dámský klobouk se širokou krempou, zdobený peřím; esgrette (aigrette) = chochol z jemných volavčích per.'

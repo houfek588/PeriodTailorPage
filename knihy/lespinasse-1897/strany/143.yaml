@@ -1,0 +1,47 @@
+id: '143'
+list: '143'
+strana: recto
+sken: 169
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de Paris, laquelle vous plaise adjoindre avecques l'ordenance ancienne de leur mestier enregistré ou Chastellet de Paris, où cas où elle est bonne et juste et au pourfit du Roy, du commun peuple et de euls, et mander au prevost de Paris que luy, de ce souffisament enfourmé, ladicte requeste face tenir et garder par bonnes lettres, si comme de raison sera.
+  cs: |-
+    z Paříže, kterou račte připojit ke starému řádu {ordenance} jejich řemesla {mestier}, zapsanému v pařížském Châteletu, pokud je dobrá, spravedlivá a k prospěchu krále, obecného lidu i jich samých, a nařídit pařížskému prévôtovi, aby ji, jsa o tom dostatečně zpraven, dal dobrým listem dodržovat a zachovávat, jak bude spravedlivé.
+- typ: odstavec
+  de: |-
+    1. Que ils puissent faire draps de vint alnes en seize cens de fines lainnes que peseront cheaus du mestier, avant que il soient parez, chacun trente livres en balence; et drap ou dit compte de grosses laines sans vilain gart qui peseront cheaus du mestier, ainçois que il soient, chascun trente et deux livres en balence; et draps de trame tainte en lainne, en chaienne tainte en fille, ou dit compte, chascun du pois de trente et deux livres, en la manière dessusdicte; et demi draps oudit compte contenans dix alnes et poisens, comme dit est, chascuns la moitié du pois desdictes de vint alnes dessusdiz, desquels draps et demi draps dessusdis, le ros de la laine feust large sept quartiers au moins, sept quartiers et demi au plus, sur paine de cent solz d'amende. Et se aucun des draps ou demi draps dessusdis ne estoient du pois dessusdit, celuy à qui le drap seroit paiast pour chascun drap deux sols d'amende et pour chascun demi drap douze deniers d'amende, et se le drap pesoit une livre moins, si ne paiéroit-il que deux sols d'amende et de moins nient; et se le demi drap pesoit une livre moins de son droit pois, il paieroit deux solz d'amende, et se les draps et demi draps dessusdiz pesoient deux livres ou plus ou moins dudit pois, chascun celuy à qui le drap ou demi drap seroit paiast pour la seconde livre et pour les autres ensuivans deffaillans dudit pois pour chascune livre deux sols d'amende, et ne seroit pas iceluy drap ou demi drap ploié comme les autres bons draps; mais seroit coutelé et ploié tout ouvert sans signer. Et se il advenoit que un tel drap ou demi drap feust trouvez ployez en droit ploy de bon drap, celuy à qui le drap ou demi drap seroit paiast pour chascun diz sols d'amende.
+  cs: |-
+    1. Aby směli dělat sukna {draps} o dvaceti loktech {alnes} v šestnácti stech [nití osnovy] {seize cens}[^1] z jemné vlny, která budou členové řemesla vážit dříve, než jsou upravena {parez}, a každé bude vážit třicet liber na váze; a sukno téhož počtu [nití] z hrubé vlny bez špatného chlupu {vilain gart}, které budou členové řemesla vážit dříve, než jsou [upravena][^2], a každé bude vážit třicet dvě libry na váze; a sukna s útkem {trame} barveným ve vlně a s osnovou {chaienne} barvenou v přízi, téhož počtu, každé o váze třiceti dvou liber, výše uvedeným způsobem; a poloviční sukna {demi draps} téhož počtu o deseti loktech, z nichž každé bude, jak řečeno, vážit polovinu váhy výše uvedených suken o dvaceti loktech; přičemž u výše uvedených suken a polovičních suken bude paprsek {ros}[^3] pro vlnu široký nejméně sedm čtvrtí {quartiers} a nejvýše sedm a půl čtvrti, pod pokutou {amende} sto sou. A kdyby některé z výše uvedených suken nebo polovičních suken nemělo výše uvedenou váhu, zaplatí ten, komu sukno patří, za každé sukno dvě sou pokuty a za každé poloviční sukno dvanáct denárů {deniers} pokuty; a pokud by sukno vážilo o libru méně, zaplatí jen dvě sou pokuty, a za menší rozdíl nic; a pokud by poloviční sukno vážilo o libru méně, než je jeho správná váha, zaplatí dvě sou pokuty; a pokud by výše uvedená sukna a poloviční sukna vážila o dvě libry nebo ještě více méně, než je řečená váha, zaplatí každý, komu sukno nebo poloviční sukno patří, za druhou a za každou další chybějící libru dvě sou pokuty; a takové sukno či poloviční sukno se nesloží jako ostatní dobrá sukna, nýbrž se nařízne nožem {coutelé} a složí zcela rozevřené, bez označení. A kdyby se stalo, že by se takové sukno nebo poloviční sukno našlo složené řádným skladem {droit ploy} dobrého sukna, zaplatí ten, komu sukno nebo poloviční sukno patří, za každé deset sou pokuty.
+- typ: odstavec
+  de: |-
+    2. Item, et petiz draps de toutes laines appelés gaches, de seize alnes, en quinze cent la lizière, deus ros dedans les draps, sur paine de paier pour chascun ros vuit douze deniers d'amende.
+  cs: |-
+    2. Item, a malá sukna ze všech druhů vlny, zvaná gaches[^4], o šestnácti loktech, v patnácti stech [nití] i s okrajem {lizière}, se dvěma paprsky uvnitř sukna, pod pokutou dvanácti denárů za každý prázdný paprsek {ros vuit}.
+- typ: odstavec
+  de: |-
+    3. Item, et draps royés de vint alnes en douze cent, bons, loyaulx et de bonne façon, desquels le ros de la lainne feust large six quartiers justement, sur paine de cinq sols d'amende, et demi draps de dix alnes selonc la manière des draps royés de vint alnes dessusdits.
+  cs: |-
+    3. Item, a pruhovaná sukna {draps royés} o dvaceti loktech ve dvanácti stech [nití], dobrá, poctivá a dobře zpracovaná, u nichž bude paprsek pro vlnu široký přesně šest čtvrtí, pod pokutou pěti sou; a poloviční sukna o deseti loktech podle způsobu výše uvedených pruhovaných suken o dvaceti loktech.
+- typ: odstavec
+  de: |-
+    4. Item, et se les draps et demi draps ne estoient au compte dessusdit, cil à qui le drap ou demi drap seroit, paiast pour chascun ros vuit douze deniers d'amende.
+  cs: |-
+    4. Item, a pokud by sukna a poloviční sukna neměla výše uvedený počet [nití], zaplatí ten, komu sukno nebo poloviční sukno patří, za každý prázdný paprsek dvanáct denárů pokuty.
+- typ: odstavec
+  de: |-
+    5. Item, et paiassent les draps dessusdits le tonlieu du Roy anciennement acoustumé, et les demi draps la moitié du tonlieu, au fuer desdiz draps, si comme est acoustumé à faire.
+  cs: |-
+    5. Item, a ať výše uvedená sukna platí královské clo {tonlieu} odedávna obvyklé a poloviční sukna polovinu cla v poměru k řečeným suknům, jak je zvykem.
+poznamky:
+- n: 1
+  text: „V šestnácti stech“ (en seize cens) – hustota sukna udaná počtem nití osnovy v celé šíři (1600); obdobně dále 1500 a 1200. Alne (aune) = loket.
+- n: 2
+  text: V tisku „ainçois que il soient,“ – sloveso (patrně „parez“, upravena) v textu chybí; doplněno podle předchozí věty.
+- n: 3
+  text: Ros – tkalcovský paprsek (hřeben stavu), jehož šíře určovala šíři sukna; „ros vuit“ (prázdný paprsek) zde označuje zřejmě chybějící skupinu nití v osnově, tj. sukno řidší, než předepisuje počet nití. Quartier = čtvrt lokte.
+- n: 4
+  text: Gaches – druh malého, levného sukna; přesný význam názvu není znám.

@@ -1,0 +1,60 @@
+id: 090
+list: '90'
+strana: verso
+sken: 116
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    11. Item, que aucun ne porra faire cardes, sinon sur bon cuir de veau, sans y point mectre de cuir des traversains du col, ne sur cuir à tasseau, ne cousture, ne sur cuir constellé où il chee plus de trois jambes.
+  cs: |-
+    11. Dále, že nikdo nesmí vyrábět mykadla {cardes} jinak než na dobré telecí kůži, aniž by do nich dával kůži z příčných částí krku, ani na kůži se záplatou {à tasseau} nebo se švem, ani na kůži poškozenou dírkami {constellé}, kde připadá více než tři nožky [zubů].[^1]
+- typ: odstavec
+  de: |-
+    12. Item, que ils ne porront faire cardes sur vielz fustz reparez, mais seront faictes sur neufz fustz bons et souffisans.
+  cs: |-
+    12. Dále, že nesmějí vyrábět mykadla na starých opravených dřevěných deskách {fustz}, nýbrž mykadla budou zhotovena na nových deskách, dobrých a náležitých.
+- typ: odstavec
+  de: |-
+    13. Item, que lesdiz faiseurs de cardes seront tenus doresenavant de faire bonnes cardes et souffisans pour les ouvriers dudict mestier à Paris et pour tous autres du royaume de France, lesquelles seront de bon fil de fer et souffisant et que en chascune carde ait quarante huit dens en la ligne de large et soixante de long du moins; et seront seignées lesdictes cardes des saings desdiz faiseurs de cardes, c'est assavoir, chascune du saing de cellui qui la fera.
+  cs: |-
+    13. Dále, že řečení výrobci mykadel {faiseurs de cardes} budou napříště povinni vyrábět dobrá a náležitá mykadla pro dělníky {ouvriers} řečeného řemesla {mestier} v Paříži i pro všechny ostatní ve Francouzském království; ta budou z dobrého a náležitého železného drátu a v každém mykadle bude alespoň čtyřicet osm zubů v řadě na šířku a šedesát na délku; a řečená mykadla budou označena značkami řečených výrobců mykadel, totiž každé značkou toho, kdo je zhotoví.
+- typ: odstavec
+  de: |-
+    14. Item, que aucun ne pourra comporter ledit ouvrage par la Ville de Paris, ne par les ouvrouoirs, ne vendre lesdictes cardes, se ce n'est en son ouvrouoir ou ès halles, au lieu à ce acoustumé, se elles ne sont vendues ou enconvenancées à marchans forains ou autres, et laquelle chose on puist prouver, se mestier est, sur peine de l'amende de cinq sols dessus diz.
+  cs: |-
+    14. Dále, že nikdo nesmí roznášet řečené výrobky po městě Paříži ani po dílnách {ouvrouoirs} ani prodávat řečená mykadla jinde než ve své dílně nebo v tržnicích {halles} na místě k tomu obvyklém, pokud nejsou prodána nebo smluvena s přespolními obchodníky {marchans forains} či jinými, což musí být možné v případě potřeby prokázat, pod výše řečenou pokutou {amende} pěti sou {sols}.
+- typ: odstavec
+  de: |-
+    15. Item, quiconques mesprendra ès choses dessus dictes ou aucunes d'icelles, il l'amendera au Roy et paiera pour chacune paire de cardes cinq sols, et oultre les cardes qui seront trouvées faulses seront arses par justice devant la maison de cellui qui les aura faictes.
+  cs: |-
+    15. Dále, kdo se proviní ve výše řečených věcech nebo v některé z nich, zaplatí pokutu králi, a to pět sou za každý pár mykadel, a kromě toho budou mykadla shledaná falešnými z rozhodnutí soudu spálena před domem toho, kdo je zhotovil.
+- typ: odstavec
+  de: |-
+    16. Item, que pour ledict mestier garder et governer bien et loyaument au prouffit du Roy et du peuple aura doresenavant deux jurez du mestier desdiz faiseurs de cardes, lesquels y seront miz et establiz par nous ou nos successeurs, prevostz de Paris, toutes foiz que mestier sera, comme l'en a acoustumé à faire ès autres mestiers de ladite Ville de Paris, lesquels jurez auront visitacion sur toutes les cardes qui seront faictes à Paris, et aussy sur les cardes qui seront apportées à Paris pour vendre; et auront, pour leur paine et salaire, la moitié des amendes qui par eulx seront rapportées, et le Roy, nostre Sire, aura l'aultre(1)... Ce fu fait et passé en jugement ou Chastellet de Paris, le lundi vingt huitiesme jour de novembre, l'an de grace mil quatre cent et sept.
+  cs: |-
+    16. Dále, že aby bylo řečené řemeslo dobře a poctivě střeženo a spravováno k prospěchu krále i lidu, budou napříště dva přísežní {jurez} řemesla řečených výrobců mykadel, které do toho dosadíme a ustanovíme my nebo naši nástupci, pařížští prévôti {prevostz de Paris}, kdykoli toho bude třeba, jak se obvykle činí u ostatních řemesel řečeného města Paříže; tito přísežní budou mít právo prohlížet {visitacion} všechna mykadla, která budou zhotovena v Paříži, a také mykadla, která budou do Paříže přivezena na prodej; a za svou námahu a odměnu dostanou polovinu pokut, které oznámí, a král, náš pán, dostane druhou(1)… Stalo se a bylo projednáno na soudě v pařížském Châteletu v pondělí dvacátého osmého dne listopadu léta Páně tisícího čtyřstého sedmého.
+- typ: odstavec
+  de: |-
+    (1) Noms de quinze maîtres cardeurs et certificat de publication au Châtelet, le 13 décembre suivant.
+  cs: |-
+    (1) Jména patnácti mistrů mykačů a osvědčení o vyhlášení v Châteletu 13. prosince téhož roku.
+- typ: odstavec
+  de: |-
+    1499, 30 septembre. — Sentence du Châtelet sur les faiseurs de cardes de laine : « ..... Ordonnons que doresnavant lesdits faiseurs de cardes ne pourront faire aucunes cardes pour les marchans forains et pour porter hors Paris, sinon qu'elles soient de cinquante-sept lignes en long et quarante-six dens en ligne, du moins, et de aussy bon fil de fer et souffisant, et signées et marquées tout ainsi que contenu est esdites ordonnances anciennes dudit mestier, sur peine de vingt sols parisis d'amende à appliquer comme dessus est dit. » (Arch. nat., Livre gris, Y 6³, fol. 4. — Coll. Lamoignon, t. V, fol. 408.)
+  cs: |-
+    1499, 30. září. — Rozhodnutí Châteletu {sentence du Châtelet} o výrobcích mykadel na vlnu: „….. Nařizujeme, že napříště řečení výrobci mykadel nesmějí vyrábět žádná mykadla pro přespolní obchodníky a k vývozu mimo Paříž, nebudou-li mít alespoň padesát sedm řad na délku a čtyřicet šest zubů v řadě a nebudou-li z právě tak dobrého a náležitého železného drátu a podepsána a označena přesně tak, jak je obsaženo v řečených starých nařízeních řečeného řemesla, pod pokutou dvaceti pařížských sou {parisis}, jež se rozdělí, jak je řečeno výše.“ (Arch. nat., Livre gris, Y 6³, fol. 4. — Coll. Lamoignon, t. V, fol. 408.)
+- typ: odstavec
+  de: |-
+    1594, 23 août. — Lettres patentes de Henri IV confirmant purement et simplement les statuts des cardeurs de laines. (Ordonn., 1er vol. de Henri IV, X1a 8641, fol. 316. — Coll. Lamoignon, t. IX, fol. 768.)
+  cs: |-
+    1594, 23. srpna. — Patentní listina {lettres patentes} Jindřicha IV. potvrzující prostě a bez výhrad stanovy {statuts} mykačů vlny {cardeurs de laines}. (Ordonn., 1er vol. de Henri IV, X1a 8641, fol. 316. — Coll. Lamoignon, t. IX, fol. 768.)
+- typ: odstavec
+  de: |-
+    1606, février. — Lettres patentes de Henri IV confirmant les statuts des cardeurs de laines. (Arch. nat., Bannières, 9e vol., Y 13, fol. 111. — Coll. Lamoignon, t. X, fol. 382.)
+  cs: |-
+    1606, únor. — Patentní listina Jindřicha IV. potvrzující stanovy mykačů vlny. (Arch. nat., Bannières, 9e vol., Y 13, fol. 111. — Coll. Lamoignon, t. X, fol. 382.)
+poznamky:
+- n: 1
+  text: 'Smysl článku 11 není zcela jistý. „Traversains du col“ jsou zřejmě příčné (tenké a vrásčité) části kůže z krku zvířete; „cuir à tasseau“ kůže spravovaná podloženou záplatou; „cuir constellé où il chee plus de trois jambes“ patrně kůže posetá vadami (dírkami), kde by do vadného místa připadly víc než tři nožky drátěných zubů. Editor v úvodu (s. 87) shrnuje: kůže „bez švů a bez zářezů“.'

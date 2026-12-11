@@ -1,0 +1,41 @@
+id: '224'
+list: '224'
+strana: verso
+sken: 250
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    les articles cy-après declarés estre gardés et entretenus ainsi et en la manière que les autres ordonnances, status et privilleiges anciens dudit mestier et marchandise :
+  cs: |-
+    aby níže vyhlášené články byly zachovávány a dodržovány stejně a týmž způsobem jako ostatní stará nařízení {ordonnances}, stanovy {status} a výsady řečeného řemesla {mestier} a obchodu:
+- typ: odstavec
+  de: |-
+    1. Pour ce que par les anciennes ordonnances dudit mestier il est deffendu à toutes gens, de quelque estat qu'ilz soient, de ne tenir ouvrouer, s'il na esté apprentiz par temps suffisant, lequel tems n'a esté et n'est aucunement limité, au moyen de quoy se sont par cy devant meuz plusieurs debatz et questions comme encores font de present : pour quoy requièrent que pour ad ce obvier soit par justice prefixé le temps desdits apprentissaiges de deux ans, et que à moins les maistres dudit mestier ne puissent tenir ou prendre apprentiz.
+  cs: |-
+    1. Podle starých nařízení řečeného řemesla je všem lidem, ať jsou jakéhokoli stavu, zakázáno mít dílnu {ouvrouer}, pokud se dostatečnou dobu neučili {apprentiz}; tato doba však nebyla a není nijak vymezena, a proto se kvůli tomu již dříve strhlo mnoho sporů a pří, jako se strhávají i nyní. Žádají tedy, aby tomu bylo předejito tím, že soud stanoví dobu řečeného učení {apprentissaiges} na dva roky, a aby mistři {maistres} řečeného řemesla nesměli držet ani přijímat učně na dobu kratší.
+- typ: odstavec
+  de: |-
+    2. Item, que nul maistre dudit mestier ne puisse avoir ne tenir doresnavant à une foys que deux apprentis, et autmoins de deux ans entiers, comme dit est dessus, depuis la date et jour que le brevet ou obligacion sera passé, sans riens compter du temps precedent ladite date et payé le droit dessus dit.
+  cs: |-
+    2. Item, aby žádný mistr řečeného řemesla nesměl napříště mít ani držet najednou víc než dva učně, a to nejméně na celé dva roky, jak je řečeno výše, počítáno ode dne a data, kdy bude učební smlouva {brevet} či závazek {obligacion} uzavřen, aniž se započte jakákoli doba před tímto datem, a po zaplacení výše řečeného poplatku.
+- typ: odstavec
+  de: |-
+    3. Item, que les maistres dudit mestier seront tenuz porter devers lesdiz jurez les brevets ou obligacions qu'ils auront de leursdits apprentiz, pour les enregistrer par lesdits maistres dedans la huitaine ensuivant qu'ils seront passés, lesquelz jurez seront incontinent tenuz de apporter les noms et seurnoms desdits apprentiz devers le procureur du Roy pour les faire semblablement enregistrer ez registres ordinaires dudit Chastellet, affin que le droit du Roy qui est de huit sols parisis, que doit chacun d'iceulx apprentis, ne soit perdu, ad ce qu'il y ait fraulde, sur peine de cent sols parisis d'amende à applicquer moictié au Roy nostre sire et l'autre à la confrairie.
+  cs: |-
+    3. Item, aby mistři řečeného řemesla byli povinni přinášet řečeným přísežným {jurez} učební smlouvy či závazky, které budou mít se svými řečenými učni, a to do týdne poté, co budou uzavřeny, aby je řečení mistři dali zapsat; tito přísežní pak budou povinni neprodleně donést jména a příjmení řečených učňů královskému prokurátorovi {procureur du Roy}, aby je dal rovněž zapsat do řádných rejstříků řečeného Châteletu, aby nepřišel nazmar královský poplatek osmi sou pařížských {sols parisis}, který každý z těchto učňů odvádí, a aby se tu nedělo podvodu[^1], a to pod pokutou {amende} sto sou pařížských, z níž připadne polovina králi, našemu pánu, a druhá polovina bratrstvu {confrairie}.
+- typ: odstavec
+  de: |-
+    4. Item, s'il advenoit que l'un desdits apprentis se deffouyst d'avec son maistre, et seroit ung mois absent sans retourner en son service, en ce cas, ledit maistre pourra prendre et avoir ung autre apprentis, pourveu que se ledit premier apprentis, qui se sera ainsy absenté et deffouy, retournast par devers sondit maistre, iceluy maistre le pourra mectre avecques unq autre maistre dudit mestier pour parachever sondit apprentissage. Et qui fera le contraire, il payera, pour chacune foys qu'il en sera reprins, soixante sols parisis d'amende à aplicquer moictié au Roy et moictié à la confrairie dudit mestier.
+  cs: |-
+    4. Item, kdyby se stalo, že některý z řečených učňů od svého mistra uteče a zůstane měsíc pryč, aniž se vrátí do jeho služby, smí v tom případě řečený mistr vzít a mít jiného učně; vrátí-li se však onen první učeň, který se takto vzdálil a utekl, ke svému řečenému mistrovi, smí jej tento mistr dát k jinému mistru řečeného řemesla, aby u něho své učení dokončil. Kdo by jednal opačně, zaplatí za každý případ, kdy bude přistižen, pokutu šedesát sou pařížských, z níž připadne polovina králi a polovina bratrstvu řečeného řemesla.
+- typ: odstavec
+  de: |-
+    5. Item, que aucunes femmes veufves, durant leur veufvaige et après le trespas de leurs maris, ne pourront prendre avecques elles aucuns apprentis; mais se elles ont ou auroient ung ou deux apprentiz du vivant de leursdits maris, en ce cas elles les pourront tenir après le trespas d'iceulx maris, tout ainsy qu'ils eussent fait de leur vivant, pourveu que lesdites veufves ne se marient à gens d'autre estat et mestier, lequel cas advenu, elles seront tenues de mectre ez mains desdits jurez d'icelluy mestier le brevet ou obligation desdits apprentiz, pour par iceulx jurez faire parachever auxdits apprentis leur apprentissaige au prouffit de ladite veufve et de ses enffans, s'aucuns elle en a.
+  cs: |-
+    5. Item, aby žádné vdovy za svého vdovství a po skonu svých manželů nesměly brát k sobě žádné učně; mají-li však nebo měly-li by jednoho či dva učně ze života svých řečených manželů, smějí je v tom případě po skonu těchto manželů držet zcela tak, jak by to činili oni za svého života, pokud se tyto vdovy neprovdají za lidi jiného stavu a řemesla. Nastane-li ten případ, budou povinny vložit do rukou řečených přísežných téhož řemesla učební smlouvu či závazek řečených učňů, aby tito přísežní dali řečeným učňům dokončit jejich učení ve prospěch řečené vdovy a jejích dětí, má-li nějaké.
+poznamky:
+- n: 1
+  text: 'Tisk má „ad ce qu’il y ait fraulde“ (doslova „aby byl podvod“); smysl věty i obdobná místa vyžadují zápor („ad ce qu’il n’y ait fraulde“), jde patrně o chybu opisu nebo sazby. Překládáno podle smyslu.'

@@ -1,0 +1,55 @@
+id: '134'
+list: '134'
+strana: verso
+sken: 160
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    autres exerçant le commerce des étoffes étrangères ou parisiennes. L'industrie lyonnaise de la soie agit encore ainsi. Elle confie la matière à l'ouvrier tisserand, qui tisse l'étoffe à son compte.
+  cs: |-
+    druzí provozovali obchod s cizími nebo pařížskými látkami. Lyonský hedvábnický průmysl postupuje dosud stejně: svěřuje surovinu dělníkovi tkadlci {ouvrier tisserand}, který látku tká na svůj účet.
+- typ: odstavec
+  de: |-
+    Les indications de la Taille de Paris de 1292 ne peuvent guère servir que pour les noms de métiers; on y voit figurer 19 drapiers et 82 tisserands(1). En 1351, une requête est faite en vue de rétablir les conditions réglementaires du tissage : nombre de fils, poids de l'étoffe vérifié au poids-le-Roi, qualité, couleur et façon. Les tisserands, foulons et teinturiers déclarent que ce serait l'honneur du métier et le profit du public de revenir aux vrais principes de la fabrication et que, sans renoncer aux anciennes ordonnances, la présente requête ainsi approuvée produira un bon résultat. Les termes sont expressifs; l'intervention de trois métiers se mettant d'accord entre eux est chose rare dans la vie ouvrière, mais il y avait intérêt commun à soutenir la draperie parisienne en présence de l'importation des tissus étrangers. Jusqu'ici les textes n'ont encore rien donné sur la puissante association des marchands drapiers. On observait depuis longtemps les pieux usages de leur confrérie, mais ils n'ont été décrits que par les lettres du roi Jean, de 1362. En voici le résumé : La cotisation était de 1 denier par pièce vendue ou de 8 sols parisis par an, s'il n'y avait pas de vente. Le jour de la fête de la confrérie, premier dimanche après les étrennes, il y avait une immense distribution de vivres. Les pauvres malades de l'Hôtel-Dieu, les femmes en couches, les prisonniers du Châtelet, tous les pauvres mendiants recevaient du pain, du vin et une ration de viande. Quand le pain manquait, on donnait de la monnaie, une maille. Les Hôtels-Dieu de la banlieue étaient compris dans ces largesses, sur leur demande. Les frères Jacobins et Cordeliers chargés de la confrérie recevaient un pain. Le gentilhomme prisonnier au Châtelet avait droit à un beau plat «un double mez». Le Roi lui-même participait à la distribution et prenait «un mez entier». On appelait cela l'aumône de la confrérie des drapiers; c'était un jour de fête et de belles étrennes pour les pauvres de Paris. La confrérie des orfèvres se signalait par de semblables générosités en donnant son aumône de Pâques(2).
+  cs: |-
+    Údaje pařížského soupisu daně {Taille de Paris} z roku 1292 mohou posloužit sotva k něčemu jinému než k názvům řemesel {métiers}; figuruje v něm 19 soukeníků {drapiers} a 82 tkalců {tisserands} (1). Roku 1351 byla podána žádost o obnovení předepsaných podmínek tkaní: počtu nití, váhy látky ověřené na královské váze {poids-le-Roi}, jakosti, barvy a zpracování. Tkalci, valcháři {foulons} a barvíři {teinturiers} prohlašují, že by bylo ke cti řemesla a k užitku veřejnosti vrátit se k pravým zásadám výroby a že tato žádost, bude-li schválena, přinese dobrý výsledek, aniž by se rušila stará nařízení. Slova jsou výmluvná; vystoupení tří řemesel, která se mezi sebou dohodla, je v životě řemeslníků vzácnou věcí, ale tváří v tvář dovozu cizích tkanin bylo společným zájmem podpořit pařížské soukenictví. Až dosud texty neřekly nic o mocném sdružení soukenických kupců {marchands drapiers}. Zbožné zvyklosti jejich bratrstva {confrérie} se zachovávaly odedávna, ale popisuje je teprve listina krále Jana z roku 1362. Zde je jejich shrnutí: Příspěvek činil 1 denár {denier} z každého prodaného kusu [sukna], nebo 8 pařížských sou {sols parisis} ročně, pokud se nic neprodalo. V den svátku bratrstva, první neděli po Novém roce {étrennes}, se konalo nesmírné rozdílení potravin. Chudí nemocní v Hôtel-Dieu, šestinedělky, vězni v Châteletu a všichni chudí žebráci dostávali chléb, víno a příděl masa. Když se chleba nedostávalo, rozdávaly se peníze, po jednom halíři {maille}[^1]. Na vlastní žádost byly do této štědrosti zahrnuty i špitály {Hôtels-Dieu} v pařížském okolí. Bratři dominikáni {Jacobins} a františkáni {Cordeliers}, kteří měli bratrstvo na starosti, dostávali bochník chleba. Šlechtic vězněný v Châteletu měl nárok na pěknou mísu, „dvojitý chod“ {double mez}. Sám král se rozdílení účastnil a bral si „celý chod“ {mez entier}. Říkalo se tomu almužna soukenického bratrstva; byl to pro pařížské chudé den svátku a krásných novoročních darů. Podobnou štědrostí se vyznamenávalo bratrstvo zlatníků, které rozdávalo svou velikonoční almužnu (2).
+- typ: odstavec
+  de: |-
+    Outre ces œuvres de miséricorde exposées dans les douze premiers articles, les drapiers annoncent l'intention de bâtir une chapelle et un hôpital avec constitution de rente perpétuelle.
+  cs: |-
+    Kromě těchto skutků milosrdenství, vyložených v prvních dvanácti článcích, ohlašují soukeníci úmysl postavit kapli a špitál a zřídit pro ně věčnou rentu.
+- typ: odstavec
+  de: |-
+    Les articles passent ensuite à la réglementation des affaires. Les droits du fisc sur la vente des draps en gros sont de 12 deniers par pièce de drap de treize aunes. Il est défendu de couper les pièces, de vendre en chambre ou ailleurs qu'aux halles, de faire commerce entre marchands forains, d'acheter des draps étrangers non conformes à leurs qualités d'origine, des draps trop mouillés ou trop tondus, mal teints ou autrement qu'en vraie graine, d'accorder aux tailleurs ou tondeurs de draps d'autre avantage que le courtage réglementaire, de vendre les jours de fêtes chômées, de décliner les fonctions de maître juré.
+  cs: |-
+    Články pak přecházejí k úpravě obchodu. Královské poplatky z velkoobchodního prodeje suken {draps} činí 12 denárů z kusu sukna o třinácti loktech {aunes}. Zakazuje se kusy dělit, prodávat v soukromé místnosti {en chambre} nebo jinde než v tržnicích {halles}, obchodovat mezi přespolními kupci {marchands forains}, kupovat cizí sukna, která neodpovídají jakosti svého původu, sukna příliš navlhčená nebo příliš postřižená, špatně obarvená nebo obarvená jinak než pravým červcem {vraie graine}[^2], poskytovat krejčím {tailleurs} nebo postřihačům suken {tondeurs de draps} jinou výhodu než předepsanou zprostředkovatelskou odměnu {courtage}, prodávat o zasvěcených svátcích a odmítat úřad přísežného mistra {maître juré}.
+- typ: odstavec
+  de: |-
+    Depuis l'article 37 jusqu'à la fin, ces statuts traitent de la condition des douze courtiers élus par les maîtres drapiers. Ils doivent offrir toute garantie de probité, d'avoir et de capacité. Leur caution à déposer au Châtelet est de 20 marcs d'argent. Ils perçoivent une commission fixe par pièce de drap vendue et doivent s'engager à ne faire aucun commerce pour leur propre compte, à ne point se nuire les uns aux autres et à garder le secret de leur marchand.
+  cs: |-
+    Od článku 37 až do konce pojednávají tyto stanovy {statuts} o postavení dvanácti dohodců {courtiers}[^3], volených mistry soukeníky. Musejí poskytovat veškerou záruku poctivosti, majetku a způsobilosti. Jejich kauce, kterou skládají v Châteletu, činí 20 hřiven {marcs} stříbra. Pobírají pevnou provizi z každého prodaného kusu sukna a musejí se zavázat, že nebudou provozovat žádný obchod na vlastní účet, nebudou si navzájem škodit a zachovají tajemství svého kupce.
+- typ: odstavec
+  de: |-
+    Tels sont les premiers statuts écrits de la fameuse confrérie des drapiers. Ils laissent aux maîtres tisserands les statuts ordinaires traitant des conditions de personnes et du travail, et réservent, pour les règlements de leur confrérie, les actes de charité, les impôts et les fonctions de courtage; aucune des questions de hiérarchie ni d'administration intérieure n'est même touchée. Ce n'était pas un métier, mais un haut commerce semblant consentir à faire partie
+  cs: |-
+    Takové jsou první psané stanovy slavného soukenického bratrstva. Obvyklé stanovy, které upravují postavení osob a práci, ponechávají mistrům tkalcům a pro řády svého bratrstva si vyhrazují skutky lásky k bližnímu, daně a zprostředkovatelskou činnost; otázek hierarchie ani vnitřní správy se vůbec nedotýkají. Nebylo to řemeslo, nýbrž velkoobchod, který jako by svoloval k tomu, aby byl součástí
+- typ: odstavec
+  de: |-
+    (1) L'ordonnance de Jean II, de 1351, cite les drapiers et métiers du vêtement dans le but de fixer le bénéfice de la vente des draps à 2 sols par livre et les diverses conditions imposées aux courtiers. (Métiers de Paris, t. I, p. 23.)
+  cs: |-
+    (1) Nařízení Jana II. z roku 1351 uvádí soukeníky a oděvní řemesla, aby stanovilo zisk z prodeje suken na 2 sou z libry a různé podmínky uložené dohodcům. (Métiers de Paris, t. I, p. 23.)
+- typ: odstavec
+  de: |-
+    (2) Ibid., t. II, p. 12.
+  cs: |-
+    (2) Ibid., t. II, p. 12.
+poznamky:
+- n: 1
+  text: Maille – nejmenší mince, půl denáru.
+- n: 2
+  text: Graine (vraie graine, graine d'écarlate) – kermes, sušené samičky červce dubového (Kermes vermilio), nejdražší středověké červené barvivo; „barvení v pravém červci“ bylo zárukou jakosti šarlatu.
+- n: 3
+  text: Courtier – dohodce, přísežný zprostředkovatel obchodu se suknem mezi kupcem a prodávajícím, placený provizí.

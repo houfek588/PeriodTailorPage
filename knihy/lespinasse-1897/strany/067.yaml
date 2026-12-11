@@ -1,0 +1,67 @@
+id: '067'
+list: '67'
+strana: recto
+sken: 93
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vendues esdites halles plustost ne jusques ad ce qu'elles soient veues et aulnées par les jurez ou l'un d'eulx pour y garder le droit du Roy, sur peine de forfaiture et de l'amende dessusdite.
+  cs: |-
+    v řečených tržnicích {halles} prodají, dokud je přísežní {jurez} nebo jeden z nich neprohlédnou a nepřeměří loktem {aulnées}, aby byla zachována práva krále, pod trestem propadnutí [zboží] {forfaiture} a výše řečené pokuty.
+- typ: odstavec
+  de: |-
+    8. Item, aulcun marchant forain ne pourra vendre ez halles de Paris aucunes toilles à detail, sur peine de forfaiture, pour ce que, s'il estoit permis, le Roy perderoit, en ce que le marchant forain doibt, maille de coustume pour chacune pièce que il vend; et se il detailloit, il seroit quitte pour toute la journée, par paiant maille de coustume.
+  cs: |-
+    8. Dále, žádný přespolní obchodník {marchant forain} nesmí v pařížských tržnicích prodávat plátno {toilles} v drobném, pod trestem propadnutí, protože kdyby to bylo dovoleno, král by přišel o to, co přespolní obchodník platí, totiž o půldenár {maille} cla {coustume} z každého kusu, který prodá; kdyby totiž prodával v drobném, byl by zaplacením jednoho půldenáru cla vyrovnán za celý den.
+- typ: odstavec
+  de: |-
+    9. Item, que colporteurs, colporteresses quelconques, lingères ou aultres, ne puissent vendre aval la Ville de Paris aulcunes toilles neufves, remischefs, pesnes ou aultre linge neuf, ailleurs que ès dites halles de Paris à ce ordonnez, sur peine de quarante sols d'amende pour chascune fois que il en sera reprins, à applicquer comme dessus.
+  cs: |-
+    9. Dále, podomní obchodníci {colporteurs} a podomní obchodnice jakéhokoli druhu, švadleny prádla {lingères} či jiní, nesmějí po městě Paříži prodávat žádné nové plátno, {remischefs}, {pesnes} ani jiné nové prádlo jinde než v řečených pařížských tržnicích, k tomu určených,[^1] pod pokutou {amende} čtyřiceti sou {sols} za každý případ, kdy při tom budou přistiženi; pokuta se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    10. Item, qu'aucun colporteur ou aultre ne vende aval la Ville de Paris ne ailleurs que ez halles de Paris vieil linge avecques neuf, pour ce que il y chiet grant deception et que de neuf la visitation et pugnition appartient au Roy, et du viel au grant chamberier de France, si comme il dit, sur la peyne et à appliquer comme dessus.
+  cs: |-
+    10. Dále, žádný podomní obchodník ani nikdo jiný nesmí po městě Paříži ani jinde než v pařížských tržnicích prodávat staré prádlo spolu s novým, protože se při tom děje velký klam a protože prohlídka {visitation} a trestání u nového [prádla] náleží králi a u starého velkému komorníkovi Francie {grant chamberier de France},[^2] jak on tvrdí; pod trestem a s rozdělením jako výše.
+- typ: odstavec
+  de: |-
+    11. Item, les colporteurs ne se pourront arrester devant les estaulx aux estaliers ez halles de Paris, mais passer et repasser y pourront, sur peyne de cinq sols parisis à applicquer comme dessus, pour chascune foys qu'ils en seront reprins.
+  cs: |-
+    11. Dále, podomní obchodníci se nesmějí zastavovat před stánky {estaulx} stánkařů v pařížských tržnicích, ale smějí tudy procházet tam a zpět, pod pokutou pěti pařížských sou {sols parisis}, jež se rozdělí jako výše, za každý případ, kdy při tom budou přistiženi.
+- typ: odstavec
+  de: |-
+    12. Item, les detailleurs de Paris ou de hors ne doibvent rien des coustumes de touailles ouvrées, nappes, treilliz, sacz, tant de vendre comme d'achapter.
+  cs: |-
+    12. Dále, drobní prodejci {detailleurs} z Paříže i odjinud neplatí žádné clo z vzorovaných ručníků {touailles ouvrées}, ubrusů, hrubého plátna {treilliz} a pytlů, ať je prodávají, nebo kupují.
+- typ: odstavec
+  de: |-
+    13. Item, les canevaciers colporteurs ou aultres ne vendront les jours de festes que commun de Ville foire, se les halles de Paris ne sont ouvertes, et que les autres marchands vendent publiquement à huys ouverts et à jour de samedy, sur peyne de dix sols parisis d'amende à applicquer comme dessus.
+  cs: |-
+    13. Dále, obchodníci s kanavou {canevaciers}, podomní obchodníci ani jiní nebudou prodávat ve sváteční dny, které obec města světí,[^3] ledaže by pařížské tržnice byly otevřené a ostatní obchodníci prodávali veřejně při otevřených dveřích a jako v sobotu, pod pokutou deseti pařížských sou, jež se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    14. Item, que nulz marchans de quelque pays qu'ils soient, depuis qu'ils seront partis de leurs pays pour amener à Paris leurs denrées, ne soient si hardis de les descendre ne vendre ailleurs que ez dites halles, sur la peyne dessusdite.
+  cs: |-
+    14. Dále, žádní obchodníci, ať jsou z kterékoli země, poté co vyjedou ze své země, aby do Paříže přivezli své zboží, se nesmějí opovážit je složit nebo prodávat jinde než v řečených tržnicích, pod výše řečeným trestem.
+- typ: odstavec
+  de: |-
+    15. Item, que aucuns canevacier ou autres ne pourra estre marchant du mestier et aulneur ensemble, ne le courratier courratier et aulneur ensemble, ne les ungs s'entremectre en aulcune manière du mestier ou office de l'aultre, sur peyne d'estre privez et deboutez du mestier et de les amander au Roy.
+  cs: |-
+    15. Dále, žádný obchodník s kanavou ani nikdo jiný nesmí být zároveň obchodníkem v řemesle {mestier} a měřičem {aulneur}, ani dohodce {courratier} zároveň dohodcem a měřičem,[^4] ani se jeden jakkoli plést do řemesla nebo úřadu druhého, pod trestem, že budou zbaveni řemesla a z něho vyloučeni a zaplatí za to králi pokutu.
+- typ: odstavec
+  de: |-
+    16. Item, que audit mestier et marchandise aura quatre jurez aulneurs, lesquels le prevost de Paris mectra et ostera à sa volunté, qui jureront bien loyaulment et dilligemment aulner les toilles vendues et acheptées, ez halles de Paris et non ailleurs, tant pour les marchans forains que pour les achepteurs, sur peyne de quarante sols parisis à applicquer comme dessus; lesquels auront de
+  cs: |-
+    16. Dále, v řečeném řemesle a obchodě budou čtyři přísežní měřiči {jurez aulneurs}, které pařížský prévôt {prevost de Paris} bude ustanovovat a odvolávat podle své vůle a kteří odpřisáhnou, že budou dobře, poctivě a pečlivě měřit loktem plátno prodané a koupené v pařížských tržnicích, a nikde jinde, jak pro přespolní obchodníky, tak pro kupce, pod pokutou čtyřiceti pařížských sou, jež se rozdělí jako výše; tito budou dostávat od
+poznamky:
+- n: 1
+  text: 'Remischefs, pesnes – význam nejistý (výrazy nejsou v běžných slovnících staré francouzštiny doloženy v této podobě). Remischef snad souvisí s „couvrechef“ (šátek, pokrývka hlavy) a pesnes s „penne“ (okraj, třásně, konce osnovy), tedy drobné lněné zboží; v překladu ponechány v původní podobě. Stanovy z roku 1594 a 1645 je již neuvádějí.'
+- n: 2
+  text: Velký komorník Francie (grand chambrier) – korunní hodnostář, jemuž až do 16. století příslušela pravomoc nad vetešníky (fripiers) a obchodem se starým šatstvem a prádlem; proto prohlídka starého prádla nenáležela králi (prévôtovi), nýbrž jemu.
+- n: 3
+  text: '„Les jours de festes que commun de Ville foire“ – foire zde od starofrancouzského „forier, férier“ = světit, zachovávat svátek (ne „trh, jarmark“); jde o svátky, které celé město zachovává jako dny pracovního klidu. Závěr věty („et à jour de samedy“) je nejasný; překlad se drží doslovného znění.'
+- n: 4
+  text: Zdvojené „le courratier courratier“ je v tisku (zřejmě chyba opisu za „le courratier marchant“ nebo prosté zdvojení); ponecháno, překlad podle smyslu.

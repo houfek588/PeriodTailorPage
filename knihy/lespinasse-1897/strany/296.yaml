@@ -1,0 +1,49 @@
+id: '296'
+list: '296'
+strana: verso
+sken: 322
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XIX. PLUMASSIÈRES.
+  cs: TITUL XIX. PÉŘNICE.
+- typ: odstavec
+  de: |-
+    D'azur à une aigrette d'argent, accompagnée de trois plumes, ou panaches d'or, posées en pairle, apointées les bouts en dehors(1).
+  cs: |-
+    V modrém štítě stříbrná egreta {aigrette}, provázená třemi zlatými pery čili chocholy {panaches}, rozloženými do vidlice, brky ke středu a konci ven(1).[^1]
+- typ: odstavec
+  de: |-
+    Les coiffures de luxe au moyen âge occupaient trois petits métiers de femmes : les chapelières de fleurs et de roses, pour les fêtes mondaines et les cérémonies de l'église, transformées plus tard en bouquetières; les chapelières de paon, appelées aussi orières, qui ornaient les coiffures de plumes, de perles et d'or; les mercières, qui ornaient les chapeaux des broderies les plus merveilleuses(1).
+  cs: |-
+    Luxusní ozdoby hlavy zaměstnávaly ve středověku tři drobná ženská řemesla {métiers}: věnečnice z květin a růží {chapelières de fleurs et de roses} pro světské slavnosti a církevní obřady, z nichž se později staly kytkářky {bouquetières}; věnečnice z pavích per {chapelières de paon}, zvané také „orières“, které zdobily čelenky a účesy peřím, perlami a zlatem; a kramářky {mercières}, které zdobily klobouky těmi nejpodivuhodnějšími výšivkami(1).[^2]
+- typ: odstavec
+  de: |-
+    Ces artistes peu nombreux n'ont guère laissé de traces dans les documents administratifs. Après leurs statuts d'Étienne Boileau qui les compte parmi les métiers parisiens, il n'y a pas d'autres textes de règlements. La Taille de 1292 cite seulement 4 chapelières de soie et couvrechefs. Si, par hasard, dans les inventaires, on nomme l'ouvrière à propos de l'objet, ce n'est plus un renseignement sur le corps du métier. Il faut aller jusqu'au grand rôle de 1581 pour retrouver la tradition de ces humbles pionniers de la toilette. Dans la liste des métiers de l'époque, nous trouvons ces noms : «plumassiers de panaches dits anciennement chapeliers de paon». Et quelques années après, Henri IV, par ses lettres patentes de juillet 1599, homologue les statuts des plumassiers.
+  cs: |-
+    Tito nepočetní umělci nezanechali v úředních dokumentech téměř žádné stopy. Kromě stanov {statuts} v knize Étienna Boileaua, který je řadí mezi pařížská řemesla, nejsou žádné další texty řádů. Daňový soupis Taille z roku 1292 uvádí jen 4 výrobkyně hedvábných věnečků a pokrývek hlavy {chapelières de soie et couvrechefs}. Jmenuje-li se náhodou v inventářích u předmětu dělnice, která jej zhotovila, nevypovídá to už nic o cechu {corps du métier}. Tradici těchto skromných průkopníků toalety najdeme znovu až ve velkém soupisu {grand rôle} z roku 1581. V seznamu tehdejších řemesel nacházíme tato jména: „péřníci chocholů, dříve zvaní věnečníci z pavích per“ {plumassiers de panaches dits anciennement chapeliers de paon}. A o několik let později Jindřich IV. svou patentní listinou {lettres patentes} z července 1599 schvaluje stanovy péřníků {plumassiers}.
+- typ: odstavec
+  de: |-
+    La confrérie est dédiée à saint Georges. Le métier est administré par deux gardes, selon les règlements ordinaires des métiers, pour la maîtrise, l'apprentissage, les conditions du travail. Ils prenaient leurs plumes autour de Paris et principalement à Rouen. Ils faisaient des habillements de tête, panaches de combat, bonnets des mascarades, pour hommes, femmes et enfants; des bouquets et chapeaux pour les églises, comme pour les meubles d'appartements, lits ou buffets; le tout enrichi et enjolivé d'or, d'argent, de soie, au goût des personnes. Il y avait deux plumassiers parmi les métiers suivant la Cour.
+  cs: |-
+    Bratrstvo {confrérie} je zasvěceno svatému Jiří. Řemeslo spravují dva strážci {gardes} podle obvyklých řemeslnických řádů, pokud jde o mistrovské právo {maîtrise}, učení {apprentissage} a pracovní podmínky. Peří získávali v okolí Paříže a hlavně v Rouenu. Zhotovovali ozdoby hlavy {habillements de tête}, bojové chocholy {panaches de combat} a maškarní čepice pro muže, ženy i děti; kytice a věnce {chapeaux} pro kostely i pro bytové zařízení, lůžka nebo kredence; to vše bohatě zdobené a vyšperkované zlatem, stříbrem a hedvábím podle přání zákazníků. Mezi řemesly následujícími královský dvůr {métiers suivant la Cour} byli dva péřníci.[^3]
+- typ: odstavec
+  de: |-
+    Les articles de 1599 furent renouvelés à la confirmation de Louis XIV, en 1659(2). Les plumassiers déclarent avoir payé 700 livres pour droit d'avènement; les lettres patentes leur attribuent
+  cs: |-
+    Články z roku 1599 byly obnoveny při potvrzení Ludvíkem XIV. roku 1659(2). Péřníci prohlašují, že zaplatili 700 liber {livres} jako poplatek za nástup na trůn {droit d'avènement}; patentní listina jim přičítá
+- typ: odstavec
+  de: (1) D'Hozier, Armorial, texte, t. XXV, fol. 542; Blasons, t. XXIII, fol. 680.
+  cs: (1) D'Hozier, Armorial, texte, t. XXV, fol. 542; Blasons, t. XXIII, fol. 680.
+- typ: odstavec
+  de: (2) Statuts en 44 articles impr. Paris, Choqueux, 1667, in-4°.
+  cs: (2) Stanovy o 44 článcích, tištěno Paříž, Choqueux, 1667, in-4°.
+poznamky:
+- n: 1
+  text: 'V tisku je nad blasonem vyobrazen erb cechu (bez samostatného výřezu v edici): ve vodorovně šrafovaném, tj. modrém štítě uprostřed vztyčená egreta (volavčí chochol) se dvěma zahnutými postranními pery, nad ní dvě šikmá pera v horních rozích a jedno pero v patě štítu. Pairle = heraldická vidlice (obrácené Y); pera jsou rozmístěna do jejích tří ramen. Blason v tisku má „pairle“, OCR chybně „pairie“.'
+- n: 2
+  text: 'Chapel (chapeau) znamenal ve středověku věneček nebo čelenku na hlavu, nikoli klobouk v dnešním smyslu; „chapelières de fleurs“ vily věnečky z květin, „chapelières de paon“ čelenky z pavích per. Orières – zřejmě od „orfroi“ (zlatá výšivka, prýmek). Odkaz (1) za „merveilleuses“ je v tisku podruhé; na stránce není jiná poznámka (1) než odkaz na D''Hozierův armoriál u erbu, takže jde patrně o tiskovou chybu (chybějící poznámka).'
+- n: 3
+  text: 'Řemesla následující dvůr (métiers suivant la Cour): řemeslníci privilegovaní pro dodávky královskému dvoru, kteří směli pracovat v Paříži bez cechovního mistrovství.'

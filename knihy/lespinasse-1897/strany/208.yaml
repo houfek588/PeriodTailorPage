@@ -1,0 +1,87 @@
+id: '208'
+list: '208'
+strana: verso
+sken: 234
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    gens qui dudit mestier s'entremetent, ou de la greingneur partie qui pour ce furent presens en jugement pardevant nous et dont les nons sont ci dessouz contenuz, avons fait, ordené et establi, faisons, ordenons et establissons les poins et articles qui ci après s'ensuivent :
+  cs: |-
+    lidí, kteří se řečeným řemeslem {mestier} zabývají, anebo jejich větší části, která se k tomu dostavila k soudu před nás a jejíž jména jsou níže uvedena, jsme učinili, nařídili a ustanovili a činíme, nařizujeme a ustanovujeme body a články, které následují:
+- typ: odstavec
+  de: |-
+    1. Premièrement quiconques voudra estre pourpointier à Paris estre le pourra, mès que il sache faire le mestier, en telle manière que au commencement il paiera douze soulz parisis, c'est assavoir huit soulz au Roy et quatre soulz aus gardes d'ycelui mestier.
+  cs: |-
+    1. Především: kdokoli bude chtít být v Paříži kabátcářem {pourpointier}, smí jím být, jen když umí řemeslo provozovat, a to tak, že na začátku zaplatí dvanáct pařížských sou {soulz parisis}, totiž osm sou králi a čtyři sou přísežným {gardes} téhož řemesla.
+- typ: odstavec
+  de: |-
+    2. Item, que nuls ne sera maistres oudit mestier se il n'a esté aprentis en la Ville de Paris par temps deu, c'est assavoir sis anz touz acomplis se il n'est vallet cousturier qui sera aprentiz deuls ans tant seulement, pour ce que il scet de l'aguille, ou un vallet pelletier qui sera quatre ans aprentis tant seulement, ou se il n'a esté maistres dudit mestier en autres bonnes villes.
+  cs: |-
+    2. Item, nikdo nebude v řečeném řemesle mistrem {maistres}, nebyl-li po náležitou dobu učněm {aprentis} v městě Paříži, totiž plných šest let; ledaže by šlo o krejčovského pacholka {vallet cousturier}, který bude učněm jen dva roky, protože už umí zacházet s jehlou, nebo o kožešnického pacholka {vallet pelletier}, který bude učněm jen čtyři roky; anebo ledaže by byl mistrem řečeného řemesla v jiných dobrých městech.
+- typ: odstavec
+  de: |-
+    3. Item, que nuls ne nulle dudit mestier ne pourra ouvrer de viex et de neuf en son hostel, mès face lequel que il lui plaira sans l'autre, sus paine de vint soulz parisis d'amende, c'est assavoir quinze soulz au Roy et cinc souls aus gardes dudit mestier, et sus paine de perdre l'euvre, sauf se que une personne le vouloit faire pour son user, et de ses estoffes faire le pourroit.
+  cs: |-
+    3. Item, nikdo z řečeného řemesla, muž ani žena, nesmí ve svém domě pracovat zároveň se starým i s novým zbožím {de viex et de neuf}, nýbrž ať dělá jedno nebo druhé, jak se mu zlíbí, ale ne obojí, pod pokutou {amende} dvaceti pařížských sou, totiž patnáct sou králi a pět sou přísežným řečeného řemesla, a pod trestem ztráty výrobku; vyjma případ, že by to někdo chtěl dělat pro vlastní potřebu – to smí dělat ze svých látek {estoffes}.
+- typ: odstavec
+  de: |-
+    4. Item, nuls varlez dudit mestier ne pourra tenir aprentis.
+  cs: |-
+    4. Item, žádný pacholek {varlez} řečeného řemesla nesmí mít učně.
+- typ: odstavec
+  de: |-
+    5. Item, que nuls maistres dudit mestier ne pourra avoir que deuls aprentis, ne ne les pourra prandre à moins de temps ne à plus petit terme que les sis ans desusdiz, excepté les vallez cousturiers et peletiers que il pourront prandre pour le temps dessus esclarci, c'est assavoir le cousturier deuls ans et le peletier quatre, et non à mains, mès à plus se il leur plest.
+  cs: |-
+    5. Item, žádný mistr řečeného řemesla nesmí mít víc než dva učně a nesmí je přijmout na kratší dobu ani lhůtu než na výše řečených šest let; vyjma krejčovské a kožešnické pacholky, které smějí přijmout na dobu výše vysvětlenou, totiž krejčího na dva roky a kožešníka na čtyři, a ne na méně, ale na více, bude-li se jim líbit.
+- typ: odstavec
+  de: |-
+    6. Item, que nuls ne soit si hardis de mettre viex coton entre bougueren et toille neuve au dessouz de deulz livres, sus paine de sept soulz parisis, c'est assavoir cinc soulz au Roy et deux soulz aus gardes d'ycelui mestier.
+  cs: |-
+    6. Item, ať se nikdo neopováží vkládat starou bavlnu {coton} mezi bukram {bougueren} a nové plátno {toille} v množství pod dvě libry,[^1] pod pokutou sedmi pařížských sou, totiž pět sou králi a dvě sou přísežným téhož řemesla.
+- typ: odstavec
+  de: |-
+    7. Item, que nuls ne face doublet(1) neuf où il y ait escroes ne autres choses, fors tout coton. Et se il y a bourre de soye, ne escroes de toille, ne autres estoffes, qu'il soient fait enfermes et contrendroit(2). Et qui autrement le fera, il sera tenuz pour faus et paiera l'amende au Roy.
+  cs: |-
+    7. Item, ať nikdo nedělá nový kabátec {doublet}(1), v němž by byly kousky látky {escroes} nebo jiné věci, nýbrž [výplň ať je] celá z bavlny. A je-li v něm odpadové hedvábí {bourre de soye}, kousky plátna nebo jiné materiály, ať jsou uzavřeny {enfermes} a [opatřeny] mezivrstvou pod lícem {contrendroit}(2).[^2] Kdo to udělá jinak, bude [výrobek] pokládán za falešný a [výrobce] zaplatí králi pokutu.
+- typ: odstavec
+  de: |-
+    8. Item, que nuls ne taille doublet ne cote fort gamboisiée se il n'a acheté le mestier du Roy.
+  cs: |-
+    8. Item, ať nikdo nestříhá kabátec ani silně prošívanou kotu {cote fort gamboisiée},[^3] nekoupil-li si řemeslo od krále.
+- typ: odstavec
+  de: |-
+    9. Item, que nuls ne face viex doublet de vielle toille qui soit lisiée ne apesée de nul afaitement fors tout autour(3) comme elle vient de la buée, et qui autrement le fera, l'euvre sera fausse.
+  cs: |-
+    9. Item, ať nikdo nedělá starý kabátec ze starého plátna, které by bylo hlazené {lisiée} nebo zatížené {apesée} jakoukoli úpravou {afaitement}, nýbrž jen [z plátna] přesně takového(3), jak přichází z louhu {buée};[^4] kdo to udělá jinak, výrobek bude falešný.
+- typ: odstavec
+  de: |-
+    10. Item, quiconques fera doublet d'ycelle toille qui vendra de la buée, que il
+  cs: |-
+    10. Item, kdokoli bude dělat kabátec z takového plátna, jež přichází z louhu, ať
+- typ: odstavec
+  de: |-
+    (1) Vêtement fait aussi par des doubletiers.
+  cs: |-
+    (1) Oděv, který vyráběli také kabátcáři {doubletiers}.
+- typ: odstavec
+  de: |-
+    (2) Dans les statuts des armuriers de 1296, il y a des prescriptions analogues à celles-ci pour les vêtements de dessous les cuirasses. (Voir Métiers de Paris, t. II, p. 317 et suiv.)
+  cs: |-
+    (2) Ve stanovách zbrojířů {armuriers} z roku 1296 jsou obdobná ustanovení pro oděvy nošené pod pancířem. (Viz Métiers de Paris, sv. II, s. 317 a násl.)
+- typ: odstavec
+  de: |-
+    (3) Ms. Chat. : tout autel.
+  cs: |-
+    (3) Ms. Chat.: tout autel [= zcela takové].
+poznamky:
+- n: 1
+  text: Jde o hmotnost bavlněné výplně vložené mezi bukram a vrchní plátno. Článek 10 (s. 209) obdobně stanoví nejmenší a největší množství staré bavlny v kabátci; „pod dvě libry“ tu zřejmě znamená výrobky s výplní menší než dvě libry.
+- n: 2
+  text: Kousky látky (escroes) – podle editora (s. 211, pozn. 1) kus nebo pruh jakékoli látky; v kabátcích sloužily jako levnější výplň místo bavlny. Odpadové hedvábí (bourre de soye) je krátké vlákno z povrchu kokonů a z odpadu při smotávání hedvábí. „Uzavřeny“ (enfermes) znamená, že výplň musí být pevně zašitá (prošitá) mezi vrstvami látky, aby nevylézala; mezivrstva pod lícem (contrendroit) je vrstva plátna mezi výplní a vrchní látkou, mezivrstva pod rubem (contre envers, contrevers) mezi výplní a podšívkou.
+- n: 3
+  text: Cote gamboisiée – kotta vycpaná a prošívaná po způsobu gambesonu (prošívanice nošené samostatně nebo pod zbrojí); odtud odkaz editora na stanovy zbrojířů.
+- n: 4
+  text: Buée – praní plátna v horkém louhu (bělení). Zakázáno je plátno „lisiée“ (zřejmě lissée, vyhlazené) nebo „apesée“ (zatížené, tj. naškrobené či jinak upravené tak, aby vypadalo pevnější a těžší); staré plátno smí být použito jen v podobě, v jaké vychází z praní. Čtení tisku „fors tout autour“ nedává smysl, překlad sleduje variantu rukopisu Châtelet „tout autel“ (pozn. 3).

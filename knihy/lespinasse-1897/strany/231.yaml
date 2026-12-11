@@ -1,0 +1,54 @@
+id: '231'
+list: '231'
+strana: recto
+sken: 257
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XV. COUTURIÈRES.
+  cs: TITUL XV. ŠVADLENY.
+- typ: odstavec
+  de: |-
+    D'azur à des ciseaux d'argent ouverts en sautoir (1).
+  cs: |-
+    V modrém štítě stříbrné rozevřené nůžky postavené do ondřejského kříže[^1] (1).
+- typ: odstavec
+  de: |-
+    Les couturières n'ont été érigées en métier que par lettres patentes du 30 mars 1675, enregistrées au Parlement le 7 septembre suivant.
+  cs: |-
+    Švadleny {couturières} byly ustaveny jako řemeslo {métier} teprve patentní listinou {lettres patentes} z 30. března 1675, zapsanou v parlamentu 7. září téhož roku.
+- typ: odstavec
+  de: |-
+    Les toilettes du moyen âge, moins nombreuses mais plus riches et plus compliquées qu'aujourd'hui, étaient dirigées par les maîtres tailleurs d'habits et exécutées sous leur direction par des ouvrières dépendant de leur communauté. La chose a duré ainsi jusqu'à la fin du XVIIe siècle et n'a d'ailleurs jamais été abandonnée, les hommes étant toujours restés, avec le nom de couturiers, à la tête de quelques maisons de toilette.
+  cs: |-
+    Toalety {toilettes} středověku, méně početné, ale bohatší a složitější než dnes, řídili mistři krejčí {maîtres tailleurs d'habits} a pod jejich vedením je zhotovovaly dělnice {ouvrières} závislé na jejich cechu {communauté}. Tak to trvalo až do konce 17. století a ostatně se od toho nikdy docela neupustilo, neboť v čele některých módních domů {maisons de toilette} stáli vždy muži, kteří se nazývali dámskými krejčími {couturiers}.
+- typ: odstavec
+  de: |-
+    La Taille de Paris de 1292 cite des couturiers et des couturières parmi les métiers, d'autres textes les mentionnent également, mais nous ne voyons pas de maîtresses couturières, comme les filaresses et tisserandes de soie, les mercières, les chapelières, etc.
+  cs: |-
+    Pařížský daňový soupis {Taille de Paris} z roku 1292 uvádí mezi řemesly krejčí {couturiers} i švadleny a zmiňují se o nich i jiné texty; mistryně švadleny {maîtresses couturières} však nevidíme, jako je tomu u přadlen a tkadlen hedvábí {filaresses et tisserandes de soie}, kramářek {mercières}, kloboučnic {chapelières} atd.
+- typ: odstavec
+  de: |-
+    Longtemps avant leurs premiers statuts, les couturières travaillaient en dehors des tailleurs d'habits; les saisies, les condamnations n'arrêtaient rien. L'extension de la toilette dans les classes bourgeoises augmentait considérablement les commandes et multipliait l'exercice de la couture. La communauté des tailleurs ne perdait donc pas à l'érection du métier, puisque le travail lui échappait. Il convenait aussi beaucoup mieux, disent les lettres patentes, de faire habiller les femmes par des personnes de leur sexe.
+  cs: |-
+    Dlouho před svými prvními stanovami {statuts} pracovaly švadleny mimo krejčí; zabavování {saisies} ani odsuzující rozsudky nic nezastavily. Rozšíření péče o toaletu v měšťanských vrstvách značně zvyšovalo počet zakázek a šití se provozovalo stále častěji. Cech krejčích tedy zřízením nového řemesla nic neztrácel, protože tato práce mu stejně unikala. Patentní listina k tomu praví, že je také mnohem vhodnější, aby ženy oblékaly osoby jejich vlastního pohlaví.
+- typ: odstavec
+  de: |-
+    L'enregistrement n'était pas acquis, que les statuts s'observaient déjà. Un arrêt du 31 mai 1675 poursuivant les ouvrières occupées au métier, sans s'être fait recevoir, les taxe aux droits fixés, soit 88 livres pour prix de maîtrise et «30 sols» à chaque jurée. Le métier avait dû se constituer tout de suite et former en quelques jours le nombre légal de maîtresses. Les autres durent remplir toutes les conditions : 3 ans d'apprentissage, 2 ans en qualité d'ouvrière, certificat, chef-d'œuvre, droits à payer, serment et admission.
+  cs: |-
+    Listina ještě nebyla zapsána, a stanovy se již dodržovaly. Nález {arrêt} z 31. května 1675, jímž byly stíhány dělnice provozující řemeslo, aniž se daly přijmout, jim vyměřuje stanovené poplatky, totiž 88 liber {livres} jako cenu mistrovského práva {maîtrise} a „30 sou“ {sols} každé přísežné {jurée}. Řemeslo se tedy muselo ustavit okamžitě a během několika dní utvořit předepsaný počet mistryň {maîtresses}. Ostatní musely splnit všechny podmínky: 3 roky učení {apprentissage}, 2 roky práce jako dělnice, vysvědčení, mistrovský kus {chef-d'œuvre}, zaplacení poplatků, přísaha a přijetí.
+- typ: odstavec
+  de: |-
+    L'apprentie et l'ouvrière sont astreintes à tenir leur contrat, à respecter le travail de l'atelier,
+  cs: |-
+    Učnice {apprentie} i dělnice jsou povinny dodržet svou smlouvu, respektovat práci dílny {atelier}
+- typ: odstavec
+  de: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 447; Blasons, t. XXIII, fol. 434. Mêmes armoiries que celles des tailleurs d'habits (ci-dessus, titre XII, p. 178), sauf la couleur du champ.
+  cs: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 447; Blasons, t. XXIII, fol. 434. Týž erb jako u krejčích {tailleurs d'habits} (viz výše, titul XII, [[178|s. 178]]), až na barvu pole.
+poznamky:
+- n: 1
+  text: 'Nad blasonem je v tisku vyobrazen erb cechu: štít s vodorovným šrafováním (heraldicky modrá barva) a v něm otevřené nůžky, jejichž čepele se kříží šikmo jako ondřejský kříž (en sautoir), oka rukojetí dole. Vyobrazení není v edici k dispozici jako samostatný obrázek.'

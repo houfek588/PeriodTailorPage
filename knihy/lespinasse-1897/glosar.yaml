@@ -1,0 +1,27 @@
+# Knižní výjimky glosáře – Lespinasse, Les métiers et corporations de la ville de Paris III (1897).
+# Přepisy sdílených hesel platí jen pro tuto knihu (viz nastroje/glosar_io.py, vrstva 3).
+hesla:
+- id: kabatecnik
+  cs: kabátcář
+  hledat:
+  - \bkabátcář\w*
+  pozn: Pourpointier, doubletier – pařížský řemeslník šijící kabátce (pourpoints, doublets), od roku 1655 spojený s krejčími.
+- id: cepec
+  tvary: [coëffe, coiffe]
+  nahradit_tvary: true
+- id: cepice
+  cs: čepice
+  kategorie: odevy
+  tvary: [bonnet, bonnets]
+  pozn: Bonnet – pletená nebo valchovaná čepice; bonnetier = čepičář (pletař čepic a punčoch).
+- id: pasek
+  vynechat: true
+- id: opasek
+  cs: opasek
+  kategorie: dily
+  tvary: [ceinture, ceintures, saincture, sainctures]
+  pozn: Ceinture – opasek (pás) z kůže, látky nebo kovu; ceinturier = výrobce opasků.
+- id: saty
+  vynechat: true
+- id: roucho
+  tvary: [robe, robbe]

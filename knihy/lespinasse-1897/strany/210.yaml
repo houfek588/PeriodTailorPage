@@ -1,0 +1,61 @@
+id: '210'
+list: '210'
+strana: verso
+sken: 236
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: II. 1382, 1er décembre.
+  cs: II. 1382, 1. prosince.
+- typ: odstavec
+  de: |-
+    Sentence du prévôt de Paris, homologative des statuts des pourpointiers, en 19 articles.
+  cs: |-
+    Rozhodnutí pařížského prévôta schvalující stanovy {statuts} kabátcářů {pourpointiers} o 19 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre jaune petit, Y 5, fol. 63. — Bannières, 1er vol., Y 7, fol. 15. Coll. Lamoignon, t. II, fol. 639.
+  cs: |-
+    Arch. nat., Livre jaune petit, Y 5, fol. 63. — Bannières, 1er vol., Y 7, fol. 15. Coll. Lamoignon, t. II, fol. 639.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces presentes lettres verront, Audoyn Chauveron, garde de la prevosté de Paris, salut. Sçavoir faisons que, à la requeste des pourpointiers..... aucuns autres anciens registres ont esté et sont, par ce nouvel registre, ostez, destruiz et abolis comme non souffisans ne expediens pour icelluy mestier ne pour la chose publique, si comme tous ceulx dudit mestier ou la plus grant partie d'iceluy nous ont tesmoingné et affermé par leurs seremens. Lequel nouvel registre se commence en la manière que s'ensuit :
+  cs: |-
+    Všem, kdo tento list uvidí, Audoyn Chauveron, správce pařížského prévôtství {garde de la prevosté de Paris}, pozdrav. Oznamujeme, že na žádost kabátcářů..... jsou některé jiné staré řády {registres} tímto novým řádem zrušeny, odstraněny a zničeny, neboť nepostačují a nejsou prospěšné ani tomuto řemeslu {mestier}, ani obecné věci, jak nám dosvědčili a pod přísahou potvrdili všichni z řečeného řemesla nebo jeho větší část. Tento nový řád začíná takto:
+- typ: odstavec
+  de: |-
+    1. Quiconque vouldra estre pourpointier à Paris estre le pourra, mais qu'il soit trouvé à ce souffisant et convenable, et teltes moingné par les gardes et jurez dudit mestier; et paiera d'entrée pour lever son mestier vint sols parisis, c'est assavoir quinze sols parisis au Roy et cinq sols parisis aux gardes et jurez dudit mestier.
+  cs: |-
+    1. Kdokoli bude chtít být v Paříži kabátcářem, smí jím být, jen bude-li k tomu shledán způsobilým a vhodným a takto dosvědčen[^1] strážci a přísežnými {gardes et jurez} řečeného řemesla; a zaplatí jako vstupné {entrée} za zahájení svého řemesla dvacet pařížských sou {sols parisis}, totiž patnáct pařížských sou králi a pět pařížských sou strážcům a přísežným řečeného řemesla.
+- typ: odstavec
+  de: |-
+    2. Item, que chacun maistre dudit mestier pourra avoir autant d'apprantis à tel terme et pour le pris que bon luy semblera.
+  cs: |-
+    2. Item, každý mistr {maistre} řečeného řemesla smí mít tolik učňů {apprantis}, na takovou dobu a za takovou cenu, jak uzná za dobré.
+- typ: odstavec
+  de: |-
+    3. Item, que nul ne face juppons de soye ne de camelot, s'il n'y a bon contre endroit de toille tainte; et qui autrement le fera, il paiera dix sols parisis d'amande, dont les six sols parisis seront au Roy et les quatre aux gardes dudit mestier; et si sera l'euvre descousue et baillée à ramender à l'ouvrier ou à ung autre à ses depens, s'il ne le veult faire.
+  cs: |-
+    3. Item, ať nikdo nedělá hedvábné ani kamelotové {camelot} jupony {juppons},[^2] nemají-li dobrou mezivrstvu pod lícem {contre endroit} z barveného plátna {toille}; kdo to udělá jinak, zaplatí pokutu {amande} deseti pařížských sou, z nichž šest pařížských sou připadne králi a čtyři strážcům řečeného řemesla; a výrobek bude rozpárán a dán k opravě tomu, kdo jej dělal, anebo, nebude-li to chtít udělat, jinému na jeho náklad.
+- typ: odstavec
+  de: |-
+    4. Item, que nulz maistres ne mectent en euvre à ouvrer sur soy aucuns varletz qui soient allouez à autres, ne apprentiz d'autruy, sans licence de celuy à qui il seroit aloué ou apprentis. Et qui autrement le fera, il paiera dix sols d'amende à appliquer comme dessus.
+  cs: |-
+    4. Item, ať žádní mistři nezaměstnávají u sebe pacholky {varletz} najaté u jiných ani cizí učně bez svolení toho, u koho je [pacholek] najat nebo [učeň] v učení. Kdo to udělá jinak, zaplatí pokutu deseti sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    5. Item, que se les maistres dudit mestier ont aucuns enfans masles qui se vueillent appliquer audit mestier faire et d'en ouvrer, ils le pourront faire; et pour l'honneur de ladite maistrise, iceulx enffans ne acheteront point ledit mestier, ne paieront à cause de ce aucune redevance, pourveu que sur iceulx maistres ou temps de leur maistrise ne soit trouvé vilain reprouche et que les enffans soient souffisans à ouvrer dudit mestier.
+  cs: |-
+    5. Item, mají-li mistři řečeného řemesla nějaké syny, kteří by se chtěli řečenému řemeslu věnovat a v něm pracovat, smějí tak činit; a ke cti řečeného mistrovství {maistrise} si tito synové řemeslo nebudou kupovat a nebudou za ně platit žádný poplatek, pokud se na jejich otcích-mistrech po dobu jejich mistrovství nenajde žádná hanebná výtka a pokud budou synové k práci v řečeném řemesle způsobilí.
+- typ: odstavec
+  de: |-
+    6. Item, que nul ouvrier ne soit si hardy de mectre vielz coton ou autres vielz estoffes en aucun garnement neuf pour vendre, se ce n'est contre envers ou contre
+  cs: |-
+    6. Item, ať se žádný dělník {ouvrier} neopováží vkládat starou bavlnu {coton} nebo jiné staré materiály {estoffes} do nějakého nového oděvu {garnement} na prodej, leda jako mezivrstvu pod rubem {contre envers} nebo pod
+poznamky:
+- n: 1
+  text: Tisk má „teltes moingné“ – zřejmá tisková chyba za „tel tesmoingné“ (takto dosvědčen); v originále ponecháno podle tisku.
+- n: 2
+  text: Jupon (juppon, gipon) – ve 14. století pánský přiléhavý, obvykle vycpávaný a prošívaný kabátec, nošený samostatně nebo pod zbrojí; nejde o sukni (tak se slovo užívá až v novověku pro dámskou spodní sukni). Odtud název výroby „jupponnerie“ vedle „pourpointerie“ (s. 212).

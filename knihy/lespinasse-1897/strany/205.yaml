@@ -1,0 +1,49 @@
+id: '205'
+list: '205'
+strana: recto
+sken: 231
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XIII. POURPOINTIERS.
+  cs: TITUL XIII. KABÁTCÁŘI.
+- typ: odstavec
+  de: |-
+    Les pourpointiers sont une catégorie d'ouvriers en vêtement émanant du métier des tailleurs et séparés de cette communauté pour un motif qui n'est pas exposé dans les règlements. On ne s'explique pas l'origine d'un métier aussi semblable à celui des tailleurs, communauté très absorbante et très nombreuse dans tous les temps. Ils auront surgi avec les spécialités de vêtement dont ils se réservaient la confection.
+  cs: |-
+    Kabátcáři {pourpointiers} jsou skupinou oděvních řemeslníků, která vzešla z řemesla krejčích {tailleurs} a od jejich cechu {communauté} se oddělila z důvodu, který řády neuvádějí. Původ řemesla tolik podobného krejčovství – cechu, který byl ve všech dobách velmi početný a ostatní pohlcoval – si nelze vysvětlit. Kabátcáři se zřejmě objevili spolu se zvláštními druhy oděvů, jejichž zhotovování si vyhradili.
+- typ: odstavec
+  de: |-
+    Au XIIIe siècle, époque des robes longues pour les hommes, les tailleurs de robes donnent seuls leurs statuts à Étienne Boileau; les pourpointiers n'y figurent pas. Au XIVe siècle, les habits se raccourcissent et les premiers statuts des pourpointiers sont concédés par le prévôt Jehan Loncle, le 20 juin 1323. On constate que le métier existait déjà depuis longtemps, sans règlements, sans interdiction, exercé en toute liberté au préjudice du public par des gens malhonnêtes et maladroits. Les maîtres demandent des conditions de travail et de maîtrise qui mettent leurs fonctions sur le même pied que les autres métiers de Paris.
+  cs: |-
+    Ve 13. století, v době dlouhých mužských šatů {robes}, předkládají Étiennu Boileauovi své stanovy {statuts} jen krejčí šatů {tailleurs de robes}; kabátcáři mezi nimi nejsou. Ve 14. století se oděvy {habits} zkracují a první stanovy kabátcářů uděluje prévôt Jehan Loncle 20. června 1323. Ukazuje se, že řemeslo {métier} tehdy existovalo již dlouho, bez řádů a bez zákazů, a provozovali je zcela svobodně, ke škodě veřejnosti, nepoctiví a neobratní lidé. Mistři {maîtres} žádají takové podmínky práce a mistrovství {maîtrise}, které by jejich činnost postavily na roveň ostatním pařížským řemeslům.
+- typ: odstavec
+  de: |-
+    Le métier est porté à 12 sols, l'apprentissage fixé à six ans, avec une préférence pour les valets couturiers ou pelletiers fourreurs, déjà au courant du travail. Les maîtres choisissaient le vieux ou le neuf, à leur gré, à la condition de se tenir définitivement à l'un ou à l'autre. Nous verrons la même clause chez les chapeliers. C'était autant d'enlevé aux fripiers qui avaient le privilège général de la vente des objets vieux.
+  cs: |-
+    Poplatek za řemeslo se zvyšuje na 12 sou {sols},[^1] učení {apprentissage} se stanoví na šest let, s výhodou pro krejčovské {valets couturiers} nebo kožešnické pacholky {pelletiers fourreurs}, kteří již práci znají. Mistři si podle libosti volili mezi starým a novým [zbožím] s podmínkou, že se natrvalo budou držet jednoho z nich. Stejnou klauzuli uvidíme u kloboučníků {chapeliers}. Bylo to o to víc odňato vetešníkům {fripiers}, kteří měli obecné výsadní právo na prodej starých věcí.
+- typ: odstavec
+  de: |-
+    Les pourpointiers confectionnaient diverses parties de l'habillement, le doublet, la cotte, le collet et tous autres garnements ou vêtements complets. Ils employaient le coton et la bourre de soie, comme garniture, en la doublant de toile intérieurement et d'étoffe quelconque en dehors. Il y avait deux jurés élus chaque année. Les statuts sont approuvés par quatorze maîtres cités par leurs noms.
+  cs: |-
+    Kabátcáři zhotovovali různé součásti oděvu – kabátec {doublet}, kottu {cotte}, límec {collet} – i všechny ostatní oděvní kusy {garnements} a celé oděvy. Jako výplň {garniture} používali bavlnu a hedvábnou cupaninu {bourre de soie}, kterou zevnitř podšívali plátnem {toile} a zvenku jakoukoli látkou. Každý rok se volili dva přísežní {jurés}. Stanovy schvaluje čtrnáct mistrů uvedených jménem.
+- typ: odstavec
+  de: |-
+    Les termes et les dispositions de ces statuts rappellent sur plusieurs points la confection des armures défensives. Au XIVe siècle, les armuriers faisaient un vrai travail de tailleur pour la doublure et l'ornementation du vêtement des hommes de guerre, mélange de métal, d'étoffes, de broderies exigeant de grands soins. Les armuriers citent parmi leurs vêtements les «cottes gamboisiées, paletot, juppon, jacqués ou houppelandes gamboisées», le tout couché par pièces et empli de bourre de soie ou de coton(1).
+  cs: |-
+    Výrazy i ustanovení těchto stanov v mnoha bodech připomínají výrobu ochranné zbroje. Ve 14. století dělali zbrojíři {armuriers} skutečnou krejčovskou práci při podšívání a zdobení oděvu válečníků, který byl směsí kovu, látek a vyšívání a vyžadoval velkou péči. Zbrojíři uvádějí mezi svými oděvy „prošívané kotty {cottes gamboisiées}, paletot {paletot}, jupon {juppon}, jaky {jacqués} nebo prošívané houppelandy {houppelandes gamboisées}“,[^2] vše kladené po vrstvách a vycpané hedvábnou cupaninou nebo bavlnou(1).
+- typ: odstavec
+  de: |-
+    En 1382, le prévôt Audoin Chauveron donne un nouveau texte de règlements où ils s'appellent métier de pourpointerie et juponnerie. On y explique plus clairement les conditions de confection des doublures en coton, bourre de soie ou laine filée. Les «juppons» ou basques des vêtements courts pour les hommes sont en soie ou en camelot, bien doublés en toile. Les «jaqués», autre vêtement court à la mode, sont en futaine, coton ou soie, avec doublure de trois paires de toile. Il y avait des bourrelets d'étoffe composés de cinq épaisseurs (art. 12). Les quatre intérieures pouvaient être vieilles, pourvu que celle de dessus fût neuve. Il est encore question d'un «ouvrage traite» en laine filée (art. 8 et 13), sorte de broderie ou passepoil d'ornement.
+  cs: |-
+    Roku 1382 vydává prévôt Audoin Chauveron nové znění řádů, v nichž se nazývají řemeslem kabátcářským a juponářským {métier de pourpointerie et juponnerie}. Podmínky pro zhotovování podšívek a vycpávek {doublures} z bavlny, hedvábné cupaniny nebo předené vlny se v nich vysvětlují jasněji. „Jupony“ {juppons} neboli šosy {basques} krátkých mužských oděvů jsou z hedvábí nebo z kamelotu {camelot}, dobře podšité plátnem. „Jaky“ {jaqués}, další krátký módní oděv, jsou z barchetu {futaine}, bavlny nebo hedvábí, s podšívkou ze tří vrstev {paires} plátna. Byly i vycpané valy {bourrelets} z látky o pěti vrstvách (čl. 12); čtyři vnitřní mohly být staré, jen když svrchní byla nová. Řeč je ještě o „tažené práci“ {ouvrage traite} z předené vlny (čl. 8 a 13), jakémsi vyšívání nebo ozdobném paspulu {passepoil}.
+- typ: odstavec
+  de: (1) Métiers de Paris, t. II, p. 321, art. 19 de 1364.
+  cs: (1) Métiers de Paris, t. II, p. 321, art. 19 de 1364.
+poznamky:
+- n: 1
+  text: 'Tj. poplatek, který platil ten, kdo řemeslo „kupoval“ (achat du métier), aby je směl samostatně provozovat; část připadala králi.'
+- n: 2
+  text: 'Gamboisé (gamboisié) = prošívaný a vycpaný jako gambeson (prošívanice nošená pod zbrojí nebo místo ní). Paletot – krátký kabátek nebo kazajka; jupon (juppon) – ve 14. století přiléhavý prošívaný mužský kabátec, často nošený přes zbroj; jaque (jacque, jaqué) – krátký prošívaný kabátec (odtud „jaquette“). Kladené „par pièces“ = skládané z vrstev látky a výplně, které se prošívají dohromady.'

@@ -1,0 +1,46 @@
+id: '107'
+list: '107'
+strana: recto
+sken: 133
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    caution sera enregistrée ès registres du Chastellet, affin que l'en y puisse avoir recours quand temps sera.
+  cs: |-
+    jistota bude zapsána do rejstříků Châteletu, aby se k ní dalo v pravý čas sáhnout.
+- typ: odstavec
+  de: |-
+    10. Item, que nul maistre dudit mestier ne puist mectre en euvre aucun varlet d'icelui mestier, se il n'a esté à ce reçeu par la manière dessus dicte, sur ladite peine.
+  cs: |-
+    10. Item, aby žádný mistr {maistre} řečeného řemesla {mestier} nesměl zaměstnat žádného pacholka {varlet} tohoto řemesla, pokud k tomu nebyl přijat výše řečeným způsobem, pod řečenou pokutou.
+- typ: odstavec
+  de: |-
+    11. Item, que tous les varlets dudit mestier qui vouldront gaignier et ne seront allouez pour le jour, soient tenuz d'aler ès places acoustumées et trouver les varlès d'icelui mestier, et à l'heure à ce ordonnée, afin que les maistres les puissent trouver tous ensemble pour les mectre en besoingne et prendre desquelz qu'ilz vouldront, sur la peine de cinq solz.
+  cs: |-
+    11. Item, aby všichni pacholci řečeného řemesla, kteří si chtějí vydělat a nejsou na ten den najati, byli povinni chodit na obvyklá místa a scházet se tam s pacholky tohoto řemesla, a to v hodinu k tomu stanovenou, aby je mistři mohli najít všechny pohromadě, zaměstnat je a vybrat si, které budou chtít, pod pokutou pěti sou {solz}.
+- typ: odstavec
+  de: |-
+    12. Item, que les varletz à journées d'icellui mestier, qui seront allouez chiez aucun maistre, seront tenus de entrer en euvre à douze heures de nuyt, depuis la Saint-Remy jusques à la Chandeleur, et ouvrer bien et diligemment jusques au jour que l'en puist veoir; et après, pourront aller boire ou faire ce que bon leur semblera et demourer demye heure qui leur est ordenée pour leur boire de matin, et après, revendront en besongne et ouvreront jusques à neuf heures; et puis auront une heure pour prendre leur repas à desjeuner, ou faire ce que bon leur semblera; et icelle heure passée, retourneront en besongne et ouvreront diligemment jusques à une heure après-midi, et après ce auront une heure pour aller disner ou faire ce que bon leur semblera; et icelle heure passée, retourneront en besongne et ouvreront jusques à soleil couchant. Et depuis la Chandeleur jusques à la Sainct-Remy, lesdiz varlez seront tenuz de venir en besongne à heure de soleil levant et là ouvrer diligemment jusques à neuf heures, et après auront une heure pour aller desjeuner ou faire ce que bon leur semblera, et ladicte heure passée, revendront en besongne et ouvreront jusques à une heure après midy (1), et après auront une heure ès jours moyens et deux heures ès plus grans jours de l'an pour aller disner ou faire ce que bon leur semblera; et ce fait, revendront en besongne et lesseront euvre à heure de soleil couchant, mais ils auront demie heure pour boire et remontée en l'ostel du maistre. Et quant aux varlez allouez par an et demourans avecques leurs maistres, ilz seront tenuz d'ouvrer bien et diligemment en la manière qu'ilz ont acoustumez, sanz avoir lesdictes heures ordennées pour lesdiz varlez à journées.
+  cs: |-
+    12. Item, že nádeníci {varletz à journées} tohoto řemesla, kteří budou najati u některého mistra, jsou povinni od svatého Remigia do Hromnic {Chandeleur} nastupovat do práce ve dvanáct hodin v noci[^1] a pracovat dobře a pilně, dokud se nerozední tak, že je vidět; potom smějí jít se napít nebo dělat, co se jim zlíbí, a zůstat [venku] půl hodiny, která je jim určena na ranní napití; potom se vrátí do práce a budou pracovat do devíti hodin; pak budou mít hodinu, aby posnídali nebo dělali, co se jim zlíbí; a po uplynutí té hodiny se vrátí do práce a budou pilně pracovat do jedné hodiny odpoledne, a potom budou mít hodinu, aby šli poobědvat nebo dělali, co se jim zlíbí; a po uplynutí té hodiny se vrátí do práce a budou pracovat do západu slunce. A od Hromnic do svatého Remigia jsou řečení pacholci povinni přicházet do práce s východem slunce a tam pilně pracovat do devíti hodin; potom budou mít hodinu, aby šli posnídat nebo dělali, co se jim zlíbí, a po uplynutí řečené hodiny se vrátí do práce a budou pracovat do jedné hodiny odpoledne (1), a potom budou mít ve dnech průměrné délky hodinu a v nejdelších dnech roku dvě hodiny, aby šli poobědvat nebo dělali, co se jim zlíbí; a poté se vrátí do práce a ukončí ji se západem slunce, budou však mít v domě mistra půl hodiny na napití a odpolední svačinu {remontée}. A pokud jde o pacholky najaté na rok, kteří bydlí u svých mistrů, ti jsou povinni pracovat dobře a pilně tak, jak bývají zvyklí, a nevztahuje se na ně pracovní doba stanovená pro řečené nádeníky.
+- typ: odstavec
+  de: |-
+    13. Item, que touz les tondeurs et foulons seront tenuz de mouiller affin (2) leurs draps, tellement qu'ilz ne puissent retraire, sur peine d'une once d'argent pour chascune aulne qui sera trouvée mal mouillée; et s'ils sont mal tondus, ils paieront xij deniers pour chascune aulne mal tondue, de la première foiz, et s'il rencheent ou il commettent aucunes fraudes, ilz paieront pour chascune aulne mal tondue amende arbitraire, dont le Roy aura les deux pars et les jurez ou accuseurs la tierce.
+  cs: |-
+    13. Item, že všichni postřihači {tondeurs} a valcháři {foulons} jsou povinni svá sukna {draps} důkladně (2) namáčet, tak aby se už nemohla srazit, pod pokutou jedné unce stříbra za každý loket {aulne}, který bude shledán špatně namočeným; a budou-li [sukna] špatně postřižena, zaplatí poprvé 12 denárů {deniers} za každý špatně postřižený loket, a pokud se proviní znovu nebo se dopustí nějakého podvodu, zaplatí za každý špatně postřižený loket pokutu {amende} podle uvážení soudu, z níž dvě třetiny dostane král a třetinu přísežní {jurez} nebo oznamovatelé.
+- typ: odstavec
+  de: |-
+    (1) Dans le Livre jaune petit il manque un feuillet depuis cet endroit jusqu'à la fin de la pièce.
+  cs: |-
+    (1) V Livre jaune petit chybí od tohoto místa až do konce listiny jeden list.
+- typ: odstavec
+  de: |-
+    (2) Affin, adfin, à fin, totalement, en entier (dict. de Sainte-Palaye).
+  cs: |-
+    (2) Affin, adfin, à fin = úplně, zcela (slovník Sainte-Palaye).
+poznamky:
+- n: 1
+  text: '„À douze heures de nuyt“ – doslova ve dvanáct hodin v noci, tj. o půlnoci; v zimním období (od 1. října do 2. února, svátku Hromnic) tak nádeníci začínali pracovat dlouho před rozedněním. Úvod editora (s. 104) shrnuje, že pracovní den trval „od rozbřesku do noci“.'

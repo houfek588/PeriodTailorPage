@@ -1,0 +1,69 @@
+id: '173'
+list: '173'
+strana: recto
+sken: 199
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    1619, 20 juillet. — Arrêt du Parlement défendant aux 24 courtiers auneurs de draps de faire le commerce pour les drapiers étrangers. (Coll. Lamoignon, t. X, fol. 1084, d'après le Registre du juré crieur.)
+  cs: |-
+    1619, 20. července. — Nález parlamentu {Arrêt du Parlement}, kterým se 24 dohodcům a měřičům sukna {courtiers auneurs de draps} zakazuje obchodovat pro cizí soukeníky {drapiers}. (Coll. Lamoignon, t. X, fol. 1084, podle Registre du juré crieur.)
+- typ: odstavec
+  de: |-
+    1626, 19 janvier. — Lettres patentes de Louis XIII exemptant les marchands drapiers chaussetiers des lettres de création de maîtrise. (Ordonnances, 4e vol. de Louis XIII, X1a 8650, fol. 306. — Coll. Lamoignon, t. XI, fol. 158.)
+  cs: |-
+    1626, 19. ledna. — Patentní listina {Lettres patentes} Ludvíka XIII., kterou se soukeničtí kupci-nohavičkáři {marchands drapiers chaussetiers} vyjímají z listin o zřízení nových mistrovských práv {lettres de création de maîtrise}[^1]. (Ordonnances, 4e vol. de Louis XIII, X1a 8650, fol. 306. — Coll. Lamoignon, t. XI, fol. 158.)
+- typ: odstavec
+  de: |-
+    1638, octobre. — Lettres patentes de Louis XIII autorisant les gardes de la draperie à conserver le droit de nommer les vingt-quatre courtiers auneurs de draps. (Ordonnances, 7e vol. de Louis XIII, X1a 8653, fol. 342. — Collection Lamoignon, t. XI, fol. 957.)
+  cs: |-
+    1638, říjen. — Patentní listina Ludvíka XIII., kterou se přísežným {gardes} soukenictví povoluje ponechat si právo jmenovat dvacet čtyři dohodce a měřiče sukna. (Ordonnances, 7e vol. de Louis XIII, X1a 8653, fol. 342. — Collection Lamoignon, t. XI, fol. 957.)
+- typ: nadpis
+  uroven: 2
+  de: XIII. 1646, 17 février.
+  cs: XIII. 1646, 17. února.
+- typ: odstavec
+  de: |-
+    Sentence du Châtelet homologative de 13 articles de statuts pour les drapiers.
+  cs: |-
+    Rozhodnutí Châtelet {Sentence du Châtelet}, kterým se schvaluje 13 článků stanov {statuts} soukeníků.
+- typ: odstavec
+  de: |-
+    Arch. nat., Coll. Rondonneau, AD, XI, 17. — Recueil des drapiers de 1743, p. 24 (1). Coll. Lamoignon, t. XII, fol. 690. — Coll. Delamare, fr. 21794, fol. 135 impr.
+  cs: |-
+    Arch. nat., Coll. Rondonneau, AD, XI, 17. — Recueil des drapiers de 1743, p. 24 (1). Coll. Lamoignon, t. XII, fol. 690. — Coll. Delamare, fr. 21794, fol. 135 impr.
+- typ: odstavec
+  de: |-
+    Ce jourd'huy mardy, 3e janvier 1646, en l'assemblée de la communaulté des marchans drappiers de la Ville et fauxbourgs de Paris, tenue au bureau de ladite communaulté ou estoient Henri Gillot et Claude Nivert, grands gardes, Pierre Desplaces, Eustache Dubois, André le Vieux et Claude Prevost, gardes, et plusieurs anciens gardes et autres marchans dudit corps,
+  cs: |-
+    Dnešního dne, v úterý 3. ledna 1646, na shromáždění cechu {communaulté} soukenických kupců {marchans drappiers} města Paříže a jeho předměstí, konaném v úřadovně {bureau} řečeného cechu, kde byli přítomni Henri Gillot a Claude Nivert, vrchní přísežní {grands gardes}, Pierre Desplaces, Eustache Dubois, André le Vieux a Claude Prevost, přísežní, a několik bývalých přísežných a jiných kupců řečeného sboru {corps},
+- typ: odstavec
+  de: |-
+    Sur la proposition qu'il s'est glissé des abuz touchant le nombre des apprentis et le tems du service et pour l'observation des jours de dimanches et festes..... a esté fait le reglement qui ensuit :
+  cs: |-
+    na návrh, že se vloudily zlořády ohledně počtu učňů {apprentis} a doby služby a ohledně zachovávání nedělí a svátků..... bylo učiněno toto ustanovení:
+- typ: odstavec
+  de: |-
+    1. C'est assavoir que nul ne pourra estre admis dans le corps de draperie s'il n'a servy les marchans drapiers trois ans entiers en qualité d'apprenty et deux autres années après la fin de l'apprentissage, qui sont en tout cinq années.
+  cs: |-
+    1. Totiž že nikdo nebude moci být přijat do soukenického sboru {corps de draperie}, jestliže nesloužil soukenickým kupcům celé tři roky jako učeň a další dva roky po skončení učení {apprentissage}, celkem tedy pět let.
+- typ: odstavec
+  de: |-
+    2. Les trois ans de l'apprentissage seront continuez chez un seul marchand, si ce n'est que l'apprentif soit entré chez un autre marchand sur l'ordre et consentement par escript des maistres et gardes dudit corps, auquel et non autrement le temps du service chez les deux marchands sera compté pour les trois ans de l'apprentissage, duquel ordre et consentement sera fait mention sur le registre des apprentissages de ladite communauté.
+  cs: |-
+    2. Tři roky učení se odslouží bez přerušení u jediného kupce, ledaže by učeň vstoupil k jinému kupci na příkaz a s písemným souhlasem mistrů {maistres} a přísežných řečeného sboru; v tom případě, a jinak ne, se doba služby u obou kupců započte do tří let učení; o tomto příkazu a souhlasu se učiní záznam v knize učňů řečeného cechu.
+- typ: odstavec
+  de: |-
+    3. Aucun marchand drapier ne pourra avoir en mesme temps qu'un seul apprentif, et neantmoins, après que la deuxiesme année d'un apprentif sera finie, il sera loisible de prendre un second apprentif pour servir le temps convenu au premier article.
+  cs: |-
+    3. Žádný soukenický kupec nesmí mít zároveň více než jednoho učně; když však učeň dokončí druhý rok, smí si vzít druhého učně, který odslouží dobu stanovenou v prvním článku.
+- typ: odstavec
+  de: |-
+    (1) Statuts des drapiers de 1573 et 1646, in-4° de 30 pages. Paris, Osmont, 1743.
+  cs: |-
+    (1) Statuts des drapiers de 1573 et 1646, ve formátu in-4°, 30 stran. Paříž, Osmont, 1743.
+poznamky:
+- n: 1
+  text: 'Lettres de création de maîtrise – královské listiny, jimiž panovník (např. k narození následníka nebo nástupu na trůn) zřizoval v každém řemesle nová mistrovská práva a prodával je bez mistrovské zkoušky; cechy se proti nim bránily a často se z nich vykupovaly.'

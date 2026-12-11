@@ -1,0 +1,61 @@
+id: '209'
+list: '209'
+strana: recto
+sken: 235
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ne le face à mains de livre et demye de viex coton et que il n'i mette que coton net, audessouz de trois livres, et se il poise plus de trois livres, que il y ait contrevers et contrendroit.
+  cs: |-
+    ho nedělá s méně než librou a půl staré bavlny {viex coton} a ať do něj nedává jinou než čistou bavlnu, a to do tří liber; váží-li [výplň] víc než tři libry, ať má mezivrstvu pod rubem {contrevers} i pod lícem {contrendroit}.
+- typ: odstavec
+  de: |-
+    11. Item, que nuls ne face doublet de bourre plus lonc de demye aune et de demy quartier, et qui autrement le fera, l'euvre sera arse et l'amendera au Roy.
+  cs: |-
+    11. Item, ať nikdo nedělá kabátec {doublet} s výplní z cupaniny {bourre} delší než půl lokte {aune} a půl čtvrtky {quartier};[^1] kdo to udělá jinak, výrobek bude spálen a [výrobce] zaplatí králi pokutu.
+- typ: odstavec
+  de: |-
+    12. Item, que, en touz les guarnemenz qui seront fais dores en avant, chascun dudit mestier y mette un essanglaire(1) au colet, de la façon et des estoffes qui seront dedens, por quoi les bones gens ni puissent estre deçeuz.
+  cs: |-
+    12. Item, do všech oděvů {guarnemenz}, které budou napříště zhotoveny, ať každý z řečeného řemesla {mestier} vloží u límce {colet} vzorek {essanglaire}(1) provedení a materiálů {estoffes}, které budou uvnitř, aby dobří lidé nemohli být klamáni.
+- typ: odstavec
+  de: |-
+    13. Item, que nuls ne vende denrées au dymenche, fors une personne dudit mestier seulement qui le fera chascun à son tour, sus paine de dis soulz parisis d'amende, c'est assavoir sept soulz au Roy et trois soulz aus gardes dudit mestier.
+  cs: |-
+    13. Item, ať nikdo neprodává zboží v neděli, vyjma jediného člověka z řečeného řemesla, který to bude dělat, každý ve svém pořadí, pod pokutou {amende} deseti pařížských sou {soulz parisis}, totiž sedm sou králi a tři sou přísežným {gardes} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    14. Item, que nuls ne soit si hardis de mettre en euvre l'aprentis d'autrui, se il ne fait son terme ou se n'est par le congié de son maistre.
+  cs: |-
+    14. Item, ať se nikdo neopováží zaměstnávat cizího učně {aprentis}, neodsloužil-li svou lhůtu nebo není-li to se svolením jeho mistra {maistre}.
+- typ: odstavec
+  de: |-
+    15. Item, que oudit mestier et pour ycelui garder seront chascun an establiz deuls personnes dudit mestier par nous, ou par noz successeurs prevos de Paris, pour ycelui mestier garder et pour raporter toutes les mesprentures que il pourront savoir et trouver oudit mestier, et lesquiex pour ce faire auront leur part ès amendes, en la manière que desus est dit et que ci dessouz sera esclarci.
+  cs: |-
+    15. Item, v řečeném řemesle a k jeho střežení budou námi nebo našimi nástupci, pařížskými prévôty {prevos de Paris}, každý rok ustanoveny dvě osoby z řečeného řemesla, aby řemeslo střežily a oznamovaly všechny přestupky {mesprentures}, o nichž se v řečeném řemesle dozvědí a které v něm najdou; za to budou mít svůj podíl na pokutách, tak jak je řečeno výše a jak bude vysvětleno níže.
+- typ: odstavec
+  de: |-
+    16. Item, quiconques mesprendra contre les poins ou aucun des poins dessus esclarciz, esquiex amendes ne sont esclarcies, il paiera dis soulz d'amende, c'est assavoir sept soulz au Roy et trois soulz ausdits gardes.
+  cs: |-
+    16. Item, kdokoli se proviní proti bodům nebo některému z bodů výše vysvětlených, u nichž pokuta není stanovena, zaplatí pokutu deseti sou, totiž sedm sou králi a tři sou řečeným přísežným.
+- typ: odstavec
+  de: |-
+    17. Les nons des bonnes gens dudit mestier qui furent presens en jugement pardevant nous, et qui les choses desusdites acordèrent, comme dessus est dit, sont tiex : Haymon le pourpointier, Alain(2), Jehan le Breton, Jehan de Saint Martin, Roger de Saint Martin, Jehan Brais, Robert Bonne avoine, Lubin d'Orlyens, Gieffroy le Breton, Danyel Lebreton, Thevenin le Bourguignon, Gabriel d'Orlyens, Nicolas le Grant et Jehan le Lombart. En tesmoing desquelles choses dessusdictes, nous avons mis en ces letres le seel de la prevosté de Paris, l'an de grace mil trois cens vint et trois, le lundi vint jours ou mois de juing.
+  cs: |-
+    17. Jména dobrých lidí z řečeného řemesla, kteří byli přítomni u soudu před námi a s výše řečenými věcmi souhlasili, jak je řečeno výše, jsou tato: Haymon le pourpointier, Alain(2), Jehan le Breton, Jehan de Saint Martin, Roger de Saint Martin, Jehan Brais, Robert Bonne avoine, Lubin d'Orlyens, Gieffroy le Breton, Danyel Lebreton, Thevenin le Bourguignon, Gabriel d'Orlyens, Nicolas le Grant a Jehan le Lombart. Na svědectví všech výše řečených věcí jsme k tomuto listu přivěsili pečeť pařížského prévôtství, léta Páně tisícího třístého dvacátého třetího, v pondělí dvacátého dne měsíce června.
+- typ: odstavec
+  de: |-
+    (1) Ms. Chat. : exemplaire; c'est-à-dire, même revers au collet et à l'intérieur.
+  cs: |-
+    (1) Ms. Chat.: exemplaire [= vzorek]; to znamená, že u límce má být tentýž rub {revers} jako uvnitř.
+- typ: odstavec
+  de: |-
+    (2) Tous ces noms sont accompagnés de la qualification de pourpointier. Au bas de l'acte sont plusieurs mentions informes constatant des réceptions de maîtres pour le XIVe siècle.
+  cs: |-
+    (2) U všech těchto jmen je uvedeno označení kabátcář {pourpointier}. Na konci listiny je několik neúplných záznamů o přijetí mistrů ze 14. století.
+poznamky:
+- n: 1
+  text: 'Půl lokte a půl čtvrtky (čtvrtiny lokte) = ⅝ lokte; při pařížském lokti asi 118,8 cm je to přibližně 74 cm. Míra omezuje délku kabátce s výplní z cupaniny (bourre – chlupy, vlněný nebo hedvábný odpad), tedy laciné výplně.'

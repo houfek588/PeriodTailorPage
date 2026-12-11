@@ -1,0 +1,62 @@
+id: '605'
+list: '605'
+strana: recto
+sken: 631
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XLII. GANTIERS.
+  cs: TITUL XLII. RUKAVIČKÁŘI.
+- typ: odstavec
+  de: D'azur à un gant d'argent frangé d'or posé en pal, accosté de deux besants d'argent(1).
+  cs: V modrém štítě stříbrná rukavice se zlatými třásněmi postavená na kůl, provázená dvěma stříbrnými penízi {besants}(1).[^1]
+- typ: odstavec
+  de: |-
+    La maîtrise et la petite justice des gantiers appartenaient au comte d'Eu, grand chambrier royal, déjà possesseur du métier des fripiers. Sur le prix du métier, fixé par les statuts à 39 deniers, il en prenait 14 et le Roi 25(2); les valets gantiers payaient un denier chaque année, à la Pentecôte, pour avoir le droit de porter leurs plaintes devant son tribunal(3). De plus, pour l'abonnement de commerce ou hauban, les maîtres gantiers payaient au Roi, à la Saint-André et à la Saint-Germain, 30 novembre et 31 mai, 3 sols 8 deniers(4). Les gants se faisaient en fourrure de mouton, de vair et de gris, ou en peau de veau et de cerf corroyée d'alun. Les maîtres vendaient le dimanche, chacun à son tour; il y avait une confrérie et deux jurés.
+  cs: |-
+    Mistrovské právo {maîtrise} a nižší soudní pravomoc {petite justice} nad rukavičkáři {gantiers} patřily hraběti z Eu, velkému královskému komořímu {grand chambrier}, který už vlastnil řemeslo {métier} vetešníků {fripiers}. Z ceny řemesla, kterou stanovy {statuts} určovaly na 39 denárů {deniers}, bral 14 a král 25(2); rukavičkářští pacholci {valets} platili každý rok o letnicích jeden denár za právo předkládat své stížnosti jeho soudu(3). Kromě toho platili mistři rukavičkáři králi jako paušální obchodní poplatek čili hauban {hauban}[^2] o svatém Ondřeji a o svatém Germainovi, 30. listopadu a 31. května, 3 sou {sols} 8 denárů(4). Rukavice se dělaly z ovčí kožešiny, z popelčiny {vair} a šedé popelčiny {gris}[^3] nebo z telecí a jelení kůže vydělané kamencem {corroyée d'alun}. Mistři prodávali v neděli, každý, když na něj přišla řada; řemeslo mělo bratrstvo {confrérie} a dva přísežné {jurés}.
+- typ: odstavec
+  de: |-
+    Tels sont les renseignements fournis par le Livre d'Étienne Boileau. Le registre de la Taille de 1292 comprenait 21 gantiers. Jean de Garlande dit qu'on vendait à Paris des gants simples et des gants fourrés en pelleterie d'agneau, de lapin, de renard et en cuir. Il appelle les gantiers cirothecarii. Une autre communauté d'ouvriers, «les chapeliers de gant de laine et de tricot appelé bonnet», fabriquait des articles tout différents des gants de peau et en usage dans le peuple. Ils furent l'origine du corps des bonnetiers(5).
+  cs: |-
+    Takové údaje poskytuje Kniha Étienna Boileaua. Rejstřík daně taille {registre de la Taille} z roku 1292 uváděl 21 rukavičkářů. Jean de Garlande[^4] píše, že se v Paříži prodávaly rukavice jednoduché a rukavice podšité jehněčí, králičí a liščí kožešinou a kůží. Rukavičkáře nazývá cirothecarii. Jiný cech {communauté} řemeslníků, „kloboučníci vlněných rukavic a pleteniny zvané čepice {bonnet}“[^5], vyráběl zboží zcela odlišné od kožených rukavic, jaké nosil prostý lid. Z nich vzešel cech čepičářů {bonnetiers}(5).
+- typ: odstavec
+  de: |-
+    Le prévôt Jean de Montigny, par sentence d'octobre 1290, interdit aux gantiers le travail de nuit et nomme deux jurés du métier. Le 20 décembre 1357, des lettres de Guillaume Staize ordonnent une addition aux anciens statuts approuvés par le procureur du Roi et par le maire du grand chambrier de France, auquel appartient toujours le métier. On exige que les gants de tout genre soient étoffés de cuir neuf(6). Tous les gants arrivés à Paris devaient être visités par les jurés.
+  cs: |-
+    Prévôt {prévôt} Jean de Montigny zakazuje rozhodnutím {sentence} z října 1290 rukavičkářům noční práci a jmenuje dva přísežné řemesla. Dne 20. prosince 1357 nařizuje listina Guillauma Staize doplněk ke starým stanovám, schválený královským prokurátorem {procureur du Roi} a správcem {maire} velkého komořího Francie, jemuž řemeslo stále patří. Požaduje se, aby rukavice všeho druhu byly zhotovovány z nové kůže(6). Všechny rukavice přivezené do Paříže musely prohlédnout přísežní.
+- typ: odstavec
+  de: (1) D'Hozier, Armorial, t. XXIII, fol. 215.
+  cs: (1) D'Hozier, Armorial, t. XXIII, fol. 215.
+- typ: odstavec
+  de: (2) Livre des Métiers, p. 194, statuts en 20 articles.
+  cs: (2) Livre des Métiers, p. 194, stanovy o 20 článcích.
+- typ: odstavec
+  de: (3) Ibid., titre LXXVI, art. 15, p. 162.
+  cs: (3) Ibid., titre LXXVI, art. 15, p. 162.
+- typ: odstavec
+  de: (4) Ibid., 2e partie, titre VIII, art. 10; XXX, art. 21.
+  cs: (4) Ibid., 2e partie, titre VIII, art. 10; XXX, art. 21.
+- typ: odstavec
+  de: (5) Ibid., titre XCII, p. 203, et ci-dessus, «Bonnetiers», titre XVI, p. 241.
+  cs: (5) Ibid., titre XCII, p. 203, a výše „Čepičáři“ (Bonnetiers), titul XVI, [[241|s. 241]].
+- typ: odstavec
+  de: |-
+    (6) Les inventaires du moyen âge contiennent des chapitres de ganteries où paraissent les diverses espèces. Les chevrotin, canepin, chat, renard, chamois, cerf et surtout les gants de lièvre, tantôt simples, tantôt fourrés d'étoffes ou de cuir «gans de chevrotin, l'un doublé de chien, brodé, l'autre doublé de louveteaux tennez et brodez». Les gants à fauconnier ou gants d'oiseau allaient par paires ou
+  cs: |-
+    (6) Středověké inventáře obsahují oddíly o rukavicích {ganteries}, v nichž se objevují různé druhy: z kozinky {chevrotin}, z canepinu {canepin}[^6], z kočičí, liščí, kamzičí {chamois} a jelení kůže a především rukavice zaječí, hned jednoduché, hned podšité látkou nebo kůží: „rukavice z kozinky, jedny podšité psí kůží, vyšívané, druhé podšité vyčiněnými kůžemi vlčat a vyšívané“. Sokolnické rukavice {gants à fauconnier} čili rukavice na ptáka {gants d'oiseau} byly buď v párech, nebo
+poznamky:
+- n: 1
+  text: 'Nad erbem je v tisku vyobrazen štít (vodorovné šrafování = modrá) se vztyčenou rukavicí s krajkovanou manžetou mezi dvěma kotouči; výřez obrázku v edici není.'
+- n: 2
+  text: 'Hauban – v Knize řemesel Étienna Boileaua paušální poplatek, jímž si mistři některých řemesel (haubaniers) vykupovali od krále obchodní dávky a mýta; platil se ve dvou splátkách.'
+- n: 3
+  text: 'Vair a gris – kožešiny ze sibiřské veverky (popelky): vair je kožešina skládaná z šedých hřbetů a bílých bříšek, gris jen ze šedých hřbetů; obě patřily k drahým kožešinám.'
+- n: 4
+  text: 'Jean de Garlande (Johannes de Garlandia, asi 1195 – asi 1272), anglický gramatik působící v Paříži; jeho latinský slovník (Dictionarius) popisuje pařížská řemesla a obchody.'
+- n: 5
+  text: 'Doslovné znění citátu „chapeliers de gant de laine et de tricot appelé bonnet“ je nejasné; jde o výrobce pletených vlněných čepic (a snad i rukavic), z nichž později vznikl cech čepičářů (bonnetiers).'
+- n: 6
+  text: 'Canepin – velmi tenká jemná kůžička (svrchní vrstva sloupnutá z jehněčí nebo kůzlečí kůže), viz poznámku (4) na následující straně.'

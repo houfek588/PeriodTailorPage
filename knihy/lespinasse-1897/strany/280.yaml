@@ -1,0 +1,65 @@
+id: '280'
+list: '280'
+strana: verso
+sken: 306
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    x sols au Roy et v sols aux jurez. Et en paiera autant le varlet comme le maistre.
+  cs: |-
+    10 sous {sols} králi a 5 sous přísežným {jurez}. A pacholek {varlet} zaplatí tolik co mistr {maistre}.
+- typ: odstavec
+  de: |-
+    16. Item, que nul ne pourra retaindre vieulx chappeaulx de laine ou vieilles aumuces de laine, pour vendre, sur peine de xx sols d'amende, xiiij sols au Roy et vj sols aux jurez.
+  cs: |-
+    16. Item, nikdo nesmí přebarvovat {retaindre} staré vlněné klobouky {chappeaulx de laine} nebo staré vlněné almuce {aumuces} na prodej, pod pokutou {amende} 20 sous, 14 sous králi a 6 sous přísežným.
+- typ: odstavec
+  de: |-
+    17. Item, se aucuns cousturiers ou cousturières d'aumuces font maulvaise cousture ne maulvaisement façonnée, ils paieront iiij sols d'amende, dont ij sols au Roy et xij deniers aux jurez; et sera ladite aumuce despecée et refait à leurs despens.
+  cs: |-
+    17. Item, budou-li někteří šičové nebo švadleny almucí {cousturiers ou cousturières d'aumuces} šít špatně nebo špatně tvarovat, zaplatí pokutu 4 sous, z toho 2 sous králi a 12 denárů {deniers} přísežným; a řečená almuce bude rozpárána a na jejich náklady znovu zhotovena.[^1]
+- typ: odstavec
+  de: |-
+    18. Item, que nul ne pourra vendre son apprenti se ce n'est en cas de necessité de desconfiture ou que son maistre soit mort; et faut, se il le veult vendre, que il vienne devers les jurez desdiz deux mestiers; et se il semble bon aux jurez, il le pourra vendre, et autrement non, sur l'amende de xx sols parisis, dont xiiij sols au Roy et vj aux jurez.
+  cs: |-
+    18. Item, nikdo nesmí prodat svého učně {apprenti}[^2] jinak než v případě nouze z úpadku {desconfiture} nebo když jeho mistr zemřel; a chce-li ho prodat, musí přijít k přísežným obou řečených řemesel {mestiers}; a uznají-li to přísežní za dobré, smí ho prodat, jinak ne, pod pokutou 20 pařížských sous {sols parisis}, z toho 14 sous králi a 6 přísežným.
+- typ: odstavec
+  de: |-
+    19. Item, les chapeliers et miteniers ne pourront faire ouvrer leurs chambrières ne leurs varlets, se il ne sont ordonnez ou mis à apprentis audit mestier, sur peine de l'amende cy devant dite; c'est assavoir, de xx sols à appliquer comme dessus.
+  cs: |-
+    19. Item, kloboučníci {chapeliers} a palčákáři {miteniers} nesmějí dávat pracovat svým služkám {chambrières} ani svým pacholkům, nejsou-li zařazeni nebo dáni do učení v řečeném řemesle, pod pokutou výše řečenou, totiž 20 sous, s naložením jako výše.
+- typ: odstavec
+  de: |-
+    20. Item, que se une femme veufve se remarie à un homme qui ne soit du mestier, elle pourra bien tenir le mestier et avoir ung varlet souffisant du mestier pour iceluy gouverner le fait de la marchandise; mais elle ne son mary ne pourront prendre apprenti, ne iceluy mary ouvrer dudit, sur peine de xx sols d'amende à appliquer comme dessus.
+  cs: |-
+    20. Item, provdá-li se vdova znovu za muže, který není z řemesla, smí řemeslo dál vést a mít způsobilého pacholka z řemesla, aby za ni řídil obchod; ale ona ani její manžel nesmějí brát učně ani tento manžel v řečeném [řemesle] pracovat, pod pokutou 20 sous s naložením jako výše.
+- typ: odstavec
+  de: |-
+    21. Item, une femme veufve ne pourra prendre apprentis tant comme elle soit veufve, se elle ne lui scait souffisamment monstrer le mestier, et par l'ordonnance des jurez, sur ladite peine de vint sols.
+  cs: |-
+    21. Item, vdova nesmí, dokud je vdovou, brát učně, pokud ho neumí řemeslu dostatečně naučit, a to [jen] podle nařízení přísežných, pod řečenou pokutou dvaceti sous.
+- typ: odstavec
+  de: |-
+    22. Item, que nul ne pourra vendre aumuces faites à l'esguille, ne chapeaulx, ne autres marchandises appartenans auxdits mestiers venans de dehors, s'ils ne sont avant visitez par les jurez desdiz mestiers, c'est assavoir, à chacun ce qui lui touche, si comme dessus est dit, sur la peine de xxx sols au Roy et x sols aux jurez, pour oster la maulvaise d'avec la bonne, quant aux marchans forains, et de lx sols à l'acheteur.
+  cs: |-
+    22. Item, nikdo nesmí prodávat jehlou zhotovené almuce {aumuces faites à l'esguille}, klobouky ani jiné zboží náležející k řečeným řemeslům, které přichází zvenčí, pokud je předem neprohlédnou {visitez} přísežní řečených řemesel, totiž každý to, co se ho týká, jak je výše řečeno; pod pokutou 30 sous králi a 10 sous přísežným, aby se špatné [zboží] oddělilo od dobrého, pokud jde o přespolní kupce {marchans forains}, a 60 sous pro kupujícího.
+- typ: odstavec
+  de: |-
+    23. Item, que tous chapelliers de la Ville de Paris pourront ouvrer de tonte d'aignelins et de peleure de saison, ainsi comme ils ont accoustumé; et pourront faire chapeaulx de deux laines, c'est assavoir, l'aignelins dessoubz et la mère laine dessus; et ne pourront metre en euvre lesdiz gratis, bastart ne bourre, ne autres estoffes faulses, sur peine de xl sols d'amende, xxx sols au Roy et x sols aux jurez.
+  cs: |-
+    23. Item, všichni kloboučníci města Paříže smějí pracovat se střiží jehňat {tonte d'aignelins} a s vlnou z kůží {peleure}[^3] z pravé doby, jak jsou zvyklí; a smějí dělat klobouky ze dvou vln, totiž jehněčí vlnu vespod a nejjemnější vlnu {mère laine} navrch; a nesmějí zpracovávat řečené „gratis“ a „bastart“ {gratis, bastart} ani chlupy {bourre}, ani jiné falešné materiály {estoffes}, pod pokutou 40 sous, 30 sous králi a 10 sous přísežným.
+- typ: odstavec
+  de: |-
+    24. Item, que tous ceulx desdiz mestiers seront tenus de faire et vendre de bonnes denrées, loyaulx et marchandes, sur les peines dessusdites, et ne pourront
+  cs: |-
+    24. Item, všichni z řečených řemesel jsou povinni dělat a prodávat dobré, poctivé a obchodovatelné zboží {denrées}, pod výše řečenými pokutami; a nesmějí
+poznamky:
+- n: 1
+  text: 'Rozdělení pokuty nesedí: 2 sous + 12 denárů (= 1 sou) dávají 3 sous, nikoli 4; ponecháno podle tisku. Římské číslice tisku jsou v překladu převedeny na arabské.'
+- n: 2
+  text: '„Prodat učně“ znamená postoupit učební smlouvu (a s ní zbývající dobu učení) jinému mistrovi za úplatu.'
+- n: 3
+  text: '„Peleure“ je vlna z kůží poražených ovcí (kožní vlna), na rozdíl od vlny stříhané; „gratis“ (v čl. 3 „gratie“) a „bastart“ jsou podřadné druhy vlny (srov. pozn. (4) na s. 277).'

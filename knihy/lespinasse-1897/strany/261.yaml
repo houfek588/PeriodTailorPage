@@ -1,0 +1,58 @@
+id: '261'
+list: '261'
+strana: recto
+sken: 287
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE XVII. FAISEURS DE BAS AU MÉTIER.
+  cs: TITUL XVII. PUNČOCHÁŘI NA STÁVKU.
+- typ: odstavec
+  de: |-
+    D'or, à une chausse de gueules posée en pal, accostée de deux pelotons de laine, de même(1).
+  cs: |-
+    Ve zlatém štítě červená punčocha {chausse} postavená na kůl, provázená po stranách dvěma klubky vlny téže barvy(1).[^1]
+- typ: odstavec
+  de: |-
+    Les règlements de métiers du moyen âge ne donnent rien de particulier pour les ouvriers en bas. Les tailleurs, les chaussetiers, les braliers de fil faisaient des vêtements pour les jambes en étoffes de laine ou de toile plutôt qu'en tricot(2); les bonnetiers mentionnent des chapeaux, des gants de laine et de coton, des surcots et diverses parties de l'habillement ne se rapportant pas à ce que nous appelons des bas de laine. Le travail de ce genre a dû, jusqu'à une certaine époque, rester confiné dans l'intérieur des ménages, sans être l'objet d'une industrie.
+  cs: |-
+    Středověké řády řemesel neobsahují pro výrobce punčoch {ouvriers en bas} nic zvláštního. Krejčí {tailleurs}, nohavičkáři {chaussetiers} a výrobci lněných spodků {braliers de fil} zhotovovali oděv na nohy spíše z vlněných látek nebo z plátna než z pleteniny {tricot}(2); čepičáři {bonnetiers} uvádějí klobouky, vlněné a bavlněné rukavice, surcoty {surcots} a různé části oděvu, které nemají nic společného s tím, čemu dnes říkáme vlněné punčochy {bas de laine}. Práce tohoto druhu musela až do jisté doby zůstávat omezena na domácnosti a nebyla předmětem řemeslné výroby.
+- typ: odstavec
+  de: |-
+    A la fin du XVIe siècle, les lettres patentes du 23 juin 1584 homologuent les statuts de « racoutreurs de bas de soie, d'estame et vieux habits », petit métier existant évidemment depuis longtemps, qui profita de l'organisation administrative ouvrière pour obtenir son érection en communauté. Ils s'attribuent quatre jurés, se réservent tout le travail des bas de chausses en soie, estame et autres étoffes, à réparer avec le plus grand soin en même étoffe, couleur et chaîne. Les bonnetiers ne devaient pas faire ce travail.
+  cs: |-
+    Na konci 16. století schvaluje patentní listina {lettres patentes} z 23. června 1584 stanovy „správkařů {racoutreurs} hedvábných punčoch, punčoch z česané vlny {estame} a starých šatů“, drobného řemesla, které zjevně existovalo už dlouho a využilo správní organizace řemesel k tomu, aby bylo povýšeno na cech {communauté}. Přisuzují si čtyři přísežné {jurés} a vyhrazují si veškerou práci na punčochách {bas de chausses} z hedvábí, česané vlny a jiných látek, které se mají co nejpečlivěji opravovat stejnou látkou, barvou a vazbou {chaîne}. Čepičáři tuto práci konat nesměli.[^2]
+- typ: odstavec
+  de: |-
+    Plusieurs confirmations successives ont lieu jusqu'à celles de Louis XIV, datées de juin 1655; dans l'état des métiers suivant la Cour, en 1606, il y a « six ravaudeurs de bas de soye et estame(3) », puis le nom disparaît entièrement des actes relatifs à la classe ouvrière : confirmations, offices, tableaux de commerce, etc., absorbé sans doute par les bonnetiers.
+  cs: |-
+    Následuje několik dalších potvrzení až po potvrzení Ludvíka XIV. z června 1655; v soupisu řemeslníků provázejících dvůr {métiers suivant la Cour} z roku 1606 je „šest látačů {ravaudeurs} hedvábných punčoch a punčoch z česané vlny(3)“; pak název z listin týkajících se řemeslnického stavu – potvrzení, úřadů, obchodních seznamů atd. – úplně mizí, nepochybně proto, že řemeslo pohltili čepičáři.[^3]
+- typ: odstavec
+  de: |-
+    En même temps, les lettres patentes de janvier 1656 accordent à Hindret et Blaise une manufacture de bas en tricot au métier, qui fut installée dans les bâtiments du château de Madrid, à Neuilly. Quand le privilège fut éteint, les ouvriers se mirent en communauté avec des statuts homologués en février 1672. Ces règlements dressés d'office par l'autorité choisissent les cent premiers maîtres parmi les ouvriers de la fabrique et les quatre jurés parmi les plus âgés. Le
+  cs: |-
+    Zároveň patentní listina z ledna 1656 uděluje Hindretovi a Blaisovi [výsadu na] manufakturu na punčochy pletené na stávku {bas en tricot au métier}, která byla zřízena v budovách zámku Madrid v Neuilly.[^4] Když výsada {privilège} vypršela, sdružili se dělníci v cech se stanovami schválenými v únoru 1672. Tyto předpisy, sepsané z moci úřední, vybírají prvních sto mistrů {maîtres} z dělníků manufaktury a čtyři přísežné z nejstarších z nich. Běžný
+- typ: odstavec
+  de: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 446; Blasons, t. XXIII, fol. 432.
+  cs: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 446; Blasons, t. XXIII, fol. 432.
+- typ: odstavec
+  de: |-
+    (2) Les braies étaient faites de drap souple, de tricot de laine ou de soie (Dict. de Viollet-Le-Duc); nos textes de métier ne le mentionnent pas positivement. Les chaussetiers unis aux drapiers en 1633 n'ont dû employer que le drap.
+  cs: |-
+    (2) Spodky {braies} se zhotovovaly z měkkého sukna {drap} nebo z vlněné či hedvábné pleteniny (Viollet-le-Ducův slovník); naše řemeslnické texty to výslovně neuvádějí. Nohavičkáři, sloučení roku 1633 se soukeníky {drapiers}, užívali zřejmě jen sukno.
+- typ: odstavec
+  de: (3) Métiers de Paris, t. I, p. 105.
+  cs: (3) Métiers de Paris, t. I, p. 105.
+poznamky:
+- n: 1
+  text: 'Erb je v tisku vyobrazen nad blasonem: štít s tečkovaným (zlatým) polem, uprostřed svislá svisle šrafovaná (červená) punčocha s chodidlem obráceným vlevo, po stranách dvě oválná klubka; výřez obrázku v edici není. „De même“ = téže barvy (červené).'
+- n: 2
+  text: 'Racoutreur (raccoutreur, raccommodeur) = správkař, opravář obnošených punčoch a šatů; ravaudeur = látač punčoch. Estame (étame) = česaná vlna, dlouhovlasá vlněná příze. Chaîne zde zřejmě znamená řetízkovou vazbu pleteniny (srov. „chenette“ ve stanovách, čl. 20 na s. 263): záplata se měla napojit tak, aby sloupky ok navazovaly.'
+- n: 3
+  text: 'Métiers suivant la Cour – řemeslníci a obchodníci s výsadou provázet královský dvůr a zásobovat jej, nezávislí na pařížských cechech.'
+- n: 4
+  text: 'Zámek Madrid v Boulogneském lese u Neuilly dal postavit František I.; Jean Hindret (Hindret a Blaise) přenesl do Francie z Anglie tajemství punčochového stávku (vynalezeného Williamem Leem roku 1589) a založil tu první francouzskou manufakturu na punčochy pletené na stávku.'

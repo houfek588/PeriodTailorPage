@@ -1,0 +1,68 @@
+id: '283'
+list: '283'
+strana: recto
+sken: 309
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sanz nommer pois, il ne les doit faire peser; et se le pois est nommé, il doit, pour chascun pois, poictevine, soit pesé ou non, et autant doit de pois cil qui vent comme cil qui achete, mais de tonlieu ne doit-il point, car la brebis acquitte l'aignel(1).
+  cs: |-
+    aniž by se uvedla váha, nemusí ji dát zvážit; a je-li váha {pois} uvedena, platí z každé váhy jednu poitevinu {poictevine}, ať se váží, nebo ne, a vážného platí stejně ten, kdo prodává, jako ten, kdo kupuje; ale mýto {tonlieu} neplatí, neboť ovce vyplácí jehně(1).[^1]
+- typ: odstavec
+  de: |-
+    36. Item, les chapelliers doivent le guet et les autres coustumes que les autres bourgois doivent.
+  cs: |-
+    36. Item, kloboučníci {chapelliers} jsou povinni noční strážní službou {guet} a ostatními dávkami {coustumes}, jimiž jsou povinni ostatní měšťané.
+- typ: odstavec
+  de: |-
+    37. Item, les chapeaulx noirs d'aignelins auront leur appareil souffisant, c'est assavoir, à demi cent de chapeaulx noirs aura un quart de fleur tant seulement, et de plus, plus, et de moins, moins.
+  cs: |-
+    37. Item, černé klobouky z jehněčí vlny {aignelins} budou mít svou dostatečnou přípravu {appareil}, totiž na půl sta černých klobouků bude jen čtvrtina „květu“ {fleur}; na víc klobouků víc, na méně méně.
+- typ: odstavec
+  de: |-
+    38. Item, se aucunes denrées de faulses estoffes sont trouvées ès maisons desdiz jurez, celui sur qui le faulx ouvrage sera trouvé paiera xl sols parisis d'amende, c'est assavoir, xx sols au Roy et dix sols aux deux confrairies, et x sols aux accusateurs, et sera ledit faulx ouvrage ars.
+  cs: |-
+    38. Item, najde-li se v domech řečených přísežných {jurez}[^2] nějaké zboží z falešných materiálů {faulses estoffes}, zaplatí ten, u něhož bude falešná práce nalezena, pokutu {amende} 40 pařížských sous {sols parisis}, totiž 20 sous králi, deset sous oběma bratrstvům {confrairies} a 10 sous udavačům, a řečená falešná práce bude spálena.
+- typ: odstavec
+  de: |-
+    39. Item, que nul ne puist fourer, vendre ne acheter chapeaulx, quels qu'ils soient, que la fourreure ne soit aussi bonne dedenz comme dehors; et soit ou tout vieil ou tout neuf, de tant de pièces ou de tant de couleurs comme il leur plaira, se ce n'est que aucun baille les estoffes pour fourrer son chapel pour son user, ouquel cas ils le pourroient faire sans fraulde, ou le pourroient faire en chappeaulx de brodure ou de soye pour les riches gens, sur poine de vij sols parisis d'amende dont cinq sols au Roy et deux sols aux jurez.
+  cs: |-
+    39. Item, nikdo nesmí podšívat {fourer}, prodávat ani kupovat klobouky, ať jsou jakékoli, aniž by podšívka {fourreure} byla uvnitř stejně dobrá jako navenek; a ať je buď celá stará, nebo celá nová, z tolika kusů nebo z tolika barev, kolik se jim zlíbí; ledaže by někdo dodal látky {estoffes} na podšití svého klobouku pro vlastní potřebu – v tom případě by to mohli udělat bez podvodu –, nebo by to mohli dělat u vyšívaných nebo hedvábných klobouků pro bohaté lidi; pod pokutou 7 pařížských sous, z toho pět sous králi a dva sous přísežným.
+- typ: odstavec
+  de: |-
+    40. Item, que les fileures d'ung chapel soient toutes d'une estoffe, c'est assavoir, tout de soye ou tout de fil, et d'autre estoffe pareillement.
+  cs: |-
+    40. Item, lemování {fileures} klobouku ať je celé z jednoho materiálu, totiž celé hedvábné nebo celé nitěné, a stejně tak u jiného materiálu.
+- typ: odstavec
+  de: |-
+    41. Item, quiconque est chapellier de coton et ouvrier de ganz de laine, il peut ouvrer de laine et de poil et de coton, et ne doibt rien de coustume de chose qu'il vende de son mestier.
+  cs: |-
+    41. Item, kdokoli je kloboučníkem bavlněných klobouků {chapellier de coton} a výrobcem vlněných rukavic {ouvrier de ganz de laine}, smí pracovat s vlnou, se srstí {poil} a s bavlnou a neplatí žádnou dávku z ničeho, co ze svého řemesla {mestier} prodá.
+- typ: odstavec
+  de: |-
+    42. Item, nul chapelier de coton ou ouvrier de ganz de laine ou de bonnet ne doit riens de chose qu'il achete de son mestier, s'il n'est pesé au pois le Roy; et s'il est pesé, il doit deux deniers du cent de pesage, et n'est pas tenu de peser s'il ne lui plaist, mais l'achetera en tasche s'il veut ou il creira le vendeur du pois, sans autrement peser.
+  cs: |-
+    42. Item, žádný kloboučník bavlněných klobouků ani výrobce vlněných rukavic nebo čepic {bonnet} neplatí nic z ničeho, co pro své řemeslo koupí, není-li to váženo na královské váze {pois le Roy}; a je-li to váženo, platí dva denáry {deniers} ze sta vážného, a není povinen vážit, nechce-li; ale koupí [zboží] v balíku {en tasche}, chce-li, nebo uvěří prodávajícímu co do váhy, aniž by jinak vážil.
+- typ: odstavec
+  de: |-
+    43. Item, lesdits chapeliers de ganz de laine qui sont au marché le Roy ne doivent rien de leurs denrées, s'ils ne les metent en estal, et en ce cas doivent estalage, et peuvent porter leurs denrées en ung pennier franchement par le marchié.
+  cs: |-
+    43. Item, řečení kloboučníci vlněných rukavic {chapeliers de ganz de laine}, kteří jsou na královském trhu {marché le Roy}, neplatí nic ze svého zboží {denrées}, pokud je nevyloží na stánek {estal}; v tom případě platí stánkovné {estalage}; a smějí své zboží volně nosit po trhu v koši.
+- typ: odstavec
+  de: |-
+    44. Item, tout chapellier de ganz de laine peut bien, de dehors que de Paris, apporter ses denrées à Paris, pour vendre pareillement en ung pennier, comme ceulx de Paris; et ont pareille franchise comme ceulx de Paris.
+  cs: |-
+    44. Item, každý kloboučník vlněných rukavic, ať je zvenčí, nebo z Paříže, smí přinášet své zboží do Paříže a prodávat je stejně jako pařížští v koši; a mají stejnou svobodu jako pařížští.
+- typ: odstavec
+  de: |-
+    (1) Cet usage est déjà énoncé dans les tarifs de l'impôt de Paris. La plupart de ces articles sont tirés du Livre des Métiers, p. 199 et 203.
+  cs: |-
+    (1) Tento zvyk je uveden už v sazebnících pařížských dávek. Většina těchto článků je převzata z Livre des Métiers, s. 199 a 203.
+poznamky:
+- n: 1
+  text: '„Pois“ je zde jednotka váhy (váha vlny), „poictevine“ (pite) drobná mince ražená v Poitou v hodnotě čtvrt denáru. Rčení „ovce vyplácí jehně“ znamená, že z jehněčí vlny se mýto neplatí, protože bylo zaplaceno už z ovce. Římské číslice tisku jsou v překladu převedeny na arabské.'
+- n: 2
+  text: 'Doslovně „v domech řečených přísežných“; patrně jsou míněny domy (dílny), které přísežní prohlížejí.'

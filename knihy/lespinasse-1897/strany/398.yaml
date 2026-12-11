@@ -1,0 +1,61 @@
+id: '398'
+list: '398'
+strana: verso
+sken: 424
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    seront veues et visitées par les maistres jurez et marquées de la marque dudit estat pour estre loties entre la communaulté des maistres.
+  cs: |-
+    prohlédnou přísežní mistři {maistres jurez}, budou označeny značkou řečeného stavu {estat} a rozděleny {loties} mezi obec mistrů {communaulté}.
+- typ: odstavec
+  de: |-
+    37. Item, que de toutes ceintures de velours, tant le dessus que le dessoubz, sera de droit fil du long et sentz de la lizière, sur peine de confiscation de ladite marchandise et d'amende arbitraire (1).
+  cs: |-
+    37. Dále, u všech sametových opasků {ceintures de velours} bude jak svrchní, tak spodní strana [střižena] po přímé niti po délce a bez okraje látky {lizière}[^1], pod trestem konfiskace řečeného zboží a pokuty {amende} podle uvážení (1).
+- typ: nadpis
+  uroven: 2
+  de: VI. 1598, décembre.
+  cs: VI. 1598, prosinec.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Henri IV confirmant 13 articles de statuts pour les ceinturiers d'étain (2).
+  cs: |-
+    Patentní listina {lettres patentes} Jindřicha IV., která potvrzuje 13 článků stanov {statuts} výrobců cínových opasků {ceinturiers d'étain} (2).
+- typ: odstavec
+  de: Arch. nat., 4e vol. de Henri IV, X¹ᵃ 8644, fol. 72 v°. — Coll. Lamoignon, t. X, fol. 48.
+  cs: Arch. nat., 4e vol. de Henri IV, X¹ᵃ 8644, fol. 72 v°. — Coll. Lamoignon, t. X, fol. 48.
+- typ: odstavec
+  de: Henry, par la grace de Dieu.....
+  cs: Jindřich, z Boží milosti.....
+- typ: odstavec
+  de: |-
+    1. Assavoir que ceulx qui vouldront estre reçeus maistres dudit mestier de ceinturier en menues ouvraiges d'estaim et menues ouvraiges de plomb, separé l'ung d'avecque l'aultre, le tout gecté en moulle, seront tenus et obligez faire leur apprentissaige l'espace de cinq ans entiers et servir leur maistre ou aultre dudit mestier à Paris deux ans après.
+  cs: |-
+    1. Totiž, že ti, kdo budou chtít být přijati za mistry řečeného řemesla {mestier} výrobců opasků {ceinturier} s drobnými výrobky z cínu {estaim} a drobnými výrobky z olova, [řemesla] odděleného od druhého, vše litého do formy {moulle}, budou povinni a zavázáni vyučit se {apprentissaige} po dobu celých pěti let a poté dva roky sloužit v Paříži svému mistrovi nebo jinému [mistrovi] řečeného řemesla.
+- typ: odstavec
+  de: |-
+    2. Item, faire pour leur chef d'euvre deux demy ceintz garnis de leurs chaisnes à bource et aultres chaisnes qu'il fault avec deux hochets, l'un grand et l'autre petit, une douzaine de petites cuillères, du poids d'une livre la douzaine, une ferrure carrée à pertuiz, et aultres pièces qu'il sera advisé par les jurez et gardes dudit mestier, de toutes lesquelles pièces ils seront tenus faire les patrons et moules à broches qu'il conviendra pour ledit chef d'euvre, sans que les jurez qui seront esleus puissent bailler aucunes pièces à celluy qui vouldra passer maistre pour faire son chef d'euvre, sanz appeler trois bacheliers qui besongnent et ne se meslent d'autre chose que de la manufacture d'estaing, lesquels bacheliers verront commencer et achever ledit chef d'euvre. Et sera tenu le compaignon qui sera reçeu maistre dudit mestier, bailler aux deux jurés à chacun ung escu pour leurs droicts, et pour l'entretenement de la confrairie six escus, sans que les enffans de maistres soient subjects à faire aucun apprentissage, ny chef d'euvre, ains seullement feront experience dudit mestier, en paiant les droicts desdits jurez, sanz que aucun maistre puisse estre appelé à veoir faire lesdis chefs d'euvre, s'il n'est maistre de chef d'euvre.
+  cs: |-
+    2. Dále, jako mistrovský kus {chef d'euvre} [mají] zhotovit dva polopasy {demy ceintz} opatřené svými řetízky na měšec {chaisnes à bource} a dalšími řetízky, jichž je třeba, se dvěma chrastítky {hochets}, jedním velkým a druhým malým, tucet malých lžic o váze jedné libry {livre} za tucet, čtverhranné kování s otvory {ferrure carrée à pertuiz} a jiné kusy, jaké určí přísežní a strážci {jurez et gardes} řečeného řemesla; ke všem těmto kusům budou povinni zhotovit vzory {patrons} a formy s trny {moules à broches}, jichž bude k řečenému mistrovskému kusu třeba; zvolení přísežní však nesmějí tomu, kdo se bude chtít stát mistrem, zadat jakékoli kusy k zhotovení jeho mistrovského kusu bez přizvání tří bakalářů {bacheliers}, kteří pracují a nezabývají se ničím jiným než výrobou z cínu; tito bakaláři budou přihlížet zahájení i dokončení řečeného mistrovského kusu. A tovaryš {compaignon}, který bude přijat za mistra řečeného řemesla, bude povinen dát oběma přísežným každému jedno écu {escu} jako jejich poplatek a na udržování bratrstva {confrairie} šest écu; synové mistrů však nebudou povinni žádným vyučením ani mistrovským kusem, nýbrž vykonají pouze zkoušku {experience} z řečeného řemesla a zaplatí poplatky řečeným přísežným; a žádný mistr nesmí být přizván k přihlížení zhotovování řečených mistrovských kusů, není-li sám mistrem, který zhotovil mistrovský kus {maistre de chef d'euvre}[^2].
+- typ: odstavec
+  de: |-
+    (1) Registrées, ouy le procureur general du Roy, comme il est contenu aux registres de ce jour, à Paris, en Parlement, le 29e novembre 1596.
+  cs: |-
+    (1) Zapsáno do rejstříku po slyšení generálního královského prokurátora {procureur general du Roy}, jak je obsaženo v rejstřících z toho dne, v Paříži, v parlamentu, 29. listopadu 1596.
+- typ: odstavec
+  de: |-
+    Henry, par la grace de Dieu, Roy de France et de Navarre..... Donné à Paris au mois de decembre, l'an de grace mil cinq cens quatre vingt quinze et de nostre regne le septiesme.
+  cs: |-
+    Jindřich, z Boží milosti král Francie a Navarry..... Dáno v Paříži v měsíci prosinci léta Páně tisícího pětistého devadesátého pátého a našeho panování sedmého.
+- typ: odstavec
+  de: (2) Livre des Métiers, titre XIV, p. 37.
+  cs: (2) Livre des Métiers, titul XIV, s. 37.
+poznamky:
+- n: 1
+  text: Tj. pás sametu má být střižen po osnově (po délce látky, „de droit fil“), nikoli našikmo, a nesmí do něj být vzat okraj látky (lisière), který je tužší a jinak tkaný.
+- n: 2
+  text: Maistre de chef-d'œuvre – mistr, který získal mistrovské právo zhotovením mistrovského kusu (na rozdíl od mistrovských synů přijatých jen po „zkoušce“ nebo mistrů jmenovaných královským listem).

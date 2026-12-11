@@ -1,0 +1,106 @@
+id: '611'
+list: '611'
+strana: recto
+sken: 637
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: IV. 1656, mars.
+  cs: IV. 1656, březen.
+- typ: odstavec
+  de: |-
+    Statuts des gantiers parfumeurs en 32 articles et lettres patentes de Louis XIV qui les confirment(1).
+  cs: |-
+    Stanovy {statuts} rukavičkářů-voňavkářů {gantiers parfumeurs} o 32 článcích a patentní listina {lettres patentes} Ludvíka XIV., která je potvrzuje(1).
+- typ: odstavec
+  de: |-
+    Arch. nat., 5e vol. de Louis XIV, X1a 8659, fol. 428. — Coll. Delamare, fr. 21795, fol. 140. Coll. Lamoignon, t. XIII, fol. 458.
+  cs: |-
+    Arch. nat., 5e vol. de Louis XIV, X1a 8659, fol. 428. — Coll. Delamare, fr. 21795, fol. 140. Coll. Lamoignon, t. XIII, fol. 458.
+- typ: odstavec
+  de: |-
+    10. Que celluy qui voudra estre reçeu et parvenir à la maistrise par chef d'œuvre, en ceste Ville de Paris, sera tenu de tailler et couper bien et deuement cinq pièces d'ouvrage, dudict estat de gantier parfumeur, c'est assavoir, une paire de mitaine à cinq doigs de peau de loutres à poil, ou aultres estoffes à poil, tel qu'il plaira ausdits gardes; laquelle paire de mitaine sera faconné de sa garniture, savoir le dedans de la main et dessoubz le poulce tout d'une pièce de cuir de maroquin, et doublée d'une bonne fourure, et coudre icelle mitaine comme il appartient. Et les quatre autres pièces seront ung gan à porter l'oyseau, tout d'une pièce, sans aucuns boutz de doibz ne coutelure, ny effondrure, de peau de chien ou autres estoffes. La troisiesme sera une paire echancrée, doublé tout le corps du gant d'une pièce, comme aussy une paire de gans couppez aux doibs, de chevreau pour femme. Et la dernière, une paire de gans de mouton eschancrez(2) pour homme, sans coings à l'eschancrure; comme aussi sera tenu ledit aspirant de coudre icelle paire de gantz et de la parfumer en bonne odeur et couleur, la vendre faicte et parfaicte, preste à mettre à la main dedans, et ce pour obvier à plus grandz frais ausdictz aspirans(3).
+  cs: |-
+    10. Kdo bude chtít být přijat a dosáhnout mistrovského práva {maistrise} mistrovským kusem {chef d'œuvre} v tomto městě Paříži, bude povinen dobře a řádně vykrojit a vystřihnout pět kusů práce řečeného stavu {estat} rukavičkáře-voňavkáře {gantier parfumeur}, totiž: pár rukavic {mitaine} s pěti prsty z vydří kožešiny se srstí nebo z jiného chlupatého materiálu {estoffes à poil}, podle toho, jak se zalíbí řečeným přísežným {gardes}; tento pár bude zhotoven i s obložením {garniture}, totiž vnitřní stranou dlaně a spodkem palce z jednoho kusu marokénu {cuir de maroquin}, a podšit dobrou kožešinou {fourure}, a [uchazeč] jej řádně sešije. Další čtyři kusy budou: rukavice k nošení ptáka {gan à porter l'oyseau}, celá z jednoho kusu, bez jakýchkoli nastavovaných konečků prstů {boutz de doibz}, bez prořezu {coutelure} a bez protržení {effondrure}, ze psí kůže nebo z jiného materiálu. Třetí bude pár vykrajovaných rukavic {echancrée}, s celým tělem rukavice podšitým z jednoho kusu, a rovněž pár dámských rukavic z kůzlečí kůže s ustřiženými prsty {couppez aux doibs}. A poslední bude pár pánských vykrajovaných rukavic {eschancrez}(2) ze skopovice, bez rohů {coings} ve výkroji {eschancrure}[^1]; řečený uchazeč {aspirant} bude rovněž povinen tento pár rukavic sešít, navonět jej, aby měl dobrou vůni i barvu, a odevzdat jej úplně hotový, připravený k navlečení na ruku; a to proto, aby řečení uchazeči nemuseli vynakládat větší náklady(3).
+- typ: odstavec
+  de: |-
+    15. Item, les maistres gantiers parfumeurs de Paris seront tenus de faire leurs gans de quelques estoffes que ce soit, de bon cuir neuf et loyal, sans aulcuns boutz de doibtz ny effrondreures, et seront bien et deuement taillés, selon la grandeur ou petitesse desdits ouvrages. Et seront lesdits gants fournis et garnis
+  cs: |-
+    15. Rovněž pařížští mistři rukavičkáři-voňavkáři budou povinni dělat své rukavice, z jakéhokoli materiálu {estoffes}, z dobré, nové a poctivé kůže, bez jakýchkoli nastavovaných konečků prstů a bez protržení {effrondreures}, a budou je dobře a řádně vykrajovat podle velikosti či malosti těchto výrobků. A tyto rukavice budou opatřeny a vybaveny
+- typ: odstavec
+  de: |-
+    (1) 1. Il y aura 4 maîtres gardes du métier élus 2 tous les ans.
+  cs: |-
+    (1) 1. Řemeslo bude mít 4 mistry přísežné {maîtres gardes}, z nichž se každý rok volí 2.
+- typ: odstavec
+  de: |-
+    2. Ils feront des visites chez tous les maîtres.
+  cs: |-
+    2. Budou konat prohlídky {visites} u všech mistrů.
+- typ: odstavec
+  de: |-
+    3. Apprentissage de quatre ans avec brevet.
+  cs: |-
+    3. Učení {apprentissage} trvá čtyři roky, s učební smlouvou {brevet}.
+- typ: odstavec
+  de: |-
+    4. Un seul apprenti pour chaque maître.
+  cs: |-
+    4. Na každého mistra jen jeden učeň.
+- typ: odstavec
+  de: |-
+    5. Le maître donnera à l'apprenti une lettre contenant le temps de service.
+  cs: |-
+    5. Mistr dá učni list s uvedením doby služby.
+- typ: odstavec
+  de: |-
+    6. Les compagnons devront faire trois ans avant d'être admis au chef-d'œuvre.
+  cs: |-
+    6. Tovaryši {compagnons} musí odsloužit tři roky, než budou připuštěni k mistrovskému kusu.
+- typ: odstavec
+  de: |-
+    7. Les compagnons ayant commis une faute notable ne seront pas reçus maîtres.
+  cs: |-
+    7. Tovaryši, kteří se dopustili závažného provinění, nebudou přijati za mistry.
+- typ: odstavec
+  de: |-
+    8. Les apprentis aspirants devront faire chef-d'œuvre et être admis par les maîtres.
+  cs: |-
+    8. Učni, kteří se ucházejí o mistrovství, musí zhotovit mistrovský kus a být mistry přijati.
+- typ: odstavec
+  de: |-
+    9. Tous les maîtres pourront être présents à voir faire ledit chef-d'œuvre.
+  cs: |-
+    9. Všichni mistři mohou být přítomni zhotovování řečeného mistrovského kusu.
+- typ: odstavec
+  de: |-
+    (2) «Eschancrez, eschancrure» mots douteux dans le texte.
+  cs: |-
+    (2) „Eschancrez, eschancrure“ – v textu sporná slova.
+- typ: odstavec
+  de: |-
+    (3) 11. Tous les maîtres assistant au chef-d'œuvre recevront un écu sol et deux jetons d'argent.
+  cs: |-
+    (3) 11. Všichni mistři přítomní při mistrovském kusu dostanou jeden sluneční tolar {écu sol} a dva stříbrné žetony {jetons d'argent}.
+- typ: odstavec
+  de: |-
+    12. Les fils de maîtres pourront être reçus gantiers en faisant expérience.
+  cs: |-
+    12. Synové mistrů mohou být přijati za rukavičkáře, vykonají-li zkoušku {expérience}.
+- typ: odstavec
+  de: |-
+    13. Suppression des lettres de maîtrise.
+  cs: |-
+    13. Ruší se mistrovské listy {lettres de maîtrise}[^2].
+- typ: odstavec
+  de: |-
+    14. Les veuves de maîtres pourront tenir boutique et avoir des ouvriers, mais sans prendre d'apprentis.
+  cs: |-
+    14. Vdovy po mistrech smějí držet krám a mít dělníky {ouvriers}, nesmějí však přijímat učně.
+poznamky:
+- n: 1
+  text: 'Échancrer = vykrojit, vystřihnout oblý výřez. U rukavic jde patrně o výkroj na hřbetu ruky nebo u zápěstí (rukavice „échancrée“ nezakrývala celé zápěstí); „sans coings à l''eschancrure“ = výkroj má být oblý, bez ostrých rohů. Editor slova označuje za sporná (pozn. 2).'
+- n: 2
+  text: 'Lettres de maîtrise – královské listiny udělující mistrovské právo bez mistrovského kusu (srov. „lettres de création de maîtrise“ u vetešníků, s. 434); článek je u rukavičkářů zrušuje.'

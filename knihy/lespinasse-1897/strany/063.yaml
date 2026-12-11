@@ -1,0 +1,50 @@
+id: '063'
+list: '63'
+strana: recto
+sken: 89
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et mesurage par les jurés, vente en gros et non en détail, défense de colportage par les rues et places de la ville.
+  cs: |-
+    a měření {mesurage} přísežnými {jurés}, prodej ve velkém, a nikoli v drobném, a zákaz podomního prodeje {colportage} po ulicích a náměstích města.[^1]
+- typ: odstavec
+  de: |-
+    Les objets cités sont les grosses toiles ou canevas, les toiles neuves, les «remischefs, pesnes et aultres linges», tels que touailles ouvrées, nappes, treillis, sacs, etc. On défendait la vente des toiles rompues, tirées ou appointées, marchandises de rebut réservées à la friperie. Le personnel de ce métier se composait des forains, marchands en gros, des maîtres parisiens, marchands de détail, des courtiers servant d'intermédiaires entre eux, et des auneurs, sorte d'agents du fisc pour le mesurage et le recouvrement des droits. Il était interdit au même individu d'exercer à la fois plusieurs de ces fonctions, qui devaient rester entièrement distinctes. Les auneurs de toile, au nombre de quatre en 1396, avaient rang de jurés dans la communauté, ainsi que les deux gardes jurés chargés des affaires du métier; plus tard, ils furent érigés en titre d'offices.
+  cs: |-
+    Uváděnými předměty jsou hrubá plátna {toiles} neboli kanava {canevas}, nová plátna, „remischefs, pesnes et aultres linges“[^2], jako vzorované ubrousky {touailles ouvrées}, ubrusy, treilis {treillis}, pytle atd. Zakazoval se prodej natržených, přetahovaných nebo sešívaných pláten {toiles rompues, tirées ou appointées}, podřadného zboží vyhrazeného vetešnictví {friperie}. Osazenstvo tohoto řemesla {métier} tvořili přespolní {forains}, kteří prodávali ve velkém, pařížští mistři {maîtres}, kteří prodávali v drobném, dohodci {courtiers}, kteří mezi nimi zprostředkovávali, a měřiči {auneurs}, jakýsi berní úředníci pro měření a vybírání poplatků. Táž osoba nesměla vykonávat několik z těchto funkcí současně; musely zůstat zcela oddělené. Měřiči plátna, kterých bylo roku 1396 čtyři, měli v cechu {communauté} hodnost přísežných, stejně jako dva přísežní strážci {gardes jurés} pověření záležitostmi řemesla; později byli ustaveni jako úřady {offices}.
+- typ: odstavec
+  de: |-
+    Les canevassiers ne paraissent plus dans les actes du XVe siècle et figurent seulement une fois en 1539, pour une confirmation royale qui resta sans doute isolée. Pendant ce temps, les lingères reçoivent, par lettres de Charles VIII, du 20 août 1485, des statuts invoquant leur ancien privilège de marchandes toilières et les érigeant définitivement en métier.
+  cs: |-
+    Obchodníci s kanavou {canevassiers} se v aktech 15. století už neobjevují a vystupují jen jednou, roku 1539, kvůli královskému potvrzení, které nejspíš zůstalo ojedinělé. Mezitím dostávají švadleny prádla {lingères} listinou Karla VIII. z 20. srpna 1485 stanovy {statuts}, které se odvolávají na jejich staré privilegium obchodnic s plátnem {marchandes toilières} a definitivně je ustavují jako řemeslo.
+- typ: odstavec
+  de: |-
+    Leurs six articles sont consacrés à l'interdiction de la Halle ou des fêtes et assemblées du métier à celles d'entre elles qui sont «mal renommées et scandalisées». D'autres statuts plus étendus viennent en 1573 et 1594 et comprennent certainement l'ancien métier des canevassiers. Les lingères-toilières y exigent trois ans d'apprentissage et deux ans de service en boutique pour tenir un magasin de toiles, canevas et treillis, linge de table, etc. Nous retrouvons, développées avec grands détails, les prescriptions généralement appliquées aux marchandises du dehors et déjà invoquées par les canevassiers en 1396 : arrivage direct aux Halles pour payement de l'impôt, visite des toiles par les jurées, partage entre les maîtresses des lots d'étoffe. Les amendes étaient très fortes, dix livres; pour une deuxième fois, le double, et après, arbitraire.
+  cs: |-
+    Jejich šest článků se věnuje zákazu vstupu do tržnice (Halle) a účasti na svátcích a shromážděních řemesla pro ty z nich, které mají „špatnou pověst a dávají pohoršení“ {mal renommées et scandalisées}. Další, obsáhlejší stanovy přicházejí v letech 1573 a 1594 a zahrnují nepochybně i staré řemeslo obchodníků s kanavou. Švadleny prádla a obchodnice s plátnem {lingères-toilières} v nich vyžadují tři roky učení {apprentissage} a dva roky služby v krámě pro toho, kdo chce vést obchod s plátny, kanavou a treilisem, stolním prádlem atd. Znovu nacházíme velmi podrobně rozvedené předpisy, které se obecně uplatňovaly na zboží zvenčí a na něž se odvolávali již obchodníci s kanavou roku 1396: přímý dovoz do Halles k zaplacení daně, ohledání {visite} pláten přísežnými {jurées}, rozdělení dávek látky mezi mistrové {maîtresses}. Pokuty {amendes} byly velmi vysoké, deset liber {livres}; podruhé dvojnásobek a potom podle uvážení [soudu].
+- typ: odstavec
+  de: |-
+    Le commerce des toiles se centralisait dans les Halles et se faisait sous la surveillance spéciale du hallier. Les forains vendaient aux trois jours de marché, mercredi, vendredi et samedi; leurs invendus étaient confiés à la garde du hallier et restaient enfermés dans des coffres pour le marché suivant; ils se chargeaient eux-mêmes de la vente sans avoir recours à des facteurs. Les crocheteurs et gagne-deniers n'entraient dans la Halle que sur demande et ne devaient se mêler d'aucun commerce. Les colporteurs ne promenaient que des linges vieux et défraîchis. Les auneurs jurés installés à la Halle se rendaient aussi dans les maisons particulières pour exercer leur office. On leur défendait de boire avec les marchands pour les tenir au courant des prix. Les maris des lingères ne pouvaient exercer aucun état d'auneur ou de juré, les deux jurées devant être prises parmi les maîtresses.
+  cs: |-
+    Obchod s plátny se soustřeďoval v Halles a probíhal pod zvláštním dozorem správce tržnice {hallier}. Přespolní prodávali ve tři trhové dny, ve středu, v pátek a v sobotu; jejich neprodané zboží se svěřovalo do opatrování správci tržnice a zůstávalo zamčené v truhlách do příštího trhu; prodej obstarávali sami, bez pomoci jednatelů {facteurs}. Nosiči {crocheteurs} a nádeníci {gagne-deniers} vstupovali do tržnice jen na vyžádání a nesměli se vměšovat do žádného obchodu. Podomní obchodníci {colporteurs} směli roznášet jen staré a obnošené prádlo. Přísežní měřiči {auneurs jurés} usazení v tržnici chodili vykonávat svůj úřad i do soukromých domů. Bylo jim zakázáno pít s kupci, aby jim [tak] neprozrazovali ceny. Manželé švadlen prádla nesměli zastávat úřad měřiče ani přísežného, neboť obě přísežné se měly volit z řad mistrová.
+- typ: odstavec
+  de: |-
+    Malgré leur boutique en ville, la présence aux Halles des maîtresses lingères était obligée, afin de soutenir leur commerce auprès des merciers, chaussetiers, pourpointiers et teinturiers qui venaient s'approvisionner de fils et de doublures. Les statuts citent, parmi les objets de vente, les toiles de lin et de chanvre, batiste, hollande, canevas gros et fin, treillis blanc et jaune, fils blancs et jaunes.
+  cs: |-
+    Přestože měly krám ve městě, byla přítomnost mistrových švadlen prádla v Halles povinná, aby udržely svůj obchod s kramáři {merciers}, nohavičkáři {chaussetiers}, kabátcáři {pourpointiers} a barvíři {teinturiers}, kteří se tu zásobovali nitěmi a podšívkami {doublures}. Stanovy uvádějí mezi předměty prodeje lněná a konopná plátna, batist {batiste}, holandské plátno {hollande}, hrubou a jemnou kanavu, bílý a žlutý treilis, bílé a žluté nitě.
+- typ: odstavec
+  de: |-
+    On verra que les statuts de 1594 ont été transcrits presque textuellement en 1645; on y ajoute des objets de toilette, caleçons, chemises, rabats, etc., qui prouvent l'extension successive du commerce de la lingerie. Le 5 juillet 1664, par arrêt du Parlement concernant la confection et vente des chausses par les drapiers, les tailleurs et merciers, les lingères obtiennent de rester en possession de vendre, débiter et faire des bas de chausses et d'attaches en toiles non teintes, suivant arrêt du 1er septembre 1601, et interdisent aux drapiers d'employer les toiles
+  cs: |-
+    Uvidíme, že stanovy z roku 1594 byly roku 1645 přepsány téměř doslova; přidávají se v nich toaletní předměty, spodky {caleçons}, košile {chemises}, rabaty {rabats} atd., které dokládají postupné rozšiřování obchodu s prádlem {lingerie}. Dne 5. července 1664 dosahují švadleny prádla nálezem parlamentu {arrêt du Parlement} o zhotovování a prodeji nohavic {chausses} soukeníky {drapiers}, krejčími {tailleurs} a kramáři toho, že jim zůstává právo prodávat, odbývat a zhotovovat spodní díly nohavic {bas de chausses} a podvazky {attaches}[^3] z nebarvených pláten podle nálezu z 1. září 1601, a zakazují soukeníkům užívat plátna
+poznamky:
+- n: 1
+  text: 'Slovo „réception“ (převzetí), rozdělené přes hranici stran („récep-|tion“), je podle zásad edice celé na s. 62.'
+- n: 2
+  text: 'Citát ze stanov obchodníků s kanavou z roku 1396, ponechán v originále. „Remischefs“ (tisk) je patrně zkomolenina výrazu pro šátky či pokrývky hlavy (srov. couvrechiefs), „pesnes“ snad kusy či odstřižky látky; význam obou slov je nejistý.'
+- n: 3
+  text: 'Bas de chausses – spodní (punčochová) část nohavic; attaches – zde nejspíš podvazky nebo tkanice k připevnění nohavic; výklad nejistý.'

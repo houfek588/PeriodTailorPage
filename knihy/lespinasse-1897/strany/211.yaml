@@ -1,0 +1,67 @@
+id: '211'
+list: '211'
+strana: recto
+sken: 237
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    endroit, ou bourre de soye ou escroes(1) de soye et de cendaulx. Et qui fera le contraire, il paiera dix sols à appliquer comme dessus, et si sera le garnement ars devant la maison de celui qui l'aura fait.
+  cs: |-
+    lícem {contre endroit}, anebo [jde-li o] odpadové hedvábí {bourre de soye} či kousky {escroes}(1) hedvábí a cendálu {cendaulx}.[^1] Kdo učiní opak, zaplatí deset sou, rozdělených jako výše, a oděv {garnement} bude spálen před domem toho, kdo jej udělal.
+- typ: odstavec
+  de: |-
+    7. Item, que nuls varlets ouvrans oudit mestier ne tiennent ne varlets ne apprentifs soubz eux, ne aussy ouvrouer, s'ils n'ont acheté ledit mestier du Roy et qu'ils soient approuvez par lesdits maistres, sur paine de dix sols pour chacun varlet qui leur sera trouvé, comme dessus.
+  cs: |-
+    7. Item, ať žádní pacholci {varlets} pracující v řečeném řemesle {mestier} nemají pod sebou pacholky ani učně {apprentifs} ani vlastní dílnu {ouvrouer}, nekoupili-li si řečené řemeslo od krále a nejsou-li schváleni řečenými mistry {maistres}, pod pokutou deseti sou za každého pacholka, který u nich bude nalezen, [rozdělenou] jako výše.
+- typ: odstavec
+  de: |-
+    8. Item, que nuls ne mectent estouppes ne layne ne bourre en euvre quelconques, se la layne n'est fillée traict et pour faire l'ouvraige traite, sur paine de vint sols parisis d'amende, quinze sols au Roy et cinq sols aux jurez; et si sera l'euvre arse devant l'ostel de celui qui l'aura faite.
+  cs: |-
+    8. Item, ať nikdo nedává do jakéhokoli výrobku koudel {estouppes}, vlnu {layne} ani cupaninu {bourre}, leda by vlna byla spředena tažením {fillée traict} a určena k tažené práci {ouvraige traite},[^2] pod pokutou {amende} dvaceti pařížských sou {sols parisis}, patnáct sou králi a pět sou přísežným {jurez}; a výrobek bude spálen před domem toho, kdo jej udělal.
+- typ: odstavec
+  de: |-
+    9. Item, qui vouldra faire à une fois jacqués de futaine, de coton et d'escroes neufves, il les pourra faire en y mettant trois paires de toille, l'une neufve et les deux autres vieilles qui feront le contre endroit et le contre envers, et y pourra l'en coucher quatre livres d'estoffes toutes neufves qui vouldra qui soient faites enfermes. Et qui autrement le fera, l'euvre sera descousue, et les estoffes restablies à l'ouvrier, et l'amendera de dix sols à appliquer comme dessus, et s'il ne le veult admender, il sera baillé a faire à ung autre à ses despens.
+  cs: |-
+    9. Item, kdo bude chtít dělat jednovrstvé {à une fois} prošívanice {jacqués}[^3] z barchetu {futaine}, bavlny {coton} a nových kousků látky, smí je dělat tak, že do nich vloží tři vrstvy {paires} plátna {toille}, jednu novou a dvě staré, které budou tvořit mezivrstvu pod lícem a mezivrstvu pod rubem {contre envers}; a smí se do nich vložit čtyři libry zcela nových materiálů {estoffes}, kdo chce, pokud budou uzavřeny {enfermes}. Kdo to udělá jinak, výrobek bude rozpárán, materiály vráceny dělníkovi {ouvrier} a [výrobce] zaplatí pokutu deseti sou, rozdělenou jako výše; a nebude-li chtít výrobek opravit, bude dán k dodělání jinému na jeho náklad.
+- typ: odstavec
+  de: |-
+    10. Item, que nul ne mecte en jacquès pour vendre estoffes de vieilz coton, sur peine de dix sols à appliquer comme dessus; et doit estre arse comme dit est.
+  cs: |-
+    10. Item, ať nikdo nedává do prošívanic na prodej výplň ze staré bavlny, pod pokutou deseti sou, rozdělenou jako výše; a [výrobek] má být spálen, jak bylo řečeno.
+- typ: odstavec
+  de: |-
+    11. Item, que nul ne mecte toilles callendées ne boucassines(2) en euvre, pour vendre, se elles ne sont neufves sur l'endroit. Et qui autrement le fera, il paiera dix sols d'amende comme dessus.
+  cs: |-
+    11. Item, ať nikdo nepoužívá do výrobků na prodej kalandrovaná plátna {toilles callendées} ani bukasíny {boucassines}(2), nejsou-li na líci {endroit} nové. Kdo to udělá jinak, zaplatí pokutu deseti sou jako výše.
+- typ: odstavec
+  de: |-
+    12. Item, que nul ne face jacqués, en la Ville, banlieue, prevosté et vicomté de Paris, à vendre ou à requeste d'aultruy, où il ayt estouppes en laine, sur peine de les ardoir devant la maison de celuy qui les aura faits, et pour l'amende de vint sols parisis, c'est assavoir quinze au Roy et cinq aux gardes dudit mestier: mais seront tenus de les faire de bonnes estoffes et loyaulx, ainsy qu'il est acoustumé à faire en ladite Ville de Paris, c'est assavoir que jacqués faitz à deux fois doivent estre de cinq toilles, de quoy les quatre paires pevent estre vielles, et la cinquiesme doit estre neufve toille. Et les jacqués faitz à une fois de coton et de bourre de soye doivent avoir contrendroit et contre envers, et conviendra que lesdits jacqués soient faiz enfermes, au mestier. Et qui autrement le fera, l'euvre sera descousue et rendues les estoffes à l'ouvrier; et paiera vingt sols d'amende, c'est assavoir quinze sols au Roy et cinq aux jurez.
+  cs: |-
+    12. Item, ať nikdo ve městě, předměstí {banlieue}, prévôtství a vikomtství pařížském nedělá na prodej ani na cizí objednávku prošívanice, v nichž by byla koudel ve vlně, pod trestem jejich spálení před domem toho, kdo je udělal, a pod pokutou dvaceti pařížských sou, totiž patnáct králi a pět strážcům {gardes} řečeného řemesla; nýbrž budou povinni dělat je z dobrých a poctivých materiálů, jak je v řečeném městě Paříži obyčejem, totiž že dvouvrstvé {à deux fois} prošívanice mají být z pěti pláten, z nichž čtyři vrstvy smějí být staré a pátá musí být z nového plátna. A jednovrstvé prošívanice z bavlny a odpadového hedvábí mají mít mezivrstvu pod lícem {contrendroit} i pod rubem a je třeba, aby řečené prošívanice byly uzavřeny, [prošité] na stavu {au mestier}.[^4] Kdo to udělá jinak, výrobek bude rozpárán a materiály vráceny dělníkovi; a zaplatí pokutu dvaceti sou, totiž patnáct sou králi a pět přísežným.
+- typ: odstavec
+  de: |-
+    13. Item, qui vouldra faire ouvrage traicte, faire le pourra de laine, mais
+  cs: |-
+    13. Item, kdo bude chtít dělat taženou práci {ouvrage traicte}, smí ji dělat z vlny, avšak
+- typ: odstavec
+  de: |-
+    (1) «Escroes», morceau ou bande d'une étoffe quelconque. Ce terme est fréquemment employé à cette époque dans les métiers du vêtement.
+  cs: |-
+    (1) „Escroes“ – kus nebo pruh jakékoli látky. Tento výraz se v té době v oděvních řemeslech často užívá.
+- typ: odstavec
+  de: |-
+    (2) Callandées pour calandrées. Le boucassin est une étoffe de lin ou coton, entre le treillis et le bougran, qui sert aux doublures. (Trévoux.)
+  cs: |-
+    (2) Callandées místo calandrées [= kalandrované, lisované mezi válci]. Bukasín {boucassin} je lněná nebo bavlněná látka, něco mezi režným plátnem {treillis} a bukramem {bougran}, která slouží na podšívky {doublures}. (Trévoux.)
+poznamky:
+- n: 1
+  text: Cendál (cendal, cendaulx) – lehká, tenká hedvábná tkanina podobná taftu, ve středověku hojně užívaná na podšívky a praporce.
+- n: 2
+  text: Smysl článku není zcela jasný. „Fillée traict“ a „ouvrage traict(e)“ zřejmě označují vlnu spředenou (vytaženou v nit) a práci z takové vlny – na rozdíl od volné, nespředené vlny, koudele a cupaniny, které se nesměly cpát do výrobků jako levná výplň. Podle článku 13 (s. 211–212) se taková vlněná práce musela označit vzorkem vlny u límce.
+- n: 3
+  text: Jaque (jacqués, jacquès) – vycpávaný a prošívaný kabátec, často vojenský, nošený samostatně jako lehká zbroj nebo pod brněním (prošívanice, gambeson). Stanovy rozlišují prošívanice „à une fois“ a „à deux fois“; podle počtu vrstev plátna (3, resp. 5) jde patrně o prošívanici s jednou, resp. dvěma vrstvami výplně – překládáme proto „jednovrstvé“ a „dvouvrstvé“.
+- n: 4
+  text: „Au mestier“ – nejspíš na prošívacím rámu (stavu), na němž se vrstvy plátna s výplní napínaly a prošívaly; možné je i čtení „podle [pravidel] řemesla“.

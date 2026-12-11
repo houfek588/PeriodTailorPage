@@ -1,0 +1,97 @@
+id: '143'
+list: '143'
+strana: recto
+sken: 168
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    (8) Item. Que aucun Maistre dudit mestier, ne autre, ne puisse marquer son euvre (f) à une marque, ne faire faulse marque, ne ᵃ nul contrefaire; & qui sera trouvé faisant ou avoir fait le contraire, sera tenuz à Nous paier quarante Sols Tournois.
+  cs: |-
+    (8) Item. Žádný mistr {Maistre} řečeného řemesla {mestier} ani nikdo jiný nesmí značit svůj výrobek (f) [jinak než] jednou značkou, ani dělat falešnou značku, ani ᵃ žádnou padělat; kdo bude přistižen, že činí nebo učinil opak, bude povinen zaplatit nám čtyřicet sou {Sols} tourských.
+- typ: odstavec
+  de: |-
+    (9) Item. Que nul Maistre dudit mestier, ne puisse mettre en euvre aucun apprentiz, jusques à ce qu'il soit ᵇ quittes de son Maistre, & que il aura fait le service dessusdit; & qui sera trouvé faisant ou avoir fait le contraire, sera tenuz à nous paier quarante Solz Tournoiz d'Amende.
+  cs: |-
+    (9) Item. Žádný mistr řečeného řemesla nesmí zaměstnat žádného učně {apprentiz}, dokud nebude ᵇ prost [závazku] ke svému mistrovi a neodslouží výše řečenou službu; kdo bude přistižen, že činí nebo učinil opak, bude povinen zaplatit nám pokutu {Amende} čtyřicet sou tourských.
+- typ: odstavec
+  de: |-
+    (10) Item. Que aucun dudit mestier ne puisse ouvrer d'icelui mestier, se n'est à la clarté du jour, ne à Feste festable, au Samedi après None, aus huit jours de Noel, aus huit jours de Pasques & de Penthecouste, ne autre vigille de Feste solempnelle; & qui sera trouvé faisant ou avoir fait le contraire, il sera tenuz à Nous payer quarante Solz d'Amende.
+  cs: |-
+    (10) Item. Nikdo z řečeného řemesla nesmí v tomto řemesle pracovat jinak než za denního světla, ani o zasvěceném svátku, ani v sobotu po nóně[^1], ani v oktávu Vánoc, v oktávu Velikonoc a Letnic, ani v jiný předvečer slavného svátku; kdo bude přistižen, že činí nebo učinil opak, bude povinen zaplatit nám pokutu čtyřicet sou.
+- typ: odstavec
+  de: |-
+    (11) Item. Que tous ceulx dudit mestier, qui bien & loyalment sauront faire cardes de tous poins, les puissent faire, & non autres; & que avant tout euvre, ilz facent un chief-d'euvre bon & souffisant, en la présence des Gardes qui pour le tems seront; & que ilz aient fait ledit service ᶜ, & fait le Serement devant le Bailli ou son Lieutenant, en la présence desdictes Gardes, ainsi qu'il est de tout temps accoustumé.
+  cs: |-
+    (11) Item. Všichni z řečeného řemesla, kteří budou umět dobře a poctivě dělat česla {cardes} ve všech jejich částech, je smějí dělat, a nikdo jiný; a před jakoukoli prací ať udělají dobrý a dostatečný mistrovský kus {chief-d'euvre} za přítomnosti strážců {Gardes}, kteří tehdy budou [v úřadu]; a ať mají odslouženou řečenou službu ᶜ a složenou přísahu před bailliem {Bailli} nebo jeho zástupcem {Lieutenant} za přítomnosti řečených strážců, jak je odedávna obyčejem.
+- typ: odstavec
+  de: |-
+    (12) Item. Que aucun ᵈ Varlet étant en service, ne puisse faire ouvrer sa femme dudit mestier, jusques à ce qu'il soit Maistre; & s'il avenoit que il fust Maistre, & que depuis il alast de vie à trespassement, & sa femme se marioit à autre homme que dudit mestier, que dores mais en avant elle n'en peust ouvrer; & qui sera trouvé avoir fait le contraire, il l'amendera d'Amende arbitraire à la volonté de Justice.
+  cs: |-
+    (12) Item. Žádný ᵈ pacholek {Varlet}, který je ve službě, nesmí dávat svou ženu pracovat v řečeném řemesle, dokud nebude mistrem; a kdyby se stalo, že by byl mistrem a pak odešel z tohoto života a jeho žena by se provdala za jiného muže, než je z řečeného řemesla, ať napříště v něm pracovat nesmí; kdo bude přistižen, že učinil opak, zaplatí za to pokutu podle vůle soudu.
+- typ: odstavec
+  de: |-
+    (13) Item. Nul ouvrier dudit mestier ne pourra vendre ne marchander de vieilles cardes, se elles ne sont bonnes & souffisantes, & qu'ilz soient ryvetées de vieilz cuir semblable, sanz mettre nuef; & qui sera trouvé faisant ou avoir fait le contraire, lesdictes cardes seront arses au lieu ordené, ainsi comme tout le temps passé a esté accoustumé, le Samedi avant Noel, à la vielle tour ou marché.
+  cs: |-
+    (13) Item. Žádný řemeslník {ouvrier} řečeného řemesla nesmí prodávat ani nabízet ke koupi stará česla, nejsou-li dobrá a dostatečná a nejsou-li přinýtována {ryvetées} podobnou starou kůží, aniž se k ní přidá nová; kdo bude přistižen, že činí nebo učinil opak, řečená česla budou spálena na určeném místě, jak bylo po všechen minulý čas obyčejem, v sobotu před Vánoci u Staré věže na tržišti[^2].
+- typ: odstavec
+  de: |-
+    (14) Item. Que nul dudit mestier, ne puisse avoir ne mettre en euvre nul apprentiz, ne aussi nul apprentiz estre Juré comme Maistre, ne autrement, se n'est en la présence des Gardes, & devant nostredit Bailli de Rouen, ou son Lieutenant, pour savoir la verité qu'ilz aient fait deuement le service dessusdit, & raisonnablement fait leur devoir, ainsi comme il est accoustumé oudit mestier.
+  cs: |-
+    (14) Item. Nikdo z řečeného řemesla nesmí mít ani zaměstnávat žádného učně a také žádný učeň nesmí složit přísahu {Juré} jako mistr ani jinak, leda za přítomnosti strážců a před naším řečeným bailliem rouenským nebo jeho zástupcem, aby se zjistila pravda, zda výše řečenou službu řádně odsloužili a svou povinnost náležitě splnili, jak je v řečeném řemesle obyčejem.
+- typ: odstavec
+  de: |-
+    (15) Item. Pour le bien & utilité de la chose publique, & avoir congnoissance des choses dessusdictes, seront esleuz par le conseil dudit mestier, quatre Preudomes bons & loyaux, au terme de Noel, lesquelz seront commis de par Nous, & Jurez devant nostredit Bailli ou son Lieutenant, qu'ilz feront tenir & garder les peines & articles dessus declariez, par la maniere que dit est, & qui rapporteront à toy Bailli ou ton Lieutenant, toutes les mauvaistiez & faulx ouvrages que ilz trouveront oudit mestier, afin d'avoir les Amendes dessus déclarés; & yront yceulx Gardes visiter de nuit & de jour, toutes & quantes foiz que il leur plaira, pour trouver la verité des choses dessus dictes; & seront yceulx Gardes ᵉ jurez par leurs Seremens de ce qu'ils rapporteront devant toy nostredit Bailly ou ton Lieutenant, des choses touchans ledit mestier & les articles dessus diz.
+  cs: |-
+    (15) Item. Pro dobro a užitek obecného blaha a k dohledu nad výše řečenými věcmi budou radou řečeného řemesla v termínu o Vánocích zvoleni čtyři bezúhonní muži {Preudomes}, dobří a poctiví, kteří budou námi ustanoveni a před naším řečeným bailliem nebo jeho zástupcem odpřisáhnou, že budou dbát na dodržování a zachovávání výše vyhlášených pokut a článků {articles} způsobem, jak bylo řečeno, a že tobě, bailli, nebo tvému zástupci oznámí všechny nepoctivosti a falešné výrobky, které v řečeném řemesle naleznou, aby byly vybrány výše stanovené pokuty; a tito strážci budou chodit na prohlídky {visiter} v noci i ve dne, kdykoli a kolikrát se jim zlíbí, aby zjistili pravdu o výše řečených věcech; a těmto strážcům se bude na jejich přísahu ᵉ věřit ve všem, co před tebou, naším řečeným bailliem, nebo před tvým zástupcem oznámí o věcech týkajících se řečeného řemesla a výše řečených článků.
+- typ: odstavec
+  de: |-
+    (16) Item. Que tout l'ouvrage qui par lesdiz Commis & Gardes sera trouvé estre faulx, & fait contre ceste présente Ordenance, sera ars, ᶠ ou traictié à Amende selon ceste présente Ordenance, ainsi comme ou temps passé il a esté ordené & acoustumé.
+  cs: |-
+    (16) Item. Všechny výrobky, které řečení pověřenci {Commis} a strážci shledají falešnými a zhotovenými proti tomuto nařízení {Ordenance}, budou spáleny, ᶠ nebo za ně bude podle tohoto nařízení uložena pokuta, jak bylo dříve nařízeno a obvyklé.
+- typ: odstavec
+  de: |-
+    (17) Item. Que tous ceulx qui feront ou auront fait, ou ᵍ qu'ilz seront faisant le contraire de ceste présente Ordenance, seront contraints de Nous faire & paier les offences & Amendes dessus déclarées, par toy Bailly ou ton Lieutenant, ou le Commis à ce, par le rapport desdictes Gardes & Jurez, ainsi comme dessus est dit.
+  cs: |-
+    (17) Item. Všichni, kdo budou činit nebo učinili, nebo ᵍ budou přistiženi, že činí opak tohoto nařízení, budou tebou, bailli, nebo tvým zástupcem či tím, kdo je k tomu pověřen, přinuceni dát a zaplatit nám výše stanovené náhrady za přestupky a pokuty, a to na základě zprávy řečených strážců a přísežných {Jurez}, jak bylo řečeno výše.
+- typ: odstavec
+  de: ᵃ nulle.
+  cs: ᵃ žádnou [nul].
+- typ: odstavec
+  de: ᵇ jusqu'à ce qu'il ait fini le tems de son apprentissage.
+  cs: ᵇ dokud nedokončí dobu svého učení [quittes de son Maistre].
+- typ: odstavec
+  de: ᶜ d'apprentissage.
+  cs: ᶜ učňovskou [service].
+- typ: odstavec
+  de: ᵈ compagnon.
+  cs: ᵈ tovaryš [Varlet].
+- typ: odstavec
+  de: ᵉ crus, ainsi qu'il se lit dans l'article 15 des Lettres du Bailli de Rouen.
+  cs: ᵉ věřeno [jurez], jak se čte v článku 15 listiny bailliho rouenského.
+- typ: odstavec
+  de: ᶠ ou ceux qui auront fait le mauvais ouvrage condamnez à l'Amende.
+  cs: ᶠ nebo ti, kdo udělali špatnou práci, budou odsouzeni k pokutě [traictié à Amende].
+- typ: odstavec
+  de: ᵍ qui seront trouvez, comme dans l'article 17 des Lettres du Balli de Rouen.
+  cs: ᵍ kteří budou přistiženi [qu'ilz seront], jako v článku 17 listiny bailliho[^3] rouenského.
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: |-
+    (f) A une marque.] Il devroit y avoir qu'à une marque, ainsi qu'il se lit à la page 274. du sixième Volume de ce Recueil, & ci-dessous à l'article 8. des Lettres du Bailli de Rouen.
+  cs: |-
+    (f) A une marque.] Mělo by tu stát „qu'à une marque“ (jen jednou značkou), jak se čte na s. 274 šestého svazku této sbírky a níže v článku 8 listiny bailliho rouenského.
+poznamky:
+- n: 1
+  text: |-
+    None – nóna, kanonická hodinka kolem třetí hodiny odpolední; v sobotu se tedy končilo s prací odpoledne. „Huit jours“ jsou oktávy svátků (osmidenní svátečení po Vánocích, Velikonocích a Letnicích).
+- n: 2
+  text: |-
+    „à la vielle tour ou marché“ – „ou“ je stažené „en le“ (na), tj. u Staré věže (Vieille Tour) na tržišti; v Rouenu se tak jmenovalo prostranství s tržnicemi u Seiny na místě bývalého vévodského hradu.
+- n: 3
+  text: |-
+    V tisku „Balli“ – tisková chyba za „Bailli“.

@@ -1,0 +1,46 @@
+id: '234'
+list: '234'
+strana: verso
+sken: 260
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    mestier, deux modernes et deux jeunes, et seront tenues les jurées, après le chef d'oeuvre bien et deuement fait, en certiffier l'un des procureurs du Roy au Chastellet et conduire l'aspirante chez luy, afin qu'il la reçoive maistresse et luy fasse prester serment; et sera tenue l'aspirante payer pour tous droits à chaque jurée quarante sols, vingt sols à chacune des anciennes, modernes et deux jeunes, et dix livres à la boete pour servir aux affaires de la communauté.
+  cs: |-
+    řemesla {mestier}, dvou středních {modernes} a dvou mladých {jeunes}; a jakmile bude mistrovský kus {chef d'oeuvre} dobře a řádně zhotoven, budou přísežné {jurées} povinny osvědčit to jednomu z královských prokurátorů {procureurs du Roy} v Châteletu a dovést k němu uchazečku {aspirante}, aby ji přijal za mistryni {maistresse} a dal jí složit přísahu. Uchazečka bude povinna zaplatit jako veškeré poplatky každé přísežné čtyřicet sou {sols}, dvacet sou každé ze starších, středních a dvou mladých [mistryň] a deset liber {livres} do pokladnice {boete} k potřebám cechu {communauté}.
+- typ: odstavec
+  de: |-
+    6. Les filles des maistresses seront reçeues sans faire d'apprentissage ny chef d'oeuvre et payeront seulement cent sols à la boete de la communauté, trois livres pour la confrairie et demy droit à chacune des jurées.
+  cs: |-
+    6. Dcery mistryň budou přijímány bez učení {apprentissage} a bez mistrovského kusu a zaplatí jen sto sou do pokladnice cechu, tři libry na bratrstvo {confrairie} a poloviční poplatek každé z přísežných.
+- typ: odstavec
+  de: |-
+    7. Chacune maistresse cousturière ne pourra avoir en mesme temps plusieurs apprentisses, ains se contenteront d'une seulement, laquelle sera de bonnes vie et moeurs, et sera obligée pour ledit temps de trois années; et ne pourra la maistresse en prendre une autre qu'après lesdits trois ans ou au moins pendant la troisiesme année, à peine d'amende et de nullité du brevet; leur sera neantmoins permis d'employer un plus grand nombre de compagnes ou filles de boutiques pour travailler à leurs ouvrages.
+  cs: |-
+    7. Žádná mistryně švadlena {maistresse cousturière} nesmí mít zároveň více učnic {apprentisses}, nýbrž se spokojí s jedinou, jež bude dobrého a mravného života a bude zavázána na řečenou dobu tří let; mistryně si nesmí vzít jinou dříve než po uplynutí řečených tří let, nebo nejdříve během třetího roku, pod pokutou {amende} a pod neplatností učební smlouvy {brevet}. Bude jim však dovoleno zaměstnávat k práci na jejich výrobcích větší počet tovaryšek {compagnes} či krámských dívek {filles de boutiques}.
+- typ: odstavec
+  de: |-
+    8. Nulle maistresse ne pourra soustraire ny donner à travailler à aucune apprentisse ou fille de boutique d'une autre maistresse, sans la permission de ladicte maistresse, jusqu'à ce que ladicte apprentisse ait achevé son temps d'apprentissage ou ladicte fille de boutique l'ouvrage par elle commencé, à peine d'amende; et seront tenues les apprentisses et filles travailler assideuement chez les maistresses tous les jours, à la reserve des jours de dimanches et de festes commandés par l'Eglise, pendant lesquels deffenses leur sont faictes et à leurs maistresses de travailler, à peine de trente livres d'amende, applicables moitié au Roy et l'autre moitié au proffit de ladite communauté.
+  cs: |-
+    8. Žádná mistryně nesmí bez svolení řečené mistryně přetáhnout ani zaměstnat žádnou učnici nebo krámskou dívku jiné mistryně, dokud řečená učnice nedokončí svou učební dobu nebo řečená krámská dívka práci, kterou začala, a to pod pokutou. Učnice a dívky budou povinny pracovat u mistryň pilně každý den kromě nedělí a svátků přikázaných Církví, kdy se jim i jejich mistryním zakazuje pracovat, a to pod pokutou třiceti liber, z níž polovina připadne králi a druhá polovina ve prospěch řečeného cechu.
+- typ: odstavec
+  de: |-
+    9. Les affaires de la communauté seront conduites et regies par six jurées, chacune desquelles demeurera en charge pendant deux ans; et en sera esleu trois tous les ans à la pluralité des voix, pardevant l'un des procureurs du Roy au Chastellet, le vendredy avant la feste de la Sainte Trinité, par les jurées en charge, toutes les maistresses qui auront passé les charges, quarante anciennes, vingt modernes et vingt jeunes, qui seront appellées tour à tour à ladite eslection, suivant l'ordre du tableau.
+  cs: |-
+    9. Záležitosti cechu bude vést a spravovat šest přísežných, z nichž každá zůstane v úřadě dva roky; každý rok se tři z nich zvolí většinou hlasů před jedním z královských prokurátorů v Châteletu, v pátek před svátkem Nejsvětější Trojice, a volit je budou přísežné v úřadě, všechny mistryně, které již úřady prošly, a čtyřicet starších, dvacet středních a dvacet mladých [mistryň], jež budou k řečené volbě povolávány postupně podle pořadí v seznamu {tableau}.
+- typ: odstavec
+  de: |-
+    10. Les jurées seront obligées de tenir la main à l'execution des presens status, et les contestations qui naitront pour raison d'iceulx seront reglées en la chambre du procureur de Sa Majesté au Chastellet, en la manière accoutumée.
+  cs: |-
+    10. Přísežné budou povinny dbát na dodržování těchto stanov {status} a spory, které kvůli nim vzniknou, se budou řešit obvyklým způsobem v kanceláři {chambre} prokurátora Jeho Veličenstva v Châteletu.
+- typ: odstavec
+  de: |-
+    11. Les maistresses cousturières seront tenues de faire bien et deuement les ouvrages commandés ou non commandés, le tout bien coupé et cousu, de bonne estoffe, bien et fidèlement garnyes et estoffez; de bien mettre, appliquer et enjoliver ce qu'il conviendra pour leur perfection, le tout à poil, droit fil, fleurs et figures, à peine d'amende et des dommages et interests des parties. Et pour empescher
+  cs: |-
+    11. Mistryně švadleny budou povinny zhotovovat dobře a řádně výrobky objednané i neobjednané, vše dobře střižené a šité, z dobré látky {estoffe}, dobře a poctivě zdobené {garnyes} a opatřené vším potřebným {estoffez}; dobře nasadit, přišít a ozdobit, čeho bude k jejich dokonalosti třeba, vše po vlasu {à poil}, po nitích a se zřetelem na květy a figury [vzoru][^1], pod pokutou a pod náhradou škod a úroků stranám. A aby se zabránilo
+poznamky:
+- n: 1
+  text: 'Požadavek krejčovské správnosti: díly se kladou na látku tak, aby vlas (poil) sametu a podobných látek běžel u všech dílů týmž směrem, aby šly po nitích, tj. podél osnovy (droit fil), a aby květy a figury vzorované látky stály správně (nebyly vzhůru nohama) a na sebe navazovaly.'

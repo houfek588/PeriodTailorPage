@@ -1,0 +1,58 @@
+id: '056'
+list: '56'
+strana: verso
+sken: 82
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ont establi quatre preudommes du mestier pour garder bien et loialment le mestier, c'est asavoir, Pierre du Boscage, Philippe le Crespe, Guillaume de Saint-Cloud et Robert Daufai, liquel ont juré pardevant le prevost de l'assentement du commun de leur mestier qu'il garderont bien et loyalment a leur pooirs le mestier desusdit et feront asavoir au prevost de Paris ou à son commandement toutes les mesprantures du mestier et feront le proufit du mestier et du commun de la Ville a leur pooirs. Ce fu fet et ordené de l'assentement du commun dudit mestier ou mois d'octouvre, le jour de feste saint Denis, l'an mil deux cens quatre vinz et un.
+  cs: |-
+    ustanovili čtyři poctivé muže {preudommes} řemesla {mestier}, aby řemeslo dobře a věrně střežili, totiž Pierra du Boscage, Philippa le Crespe, Guillauma de Saint-Cloud a Roberta Daufai; ti se souhlasem obce svého řemesla přísahali před prévôtem {prevost}, že budou výše řečené řemeslo podle svých sil dobře a věrně střežit, budou oznamovat pařížskému prévôtovi nebo tomu, koho tím pověří, všechna provinění {mesprantures} v řemesle a budou podle svých sil jednat ku prospěchu řemesla i obce města. Stalo se a bylo ustanoveno se souhlasem obce řečeného řemesla v měsíci říjnu, ve svátek svatého Diviše, léta tisícího dvoustého osmdesátého prvního.[^1]
+- typ: nadpis
+  uroven: 2
+  de: II. 1378, 13 juin.
+  cs: II. 1378, 13. června.
+- typ: odstavec
+  de: |-
+    Lettres du prévôt de Paris contenant les statuts des tisserands de linge, en 22 articles.
+  cs: |-
+    Listina pařížského prévôta {prévôt de Paris} obsahující stanovy {statuts} tkalců lněného zboží {tisserands de linge} o 22 článcích.[^2]
+- typ: odstavec
+  de: Coll. Lamoignon, t. II, fol. 576 (1).
+  cs: Coll. Lamoignon, t. II, fol. 576 (1).
+- typ: odstavec
+  de: A tous ceulx qui ces lettres verront, Hugues Aubriot.....
+  cs: Všem, kdo tento list uvidí, Hugues Aubriot […]
+- typ: odstavec
+  de: |-
+    17 (1). Item, que en ung ouvrouer ne pourra avoir que ung maistre, et quiconques mesprendra ès choses dessusdictes, il l'amendera de six sols, dont le Roy aura les deux parts et les jurez la tierce pour leur paine.
+  cs: |-
+    17 (1). Dále, v jedné dílně {ouvrouer} smí být jen jeden mistr {maistre}; a kdo se ve výše řečených věcech proviní, zaplatí pokutu šest sou {sols}, z nichž král dostane dva díly a přísežní {jurez} třetinu za svou námahu.
+- typ: odstavec
+  de: |-
+    18. Item, que nul ne nulle ne pourra avoir, engaigier ou changier autruy fil en pelote ou en chesne, sur peine de seize sols d'amende, dont le Roy aura dix sols et les jurez dudit mestier sis sols. Et se aucun estoit coustumier de ce faire, il en sera pugni à l'ordenance de nous ou de nos successeurs, prevos de Paris.
+  cs: |-
+    18. Dále, nikdo, muž ani žena, nesmí mít, zastavit ani vyměnit cizí přízi v klubku {pelote} nebo v osnově {chesne}, pod pokutou {amende} šestnácti sou, z nichž král dostane deset sou a přísežní řečeného řemesla šest sou. A kdyby to někdo dělal opakovaně, bude za to potrestán podle uvážení našeho nebo našich nástupců, pařížských prévôtů.
+- typ: odstavec
+  de: |-
+    19. Item, les ouvriers dudit mestier seront tenuz de rendre leurs ouvrages par poix, quand l'ouvrage est escreu seulement, pour le dechet qui y est en ouvrant ou autrement, et s'il y a faulte, ils l'amenderont de ladicte amende de seize sols, et oultre se ils en sont coustumiers, ils en seront pugnis à l'ordennance de nous ou de nos successeurs et restitueront à partie le domage.
+  cs: |-
+    19. Dále, dělníci {ouvriers} řečeného řemesla jsou povinni odevzdávat svou práci na váhu, a to jen dokud je zboží nebílené {escreu}, kvůli úbytku {dechet}, k němuž dochází při práci nebo jinak; a bude-li v tom schodek, zaplatí za to řečenou pokutu šestnácti sou; a budou-li to kromě toho dělat opakovaně, budou za to potrestáni podle uvážení našeho nebo našich nástupců a nahradí straně škodu.
+- typ: odstavec
+  de: |-
+    .....Ce fut fait en jugement oudit Chastellet, le dimenche jour de la Trinité, treize juin, l'an de grace mil trois cens soixante dix-huit.
+  cs: |-
+    […] Stalo se na soudním zasedání v řečeném Châteletu v neděli, v den Nejsvětější Trojice, třináctého června léta Páně tisícího třístého sedmdesátého osmého.
+- typ: odstavec
+  de: |-
+    (1) Les seize premiers articles suivent ceux de 1281, sauf quelques modifications sans importance. La copie de Lamoignon a été faite sur le Livre vert ancien, qui n'existe plus.
+  cs: |-
+    (1) Prvních šestnáct článků se až na několik nepodstatných změn shoduje s články z roku 1281. Lamoignonův opis byl pořízen podle Livre vert ancien, který se nedochoval.
+poznamky:
+- n: 1
+  text: 'Konec stanov z 9. října 1281 (listina I). Svátek svatého Diviše (saint Denis) připadá na 9. října, což odpovídá dataci v nadpisu listiny.'
+- n: 2
+  text: 'Regest uvádí 22 článků, edice však otiskuje jen články 17–19; články 1–16 se podle pozn. (1) shodují se stanovami z roku 1281, články 20–22 editor patrně vynechal (vynechávka „.....“ před datací).'

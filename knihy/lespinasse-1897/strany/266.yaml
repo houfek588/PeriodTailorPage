@@ -1,0 +1,93 @@
+id: '266'
+list: '266'
+strana: verso
+sken: 292
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    quatre maistres tant anciens que nouveaux, un bas de soye façonné aux coins et par derrière, avec une autre pièce, telle qu'il luy sera ordonné par lesdits jurez.
+  cs: |-
+    čtyř mistrů {maistres}, jak starých, tak nových, hedvábnou punčochu {bas de soye} vzorovanou na klínech {coins} a vzadu a k tomu jiný kus, jaký mu řečení přísežní {jurez} nařídí.[^1]
+- typ: odstavec
+  de: |-
+    19. Aucun ne pourra estre reçeu maistre qu'il n'ait fait chef d'œuvre, à la reserve des fils de maistre qui seront reçeus en faisant une simple experience.
+  cs: |-
+    19. Nikdo nemůže být přijat za mistra, pokud nezhotoví mistrovský kus {chef d'œuvre}, s výjimkou mistrovských synů, kteří budou přijati po vykonání prosté zkoušky {experience}.
+- typ: odstavec
+  de: |-
+    20. Ceux qui auront esté reçeus maistres en ceste Ville de Paris pourront aller exercer leurs mestiers en toute ville du royaume.
+  cs: |-
+    20. Ti, kdo byli přijati za mistry v tomto městě Paříži, mohou provozovat své řemeslo {mestiers} v kterémkoli městě království.
+- typ: odstavec
+  de: |-
+    21. Sera procedé tous les ans, le jour et feste de Saint Louis, patron de la communauté, à la pluralité des suffrages, à l'eslection de deux nouveaux jurez pour exercer avec les deux anciens.
+  cs: |-
+    21. Každoročně v den svátku svatého Ludvíka, patrona cechu {communauté}, se většinou hlasů zvolí dva noví přísežní, kteří budou úřad vykonávat spolu se dvěma staršími.
+- typ: odstavec
+  de: |-
+    22. Les jurez feront par chacun an quatre visites au moins dans les boutiques des maistres; les bas et objets defectueux seront saisis et confisqués, sur le rapport des jurez.
+  cs: |-
+    22. Přísežní vykonají každoročně nejméně čtyři prohlídky {visites} v krámech mistrů; vadné punčochy {bas} a jiné výrobky budou na základě zprávy přísežných zadrženy a zabaveny.
+- typ: odstavec
+  de: |-
+    23. Les jurés s'assembleront une fois le mois et mesme plus souvent pour toutes les affaires de la communauté.
+  cs: |-
+    23. Přísežní se budou scházet jednou za měsíc, a i častěji, kvůli všem záležitostem cechu.
+- typ: odstavec
+  de: |-
+    24. Les maistres pourront vendre et debiter en gros et en detail leurs bas et autres ouvrages de soye faits sur le mestier dans leurs maisons, apprestez ou non apprestez, et les exposer en vente dans les lieux de leur demeure.
+  cs: |-
+    24. Mistři mohou ve velkém i v drobném prodávat a rozprodávat své punčochy a jiné hedvábné výrobky zhotovené na stávku {mestier} ve svých domech, upravené {apprestez} či neupravené, a vystavovat je na prodej v místě svého bydliště.
+- typ: odstavec
+  de: |-
+    25. Ne pourront les maistres vendre et debiter autres ouvrages de soye cy-dessus specifiez que ceux qu'ils auront faits, à peine de confiscation et de trois cens livres d'amende.
+  cs: |-
+    25. Mistři nesmějí prodávat a rozprodávat jiné hedvábné výrobky výše uvedené než ty, které sami zhotovili, pod trestem zabavení {confiscation} a pokuty {amende} tři sta liber {livres}.
+- typ: odstavec
+  de: |-
+    26. Aucun maistre ne pourra exposer en vente les ouvrages, qu'ils n'ayent esté marqués à la chambre de la communauté, laquelle marque sera apposée gratuitement.
+  cs: |-
+    26. Žádný mistr nesmí vystavit výrobky na prodej, dokud nebudou označeny v cechovní síni {chambre de la communauté}; tato značka {marque} se připojí bezplatně.
+- typ: odstavec
+  de: |-
+    27. Ne sera marqué autres ouvrages que ceux faits chez les maistres de la communauté, à peine de confiscation et de mil livres d'amende, que la marque ait esté apposée ou non.
+  cs: |-
+    27. Označovat se budou jen výrobky zhotovené u mistrů cechu, pod trestem zabavení a pokuty tisíc liber, ať už značka byla připojena, nebo ne.
+- typ: odstavec
+  de: |-
+    28. Nul compagnon forain ne pourra gagner la franchise, qu'il n'ait travaillé trois ans dans la Ville de Paris, avec certificat d'apprentissage.
+  cs: |-
+    28. Žádný přespolní tovaryš {compagnon forain} nemůže získat svobodu [řemesla] {franchise}, pokud nepracoval tři roky v městě Paříži a nemá potvrzení o vyučení.
+- typ: odstavec
+  de: |-
+    29. Ne pourront les maistres du mestier associer avec eux directement ny indirectement aucune autre personne que les maistres du mesme mestier, à peine de cinq cens livres d'amende.
+  cs: |-
+    29. Mistři tohoto řemesla nesmějí přímo ani nepřímo přibírat za společníky jiné osoby než mistry téhož řemesla, pod pokutou pět set liber.
+- typ: odstavec
+  de: |-
+    30. Les maistres du mestier auront la faculté de faire aprester chez eux leurs ouvrages, mouliner et aprester et teindre dans leurs maisons les soyes dont ils se serviront.
+  cs: |-
+    30. Mistři tohoto řemesla mají právo dávat své výrobky upravovat u sebe a ve svých domech skát {mouliner}, upravovat a barvit hedvábí, které budou používat.[^2]
+- typ: odstavec
+  de: |-
+    31. Les veuves pourront entretenir le mestier de leurs defunts maris et afranchir un compagnon du mestier, si elles passent avec luy en secondes nopces, en faisant neantmoins chef d'œuvre.
+  cs: |-
+    31. Vdovy mohou udržovat řemeslo svých zesnulých manželů a učinit tovaryše řemesla svobodným [mistrem] {afranchir}, uzavřou-li s ním druhý sňatek, ovšem tak, že [tovaryš] zhotoví mistrovský kus.
+- typ: odstavec
+  de: |-
+    32. Pourront aussi les filles de maistre affranchir un compagnon du mestier en l'epouzant, à la charge de faire chef d'œuvre.
+  cs: |-
+    32. Rovněž mistrovské dcery mohou učinit tovaryše řemesla svobodným [mistrem], když si ho vezmou, pod podmínkou, že zhotoví mistrovský kus.
+- typ: odstavec
+  de: |-
+    33. Les taverniers, boulangers, hosteliers, revendeurs, proprietaires de maisons
+  cs: |-
+    33. Krčmáři, pekaři, hostinští, překupníci {revendeurs} a majitelé domů
+poznamky:
+- n: 1
+  text: 'Konec čl. 18 stanov z roku 1672. „Façonné aux coins et par derrière“ = punčocha s vzorovanými klínky po stranách kotníku a se vzorem (či švem) na zadní straně lýtka. Slovo „mai-|sons“ rozdělené na konci strany je podle zásad edice celé na této straně.'
+- n: 2
+  text: 'Apprêter = upravit hotový výrobek (vyprat, vypnout na formě, vylisovat, dát lesk); mouliner = skát surové hedvábí na soukacím mlýnku (moulin).'

@@ -1,0 +1,77 @@
+id: '153'
+list: '153'
+strana: recto
+sken: 179
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    livre, et que nul ne mette bourre en fil pour draper; et se tel file est trouvé, il sera acquis ou ars, c'est assavoir le file ou la bourre sera meslée avecques la lainne, et si paiera douze deniers pour chacune livre; et semblablement, se l'en trouve layne et bourre meslées ensemble, ils seront acquises au Roy et arses, et si paiera cellui à qui se sera, pour chacune livre, douze deniers.
+  cs: |-
+    libru; a ať nikdo nedává chlupy {bourre} do příze určené na sukno; a najde-li se taková příze, bude zabavena nebo spálena, totiž příze nebo chlupy, které budou smíšeny s vlnou, a [provinilec] zaplatí navíc dvanáct denárů {deniers} za každou libru; a stejně tak, najde-li se vlna a chlupy smíšené dohromady, propadnou králi a budou spáleny a ten, komu patří, zaplatí za každou libru dvanáct denárů.
+- typ: odstavec
+  de: |-
+    25. Item, que nul ne pourra filler ou faire filler estain au touret, sur peine de douze deniers pour chacune livre qui sera trouvée faisant le contraire.
+  cs: |-
+    25. Item, nikdo nesmí příst ani dávat příst česanou vlnu {estain} na kolovratu {touret}[^1], pod pokutou dvanácti denárů za každou libru, u níž se zjistí, že bylo jednáno opačně.
+- typ: odstavec
+  de: |-
+    26. Item, que doresenavant aucun ne mectra ne fera mectre ès Ville de Paris, Saint Marcel ne ès autres faulxbourgs d'icelle ville, ne ailleurs en la banlieue de Paris, noir de chaudière que l'en appelle à present mollée, fors en la manière et en la forme qui sensuit : c'est assavoir en et sur cheynes de seize à dix huit cens en laine plate, sur lesquelles sera mise tisture de layne blanche et noire neyve, avec partie de violet, taint en guesde et en garance, qui ne monte point plus du tiers qui vouldra; et s'ils n'y veulent point mectre de violet, faire le pourront et aussi en et sur cheynes à trois piez de quinze cens en laine ronde dont l'en fait petis draps et gros appellez gascheiz, sur quoy se mectra tisture de laine blanche et noire neyve sans aucune couleur.
+  cs: |-
+    26. Item, ať napříště nikdo v městě Paříži, v Saint-Marcel ani v jiných předměstích téhož města, ani jinde v pařížském okolí {banlieue} neužívá ani nedává užívat kotlovou čerň {noir de chaudière}, které se nyní říká mollée {mollée}[^2], leda způsobem a ve formě, jak následuje: totiž do a na osnovy {cheynes} o šestnácti až osmnácti stech [nití] z ploché vlny {laine plate}, na něž bude dán útek {tisture} z bílé a přirozeně černé {noire neyve} vlny s částí fialové, barvené borytem {guesde} a mořenou {garance}, a ten nepřesáhne třetinu, kdo by ji chtěl přidat; a nebudou-li tam chtít dávat žádnou fialovou, smějí tak učinit; a také do a na osnovy o třech stopách {à trois piez} o patnácti stech z okrouhlé vlny {laine ronde}, z nichž se dělají malá a hrubá sukna {draps} nazývaná gascheiz, na něž se dá útek z bílé a přirozeně černé vlny bez jakékoli barvy.
+- typ: odstavec
+  de: |-
+    27. Item, que aucun ne mecte layne tainte en ladite mollée avecques autres laines. Et quiconques fera le contraire des choses dessus dites, il paiera pour ung drap de vint aulnes trente sols d'amende, et sera l'une des lizières du drap ostée; et pour l'autre drap de douze aulnes prest, il paiera quinze sols d'amende et semblablement en sera ostée l'une des lizières, et pour chacune livre de layne meslée qui sera tainte en moslée, douze deniers, et du plus ou du moins, à la value..... (1).
+  cs: |-
+    27. Item, ať nikdo nemísí vlnu barvenou řečenou mollée s jinou vlnou. A kdokoli bude jednat proti výše řečeným věcem, zaplatí za jedno sukno o dvaceti loktech {aulnes} třicet sou pokuty {amende} a ze sukna bude odstraněn jeden z okrajů {lizières}; a za jiné, hotové sukno o dvanácti loktech zaplatí patnáct sou pokuty a stejně tak z něj bude odstraněn jeden z okrajů; a za každou libru smíšené vlny, která bude barvena mollée, dvanáct denárů, a za více či méně poměrně… (1).
+- typ: odstavec
+  de: |-
+    (1) 28. Les tisserands pourront teindre chez eux leurs draps en toutes couleurs, sauf la guède (bleu), ou avoir des valets chez les teinturiers.
+  cs: |-
+    (1) 28. Tkalci {tisserands} budou smět barvit svá sukna u sebe doma všemi barvami kromě borytu (modré), anebo mít své pacholky {valets} u barvířů {teinturiers}.
+- typ: odstavec
+  de: |-
+    29. Les deux tisserands teinturiers de guède seront remplacés, après leur décès, par l'assemblée des maîtres.
+  cs: |-
+    29. Za dva tkalce-barvíře borytem zvolí po jejich smrti náhradníky shromáždění mistrů.
+- typ: odstavec
+  de: 30. Défense aux maîtres de faire alliance entre eux pour baisser les prix.
+  cs: 30. Mistrům se zakazuje uzavírat mezi sebou spolky ke snižování cen.
+- typ: odstavec
+  de: |-
+    31 à 37. Droit de tonlieu de six deniers pour vente d'une pièce de drap entière en foire; de deux deniers en boutique, sur semaine; droits sur les autres territoires que celui du Roi. Tonlieux pour le fil.
+  cs: |-
+    31 až 37. Clo {tonlieu} šest denárů za prodej celého kusu sukna na jarmarku, dva denáry v krámě během týdne; poplatky na jiných panstvích, než je královské. Cla z příze.
+- typ: odstavec
+  de: 38. Amendes.
+  cs: 38. Pokuty.
+- typ: odstavec
+  de: 39. Un grand maître et deux jurés pour l'administration du métier.
+  cs: 39. Jeden velmistr {grand maître} a dva přísežní {jurés} ke správě řemesla.
+- typ: odstavec
+  de: 40, 41. Le tissage devra cesser chaque jour au coup de vêpres.
+  cs: 40, 41. Tkaní musí každý den ustat, jakmile zazvoní na nešpory.
+- typ: odstavec
+  de: |-
+    1384, 24 septembre. — Ordonnance prescrivant que les draps « seront aulnez par le feste de dessus qui est le milieu du drap et non pas par la lisière et à deux doye au-dessoubz dudit feste à tout le moins. Item nous deffendons à tous drappiers marchans et autres gens qui s'entremectent de drapperie, que ilz ne estandent ou facent estandre ne tirer leurs draps par le milieu ne ailleurs plus qu'ilz ne doivent estre estanduz ne tirez en faisant bonne drapperie, et n'y commectent aucunes autres fraudes ou deceptions ou prejudice du commun peuple..... » (Arch. nat., Livre rouge vieil, Y 2, fol. 248-265. — Coll. Lamoignon, t. III, fol. 9.)
+  cs: |-
+    1384, 24. září. — Nařízení {Ordonnance}, podle něhož se sukna „budou měřit na lokte podle hřbetu {feste}[^3] nahoře, který je středem sukna, a nikoli podle okraje, a to nejméně dva prsty pod řečeným hřbetem. Item zakazujeme všem soukeníkům {drappiers}, kupcům a jiným lidem, kteří se zabývají soukenictvím, aby svá sukna uprostřed ani jinde nenapínali ani nedávali napínat a natahovat více, než se mají při dobré výrobě sukna napínat a natahovat, a aby se nedopouštěli žádných jiných podvodů či klamů ke škodě obecného lidu…“ (Arch. nat., Livre rouge vieil, Y 2, fol. 248-265. — Coll. Lamoignon, t. III, fol. 9.)
+- typ: odstavec
+  de: |-
+    1391, 24 août. — Ordonnance et statuts par Jehan de Folleville, pour les tisserands de laine. (Coll. Lamoignon, t. III, fol. 117, mention d'après le 2e livre du Châtelet.)
+  cs: |-
+    1391, 24. srpna. — Nařízení a stanovy vydané Jehanem de Folleville pro tkalce vlny. (Coll. Lamoignon, t. III, fol. 117, zmínka podle 2. knihy Châtelet.)
+- typ: odstavec
+  de: |-
+    1391, 6 octobre. — Sentence du prévôt de Paris portant règlement pour les serpillières ou auvents des drapiers : « A tous ceulx qui ces presentes lettres verront, Jehan de Folleville..... Ordenons sur le fait desdites serpillières en la manière
+  cs: |-
+    1391, 6. října. — Rozhodnutí {Sentence} pařížského prévôta, kterým se upravují plachty {serpillières} neboli stříšky {auvents} soukeníků: „Všem, kdo tento list uvidí, Jehan de Folleville… Nařizujeme ve věci řečených plachet způsobem,
+poznamky:
+- n: 1
+  text: Estain (estaim) – dlouhovlasá česaná vlna, z níž se předla pevná osnovní příze; směla se příst jen na vřetenu, příze z kolovratu (touret) byla pokládána za slabší a méně stejnoměrnou.
+- n: 2
+  text: Mollée (moulée) – černé barvivo z brusného kalu (železité piliny a voda z brusů nožířů), smíšeného s duběnkami ap.; dávalo levnou, ale vlnu poškozující čerň, proto se smělo užívat jen pro určité druhy suken (srov. čl. 25–26 stanov z roku 1407 na s. 159). Noire neyve – přirozeně černá, nebarvená vlna. Význam údaje „à trois piez“ (o třech stopách) u osnovy není jistý.
+- n: 3
+  text: Feste (faîte) – hřbet podélně napůl přeloženého sukna, tj. střed jeho šíře; měřením uprostřed se zabraňovalo nadsazování délky měřením po vytaženém okraji.

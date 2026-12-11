@@ -1,0 +1,45 @@
+id: '289'
+list: '289'
+strana: recto
+sken: 315
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: V. 1612, mars.
+  cs: V. 1612, březen.
+- typ: odstavec
+  de: Statuts des chapeliers en 31 articles et lettres patentes de Louis XIII confirmatives.
+  cs: Stanovy {Statuts} kloboučníků {chapeliers} o 31 článcích a potvrzující patentní listina {lettres patentes} Ludvíka XIII.
+- typ: odstavec
+  de: Arch. nat., Ordonn., 1er vol. de Louis XIII, X1a 8647, fol. 401. — Coll. Lamoignon, t. X, fol. 683.
+  cs: Arch. nat., Ordonn., 1er vol. de Louis XIII, X1a 8647, fol. 401. — Coll. Lamoignon, t. X, fol. 683.
+- typ: odstavec
+  de: |-
+    Ce sont les articles qui, soubz le bon plaisir du Roy, seront accordez à la communauté des maistres chappeliers de la Ville, prevosté et viconté de Paris, pour estre par eux et leurs successeurs à l'advenir, qui voudront parvenir franchement en ladite maistrise, tenuz, entretenuz, gardez et observez de point en point, selon leur forme et teneur par promesse et serment, en tel cas requis et accoustumé(1) :
+  cs: |-
+    Toto jsou články, které s královým laskavým svolením budou uděleny cechu {communauté} mistrů kloboučníků {chappeliers} města, prévôtství a vikomtství Paříže, aby je oni i jejich nástupci, kteří budou napříště chtít svobodně dosáhnout řečeného mistrovského práva {maistrise}, drželi, zachovávali, střežili a dodržovali bod po bodu podle jejich formy a znění, slibem a přísahou, jak se v takovém případě žádá a je zvykem(1):
+- typ: odstavec
+  de: |-
+    3. Que ceulx qui aspireront à la maistrise par lettres, qu'ilz justiffieront de leur brevet d'apprentissage faict à Paris et de certiffication de cinq ans de service sans fraude comme compaignon en la maison des maistres de ladicte Ville, seront reçeuz en vertu desdictes lettres sans faire aucun chef d'oeuvre ny experience; et au regart de ceux qui n'auront faict apprentissage ny service, feront une legère experience de l'un des trois chappeaux, à l'option du juge, sans festins ny banquetz; et que deffenses seront faictes à tous maistres de prendre ny recevoir en leurs maisons ou chambres aucuns serviteurs comme compaignons qu'ilz n'ayent faict apprentissage dudict mestier soit en ceste Ville de Paris ou en autres villes, et faict apparoir de leur brevet d'apprentissage quittancyé, à peine de vingt livres parisis d'amende applicable moictié au Roy et l'autre moictié aux jurez.
+  cs: |-
+    3. Že ti, kdo budou usilovat o mistrovské právo na základě [královských] listů {lettres}[^1] a prokáží se učební smlouvou {brevet d'apprentissage} uzavřenou v Paříži a potvrzením o pěti letech služby bez podvodu jako tovaryš {compaignon} v domě mistrů řečeného města, budou na základě řečených listů přijati, aniž by dělali jakýkoli mistrovský kus {chef d'oeuvre} či zkoušku {experience}; ti, kdo se neučili ani nesloužili, vykonají lehkou zkoušku z jednoho ze tří klobouků podle volby soudce, bez hostin a banketů. A že všem mistrům bude zakázáno brát nebo přijímat do svých domů či komor jakékoli čeledíny {serviteurs} jako tovaryše, pokud se v řečeném řemesle {mestier} nevyučili, ať v tomto městě Paříži, nebo v jiných městech, a nepředložili svou kvitovanou učební smlouvu, pod pokutou {amende} dvaceti pařížských liber {livres parisis}, připadající napůl králi a napůl přísežným {jurez}.
+- typ: odstavec
+  de: |-
+    10. Que aux pauvres maistres qui ne pourront faire trafficq de marchandise neufve sera permis achepter et vendre tous vieux chappeaux, en renonçeant au prealable en justice, en la presence des jurez, de travailler en neuf ny tenir bouticque ouverte, ains travailleront en chambres, et placez pour vendre aux places qui leur seront designées par justice, à peine de confiscation et d'amende, lesquelz pauvres maistres ne pourront avoir aucuns outilz servans à travailler en neuf; et lorsqu'ilz voudront quicter le viel, faire le pourront pour prendre le neuf, en le denonçeant au prealable en justice et aux jurez dudict mestier, aux peines que dessus.
+  cs: |-
+    10. Že chudým mistrům, kteří nebudou moci obchodovat s novým zbožím, bude dovoleno kupovat a prodávat všechny staré klobouky, pokud se předem před soudem a za přítomnosti přísežných zřeknou práce na novém zboží i otevřeného krámu; budou pracovat v komorách {chambres}[^2] a k prodeji se postaví na místa, která jim určí soud, pod trestem konfiskace a pokuty. Tito chudí mistři nesmějí mít žádné nástroje sloužící k práci na novém zboží; a budou-li chtít práci se starým zbožím opustit a přejít k novému, mohou tak učinit, ohlásí-li to předem soudu a přísežným řečeného řemesla, pod tresty uvedenými výše.
+- typ: odstavec
+  de: |-
+    11. Item, pour eviter aux abbuz et empescher les maladies contagieuses, tous pauvres maistres qui auront opté le viel ouvrage, comme dict est, seront tenuz, aians achepté des vieux chappeaux, auparavant que iceux vendre, les faire nettoier et desgraisser, bien et deuement lesciver en bouillon de forte lescive, pour iceulx faire teindre au bouillon de teinture pour corriger et oster desdicts vieux
+  cs: |-
+    11. Item, aby se předešlo podvodům a zabránilo nakažlivým nemocem, budou všichni chudí mistři, kteří si, jak řečeno, zvolili práci se starým zbožím, povinni staré klobouky, které nakoupí, dříve než je prodají, dát vyčistit a odmastit, řádně a náležitě vyvařit v silném vroucím louhu {lescive} a pak je dát obarvit ve vroucí barvířské lázni, aby se napravily a aby se z řečených starých
+- typ: odstavec
+  de: (1) Les articles de ces statuts, calqués sur ceux de 1578, diffèrent seulement dans les numéros insérés ici.
+  cs: (1) Články těchto stanov jsou převzaty ze stanov z roku 1578 a liší se od nich jen v článcích, jejichž čísla jsou zde otištěna.
+poznamky:
+- n: 1
+  text: 'Mistrovství „na základě listů“ (maîtrise par lettres): král při zvláštních příležitostech (nástup na trůn, sňatek, narození následníka) uděloval či prodával listy, které držitele opravňovaly stát se mistrem bez obvyklého mistrovského kusu. Cechy se proti nim bránily; srov. níže na s. 293 zmínku o tom, jak si kloboučníci roku 1644 vykoupili osvobození od přijímání takových mistrů.'
+- n: 2
+  text: '„Travailler en chambre“ – pracovat v soukromé místnosti, ne v krámu otevřeném do ulice; tzv. chambrelan pracoval doma bez práva otevřeně prodávat.'

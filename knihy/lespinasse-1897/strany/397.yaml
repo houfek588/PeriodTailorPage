@@ -1,0 +1,58 @@
+id: '397'
+list: '397'
+strana: recto
+sken: 423
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    assavoir deux tenans bouticques se meslans de marchandise deppendant de l'estat de ceinturier et ung forgeant et limant les fers des ceintures aussy tenant boutique ouverte, lesquels jurez et gardes seront deux ans entiers et seront esleus par la pluralité des voix des maistres dudit metier, le lendemain de la decolation de St Jehan-Baptiste, en la forme et manière que se font les eslections des jurés et gardes des autres mestiers de la Ville de Paris, et y en aura toujours ung antien avec ung jeune. Lesdits jurez et gardes auront pour leur salaire, quand ils passeront un maistre ceinturier, chacun quarante solz parisis; et en faisant l'eslection desdits jurez, sera fait par mesme moien eslection d'un clerc dudit mestier, pour advertir la communaulté lorsqu'il arrivera de la marchandise foraine, et servir à la confrairie, et faire ce que les clercs dudit mestier sont tenus et ont accoustumé de faire.
+  cs: |-
+    totiž dva, kteří mají krámy {bouticques} a zabývají se zbožím náležejícím ke stavu {estat} výrobců opasků {ceinturier}, a jeden, který kove a piluje železné části opasků {ceintures} a rovněž má otevřený krám; tito přísežní a strážci {jurez et gardes} budou v úřadě celé dva roky a budou voleni většinou hlasů mistrů řečeného řemesla {metier} den po Stětí svatého Jana Křtitele[^1], stejnou formou a způsobem, jakým se konají volby přísežných a strážců jiných řemesel města Paříže, a vždy bude jeden starší s jedním mladším. Řečení přísežní a strážci dostanou jako odměnu, když přijmou mistra výrobce opasků, každý čtyřicet pařížských sou {solz parisis}; a při volbě řečených přísežných bude zároveň zvolen písař {clerc} řečeného řemesla, aby uvědomoval obec řemesla {communaulté}, když přijde přespolní zboží {marchandise foraine}, sloužil bratrstvu {confrairie} a konal to, co písaři řečeného řemesla jsou povinni a zvyklí konat.
+- typ: odstavec
+  de: |-
+    29. Item, que chacun maistre ceinturier payera par chacun an le jour St Jean Baptiste, patron de leur mestier, la somme de huit solz parisis, et chacun compagnon quatre sols parisis, pour entretenir et celebrer le saint service, dont la charge sera commise à deux maistres de confrairie, lesquels seront à ceste fin esleus le lendemain Monsieur St Jean Baptiste, et seront deux ans et rendront compte à la fin de leurs charges.
+  cs: |-
+    29. Dále, každý mistr výrobce opasků zaplatí každý rok v den svatého Jana Křtitele, patrona jejich řemesla, částku osmi pařížských sou a každý tovaryš {compagnon} čtyři pařížská sou na udržování a slavení bohoslužby; péče o ni bude svěřena dvěma mistrům bratrstva {maistres de confrairie}, kteří budou k tomu účelu zvoleni den po svátku pana svatého Jana Křtitele, budou v úřadě dva roky a na konci svého úřadu složí účty.
+- typ: odstavec
+  de: |-
+    30. Item, que nul, s'il n'est maistre ceinturier à Paris, ne pourra faire ceintures, ni aultres choses deppendans dudit mestier, s'il n'a fait apprentissage de ceinturier, en peine de confiscation des marchandises et de l'amende de six escus.
+  cs: |-
+    30. Dále, nikdo, kdo není mistrem výrobcem opasků v Paříži, nesmí dělat opasky ani jiné věci náležející k řečenému řemeslu {mestier}, nevyučil-li se {apprentissage} výrobcem opasků, pod trestem konfiskace zboží a pokuty {amende} šesti écu {escus}.
+- typ: odstavec
+  de: |-
+    31. Item, que quant les jurez auront reçeu ung compagnon à chef d'euvre et qu'il aura faict le serment en Chastellet, les jurés seront tenus luy faire lire les ordonnances, afin qu'il n'en pretende cause d'ignorance à l'advenir.
+  cs: |-
+    31. Dále, když přísežní připustí tovaryše k mistrovskému kusu {chef d'euvre} a ten složí přísahu v Châteletu, budou přísežní povinni dát mu přečíst nařízení {ordonnances}, aby se v budoucnu nemohl vymlouvat na jejich neznalost.
+- typ: odstavec
+  de: |-
+    32. Item, que les maistres ceinturiers, lesquels auront fait et monté des ceintures pour marchans ou merciers du pallais, ne les delivreront que premièrement, estant achevées, les jurés dudit mestier ne les ayent veues et visitées, en peine de l'amende de deux escus.
+  cs: |-
+    32. Dále, mistři výrobci opasků, kteří zhotoví a smontují opasky pro obchodníky nebo kramáře {merciers} z Paláce, je nesmějí vydat, dokud je po dokončení nejprve neprohlédnou přísežní řečeného řemesla, pod pokutou dvou écu.
+- typ: odstavec
+  de: |-
+    33. Item, que tous maistres ceinturiers ne pourront faire boucles de trois pièces, qu'elles ne soient de trois pièces brasées et de gros fil de fer suffisant et le tenant fort, et les bloucles de deux pièces bien brasées, et le fil de fer suffisant, en sorte qu'elle soit trouvée bonne par les jurez, en peine d'ung escu d'amende.
+  cs: |-
+    33. Dále, žádní mistři výrobci opasků nesmějí dělat trojdílné přezky {boucles de trois pièces}, které by nebyly ze tří kusů spájených natvrdo {brasées} a z dostatečně silného železného drátu a pevně nedržely, a dvoudílné přezky [musí být] dobře spájené natvrdo a z dostatečného železného drátu, tak aby je přísežní shledali dobrými, pod pokutou jednoho écu.
+- typ: odstavec
+  de: |-
+    34. Item, que tous maistres ceinturiers forgeant les fers des ceintures seront tenus de les forger de bon fer et bien doubler, en peine d'un escu d'amende.
+  cs: |-
+    34. Dále, všichni mistři výrobci opasků, kteří kovají železné části opasků, budou povinni kovat je z dobrého železa a dobře je zdvojovat {doubler}, pod pokutou jednoho écu.
+- typ: odstavec
+  de: |-
+    35. Item, il est deffendu à tous maistres ceinturiers de ceste Ville de Paris de lotir aulcunes marchandises foraines, sy ce n'est pour l'emploier en sa boutique, et ne pourra vendre son lot à aulcun maistre ceinturier ny autres pour en avoir pièces d'argent, en peine de deux escus d'amende.
+  cs: |-
+    35. Dále se všem mistrům výrobcům opasků tohoto města Paříže zakazuje brát podíl {lotir} z jakéhokoli přespolního zboží, leda aby je užili ve svém krámě, a nikdo nesmí svůj podíl {lot}[^2] prodat žádnému mistru výrobci opasků ani jiným, aby za něj získal peníze, pod pokutou dvou écu.
+- typ: odstavec
+  de: |-
+    36. Item, que toutes bloucles et ferrures deppendans dudit estat de ceinturier
+  cs: |-
+    36. Dále, všechny přezky {bloucles} a kování {ferrures} náležející k řečenému stavu výrobců opasků
+poznamky:
+- n: 1
+  text: Stětí svatého Jana Křtitele (Décollation de saint Jean-Baptiste) – svátek 29. srpna; volba se tedy konala 30. srpna. V čl. 29 je patrně míněn tentýž svátek patrona řemesla.
+- n: 2
+  text: Lot – podíl na přespolním zboží, které přísežní rozdělovali mezi mistry (viz čl. 24); zákaz brání překupnictví s přiděleným zbožím.

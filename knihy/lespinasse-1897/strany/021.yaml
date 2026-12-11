@@ -1,0 +1,48 @@
+id: '021'
+list: '21'
+strana: recto
+sken: 47
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    obliger à plus long temps, lesdiz maistres les y pourront bien prendre; et à ce les y faire obliger sera tenu le maistre dedens la huitaine, en paiant, pour la prinse dudit aprentilz, quatre sols parisis, moictié au Roy, nostre sire, et l'autre moictié au maistre, sur peine de vint sols parisis d'amende, à appliquer moictié au Roy et moictié aux jurez dudit mestier et au maistre; et s'il a enffant ou enffans nez en loyal mariage, il les pourra tenir avec ses apprentilz et leur monstrer et enseigner ledit mestier franchement.
+  cs: |-
+    zavázat na delší dobu, řečení mistři {maistres} je tak smějí přijmout; a mistr je povinen dát je k tomu zavázat do osmi dnů {dedens la huitaine} a zaplatit za přijetí učně {aprentilz} čtyři pařížská sou {sols parisis}, polovinu králi, našemu pánu, a druhou polovinu mistrovi,[^1] pod pokutou {amende} dvaceti pařížských sou, z níž polovina připadne králi a polovina přísežným {jurez} řemesla a mistrovi; má-li dítě nebo děti zrozené v řádném manželství, smí je mít u sebe spolu se svými učni a bezplatně {franchement} je řemeslu ukazovat a učit.
+- typ: odstavec
+  de: |-
+    5. Item, et que doresenavant aucun qui aura esté apprantilz et aura aprins son mestier en la Ville de Paris, ne sera reçeu maistre oudit mestier s'il n'a esté ledit temps de quatre ans apprentilz et s'il n'est homme de bonne vie et honneste conversation, et s'il n'est experimenté et fait ung chef-d'oeuvre en l'ostel d'un des jurez et gardes dudit mestier, c'est assavoir : une pièce de tixus des plus larges contenant trois ou quatre aulnes de plain ouvrage, et que ledit chef d'oeuvre soit trouvé bon et suffisant. Et se tel est rapporté à nous ou à nostre lieutenant, à ce appelé le procureur, il sera reçeu et passé maistre oudit mestier, en paiant cent sols parisis à applicquer en ceste manière, c'est assavoir : trente sols parisis au Roy, nostre sire, et dix sols parisis à la confrairie et dix sols parisis aux jurez, et les autres cinquante sols parisis seront appliqués à disner ausdiz maistres et jurez dudit mestier (1).
+  cs: |-
+    5. Item, nikdo, kdo byl učněm a vyučil se řemeslu {mestier} v Městě Paříži, nebude napříště přijat za mistra řemesla, nebyl-li učněm po řečenou dobu čtyř let a není-li to muž dobrého života a počestných mravů, nebyl-li vyzkoušen {experimenté} a nezhotovil-li v domě některého z přísežných a strážců {gardes} řemesla mistrovský kus {chef-d'oeuvre}, totiž kus pásku {tixus} z nejširších o délce tří nebo čtyř loket {aulnes} plné práce {plain ouvrage}, a neshledá-li se ten mistrovský kus dobrým a dostatečným. Bude-li o tom tak podána zpráva nám nebo našemu zástupci {lieutenant} za přítomnosti k tomu přizvaného prokurátora, bude přijat a povýšen na mistra řemesla, zaplatí-li sto pařížských sou, rozdělených takto: třicet pařížských sou králi, našemu pánu, deset pařížských sou bratrstvu {confrairie} a deset pařížských sou přísežným, a zbylých padesát pařížských sou bude vynaloženo na hostinu {disner} pro řečené mistry a přísežné řemesla (1).
+- typ: odstavec
+  de: |-
+    11. Item, et se aucune vefve d'aucun maistre dudict mestier se remarie à aucun varlet ouvrier dudict mestier, de bonnes vye et honneste conversation, icelui varlet aura la franchise dudict mestier et sera passé maistre sans faire chef d'euvre, en paiant cent solz parisis à applicquer comme dessus, c'est assavoir : trente solz parisis au Roy et dix solz parisis aux jurés et dix solz parisis aux maistres, et les autres cinquante solz parisis au disner des maistres et jurez dudit mestier.
+  cs: |-
+    11. Item, vdá-li se vdova po některém mistrovi řemesla znovu za některého tovaryše {varlet ouvrier} řemesla dobrého života a počestných mravů, tento tovaryš získá právo řemesla {franchise} a bude povýšen na mistra bez zhotovení mistrovského kusu, zaplatí-li sto pařížských sou rozdělených jako výše, totiž třicet pařížských sou králi, deset pařížských sou přísežným a deset pařížských sou mistrům a zbylých padesát pařížských sou na hostinu mistrů a přísežných řemesla.
+- typ: odstavec
+  de: |-
+    12. Item, aucun maistre ne pourra ourdir fil layne ou florin avec soye pour ce que l'euvre seroit faulse et mauvaise, sur peine de brusler ledit ouvrage et soixante sols parisis d'amende, à applicquer moictié au Roy et le seurplus moictié aux jurez et au mestier.
+  cs: |-
+    12. Item, žádný mistr nesmí snovat {ourdir} nit, vlnu nebo floret {florin} spolu s hedvábím {soye}, protože by výrobek byl falešný a špatný, pod trestem spálení výrobku a pokutou šedesáti pařížských sou, z níž polovina připadne králi a zbytek napůl přísežným a řemeslu.
+- typ: odstavec
+  de: |-
+    13. Item, que aucun desdits maistres ne puisse vendre ou faire vendre tixu de soye vermeil pour cramoisi, sur peine de confiscation dudit tixu au Roy, nostre sire, et de soixante sols parisis d'amende, à appliquer moictié au Roy et le seurplus aux jurez et au mestier.
+  cs: |-
+    13. Item, žádný z řečených mistrů nesmí prodávat ani dávat prodávat hedvábný pásek barvený na rumělkovou červeň {vermeil} jako karmínový {cramoisi},[^2] pod trestem zabavení pásku ve prospěch krále, našeho pána, a pokutou šedesáti pařížských sou, z níž polovina připadne králi a zbytek přísežným a řemeslu.
+- typ: odstavec
+  de: |-
+    14. Item, que aucun ne fera aucuns tixus s'ils ne sont de bonne soye, loyalle
+  cs: |-
+    14. Item, nikdo nebude dělat pásky, které by nebyly z dobrého, poctivého
+- typ: odstavec
+  de: |-
+    (1) 6. Le compagnon étranger devra servir un an en payant 8 sols, puis faire le chef-d'oeuvre et verser 8 livres pour droits de maîtrise. 7. Défense de tenir ouvroir sans être reçu maître. 8. Défense de garder un valet ou apprenti de mauvaise vie. 9. Les fils de maîtres seront reçus sans chef-d'oeuvre, en payant 20 sols. 10. Les veuves pourront continuer le métier.
+  cs: |-
+    (1) 6. Cizí tovaryš {compagnon étranger} bude muset rok sloužit a zaplatit 8 sou, potom zhotovit mistrovský kus a odvést 8 liber {livres} mistrovských poplatků {droits de maîtrise}. 7. Zákaz mít dílnu {ouvroir} bez přijetí za mistra. 8. Zákaz držet pacholka {valet} nebo učně špatného života. 9. Synové mistrů budou přijímáni bez mistrovského kusu za poplatek 20 sou. 10. Vdovy smějí v řemesle pokračovat.
+poznamky:
+- n: 1
+  text: 'Tak v tisku („l''autre moictié au maistre“); poplatek za přijetí učně jinde připadá napůl králi a napůl bratrstvu (srov. čl. 4 stanov z roku 1514 na s. 26). Možná jde o chybu opisu za „aux maistres“ (mistrům jako obci řemesla).'
+- n: 2
+  text: 'Vermeil = jasně červená barva získaná levnějšími barvivy (např. z mořeny); cramoisi = drahý karmín barvený kermesem. Prodávat levněji barvené hedvábí za karmínové bylo podvodem (srov. čl. 22 stanov z roku 1566 na s. 30).'

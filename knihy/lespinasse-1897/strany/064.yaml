@@ -1,0 +1,65 @@
+id: '064'
+list: '64'
+strana: verso
+sken: 90
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    jaunes, blanches, écrues et d'horties (1). Il y avait six lingères parmi les métiers suivant la Cour; un édit de 1694 nomme en titre d'office 34 nouveaux auneurs jurés.
+  cs: |-
+    žlutá, bílá, surová a kopřivová (1). Mezi řemeslníky, kteří následovali dvůr {métiers suivant la Cour},[^1] bylo šest švadlen prádla {lingères}; edikt z roku 1694 zřizuje jako úřady {en titre d'office} 34 nových přísežných měřičů plátna {auneurs jurés}.
+- typ: odstavec
+  de: |-
+    La confrérie n'est pas citée dans les différents textes de statuts, bien qu'elle eût une grande importance; elle était dédiée à sainte Vénitienne et à sainte Véronique, en souvenir de laquelle les lingères firent reproduire la sainte face sur les jetons (2).
+  cs: |-
+    Bratrstvo {confrérie} se v jednotlivých zněních stanov nezmiňuje, přestože mělo velký význam; bylo zasvěceno svaté Vénitienne a svaté Veronice,[^2] na jejíž památku daly švadleny prádla na své jetony {jetons} vyrazit svatou tvář (2).
+- typ: odstavec
+  de: |-
+    Les offices de jurés et auditeurs des comptes furent unis à la communauté pour la somme principale de 20,000 livres. A cette occasion, les lingères font reprendre les règlements leur accordant le droit exclusif de la vente des toiles et la visite de tous les endroits privilégiés. Elles créèrent six nouvelles maîtrises sans qualité, malgré le droit que les jurées s'étaient réservé d'accorder gratuitement une maîtrise pendant la durée de leur jurande.
+  cs: |-
+    Úřady přísežných {jurés} a revizorů účtů {auditeurs des comptes} byly s cechem {communauté} spojeny za jistinu 20 000 liber {livres}. Při té příležitosti si švadleny prádla dávají znovu potvrdit předpisy, které jim přiznávají výhradní právo prodávat plátno {toiles} a provádět prohlídku {visite} všech privilegovaných míst. Zřídily šest nových mistrovských práv {maîtrises} pro uchazečky bez předepsané způsobilosti {sans qualité}, ačkoli si přísežné {jurées} vyhradily právo udělit po dobu svého úřadu {jurande} jedno mistrovské právo zdarma.
+- typ: odstavec
+  de: |-
+    En 1750, les lingères figurent parmi les métiers les plus nombreux : on comptait dans Paris 659 maîtresses. Pour l'union des inspecteurs des jurés en 1745, elles avaient payé le chiffre important de 40,000 livres. Réorganisées en communauté en 1776, avec maîtrise de 300 livres, elles sont un des rares métiers qui exécutèrent l'ordre de rédiger des statuts. Ils ont été homologués par lettres patentes du 1er juin 1782.
+  cs: |-
+    Roku 1750 patří švadleny prádla k nejpočetnějším řemeslům: v Paříži se jich napočítalo 659 mistrových {maîtresses}. Za připojení úřadů inspektorů přísežných {inspecteurs des jurés} k cechu zaplatily roku 1745 značnou částku 40 000 liber. Roku 1776 byly znovu zřízeny jako cech s mistrovským poplatkem {maîtrise} 300 liber a patří k těm nemnoha řemeslům, která splnila příkaz sepsat stanovy {statuts}. Ty byly schváleny patentní listinou {lettres patentes} z 1. června 1782.
+- typ: odstavec
+  de: Collection de la Ville de Paris.
+  cs: Collection de la Ville de Paris.[^3]
+- typ: nadpis
+  uroven: 2
+  de: I. 1303, 24 février.
+  cs: I. 1303, 24. února.
+- typ: odstavec
+  de: |-
+    Lettres du prévôt de Paris portant règlement sur les places des marchandes lingères dans les Halles.
+  cs: |-
+    Listina pařížského prévôta {prévôt de Paris} upravující místa obchodnic švadlen prádla {marchandes lingères} v Halles.
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 158. — Ms. Delamare, fr. 11709, fol. 48. Arch. nat., ms. Châtelet, KK, 1336, fol. 100. — Coll. Lamoignon, t. I, fol. 343.
+  cs: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 158. — Ms. Delamare, fr. 11709, fol. 48. Arch. nat., ms. Châtelet, KK, 1336, fol. 100. — Coll. Lamoignon, t. I, fol. 343.
+- typ: odstavec
+  de: |-
+    À touz ceulx qui verront ces lettres, Pierre li Jumiaus, garde de la prevosté de Paris, salut. Comme jadis il eust une place vuide à Paris, tenant aus murs de
+  cs: |-
+    Všem, kdo tento list uvidí, Pierre li Jumiaus, správce pařížského prévôtství {garde de la prevosté de Paris}, pozdrav. Jelikož kdysi bylo v Paříži prázdné prostranství přiléhající ke zdem
+- typ: odstavec
+  de: (1) Voir ci-dessous, Drapiers.
+  cs: (1) Viz níže, Soukeníci.
+- typ: odstavec
+  de: |-
+    (2) La confrérie des lingères des Halles, établie à Saint-Eustache en 1418, était dédiée à sainte Vénice ou Vénitienne, à l'autel de sainte Madeleine (Lebeuf, Histoire de Paris, éd. Cocheris, t. I, p. 235). Celle des toilières-lingères était à l'église Saint-Sauveur, rue Saint-Denis. Le livre des confréries (fol. 152) donne une gravure faite en 1677 représentant saint Louis et sainte Véronique, dont elles célébraient la fête le 25 août et le 9 septembre. On les appelle lingères, toilières, canevassières.
+  cs: |-
+    (2) Bratrstvo švadlen prádla z Halles, založené roku 1418 u kostela Saint-Eustache, bylo zasvěceno svaté Vénice neboli Vénitienne, při oltáři svaté Magdalény (Lebeuf, Histoire de Paris, vyd. Cocheris, sv. I, s. 235). Bratrstvo obchodnic s plátnem a švadlen prádla {toilières-lingères} sídlilo v kostele Saint-Sauveur v ulici Saint-Denis. Livre des confréries (fol. 152) přináší rytinu z roku 1677 zobrazující svatého Ludvíka a svatou Veroniku, jejichž svátek slavily 25. srpna a 9. září. Nazývají se švadleny prádla, obchodnice s plátnem {toilières} a obchodnice s kanavou {canevassières}.
+poznamky:
+- n: 1
+  text: Métiers suivant la Cour – privilegovaní řemeslníci a obchodníci, kteří zásobovali královský dvůr a doprovázeli ho; nepodléhali cechovním stanovám a spadali pod soudní pravomoc prévôta královského domu (prévôt de l'Hôtel).
+- n: 2
+  text: Sainte Vénice / Vénitienne – lidová francouzská podoba jména svaté Veroniky (Bérénice → Venice); v textu jde tedy fakticky o tutéž světici pod dvěma jmény.
+- n: 3
+  text: 'Popisek k vyobrazení pod úvodem editora (v edici není samostatný obrázek): čtyři jetony cechu švadlen prádla, zřejmě líc a rub dvou ražeb. 1) Rouška se svatou tváří (Veraikon), opis COMMUNAUTÉ DES MARCHANDES LINGÈRES – Cech obchodnic švadlen prádla; 2) nápis VERONIQUE 1713 v ornamentálním rámci; 3) poprsí krále v paruce, opis LUD. XV REX CHRISTIANISS. – Ludvík XV., nejkřesťanštější král; 4) rouška s nápisem VERONICA ve věnci, opis COMMUNAUTÉ DES MARCH. LINGÈRES, letopočet 1719. Popisek „Collection de la Ville de Paris“ = sbírka města Paříže.'

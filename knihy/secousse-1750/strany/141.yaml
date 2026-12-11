@@ -1,0 +1,41 @@
+id: '141'
+list: '141'
+strana: recto
+sken: 166
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (c) Règlement pour les Ouvriers qui font des Cardes dans la Ville de Rouen.
+  cs: (c) Řád pro řemeslníky, kteří vyrábějí česla, ve městě Rouenu.
+- typ: odstavec
+  de: CHARLES VI. à Paris, le 30. & le 8. d'Août 1397.
+  cs: Karel VI. V Paříži, 30. a 8. srpna 1397.[^1]
+- typ: odstavec
+  de: CHARLES, &c. Savoir faisons à tous présens & avenir, Nous avoir veues les Lettres desquelles la teneur s'ensuit.
+  cs: KAREL atd. Oznamujeme všem přítomným i budoucím, že jsme viděli listinu, jejíž znění následuje.
+- typ: odstavec
+  de: |-
+    A Tous ceulz qui ces présentes Lettres verront. Jehan de la Tuille, Bailli de Rouen & de Gisors: Salut. Comme plusieurs des Gardes, Maistres & Ouvriers du mestier de Carderie & de faire Cardes en la Ville & Banlieue de Rouen, Nous eussent naguerres
+  cs: |-
+    Všem, kdo tuto listinu uvidí, Jehan de la Tuille, bailli {Bailli} rouenský a gisorský: pozdrav. Poněvadž nám několik strážců {Gardes}, mistrů {Maistres} a řemeslníků {Ouvriers} řemesla {mestier} výroby česel {Carderie} a zhotovování česel {Cardes}[^2] ve městě Rouenu a jeho předměstském okrsku {Banlieue} nedávno
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: (c) Trésor des Chartres, Registre 152. Pièce IIII.ˣˣ VII. (87.)
+  cs: (c) Trésor des Chartres, Registre 152. Pièce IIII.ˣˣ VII. (87.)
+- typ: odstavec
+  de: |-
+    Il y a à la page 273. du sixième Volume de ce Recueil, des Lettres de Charles V. du mois de Juillet 1377. qui contiennent pour ces mêmes ouvriers, un règlement à peu près semblable, mais moins ample.
+  cs: |-
+    Na s. 273 šestého svazku této sbírky je listina Karla V. z července 1377, která pro tytéž řemeslníky obsahuje téměř stejný, ale méně obsáhlý řád {règlement}.
+poznamky:
+- n: 1
+  text: |-
+    Marginální záhlaví spojuje dvě data listin Karla VI.: královský mandát bailliovi je dán v Paříži 8. srpna 1397 (s. 144), závěrečné potvrzení „předposledního dne srpna“, tj. 30. srpna 1397 (s. 145). Vložená listina bailliho je ze 14. srpna 1397.
+- n: 2
+  text: |-
+    Česlo (mykadlo) k rozčesávání vlny před předením tvořila dřevěná deska s držadlem (fust), na níž byl napnut kožený podklad (assiete) prošitý hustými zahnutými zuby z drátu (fil). Carderie zde znamená výrobu česel, ne česání vlny.

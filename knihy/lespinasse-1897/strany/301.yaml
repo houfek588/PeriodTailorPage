@@ -1,0 +1,129 @@
+id: '301'
+list: '301'
+strana: recto
+sken: 327
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    plumes de heron faux parmy les plumes de heron fin, ny mesme plumes de vautours, signes, paons, oyes et aultres generallement quelconques, pour les mesler
+  cs: |-
+    falešná volavčí pera {plumes de heron faux} mezi pravá volavčí pera, ani dokonce supí, labutí, paví, husí a jakákoli jiná pera, aby je míchali
+- typ: odstavec
+  de: 12. Si le maître chasse son apprenti, celui-ci sera placé ailleurs par les jurés.
+  cs: 12. Vyžene-li mistr svého učně {apprenti}, umístí ho přísežní {jurés} jinde.
+- typ: odstavec
+  de: 13. Le maître qui aurait débauché un apprenti serait condamné à 200 livres au profit de la communauté.
+  cs: 13. Mistr, který by [jinému mistrovi] přetáhl učně, bude odsouzen k zaplacení 200 liber {livres} ve prospěch cechu {communauté}.
+- typ: odstavec
+  de: 14. Les compagnons, après quatre ans de service, seront admis au chef-d'œuvre et à la maîtrise.
+  cs: 14. Tovaryši {compagnons} budou po čtyřech letech služby připuštěni k mistrovskému kusu {chef-d'œuvre} a k mistrovskému právu {maîtrise}.
+- typ: odstavec
+  de: 15. L'aspirant fera son chef-d'œuvre en présence des jurés, de six anciens bacheliers, de deux anciens maîtres et de deux modernes.
+  cs: 15. Uchazeč zhotoví mistrovský kus za přítomnosti přísežných, šesti starých bakalářů {anciens bacheliers}, dvou starých mistrů a dvou mladých mistrů {modernes}.
+- typ: odstavec
+  de: 16. Outre les droits du Roi, l'aspirant payera 3 livres 4 sols à chacun des jurés, 12 livres à la confrérie, 12 livres à la communauté.
+  cs: 16. Kromě královských poplatků zaplatí uchazeč každému z přísežných 3 libry 4 sou {sols}, bratrstvu {confrérie} 12 liber a cechu 12 liber.
+- typ: odstavec
+  de: 17. Les anciens bacheliers pourront tous assister au chef-d'œuvre.
+  cs: 17. Zhotovení mistrovského kusu smějí přihlížet všichni staří bakaláři.
+- typ: odstavec
+  de: 18. Les fils de maîtres ne payeront aucuns droits et feront seulement le serment. Ils ne tiendront boutique qu'à 16 ans accomplis.
+  cs: 18. Synové mistrů nebudou platit žádné poplatky a složí jen přísahu. Krám smějí mít až po dovršení 16 let.
+- typ: odstavec
+  de: 19. Ils ne tiendront pas lieu d'apprentis.
+  cs: 19. Nezaujímají místo učně.
+- typ: odstavec
+  de: 20. Les maîtres pourront s'établir dans toutes les autres villes, mais sans faire d'apprentis.
+  cs: 20. Mistři se smějí usadit ve všech ostatních městech, nesmějí tam však vyučovat učně.
+- typ: odstavec
+  de: 21. Les maîtres plumassiers ayant payé la somme de 700 livres le 31 juin 1658 sont dispensés du droit d'avènement à la couronne.
+  cs: 21. Mistři péřníci {plumassiers}, kteří 31. června 1658 zaplatili částku 700 liber, jsou osvobozeni od poplatku za nástup na trůn {droit d'avènement}.[^1]
+- typ: odstavec
+  de: 22. Nul compagnon ne quittera son maître avant l'expiration de l'année d'engagement.
+  cs: 22. Žádný tovaryš neopustí svého mistra před uplynutím roku, na který se zavázal.
+- typ: odstavec
+  de: 23. Les maîtres feront visiter les objets destinés à la vente pendant les foires.
+  cs: 23. Mistři dají prohlédnout předměty určené k prodeji na trzích.
+- typ: odstavec
+  de: 24. Tous compagnons coupables d'action honteuse seront déchus de la maîtrise.
+  cs: 24. Všichni tovaryši, kteří se provinili hanebným činem, ztrácejí nárok na mistrovské právo.
+- typ: odstavec
+  de: 25. Les maîtres catholiques ne prendront aucun compagnon de la religion prétendue réformée, dans la crainte des accidents pour la croyance de leurs enfants.
+  cs: 25. Katoličtí mistři nepřijmou žádného tovaryše takzvaného reformovaného náboženství {religion prétendue réformée},[^2] aby tím neutrpěla víra jejich dětí.
+- typ: odstavec
+  de: 26. Les veuves jouiront pendant leur veuvage des privilèges de la maîtrise.
+  cs: 26. Vdovy budou po dobu vdovství požívat výsad mistrovského práva.
+- typ: odstavec
+  de: 27. Les compagnons épousant une veuve obtiendront la maîtrise après apprentissage en payant les droits ordinaires, plus 20 livres à la confrérie et 20 livres à la communauté.
+  cs: 27. Tovaryši, kteří se ožení s vdovou [po mistrovi], získají po vyučení mistrovské právo, zaplatí-li obvyklé poplatky a navíc 20 liber bratrstvu a 20 liber cechu.
+- typ: odstavec
+  de: 28. Le transport d'apprenti d'un maître à l'autre devra être autorisé par les jurés.
+  cs: 28. Převod učně od jednoho mistra k druhému musí schválit přísežní.
+- typ: odstavec
+  de: 29. Les maîtres devront prévenir les jurés des abus et fautes qu'ils remarqueront.
+  cs: 29. Mistři musí oznamovat přísežným nepořádky a prohřešky, kterých si všimnou.
+- typ: odstavec
+  de: 30. Défense aux maîtres ou autres de travailler pour le compte d'un marchand, à peine de 500 livres d'amende.
+  cs: 30. Zákaz mistrům i jiným pracovat na účet obchodníka, pod pokutou {amende} 500 liber.
+- typ: odstavec
+  de: 31. Défense d'acheter des plumes et de les revendre aux maîtres.
+  cs: 31. Zákaz skupovat peří a přeprodávat je mistrům.
+- typ: odstavec
+  de: 32. Défense à tous autres que les maîtres d'employer les plumes d'autruches.
+  cs: 32. Zákaz komukoli kromě mistrů zpracovávat pštrosí pera.
+- typ: odstavec
+  de: 33. Défense aux maîtres d'accepter un compagnon sans sou brevet en règle.
+  cs: 33. Zákaz mistrům přijímat tovaryše bez jeho řádné učební smlouvy {brevet}.[^3]
+- typ: odstavec
+  de: 34. On n'engagera un compagnon étranger que pour un délai de six mois.
+  cs: 34. Cizího tovaryše lze najmout jen na dobu šesti měsíců.
+- typ: odstavec
+  de: 35. On ne pourra travailler au métier que chez un maître.
+  cs: 35. V řemesle {métier} se smí pracovat jen u mistra.
+- typ: odstavec
+  de: 36. Défense du colportage au Palais, dans les hôtelleries, chez les chapeliers.
+  cs: 36. Zákaz podomního prodeje v Paláci, v hostincích a u kloboučníků.
+- typ: odstavec
+  de: 37. Les maîtres n'auront qu'une seule boutique.
+  cs: 37. Mistři budou mít jen jeden krám.
+- typ: odstavec
+  de: 38. Il y aura deux administrateurs de confrérie, élus un chaque année après la Saint-Georges.
+  cs: 38. Bratrstvo budou spravovat dva správci, z nichž se každý rok po svátku svatého Jiří jeden zvolí.
+- typ: odstavec
+  de: 39. Les jurés qui changeraient les règlements seraient tenus de donner leur démission et de subir une amende de mille livres.
+  cs: 39. Přísežní, kteří by měnili řády, by museli odstoupit a zaplatit pokutu tisíc liber.
+- typ: odstavec
+  de: 40. Les assemblées se composeront des jurés, de tous les bacheliers, de six maîtres et de deux modernes.
+  cs: 40. Shromáždění se budou skládat z přísežných, všech bakalářů, šesti mistrů a dvou mladých mistrů.
+- typ: odstavec
+  de: 41. Tous les papiers et titres seront mis en un coffre à deux clefs chez le premier des jurés.
+  cs: 41. Všechny písemnosti a listiny se uloží do truhly na dva klíče u prvního z přísežných.
+- typ: odstavec
+  de: 42. Les apprentis pourront finir leur temps chez une veuve.
+  cs: 42. Učni smějí dokončit učení u vdovy.
+- typ: odstavec
+  de: 43. Les maîtres n'iront pas au-devant des arrivages jusqu'à un rayon de 20 lieues autour de Paris.
+  cs: 43. Mistři nebudou vycházet naproti dováženému zboží v okruhu 20 mil {lieues} kolem Paříže.
+- typ: odstavec
+  de: 44. Les jurés seront exempts de toute commission ordinaire de justice et de ville.
+  cs: 44. Přísežní budou osvobozeni od všech běžných soudních a městských pověření.
+- typ: odstavec
+  de: |-
+    1659, juillet, Fontainebleau; registrées le 5 septembre. — Lettres patentes de Louis XIV, confirmant les nouveaux statuts des plumassiers-panachers en 44 articles, dressés sur ceux donnés par Henri IV en juillet 1599, constatant le mérite, l'éclat et le talent desdits plumassiers, qui embellissent les pompes et carrousels, attirant l'admiration de tous les étrangers venus dans Paris où ils ont laissé des sommes considérables de deniers, etc. (Arch. nat., X1a, 8661, fol. 258.)
+  cs: |-
+    1659, červenec, Fontainebleau; zapsáno 5. září. — Patentní listina {Lettres patentes} Ludvíka XIV., která potvrzuje nové stanovy péřníků-chocholářů {plumassiers-panachers} o 44 článcích, sepsané podle stanov, jež vydal Jindřich IV. v červenci 1599; konstatuje zásluhy, lesk a nadání řečených péřníků, kteří zkrášlují slavnosti a karusely a vzbuzují obdiv všech cizinců, kteří přijeli do Paříže a zanechali v ní značné sumy peněz atd. (Arch. nat., X1a, 8661, fol. 258.)
+- typ: odstavec
+  de: |-
+    1692, 5 février. — Déclaration du Roi. Louis... «unissons à la communauté des maistres marchands pannachers, plumassiers, bouquetiers et enjoliveurs les trois offices de leurs jurés, en payant par eux la somme de quinze cens livres, pour sureté duquel emprunt ordonnons qu'il sera levé vingt sols par chacune des quatre visites, trois livres
+  cs: |-
+    1692, 5. února. — Královská deklarace {Déclaration du Roi}. Ludvík… „spojujeme s cechem mistrů obchodníků chocholářů {pannachers}, péřníků, kytkářů {bouquetiers} a zdobníků {enjoliveurs} tři úřady jejich přísežných, zaplatí-li částku patnácti set liber; k zajištění této půjčky nařizujeme, aby se vybíralo dvacet sou z každé ze čtyř prohlídek, tři libry
+poznamky:
+- n: 1
+  text: 'Datum „31 juin 1658“ je v tisku chybné (červen má 30 dní); úvod na s. 296 uvádí jen, že péřníci zaplatili 700 liber za nástup na trůn. V textu ponecháno podle tisku.'
+- n: 2
+  text: '„Religion prétendue réformée“ (R. P. R.) – úřední označení kalvinismu (hugenotů) ve Francii 17. století.'
+- n: 3
+  text: '„Sans sou brevet“ – v tisku zjevná tisková chyba za „son brevet“; v originále ponecháno, přeloženo podle smyslu.'

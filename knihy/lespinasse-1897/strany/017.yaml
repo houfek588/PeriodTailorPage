@@ -1,0 +1,56 @@
+id: '017'
+list: '17'
+strana: recto
+sken: 43
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    quatre aulnes et demi de long; et qui autrement le fera, il encherra en ladite amende de dix sols, à appliquer comme dessus.
+  cs: |-
+    dlouhé čtyři a půl lokte {aulnes}; kdo to učiní jinak, propadne zmíněné pokutě {amende} deseti sou {sols}, rozdělené jako výše.
+- typ: odstavec
+  de: |-
+    22. Item, toutes saintures à mectre sur aubes d'eglise seront aussy doresnavant de fil retors et d'aulne et demie de long, à paine de dix sols d'amende à appliquer comme dessus.
+  cs: |-
+    22. Item, všechny pásky {saintures} k přepásání kostelních alb {aubes d'eglise} budou napříště rovněž ze skané nitě {fil retors} a dlouhé půldruhého lokte, pod pokutou deseti sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    23. Item, que nul ne nulle dudit mestier ne pourra doresnavant faire rubans de laine ne coustouères de laine, car c'est faulx et mauvais ouvrages. Et qui sera trouvé faisant le contraire, il encherra en l'amende de soixante sols, à appliquer quarante sols au Roy, nostre sire, et les autres vint sols, moictié à la confrairie et aux maistres, et sera ledit ouvrage ars.
+  cs: |-
+    23. Item, nikdo z řemesla {mestier}, muž ani žena, nesmí napříště dělat vlněné stuhy {rubans} ani vlněné tkanice {coustouères}, neboť jsou to falešné a špatné výrobky. Kdo bude přistižen, že činí opak, propadne pokutě šedesáti sou, z čehož čtyřicet sou připadne králi, našemu pánu, a zbylých dvacet sou napůl bratrstvu {confrairie} a mistrům {maistres}, a výrobek bude spálen.
+- typ: odstavec
+  de: |-
+    24. Item, que nul ne nulle dudit mestier ne soient sy hardy de monstrer doresnavant ledit mestier à homme ne à femme privé ne estrange en autruy hostel, hors de l'ostel d'aucun ou aucune desdiz ouvriers ou ouvrières, se ce n'est par congié et licence du procureur du Roy et des jurez du mestier, sur paine de cent sols parisis pour chascune fois que ils seront trouvez faisant le contraire, à appliquer soixante sols au Roy et le residu, moictié à la confrairie et moictié aux maistres.
+  cs: |-
+    24. Item, nikdo z řemesla, muž ani žena, se nesmí napříště opovážit učit řemeslu muže ani ženu, místního ani cizího, v cizím domě, mimo dům některého z uvedených dělníků či dělnic {ouvriers ou ouvrières}, leda se svolením a povolením královského prokurátora {procureur du Roy} a přísežných {jurez} řemesla, pod pokutou sta pařížských sou {sols parisis} za každý případ, kdy budou přistiženi, že činí opak; šedesát sou z ní připadne králi a zbytek napůl bratrstvu a napůl mistrům.
+- typ: odstavec
+  de: |-
+    25. Item, que nul ne nulle dudit mestier ne soient si hardis d'ouvrer ne faire ouvrer à homme ne à femme, à façon, s'il n'est dudit mestier, pour ce que il y a trop grans decevances et y commet l'en plusieurs fraudes. Et qui sera trouvé faisant le contraire, pour chascune foiz qu'il sera trouvé, paiera vint sols d'amende, c'est assavoir, douze sols au Roy et huit sols parisis à la confrairie et aux maistres.
+  cs: |-
+    25. Item, nikdo z řemesla, muž ani žena, se nesmí opovážit pracovat ani dávat pracovat za mzdu {à façon} pro muže či ženu, kteří nejsou z řemesla, protože se při tom dějí příliš velké klamy a páchá se mnoho podvodů. Kdo bude přistižen, že činí opak, zaplatí za každý případ dvacet sou pokuty, totiž dvanáct sou králi a osm pařížských sou bratrstvu a mistrům.
+- typ: odstavec
+  de: |-
+    26. Item, quiconques vouldra faire franges de laine, faire le pourra, pourveu qu'elles soient toutes pures de laine ou de coton, se il velt, et l'ourture de fil; et qui autrement le fera, il encherra en dix sols d'amende, à appliquer, six sols au Roy, deux sols à la confrairie et deux sols aux maistres.
+  cs: |-
+    26. Item, kdo bude chtít dělat vlněné třásně {franges}, smí tak činit, budou-li celé z čisté vlny, nebo chce-li, z bavlny, a osnova {ourture}[^1] z nitě; kdo to učiní jinak, propadne pokutě deseti sou: šest sou králi, dvě sou bratrstvu a dvě sou mistrům.
+- typ: odstavec
+  de: |-
+    27. Item, aucun dudit mestier ne soient si hardis d'ouvrer doresnavant aux festes solempnelles comme à Noël, Pasques, l'Ascencion, la Penthecoste, la Trinité, le Saint-Sacrement, la saint Jehan, les cinq festes Nostre Dame et les festes des apostres. Et qui autrement le fera, paiera pour chascune fois d'amende dix sols, c'est assavoir, six sols au Roy, nostre sire, et quatre sols, moictié à la confrairie et aux maistres.
+  cs: |-
+    27. Item, nikdo z řemesla se nesmí napříště opovážit pracovat o slavných svátcích, jako o Vánocích, Velikonocích, Nanebevstoupení, Letnicích, Nejsvětější Trojici, Božím Těle, svatém Janu, o pěti svátcích Panny Marie a o svátcích apoštolů. Kdo to učiní jinak, zaplatí za každý případ deset sou pokuty, totiž šest sou králi, našemu pánu, a čtyři sou, napůl bratrstvu a mistrům.
+- typ: odstavec
+  de: |-
+    28. Item, que aucun ou aucune dudit mestier ne soient si hardiz d'ouvrer doresnavant de nuit outre neuf heures passées devers la nuit, et devers le matin jusques à tant que la première messe sonnera. Et qui autrement le fera, il paiera dix sols d'amende pour chacune fois qui le fera, c'est assavoir, six sols au Roy et quatre sols à la confrairie et aux maistres.
+  cs: |-
+    28. Item, nikdo z řemesla, muž ani žena, se nesmí napříště opovážit pracovat v noci, večer po deváté hodině a ráno dříve, než se rozezní zvon k první mši. Kdo to učiní jinak, zaplatí za každý takový případ deset sou pokuty, totiž šest sou králi a čtyři sou bratrstvu a mistrům.
+- typ: odstavec
+  de: |-
+    29. Item, que nul ou nulle, homme ou femme, de mauvaise vie et dissolue, ne pourront tenir ne exercer ou temps advenir aucunement ledit mestier, tant
+  cs: |-
+    29. Item, nikdo, muž ani žena, kdo vede špatný a prostopášný život, nesmí v budoucnu nijak provozovat ani vykonávat toto řemeslo, ať jako
+poznamky:
+- n: 1
+  text: 'Ourture (od „ourdir“ = snovat) = osnova tkaniny; třásně tedy mohly mít útek z vlny nebo bavlny a osnovu z (lněné) nitě.'

@@ -1,0 +1,67 @@
+id: '140'
+list: '140'
+strana: verso
+sken: 166
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: I. 1270, avril.
+  cs: I. 1270, duben.
+- typ: odstavec
+  de: |-
+    Sentence fixant les prix de façon des draps.
+  cs: |-
+    Rozsudek {Sentence}, který stanoví mzdy za zhotovení suken {prix de façon des draps}.
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 33. — Ms. Lamare, fr. 11709, fol. 100. Arch. nat., KK. 1336, fol. 15 v°.
+  cs: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 33. — Ms. Lamare, fr. 11709, fol. 100. Arch. nat., KK. 1336, fol. 15 v°.
+- typ: odstavec
+  de: |-
+    A tous ceus qui ces lettres verront, Renaut Barbou, garde de la prevosté de Paris, salut. Nous faisons assavoir que comme contens et discort feust entre le commun des menuz mestres tessarans de Paris qui font euvres à autrui, d'une part, et de ceus qui font fere leurs euvres à autrui, d'autre part; c'est assavoir que li menuz mestres requièrent aus preudeshommes qui leur dras font fere que l'en meist certain pris en la tisture des dras que l'en tistroit et feroit en la Ville de Paris; à la parfin, par le conseil de bones genz et par le commandement au prevost de Paris, distrent Henry d'Atainville, Robert de Louveciennes, Pierre Larrive, Guillaume d'Anjou, esleus pour tout le commun des menuz mestres et de tous ceus qui font leurs euvres et qui à autrui font fere leur euvres, lors distrent par leur seremens, en la manière qui s'ensuit, c'est assavoir :
+  cs: |-
+    Všem, kdo tento list uvidí, Renaut Barbou, správce pařížského prévôtství {garde de la prevosté de Paris}, pozdrav. Oznamujeme, že vznikl spor a nesvár mezi pospolitostí {commun} drobných mistrů {menuz mestres} pařížských tkalců {tessarans}, kteří pracují pro jiné, na jedné straně, a těmi, kdo dávají své zboží dělat jiným, na straně druhé; totiž že drobní mistři žádali od vážených mužů {preudeshommes}, kteří u nich dávají dělat svá sukna {dras}, aby byla stanovena určitá cena za tkaní suken, která se v městě Paříži tkají a vyrábějí. Nakonec, na radu dobrých lidí a z rozkazu pařížského prévôta, vypověděli Henry d'Atainville, Robert de Louveciennes, Pierre Larrive a Guillaume d'Anjou, zvolení za celou pospolitost drobných mistrů a za všechny, kdo své zboží dělají sami a kdo je dávají dělat jiným, vypověděli tedy pod svou přísahou toto:
+- typ: odstavec
+  de: |-
+    1. Seur tous dras raiez, de la Saint Remi jusques à la mi-quaresme, dix huit sols parisis pour tistre chascun drap; et des menues, tout l'an entier, pour tistre chacun drap, vint sols parisis; et dès la mi-quaresme jusques à la Saint Remi, des rayez dras dessusdiz, senz les menues, de chascun drap tistre, quinze sols parisis.
+  cs: |-
+    1. Za všechna pruhovaná sukna {dras raiez} od svatého Remigia do středopostí[^1] osmnáct pařížských sou {sols parisis} za utkání každého sukna; za drobně pruhovaná {menues}[^2] po celý rok dvacet pařížských sou za utkání každého sukna; a od středopostí do svatého Remigia za výše uvedená pruhovaná sukna, kromě drobně pruhovaných, patnáct pařížských sou za utkání každého sukna.
+- typ: odstavec
+  de: |-
+    2. Derechef, des marbrez et d'estanforz et de tous dras à lisière, dès la Saint Remi jusques à la mi-quaresme, seize sols parisis pour le tistre, et dès la mi-quaresme à Saint Remi, pour icez marbrez et pour icez estanfors tistre, treize sols parisis.
+  cs: |-
+    2. Dále za mramorovaná {marbrez}, za estanfory {estanforz} a za všechna sukna s okrajem {dras à lisière}[^3] od svatého Remigia do středopostí šestnáct pařížských sou za utkání a od středopostí do svatého Remigia za utkání těchto mramorovaných suken a estanforů třináct pařížských sou.
+- typ: odstavec
+  de: |-
+    3. Derechef, pour tistre camelins blancs et brunz, dix sols parisis de chascun toute l'année.
+  cs: |-
+    3. Dále za utkání bílých a hnědých kamelínů {camelins} deset pařížských sou za každý po celý rok.
+- typ: odstavec
+  de: |-
+    4. Derechef, de camelins bruns et blancs et pers neys, de chascun, seize sols parisis pour tistre les, dès la Saint Remi jusques à la mi quaresme; et dès la mi quaresme jusques à la Saint Remi, trezain sols parisis pour tistre les.
+  cs: |-
+    4. Dále za hnědé, bílé a modrošedé {pers neys}[^4] kamelíny šestnáct pařížských sou za utkání každého od svatého Remigia do středopostí a od středopostí do svatého Remigia třináct pařížských sou za jejich utkání.
+- typ: odstavec
+  de: |-
+    5. Derechef, des camelins raiez de biffes, camelines raiées, de la Saint Remi jusques à la mi quaresme, seize sols parisis, de chascun, pour le tistre; et de la mi quaresme jusques à la Saint Remy, treize sols parisis, de chascun, pour le tistre.
+  cs: |-
+    5. Dále za kamelíny pruhované jako biffe {raiez de biffes}[^5], pruhované kamelínky, od svatého Remigia do středopostí šestnáct pařížských sou za utkání každého a od středopostí do svatého Remigia třináct pařížských sou za utkání každého.
+- typ: odstavec
+  de: |-
+    6. Derechef, de tistre blancs plains, de Saint Remi jusques à la mi quaresme, de chascun pour le tistre, dix huit sols parisis; et de la mi quaresme jusques à la Saint Remi, de chascun quinze sols parisis, pour tistre les.
+  cs: |-
+    6. Dále za utkání bílých jednobarevných [suken] {blancs plains} od svatého Remigia do středopostí osmnáct pařížských sou za utkání každého a od středopostí do svatého Remigia patnáct pařížských sou za utkání každého.
+poznamky:
+- n: 1
+  text: Svatý Remigius (Saint-Rémi) – 1. října; středopostí (mi-carême) – čtvrtek třetího postního týdne. Zimní sazba je vyšší kvůli kratšímu pracovnímu dni a práci při svíčce.
+- n: 2
+  text: Menues – zřejmě sukna s drobnými (úzkými) pruhy, „menues raies“; výklad není jistý.
+- n: 3
+  text: Dras à lisière – patrně sukna se zvláštním (barevným, vzorovaným) okrajem, jímž se označovala jakost a původ.
+- n: 4
+  text: Pers – modrá až modrošedá barva; „neys“ snad = „nais/naïf“ (přirozený, nebarvený) – význam spojení není jistý.
+- n: 5
+  text: Biffe – pruhovaná látka (tkanina s barevnými pruhy); „camelins raiez de biffes“ jsou tedy kamelíny s pruhy na způsob biffe.

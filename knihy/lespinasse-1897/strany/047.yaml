@@ -1,0 +1,88 @@
+id: '047'
+list: '47'
+strana: recto
+sken: 73
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: III. 1578, mars.
+  cs: III. 1578, březen.
+- typ: odstavec
+  de: Statuts des liniers-chanvriers, en 12 articles, et lettres patentes de Henri III confirmatives.
+  cs: Stanovy lnářů a konopářů o 12 článcích a potvrzující patentní listina Jindřicha III.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre noir neuf, Y 6⁶, fol. 191. — Ordonn., 3e vol. de Henri III, X1a 8634, fol. 177. Coll. Lamoignon, t. IX, fol. 180. — Coll. Delamare, fr. 21796, fol. 30.
+  cs: |-
+    Arch. nat., Livre noir neuf, Y 6⁶, fol. 191. — Ordonn., 3e vol. de Henri III, X1a 8634, fol. 177. Coll. Lamoignon, t. IX, fol. 180. — Coll. Delamare, fr. 21796, fol. 30.
+- typ: odstavec
+  de: |-
+    1. C'est assavoir, que nulles ouvrans dudit mestier ne puissent tenir ou lever ouvrouer d'icelluy mestier de lignière et chanvrière en la Ville de Paris s'ils n'ont esté six anz et plus oudict mestier, et qu'elles ne soyent experimentées et faict chef d'oeuvre, en l'hostel de l'ung des jurez preud'hommes ou maistresses jurées dudit mestier, de deux demy douzaines de lin et demy poix de chanvre; et, ce faict, rapportées ouvrières souffisantes par lesdiz jurez preud'hommes et jurez dudit mesteir en la chambre du procureur du Roy nostre Sire ou Chastellet de Paris.
+  cs: |-
+    1. Totiž, že žádné osoby pracující v řečeném řemesle {mestier} nesmějí vést ani zřídit dílnu {ouvrouer} tohoto řemesla lnářek a konopářek {lignière et chanvrière} ve městě Paříži, nebyly-li v řečeném řemesle šest let a déle a nebyly-li vyzkoušeny a nezhotovily-li v domě některého z přísežných poctivých mužů {jurez preud'hommes} nebo mistrových přísežných {maistresses jurées} řečeného řemesla mistrovský kus {chef d'oeuvre} ze dvou půltuctů lnu a půl „váhy“ konopí {demy poix de chanvre};[^1] a když se tak stane, [musí být] řečenými přísežnými poctivými muži a přísežnými řečeného řemesla ohlášeny jako způsobilé dělnice {ouvrières souffisantes} v kanceláři královského prokurátora {procureur du Roy}, našeho pána, v pařížském Châteletu.
+- typ: odstavec
+  de: |-
+    2. Item, quant une lignière et chanvrière sera ainsi raportée souffisante ouvrière par lesdits preud'hommes et jurez dudit mestier, avant qu'elle puisse lever sondit ouvrouer, elle paiera vingt sols parisis, c'est asçavoir, dix sols au Roy nostre dict Seigneur et le seurplus aux jurez et jurées dudit mestier.
+  cs: |-
+    2. Dále, když bude lnářka a konopářka řečenými poctivými muži a přísežnými řečeného řemesla takto ohlášena jako způsobilá dělnice, zaplatí dříve, než smí svou řečenou dílnu zřídit, dvacet pařížských sou {sols parisis}, totiž deset sou králi, našemu řečenému pánu, a zbytek přísežným mužům a přísežným ženám {jurez et jurées} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    3. Item, et ne pourront chascune desdites linières et chanvrières avoir ne tenir avecq elles ne en leur ostel que une apprentisse seullement, laquelle apprentisse lesdictes linières pourront avoir ne tenir avecq eulx mesmes à leur prouffict et non pour aultres, sans aucunes frauldes, sur paine de vingt sols parisis d'amende à applicquer ainsi que dessus.
+  cs: |-
+    3. Dále, každá z řečených lnářek a konopářek smí mít a držet u sebe a ve svém domě jen jedinou učednici {apprentisse}, a tuto učednici smějí řečené lnářky mít a držet u sebe samých ke svému vlastnímu prospěchu, a ne pro jiné, bez jakéhokoli podvodu, pod pokutou {amende} dvaceti pařížských sou, jež bude rozdělena jako výše.
+- typ: odstavec
+  de: |-
+    4. Item, quant ladite apprentisse aura fait cinq ans de sondict apprentissaige et qu'elle n'aura plus à servyr qu'ung an desdiz six ans, lesdites linières pourront prendre et avoir, si bon leur semble, une aultre apprentisse avecq la première, audict temps de six ans et non autrement, sur pareille peine que dessus.
+  cs: |-
+    4. Dále, když řečená učednice odbude pět let svého řečeného učení {apprentissaige} a zbude jí sloužit už jen jeden rok z řečených šesti let, smějí řečené lnářky, uznají-li to za dobré, přijmout a mít vedle první ještě jinou učednici, na řečenou dobu šesti let a ne jinak, pod stejným trestem jako výše.
+- typ: odstavec
+  de: |-
+    5. Item, que nulle maistresse ne puisse ne ne doibve soubstraire ny mectre en oeuvre les apprentisses dudict mestier, sans la licence de ceulx à qui elles seront,
+  cs: |-
+    5. Dále, že žádná mistrová {maistresse} nesmí ani nemá přetahovat ani zaměstnávat učednice řečeného řemesla bez svolení těch, k nimž [učednice] patří,
+- typ: odstavec
+  pokracovani: true
+  de: dans Lamoignon, t. IV, fol. 393, d'après le 2e volume des Métiers du Châtelet.)
+  cs: v Lamoignon, sv. IV, fol. 393, podle 2. svazku Métiers du Châtelet.)
+- typ: odstavec
+  de: |-
+    1485, 3 septembre. — Lettre du prévôt de Paris, Jacques d'Estouteville, homologative de neuf articles de statuts pour les liniers-chanvriers.
+  cs: |-
+    1485, 3. září. — Listina pařížského prévôta Jacquesa d'Estouteville, jíž se schvaluje devět článků stanov pro lnáře a konopáře.
+- typ: odstavec
+  de: 1. Apprentissage de six ans et chef-d'œuvre pour passer maître linier-chanvrier.
+  cs: 1. Šestileté učení a mistrovský kus pro dosažení mistrovství lnáře a konopáře.
+- typ: odstavec
+  de: 2. Dix sols au Roi, dix sols aux jurés pour droit de maîtrise.
+  cs: 2. Deset sou králi a deset sou přísežným jako poplatek za mistrovské právo {droit de maîtrise}.
+- typ: odstavec
+  de: 3. Les maîtres n'auront qu'un apprenti à la fois.
+  cs: 3. Mistři smějí mít najednou jen jednoho učně.
+- typ: odstavec
+  de: 4. Sauf la dernière année du terme de six ans.
+  cs: 4. Vyjma posledního roku šestileté lhůty.
+- typ: odstavec
+  de: 5. Ils ne pourront se soustraire les apprentis.
+  cs: 5. Nesmějí si navzájem přetahovat učně.
+- typ: odstavec
+  de: 6. Les lins et chanvres apportés du dehors seront visités à la halle par les jurés.
+  cs: 6. Len a konopí přivezené zvenčí prohlédnou přísežní v tržnici {halle}.
+- typ: odstavec
+  de: 7. Pour être admise à la maîtrise, la femme devra être de bonnes mœurs.
+  cs: 7. Aby mohla být žena připuštěna k mistrovskému právu, musí být dobrých mravů.
+- typ: odstavec
+  de: 8, 9. Il y aura cinq jurés, deux hommes et trois femmes pour recevoir les marchandises.
+  cs: 8, 9. K přejímání zboží bude pět přísežných, dva muži a tři ženy.
+- typ: odstavec
+  de: (Livre jaune petit, Y 5, fol. 138. — Coll. Lamoignon, t. V, fol. 104.)
+  cs: (Livre jaune petit, Y 5, fol. 138. — Coll. Lamoignon, t. V, fol. 104.)
+- typ: odstavec
+  de: |-
+    1549, mai. — Lettres patentes de Henri II confirmant les privilèges des liniers-chanvriers. (Arch. nat., Ordonn., 4e vol. de Henri II, X1a 8619, fol. 288. — Coll. Lamoignon, t. VII, fol. 224.)
+  cs: |-
+    1549, květen. — Patentní listina Jindřicha II., jíž se potvrzují výsady lnářů a konopářů. (Arch. nat., Ordonn., 4e vol. de Henri II, X1a 8619, fol. 288. — Coll. Lamoignon, t. VII, fol. 224.)
+poznamky:
+- n: 1
+  text: 'Mistrovský kus spočíval v úpravě (vochlování a složení) stanoveného množství suroviny: „douzaine“ (tucet) byla obchodní jednotka lnu prodávaného po svazcích či hrstech, „poids“ (váha) obchodní váhová jednotka konopí; jejich přesná velikost v Paříži 16. století není z textu zřejmá.'

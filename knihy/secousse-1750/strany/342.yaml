@@ -1,0 +1,98 @@
+id: '342'
+list: '342'
+strana: verso
+sken: 367
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    (1) C'est assavoir, que chacun ouvrier dudit mestier, qui requerra à estre juré & passé comme maistre, & vouldra lever Maistrie en ladicte Ville & Banlieue, il paiera pour ᵃ hanse vingt Solz au Roy; sauf que se il est filz de Maistre, il ne paiera que dix Solz.
+  cs: |-
+    (1) Totiž: každý řemeslník {ouvrier} toho řemesla {mestier}, který bude žádat, aby složil přísahu a byl přijat za mistra {maistre}, a bude chtít uplatňovat mistrovské právo {Maistrie} v řečeném městě a předměstském okrsku {Banlieue}, zaplatí jako ᵃ hansu {hanse}[^1] dvacet sou {Solz} králi; je-li však synem mistra, zaplatí jen deset sou.
+- typ: odstavec
+  de: |-
+    (2) Item. Pour aidier à soustenir la Confrarie des Maistres dudit mestier, aidier à vivre les povres frères d'icelle Confrarie, enterrer les trespassez, & oster des Sentences d'excommeniement les frères qui y seront, il paiera à la Confrarie vint Solz Tournois; & s'il est filz de Maistre, il ne paiera que dix Solz.
+  cs: |-
+    (2) Dále. Na pomoc a podporu bratrstva {Confrarie} mistrů toho řemesla, na obživu chudých bratří téhož bratrstva, na pohřbívání zemřelých a na vyproštění bratří, kteří by upadli do klatby {Sentences d'excommeniement}[^2], zaplatí bratrstvu dvacet tourských sou {Solz Tournois}; je-li synem mistra, zaplatí jen deset sou.
+- typ: odstavec
+  de: |-
+    (3) Item. Aus IIII. Gardes dudit mestier, ᵇ pour supporter à leurs journées quant ilz ameneront au Bailli de Rouen, ledit nouvel Maistre pour faire serement de Maistre, & aussi pour ᶜ leur droicture, ledit nouvel Maistre leur paiera vint Solz; sauf comme dessus que s'il est filz de Maistre, il ne paiera que dix Solz.
+  cs: |-
+    (3) Dále. Čtyřem strážcům {Gardes} toho řemesla zaplatí nový mistr dvacet sou ᵇ jako náhradu za jejich dny, kdy ho budou vodit k bailliovi {Bailli} v Rouenu, aby složil mistrovskou přísahu, a také za ᶜ jejich poplatek {droicture}; je-li však, jako výše, synem mistra, zaplatí jen deset sou.
+- typ: odstavec
+  de: |-
+    (4) Item. Pour ce que par l'Ordenance dessus dicte, le tiers des amendes dudit mestier, est à ladicte Confrarie, & les vint Solz dessusdiz de hansse, pour aidier à soustenir & garder les franchises & droiz d'icelui mestier, soustenir aucunes affaires ou Procès, en oster empeschemens se mis y estoient, que doresenavant l'en mecte le Prévost & Eschevin d'icelle Confrarie, pourveu qu'ilz soient Jurez Maistres, à estre Gardes dudit mestier, avecques deux des autres Maistres, pour savoir qui devra lesdictes amendes & hansses, affin que lesdiz Prévost & Eschevins les recouvrent, pourchassent & facent paier à ladicte Confrarie; & s'il leur fault faire aucunes ᵈ mises pour le bien dudit mestier, en cueillant lesdictes amendes, ou autrement à juste cause, que ilz puissent prendre des deniers ᵉ yssus d'icelles amendes, mis en ladicte Confrarie, pour paier icelles mises; ᶠ parmi ce que en la fin de leur année que ilz auront servi, ilz en rendront compte aux frères d'icelle Confrarie.
+  cs: |-
+    (4) Dále. Protože podle výše řečeného nařízení {Ordenance} náleží třetina pokut {amendes} toho řemesla řečenému bratrstvu, a také výše řečených dvacet sou hansy, aby se z nich pomáhalo podporovat a hájit svobody {franchises} a práva toho řemesla, vést některé záležitosti nebo pře a odstraňovat překážky, kdyby byly kladeny, [nařizujeme], aby napříště byli za strážce řemesla spolu se dvěma dalšími mistry ustanoveni představený {Prévost} a konšel {Eschevin}[^3] téhož bratrstva, jsou-li přísežnými mistry {Jurez Maistres}, aby věděli, kdo dluží řečené pokuty a hansy, a aby je řečený představený a konšelé vymáhali, vybírali a dali zaplatit řečenému bratrstvu. A bude-li třeba, aby pro dobro řemesla vynaložili nějaké ᵈ výdaje při vybírání řečených pokut nebo jinak z oprávněného důvodu, smějí si k zaplacení těch výdajů vzít z peněz ᵉ pocházejících z těch pokut a uložených v bratrstvu, ᶠ s tím, že na konci roku, po který budou sloužit, z toho složí účet bratřím téhož bratrstva.
+- typ: odstavec
+  de: |-
+    (5) Item. Quant aucun ouvrier dudit mestier, sera trouvé habile pour estre Maistre, & il requerra à estre juré, lesdiz Gardes seront tenuz de le amener devant le Bailli de Rouen, ou son Lieutenant, faire le serement de garder les Ordenances dudit mestier.
+  cs: |-
+    (5) Dále. Když bude některý řemeslník toho řemesla shledán způsobilým stát se mistrem a bude žádat, aby složil přísahu, jsou řečení strážci povinni přivést ho před bailliho v Rouenu nebo jeho zástupce {Lieutenant}, aby přísahal, že bude zachovávat nařízení toho řemesla.
+- typ: odstavec
+  de: |-
+    (6) Item. que se aucun ouvrier dudit mestier veult lever Maistrie en ladicte Ville & Banlieue, ᵍ possé que ʰ aillours & autrefoiz il ait tenu Maistrie, se il n'a esté passé comme Maistre en icelle Ville, & paié les hansses dessusdictes, il sera briement examiné par lesdiz Gardes, & s'il est trouvé souffisant, il sera par lesdiz Gardes amené au Bailli de Rouen, ou à son Lieutenant, faire le serement de garder lesdictes Ordenances, & après pourra lever Maistrie en icelle Ville & Banlieue, par paiant pour hansse vint Solz au Roy, vint Solz à la Confrarie, & vint aus Gardes, comme dit est.
+  cs: |-
+    (6) Dále. Chce-li některý řemeslník toho řemesla uplatňovat mistrovské právo v řečeném městě a předměstském okrsku, ᵍ i kdyby ʰ už jinde a dříve byl mistrem, nebyl-li přijat za mistra v tomto městě a nezaplatil-li výše řečené hansy, bude řečenými strážci krátce vyzkoušen; bude-li shledán způsobilým, přivedou ho řečení strážci k bailliovi v Rouenu nebo k jeho zástupci, aby přísahal, že bude zachovávat řečená nařízení, a potom smí uplatňovat mistrovské právo v tomto městě a předměstském okrsku, zaplatí-li jako hansu dvacet sou králi, dvacet sou bratrstvu a dvacet strážcům, jak bylo řečeno.
+- typ: odstavec
+  de: |-
+    (7) Item. Chacun Maistre dudit mestier ne pourra avoir que un aprentiz, & servira trois ans pour aprendre le mestier; & ainçoiz qu'ilz soient mis en euvre, ou au moins dedens huit jours après ce qu'ilz seront venuz chex leurs Maistres, leurs diz Maistres & lesdiz Gardes ou deux d'iceulx, les adjourneront devant ledit Bailli de Rouen, ou son Lieutenant, faire le serement de garder lesdictes Ordenances, & que loyalment ilz feront leurs diz mestiers lesdiz III. ans; & se le Maistre veult ⁱ mestre de ses filz à son mestier, ce nonobstant, il pourra avoir un aprentiz ᵏ estrange.
+  cs: |-
+    (7) Dále. Každý mistr toho řemesla smí mít jen jednoho učně {aprentiz}, který bude tři roky sloužit, aby se řemeslu vyučil. Dříve než budou učni postaveni k práci, nebo nejpozději do osmi dnů poté, co přijdou ke svým mistrům, je jejich mistři a řečení strážci nebo dva z nich předvolají před řečeného bailliho v Rouenu nebo jeho zástupce, aby přísahali, že budou zachovávat řečená nařízení a že budou ty tři roky poctivě vykonávat své řemeslo. Chce-li mistr ⁱ dát některého ze svých synů do učení ve svém řemesle, smí přesto mít jednoho ᵏ cizího učně.
+- typ: odstavec
+  de: |-
+    (8) Item. Se aucun ouvrier dudit mestier se loue à un Maistre d'icelui mestier, ou prent euvre à faire, & après se part ˡ ains que son service soit fait, ou que l'euvre qu'il aura emprise, soit parfaite, ledit ouvrier l'amendera d'autant que il devoit avoir de chacun garnement que il aura laissié à parfaire; & celui qui sera loué, du tiers de ce qu'il devoit gaigner pour un an, & au dessouz, ᵐ à l'équipolent, & ⁿ n'ovrera plus en ladicte Ville & Banlieue, tant qu'il ait parfait son dit service, s'il n'y a faulte de son Maître de lui drécier l'euvre ou faire ce qu'il lui appartient, laquelle faulte ledit ouvrier sera tenu de le dénoncier à Justice ou aus Gardes, ainçois qu'il parte.
+  cs: |-
+    (8) Dále. Jestliže se některý řemeslník toho řemesla najme u mistra téhož řemesla nebo přijme práci k provedení a potom odejde ˡ dříve, než dokončí svou službu nebo než bude hotová práce, kterou převzal, zaplatí ten řemeslník pokutu ve výši toho, co měl dostat za každý kus oděvu {garnement}, který nechal nedokončený. Kdo byl najat [na rok], zaplatí třetinu toho, co si měl vydělat za rok, a při kratší době ᵐ poměrně; a ⁿ nebude již pracovat v řečeném městě a předměstském okrsku, dokud svou službu nedokončí – ledaže by se provinil jeho mistr tím, že by mu nepřipravil práci nebo neučinil, co mu náleží. Takové provinění je řemeslník povinen oznámit soudu nebo strážcům dříve, než odejde.
+- typ: odstavec
+  de: |-
+    (9) Item. Que nul ouvrier, s'il n'est Maistre, & il n'a paié ses hansses, ne puisse tailler aucuns garnemens, se le Maistre que il servira ne lui commande; & s'il fait
+  cs: |-
+    (9) Dále. Žádný řemeslník, není-li mistrem a nezaplatil-li své hansy, nesmí stříhat {tailler} žádné kusy oděvu, leda by mu to nařídil mistr, u něhož slouží. Jedná-li
+- typ: odstavec
+  de: ᵃ Voy. le 7ᵉ. Vol. de ce Rec. p. 117. Note (c).
+  cs: ᵃ Viz 7. svazek této sbírky, s. 117, pozn. (c).
+- typ: odstavec
+  de: ᵇ pour les dédommager de la perte du tems qu'ils employeront, &c.
+  cs: ᵇ aby byli odškodněni za ztrátu času, který tím stráví atd. [pour supporter à leurs journées].
+- typ: odstavec
+  de: ᶜ les droits à eux attribuez.
+  cs: ᶜ poplatky jim příslušející [leur droicture].
+- typ: odstavec
+  de: ᵈ dépenses.
+  cs: ᵈ výdaje [mises].
+- typ: odstavec
+  de: ᵉ provenus.
+  cs: ᵉ pocházející [yssus].
+- typ: odstavec
+  de: ᶠ moyenant que.
+  cs: ᶠ s podmínkou, že [parmi ce que].
+- typ: odstavec
+  de: ᵍ posé, supposé.
+  cs: ᵍ dejme tomu, předpokládejme [possé].
+- typ: odstavec
+  de: ʰ que ailleurs.
+  cs: ʰ že jinde [aillours].
+- typ: odstavec
+  de: ⁱ mettre.
+  cs: ⁱ dát [mestre].
+- typ: odstavec
+  de: ᵏ estranger.
+  cs: ᵏ cizího [estrange].
+- typ: odstavec
+  de: ˡ avant.
+  cs: ˡ dříve [ains].
+- typ: odstavec
+  de: ᵐ à proportion.
+  cs: ᵐ poměrně [à l'équipolent].
+- typ: odstavec
+  de: ⁿ ne travaillera plus.
+  cs: ⁿ nebude již pracovat [n'ovrera].
+poznamky:
+- n: 1
+  text: Hanse (hansse) – v Normandii a severní Francii poplatek za přijetí do řemesla či obchodního sdružení, zde vstupní poplatek nového mistra placený králi, bratrstvu a strážcům (čl. 1–3, 6). Editor odkazuje na svůj výklad v 7. svazku sbírky.
+- n: 2
+  text: Bratrstvo hradilo poplatky za zproštění církevní klatby, do níž člen upadl např. pro nezaplacený dluh; doslova „vyprostit z rozsudků exkomunikace bratry, kteří v nich budou“.
+- n: 3
+  text: Prévost a Eschevin(s) jsou zde představitelé náboženského bratrstva krejčích (nikoli královský prévôt či městští konšelé); text kolísá mezi jednotným (Eschevin) a množným číslem (Eschevins).

@@ -1,0 +1,56 @@
+id: '158'
+list: '158'
+strana: verso
+sken: 184
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    n'est dit comment il est tains, ou s'ils ne dient qu'il n'est pas taint en laine, sur peine d'une once d'argent à appliquer moitié au Roy et moitié à la confrarie.
+  cs: |-
+    neřekne-li se, jak je sukno barveno, anebo neřeknou-li, že barveno ve vlně není, pod pokutou jedné unce stříbra, napolovic králi a napolovic bratrstvu {confrarie}.
+- typ: odstavec
+  de: |-
+    20. Item, que tous draps quelconques moilliez et tonduz qui doresenavant par les drappiers et autres vendans draps en la Ville de Paris seront venduz ou exposez en vente à detail ou autrement en ladite ville, seront tonduz affin (1) en ceste manière; c'est assavoir s'ils sont gros et de petit pris, comme de vint sols l'aulne et au dessoubz, ils seront tonduz hault à fin; et s'il sont fins, deliez et de plus hault pris, ils seront aussi tonduz à fin en telle manière qu'ils seront tous prestz pour bouter le cizel, sans ce que jamais il soit necessité que yceulx draps soient retondus; et que qui fera le contraire, il paiera au Roy nostre sire, pour chacune aulne de drap, douze deniers d'amende, et aussi paiera le tondeur qui yceulx aura tonduz, autres douze deniers, sauf auxdiz drappiers avoir leur recours contre les diz tondeurs ou cas qu'il sera trouvé la faulte de la dite tonture estre advenue par la faulte et coulpe d'iceulx tondeurs.
+  cs: |-
+    20. Item, aby všechna sukna {draps}, jakákoli, namáčená a postřihovaná {tonduz}, která budou napříště soukeníky {drappiers} a jinými prodavači suken v městě Paříži v řečeném městě prodávána nebo vystavována na prodej v drobném či jinak, byla postřižena do hladka {affin} (1) tímto způsobem: totiž jsou-li hrubá a laciná, jako za dvacet sou loket {aulne} a méně, budou postřižena do hladka zvysoka {hault à fin}; a jsou-li jemná, tenká a dražší, budou rovněž postřižena do hladka, a to tak, aby byla zcela hotová k nasazení nůžek {bouter le cizel}[^1], aniž by kdy bylo třeba tato sukna znovu postřihovat; a kdo bude jednat opačně, zaplatí králi, našemu pánu, za každý loket sukna dvanáct denárů pokuty {amende} a postřihač {tondeur}, který je postřihl, zaplatí rovněž dvanáct denárů, s výhradou, že řečení soukeníci mají postih vůči řečeným postřihačům, zjistí-li se, že vada řečeného postřihu vznikla chybou a vinou těchto postřihačů.
+- typ: odstavec
+  de: |-
+    21. Item, quiconques vendra ou exposera en vente en ladite Ville de Paris aucuns draps qui aient esté ou soient aisselez ou mal tains ou non entresuivans en tainture, il paiera d'amende au Roy, pour chacun drap qui sera ou aura esté aissellé, ou qui sera mal taint ou non entresuivans en tainture, un marc d'argent, sauf à avoir de par lesdiz drappiers leurs recours, tel que raison donra à l'encontre des tainturiers qui ainsi les auront mal tains, ou contre ceulx qui telz les leur auront venduz.
+  cs: |-
+    21. Item, kdokoli bude v řečeném městě Paříži prodávat nebo vystavovat na prodej sukna, která byla nebo jsou aisselez {aisselez}[^2], nebo špatně barvená, nebo v barvě nestejnorodá {non entresuivans}, zaplatí králi pokutu jedné hřivny stříbra {marc d'argent} za každé sukno, které bude nebo bylo aissellé nebo bude špatně barveno nebo v barvě nestejnorodé, s výhradou, že řečení soukeníci mají postih, jaký bude spravedlivý, vůči barvířům {tainturiers}, kteří je takto špatně obarvili, nebo vůči těm, kdo jim taková sukna prodali.
+- typ: odstavec
+  de: |-
+    22. Item, que nulz drappiers ou autres vendans draps en la Ville de Paris ne vendent ne exposent en vente doresnavant draps qui soient cassez de chardon ou de polie, que yceulx draps ne soient essoreilliez (2) à l'endroit ou ladite casseure sera, c'est assavoir que la lizière soit ostée et laissiée toute pendant en icellui drap en autelle longueur comme ladite casseure se comportera, sur peine de demi marc d'argent à appliquer au Roy nostre sire, et de rendre l'argent qu'ils en auront reçeu à l'acheteur, et de reprendre le drap.
+  cs: |-
+    22. Item, aby žádní soukeníci ani jiní prodavači suken v městě Paříži napříště neprodávali ani nevystavovali na prodej sukna protržená štětkami {chardon} nebo na rámu {polie}[^3], nejsou-li tato sukna „bez ucha“ {essoreilliez} (2) v místě, kde je řečené protržení, totiž tak, že se okraj {lizière} odřízne a nechá volně viset z téhož sukna v takové délce, jakou má řečené protržení; pod pokutou půl hřivny stříbra pro krále, našeho pána, a s povinností vrátit kupujícímu peníze, které za ně dostali, a vzít sukno zpět.
+- typ: odstavec
+  de: |-
+    23. Item, que aucun drappier ne autres vendans draps en la Ville de Paris ne vendent ne mectent en vente en ycelle ville doresnavant draps plains qui ayent royes traversaines en eulx, se ainsi n'est que, avant qu'ilz soyent exposez en vente, ils soient coppez ou tranchiez et mis en deux pièces, en tant de lieux comme il y aura de royes traversaines, ou la lizière estre à l'endroit d'icelles royes, sur peine de perdre yceulz draps ou la valeur d'iceulx.
+  cs: |-
+    23. Item, aby žádný soukeník ani jiní prodavači suken v městě Paříži napříště v tomto městě neprodávali ani nedávali na prodej jednobarevná sukna {draps plains}, která mají příčné pruhy {royes traversaines}, leda by byla před vystavením na prodej rozstřižena nebo rozříznuta na dva kusy na tolika místech, kolik je příčných pruhů, anebo by v místě těchto pruhů byl [odříznut] okraj, pod pokutou ztráty těchto suken nebo jejich hodnoty.
+- typ: odstavec
+  de: |-
+    24. Item, que aucuns ne vende ne expose en vente à Paris draps plains et d'une coleur qui aient royes d'estranges fils au long d'eulz, sur peine de forfaire yceulx draps au Roy nostre sire.
+  cs: |-
+    24. Item, aby nikdo v Paříži neprodával ani nevystavoval na prodej sukna hladká a jednobarevná, která mají po délce pruhy z cizí příze, pod pokutou propadnutí těchto suken králi, našemu pánu.
+- typ: odstavec
+  de: |-
+    25. Item, aucun doresenavant ne pourra vendre ne exposer en vente en ladite
+  cs: |-
+    25. Item, nikdo nebude napříště smět prodávat ani vystavovat na prodej v řečeném
+- typ: odstavec
+  de: (1) A fin, finement.
+  cs: (1) A fin = jemně, do hladka.
+- typ: odstavec
+  de: (2) Coupés.
+  cs: (2) Uříznutá.
+poznamky:
+- n: 1
+  text: Bouter le cizel – doslova „nasadit nůžky“, tj. sukno je připraveno ke krojení (krejčímu), aniž by se muselo dál upravovat.
+- n: 2
+  text: Aisselez – význam nejistý (srov. čl. 3 nařízení z roku 1396 na s. 154); snad sukna přepínaná nebo poškozená při napínání.
+- n: 3
+  text: Polie – patrně napínací rám (rame) nebo kladka, na níž se sukno po valchování napínalo a sušilo; nadměrným napínáním se mohlo protrhnout. Výklad není jistý.

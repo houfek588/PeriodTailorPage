@@ -1,0 +1,107 @@
+id: secousse-1750
+nazev: Nařízení francouzských králů – stanovy textilních a oděvních řemesel (1397–1403)
+nazev_orig: Ordonnances des rois de France de la troisième race. Huitième volume
+podtitul: 'Výběr z 8. svazku (listiny Karla VI. z let 1395–1403): jedenáct listin pro krejčí, nohavičkáře, soukeníky, tkalce, postřihače, valcháře, výrobce česel a páskaře v Rouenu, Paříži, Troyes, Provins, Abbeville a Lormoye.'
+autor: Denis-François Secousse
+autor_razeni: 'Secousse, Denis-François'
+autor_zivot: 'Denis-François Secousse (1691–1754), advokát pařížského parlamentu a člen Académie des inscriptions et belles-lettres; po Eusèbu de Laurière vydával sbírku Ordonnances des rois de France de la troisième race (sv. II–IX).'
+vydani: 'Paříž, Imprimerie royale, 1750 (Ordonnances des rois de France de la troisième race, sv. VIII)'
+rok: 1750
+katalog: 'Bibliothèque nationale de France (digitalizace Gallica bpt6k1189716)'
+rozsah: 'XXXII + 620 + CCCXXX s., folio; v edici s. 141–145, 297–302, 332–343, 384–389, 507–509, 513–514, 548–553, 606–611'
+jazyk: fr          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje FRANCOUZSKÝ text a tvary
+jazyk_orig: francouzština konce 14. století (listiny) a 18. století (nadpisy a poznámky editora)
+popis: >-
+  Osmý svazek velké královské edice francouzských zákonů a privilegií obsahuje v chronologickém pořadí listiny
+  Karla VI. z let 1395–1403, otištěné podle registrů Trésor des Chartes, Châteletu a parlamentu. Vedle politických,
+  finančních a městských privilegií jsou mezi nimi i královská potvrzení cechovních stanov. Edice vybírá jedenáct listin
+  pro textilní a oděvní řemesla: řád pro výrobce vlnařských česel v Rouenu (srpen 1397), pro tkalce plátna v Rouenu (1398),
+  povolení pařížským nohavičkářům (1398), řády soukenictví v Provins a Abbeville (1399), stanovy krejčích v Rouenu
+  (1399), v Troyes (1400) a v Paříži (1402), stanovy postřihačů sukna v Rouenu (1402), listinu o společné pokladně
+  valchářů a česačů v Lormoye (1402) a stanovy páskařů (tkalců pásků a stuh) v Rouenu (1403). Editor k listinám připojil marginální
+  vysvětlivky zastaralých slov a poznámky pod čarou.
+prekladatel: Překlad s pomocí LLM ze skenu Gallica, revize AI 2026
+strankovani: strany
+strany_poznamka: >-
+  Edice čísluje strany podle tisku. Zařazeny jsou jen strany s vybranými listinami; na krajních stranách (141, 297,
+  332, 384, 507, 513, 548, 606 a 145, 302, 389, 509, 514, 553, 611) je v tisku i začátek nebo konec jiné listiny, který
+  se nepřepisuje ani nepřekládá. Marginální záhlaví (CHARLES VI., místo a datum vydání) se uvádí jen jednou na začátku
+  listiny.
+zdroj_textu: 'Francouzský text je přepsán ze skenu Gallica (PDF bez textové vrstvy; pomocné OCR Tesseract).'
+
+sken:
+  instituce: Bibliothèque nationale de France
+  kratce: BnF
+  portal: gallica.bnf.fr
+  paticka: 'Sken: Bibliothèque nationale de France (Gallica)'
+  signatura: 'Gallica bpt6k1189716'
+  id: bpt6k1189716
+  url_dilo: https://gallica.bnf.fr/ark:/12148/bpt6k1189716
+  # Gallica nemá 2 průvodní listy ze začátku PDF: snímek f = strana PDF − 2; strana tisku N = strana PDF N + 25.
+  zaklad_id: -2
+  url_strana: https://gallica.bnf.fr/ark:/12148/bpt6k1189716/f{erara_id}.item
+  # Náhledy lokální (Gallica IIIF bývá nespolehlivá, viz burguen-1618), výška 1100 px, 4 odstíny šedi.
+  url_obrazek: obrazky/sken-{sken4}.png
+  licence: 'Volné dílo; digitalizace Gallica – nekomerční užití volné s uvedením zdroje „Source gallica.bnf.fr / Bibliothèque nationale de France“'
+  poznamka: 'Sken = strana PDF stažená z Gallica (932 stran: 1–2 průvodní listy Gallica, 7 titul, strana tisku N = PDF N + 25). Náhledy skenů jsou zmenšené kopie uložené u edice (obrazky/sken-NNNN.png).'
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je FRANCOUZSKY, dvě vrstvy: (a) nadpisy listin, marginálie a poznámky editora (francouzština
+  1750: Réglement, fçavoir → sçavoir, Ville, Charles VI.), (b) listiny Karla VI. a do nich vložené listiny bailliů ve
+  střední francouzštině konce 14. stol. (meftier → mestier, lefdiz, iceulx, ordenance, fouffifant → souffisant, Solz
+  Parifis). PDF nemá textovou vrstvu – originál se PŘEPISUJE ZE SKENU (pomocné OCR v zdroje/ocr/ je čteno anglickým
+  modelem: dlouhé ſ je „f“, akcenty a ligatury chybí, marginálie jsou vmíchané do řádků). Dlouhé ſ přepisuj jako s,
+  jinak pravopis tisku zachovej (u/v, i/j, y, „&“, chybějící akcenty, velká písmena: Maiftres → Maistres, Bailli,
+  Ville). Zkratky tisku rozepiš jen tehdy, když je to jednoznačné (q̃ → que); „&c.“ ponech. Živé záhlaví (ORDONNANCES
+  DES ROIS DE FRANCE / DE LA TROISIEME RACE), číslo strany a archovou signaturu (Tome VIII. / Kkk ij) vynech.
+
+  STRUKTURA: úroveň 1 = nadpis listiny editora i s odkazem na poznámku: „(a) Réglement pour la Communauté des Tailleurs
+  de Paris.“ / „(a) Řád pro cech krejčích v Paříži.“ Hned za ním jeden odstavec s marginálním záhlavím listiny
+  („CHARLES VI. à Paris, en Décembre 1402.“ / „Karel VI. V Paříži, v prosinci 1402.“); na dalších stranách se
+  marginální záhlaví opakuje – tam ho vynech. Marginální mezititulek „Suite des Lettres de Charles VI.“ (pokračování
+  listiny po vložené listině) je nadpis úrovně 3 („Pokračování listiny Karla VI.“) před odstavcem, u něhož stojí. Odstavce listiny čleň podle sazby; každý článek („(1) Premierement. Que…“,
+  „(2) Item. Que…“) je samostatný odstavec, číslo článku ponech. Formule závěru (Donné à Paris…; Par le Roy, à la
+  relacion du Conseil. J. FERRON.) jsou samostatné odstavce. Pokračuje-li odstavec z předchozí strany, nastav
+  `pokracovani: true`; slovo rozdělené přes hranici stran ponech celé na straně, kde začíná.
+  Odkazy v textu: poznámky editora „(a)“, „(b)“ ponech v závorce jako v tisku; malá horní písmena odkazující na
+  marginální glosy přepiš jako horní indexy Unicode (ᵃ ᵇ ᶜ ᵈ ᵉ ᶠ ᵍ ʰ ⁱ ᵏ ˡ ᵐ ⁿ ᵒ ᵖ ʳ ˢ ᵗ ᵘ ᵛ ˣ ʸ ᶻ; „q“ jako ᑫ)
+  a hvězdičku jako ∗. MARGINÁLNÍ GLOSY (vysvětlivky slov a varianty v okraji: „ᵇ changer.“, „ᶜ Compagnons.“,
+  „ᵇ de T. C.“ = čtení opisu v Trésor des Chartes) jsou samostatné odstavce za textem strany v pořadí odkazů, uvedené
+  horním indexem. Pak následuje sazba poznámek: nadpis úrovně 2 „NOTE.“ / „NOTES.“ (→ „POZNÁMKA.“ / „POZNÁMKY.“) a
+  každá poznámka „(a) …“ jako samostatný odstavec (sazba je ve dvou sloupcích: nejdřív levý, pak pravý; poznámka
+  přecházející přes sloupec nebo stranu se spojí / má `pokracovani: true`).
+  KRAJNÍ STRANY: na stranách, kde listina začíná nebo končí, přepisuj JEN vybranou listinu a její marginálie a poznámky;
+  text i poznámky jiných listin na téže straně vynech (sem nepatří).
+
+  PŘEKLAD: listiny věrně a srozumitelně současnou češtinou (bez archaizace, ale se zachováním právnických formulí:
+  „Karel, z Boží milosti král Francie. Všem přítomným i budoucím oznamujeme…“, „Na svědectví toho…“, „Dáno v Paříži
+  v měsíci prosinci léta Páně 1402, našeho kralování 23.“). Poznámky editora (Secousse) věcně a plynule; citace
+  pramenů a literatury (Trésor des Chartres, Registre 157. Piéce 322.; Livre rouge vieil du Châtelet; Dict. du Commerce;
+  Du Cange; Borel, Trésor) ponech nepřeložené (v `cs` stejně jako v `de`). Marginální glosy přelož a v hranatých
+  závorkách uveď glosované slovo: „ᵇ změnit [muer].“ Osobní jména ve francouzské podobě (Jehan de Boissay, Guillaume
+  de Tignonville), panovníky česky (Karel VI., Ludvík XI., Filip Sličný). Data: „en Décembre 1402“ → „v prosinci 1402“;
+  letopočty a čísla psaná římsky v textu listiny převeď v překladu na arabské („mil CCCC & deux“ → „1402“).
+
+  TERMINOLOGIE (výchozí, viz glosář): mestier = řemeslo, Maistre = mistr, Maistres jurez / Gardes / Visiteurs =
+  přísežní mistři / strážci / prohlížitelé, Varlet / Compagnon = tovaryš (pacholek), apprentiz = učeň, ouvrier =
+  řemeslník (dělník), ouvrouer / lever ouvrouer = dílna / otevřít dílnu, chef-d'oeuvre = mistrovský kus, Confrarie =
+  bratrstvo, Communauté = cech, Statuz / Ordenances = stanovy / nařízení, article = článek, amende = pokuta, forfait /
+  forfaiture = propadnutí, Bailli = bailli, Bailliage = bailliage, Lieutenant = zástupce (bailliho, vikomta), Viconte = vikomt, Prévost (mimo
+  Paříž, bratrstva) = prévôt / představený, Viconte = vikomt, Prévost de Paris = pařížský
+  prévôt, Procureur du Roy = královský prokurátor, Maire & Pers / Jurez = starosta a pairové / přísežní (městská rada),
+  Eschevins = konšelé, Sergent = soudní sluha, Lettres = listina, Lettres de confirmation = potvrzovací listina,
+  vidimus / transcript = vidimus / opis. Peníze: livre = libra, sol / solz = sou, denier = denár, Parisis / Tournois =
+  pařížský / tourský. Míry: aune = loket.
+  Řemesla: tailleur de robes = krejčí (šatů), cousturier = šič (krejčí – šije, krejčí stříhá), pourpointier =
+  kabátcář (pourpoint = kabátec), gipponnier = jupkař (gippon / jupon = kazajka, jupka), doublet = kabátec (prošívaný),
+  chaussetier = nohavičkář (chausses = nohavice), aiguillettes = tkanice (s kovovými hroty), lanieres = řemínky,
+  drappier = soukeník, drapperie = soukenictví, drap = sukno, tixerant / tisserant = tkadlec, tisserant en linge =
+  tkadlec plátna, toile = plátno, linge = plátno / prádlo, foulon = valchář, lanneur / laneur = česač (vlasu sukna
+  bodlákem), pareur = úpravce (sukna), tondeur de draps = postřihač sukna, tainturier = barvíř, cardeur / faiseur de
+  cardes = výrobce česel (cardes = mykadla, česla na vlnu), carderie = výroba česel, tissutier = páskař (tkadlec
+  pásků a stuh; tissu = tkaný pás), fil = nit / příze, laine = vlna, layne = vlna, estoupes = koudel, soie = hedvábí,
+  bourre de soie = hedvábný odpad (buret). Původní termín uváděj při prvním výskytu na straně ve složené závorce
+  v podobě z tisku: „kabátcář {pourpointier}“. Nejasná slova (vysvětluje-li je editor v poznámce, drž se jeho výkladu)
+  zapiš do zprávy.

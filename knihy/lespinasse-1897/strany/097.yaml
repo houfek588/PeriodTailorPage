@@ -1,0 +1,47 @@
+id: 097
+list: '97'
+strana: recto
+sken: 123
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et grant damage avenoit au conmun du mestier et au conmun peuple, en ce que lesdis maistres, en soulte et en paiement de leurs salaires des pareures des draps, prenoient diverses denrées et plus chères qu'ils ne valoient, et autrement ne pouvoient estre payez de ceuls à qui ils paroient leurs draps, par quoi ils perdoient bien la moitié ou le tiers des denrées et ne povoient paier les menuz ouvriers qu'il mettoient en euvre, et en estoient les draps plus mauvoisement parez et l'euvre pire; il est acordé et ordené que nuls maistres foulons doresenavant ne preigne derrées, queles que elles soient, bones ou mauveses, pour leur salaire des draps parer, fors deniers secs, sanz nulle fraude, si qu'il puissent mieulz paier leur ouvriers, et l'œuvre mielz fete.
+  cs: |-
+    a obci řemesla i obecnému lidu vznikala velká škoda tím, že řečení mistři {maistres} brali jako vyrovnání a platbu své mzdy za úpravu {pareures} sukna {draps} rozličné zboží, a to dražší, než za kolik stálo, a jinak od těch, jimž sukno upravovali, zaplaceni být nemohli; tím přicházeli dobře o polovinu nebo o třetinu ceny zboží a nemohli platit drobné dělníky {ouvriers}, které zaměstnávali, a sukna pak byla hůře upravena a práce horší. Proto se ujednává a nařizuje, aby napříště žádný mistr valchář {foulons} nebral za svou mzdu za úpravu sukna zboží {derrées}, ať je jakékoli, dobré nebo špatné, nýbrž jen hotové peníze {deniers secs}, bez jakéhokoli podvodu, aby mohli lépe platit své dělníky a práce byla lépe odvedena.
+- typ: odstavec
+  de: |-
+    2. Et quiconques y mesprendra en prenant derrées pour son salaire, il paiera dix sols d'amende toutes foiz que il y mesprendra, des quiex dix sols li Rois aura six sols, et li mestres jurez qui de ce se prendront garde, quatre sols pour leur paine. Et ceste ordenance est fete por le conmun proufit de tout le mestier, si comme tuit li mestre l'ont tesmoingnié par leur seremenz et se sont obligiez à ce tenir et garder. Et nous ce voulons et otroyons et conmandons à tenir doresenavant à touz jours, se par le Roy ou par les mestres de la Court n'estoit rapelé (1).
+  cs: |-
+    2. A kdo se proti tomu proviní tím, že vezme za svou mzdu zboží, zaplatí pokaždé, když se tak proviní, deset sou {sols} pokuty {amende}; z těchto deseti sou dostane král šest sou a přísežní mistři {mestres jurez}, kteří na to budou dohlížet, čtyři sou za svou námahu. A toto nařízení {ordenance} je vydáno pro obecný prospěch celého řemesla {mestier}, jak to všichni mistři dosvědčili svou přísahou a zavázali se je zachovávat a dodržovat. A my to chceme, povolujeme a přikazujeme zachovávat napříště navždy, pokud by to král nebo mistři Dvora[^1] neodvolali (1).
+- typ: nadpis
+  uroven: 2
+  de: III. 1443, 18 mai.
+  cs: III. 1443, 18. května.
+- typ: odstavec
+  de: |-
+    Sentence du prévôt de Paris homologative de statuts pour les foulons de draps, en 36 articles.
+  cs: |-
+    Rozhodnutí pařížského prévôta {prévôt de Paris}, kterým se schvalují stanovy {statuts} valchářů sukna {foulons de draps} o 36 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre vert vieil 2ᵉ, Y 4, fol. 72. — Livre jaune petit, Y 5, fol. 121. Bannières, 1ᵉʳ vol., Y 7, fol. 20. — Coll. Lamoignon, t. IV, fol. 296.
+  cs: |-
+    Arch. nat., Livre vert vieil 2ᵉ, Y 4, fol. 72. — Livre jaune petit, Y 5, fol. 121. Bannières, 1ᵉʳ vol., Y 7, fol. 20. — Coll. Lamoignon, t. IV, fol. 296.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces presentes lettres verront, Ambroise, seigneur de Lore, garde de la prevosté de Paris..... Savoir faisons que oye et entendue de nous icelle publicacion et requeste, veuz par nous et les advocas, procureur du Roy et receveur de Paris les motifs devant ditz, veuz aussy et recollez les anciens registres faitz oudit mestier et marchandise, eu esgart à iceulx registres et anciennes ordonnances au long trait de temps qui furent faiz à la manière de l'usage du temps de present, et aux faultes qui ont esté faictes et commises en icellui mestier, et pour iceulx lesdiz anciens registres et ordonnances reformer et maintenir de bien en mieulx, en interpretant et corrigant en aucuns points iceulx autres registres
+  cs: |-
+    Všem, kdo tento list uvidí, Ambroise, pán de Lore, správce pařížského prévôtství {prevosté}… Oznamujeme, že když jsme vyslechli a uvážili toto ohlášení a žádost, když jsme spolu s advokáty, královským prokurátorem {procureur du Roy} a pařížským výběrčím prozkoumali výše uvedené důvody, když jsme také prohlédli a porovnali staré rejstříky sepsané o řečeném řemesle a obchodu, přihlížejíce k těmto rejstříkům a starým nařízením {ordonnances}, k dlouhému běhu času, který je dělí od obyčejů nynější doby, a k proviněním, jichž se v tomto řemesle dopouštělo, a abychom řečené staré rejstříky a nařízení upravili a udržovali stále lépe, vykládajíce a opravujíce v některých bodech tyto dřívější rejstříky
+- typ: odstavec
+  de: |-
+    (1) 1300. Arrêt du Parlement (en latin) prononçant que les foulons ne seront pas tenus de porter les draps aux nouvelles poulies, établies hors les murs de Paris, à moins d'autres conventions à ce sujet entre eux et les drapiers. (Coll. Lamoignon, t. I, fol. 311. — Olim, t. II, p. 436.)
+  cs: |-
+    (1) 1300. Nález parlamentu {Arrêt du Parlement} (latinsky), podle něhož valcháři nebudou povinni nosit sukna k novým napínacím rámům {poulies}[^2] zřízeným za pařížskými hradbami, ledaže by se o tom se soukeníky {drapiers} dohodli jinak. (Coll. Lamoignon, t. I, fol. 311. — Olim, t. II, p. 436.)
+poznamky:
+- n: 1
+  text: '„Mestres de la Court“ – mistři (soudci) královského dvora, tj. parlamentu; jde o běžnou výhradu, že nařízení platí, dokud je neodvolá král nebo jeho soudní dvůr.'
+- n: 2
+  text: '„Poulies“ – rámy (napínadla) s kladkami, na nichž se vyvalchované sukno napínalo a sušilo, aby získalo předepsanou délku a šíři; výklad podle kontextu.'

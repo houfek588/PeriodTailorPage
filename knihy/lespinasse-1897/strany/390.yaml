@@ -1,0 +1,48 @@
+id: '390'
+list: '390'
+strana: verso
+sken: 416
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sanz le gré et consentement du maistre auquel ils estoient apprentiz ou allouez, sur la peine que dessus.
+  cs: |-
+    bez vůle a souhlasu mistra, u něhož byli učni {apprentiz} nebo najatými pomocníky {allouez}, pod výše uvedeným trestem.
+- typ: odstavec
+  de: |-
+    12. Item, que nulle marchandise dudit mestier amenée de dehors à Paris pour vendre ne puissent estre exposés en vente jusqu'à ce qu'elle ait esté veue et visitée par lesdits jurez et par eulx trouvée estre loyalle et marchande, sur peine de vingt solz parisis d'amende à appliquer comme dessus, tant le vendeur que l'acheteur.
+  cs: |-
+    12. Dále, žádné zboží řečeného řemesla {mestier} přivezené do Paříže zvenčí na prodej nesmí být vystaveno na prodej, dokud je řečení přísežní {jurez} neprohlédnou a neshledají poctivým a řádně prodejným, pod pokutou {amende} dvaceti pařížských sou {solz parisis}, která se rozdělí jako výše, a to jak prodávajícímu, tak kupujícímu.
+- typ: odstavec
+  de: |-
+    13. Item, que lesdits jurez, après ce qu'ils auront visité lesdits ouvrages et marchandises foraines, soient tenus de le denoncer et faire sçavoir aux autres maistres dudit mestier, à ce que chacuns d'eulx qui en vouldra avoir en puisse avoir la part et porcion, se bon luy semble, sur peine, s'ils sont de ce faire negligens, de ladite amende de vingt solz parisis à appliquer moictié au Roy et l'autre moictié au denonciateur.
+  cs: |-
+    13. Dále, řečení přísežní budou povinni, jakmile prohlédnou řečené přespolní {foraines} výrobky a zboží, to oznámit a dát na vědomí ostatním mistrům řečeného řemesla, aby každý z nich, kdo by z něho chtěl mít, mohl dostat svůj díl a podíl, bude-li se mu to líbit[^1]; budou-li v tom nedbalí, propadnou řečené pokutě dvaceti pařížských sou, z níž polovina připadne králi a druhá polovina oznamovateli.
+- typ: odstavec
+  de: |-
+    14. Item, que pour la garde dudit mestier seront esleus par les maistres dudit mestier deux jurés d'iceluy mestier, l'un desquels sera mué et changé chacun an, et en son lieu y en sera mis ung autre. Et oultre, affin que doresnavant aucun ne puisse pretendre cause d'ignorance desdites ordonnances ne icelles enfraindre, ordonnons qu'elles seront enregistrées ès registre de la Chambre du procureur du Roy oudit Chastellet. En temoing de ce, nous avons faict mettre à ces lettres le scel de la prevosté de Paris (1). Ce fut fait le mercredy quatorziesme jour d'aoust, l'an mil quatre cens quatre vings et treize.
+  cs: |-
+    14. Dále, k dozoru nad řečeným řemeslem budou mistry řečeného řemesla zvoleni dva přísežní téhož řemesla, z nichž jeden bude každý rok vystřídán a vyměněn a na jeho místo bude dosazen jiný. A dále, aby se napříště nikdo nemohl vymlouvat na neznalost řečených nařízení {ordonnances} ani je porušovat, nařizujeme, aby byla zapsána do rejstříku kanceláře {Chambre} královského prokurátora {procureur du Roy} v řečeném Châteletu. Na svědectví toho jsme dali k této listině připojit pečeť pařížského prévôtství (1). Stalo se ve středu čtrnáctého dne srpna léta tisícího čtyřstého devadesátého třetího.
+- typ: odstavec
+  de: |-
+    (1) 1496, 14 mai. — Sentence du prévôt de Paris sur le travail des ceinturiers qui avaient présenté une supplique à l'effet d'obtenir une réforme dans les mauvais ouvrages: «... Auxdits maistres dudit mestier de sainturier à Paris avons permis et permettons par ces presentes de povoir besongner et faire besongner en leurs ouvrages de sainctures et demy-seints, ferrures et autres garnitures d'estaing bon et loyal, sans faulces espèces de plomb, bois, coquilles de poisson ne autres faulces et mauvaises espèces, et que l'estaing soit bon, loyal, bien et deuement alloyé, et qu'il ne soit aucunement souspeçonné d'avoir esté mal prins et emblé ou achepté de gens souspeçonnez, pourveu que les belières des boucles, anneaulx, charnières et autres choses qui portent clez seront garnies par dedans l'estaing de fer bien et souffisament, en telle manière que aucun inconvenient n'en puisse advenir. Et seront lesdits ouvrages, avant iceulx exposer en vente, ainsi faicts, tous marquez d'une marque commune qui sera gardée par les jurez et gardes dudit mestier, à et sur peine de quarante solz parisis d'amende à appliquer en ceste manière, c'est assavoir les deux parts d'icelle amende, les trois faisans le tout, au Roy nostre dit Seigneur, et la tierce partie ausdits jurez. Après ce, lesdits maistres et jurez ont promis et juré entretenir, faire et accomplir le contenu cy dessus, sur ladite peine de quarante solz parisis d'amende..... Ce fut fait le samedi XIVe jour de mai, l'an de grace mil quatre cens quatre vingt et seize.» (Arch. nat., Y 6², fol. 73 v°. — Coll. Lam., t. V, fol. 341.)
+  cs: |-
+    (1) 1496, 14. května. — Rozhodnutí pařížského prévôta o práci výrobců opasků {ceinturiers}, kteří podali prosbu, aby dosáhli nápravy špatných výrobků: „... Řečeným mistrům řečeného řemesla výrobců opasků {sainturier} v Paříži jsme povolili a touto listinou povolujeme, aby mohli pracovat a dávat pracovat na svých výrobcích, opascích {sainctures} a polopasech {demy-seints}[^2], na kování a jiném příslušenství z dobrého a poctivého cínu {estaing}, bez falešných přísad z olova, dřeva, rybích lastur ani jiných falešných a špatných přísad, a aby cín byl dobrý, poctivý, dobře a řádně legovaný a aby nebyl nijak podezřelý, že byl nekale nabyt a ukraden nebo koupen od podezřelých lidí; pokud budou závěsná očka {belières} přezek, kroužky, závěsy a jiné věci, na nichž visí klíče, uvnitř cínu dobře a dostatečně vyztuženy železem, tak aby z toho nemohla vzejít žádná škoda. A řečené výrobky, takto zhotovené, budou dříve, než budou vystaveny na prodej, všechny označeny společnou značkou, kterou budou opatrovat přísežní a strážci {gardes} řečeného řemesla, a to pod pokutou čtyřiceti pařížských sou, která se rozdělí tímto způsobem: dvě části této pokuty, z nichž tři tvoří celek, připadnou králi, našemu řečenému pánu, a třetí část řečeným přísežným. Poté řečení mistři a přísežní slíbili a přísahali, že to, co je výše obsaženo, budou zachovávat, plnit a vykonávat pod řečenou pokutou čtyřiceti pařížských sou..... Stalo se v sobotu 14. dne května léta Páně tisícího čtyřstého devadesátého šestého.“ (Arch. nat., Y 6², fol. 73 v°. — Coll. Lam., t. V, fol. 341.)
+- typ: odstavec
+  de: |-
+    1511, 20 octobre. — Lettres et divers arrêts concernant les boursiers et ceinturiers. (Arch. nat., Livre gris, Y 6³, fol. 160.)
+  cs: |-
+    1511, 20. října. — Listiny a různé nálezy {arrêts} týkající se vačkářů {boursiers} a výrobců opasků. (Arch. nat., Livre gris, Y 6³, fol. 160.)
+- typ: odstavec
+  de: |-
+    1513, 28 mai. — Sentence du Châtelet en faveur des ceinturiers: «Fait deffenses aux boursiers et aux jurez dudit mestier que doresnavant ils ne facent, vendent ne exposent en vente, en appert ne en couvert, tels ne semblables bauldriers servans à joindre, ne sainctures, boucles, mordans, cloux, renguillons ne autres ferrures, ne ouvraiges dudit mestier de saincturier, s'ils ne les ont achetés desdits maistres saincturiers de ceste Ville de Paris, sur peine de l'amende contenue en l'ordonnance dudit mestier de saincturier, nonobstant chose proposée,
+  cs: |-
+    1513, 28. května. — Rozhodnutí Châteletu ve prospěch výrobců opasků: „Zakazuje vačkářům a přísežným řečeného řemesla, aby napříště nedělali, neprodávali ani nevystavovali na prodej, veřejně ani skrytě, takové nebo podobné bandalíry {bauldriers} sloužící k připínání, ani opasky, přezky {boucles}, nákončí {mordans}, cvočky, trny přezek {renguillons} ani jiné kování, ani výrobky řečeného řemesla výrobců opasků {saincturier}, pokud je nekoupili od řečených mistrů výrobců opasků tohoto města Paříže, pod pokutou obsaženou v nařízení řečeného řemesla výrobců opasků, bez ohledu na cokoli předneseného,
+poznamky:
+- n: 1
+  text: Tzv. právo podílu (lotissement) – zboží přivezené přespolními obchodníky se rozdělovalo mezi mistry cechu, aby je jednotlivec nemohl skoupit celé.
+- n: 2
+  text: Demi-ceint – dámský opasek, jehož přední část tvořilo kovové kování nebo řetěz (často cínové, stříbrné) a zadní část kůže či stuha; visely na něm klíče, nůžky, měšec a jiné drobnosti – odtud zmínka o věcech, „na nichž visí klíče“.

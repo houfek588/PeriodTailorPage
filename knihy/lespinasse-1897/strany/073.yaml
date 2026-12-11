@@ -1,0 +1,53 @@
+id: '073'
+list: '73'
+strana: recto
+sken: 99
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    achetées pour porter en la Ville; et aussy ne s'entremectront d'aucune facture, sur peine de l'amende.
+  cs: |-
+    koupené k odnesení do města; rovněž se nesmějí plést do žádného faktorství {facture}, pod pokutou {amende}.
+- typ: odstavec
+  de: |-
+    13. Item, tous marchans forains ne serreront aucunes toiles ne marchandises dudit estat sinon en ladite halle, et seront tenus la laisser en icelle jusques ad ce qu'elle soit vendue ez jours de marché ordonnez, tellement qu'ils ne pourront transporter ne faire emporter par la Ville, sur peine de l'amende cy dessus ou de confiscation de ladite marchandise, le tout pour esviter aux abbus.
+  cs: |-
+    13. Dále, žádní přespolní obchodníci {marchans forains} nesmějí ukládat plátno {toiles} ani zboží řečeného stavu {estat} jinde než v řečené tržnici a jsou povinni je tam ponechat, dokud nebude ve stanovené trhové dny prodáno, takže je nesmějí převážet ani dávat odvážet po městě, pod výše řečenou pokutou nebo zabavením řečeného zboží, to vše aby se zamezilo zneužívání.
+- typ: odstavec
+  de: |-
+    14. Item, tous revendeurs ou revenderesses et contreporteurs ne pourront revendre aucune toile et fils ès dites halles, ne contreporter aucunes toiles neuves ne linge de table neuf par la Ville, pour les larrecins et abbus qui s'y commectent, ains seulement pourront vendre vieils linges par ladite Ville et non autrement.
+  cs: |-
+    14. Dále, žádní překupníci a překupnice {revendeurs ou revenderesses} ani podomní roznašeči {contreporteurs} nesmějí v řečených tržnicích přeprodávat plátno a přízi ani roznášet po městě nové plátno nebo nové stolní prádlo, kvůli krádežím a zneužívání, k nimž při tom dochází; po řečeném městě smějí prodávat jen staré prádlo, a nic jiného.
+- typ: odstavec
+  de: |-
+    15. Item, pourront aussy lesdites maistresses toilières et lingères vendre, tant en gros que en detail, toutes sortes de thoiles de lin, chanvre, baptiste, hollande, canevas gros et fins, treillis blanc et jaune, et toutes sortes de fil blanc et jaune et generalement toutes autres manufactures de la qualité susdite, pour la commodité et soulaigement du public.
+  cs: |-
+    15. Dále, řečené mistrové obchodnice s plátnem a švadleny prádla {maistresses toilières et lingères} mohou také prodávat ve velkém i v drobném všechny druhy plátna lněného a konopného, batist {baptiste}, holandské plátno {hollande}, kanavu {canevas} hrubou i jemnou, hrubé plátno {treillis} bílé i žluté a všechny druhy příze bílé i žluté a vůbec všechny ostatní výrobky uvedeného druhu, pro pohodlí a úlevu veřejnosti.
+- typ: odstavec
+  de: |-
+    16. Item, que tous marchans forains ne pourront avoir aucuns facteurs pour vendre leurs marchandises en ceste Ville de Paris, pour les abbus et encherissements de la marchandise qui en peut advenir; ainsy seront tenus iceux marchans vendre eux mesmes leurs marchandises, ou leurs domestiques, sans autres facteurs, sur peine de cent sols parisis d'amende pour la première fois et pour la seconde le double, ou autre amende arbitraire applicable comme dessus.
+  cs: |-
+    16. Dále, žádní přespolní obchodníci nesmějí mít k prodeji svého zboží v tomto městě Paříži žádné faktory {facteurs}, kvůli zneužívání a zdražování zboží, k nimž z toho může docházet; tito obchodníci jsou tedy povinni prodávat své zboží sami nebo skrze svou čeleď, bez jiných faktorů, pod pokutou sta pařížských sou {sols parisis} poprvé a dvojnásobnou podruhé, nebo jinou pokutou podle uvážení {amende arbitraire}, jež se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    17. Item, tous marchans forains qui auront amené ou fait apporter marchandise en ladite halle seront tenus icelle mectre en vente dedans les trois jours de marché prochain consecutifs cy après nommés, sçavoir, le mercredy, vendredy et samedy, que si ladite marchandise n'est vendue dedans lesdits trois jours de marché; seront tenus lesdits marchans forains la laisser en garde au hallier de ladite halle pour icelle remectre en vente au premier voyage et retour qu'ils feront à Paris, sans qu'ils la puissent transporter dans lesdites halles qu'elle n'ait esté vendue, aux peines que dessus.
+  cs: |-
+    17. Dále, všichni přespolní obchodníci, kteří do řečené tržnice přivezli nebo dali přivézt zboží, jsou povinni dát je do prodeje během tří nejbližších po sobě jdoucích trhových dnů níže jmenovaných, totiž ve středu, v pátek a v sobotu; nebude-li řečené zboží během těchto tří trhových dnů prodáno, jsou řečení přespolní obchodníci povinni ponechat je v úschově u správce {hallier} řečené tržnice, aby je znovu dali do prodeje při své nejbližší cestě a návratu do Paříže, a nesmějí je v řečených tržnicích přemisťovat, dokud nebude prodáno, pod výše uvedenými tresty.
+- typ: odstavec
+  de: |-
+    18. Item, que nulles desdites maistresses thoillières lingères ne pourront tenir ou s'entremectre de deux estats, ne tenir deux bouctiques ouvertes, et ne pourront leurs maris se mesler ou tenir boutiques d'autres sortes de mestier; ainsy se contenteront le mary et la femme d'ung estat seulement.
+  cs: |-
+    18. Dále, žádná z řečených mistrových obchodnic s plátnem a švadlen prádla nesmí provozovat dvě živnosti {estats} ani se jimi zabývat, ani mít dva otevřené krámy, a jejich manželé se nesmějí zabývat jinými druhy řemesla {mestier} ani mít jejich krámy; manžel i manželka se tedy spokojí s jedinou živností.
+- typ: odstavec
+  de: |-
+    19. Item, que les maris desdites maistresses ne pourront estre aulneurs ne courtiers des marchands amenans toiles et autres marchandises concernant ledit estat, et ne sera loisible auxdits aulneurs de toiles d'aller boire ne manger aux tavernes avec lesdits marchans, ne leur dire que vaut la marchandise pour obvier à l'encherissement d'icelle, sur ladite peine de dix livres parisis d'amende.
+  cs: |-
+    19. Dále, manželé řečených mistrových nesmějí být měřiči {aulneurs} ani dohodci {courtiers} obchodníků, kteří přivážejí plátno a jiné zboží týkající se řečeného stavu, a řečení měřiči plátna nesmějí chodit s řečenými obchodníky jíst a pít do krčem ani jim říkat, jakou cenu má zboží, aby se zamezilo jeho zdražování, pod řečenou pokutou deseti pařížských liber {livres parisis}.
+- typ: odstavec
+  de: |-
+    20. Item, que nul marchant forain ne pourra aulcunement vendre toiles rompues,
+  cs: |-
+    20. Dále, žádný přespolní obchodník nesmí nijak prodávat plátno přetržené {rompues},

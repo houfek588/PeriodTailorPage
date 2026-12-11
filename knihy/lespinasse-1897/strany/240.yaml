@@ -1,0 +1,81 @@
+id: '240'
+list: '240'
+strana: verso
+sken: 266
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sera régie et administrée par trois syndiques et trois adjointes, lesquelles seront élues de la manière portée par l'edit du mois d'août 1776.
+  cs: |-
+    bude řízen a spravován třemi syndičkami {syndiques} a třemi přísedícími {adjointes}[^1], které budou voleny způsobem stanoveným ediktem z měsíce srpna 1776.
+- typ: odstavec
+  de: |-
+    9. Les syndiques et adjointes seront tenues de se trouver les mardis de chaque semaine au bureau de la communauté pour y expédier les affaires courantes; les délibérations seront portées à l'assemblée des députées le premier jeudi de chaque mois de relevée.
+  cs: |-
+    9. Syndičky a přísedící jsou povinny scházet se každý týden v úterý v kanceláři {bureau} cechu {communauté} a vyřizovat tam běžné záležitosti; usnesení budou předkládána shromáždění delegátek {députées} první čtvrtek každého měsíce odpoledne.
+- typ: odstavec
+  de: |-
+    10. Les délibérations qui seront prises dans lesdites assemblées ne seront valables que lorsqu'elles auront été signées par la moitié au moins des representantes.
+  cs: |-
+    10. Usnesení přijatá na těchto shromážděních budou platná, jen pokud je podepíše nejméně polovina zástupkyň.
+- typ: odstavec
+  de: |-
+    11. Il sera distribué pour honoraires et droits d'assistance aux assemblées ordinaires, sçavoir : à chaque syndique et adjointe, deux jetons d'argent de la valeur de quarante sols et à chaque députée un jeton de pareille valeur. Celles qui ne se trouveront pas à l'assemblée à l'heure indiquée ou qui se retireront avant qu'elle soit finie, ainsi que celles qui ne signeront pas les délibérations qui y auront été prises en leur presence, seront privées desdits jetons, lesquels seront partagés entre les présentes.
+  cs: |-
+    11. Jako odměna a náhrada za účast na řádných shromážděních se rozdělí: každé syndičce a přísedící dva stříbrné jetony {jetons} v hodnotě čtyřiceti sou {sols} a každé delegátce jeden jeton téže hodnoty. Ty, které se nedostaví na shromáždění v určenou hodinu nebo odejdou dříve, než skončí, jakož i ty, které nepodepíšou usnesení přijatá v jejich přítomnosti, budou o tyto jetony připraveny a ty se rozdělí mezi přítomné.
+- typ: odstavec
+  de: |-
+    12. Les maitresses seront tenues, lorsqu'elles changeront de demeure, d'en faire dans la huitaine leur déclaration au bureau(1).
+  cs: |-
+    12. Mistrové {maitresses} jsou povinny, změní-li bydliště, ohlásit to do týdne v kanceláři(1).
+- typ: odstavec
+  de: |-
+    18. Les aspirantes à la maitrise seront tenues de justifier de leurs bonnes vie et mœurs et capacité pour l'exercice de ladite profession, par le témoignage de deux maitresses non suspectes, et elles ne pourront être reçues qu'à l'age de vingt deux années accomplies; pourront néanmoins être reçues dès l'age de seize ans celles qui auront travaillé en qualité d'apprentisses. A l'égard des filles de maitresses de Paris qui auront travaillé de la profession pendant deux ans chez leur mère, depuis sa réception à la maitrise, elles pourront pareillement être reçues dès l'age de seize ans, sans brevet d'apprentissage(2).
+  cs: |-
+    18. Uchazečky o mistrovské právo {maitrise} jsou povinny prokázat svůj řádný život a mravy a způsobilost k výkonu tohoto povolání svědectvím dvou bezúhonných mistrových a mohou být přijaty teprve po dovršení dvaadvaceti let věku; ty, které pracovaly jako učnice {apprentisses}, však mohou být přijaty již od šestnácti let. Pokud jde o dcery pařížských mistrových, které v tomto povolání pracovaly dva roky u své matky od doby, kdy byla přijata za mistrovou, mohou být rovněž přijaty již od šestnácti let, a to bez učební smlouvy {brevet d'apprentissage}(2).
+- typ: odstavec
+  de: |-
+    19. Les brevets ou actes d'apprentissage seront enregistrés au bureau de la communauté, et il sera payé aux syndiques et adjointes trois livres pour ledit enregistrement..... Après l'expiration des deux années, les maitresses d'apprentissage seront tenues de certifier au bas desdits brevets ou actes qu'ils ont eu leur entière exécution, sans qu'elles puissent faire remise d'aucune portion dudit temps d'apprentissage, sous peine de 50 livres d'amende.
+  cs: |-
+    19. Učební smlouvy či listiny o učení budou zapsány v kanceláři cechu a syndičkám a přísedícím se za tento zápis zaplatí tři libry {livres}… Po uplynutí dvou let jsou mistrové, u nichž se učnice učily, povinny potvrdit na spodním okraji těchto smluv či listin, že byly zcela splněny, a nesmějí přitom prominout žádnou část učební doby {apprentissage}, pod pokutou {amende} 50 liber.
+- typ: odstavec
+  de: |-
+    Donné à Versailles le 19e jour du mois de février, l'an de grace 1781 et de notre règne le septième.
+  cs: |-
+    Dáno ve Versailles 19. dne měsíce února léta Páně 1781 a našeho panování sedmého.
+- typ: odstavec
+  de: |-
+    (1) 13. Les syndiques feront chaque année trois visites, pour chacune desquelles il leur sera dû dix sols par chaque maîtresse.
+  cs: |-
+    (1) 13. Syndičky vykonají každý rok tři prohlídky {visites}, za každou z nich jim náleží deset sou od každé mistrové.
+- typ: odstavec
+  de: |-
+    14. Les syndiques et adjointes choisiront entre elles une syndique-receveuse.
+  cs: |-
+    14. Syndičky a přísedící zvolí ze svého středu syndičku-výběrčí {syndique-receveuse}.
+- typ: odstavec
+  de: |-
+    15. Celle-ci devra tenir un registre exact des recettes et des dépenses parafé par le lieutenant de police et vérifié chaque mois par les syndiques.
+  cs: |-
+    15. Ta musí vést přesnou knihu příjmů a výdajů, parafovanou policejním lieutenantem {lieutenant de police} a každý měsíc kontrolovanou syndičkami.
+- typ: odstavec
+  de: |-
+    16. La receveuse rendra compte des deniers et présentera les pièces de dépenses; le tout sera mis dans une caisse, sous deux clefs différentes.
+  cs: |-
+    16. Výběrčí bude skládat účty z peněz a předkládat výdajové doklady; vše bude uloženo v pokladně na dva různé klíče.
+- typ: odstavec
+  de: |-
+    17. La receveuse ne fera aucun payement que sur mandement de deux de ses collègues.
+  cs: |-
+    17. Výběrčí neprovede žádnou platbu jinak než na příkaz dvou svých kolegyň.
+- typ: odstavec
+  de: |-
+    (2) Nulle part il n'est question de chef-d'œuvre.
+  cs: |-
+    (2) Nikde není řeč o mistrovském kusu {chef-d'œuvre}.
+poznamky:
+- n: 1
+  text: Syndiques a adjointes – po reformě cechů ediktem ze srpna 1776 (Turgotovo zrušení a Neckerovo obnovení cechů) řídili každý obnovený cech místo přísežných (jurés) syndici a jejich přísedící (adjoints), voleni z delegátů (députés) členstva. U ženského cechu švadlen jde o syndičky, přísedící a delegátky.

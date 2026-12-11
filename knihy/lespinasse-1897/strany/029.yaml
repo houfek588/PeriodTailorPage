@@ -1,0 +1,57 @@
+id: 029
+list: '29'
+strana: recto
+sken: 55
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et en l'autre, sans autres solempnitez et ne sera plus doresnavant que une maistrise.
+  cs: |-
+    i v druhém [řemesle] bez dalších formalit a napříště bude jen jedno mistrovství {maistrise}.
+- typ: odstavec
+  de: |-
+    2. Item, les maistres tissutiers rubanniers feront tous et chacuns les ouvraiges d'or et d'argent, soye, fleuret, filozelle, layne et fil qu'ils font et ont accoustumé faire de tout temps et ancienneté, ainsi qu'il est dit ès ordonnances et arrests de nostre Court de parlement (1).
+  cs: |-
+    2. Item, mistři {maistres} stužkaři {tissutiers rubanniers} budou zhotovovat všechny výrobky ze zlata a stříbra, hedvábí {soye}, floretu {fleuret}, filoselu {filozelle},[^1] vlny a nití, které zhotovují a odedávna odjakživa zhotovovat zvykli, jak praví nařízení a nálezy {arrests} našeho parlamentního soudu {Court de parlement} (1).
+- typ: odstavec
+  de: |-
+    15. Item, que nul ne se pourra ingerer doresnavant de tenir ouvrouer dudit mestier de tissutier rubannier, ouvrer en drap d'or et d'argent et soye, et de tous autres ouvraiges tant larges que estroictes, faictes à l'espée, à la tavelle, à la marche, à la tyre, à la navette et au pigne, de quelque largeur que ce soit, où il y ait argent ou soye ordie, ou tissu, ou generallement de tous autres ouvraiges que lesdits tissutiers rubanniers ont faict et font de tous temps et ancienneté, en la Ville, cité et banlieue de Paris, s'il n'a esté reçeu et passé maistre en la forme et manière que dessus est dit et declaré, sur peine de cent sols parisis d'amende applicable comme dessus.
+  cs: |-
+    15. Item, nikdo se nebude napříště opovažovat mít dílnu {ouvrouer} řemesla {mestier} stužkaře, pracovat se zlatohlavem, stříbrohlavem a hedvábím {drap d'or et d'argent et soye} a se všemi jinými výrobky širokými i úzkými, zhotovenými mečem {à l'espée}, na tavelle {à la tavelle},[^2] na šlapadlech, s tahem {à la tyre}, se člunkem a s paprskem {au pigne}, jakékoli šíře, v nichž je stříbro nebo hedvábí v osnově či v útku, anebo vůbec se všemi jinými výrobky, které řečení stužkaři odjakživa zhotovovali a zhotovují, ve Městě, v Cité a v předměstském okrsku {banlieue} Paříže, nebyl-li přijat a povýšen na mistra způsobem výše řečeným a vyloženým, pod pokutou {amende} sta pařížských sou {sols parisis}, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    16. Item, nul ne pourra tenir ouvrouer dudit mestier en la Ville et banlieue de Paris s'il n'est maistre, et n'y pourra aucun ouvrer ou faire ouvrer pour vendre, s'il n'est maistre, sur peyne de confiscation des ouvraiges et des outils et de cent sols parisis d'amende applicable moictié à Nous et l'autre moictié aux jurez dudit mestier.
+  cs: |-
+    16. Item, nikdo nesmí mít dílnu tohoto řemesla ve Městě a předměstském okrsku Paříže, není-li mistrem, a nikdo tam nesmí pracovat ani dávat pracovat na prodej, není-li mistrem, pod trestem zabavení výrobků i nástrojů a pokutou sta pařížských sou, z níž polovina připadne Nám a druhá polovina přísežným {jurez} řemesla.
+- typ: odstavec
+  de: |-
+    17. Item, nul ne pourra tenir deux ouvrouers en ceste Ville, cité et banlieue de Paris, sur peyne de quarante sols parisis d'amende applicable comme dessus.
+  cs: |-
+    17. Item, nikdo nesmí mít dvě dílny v tomto Městě, v Cité a v předměstském okrsku Paříže, pod pokutou čtyřiceti pařížských sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    18. Item, le compaignon qui sera loué à ung maistre pour certain temps ne
+  cs: |-
+    18. Item, tovaryš {compaignon}, který se najme k některému mistrovi na určitou dobu, se
+- typ: odstavec
+  de: |-
+    ce moien se retirans les ungs à noz predecesseurs Roys de France, et les autres à nostre prevost de Paris, separement auroient faict recepvoir et esmologuer leurs statuz et ordonnances, et depuis ont faict et creé divers jurez, de sorte que pour le jourd'huy il semble deux mestiers distraictz..... par quoy estoyt grandement requis et necessaire de remectre et reunyr lesdicts mestiers en ung et doresnavant les faire regir et gouverner soubz mesmes statuz et ordonnances telles qui s'ensuivent. » Les articles sont transcrits à la suite de ces derniers mots et suivis des formules ordinaires; la date manque; il est probable que ces lettres patentes sont de quelques jours seulement postérieures à l'avis conforme du prévôt. Le tout est vidimé par les lettres de 1566 qui suivent les articles.
+  cs: |-
+    tímto způsobem se jedni obrátili na naše předchůdce, krále Francie, a druzí na našeho pařížského prévôta, dali si každý zvlášť přijmout a schválit {esmologuer} své stanovy {statuz} a nařízení a od té doby zřídili a ustanovili různé přísežné, takže dnes to vypadá jako dvě oddělená řemesla … pročež bylo velmi žádoucí a nutné obnovit a sjednotit řečená řemesla v jedno a napříště je spravovat a řídit podle týchž stanov a nařízení, které následují.“ Články jsou opsány za těmito posledními slovy a následují po nich obvyklé formule; datum chybí; je pravděpodobné, že tato patentní listina je jen o několik dní mladší než souhlasné dobrozdání prévôta. Celek je vidimován listinou z roku 1566, která následuje po článcích.[^3]
+- typ: odstavec
+  de: |-
+    (1) 3. Apprentissage de quatre ans, chef-d'oeuvre et certificat de bonnes moeurs. 4. Deux apprentis au plus par atelier. 5. Acte d'obligation pour l'apprentissage. 6. Enregistrement de cet acte au Châtelet dans la huitaine. 7. Les enfants du maître ne compteront pas pour apprentis. 8. Pour être admis à la maîtrise, il faut quatre ans d'apprentissage, de bonnes moeurs et faire le chef-d'oeuvre désigné par les jurés. 9. Droit de maîtrise, 10 livres tournois, soit 32 sols au Roi, 32 à la confrérie, 16 à chaque juré et 22 pour le métier. 10. Le compagnon étranger devra travailler deux ans à Paris, payer 8 sols d'entrée, puis 12 livres après son chef-d'oeuvre. 11. Le compagnon marié à une fille de maître passera maître pour 50 sols, sans chef-d'oeuvre. 12. Le fils de maître fera seulement une expérience et payera 40 sols. 13. La veuve continuera le métier et gardera les apprentis sans en prendre de nouveaux. 14. La veuve remariée apportera les mêmes avantages à son second mari.
+  cs: |-
+    (1) 3. Učení {apprentissage} na čtyři roky, mistrovský kus {chef-d'oeuvre} a vysvědčení o dobrých mravech. 4. Nejvýše dva učni na dílnu. 5. Učební smlouva {acte d'obligation}. 6. Zapsání této smlouvy v Châteletu do osmi dnů. 7. Děti mistra se nebudou počítat za učně. 8. K přijetí do mistrovství je třeba čtyř let učení, dobrých mravů a zhotovení mistrovského kusu určeného přísežnými. 9. Mistrovský poplatek {droit de maîtrise} 10 tourských liber {livres tournois}, totiž 32 sou králi, 32 bratrstvu {confrérie}, 16 každému přísežnému a 22 řemeslu.[^4] 10. Cizí tovaryš musí dva roky pracovat v Paříži, zaplatit 8 sou vstupného a po zhotovení mistrovského kusu 12 liber. 11. Tovaryš, který se ožení s dcerou mistra, bude povýšen na mistra za 50 sou bez mistrovského kusu. 12. Syn mistra vykoná jen zkoušku {expérience} a zaplatí 40 sou. 13. Vdova bude v řemesle pokračovat a ponechá si učně, ale nové nepřijme. 14. Vdova, která se znovu vdá, přinese tytéž výhody svému druhému manželovi.
+poznamky:
+- n: 1
+  text: 'Fleuret (florin) = floretové hedvábí z odpadu a nesmotatelných zámotků; filoselle (filozelle) = hrubší hedvábná příze z vnější vrstvy zámotků a z poškozených zámotků (filosel).'
+- n: 2
+  text: '„À l''espée“ = tkaní úzkých pásků, při němž se útek přiráží plochou dřevěnou lištou (mečem) místo paprsku; „tavelle“ = jednoduchý stav či navíjecí zařízení stužkařů – přesný význam není jistý. Ostatní způsoby viz pozn. 2 na s. 25.'
+- n: 3
+  text: 'Tento odstavec je dokončením poznámky (2) ze s. 28 (sazba poznámek ve dvou sloupcích; OCR ji vložil do textu čl. 18).'
+- n: 4
+  text: 'Součet podle regestu editora nesedí: při čtyřech přísežných dává 32 + 32 + 4 × 16 + 22 = 150 sou, kdežto 10 liber je 200 sou. Ponecháno podle tisku.'

@@ -1,0 +1,41 @@
+id: 087
+list: '87'
+strana: recto
+sken: 113
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE VII. CARDEURS DE LAINES.
+  cs: TITUL VII. MYKAČI VLNY.
+- typ: odstavec
+  de: |-
+    Les étoffes de laines recevaient une série de préparations qui ont donné naissance à plusieurs communautés : cardeurs, tondeurs, foulons, tisserands, distinctes dans le principe, puis confondues aux temps modernes avec les teinturiers et drapiers, qui ont complètement attiré à eux les diverses branches de cette industrie. Les laines sont d'abord dégraissées, cardées et filées; nos statuts parisiens ne citent sur ce point que les faiseurs de cardes et cardeurs de laines. Le fil de laine était employé sur le métier par le tisserand ou drapier drapant(1). L'étoffe passait ensuite à la foulerie pour la dégraisser avec l'urine et la terre glaise bien détrempée d'eau; elle était visitée avant et après par des ouvrières dites « enoueuses », chargées d'enlever avec des pinces les rugosités et les paillettes de la laine; on repassait à la foulerie dans un bain de savon, puis on tirait sur les lisières pour supprimer les bourrelets et les faux plis. Les laineurs et aplaigneurs(2) prenaient l'étoffe au sortir de la pile pour lui donner plusieurs tours de chardon dans tous les sens. Enfin les tondeurs faisaient à diverses reprises les coupes nécessaires pour obtenir une unité parfaite avant de livrer en dernier lieu à la teinturerie.
+  cs: 'Vlněné látky procházely řadou úprav, z nichž vzniklo několik cechů {communautés}: mykači {cardeurs}, postřihači {tondeurs}, valcháři {foulons} a tkalci {tisserands}, zprvu oddělení, v novější době však splynuvší s barvíři {teinturiers} a soukeníky {drapiers}, kteří k sobě zcela přitáhli jednotlivá odvětví této výroby. Vlna se nejprve odmašťuje, myká a spřádá; naše pařížské stanovy {statuts} uvádějí v tomto ohledu jen výrobce mykadel {faiseurs de cardes} a mykače vlny. Vlněnou přízi zpracovával na stavu tkadlec čili soukeník-tkadlec {drapier drapant}(1). Látka pak šla do valchy {foulerie}, kde se odmašťovala močí a hlínou dobře rozmočenou ve vodě; před valchováním i po něm ji prohlížely dělnice zvané „enoueuses“, které měly odstraňovat pinzetami z vlny nerovnosti a smítka; znovu se valchovala v mýdlové lázni a potom se natahovala za okraje {lisières}, aby zmizely boule a falešné záhyby {faux plis}. Česači a vyrovnávači {laineurs et aplaigneurs}(2) přebírali látku po vyjmutí ze stoupy {pile} a několikrát ji všemi směry pročesávali bodlákem {chardon}. Nakonec postřihači opakovaně prováděli potřebné střihy, aby dosáhli dokonalé stejnoměrnosti, a teprve pak látku naposledy předali do barvírny.[^1]'
+- typ: odstavec
+  de: Ni le Livre des Métiers ni la Taille de Paris de 1292 n'ont mentionné les cardeurs. Nous avons ensuite deux séries de documents, la première pour les faiseurs de cardes, qui s'arrête à la fin du XVIe siècle, la seconde qui continue vraisemblablement le même métier sous le nom de cardeurs de laines jusqu'au milieu du XVIIIe siècle.
+  cs: 'Ani Livre des Métiers, ani Taille de Paris z roku 1292 mykače neuvádějí. Dále máme dvě řady dokumentů: první, týkající se výrobců mykadel, končí koncem 16. století; druhá, která pravděpodobně pokračuje v témž řemesle {métier} pod názvem mykači vlny, sahá do poloviny 18. století.'
+- typ: odstavec
+  de: Les premiers statuts des faiseurs de cardes remontant à l'an 1377 et au prévôt Hugues Aubriot sont renouvelés par Guillaume de Tignouville, en 1407. On y remarque les prescriptions ordinaires d'administration; maîtrise portée à 20 sols et gratuite pour les fils de maître; apprentissage de six ans; un apprenti seulement par atelier; défense de passer d'un atelier dans un autre, sans certificat; de colporter, de vendre hors de l'ouvroir ou des halles, de travailler les fêtes chômées. Les femmes étaient très employées dans le métier; la veuve remariée à un étranger ne restait plus maîtresse, mais pouvait travailler au métier comme ouvrière à la journée. On exigeait du futur maître ce que les règlements appellent avec assez d'ostentation les trois sciences du métier, « croquer, bouter et drecier ». Il fallait du bon cuir de veau, pris dans les bonnes parties, sans coutures et sans hachures, du fil, du bois et du fil de fer neuf et de parfaite qualité. Les cardes devaient avoir quarante-huit dents en largeur et être revêtues de la marque du fabricant. On en fournissait à toute la France.
+  cs: 'První stanovy výrobců mykadel, pocházející z roku 1377 od prévôta Huguese Aubriota, obnovil roku 1407 Guillaume de Tignonville. Najdeme v nich obvyklé správní předpisy: mistrovské právo {maîtrise} za 20 sou {sols}, pro mistrovské syny zdarma; učení {apprentissage} šest let; jen jeden učeň {apprenti} na dílnu; zákaz přecházet z jedné dílny do druhé bez osvědčení, prodávat podomně, prodávat mimo dílnu {ouvroir} nebo tržnice a pracovat o zasvěcených svátcích. Ženy byly v řemesle hojně zaměstnávány; vdova, která se znovu provdala za muže z jiného řemesla, přestávala být mistrovou, mohla však v řemesle pracovat jako nádenice. Od budoucího mistra se požadovalo to, co řády {règlements} dosti honosně nazývají třemi uměními řemesla: „croquer, bouter et drecier“. Bylo třeba dobré telecí kůže z dobrých částí, bez švů a bez zářezů, nitě, dřeva a nového železného drátu dokonalé jakosti. Mykadla musela mít na šířku čtyřicet osm zubů a nést značku výrobce. Dodávala se do celé Francie.[^2]'
+- typ: odstavec
+  de: En 1467, la liste des milices parisiennes de Louis XI assigne une bannière aux « faiseurs de cardes et pignes », ainsi qu'aux « pigneux et tordeux de laines »(3). A la même époque, les jurés cardeurs réclament inutilement la visite des laines chez les tisserands et perdent devant le Parlement, en 1468(4). En 1499, un arrêt concerne la confection des cardes; les statuts, en cas de défauts, condamnaient à une amende de 5 sols par paire, et les cardes étaient brûlées devant la maison du délinquant.
+  cs: Roku 1467 přiděluje seznam pařížských milic Ludvíka XI. prapor {bannière} „výrobcům mykadel a hřebenů“ {faiseurs de cardes et pignes} a také „česačům a soukačům vlny“ {pigneux et tordeux de laines}(3). Ve stejné době se přísežní {jurés} mykači marně domáhají práva prohlížet {visite} vlnu u tkalců a roku 1468 prohrávají [spor] před parlamentem(4). Roku 1499 se výroby mykadel týká jeden nález {arrêt}; stanovy trestaly vady pokutou {amende} 5 sou za pár a mykadla se pálila před domem provinilce.
+- typ: odstavec
+  de: (1) Ces détails sont empruntés à Savary, au mot « laines ». Le métier s'occupait encore au cardage des laines de matelas.
+  cs: (1) Tyto podrobnosti jsou převzaty ze Savaryho, heslo „laines“. Řemeslo se zabývalo také mykáním vlny do matrací.
+- typ: odstavec
+  de: (2) Ces deux noms ont souvent été donnés, dans plusieurs villes manufacturières, aux cardeurs et foulons.
+  cs: (2) Tato dvě jména se v mnoha manufakturních městech často dávala mykačům a valchářům.
+- typ: odstavec
+  de: (3) Métiers de Paris, t. I, p. 53.
+  cs: (3) Métiers de Paris, t. I, p. 53.
+- typ: odstavec
+  de: '(4) Voir ci-dessous : Statuts des drapiers de 1467.'
+  cs: '(4) Viz níže: Stanovy soukeníků z roku 1467.'
+poznamky:
+- n: 1
+  text: 'Nad titulem není v tisku vyobrazen erb (na rozdíl od jiných titulů). Pile – stoupa (dřevěné koryto valchy, v němž palice tlučou látku). Bodlák (chardon) – štětičky soukenické štětky (Dipsacus), jimiž se na sukně vyčesával vlas před postřihováním. Enoueuses – dělnice, které z látky vybíraly uzlíky (nœuds) a cizí částečky.'
+- n: 2
+  text: 'Tisk píše jméno prévôta „Tignouville“; v překladu je užita obvyklá podoba Guillaume de Tignonville (pařížský prévôt 1401–1408). Mykadlo (carde) byla destička potažená kůží, v níž byly zasazeny zahnuté zuby z železného drátu; tři umění řemesla jsou patrně „croquer“ – zahnout drátěné zuby, „bouter“ – zasadit je do kůže a „drecier“ – vyrovnat je.'

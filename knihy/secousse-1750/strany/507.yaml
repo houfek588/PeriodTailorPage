@@ -1,0 +1,95 @@
+id: '507'
+list: '507'
+strana: recto
+sken: 532
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Confirmation des Statuts du Métier des Tondeurs de Draps de la Ville de Rouen.
+  cs: (a) Potvrzení stanov řemesla postřihačů sukna v městě Rouenu.
+- typ: odstavec
+  de: CHARLES VI. à Paris, en Avril 1402.
+  cs: Karel VI. V Paříži, v dubnu 1402.
+- typ: odstavec
+  de: |-
+    CHARLES, &c. Savoir faisons à tous présens & avenir, Nous avoir veues les Lettres desquelles la teneur s'ensuit.
+  cs: |-
+    Karel atd. Všem přítomným i budoucím oznamujeme, že jsme viděli listinu {Lettres}, jejíž znění následuje.
+- typ: odstavec
+  de: |-
+    A Tous ceulx qui ces Lettres verront ou orront. Hue Sire de Doncquerre, Chevalier, Chambellan du Roy nostre S. & son Bailli de Rouen: Salut. Comme jà piéça certaines Ordonnances eussent été faictes & composées sur le fait du mestier & ouvraige de tondre Draps en la Ville & Banlieue de Rouen, par les Maires & ᵃ Pers d'icelle Ville, qui pour le temps estoient, & depuis confermées par honnorable homme & saige Guy Chrestien jadix Bailly de ladicte Ville de Rouen, & soubz umbre desquelles Ordonnances eussent esté & feussent de jour en jour plusieurs fraudes & mauvaistiez faictes & commises ou ᵇ comptent & vitupere d'icellui mestier, & ou grant dommaige & préjudice de tout le bien commun, si comme toutes ces choses nous eussent été rapportées & tesmoignées vrayes par la ᶜ greigneur & plus saine partie du commuu & habitans d'icellui mestier; c'est assavoir, de Vinnet de Saint Denis, Raoul de la Legue, Robert le Plastrier, Jehan Nepveu, Robin Ducloz, Cardinet le Fevre, Joachim le Fevre, Guillaume Trubert, Jaquet Du Homme, Pierre Peurel, Jehan Raoul, Jehan Prentout, Pierre de Loncpain, Pierre Boulenguel, Colin Chire, Vinet de Boudeville, Jehan le Tailleur, Geffinet ᵈ le Bouchi, Mahiet de Perreville, Robert Julien, Ricart Martin, Guillemin Pennier, Guillaume le Senne, Mahiet Toutain, Pierre Raoul, Guillaume Balencher, ᵉ Thevenin le Petit, Pierre ᶠ Thibaut, Xandret ᵍ Du Tout, Geffinet Guerard, Guillaume Bergaut, Guillaume le Mareschal, Jehan le Vaillant, Lorens de la Vastine, Guillaume le Senne le jeune, Lorens le Duc, ʰ Thevenin le Metteer, Pierre Lommet, Oudet de Certot, Michaut Millon, Ricart de Linet, Jehan Golain, Jaquet le Tailleur, & plusieurs autres, tous maistres & ouvriers de tondre draps en ladicte Ville & Banlieue, lesquelx nous eussent requiz que pour bien & évident prouffit dudit mestier, du Roy nostre S. & de toute la chose publique, & aussy que en aucuns articles contenus en ycelle Ordonnance, avoit trop exessives ⁱ paines & amendes pour le Roy nostre S. qui estoit ou grant dommaige & préjudice d'icellui mestier, nous ycelle Ordonnance voulsissions corriger & ᵏ muer tout de nouvel, ainsi que nous verrions qu'il seroit de raison: Savoir faisons que aujourd'ui nous lesdiz Articles & Ordonnances feismes apporter pardevant nous, & lire en la présence des dessus nommez; & après ce que nous les ˡ osmes veues & advisées, & sur-tout eu advis & délibéracion aux ᵐ Conseulx & Procureurs du Roy nostre S. à leur requeste & relacion, & pour le prouffit du Roy nostredit S. avons ycelles confirmées, corrigées, muées, renouvellées & accordées à ycellui commun, tant comme il plaira à Justice, par la forme & manière qui ensuit; c'est assavoir,
+  cs: |-
+    Všem, kdo tuto listinu uvidí nebo uslyší, Hue, pán z Doncquerre, rytíř, komoří krále, našeho pána, a jeho bailli {Bailli} v Rouenu: pozdrav. Již před dávným časem sepsali a vydali tehdejší starostové {Maires} a ᵃ pairové {Pers} města Rouenu jistá nařízení {Ordonnances} o řemesle {mestier} a práci postřihování sukna {tondre Draps} v městě Rouenu a v jeho předměstském okrsku {Banlieue} a později je potvrdil ctihodný a moudrý muž Guy Chrestien, někdejší bailli řečeného města Rouenu. Pod rouškou těchto nařízení se však dopouštělo a den ode dne dopouští mnoho podvodů a nepoctivostí, ke ᵇ zneuctění a hanbě toho řemesla a k velké škodě a újmě veškerého obecného dobra. To vše nám oznámila a jako pravdivé dosvědčila ᶜ větší a rozumnější část pospolitosti[^1] a příslušníků toho řemesla, totiž Vinnet de Saint Denis, Raoul de la Legue, Robert le Plastrier, Jehan Nepveu, Robin Ducloz, Cardinet le Fevre, Joachim le Fevre, Guillaume Trubert, Jaquet Du Homme, Pierre Peurel, Jehan Raoul, Jehan Prentout, Pierre de Loncpain, Pierre Boulenguel, Colin Chire, Vinet de Boudeville, Jehan le Tailleur, Geffinet ᵈ le Bouchi, Mahiet de Perreville, Robert Julien, Ricart Martin, Guillemin Pennier, Guillaume le Senne, Mahiet Toutain, Pierre Raoul, Guillaume Balencher, ᵉ Thevenin le Petit, Pierre ᶠ Thibaut, Xandret ᵍ Du Tout, Geffinet Guerard, Guillaume Bergaut, Guillaume le Mareschal, Jehan le Vaillant, Lorens de la Vastine, Guillaume le Senne mladší, Lorens le Duc, ʰ Thevenin le Metteer, Pierre Lommet, Oudet de Certot, Michaut Millon, Ricart de Linet, Jehan Golain, Jaquet le Tailleur a mnoho dalších, vesměs mistři {maistres} a řemeslníci {ouvriers} postřihačského řemesla v řečeném městě a předměstském okrsku. Ti nás žádali, abychom pro dobro a zjevný prospěch řečeného řemesla, krále, našeho pána, i veškerého obecného blaha – a také proto, že některé články {articles} toho nařízení ukládaly příliš vysoké ⁱ tresty a pokuty {amendes} ve prospěch krále, našeho pána, což bylo k velké škodě a újmě toho řemesla – to nařízení opravili a ᵏ zcela nově upravili, jak bychom uznali za rozumné. Oznamujeme tedy, že jsme dnes dali tyto články a nařízení přinést před nás a přečíst v přítomnosti výše jmenovaných. A když jsme je ˡ shlédli a uvážili, a především po poradě a rozvaze s ᵐ radami a prokurátory {Procureurs} krále, našeho pána, na jejich žádost a podle jejich zprávy a pro prospěch krále, našeho řečeného pána, jsme je potvrdili, opravili, změnili, obnovili a této pospolitosti povolili, dokud se to bude líbit soudu {Justice}, v této podobě a tímto způsobem, totiž:
+- typ: odstavec
+  de: |-
+    (1) Que d'oresénavant nul ouvrier dudit mestier ne tondra fors de la lueur du jour tant seulement, se n'est en cas de nécessité, comme de mort ou de mariaige; ouquel cas il conviendra avoir le congié de Justice, appellé à ce un ou deux des Gardes dudit mestier; & qui sera trouvé faisant ou avoir fait le contraire, il l'amendera de vint Solz Tournois; c'est assavoir, quinze Solz au Roy, & cinq Solz aux Gardes.
+  cs: |-
+    (1) Odnynějška žádný řemeslník {ouvrier} řečeného řemesla nebude postřihovat jinak než jen za denního světla, leda v případě nouze, například při úmrtí nebo svatbě; v takovém případě bude třeba mít svolení soudu, k čemuž se přizve jeden nebo dva strážci {Gardes} řečeného řemesla. Kdo bude přistižen, že jedná nebo jednal opačně, zaplatí pokutu dvacet sou {Solz} tourských, totiž patnáct sou králi a pět sou strážcům.
+- typ: odstavec
+  de: |-
+    (2) Item. Que les Drappiers pourront faire ou faire faire leurs ⁿ plis à toutes heures de la lueur du jour, & non autrement, sur la peine & amende dessus déclairée, ᵒ qui sera trouvé faisant ou avoir fait le contraire.
+  cs: |-
+    (2) Item. Soukeníci {Drappiers} mohou sami nebo prostřednictvím jiných skládat své sukno do ⁿ záhybů {plis} v kteroukoli hodinu za denního světla, a jinak ne, pod trestem a pokutou výše stanovenou ᵒ pro toho, kdo bude přistižen, že jedná nebo jednal opačně.
+- typ: odstavec
+  de: |-
+    (3) Item. Que nul ne tondra à jour de Feste festable, à Vegille de Nostre-Dame,
+  cs: |-
+    (3) Item. Nikdo nebude postřihovat v zasvěcený svátek, ve vigilii svátku Panny Marie,
+- typ: odstavec
+  de: ᵃ Voy. les Tabl. des Mat. des Vol. de ce Rec, au mot, Pers.
+  cs: ᵃ Viz rejstříky svazků této sbírky, heslo Pers [pairové].
+- typ: odstavec
+  de: ᵇ mépris & blâme.
+  cs: ᵇ pohrdání a hana [comptent & vitupere].
+- typ: odstavec
+  de: ᶜ plus grande.
+  cs: ᶜ větší [greigneur].
+- typ: odstavec
+  de: ᵈ Il y a plus bas le Boucher.
+  cs: ᵈ Níže stojí le Boucher.
+- typ: odstavec
+  de: ᵉ Il y a plus bas Thomas.
+  cs: ᵉ Níže stojí Thomas.
+- typ: odstavec
+  de: ᶠ Il y a plus bas Thibout.
+  cs: ᶠ Níže stojí Thibout.
+- typ: odstavec
+  de: ᵍ Il y a plus bas Du Tot.
+  cs: ᵍ Níže stojí Du Tot.
+- typ: odstavec
+  de: ʰ Il y a plus bas Thomas le Mercier.
+  cs: ʰ Níže stojí Thomas le Mercier.
+- typ: odstavec
+  de: ⁱ peines, là & plus bas.
+  cs: ⁱ tresty [paines], zde i níže.
+- typ: odstavec
+  de: ᵏ changer.
+  cs: ᵏ změnit [muer].
+- typ: odstavec
+  de: ˡ eusmes.
+  cs: ˡ eusmes, měli jsme [osmes].
+- typ: odstavec
+  de: ᵐ Conseils.
+  cs: ᵐ rady [Conseulx].
+- typ: odstavec
+  de: ⁿ c'est-à-dire app. plier les draps.
+  cs: ⁿ to jest patrně skládat sukno [plis].[^2]
+- typ: odstavec
+  de: ᵒ contre celui qui.
+  cs: ᵒ proti tomu, kdo [qui].
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: (a) Trésor des Chartres, Registre 156. P. IIIIᶜ XXXVI. (436.)
+  cs: (a) Trésor des Chartres, Registre 156. P. IIIIᶜ XXXVI. (436.)
+poznamky:
+- n: 1
+  text: |-
+    V tisku „partie du commuu“ – zjevná tisková chyba (obrácené n) za „commun“, tj. pospolitost, obec příslušníků řemesla; níže v téže listině stojí správně „ycellui commun“. Ponecháno podle tisku.
+- n: 2
+  text: |-
+    Zkratka „app.“ v marginálii je nejspíš „apparemment“ (patrně), jak editor píše i jinde (např. v poznámce na s. 338: „c'est-à-dire, apparemment…“). Smysl článku: soukeníci smějí své sukno skládat (do záhybů, tj. připravovat k prodeji) jen za denního světla.

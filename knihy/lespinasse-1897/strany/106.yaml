@@ -1,0 +1,53 @@
+id: '106'
+list: '106'
+strana: verso
+sken: 132
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    par yceulx jurez visiteurs; et paiera, pour lever sondit mestier, quarante solz tournois pour une foiz, dont le Roy nostre Sire aura la moitié, et l'autre sera convertie à paier les messes dudit mestier.
+  cs: |-
+    těmito přísežnými ohledači {jurez visiteurs}; a za zřízení svého řečeného řemesla {mestier} zaplatí jednou provždy čtyřicet tourských sou {solz tournois}, z nichž polovinu dostane král, náš pán, a druhá polovina se použije na placení mší řečeného řemesla.
+- typ: odstavec
+  de: |-
+    2. Item, se aucun vuelt estre reçeu apprantiz dudit mestier, il sera à ce reçeu, pourveu qu'il sera tenuz de fère deux ans de service ou plus, avecques l'argent qu'il donra à son maistre, ou cas qu'il ne sera trouvé par les jurez dudit mestier plustost souffisant.
+  cs: |-
+    2. Item, chce-li někdo být přijat za učně {apprantiz} řečeného řemesla, bude k tomu přijat s tím, že je povinen odsloužit dva roky nebo déle, kromě peněz, které dá svému mistrovi {maistre}, pokud ho přísežní {jurez} řečeného řemesla neshledají způsobilým dříve.
+- typ: odstavec
+  de: |-
+    3. Item, se ung apprentiz se part par sa deffaulte d'avecques son maistre, ainçois qu'il ait accomply le temps de son apprentissaige, il perdra le temps qu'il aura faict avecques l'argent qu'il aura baillé ou devra bailler à son maistre pour ledit apprentissaige, et en pourra ledit maistre prendre ung autre, selon ce que bon lui semblera.
+  cs: |-
+    3. Item, odejde-li učeň vlastní vinou od svého mistra dříve, než dokončí svou učňovskou dobu {apprentissaige}, ztratí dobu, kterou odsloužil, i peníze, které svému mistrovi za řečené učení dal nebo měl dát, a řečený mistr si může vzít jiného, jak se mu zlíbí.
+- typ: odstavec
+  de: |-
+    4. Item, que nul maistre dudit mestier ne puist bailler ne engaigier son apprentiz à autre maistre d'icelui mestier, pour convoitise d'avoir un autre apprentis, sur peine d'un marc d'argent à appliquer comme dessus; mais se ung maistre qui ait apprantiz va de vie à trespassement, et sa femme ou ses hoirs et ayans de lui cause vueullent vendre, louer et engaigier leur apprentiz durant le temps de son apprentissaige, faire le pourront.
+  cs: |-
+    4. Item, aby žádný mistr řečeného řemesla nesměl předat ani zastavit svého učně jinému mistru téhož řemesla z touhy mít jiného učně, pod pokutou jedné marky stříbra k rozdělení jako výše; zemře-li však mistr, který má učně, a jeho žena nebo dědicové a právní nástupci chtějí svého učně po dobu jeho učení prodat, pronajmout a zastavit, smějí tak učinit.
+- typ: odstavec
+  de: |-
+    5. Item, que nul maistre dudit mestier ne fortraye ou puist fortraire l'apprentiz d'un autre maistre, sur ladicte peine.
+  cs: |-
+    5. Item, aby žádný mistr řečeného řemesla neodlákal ani nesměl odlákat učně jinému mistrovi, pod řečenou pokutou.
+- typ: odstavec
+  de: |-
+    6. Item, que aucun ouvrier dudit mestier ne puist ouvrer oudit mestier que d'icelui mestier de tondre draps à table seiche, sur ladite peine; mais il se pourra bien entremectre de telle marchandise ou de tel office comme il lui plaira, et les foulons pourront tondre leurs draps ainsi qu'ils l'ont acoustumé, pourveu qu'ils facent bon ouvrage et souffisant.
+  cs: |-
+    6. Item, aby žádný dělník {ouvrier} řečeného řemesla nesměl v řečeném řemesle dělat jinou práci než práci tohoto řemesla, totiž postřihování sukna na suchém stole {tondre draps à table seiche}, pod řečenou pokutou; smí se však zabývat jakýmkoli obchodem nebo službou, jak se mu zlíbí; a valcháři {foulons} smějí postřihovat svá sukna, jak bývají zvyklí, pokud odvedou dobrou a dostatečnou práci.
+- typ: odstavec
+  de: |-
+    7. Item, que chascun ouvrier dudit mestier puist ouvrer d'icelui mestier à tous les jours et à toutes heures, hors les festes solennelles et les festes d'apostres, à peine de six gros tournoiz, tant le maistre comme le varlet, à applicquer comme dessus, se ainsi n'est que ce soit en cas de necessité et en prenant congé aux gardes dudit mestier.
+  cs: |-
+    7. Item, aby každý dělník řečeného řemesla směl pracovat v tomto řemesle všechny dny a v kteroukoli hodinu, kromě slavných svátků a svátků apoštolů, pod pokutou šesti tourských grošů {gros tournoiz}, a to jak mistr, tak pacholek {varlet}, k rozdělení jako výše, ledaže by šlo o případ nouze a se svolením strážců {gardes} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    8. Item, que tous ceulz qui auront apris oudit mestier en quelque ville ou pays que ce soit et vendront ouvrer à Paris d'icelui mestier, seront reçeuz à y ouvrer, pourveu qu'ilz soient de bonne renommée et trouvez souffisans et expers à ce par les maistres jurez et gardes d'icelui mestier; et paieront pour leur entrée, c'est assavoir, celui qui vouldra lever son mestier, quarante solz tournois, et ceulz qui vouldront estre varletz, vint solz tournois à appliquer comme dessus.
+  cs: |-
+    8. Item, že všichni, kdo se řečenému řemeslu vyučili v kterémkoli městě nebo kraji a přijdou v tomto řemesle pracovat do Paříže, budou k práci připuštěni, jestliže jsou dobré pověsti a přísežní mistři {maistres jurez} a strážci tohoto řemesla je k tomu shledají způsobilými a zkušenými; a za svůj vstup zaplatí: kdo bude chtít zřídit vlastní řemeslo, čtyřicet tourských sou, a ti, kdo budou chtít být pacholky, dvacet tourských sou, k rozdělení jako výše.
+- typ: odstavec
+  de: |-
+    9. Item, que tous ceulz qui sont ou seront maistres dudit mestier seront tenuz de bailler bonne caution, en la maison du prevost de Paris ou de ses deputez, jusques à la somme de six marcs d'argent, pour la seureté des draps qui leur seront bailliez à tondre, et pour les restituer et le dommaige de partie, se besoing en est; laquelle
+  cs: |-
+    9. Item, že všichni, kdo jsou nebo budou mistry řečeného řemesla, jsou povinni složit v domě pařížského prévôta {prevost de Paris} nebo jeho zástupců dobrou jistotu do výše šesti marek stříbra na zajištění suken {draps}, která jim budou svěřena k postřihování, a k jejich vrácení a k náhradě škody straně, bude-li třeba; kterážto

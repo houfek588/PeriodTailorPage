@@ -1,0 +1,34 @@
+id: '606'
+list: '606'
+strana: verso
+sken: 631
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Confirmation des Statuts des Tissutiers de la Ville de Rouen.
+  cs: (a) Potvrzení stanov páskařů {Tissutiers} města Rouenu.[^1]
+- typ: odstavec
+  de: CHARLES VI. à Paris, en Juillet 1403.
+  cs: Karel VI. V Paříži, v červenci 1403.
+- typ: odstavec
+  de: |-
+    CHARLES, &c. Savoir faisons à tous présens & avenir, Nous avoir veu les Lettres de nostre Vicomte de Rouen, desquelles la teneur s'ensuit.
+  cs: |-
+    Karel atd. Oznamujeme všem přítomným i budoucím, že jsme viděli listinu {Lettres} našeho vikomta {Vicomte} v Rouenu, jejíž znění následuje.
+- typ: odstavec
+  de: |-
+    A Tous ceulx qui ces Lettres verront ou orront. Guillaume le Diacre, Viconte de Rouen: Salut. Comme dès l'an mil deux cens quatrevins & dix, par le Maire qui lors estoit en la Ville de Rouen, eust esté faicte Ordonnance ou mestier de
+  cs: |-
+    Všem, kdo tuto listinu uvidí nebo uslyší, Guillaume le Diacre, vikomt rouenský, pozdrav. Jelikož již roku 1290 vydal starosta {Maire}, který byl tehdy ve městě Rouenu, nařízení {Ordonnance} pro řemeslo {mestier}
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: (a) Trésor des Chartres, Registre 158. P. XLVI. (46.)
+  cs: (a) Trésor des Chartres, Registre 158. P. XLVI. (46.)
+poznamky:
+- n: 1
+  text: Tissutiers – řemeslníci (v Rouenu převážně ženy, mistryně), kteří tkali úzké pásky a stuhy (tissus) z nitě a hedvábí, i se zlatou nití; podle čl. 6 listiny se tkalo na destičkách (tavelles). Odpovídají pařížským tissutiers, později tissutiers-rubaniers (stužkaři).

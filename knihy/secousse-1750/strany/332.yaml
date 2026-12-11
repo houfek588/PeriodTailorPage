@@ -1,0 +1,45 @@
+id: '332'
+list: '332'
+strana: verso
+sken: 357
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Règlement pour la Draperie de Provins.
+  cs: (a) Řád pro soukenictví v Provins.
+- typ: odstavec
+  de: CHARLES VI. à Paris, le 29. de Juillet 1399.
+  cs: Karel VI. V Paříži, 29. července 1399.
+- typ: odstavec
+  de: |-
+    CHARLES &c. Savoir faisons à tous présens & avenir, que comme noz bien amez les marchans & autres habitans de tous estas de nostre ville de Prouvins, Nous aient exposé que ou temps passé ladicte ville ait esté fondée sur le labour de drapperie de laine, du nombre de dix-sept villes jadiz fréquentans les Foires de Champaigne & de Brie, en laquelle ᶠ souloit avoir trois mille & deux cens mestiers à tistre draps de laine, comme par informacion a esté trouvée, ou de présent n'a que trente ou environ, parce que plusieurs marchans dudit lieu détailleurs de draps & faiseurs de ᵍ chauses, y amenent chacun pour si grant quantité de draps ʰ estranges, que depuis qu'ilz en ont vendu audit lieu de Prouvins, ilz les mainent ou font mener par balles & fardeaux, par eulx ou leurs serviteurs, aus Foires & marchiez d'environ ladicte ville de Prouvins, par lequel fait les habitans d'environ ledit lieu, ne viennent ⁱ ne conversent pour acheter ne marchander nulz des draps de la façon de ladicte ville, ne autres choses à eulx nécessaires, dont ladicte ville est moult ᵏ dépopulée, & aussi ˡ toux
+  cs: |-
+    Karel atd. Oznamujeme všem přítomným i budoucím, že naši milí kupci a ostatní obyvatelé všech stavů našeho města Provins nám vyložili, že toto město bylo v minulých dobách založeno na výrobě vlněného sukna {drapperie de laine} a patřilo k sedmnácti městům, která kdysi navštěvovala champaňské a brijské jarmarky {Foires}; ᶠ bývalo v něm 3200 tkalcovských stavů {mestiers à tistre} na vlněné sukno, jak bylo zjištěno vyšetřováním {informacion}, kdežto nyní jich tu je jen asi třicet. Je tomu tak proto, že mnozí kupci z téhož místa, kteří prodávají sukno {draps} v drobném {détailleurs} a zhotovují ᵍ nohavice {chauses}, sem každý přivážejí tak velké množství ʰ cizích suken, že jakmile z nich část v Provins prodají, odvážejí je sami nebo prostřednictvím svých sluhů, případně je dávají odvážet, v balících a nákladech na jarmarky a trhy v okolí Provins. Proto obyvatelé okolí do toho místa nepřicházejí ⁱ ani s ním neobchodují, aby kupovali nebo smlouvali o sukna vyrobená v tomto městě nebo o jiné věci, které potřebují, takže město je velmi ᵏ vylidněno, a také ˡ všichni
+- typ: odstavec
+  de: ᶠ avoit acoustumé.
+  cs: ᶠ bývalo zvykem [souloit].
+- typ: odstavec
+  de: ᵍ chausses.
+  cs: ᵍ nohavice [chauses].
+- typ: odstavec
+  de: ʰ estrangers.
+  cs: ʰ cizí [estranges].
+- typ: odstavec
+  de: ⁱ supp. &
+  cs: ⁱ doplň „&“ [ne viennent & ne conversent].
+- typ: odstavec
+  de: ᵏ dépeuplée.
+  cs: ᵏ vylidněna [dépopulée].
+- typ: odstavec
+  de: ˡ tous.
+  cs: ˡ všichni [toux].
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: (a) Trésor des Chartres, Registre 154. Pièce IIII.ᶜ LXVI. [466.]
+  cs: (a) Trésor des Chartres, Registre 154. Pièce IIII.ᶜ LXVI. [466.]
+poznamky: []

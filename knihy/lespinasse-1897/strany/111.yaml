@@ -1,0 +1,66 @@
+id: '111'
+list: '111'
+strana: recto
+sken: 137
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: IV. 1531, septembre.
+  cs: IV. 1531, září.
+- typ: odstavec
+  de: |-
+    Lettres patentes de François Iᵉʳ confirmant les statuts accordés aux tondeurs de draps et augmentant le temps d'apprentissage (1).
+  cs: |-
+    Patentní listina {Lettres patentes} Františka I., kterou se potvrzují stanovy {statuts} udělené postřihačům sukna {tondeurs de draps} a prodlužuje se učňovská doba {apprentissage} (1).
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre rouge neuf, Y 6⁴, fol. 171 (2). — Coll. Lamoignon, t. VI, fol. 237.
+  cs: |-
+    Arch. nat., Livre rouge neuf, Y 6⁴, fol. 171 (2). — Coll. Lamoignon, t. VI, fol. 237.
+- typ: odstavec
+  de: |-
+    Françoys, par la grace de Dieu, Roy de France..... parce que par lesdits statuz et ordonnances les apprentis doibvent demourer en apprentissaige deux ans ou plus, et que de present sont attraits à tondre en ladite ville fins estametz, crezez, cadits, cordillatz, fins draps d'Angleterre, Carcassonne, Perpignan, fines serges, drappées de Millan, Venise et autres, et que impossible est de rendre aprentifs souffisans oudit mestier en si peu de temps de deux ans, dont se pourroit ensuivre scandalle et diminution de bon bruyt et fame et estime dudit mestier,
+  cs: |-
+    František, z Boží milosti král Francie… protože podle řečených stanov {statuz} a nařízení {ordonnances} mají učni {apprentis} zůstávat v učení dva roky nebo déle, a protože se nyní do řečeného města přinášejí k postřihování jemné etamíny {estametz}, karzaje {crezez}, kadisy {cadits}, kordeláty {cordillatz}[^1], jemná sukna {draps} anglická, carcassonská a perpignanská, jemné serže {serges}, drapované látky {drappées} milánské, benátské a jiné, a protože není možné vychovat v řečeném řemesle {mestier} za tak krátkou dobu dvou let způsobilé učně, z čehož by mohlo vzejít pohoršení a úbytek dobré pověsti, jména a vážnosti řečeného řemesla,
+- typ: odstavec
+  de: |-
+    varletz et apprentis de Paris seroient louez à l'année pour le prix de vingt livres par an, icelle Court permet auxdits maistres tondeurs de louer à l'année lesdits varletz estrangers, autrement non; et seront tenus lesdits maistres tondeurs qui auront louez à l'année aucuns desdits varlez apprentiz pour ledit pris, de les nourrir et entretenir tout au long de ladite année et ne les pourront mettre hors, le temps de la morte saison, combien qu'ils n'eussent besongnes pour les expleter; et aussi seront tenus lesdits varletz apprentifs de servir leurs maistres bien et loyaument durant le tems de ladite année.....» (Coll. Lamoignon, t. V, fol. 317, d'après un registre du Conseil.)
+  cs: |-
+    pacholci {varletz} a učni z Paříže byli najati na rok za cenu dvaceti liber {livres} ročně, dovoluje tento Dvůr řečeným mistrům postřihačům {maistres tondeurs} najímat na rok řečené cizí pacholky, jinak ne; a řečení mistři postřihači, kteří najmou na rok některé z řečených vyučených pacholků za řečenou cenu, jsou povinni je po celý řečený rok živit a vydržovat a nesmějí je v době mrtvé sezony propustit, i kdyby pro ně neměli práci; a rovněž řečení vyučení pacholci jsou povinni sloužit svým mistrům dobře a poctivě po dobu řečeného roku…“ (Coll. Lamoignon, t. V, fol. 317, d'après un registre du Conseil.)[^2]
+- typ: odstavec
+  de: |-
+    (1) 1545, 17 janvier. — Arrêt du Parlement sur le chef-d'œuvre des tondeurs de draps : «La Cour fait inhibition auxdits maistres jurez du mestier de tondeurs de draps, qui sont de present et qui seront ci-après, de doresnavant ne bailler ne livrer chef d'œuvre à aucun compagnon tondeur, pretendant estre reçeu maistre tondeur en la Ville de Paris, ne iceulx compagnons tondeurs recevoir à ladite maistrise et auxdits compagnons tondeurs de se y faire recevoir, sans à ce faire appeler lesdits maistres varlets jurez du mestier de tondeurs.....» (Arch. nat., Y 6⁵, fol. 117. — Coll. Lamoignon, t. VII, fol. 13.)
+  cs: |-
+    (1) 1545, 17. ledna. — Nález parlamentu {Arrêt du Parlement} o mistrovském kusu {chef-d'œuvre} postřihačů sukna: „Dvůr zakazuje řečeným přísežným mistrům {maistres jurez} postřihačského řemesla, nynějším i budoucím, aby napříště nezadávali ani nevydávali mistrovský kus žádnému postřihačskému tovaryši {compagnon}, který se uchází o přijetí za mistra postřihače ve městě Paříži, ani tyto tovaryše postřihače k řečenému mistrovskému právu {maistrise} nepřijímali, a řečeným tovaryšům postřihačům, aby se nedávali přijmout, aniž by k tomu byli přizváni řečení přísežní mistři pacholci {maistres varlets jurez} postřihačského řemesla…“ (Arch. nat., Y 6⁵, fol. 117. — Coll. Lamoignon, t. VII, fol. 13.)
+- typ: odstavec
+  de: |-
+    1560, 20 mai. — Arrêt du Parlement prescrivant que les maîtres tondeurs jurés auront droit de visite sur tous les tondeurs de la ville et des faubourgs, qu'on ne pourra besogner en chambre et à huis clos ni se servir de cardes de fer ou d'autres outils prohibés..... (Coll. Lamoignon, t. VII, fol. 823, d'après le Registre des matinées.)
+  cs: |-
+    1560, 20. května. — Nález parlamentu, který stanoví, že přísežní mistři postřihači budou mít právo prohlídky {visite} u všech postřihačů ve městě a na předměstích a že se nesmí pracovat v soukromých světnicích za zavřenými dveřmi ani používat železná mykadla {cardes de fer} nebo jiné zakázané nástroje… (Coll. Lamoignon, t. VII, fol. 823, d'après le Registre des matinées.)
+- typ: odstavec
+  de: |-
+    1576, septembre. — Lettres patentes de Henri III confirmant purement et simplement les statuts des tondeurs de draps. (Arch. nat., Ordonn., 2ᵉ vol. de Henri III, X¹ᵃ 8633, fol. 176. — Coll. Lamoignon, t. VIII, fol. 955.)
+  cs: |-
+    1576, září. — Patentní listina Jindřicha III., kterou se prostě a bez výhrad potvrzují stanovy postřihačů sukna. (Arch. nat., Ordonn., 2ᵉ vol. de Henri III, X¹ᵃ 8633, fol. 176. — Coll. Lamoignon, t. VIII, fol. 955.)
+- typ: odstavec
+  de: |-
+    1691, 28 juillet. — Déclaration du Roi sur les tondeurs de draps : «Louis..... unissons à la communauté des maistres tondeurs de draps les offices de leurs jurés, en payant suivant leurs offres la somme de quatre mille huit cens livres, lui permettons de porter à la Monnoye l'argenterie à elle appartenante et de lever dix sols à chacune des douze visites annuelles, huit livres par brevet, quinze livres par reception de compagnon, deux cens livres d'un maistre de chef d'œuvre, outre les droits ordinaires de vingt sols par an pour la confrairie et quarante livres pour la marque de ceulx qui se mettent en boutique.» (Arch. nat., Ordonn., 3ᵉ vol. de Louis XIV, X¹ᵃ 8658, fol. 348. — Coll. Lamoignon, t. XVIII, fol. 343.)
+  cs: |-
+    1691, 28. července. — Královská deklarace {Déclaration du Roi} o postřihačích sukna: „Ludvík… připojujeme k cechu {communauté} mistrů postřihačů sukna úřady jejich přísežných {offices de leurs jurés} za zaplacení částky čtyř tisíc osmi set liber podle jejich nabídky, dovolujeme mu odnést do mincovny stříbro, které mu patří, a vybírat deset sou {sols} při každé z dvanácti ročních prohlídek, osm liber za každou učební smlouvu {brevet}, patnáct liber za přijetí tovaryše, dvě stě liber od mistra s mistrovským kusem, kromě obvyklých poplatků dvaceti sou ročně pro bratrstvo {confrairie} a čtyřiceti liber za značku od těch, kdo si otvírají krám {boutique}.“ (Arch. nat., Ordonn., 3ᵉ vol. de Louis XIV, X¹ᵃ 8658, fol. 348. — Coll. Lamoignon, t. XVIII, fol. 343.)
+- typ: odstavec
+  de: |-
+    1744, 25 septembre. — Arrêt du Conseil défendant d'employer pour la tonture des draps aucune sorte de graisse ou d'huile pour faciliter l'apprêt. (Coll. Lamoignon, t. XXXVI, fol. 139.)
+  cs: |-
+    1744, 25. září. — Nález královské rady {Arrêt du Conseil}, který zakazuje používat při postřihování suken jakýkoli druh tuku nebo oleje k usnadnění úpravy {apprêt}. (Coll. Lamoignon, t. XXXVI, fol. 139.)
+- typ: odstavec
+  de: |-
+    (2) Le Livre rouge neuf porte les lettres de François Iᵉʳ vidimant les lettres de 1467 et de 1384, avec la transcription des articles de ces deux époques.
+  cs: |-
+    (2) Livre rouge neuf obsahuje listinu Františka I., která vidimuje listiny z let 1467 a 1384, s opisem článků z obou těchto dob.
+poznamky:
+- n: 1
+  text: 'Výčet lehčích vlněných látek 16. století, které se postřihovaly: estametz – etamíny (jemné česané vlněné látky), crezez – karzaje (kersey, hrubší anglická keprová vlněná látka), cadits – kadisy (lehké vlněné serže z jižní Francie), cordillatz – kordeláty (žebrované vlněné látky, cordelat). Drappées jsou patrně drapované (soukenně upravené) látky.'
+- n: 2
+  text: 'Tento odstavec je pokračováním poznámky pod čarou (1) ze s. 110 (nález parlamentu z 3. června 1495), které je v tisku vysázeno v levém sloupci poznámek pod čarou na této straně, před poznámkou (1) k listině z roku 1531.'

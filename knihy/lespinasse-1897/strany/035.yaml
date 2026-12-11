@@ -1,0 +1,78 @@
+id: '035'
+list: '35'
+strana: recto
+sken: 61
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    34. Item, se pourront aussy faire toutes sortes de camelotz, ostades, demy ostades, serges, burails et estamines, le tout de layne et sayette bonnes et vallables.
+  cs: |-
+    34. Dále, smějí se také dělat všechny druhy kamelotů {camelotz}, ostad {ostades},[^1] poloostad, serží {serges}, burailů {burails} a etamínů {estamines}, vše z dobré a řádné vlny a sajety {sayette}.
+- typ: odstavec
+  de: |-
+    35. Item, ne pourront lesdicts maistres faire ne fabricquer aucuns de leursdits ouvraiges, serges, burails, camelots de soye ou missoye, servans à faire habits et aultres ameublemens, à plus bas compte que de trente six signeaulx sur la largeur de demy aulne contenant pour chacun signeau vingt dents, et les estroictes ou plus larges à l'equipollent dudit compte de trente six signeaulx.
+  cs: |-
+    35. Dále, řečení mistři nesmějí dělat ani vyrábět žádné ze svých výrobků, serží, burailů a kamelotů z hedvábí nebo polohedvábí {missoye}, které slouží k šití oděvů {habits} a k jinému vybavení, v nižší dostavě než třicet šest „signeaux“ {signeaulx} na šíři půl lokte {aulne}, přičemž každý „signeau“ obsahuje dvacet zubů [paprsku], a užší nebo širší [látky] v poměru odpovídajícím řečenému počtu třiceti šesti „signeaux“.[^2]
+- typ: odstavec
+  de: |-
+    36. Item, s'il se fait quelque ouvraige qui ne soit de vray or ou argent ou soye, il y sera mis des lizières ou autres marques, affin qu'il soit facile aux achepteurs de pouvoir distinguer et congnoistre tels ouvrages d'avec ceulx qui sont de vraies et bonnes estoffes, sur peine de confiscation des ouvraiges et de quatre escus d'amende applicable comme dessus.
+  cs: |-
+    36. Dále, zhotoví-li se nějaký výrobek, který není z pravého zlata či stříbra nebo z hedvábí, opatří se okraji {lizières} nebo jinými značkami, aby kupci mohli snadno rozeznat a poznat takové výrobky od těch, které jsou z pravých a dobrých materiálů, pod trestem zabavení {confiscation} výrobků a pokuty {amende} čtyř écu {escus}, rozdělené jako výše.
+- typ: odstavec
+  de: |-
+    37. Item, ne pourront estre meslez l'or et l'argent fin avec le faulx, soit que ledit or ou argent soit filé ou non filé, ains seront les ouvraiges faicts d'estoffes du tout fines ou du tout fausses, sur les peines que dessus.
+  cs: |-
+    37. Dále, ryzí zlato a stříbro se nesmí mísit s nepravým, ať je řečené zlato či stříbro předené, či nepředené, nýbrž výrobky budou zhotoveny z materiálů buď zcela ryzích, nebo zcela nepravých, pod tresty výše uvedenými.
+- typ: odstavec
+  de: |-
+    38. Item, pourront lesdits maistres tissutiers et rubanniers taindre toutes les estoffes qu'ils employeront ou feront emploier, sçavoir est fil layne et coton, tant en noir que en toutes autres couleurs, lesquelles seront bien et deuement taintes, ainsy qu'il est porté par les anciennes ordonnances et arrests de nostre Court de parlement.
+  cs: |-
+    38. Dále, řečení mistři stužkaři {tissutiers et rubanniers} smějí barvit všechny materiály, které zpracují nebo dají zpracovat, totiž nitě, vlnu a bavlnu, jak načerno, tak do všech jiných barev; ty budou řádně a náležitě obarveny, jak stanoví stará nařízení {ordonnances} a nálezy našeho parlamentního soudu.
+- typ: odstavec
+  de: |-
+    39. Item, est deffendu d'user ne emploier aucunes estoffes de faulces taintures et de vendre tissus, rubans, passemens et autres espèces d'ouvraiges de soye vermeille pour cramoisie, ny vendre à faulx poix ni faulce mesure, sur les mesmes peynes que dessus.
+  cs: |-
+    39. Dále, zakazuje se užívat či zpracovávat jakékoli materiály obarvené falešnými barvivy {faulces taintures} a prodávat pásky {tissus}, stuhy {rubans}, pasamány {passemens} a jiné druhy výrobků z rumělkově červeného hedvábí {soye vermeille} za karmínové {cramoisie},[^3] stejně jako prodávat na falešnou váhu či falešnou míru, pod týmiž tresty jako výše.
+- typ: odstavec
+  de: |-
+    40. Item, pourront les maistres tissutiers rubanniers de ceste Ville de Paris faire et applicquer leurs ouvraiges deppendans dudit mestier de tissutier rubannier, assavoir au peigne, à la lisse, à la marche et à la navette, pour faire cordons servans à chappeaulx et bonnets, comme crespes, gazes, tissus et rubans, passemens, deppendans d'icellui mestier de tissutier rubannier, et pourront vendre, distribuer et detailler leursdits ouvraiges, comme ils ont faict de tout temps et ancienneté et font encores à present, comme il est porté par les anciennes ordonnances et arrests de nostre dite Court de parlement(1).
+  cs: |-
+    40. Dále, mistři stužkaři tohoto města Paříže smějí dělat a upravovat své výrobky náležející k řečenému řemeslu stužkaře, totiž s paprskem {peigne}, s brdem {lisse}, se šlapadly {marche} a člunkem {navette}, k výrobě šňůr {cordons} na klobouky {chappeaulx} a čepice {bonnets}, jako jsou krepy {crespes}, gázy {gazes}, pásky a stuhy, pasamány náležející k témuž řemeslu stužkaře, a smějí své řečené výrobky prodávat, rozprodávat a prodávat v drobném, jak to činili odedávna a činí dosud, jak stanoví stará nařízení a nálezy našeho řečeného parlamentního soudu(1).
+- typ: odstavec
+  de: Henry, par la grace de Dieu, Roy de France et de Poloigne..... Donné à
+  cs: Jindřich, z Boží milosti král Francie a Polska..... Dáno v
+- typ: odstavec
+  de: |-
+    (1) 41. Les marchandises arrivant à Paris seront visitées par les jurés dans les trois jours.
+  cs: |-
+    (1) 41. Zboží přicházející do Paříže prohlédnou přísežní {jurés} do tří dnů.
+- typ: odstavec
+  de: 42. Serment des jurés.
+  cs: 42. Přísaha přísežných.
+- typ: odstavec
+  de: 43. Ils ne feront pas de procès sans consulter la communauté.
+  cs: 43. Bez porady s cechem {communauté} nesmějí vést soudní spory.
+- typ: odstavec
+  de: 44. Ils visiteront les ouvrages quand il y aura plainte d'un marchand contre un ouvrier du métier.
+  cs: 44. Výrobky prohlédnou, kdykoli si některý kupec stěžuje na dělníka {ouvrier} řemesla.
+- typ: odstavec
+  de: 45. Visites chez les merciers et chapeliers.
+  cs: 45. Prohlídky {visites} u galanterníků {merciers} a kloboučníků {chapeliers}.
+- typ: odstavec
+  de: 46. Les jurés saisiront tous les ouvrages faux.
+  cs: 46. Přísežní zabaví všechny nepravé výrobky.
+- typ: odstavec
+  de: 47. Chômages des fêtes.
+  cs: 47. Svátky, kdy se nepracuje {chômages des fêtes}.
+- typ: odstavec
+  de: 48. Le métier aura quatre jurés, dont deux seront élus chaque année au Châtelet.
+  cs: 48. Řemeslo bude mít čtyři přísežné, z nichž dva budou každoročně voleni u Châteletu.
+poznamky:
+- n: 1
+  text: 'Ostade (také hostade, ostadine) – lehká česaná vlněná látka typu serže, původně z Flander (z Hondschoote), užívaná na podšívky a lehké oděvy; demy ostade je její levnější, lehčí varianta.'
+- n: 2
+  text: 'Signeau (portée) – skupina zubů tkalcovského paprsku, kterými prochází určitý počet osnovních nití; počet skupin na danou šíři určoval hustotu osnovy (dostavu) a tím jakost látky. Předpis žádá nejméně 36 × 20 = 720 zubů na šíři půl lokte (asi 59 cm).'
+- n: 3
+  text: 'Karmínové (cramoisi) se nazývalo hedvábí barvené drahým a stálým červcem (kermes, později košenila); levnější „rumělková“ červeň (vermeil) z méně stálých barviv se za ně nesměla vydávat.'

@@ -1,0 +1,54 @@
+id: '007'
+list: '7'
+strana: recto
+sken: 33
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Les publications de leurs statuts ont eu plusieurs éditions, parmi lesquelles on remarque celles de 1731 et 1746, et la dernière de 1789, qui offre des particularités intéressantes (1).
+  cs: |-
+    Jejich stanovy {statuts} vyšly tiskem v několika vydáních, mezi nimiž vynikají vydání z let 1731 a 1746 a poslední z roku 1789, které má zajímavé zvláštnosti (1).
+- typ: odstavec
+  de: Collections de la Ville et de la Monnaie.
+  cs: Sbírky města [Paříže] a mincovny (Monnaie).[^1]
+- typ: nadpis
+  uroven: 2
+  de: I. 1275, juin.
+  cs: I. 1275, červen.
+- typ: odstavec
+  de: |-
+    Sentence du prévôt de Paris interdisant aux filaresses de mettre les soies en gage.
+  cs: |-
+    Rozhodnutí {sentence} pařížského prévôta {prévôt de Paris}, které zakazuje přadlenám hedvábí {filaresses} dávat hedvábí do zástavy.
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 54. — Ms. Lamare, fr. 11709, fol. 42. Coll. Lamoignon, t. I, fol. 238.
+  cs: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 54. — Ms. Lamare, fr. 11709, fol. 42. Coll. Lamoignon, t. I, fol. 238.
+- typ: odstavec
+  de: |-
+    A tous ceus qui ces lettres verront, Renaut Barbou, garde de la prevosté de Paris, salut. Nous faisons assavoir que par devant nous vindrent le commun des merciers de Paris et furent plaintif à nous de plusieurs griez que les filleresses de soye de la Ville de Paris leur faisoient, c'est assavoir, quant aucuns des merciers de la Ville de Paris bailloient leur soie escrue pour ouvrer, pour labourer ou pour filer en quelque manière que ce fust, il l'engageoient ou vendoient chiez lombars ou chiez juys, ou leur eschangoient la bonne soie que il leur bailloient
+  cs: |-
+    Všem, kdo tento list uvidí, Renaut Barbou, správce pařížského prévôtství {garde de la prevosté de Paris}, pozdrav. Oznamujeme, že před nás předstoupila obec {commun} pařížských kramářů {merciers} a stěžovala si nám na několik křivd, jichž se na nich dopouštěly přadleny hedvábí {filleresses de soye} města Paříže: když totiž někteří kramáři města Paříže dávali své surové hedvábí {soie escrue} ke zpracování, k práci nebo ke spředení, jakýmkoli způsobem, přadleny je zastavovaly nebo prodávaly u lombardů či u Židů, anebo jim zaměňovaly dobré hedvábí, které jim [kramáři] dávali
+- typ: odstavec
+  de: |-
+    (1) « Statuts des maitres tissutiers-rubanniers, ouvriers en draps d'or, argent et soye, tissus, rubans et passemens aussi d'or, argent et soye, fleuret, filozelle, laine, fil et coton et autres ouvrages faits tant à la grande que petite navette, haute et basse lice, tant large qu'étroite, de la Ville de Paris. In-18, Gonichon, 1746; imprimés par les gardes : Éloy Guédet, Charles-François Thierry, Pierre Cailleux, J.-B. Desvoyes. » (Débutent par les statuts de 1585.)
+  cs: |-
+    (1) „Stanovy mistrů stužkařů, tkalců zlatohlavu, stříbrohlavu a hedvábných látek, pásků, stuh a prýmků {passemens} rovněž ze zlata, stříbra a hedvábí, z floretového hedvábí {fleuret}, filoselu {filozelle}[^2], vlny, lnu a bavlny a jiných výrobků zhotovovaných jak velkým, tak malým člunkem, na vysokém i nízkém stavu {haute et basse lice}, širokých i úzkých, v městě Paříži. In-18, Gonichon, 1746; vytištěno nákladem přísežných {gardes}: Éloy Guédet, Charles-François Thierry, Pierre Cailleux, J.-B. Desvoyes.“ (Začínají stanovami z roku 1585.)
+- typ: odstavec
+  de: |-
+    « Tissutiers-rubaniers. In-18, 1789. Petit paroissien contenant l'ordinaire de la messe; les divers psaumes, vêpres des morts, etc., puis les tableaux des marchands tissutiers, l'un des Six Corps, avec les principales prescriptions. Le bureau du Corps est situé rue des Écrivains, cloître Saint-Jacques-la-Boucherie; les gardes y sont tous les lundis pour recevoir les plaintes des maîtres ou des ouvriers. Les gardes en charge sont messieurs François Testart, Louis Hardy, Pierre-Georges Léro, Charles-Joachim Thierry. Tableau de ceux qui ont acquitté les droits de réunion depuis l'édit d'août 1776, contenant 280 noms environ avec leurs qualifications de fabricants d'étoffes, ou rubaniers, ou boutonniers, ou brodeurs. 2e tableau contenant 325 noms de ceux qui n'ont point acquitté les droits ci-dessus, plus 75 veuves, 20 privilégiés de l'hopital général et 15 autres privilégiés, en tout 710 maîtres dans l'état de rubanier. » (Bibl. Carnavalet. Relié aux armoiries des cinq navires.)
+  cs: |-
+    „Stužkaři. In-18, 1789. Malý kancionál obsahující mešní řád, různé žalmy, nešpory za zemřelé atd., dále seznamy kupců-stužkařů {marchands tissutiers}, jednoho ze Šesti sborů {Six Corps}, s hlavními předpisy. Úřadovna sboru je v ulici des Écrivains u kláštera Saint-Jacques-la-Boucherie; přísežní tam každé pondělí přijímají stížnosti mistrů nebo dělníků. Úřadujícími přísežnými jsou pánové François Testart, Louis Hardy, Pierre-Georges Léro a Charles-Joachim Thierry. Seznam těch, kdo zaplatili poplatky za sloučení od ediktu ze srpna 1776, obsahuje asi 280 jmen s jejich označením jako výrobců látek, stužkařů, knoflíkářů nebo vyšívačů. Druhý seznam obsahuje 325 jmen těch, kdo uvedené poplatky nezaplatili, a dále 75 vdov, 20 privilegovaných ze Všeobecné nemocnice {hopital général} a 15 jiných privilegovaných, celkem 710 mistrů ve stavu stužkařském.“ (Bibl. Carnavalet. Vazba s erbem pěti lodí.)[^3]
+poznamky:
+- n: 1
+  text: |-
+    Nad tímto popiskem je vyobrazen líc a rub jetonu cechu stužkařů. Líc: portrét Ludvíka XVI. zprava s opisem „LUDOVICUS XVI REX CHRISTIANISS[IMUS]“ (Ludvík XVI., král nejkřesťanštější), pod krkem signatura rytce „DUVIV[IER]“. Rub: oválný štít v rokajové kartuši pod korunou, v něm nahoře a dole tkalcovský člunek a uprostřed obdélníkový rám (patrně tkalcovský stav nebo paprsek); opis „LA COM[MUNAU]TÉ DES TISSUTIERS·RUBANIERS·FRANGERS·M[ARCHAN]DS·FAB[RICANTS]·DE·PARIS“ (Cech pařížských stužkařů, třásnařů, kupců a výrobců) a letopočet, na skenu nejasně čitelný (patrně 1742 nebo 1743). Vyobrazení v edici není vyříznuto.
+- n: 2
+  text: |-
+    Filosel (filozelle, filoselle) – hrubší hedvábí spředené z odpadu a poškozených zámotků, podobně jako floret (fleuret).
+- n: 3
+  text: |-
+    Význam „erbu pěti lodí“ (armoiries des cinq navires) editor nevysvětluje; loď je znamením města Paříže a objevuje se i v erbech Šesti sborů, vazba tedy patrně nese znak sboru nebo městský znak.

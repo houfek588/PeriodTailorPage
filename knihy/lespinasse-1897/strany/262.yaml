@@ -1,0 +1,87 @@
+id: '262'
+list: '262'
+strana: verso
+sken: 288
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    fonctionnement ordinaire des associations ouvrières devra ensuite reprendre son cours avec apprentissage, chef-d'œuvre, élection des jurés, mesures contre le travail défectueux, émancipation des ouvriers, vol des matières ou fraudes de la vente.
+  cs: |-
+    chod řemeslnických sdružení se pak má vrátit do obvyklých kolejí: učení {apprentissage}, mistrovský kus {chef-d'œuvre}, volba přísežných {jurés}, opatření proti vadné práci, osamostatňování dělníků, krádeže materiálu či podvody při prodeji.
+- typ: odstavec
+  de: |-
+    La fabrique créée avec toute indépendance de travail, dirigée de même pendant vingt ans, puis, la concession expirée, les ouvriers établis en communauté et bénéficiant désormais par eux-mêmes des avantages de leur métier, telle était, dans la simplicité des faits, l'admirable organisation mise en pratique par le régime bienfaisant de Colbert.
+  cs: |-
+    Manufaktura založená s naprostou volností práce a stejně tak vedená po dvacet let, potom, když koncese vypršela, dělníci sdružení v cech {communauté}, kteří od té doby sami požívají výhod svého řemesla – taková byla v prostotě faktů obdivuhodná organizace, kterou zavedla do praxe blahodárná vláda Colbertova.
+- typ: odstavec
+  de: |-
+    Les ouvriers étaient très jaloux de leur métier et de la qualité des marchandises; ils portèrent une amende de 300 livres pour la vente d'un objet non fait ni marqué par le vendeur, une autre de 1,000 livres pour marque fausse. Le chef-d'œuvre consistait en un bas de soie tourné aux coins.
+  cs: |-
+    Dělníci velmi žárlivě střežili své řemeslo i jakost zboží; stanovili pokutu {amende} 300 liber {livres} za prodej výrobku, který prodávající nezhotovil ani neoznačil, a další pokutu 1 000 liber za falešnou značku. Mistrovský kus spočíval v hedvábné punčoše {bas de soie} s vypracovanými klínky {coins}.[^1]
+- typ: odstavec
+  de: |-
+    Les trois communautés des bonnetiers anciens, bonnetiers au tricot, faiseurs de bas au métier se ressemblaient trop pour ne pas avoir avantage à s'unir dans l'exploitation de leur commerce. Ils firent un premier arrangement par arrêt du 17 mai 1701, dont nous donnons les 11 articles, puis ils fusionnèrent successivement avec les bonnetiers qui leur facilitaient ainsi l'entrée dans les Six Corps.
+  cs: |-
+    Tři cechy – staří čepičáři {bonnetiers anciens}, čepičáři-pletaři {bonnetiers au tricot} a punčocháři na stávku {faiseurs de bas au métier} – si byly příliš podobné, než aby jim nebylo výhodné spojit se při provozování obchodu. Nejprve se dohodly nálezem ze 17. května 1701, jehož 11 článků otiskujeme, a potom postupně splynuly s čepičáři, kteří jim tak usnadnili vstup do Šesti sborů {Six Corps}.
+- typ: odstavec
+  de: |-
+    Quelques mesures particulières aux ouvriers en bas furent prescrites par des arrêts; mais, en réalité, le métier devint une spécialité du corps de la bonneterie. Après le contrat d'union du 24 mai 1723, il n'y eut plus aucun document administratif(1); les noms des bonnetiers en tricot et des ouvriers en bas sont pourtant encore maintenus parmi les communautés, bien que membres des Six Corps.
+  cs: |-
+    Některá zvláštní opatření pro výrobce punčoch {ouvriers en bas} byla stanovena nálezy; ve skutečnosti se však řemeslo stalo specializací čepičářského sboru {corps de la bonneterie}. Po smlouvě o sloučení z 24. května 1723 už žádné úřední písemnosti nejsou(1); jména čepičářů-pletařů a výrobců punčoch se přesto mezi cechy dál uvádějí, ačkoli šlo o členy Šesti sborů.
+- typ: nadpis
+  uroven: 2
+  de: I. 1584, 23 juin.
+  cs: I. 1584, 23. června.
+- typ: odstavec
+  de: |-
+    Statuts des raccoutreurs de bas de soie d'estame et vieux habits, en 27 articles, confirmés par lettres patentes de Henri III.
+  cs: |-
+    Stanovy {Statuts} správkařů {raccoutreurs} hedvábných punčoch, punčoch z česané vlny {estame} a starých šatů, o 27 článcích, potvrzené patentní listinou {lettres patentes} Jindřicha III.
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 5e vol. de Louis XIV, X1a 8659, fol. 293(2). — Coll. Lamoignon, t. IX, fol. 564.
+  cs: |-
+    Arch. nat., Ordonn., 5e vol. de Louis XIV, X1a 8659, fol. 293(2). — Coll. Lamoignon, t. IX, fol. 564.
+- typ: odstavec
+  de: |-
+    1. Tous les ouvriers besognant du métier seront reçus maîtres en faisant une légère expérience et en payant le taux général des maîtrises.
+  cs: |-
+    1. Všichni dělníci {ouvriers}, kteří v řemesle pracují, budou přijati za mistry {maîtres}, vykonají-li lehkou zkoušku {expérience} a zaplatí-li obecnou sazbu za mistrovské právo {maîtrises}.
+- typ: odstavec
+  de: |-
+    2. Pour la maîtrise, il faudra avoir fait quatre ans d'apprentissage, être âgé de vingt ans et « faire chef d'œuvre, qui sera de rempiecer ung bas de soye avec une pièce de soye et ung bas d'estame avec une pièce d'estame, et rehausser lesdits bas d'un demy pied de haut bien et deuement ».
+  cs: |-
+    2. K mistrovskému právu je třeba vyučit se čtyři roky, mít dvacet let a „zhotovit mistrovský kus {chef d'œuvre}, totiž zaplátovat hedvábnou punčochu {bas de soye} hedvábnou záplatou a punčochu z česané vlny záplatou z česané vlny a nastavit řečené punčochy do výšky o půl stopy {pied}, dobře a řádně“.[^2]
+- typ: odstavec
+  de: |-
+    3. Le chef-d'œuvre accepté, l'aspirant prêtera serment.
+  cs: |-
+    3. Po přijetí mistrovského kusu složí uchazeč {aspirant} přísahu.
+- typ: odstavec
+  de: |-
+    4. L'apprentissage ne durera pas moins de quatre ans, et sera suivi de deux ans de service en qualité d'ouvrier.
+  cs: |-
+    4. Učení bude trvat nejméně čtyři roky a po něm budou následovat dva roky služby v postavení dělníka.
+- typ: odstavec
+  de: |-
+    5. Le brevet d'apprenti sera enregistré au Châtelet dans la quinzaine.
+  cs: |-
+    5. Učební smlouva {brevet d'apprenti} bude do čtrnácti dnů zapsána v Châteletu.
+- typ: odstavec
+  de: |-
+    (1) Les statuts et arrêts des fabricants de bas et ouvrages au métier furent publiés à Paris en 1722, in-4°.
+  cs: |-
+    (1) Stanovy a nálezy výrobců punčoch a výrobků na stávku {fabricants de bas et ouvrages au métier} vyšly tiskem v Paříži roku 1722 ve formátu in-quarto.
+- typ: odstavec
+  de: |-
+    (2) Inséré au 8e vol. des Bannières qui n'existe plus, ce texte est emprunté à la confirmation enregistrée au Parlement en juin 1655.
+  cs: |-
+    (2) Text byl zapsán v 8. svazku Bannières, který se nedochoval; přebíráme ho z potvrzení zapsaného v parlamentu v červnu 1655.
+poznamky:
+- n: 1
+  text: 'Coins (klínky, angl. clocks) jsou ozdobně vypracované, často vyšívané nebo vzorované pruhy po stranách punčochy nad kotníkem, kde se pletenina při tvarování paty a nártu ujímá. „Tourné aux coins“ znamená zřejmě punčochu, jejíž klínky jsou vytvarovány přímo při pletení na stávku; srov. čl. 17–18 stanov z roku 1672 na s. 265–266.'
+- n: 2
+  text: 'Rehausser = nastavit punčochu do výšky, tj. připlést či přišít k obnošené punčoše nový horní díl. Pied (stopa) ≈ 32,5 cm, půl stopy tedy asi 16 cm.'

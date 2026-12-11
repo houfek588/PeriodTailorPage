@@ -1,0 +1,79 @@
+id: '053'
+list: '53'
+strana: recto
+sken: 79
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    dites «touailles», tous objets portés dans les inventaires au chapitre de la lingerie fine. La pièce de toile contenait 40 aunes de long et valait en ouvré ou en uni seize deniers de façon pour ourdir, tramer et apprêter. On se servait comme mesure légale d'une verge de fer posée sur le métier.
+  cs: |-
+    zvané „touailles“[^1], vesměs předměty, které se v inventářích uvádějí v oddíle jemného prádla. Kus plátna {pièce de toile} měřil na délku 40 loket {aunes} a za práci {façon} na snování, protkání útkem a úpravě {ourdir, tramer et apprêter} stál, ať vzorovaný, nebo hladký, šestnáct denárů {deniers}. Jako zákonná míra sloužil železný prut {verge de fer} položený na stavu {métier}.
+- typ: odstavec
+  de: |-
+    Ces statuts furent renouvelés par Hugues Aubriot en 1378, puis réformés en 1447 par Jacques d'Estouteville. On exige de chaque tisserand une caution de 30 livres comme garantie des matières, toile ou fils, qu'on lui confie et dont il peut abuser s'il n'est pas d'une probité absolue. Le travail du tissage est limité de cinq heures du matin à sept heures du soir pour l'été.
+  cs: |-
+    Tyto stanovy {statuts} obnovil roku 1378 Hugues Aubriot a roku 1447 je reformoval Jacques d'Estouteville. Od každého tkalce {tisserand} se požaduje kauce {caution} 30 liber {livres} jako záruka za suroviny, plátno nebo nitě, které se mu svěřují a které by mohl zpronevěřit, kdyby nebyl naprosto poctivý. Tkaní je v létě omezeno na dobu od pěti hodin ráno do sedmi hodin večer.
+- typ: odstavec
+  de: |-
+    A l'occasion de ces statuts, invoquant leurs anciens rapports avec les drapiers, ils obtinrent de tisser des fils de laine pendant deux ans, évidemment à titre exceptionnel (1). En 1485, à propos d'une réclamation contre le guet, ils ont soin de se déclarer séparés des tisserands de laine et exempts de la garde de nuit.
+  cs: |-
+    Při vydání těchto stanov se tkalci odvolali na své staré vztahy se soukeníky {drapiers} a dosáhli toho, že směli po dva roky tkát vlněné nitě, zjevně výjimečně (1). Roku 1485 v souvislosti se stížností proti noční stráži {guet} pečlivě zdůrazňují, že jsou odděleni od tkalců vlny a osvobozeni od noční stráže.
+- typ: odstavec
+  de: |-
+    A la fin du XVIe siècle, les mêmes tisserands de toiles et canevas ont reçu de Henri III, par lettres d'octobre 1579, enregistrées le 22 janvier 1586, des statuts où ils renouvellent leurs règlements avec une grande sévérité de termes. On y expose le maintien de la caution de trente livres à titre de garantie d'ouvrage; l'obligation pour les ouvriers de ne pas laisser une pièce de toile inachevée; l'exécution rigoureuse de la mesure légale déposée au Châtelet, à peine de deux écus d'amende; le rendu exact du poids du fil en poids d'étoffe écrue; la restitution du dommage causé par un tissage défectueux. Les règlements d'administration intérieure n'offrent rien de particulier. Outre la lingerie forte, comme les coutils, droguets, tissus de laine et canevas, ils citent les gazes de fil, les toiles à jour et autres genres délicats.
+  cs: |-
+    Na konci 16. století dostali tíž tkalci pláten a kanavy {tisserands de toiles et canevas} od Jindřicha III. listinou z října 1579, zaregistrovanou 22. ledna 1586, stanovy, v nichž své řády obnovují velmi přísnými slovy. Stanoví se v nich zachování kauce třiceti liber jako záruky za práci; povinnost dělníků {ouvriers} nenechávat kus plátna nedokončený; přísné dodržování zákonné míry uložené v Châteletu pod pokutou {amende} dvou écu {écus}; přesné odevzdání příze v téže váze nebílené {écrue} látky; náhrada škody způsobené vadným tkaním. Předpisy o vnitřní správě nemají nic zvláštního. Kromě hrubého prádla {lingerie forte}, jako jsou cviliny {coutils}, droguety {droguets}, vlněné tkaniny a kanava {canevas}, uvádějí i nitěné gázy {gazes de fil}, prolamovaná plátna {toiles à jour} a jiné jemné druhy.
+- typ: odstavec
+  de: |-
+    Dans les temps modernes, la communauté a dû décliner considérablement: elle est taxée au faible chiffre de 500 livres pour l'union des offices de jurés, de 400 livres pour les trésoriers-payeurs.
+  cs: |-
+    V novější době musel cech {communauté} značně upadnout: je zdaněn nízkou částkou 500 liber za připojení úřadů přísežných {union des offices de jurés}[^2] a 400 liber za [úřady] pokladníků-výplatců {trésoriers-payeurs}.
+- typ: odstavec
+  de: |-
+    Savary, tout en les indiquant, ne donne pas leur nombre dans Paris; la réorganisation de 1776 les laisse en métier libre. Le petit atelier florissant en province devait se retirer devant les exigences toujours croissantes de la grande ville.
+  cs: |-
+    Savary je sice uvádí, neudává však jejich počet v Paříži; reorganizace z roku 1776 je ponechává jako svobodné řemeslo {métier libre}. Malá dílna, prosperující na venkově, musela ustoupit stále rostoucím nárokům velkoměsta.
+- typ: nadpis
+  uroven: 2
+  de: I. 1281, 9 octobre.
+  cs: I. 1281, 9. října.
+- typ: odstavec
+  de: Statuts des tisserands de linge, en 20 articles.
+  cs: Stanovy tkalců lněného zboží {tisserands de linge} o 20 článcích.
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 135 v°. — Ms. Lamare, fr. 11709, fol. 101. Arch. nat., KK, 1336, fol. 89 v°. — Coll. Lamoignon, t. I, fol. 253.
+  cs: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 135 v°. — Ms. Lamare, fr. 11709, fol. 101. Arch. nat., KK, 1336, fol. 89 v°. — Coll. Lamoignon, t. I, fol. 253.
+- typ: odstavec
+  de: |-
+    1. Nus ne nule ne doit tenir mestier de la texeranderie de linge de Paris se il n'achete le mestier du Roi ou de son commandement.
+  cs: |-
+    1. Nikdo, muž ani žena, nesmí v Paříži provozovat řemeslo {mestier} tkalcovství lněného zboží {texeranderie de linge}, nekoupí-li řemeslo od krále nebo od toho, komu to král svěřil.[^3]
+- typ: odstavec
+  de: |-
+    2. Nus ne doit ouvrer chiés home se il ne set fère l'uevre ovrée et estoffer de sa main, c'est asavoir à deus fins lenes et à double rot et la losenge eu milieu.
+  cs: |-
+    2. Nikdo nesmí pracovat u druhého, neumí-li zhotovit vzorované zboží {uevre ovrée} a vlastní rukou je [na stavu] připravit, totiž se dvěma jemnými brdy {lenes}, s dvojitým paprskem {rot} a s kosočtvercem {losenge} uprostřed.[^4]
+- typ: odstavec
+  de: |-
+    3. Nus n'en doit faire à Paris point d'autre, pour ce que ce est la plus loial
+  cs: |-
+    3. Nikdo nesmí v Paříži dělat jiné [vzorované zboží], protože toto je nejpoctivější
+- typ: odstavec
+  de: |-
+    (1) Ils formèrent une bannière des milices parisiennes en 1467. (Métiers de Paris, t. I, p. 53.)
+  cs: |-
+    (1) Roku 1467 tvořili jeden prapor {bannière} pařížských milicí. (Métiers de Paris, t. I, p. 53.)
+poznamky:
+- n: 1
+  text: 'Slovo „serviettes“ (ubrousky) je v tisku rozděleno přes hranici stran („ser-|viettes“); podle zásad edice je celé na s. 52. Touailles (stfr. toaille) – ubrousky, ručníky a utěrky z lněného plátna.'
+- n: 2
+  text: 'Union des offices – koruna od roku 1691 prodávala cechům nově zřízené úřady (přísežných, auditorů účtů, pokladníků apod.); cech mohl úřady „připojit“ (unir) ke svému sboru, když zaplatil jejich kupní cenu, a tím zabránil, aby je koupili cizí lidé.'
+- n: 3
+  text: 'Formulace „acheter le mestier du Roi“ odpovídá Livre des Métiers: mistrovské právo se kupovalo od krále (resp. od jeho zástupce – „ou de son commandement“, tj. od toho, komu král právo prodeje svěřil).'
+- n: 4
+  text: 'Sporné technické výrazy: „lenes“ chápáno jako brda (listy nitěnek), „rot“ (ros) = tkalcovský paprsek (hřeben), „losenge“ = kosočtverečný vzor charakteristický pro vzorované plátno (ubrusovina). Výklad je nejistý; srov. čl. 4 na s. 54 („entre la temple et le ros“).'

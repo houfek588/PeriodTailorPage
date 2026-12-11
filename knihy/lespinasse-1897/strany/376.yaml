@@ -1,0 +1,57 @@
+id: '376'
+list: '376'
+strana: verso
+sken: 402
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    5. Item, que nul compaignon ne pourra sortir du service de son maistre sans le gré, voulloir et consentement d'icelluy.
+  cs: |-
+    5. Dále, že žádný tovaryš {compaignon} nesmí odejít ze služby svého mistra bez jeho vůle, přání a souhlasu.
+- typ: odstavec
+  de: |-
+    6. Item, que nul desdits maistres marchans pelletiers, haulbaniers, fourreurs ne pourra retirer et recevoir aucun compaignon ou serviteur en son service, qu'il n'ayt eu congé du dernier maistre qui aura servy et fait apparoir dudit congé ou certificat par escrit dudit maistre, à peyne de deux escus d'amende que payera le maistre qui y aura contrevenu. Et quant audit compaignon, sera tenu retourner servir sondit maistre, au cas touteffois qu'il en soyt requis et poursuivy par ledit maistre.
+  cs: |-
+    6. Dále, že žádný z řečených mistrů obchodníků kožešníků, haubanířů, podšívačů {marchans pelletiers, haulbaniers, fourreurs} nesmí přijmout a vzít do své služby žádného tovaryše nebo služebníka, nedostal-li ten propuštění {congé} od posledního mistra, u něhož sloužil, a neprokáže-li řečené propuštění nebo písemné vysvědčení řečeného mistra, pod pokutou {amende} dvou écu {escus}, kterou zaplatí mistr, který se proti tomu provinil. A pokud jde o řečeného tovaryše, bude povinen vrátit se do služby ke svému řečenému mistrovi, bude-li to ovšem řečený mistr žádat a vymáhat.
+- typ: odstavec
+  de: |-
+    7. Item, que les enffans des maistres marchans pelletiers, haulbanniers, fourreurs qui auront servy leur père et mère, ou autre maistre dudit estat bien et deuement et sans reproche, et qui vouldront aspirer à la maistrise, seront reçeus maistres audit estat, sans qu'ils soient tenus faire aucun chef d'euvre.
+  cs: |-
+    7. Dále, že synové mistrů obchodníků kožešníků, haubanířů, podšívačů, kteří sloužili svému otci a matce nebo jinému mistru řečeného stavu {estat} dobře, řádně a bez výtky a budou se chtít ucházet o mistrovství {maistrise}, budou v řečeném stavu přijati za mistry, aniž by museli zhotovit jakýkoli mistrovský kus {chef d'euvre}.
+- typ: odstavec
+  de: |-
+    8. Item, seront tenus lesdits marchans pelletiers, haubaniers, fourreurs s'assembler par chacun an au monastère des Billettes, le samedy d'après la grande feste Dieu, pour feire eslection des gardes dudit estat, qui, ce faisant, seront tenus eslire ung qui soit de ladicte marchandise, et l'aultre de la manufacture, pour avoir esgard tant à ladite marchandise comme à l'ouvrage, laquelle election se fera en la presence de monsieur le procureur du Roy, en la manière accoustumée.
+  cs: |-
+    8. Dále, řečení obchodníci kožešníci, haubaníři, podšívači budou povinni se každý rok shromáždit v klášteře Billettes v sobotu po velkém svátku Božího Těla, aby zvolili přísežné {gardes} řečeného stavu; přitom budou povinni zvolit jednoho, který bude z řečeného obchodu, a druhého z výroby {manufacture}, aby měli dohled jak nad řečeným zbožím, tak nad prací; tato volba se bude konat v přítomnosti pana královského prokurátora {procureur du Roy} obvyklým způsobem.
+- typ: odstavec
+  de: |-
+    9. Item, que le marchant forain qui aura amené ou faict arriver marchandise de pelleterie en cestedicte Ville ou faulxbourgs ne pourra icelle faire defoncer, deballer, depaqueter et exposer en vente que, premièrement, elle n'ayt esté veue et visitée par les maistres et gardes dudit estat, à peine de confiscation de la marchandise et de six escus d'amende.
+  cs: |-
+    9. Dále, že přespolní kupec {marchant forain}, který přiveze nebo dá dopravit kožešnické zboží {marchandise de pelleterie} do tohoto řečeného města nebo na předměstí, je nesmí dát otevřít, rozbalit, vybalit a vystavit na prodej, dokud je nejprve neprohlédnou a nezkontrolují mistři a přísežní řečeného stavu, pod trestem zabavení {confiscation} zboží a pokuty šesti écu.
+- typ: odstavec
+  de: |-
+    10. Item, et où ladite marchandise foraine n'aura esté vendue dans la huictaine, à compter du jour qu'elle aura esté visitée, ladicte huictaine passée, elle sera renfoncée et remballée, et, ce fait, cachetée du cachet de l'Estat, suivant les antiennes ordonnances.
+  cs: |-
+    10. Dále, nebude-li řečené přespolní zboží prodáno do týdne ode dne, kdy bylo prohlédnuto, bude po uplynutí řečeného týdne znovu uzavřeno a zabaleno a poté zapečetěno pečetí stavu, podle starých nařízení.
+- typ: odstavec
+  de: |-
+    11. Item, que nul marchant forain ne pourra vendre la marchandise qu'il aura faict venir et arriver en cestedicte Ville à aultre que auxdits marchans pelletiers, haulbanniers, fourreurs, à peine de dix escus d'amende.
+  cs: |-
+    11. Dále, že žádný přespolní kupec nesmí zboží, které dal dovézt a dopravit do tohoto řečeného města, prodat nikomu jinému než řečeným obchodníkům kožešníkům, haubanířům, podšívačům, pod pokutou deseti écu.
+- typ: odstavec
+  de: |-
+    12. Item, que les maistres et gardes de ladicte pelleterie seront tenus visiter la marchandise foraine qui sera arrivée en cestedicte Ville, vingt quatre heures après qu'il leur aura esté denoncé et faict assavoir par les marchans forains, ou plutost sy feire se peult.
+  cs: |-
+    12. Dále, že mistři a přísežní řečeného kožešnictví budou povinni prohlédnout přespolní zboží, které dorazí do tohoto řečeného města, do čtyřiadvaceti hodin poté, co jim to přespolní kupci ohlásí a dají vědět, nebo dříve, bude-li to možné.
+- typ: odstavec
+  de: |-
+    13. Item, que toute marchandise qui se trouvera taincte, bruslée ou desloyale sera confisquée, suivant les antiennes ordonnances.
+  cs: |-
+    13. Dále, že všechno zboží, které bude shledáno barveným, spáleným nebo nepoctivým, bude zabaveno podle starých nařízení.
+- typ: odstavec
+  de: |-
+    14. Item, que le marchant qui se trouvera avoir mis du viel parmy du neuf et ladite marchandise faicte en forme de neufve, il sera tenu l'amender suivant
+  cs: |-
+    14. Dále, že kupec, u něhož se zjistí, že přimísil staré zboží mezi nové a řečené zboží upravil tak, aby vypadalo jako nové, bude povinen zaplatit pokutu podle

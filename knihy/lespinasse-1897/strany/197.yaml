@@ -1,0 +1,44 @@
+id: '197'
+list: '197'
+strana: recto
+sken: 223
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ainsy qu'il est porté par les sentences, arrest et reglemens de ladite communaulté. Et sera destiné un lieu par les maistres jurez et gardes de ladite communaulté où les maistres qui manqueront d'ouvrage de leurdict mestier se trouveront pour en faire pour ceux qui en auront trop, affin qu'ils puissent tous estre acceptez de leur mestier et gaigner leur vie. Et qui fera le contraire, il payera soixante livres d'amende, dont le tiers sera appliqué à la confrairie de ladite communauté, ung aultre à l'hospital general des pauvres, et la troisiesme partie au denonciateur.
+  cs: |-
+    jak stanoví rozhodnutí {sentences}, nález {arrest} a řády řečeného cechu {communaulté}. Přísežní mistři a strážci {maistres jurez et gardes} řečeného cechu určí místo, kde se budou scházet mistři {maistres}, kterým chybí práce v jejich řemesle {mestier}, aby ji dělali pro ty, kdo jí mají příliš, a aby tak všichni mohli být svým řemeslem zaměstnáni a vydělávat si na živobytí. Kdo by jednal opačně, zaplatí šedesát liber {livres} pokuty {amende}, z níž třetina připadne bratrstvu {confrairie} řečeného cechu, druhá Všeobecné nemocnici chudých {hospital general des pauvres} a třetí část udavači.
+- typ: odstavec
+  de: |-
+    13. Nul autre que les maistres dudit mestier ne pourra vendre ny faire vendre aucun bourlet, ni vertugadin, ny emboutisseures(1), ny aultres choses servant à la perfection des habitz à usage d'hommes, de femmes, ny d'enfans, ny enjolivemens quelconques, s'ils ne sont maistres ou maistresses dudit mestier, ny mesme de faire ou perfectionner aucuns habitz de balletz ou tragediz ou aultre, à peine de confiscation des marchandises, ouvrages et ustancilles, et de trente livres d'amende applicable comme dessus.
+  cs: |-
+    13. Nikdo jiný než mistři řečeného řemesla nesmí prodávat ani dávat prodávat žádné vycpané valy {bourlet}, obručové spodnice {vertugadin} ani vycpávky {emboutisseures}(1), ani jiné věci sloužící k dokončení oděvů {habitz} pro muže, ženy či děti, ani jakékoli ozdoby {enjolivemens}, nejsou-li mistry nebo mistrovými řečeného řemesla; a nesmí ani zhotovovat nebo dokončovat žádné kostýmy {habitz} pro balety, tragédie nebo jiné [představení], pod trestem zabavení zboží, výrobků a nářadí a pokuty třiceti liber, rozdělené jako výše.
+- typ: odstavec
+  de: |-
+    14. Nul maistre dudit mestier ne pourra tenir deux bouticques ny receller aucun chambrelan ny cousturière et s'associer avecq aucuns frippier ny aultres que des maistres dudit mestier et marchandise, ny avecq les privilegiez; et s'il se trouve quelque maistre qui, au prejudice des presens statuts, protegent et souffrent aucun travaillant secretement ou indirectement, il sera decheu de son privilleige et saisy comme chambrelan, et les marchandises saisies et confisquées, et ledit maistre condamné à trente livres d'amende applicable comme dessus.
+  cs: |-
+    14. Žádný mistr řečeného řemesla nesmí mít dva krámy {bouticques}, ani skrývat žádného pokoutníka {chambrelan} či švadlenu {cousturière}, ani se spolčovat s nějakým vetešníkem {frippier} nebo s jinými než s mistry řečeného řemesla a obchodu {marchandise}, ani s privilegovanými {privilegiez}.[^1] A najde-li se mistr, který by na újmu těchto stanov {statuts} chránil a trpěl někoho, kdo pracuje tajně nebo nepřímo, pozbude svého práva {privilleige} a bude mu [zboží] zabaveno jako pokoutníkovi; zboží bude zabaveno a propadne a řečený mistr bude odsouzen k pokutě třiceti liber, rozdělené jako výše.
+- typ: odstavec
+  de: |-
+    15. Aucun ne pourra faire, ny faire vendre, ny debiter aucuns bas de thoille, de futaine, de treilly, ny haultz de chausses(2), ny autres garnissemens de thoille ou aultres estoffes à mettre sur les habits pour leur conservation, soient thoille cirée ou aultrement, s'il n'est reçeu maistre marchand tailleur pourpoinctier à Paris, à peine de confiscation desdites marchandises qui se trouveront ès-foires, marchez ou autres lieux de la Ville, faulxbourgs et banlieue de Paris, et de trente livres d'amende applicable comme dessus.
+  cs: |-
+    15. Nikdo nesmí zhotovovat, dávat prodávat ani prodávat žádné punčochy {bas} z plátna {thoille}, barchetu {futaine} či hrubého plátna {treilly}, ani svrchní nohavice {haultz de chausses}(2), ani jiné potahy {garnissemens} z plátna nebo jiných látek {estoffes}, které se dávají na oděvy k jejich ochraně, ať už z voskovaného plátna {thoille cirée}, nebo jinak, není-li v Paříži přijat za mistra obchodníka krejčího-kabátcáře {maistre marchand tailleur pourpoinctier}, pod trestem zabavení řečeného zboží, které se najde na trzích, výročních trzích nebo jinde ve městě, předměstích a pařížském okrsku, a pokuty třiceti liber, rozdělené jako výše.
+- typ: odstavec
+  de: |-
+    16. Quiconque sera reçeu maistre marchand thailleur d'habitz pourpoinctier à Paris, s'il arrive qu'il taille mal ou gaste les habitz qui luy seront commandez, par sa faulte; après avoir esté veuz et visitez par les maistres jurez et gardes dudict mestier, s'ils rapportent par leur serment que les estoffes soient empirées ou gastées, le maistre qui aura aussy mal fait et gasté les estoffes indampnisera celluy qui luy aura mis en main lesdictes estoffes du dommage et perte qu'il aura souffert par la faulte et ingnorance dudit maistre. Et oultre sera condampné en telle amende qu'il sera jugé digne de sa faulte. Ne pourront estre fait aucun rapport ou visites d'ouvrages mal faits, que par les jurez et gardes dudit
+  cs: |-
+    16. Stane-li se, že ten, kdo bude v Paříži přijat za mistra obchodníka krejčího oděvů a kabátcáře, vlastní vinou špatně nastříhá {taille mal} nebo zkazí oděvy, které mu budou objednány, a přísežní mistři a strážci řečeného řemesla po jejich ohledání a prohlídce oznámí pod svou přísahou, že látky jsou poškozeny nebo zkaženy, nahradí mistr, který tak špatně pracoval a látky zkazil, tomu, kdo mu řečené látky svěřil, škodu a ztrátu, kterou utrpěl vinou a nevědomostí řečeného mistra. Kromě toho bude odsouzen k takové pokutě, jakou si jeho provinění zaslouží. Žádné hlášení ani prohlídky špatně zhotovených prací nesmějí konat jiní než přísežní a strážci řečeného
+- typ: odstavec
+  de: |-
+    (1) Les bourrelets et vertugadins s'appliquaient à diverses parties de la toilette, soit pour border les chaperons des hommes, soit pour étoffer les jupes des femmes par derrière et servaient à d'autres usages variant d'ailleurs avec les époques.
+  cs: |-
+    (1) Vycpané valy {bourrelets} a obručové spodnice {vertugadins} se uplatňovaly na různých částech oděvu {toilette}, ať už k lemování mužských kápí {chaperons}, nebo k vyztužení ženských sukní {jupes} vzadu, a sloužily i k jiným účelům, které se ostatně měnily podle doby.
+- typ: odstavec
+  de: (2) En toile ou en drap et non en tricot.
+  cs: (2) Z plátna nebo sukna {drap}, nikoli pletené.
+poznamky:
+- n: 1
+  text: 'Privilegovaní (privilégiés) – řemeslníci, kteří pracovali bez cechovního mistrovství na základě zvláštního královského privilegia (např. řemeslníci ve službách dvora, „suivant la cour“), nebo v privilegovaných okrscích Paříže (Saint-Germain-des-Prés, Temple, Faubourg Saint-Antoine), kam pravomoc cechu nesahala.'

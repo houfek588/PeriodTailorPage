@@ -1,0 +1,93 @@
+id: '151'
+list: '151'
+strana: recto
+sken: 177
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    prevosté de Paris..... Nous avons faict veoir les registres du mestier des tixerans..... qui pour ce furent d'acort que certain nouveau registre fut fait sur icellui mestier, ouquel fussent comprins les poins nouvellement advisez, et ceulx comprins ez anciens registres qui estoient trouvez bons et prouffitables à tenir et garder, et les autres poins qui n'y estoient pas prouffitables feussent ostez et aboliz..... Nous avons fait faire et ordonner certain registre en la forme et manière cy après contenue et esclarcie (1) :
+  cs: |-
+    pařížského prévôtství {prevosté de Paris}… Dali jsme prohlédnout rejstříky řemesla {mestier} tkalců {tixerans}…, kteří se proto shodli, aby byl o tomto řemesle sepsán jistý nový rejstřík, do něhož by byly pojaty nově usnesené body i ty body ze starých rejstříků, které byly shledány dobrými a prospěšnými k zachovávání, a aby ostatní body, které nebyly prospěšné, byly vypuštěny a zrušeny… Dali jsme sepsat a nařídit jistý rejstřík ve formě a způsobem níže obsaženým a vyloženým (1):
+- typ: odstavec
+  de: |-
+    9. Item, les tisserans de lange auront les ros de leurs lainnes de la manière qui s'ensuit : premièrement l'en fera draps en seize cens, desquelz le ros de la laine aura sept quartiers et demy de lé.
+  cs: |-
+    9. Item, tkalci vlněných látek {tisserans de lange} budou mít paprsky {ros}[^1] pro svou vlnu takto: předně se budou dělat sukna {draps} o šestnácti stech [nití osnovy] {en seize cens}, u nichž bude mít paprsek pro vlnu šíři {lé} sedm a půl čtvrtce {quartiers} [lokte].
+- typ: odstavec
+  de: 10. Item, ès draps en dix huit cens, le ros de la laine aura deux aulnes de lé.
+  cs: 10. Item, u suken o osmnácti stech bude mít paprsek pro vlnu šíři dvou loktů {aulnes}.
+- typ: odstavec
+  de: |-
+    11. Item, ès draps en vint cens et en vint deux cens, les ros des laines auront deux aulnes et demy quartier de lé.
+  cs: |-
+    11. Item, u suken o dvaceti stech a o dvaceti dvou stech budou mít paprsky pro vlnu šíři dvou loktů a půl čtvrtce.
+- typ: odstavec
+  de: |-
+    12. Item, ès draps de vint quatre cens, le ros de la laine aura deux aulnes et ung quartier de lé.
+  cs: |-
+    12. Item, u suken o dvaceti čtyřech stech bude mít paprsek pro vlnu šíři dvou loktů a jednoho čtvrtce.
+- typ: odstavec
+  de: |-
+    13. Item, nul ne pourra faire draps neufz ne draps de tresme tainte en laine, en cheyne tainte en fille, en mains de seize cens.
+  cs: |-
+    13. Item, nikdo nesmí dělat nová sukna {draps neufz}[^2] ani sukna s útkem {tresme} barveným ve vlně a s osnovou {cheyne} barvenou v přízi o méně než šestnácti stech.
+- typ: odstavec
+  de: |-
+    14. Item, ès laines dessusdites pourra estre laissié douze ros vuiz que d'une part que d'autre, pour les lizières mectre, et qui plus en laissera de vuis, il paiera pour chacun ros douze deniers d'amende, ja tant n'en y aura de vuis plus que les douze. Sauf et reservé que les draps neufz en pourra faire en moins la value d'une cuisse (2) de leur compte en cas de necessité, et aussy ès draps de treyme tainte en layne, en cheynes taintes en fille, l'en pourra mectre une cuisse dehors pour rappareillier l'euvre en cas de necessité.
+  cs: |-
+    14. Item, u výše řečených vln se smí nechat dvanáct prázdných zubů paprsku {ros vuiz}, z jedné i z druhé strany, k vložení okrajů {lizières}; a kdo jich nechá prázdných více, zaplatí za každý zub dvanáct denárů pokuty {amende}, ať jich bude prázdných nad dvanáct sebeméně. S tou výhradou, že nová sukna se smějí v případě nutnosti dělat o hodnotu jednoho půlpramene {cuisse} (2) méně, než činí jejich počet [nití], a také u suken s útkem barveným ve vlně a s osnovou barvenou v přízi se smí v případě nutnosti jeden půlpramen vynechat, aby se dílo spravilo.
+- typ: odstavec
+  de: |-
+    15. Item, et s'aucune euvre est mehaignée et drouté à la tainture, tellement qu'elle ne puisse fournir de celle cuisse, celui à qui l'euvre sera, le fera assavoir aux maistres et jurez, et le maistre et les jurez luy pourroient donner congé de en mettre plus dehors, ce qui bon leur semblera.
+  cs: |-
+    15. Item, bude-li některé dílo při barvení poškozeno a pokaženo tak, že nemůže vystačit s tímto půlpramenem, oznámí to ten, komu dílo patří, mistrům {maistres} a přísežným {jurez}, a mistr a přísežní mu budou moci povolit, aby jich vynechal více, kolik uznají za dobré.
+- typ: odstavec
+  de: |-
+    16. Item, ès draps de toutes laines appellez gascheiz, le ros de la laine aura sept quartiers de lé, et se seront, en quinze cens, en laines rondes, à tout le moins.
+  cs: |-
+    16. Item, u suken ze všech vln, nazývaných gascheiz {gascheiz}[^3], bude mít paprsek pro vlnu šíři sedmi čtvrtců a budou mít nejméně patnáct set [nití] z okrouhlé vlny {laines rondes}.
+- typ: odstavec
+  de: |-
+    (1) Ces articles concernent la réception à la maîtrise, le nombre des métiers à tisser dans un atelier, les conditions de l'apprentissage, conformes aux statuts d'Étienne Boileau. (Voy. Livre des Métiers, titre L, p. 93.)
+  cs: |-
+    (1) Tyto články se týkají přijímání za mistra {maîtrise}, počtu tkalcovských stavů {métiers à tisser} v dílně a podmínek učení {apprentissage} a odpovídají stanovám Étienna Boileaua. (Viz Livre des Métiers, titul L, s. 93.)
+- typ: odstavec
+  de: 1. Achat du métier au Roi.
+  cs: 1. Koupě řemesla od krále.
+- typ: odstavec
+  de: 2. Aucun ne pourra être maître s'il ne sait faire le métier de sa main.
+  cs: 2. Nikdo nebude moci být mistrem, neumí-li řemeslo vlastníma rukama.
+- typ: odstavec
+  de: 3. Chaque tisserand n'aura que trois métiers en son hôtel.
+  cs: 3. Každý tkadlec {tisserand} bude mít ve svém domě jen tři stavy.
+- typ: odstavec
+  de: |-
+    4, 5. Le fils, frère ou neveu d'un maître aura le droit de tenir trois métiers chez le maître, pourvu qu'il travaille de sa main.
+  cs: |-
+    4, 5. Syn, bratr nebo synovec mistra bude mít právo mít u mistra tři stavy, pokud na nich bude pracovat vlastníma rukama.
+- typ: odstavec
+  de: 6. Ces métiers ne seront pas hors de l'hôtel du maître dont ils dépendent.
+  cs: 6. Tyto stavy nebudou mimo dům mistra, k němuž náležejí.
+- typ: odstavec
+  de: |-
+    7. Aucune autre personne que l'ouvrier qui s'en servira ne pourra les posséder.
+  cs: |-
+    7. Nikdo jiný než dělník {ouvrier}, který na nich bude pracovat, je nebude moci vlastnit.
+- typ: odstavec
+  de: 8. Un seul apprenti par atelier et pour trois ans de service.
+  cs: 8. Jen jeden učeň {apprenti} na dílnu, a to na tři roky služby.
+- typ: odstavec
+  de: |-
+    (2) Cuisse, cuissette, se dit de la moitié des fils d'une partie. Terme employé dans la fabrication des lainages. (Trévoux.)
+  cs: |-
+    (2) Cuisse, cuissette – tak se říká polovině nití jedné partie (svazku nití osnovy). Výraz užívaný při výrobě vlněných látek. (Trévoux.)
+poznamky:
+- n: 1
+  text: Ros – tkalcovský paprsek (brdo), hřebenovitá součást stavu, jejímiž zuby procházejí nitě osnovy; jeho šíře určuje šíři tkaného sukna. Údaj „o šestnácti stech“ (en seize cens) udává počet nití osnovy. Čtvrtec (quartier) = čtvrtina lokte.
+- n: 2
+  text: Draps neufs – výklad nejistý; patrně sukna z nové (dosud nezpracované) vlny, na rozdíl od suken, do nichž se směla přidávat vlna z odpadu. Srov. čl. 23 na s. 152.
+- n: 3
+  text: Gascheiz (gaches) – hrubší levná sukna; v listině z roku 1351 (s. 143) označena jako „petiz draps de toutes laines appelés gaches“. Laines rondes – patrně mykaná vlna spředená do kulaté, objemné příze, na rozdíl od „laine plate“ (s. 153); přesný význam není jistý.

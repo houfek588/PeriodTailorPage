@@ -1,0 +1,60 @@
+id: '100'
+list: '100'
+strana: verso
+sken: 126
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et coustume, et aussi ne doivent point le guet ordinaire que les autres mestiers doivent.
+  cs: |-
+    a poplatků {coustume} a také nejsou povinni držet řádnou noční stráž {guet}, kterou jsou povinna ostatní řemesla {mestiers}.
+- typ: odstavec
+  de: |-
+    20. Item, doivent iceulx foulons de draps à Paris et sont tenus paier par chacun an, au Roy nostre dit seigneur ou à son receveur à Paris, trente quatre solz parisis de rente pour deux estaulx à vendre leurs draps qu'ils ont ès halles de Paris, en la halle des Blancs-Manteaulx, au chevet et joignant les estaulx de tisserans de draps, sanz ce que entre lesdiz deux estaulx et les estaulx desdiz tisserans y ait cloyes, hayon, ne quelque autre closture.
+  cs: |-
+    20. Item, tito pařížští valcháři sukna {foulons de draps} mají a jsou povinni platit každý rok králi, našemu řečenému pánu, nebo jeho výběrčímu v Paříži třicet čtyři pařížských sou {solz parisis} činže za dva krámy {estaulx}, které mají k prodeji svých suken v pařížských tržnicích {halles}, v tržnici Blancs-Manteaux, v jejím čele a hned vedle krámů tkalců sukna {tisserans de draps}, aniž by mezi řečenými dvěma krámy a krámy řečených tkalců byla proutěná přepážka, zástěna nebo jakákoli jiná ohrada.
+- typ: odstavec
+  de: |-
+    21. Item, pevent iceulx foulons de draps, à Paris, drapper, faire tistre et faire faire draps en leurs dits hostels, en gros ou à detail, par chacun jour, fors que au samedy ils ne pevent vendre leursditz draps en leurs hostels, mais pevent iceulx porter vendre en leursdits deux estaulx esdites halles, se bon leur semble.
+  cs: |-
+    21. Item, tito valcháři sukna smějí v Paříži ve svých řečených domech vyrábět sukno, dávat je tkát a dávat je zhotovovat [a prodávat je] ve velkém i v malém každý den, kromě soboty, kdy svá řečená sukna ve svých domech prodávat nesmějí; mohou je však, zlíbí-li se jim, nést k prodeji do svých řečených dvou krámů v řečených tržnicích.
+- typ: odstavec
+  de: |-
+    22. Item, nul foulon ne peut ne doit fouler ne parer draps qui ne soit bien et loyaument foulé et paré, et se aucun en estoit plaintif et il estoit trouvé par lesditz jurez le drap estre mal foulé et paré, ou en icellui avoit aucun autre domaige, cellui qui l'auroit fait ainsy rendroit et restitueroit à la partie son interest et dommaige au dict des jurez, et si l'amenderoit de vint sols parisis à appliquer comme dessus, c'est assavoir les deux parts au Roy et le tiers aux diz jurez.
+  cs: |-
+    22. Item, žádný valchář nesmí ani nemá valchovat ani upravovat sukno jinak než dobře a poctivě vyvalchované a upravené; a kdyby si na to někdo stěžoval a řečení přísežní {jurez} shledali, že sukno je špatně vyvalchované a upravené nebo že je na něm jiná škoda, ten, kdo to tak udělal, nahradí a vrátí straně její újmu a škodu podle výroku přísežných a ještě za to zaplatí pokutu dvaceti pařížských sou k rozdělení jako výše, totiž dvě třetiny králi a třetinu řečeným přísežným.
+- typ: odstavec
+  de: |-
+    23. Item, que nuls foulons ne vendent draps moullez ne tonduz se ilz ne sont tellement moullez que ilz ne se puissent retraire, sur peine de une once d'argent à appliquer comme dessus.
+  cs: |-
+    23. Item, aby žádní valcháři neprodávali sukna namáčená {moullez}[^1] ani postřižená {tonduz}, pokud nejsou namočena tak, aby se už nemohla srazit, pod pokutou jedné unce stříbra k rozdělení jako výše.
+- typ: odstavec
+  de: |-
+    24. Item, se aucun dudit mestier vendant draps à detail est trouvé en faulte de mal aulner, par fraude que il face, il l'amendera de soixante sols parisis, toutes les fois que il en sera reprins, à appliquer comme dessus.
+  cs: |-
+    24. Item, bude-li někdo z řečeného řemesla, kdo prodává sukno v malém, přistižen, že podvodně špatně měří loktem {aulner}, zaplatí za to šedesát pařížských sou pokaždé, když bude přistižen, k rozdělení jako výše.
+- typ: odstavec
+  de: |-
+    25. Item, que nulz dudit mestier ne vendent ne exposent en vente doresnavant draps qui soient cassez de chardon ou de poulye, que iceulx draps ne soient essorillez à l'endroit ou ladicte casseure sera, c'est assavoir que la lisière sera ostée et laissée toute pendant en icellui drap, en autelle longueur comme ladite casseure se comportera, sur peine de quarante sols parisis d'amende à appliquer comme dessus, et de rendre et restituer l'argent qu'ils auront reçeu de l'achecteur et de reprendre le drap.
+  cs: |-
+    25. Item, aby napříště nikdo z řečeného řemesla neprodával ani nevystavoval na prodej sukna protržená štětkou {chardon} nebo napínacím rámem {poulye}[^2], aniž by tato sukna byla v místě, kde je trhlina, označena odtržením okraje {essorillez}, to jest aby tam okraj látky {lisière} byl odtržen a ponechán volně viset ze sukna v takové délce, jakou má trhlina, pod pokutou {amende} čtyřiceti pařížských sou k rozdělení jako výše a s povinností vrátit kupci peníze, které od něho přijali, a vzít sukno zpět.
+- typ: odstavec
+  de: |-
+    26. Item, que nul dudit mestier ne vende ne face faire draps pour vendre qui ne soient de aussy bonne lainne au dernier chief comme au premier, sinon qu'il y ait entre bas ou difference au travers du drap qui se puisse de legier apercevoir, et se aucuns ne sont trouvez, ils seront mis en deux pièces par l'endroit desdictes raies et eslisez au long, et si paiera cellui qui l'aura fait vint sols parisis à appliquer comme dessus, c'est assavoir les deux parts au Roy et le tiers aux jurez.
+  cs: |-
+    26. Item, aby nikdo z řečeného řemesla neprodával ani nedával zhotovovat na prodej sukna, která nejsou na posledním konci z tak dobré vlny jako na prvním, ledaže je napříč suknem předěl {entre bas} nebo rozdíl, který lze snadno postřehnout; a kdyby se takové [předěly] nenašly, budou [sukna] v místě řečených pruhů rozdělena na dva kusy a podél odříznut okraj {eslisez}, a kdo to udělal, zaplatí dvacet pařížských sou k rozdělení jako výše, totiž dvě třetiny králi a třetinu přísežným.
+- typ: odstavec
+  de: |-
+    27. Item, si en l'hostel d'ancien dudit mestier sont trouvez draps rayez d'estrange tresme, iceulx draps seront eslisez à l'endroit de la raye, et si l'amendera
+  cs: |-
+    27. Item, najdou-li se v domě některého[^3] z řečeného řemesla sukna s pruhy z cizího útku {tresme}, budou tato sukna v místě pruhu zbavena okraje a [provinilec] zaplatí
+poznamky:
+- n: 1
+  text: 'Moullez (mouillés) – sukna namáčená (dekatovaná), aby se předem srazila a po prodeji se už nesrážela; zákaz míří na prodej sukna, které by se po namočení ještě sráželo.'
+- n: 2
+  text: 'Chardon – štětka (soukenická štětka, vochle z plodenství štětky soukenické), jíž se na suknu vyčesával vlas; poulie – napínací rám, na němž se sukno po valchování napínalo. Obojím mohlo být sukno protrženo. Odtržený, volně visící okraj měl kupce na vadu upozornit.'
+- n: 3
+  text: 'Tisk má „d''ancien“, patrně tisková chyba za „d''aucun“ (některého); překládáno podle smyslu.'

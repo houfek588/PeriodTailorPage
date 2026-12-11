@@ -1,0 +1,67 @@
+id: '297'
+list: '297'
+strana: recto
+sken: 323
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    une bonne partie des succès obtenus par les pompes et carrousels qui font l'admiration des étrangers.
+  cs: |-
+    velkou zásluhu na úspěchu slavností a karuselů {carrousels}, jež budí obdiv cizinců.
+- typ: odstavec
+  de: |-
+    De nos jours, l'industrie parisienne des fleurs et plumes a pris un essor considérable; elle reçoit une énorme quantité de plumes d'autruches et d'oiseaux exotiques; elle est parvenue à un art merveilleux dans l'imitation des fleurs. Son commerce se chiffre annuellement par une somme de près de vingt-cinq millions et emploie vingt-cinq mille ouvrières.
+  cs: |-
+    V naší době zaznamenal pařížský průmysl umělých květin a peří značný rozmach; zpracovává obrovské množství pštrosích per a per exotických ptáků a v napodobování květin dosáhl podivuhodného umění. Jeho obrat činí ročně téměř dvacet pět milionů [franků] a zaměstnává dvacet pět tisíc dělnic.
+- typ: odstavec
+  de: |-
+    Les plumassiers donnent 1,500 livres pour obtenir l'union des offices de leurs jurés en 1692. On ne les voit plus dans les autres actes des offices suivants. Le tableau dressé par Savary vers 1750 porte à 24 maîtres plumassiers cette petite industrie, puis, à la réorganisation de 1776, les plumassières forment avec les faiseuses et marchandes de modes une communauté avec maîtrise de 300 livres. Le gracieux jeton de la commmunauté fut frappé à cette occasion.
+  cs: |-
+    Roku 1692 dávají péřníci {plumassiers} 1 500 liber {livres}, aby dosáhli spojení úřadů svých přísežných {offices de leurs jurés} s cechem. V aktech o dalších, pozdějších úřadech se už neobjevují. Přehled, který kolem roku 1750 sestavil Savary, uvádí v tomto drobném odvětví 24 mistrů péřníků; při reorganizaci roku 1776 pak péřnice {plumassières} tvoří spolu s výrobkyněmi a obchodnicemi módního zboží {faiseuses et marchandes de modes} jeden cech {communauté} s mistrovským poplatkem {maîtrise} 300 liber. Při té příležitosti byl ražen půvabný cechovní žeton {jeton}.[^1]
+- typ: odstavec
+  de: Collections de la Ville et de la Monnaie.
+  cs: Sbírky města [Paříže] a Mincovny.
+- typ: nadpis
+  uroven: 2
+  de: I. 1599, juillet.
+  cs: I. 1599, červenec.
+- typ: odstavec
+  de: Lettres patentes de Henri IV confirmant les statuts des plumassiers en 26 articles.
+  cs: Patentní listina {Lettres patentes} Jindřicha IV., která potvrzuje stanovy {statuts} péřníků o 26 článcích.
+- typ: odstavec
+  de: Coll. Lamoignon, t. X, fol. 83(1).
+  cs: Coll. Lamoignon, t. X, fol. 83(1).
+- typ: odstavec
+  de: |-
+    Henry, par la grace de Dieu, Roy de France..... voulons et Nous plaist que lesdits marchans maistres plumassiers, bouquetiers(2) et enjoliveurs de nostredite Ville de Paris joyssent des privilleiges, statuz et ordonnances qui ensuivent :
+  cs: |-
+    Jindřich, z Boží milosti král Francie… chceme a líbí se Nám, aby řečení mistři obchodníci péřníci {marchans maistres plumassiers}, kytkáři {bouquetiers}(2) a zdobníci {enjoliveurs}[^2] našeho řečeného města Paříže požívali výsad, stanov a nařízení, které následují:
+- typ: odstavec
+  de: |-
+    1. Que tous marchans maistres plumassiers, bouquetiers et enjoliveurs qui Nous ont payé la finance et exercent à present le faict de ladite marchandise en ceste Ville de Paris et faulxbourgs d'icelle, seront reçeuz et passez maistres(3).
+  cs: |-
+    1. Že všichni mistři obchodníci péřníci, kytkáři a zdobníci, kteří Nám zaplatili poplatek {finance} a nyní provozují tento obchod v tomto městě Paříži a na jeho předměstích, budou přijati a uznáni za mistry(3).
+- typ: odstavec
+  de: |-
+    (1) D'après une mention insérée dans les statuts de 1659, qui suivent, ce premier texte a été enregistré non au Parlement mais au Châtelet, le 8 mars 1601. La Collection Lamoignon le donne d'après les archives de la communauté. Il manque dans la table de Blanchard et dans les registres du Parlement.
+  cs: |-
+    (1) Podle zmínky ve stanovách z roku 1659, které následují, nebyl tento první text zapsán u parlamentu, ale v Châteletu, 8. března 1601. Sbírka Lamoignon jej uvádí podle archivu cechu. V Blanchardově soupisu ani v rejstřících parlamentu není.
+- typ: odstavec
+  de: (2) Les premiers statuts sont du 21 août 1677.
+  cs: (2) První stanovy [kytkářů] jsou z 21. srpna 1677.
+- typ: odstavec
+  de: |-
+    (3) 2. L'aspirant fera six ans d'apprentissage; «fera chef-d'œuvre de la valeur de deux escus et donnera à la boete de Saint Georges deux escus, au lieu de faire festins et banquets».
+  cs: |-
+    (3) 2. Uchazeč se bude učit {apprentissage} šest let; „zhotoví mistrovský kus {chef-d'œuvre} v hodnotě dvou écu {escus} a dá do pokladnice svatého Jiří {boete de Saint Georges} dva écu místo pořádání hostin a banketů“.
+- typ: odstavec
+  de: 3. Les maîtres n'auront qu'un apprenti à la fois, sauf la dernière année.
+  cs: 3. Mistři smějí mít najednou jen jednoho učně {apprenti}, s výjimkou posledního roku [jeho učení].
+poznamky:
+- n: 1
+  text: 'Pod textem je v tisku vyobrazen cechovní žeton (bez samostatného výřezu v edici), lícem a rubem. Líc: korunovaný oválný štít se třemi liliemi (francouzský královský znak) v rozvilinové kartuši na podstavci, po stranách vavřínové ratolesti, glóbus a trofeje (prapory, kopí); pod tím letopočet 1777. Rub: opis COMMUNAUTÉ DES Mdes DE MODES – PLUMASSIÈRES – FLEURISTES („Cech obchodnic módním zbožím, péřnic a květinářek“), na pásce L''ART EMBELLIT LA NATURE („Umění krášlí přírodu“); uprostřed tři putti s květinovým věncem, košem květin a péřovým kloboukem, v exergu CRÉÉE EN 1776 („zřízen roku 1776“; poslední číslice je v rytině nezřetelná). Popisek: Collections de la Ville et de la Monnaie. Slovo „commmunauté“ (se třemi m) v posledním odstavci je tisková chyba předlohy, ponechána.'
+- n: 2
+  text: 'Bouquetiers – výrobci kytic a věnečků (z peří, umělých i živých květin); enjoliveurs – „zkrášlovači“, kteří chocholy a kytice zdobili zlatem, stříbrem, hedvábím a perlami.'

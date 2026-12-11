@@ -1,0 +1,64 @@
+id: '299'
+list: '299'
+strana: recto
+sken: 325
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    18. Item, deffenses seront faictes à toutes personnes, de quelque qualité et condition qu'elles soient, de ne faire ni faire faire enjoliver ne contreporter, par la Ville et faulxbourgs d'icelle, quelques estoffes que ce soit, panaches ne bouquets, qui concernent ledit mestier de plumassier, à peine de confiscation et de l'amende applicable comme dessus.
+  cs: |-
+    18. Item, všem osobám, ať jsou jakéhokoli stavu a postavení, bude zakázáno dělat nebo dávat dělat, zdobit nebo roznášet na prodej {contreporter}[^1] po městě a jeho předměstích jakékoli materiály {estoffes}, chocholy {panaches} či kytice {bouquets}, které se týkají řečeného péřnického řemesla {mestier de plumassier}, pod trestem konfiskace a pokuty {amende}, s naložením jako výše.
+- typ: odstavec
+  de: |-
+    19. Item, deffenses seront faictes à toutes personnes dudit mestier de contreporter ny faire contreporter aucune marchandise d'icelluy, soit au Palais ou chez chappeliers, hostelliers ny en autre lieu que ce soit, tant en ladicte Ville que faulxbourgs d'icelle, à peine de confiscation et de l'amende applicable comme dessus, ni mesme faire transporter aucunes marchandises à foires, qu'elles ne soient visitées par les jurez.
+  cs: |-
+    19. Item, všem osobám řečeného řemesla bude zakázáno roznášet nebo dávat roznášet na prodej jakékoli jeho zboží, ať v Paláci {Palais},[^2] nebo u kloboučníků {chappeliers}, hostinských či na jakémkoli jiném místě, jak ve městě, tak na jeho předměstích, pod trestem konfiskace a pokuty, s naložením jako výše; a také dávat vozit jakékoli zboží na trhy, pokud je neprohlédnou přísežní {jurez}.
+- typ: odstavec
+  de: |-
+    20. Item, les maistres dudit mestier ne pourront tenir que une bouticque ouverte servant audit mestier.
+  cs: |-
+    20. Item, mistři řečeného řemesla smějí mít jen jeden otevřený krám sloužící řečenému řemeslu.
+- typ: odstavec
+  de: |-
+    21. Item, si quelqu'un dudit mestier se veult retirer en chambre, ne pourra y travailler sans estre maistre, auquel lieu il pourra faire apprenty, si bon luy semble, estant reçeu maistre audit mestier, comme dessus est dit.
+  cs: |-
+    21. Item, chce-li se někdo z řečeného řemesla uchýlit k práci v komoře {en chambre}, nesmí tam pracovat, není-li mistrem; na tom místě smí, uzná-li za dobré, vyučit učně {apprenty}, je-li v řečeném řemesle přijat za mistra, jak je řečeno výše.
+- typ: odstavec
+  de: |-
+    22. Item, ne pourront les maistres dudit mestier tenir femmes ni filles en apprentissage ny mesme pour apprendre icelluy, si ce ne sont leurs enfans, à peine de l'amende applicable comme dessus.
+  cs: |-
+    22. Item, mistři řečeného řemesla nesmějí mít v učení {apprentissage} ženy ani dívky, ba ani je mu [jinak] učit, ledaže jde o jejich vlastní děti, pod pokutou s naložením jako výše.
+- typ: odstavec
+  de: |-
+    23. Item, les serviteurs dudit mestier qui sont de present travaillans en icelluy, serviront leurs maistres le temps porté cy dessus, sauf à eux à precompter le temps qu'ils ont commencé à servir leursdits maistres.
+  cs: |-
+    23. Item, čeledíni {serviteurs} řečeného řemesla, kteří v něm nyní pracují, budou sloužit svým mistrům po dobu výše stanovenou, přičemž si mohou započítat dobu, po kterou již řečeným mistrům slouží.
+- typ: odstavec
+  de: |-
+    24. Item, les apprentifs qui sont dès à present audit mestier seront et demeureront obligez le temps porté cy dessus, sauf touteffois à deduire le temps qu'ils sont obligés auxdits maistres.
+  cs: |-
+    24. Item, učni {apprentifs}, kteří jsou již nyní v řečeném řemesle, budou a zůstanou zavázáni po dobu výše stanovenou, s tím však, že se odečte doba, po kterou jsou již řečeným mistrům zavázáni.
+- typ: odstavec
+  de: |-
+    25. Item, pour la conservation dudit mestier seront esleuz deux gardes dudit mestier, desquels en sera changé ung d'année en année; et se fera ladicte eslection le jour de Saint Georges, par la pluralité des voix dudit mestier.
+  cs: |-
+    25. Item, k zachování řečeného řemesla budou zvoleni dva strážci {gardes} řečeného řemesla, z nichž se každý rok jeden vymění; a řečená volba se bude konat v den svatého Jiří většinou hlasů řečeného řemesla.
+- typ: odstavec
+  de: |-
+    26. Item, que pour la conservation dudit mestier seront tenuz tous les maistres d'iceluy mestier, maistres et maistresses, plumassiers, bouquetiers et enjoliveurs de nostredicte Ville de Paris, advertir les gardes d'iceluy des malversations qui se pourront commectre audit mestier, à peine de l'amende applicable comme dessus.
+  cs: |-
+    26. Item, že k zachování řečeného řemesla budou všichni mistři tohoto řemesla, mistři i mistrové, péřníci {plumassiers}, kytkáři {bouquetiers} a zdobníci {enjoliveurs} našeho řečeného města Paříže, povinni oznamovat jeho strážcům nepoctivosti, které by se v řečeném řemesle mohly páchat, pod pokutou s naložením jako výše.
+- typ: odstavec
+  de: |-
+    Donnons en mandement que de ceste nostre presente erection, creation et establissement dudit mestier juré du marchand maistre plumassier, bouquetier et enjoliveur en nostredite Ville de Paris, et de tout le contenu cy-dessus, ils fassent, souffrent et laissent lesdits supplians et leurs successeurs jouir et user plainement..... Donné à Blois, au mois de juillet, l'an de grace mil cinq cens quatre vingt dix neuf.
+  cs: |-
+    Přikazujeme, aby tohoto našeho zřízení, ustavení a založení řečeného přísežného řemesla {mestier juré}[^3] mistra obchodníka péřníka, kytkáře a zdobníka v našem řečeném městě Paříži i všeho výše obsaženého dali, dopustili a ponechali řečeným prosebníkům a jejich nástupcům plně požívat a užívat… Dáno v Blois v měsíci červenci léta Páně tisícího pětistého devadesátého devátého.
+poznamky:
+- n: 1
+  text: 'Contreporter (colporter): roznášet zboží a podomně je prodávat mimo krám a trh.'
+- n: 2
+  text: 'Palais = justiční palác na ostrově Cité, v jehož galeriích byly kramářské krámky s módním a luxusním zbožím.'
+- n: 3
+  text: 'Mestier juré („přísežné řemeslo“): řemeslo s vlastními stanovami a přísežnými, kteří na ně dohlížejí, na rozdíl od řemesel volných.'

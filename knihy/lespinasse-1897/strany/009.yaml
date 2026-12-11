@@ -1,0 +1,61 @@
+id: 009
+list: '9'
+strana: recto
+sken: 35
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: II. 1300, mars.
+  cs: II. 1300, březen.
+- typ: odstavec
+  de: |-
+    Lettres du prévôt de Paris accordant aux ouvrières d'aumônières sarrasinoises des statuts en 14 articles.
+  cs: |-
+    List pařížského prévôta {prévôt de Paris}, kterým uděluje výrobkyním saracénských almužnic {ouvrières d'aumônières sarrasinoises} stanovy o 14 článcích.[^2]
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 3 v°. — Ms. Lamare, fr. 11709, fol. 3. Coll. Lamoignon, t. I, fol. 317.
+  cs: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 3 v°. — Ms. Lamare, fr. 11709, fol. 3. Coll. Lamoignon, t. I, fol. 317.
+- typ: odstavec
+  de: |-
+    C'est l'ordenance, l'acort et l'establissement que les personnes ci dessouz nommées, mestresses et ovrières de la Ville de Paris de faire aumosnières sarrazinoises conjointement ensambles, sans division, por elles, en leurs nons et ou non de toute la communauté des mestresses ouvrières de la Ville de Paris et de la Chastellerie, de faire aumosnières ou bourses sarrazinoises por le conmum profit de elles, de leur mestier, des apartenances et appendances de nostre Seingneur le Roy et de touz marcheans ont faite, ordené et acordé entre elles, de l'auctorité de nous, Guillaume Thibout, garde de la prevosté de Paris, en la presence de Huitace d'Orliens et de Estienne de Maante, nos clers jurez, ausquiex nous adjoustons plenière foy en ce cas et en greigneur, et specialement de nostre commandement de nous envoiez pour ce faire, en la fourme et en la manière qu'il est ci-dedenz escript et devisé par les articles qui ci-après s'ensuivent.
+  cs: |-
+    Toto je řád, úmluva a ustanovení, které níže jmenované osoby, mistrové {mestresses} a dělnice města Paříže zhotovující saracénské almužnice {aumosnières sarrazinoises}, společně a nerozdílně za sebe, svým jménem i jménem celé obce {communauté} mistrových-dělnic města Paříže a jeho kastelánství {Chastellerie}, které zhotovují saracénské almužnice či měšce {bourses}, ku společnému prospěchu svému i svého řemesla {mestier}, k prospěchu práv a příslušenství našeho pána krále i všech kupců učinily, nařídily a mezi sebou ujednaly z pravomoci nás, Guillauma Thibout, správce pařížského prévôtství {garde de la prevosté de Paris}, v přítomnosti Huitace d'Orliens a Estienna de Maante, našich přísežných písařů {clers jurez}, jimž v této věci i ve věcech větších plně důvěřujeme a kteří byli k tomu zvlášť vysláni z našeho rozkazu, ve formě a způsobem, jak je dále zapsáno a rozvrženo v článcích, které následují.
+- typ: odstavec
+  de: |-
+    Premièrement, Agnès de Messons, Jehanne de Versailles (1).....
+  cs: |-
+    Nejprve Agnès de Messons, Jehanne de Versailles (1).....
+- typ: odstavec
+  de: |-
+    1. Et est assavoir que nulles des mestresses ne ouvrières d'aumosnières ou de bourses sarrazinoises dessus dites ne pueent estre mestresses oudit mestier jusques à tant que elle ait esté un an et un jor à lui, puis que elle aura fet son terme, pour ce que elle soit plus soutile de son mestier garder et fère.
+  cs: |-
+    1. Je třeba vědět, že žádná z výše řečených mistrových ani dělnic saracénských almužnic či měšců se nemůže stát v řečeném řemesle mistrovou, dokud po vykonání své učební doby {terme} nebude rok a den pracovat sama za sebe[^1], aby byla ve vedení a provozování svého řemesla zručnější.
+- typ: odstavec
+  de: |-
+    2. Item, nules mestresses de ce mestier ne pueent ne ne doivent prandre nules aprantices en leur mestier à moins de sis ans et por quatre livres parisis, ou à huit anz et por quarente sols parisis, ou à dis anz sanz argent, fors que plus argent en pueent prandre, mais les années ne pueent amenuisier.
+  cs: |-
+    2. Item, žádná mistrová tohoto řemesla nesmí a nemá brát do svého řemesla učnice {aprantices} na méně než šest let a za čtyři libry pařížské {livres parisis}, nebo na osm let a za čtyřicet sou pařížských {sols parisis}, nebo na deset let bez peněz; peněz si smí vzít více, ale počet let zkrátit nesmí.
+- typ: odstavec
+  de: |-
+    3. Item, que nule mestresse ne ouvrière de ce mestier ne pueent prandre ne avoir que deus aprantices ensambles, ne prendre en nule autre tant que leur terme soit fait et acompli.
+  cs: |-
+    3. Item, žádná mistrová ani dělnice tohoto řemesla nesmí brát ani mít víc než dvě učnice zároveň a nesmí přijmout žádnou další, dokud jejich učební doba nebude vykonána a dokončena.
+- typ: odstavec
+  de: |-
+    4. Item, se il avenoit que nules mestresses ne ouvrières prissent aprentices par fraude ou par barat pour aprendre oudit mestier fors que au droit de l'ordenance dessus dite, ne pour vendre, ne pour estrangier d'entour lui devant que elle ait fait son terme, elle ne le puet faire, se par mort, par povreté ou par essoine n'estoit, et sus peine de l'amende et de perdre l'aprentice.
+  cs: |-
+    4. Item, kdyby se stalo, že by některá mistrová nebo dělnice brala učnice podvodně nebo lstí, aby je řemeslu učila jinak než podle práva výše řečeného řádu, nebo aby je prodala či od sebe odstrčila dříve, než učnice vykoná svou učební dobu, nesmí tak činit, leda by to bylo pro smrt, chudobu nebo zákonnou překážku {essoine}, a to pod pokutou {amende} a pod ztrátou učnice.
+- typ: odstavec
+  de: (1) Suivent les noms de 124 femmes, ouvrières en soie.
+  cs: (1) Následují jména 124 žen, dělnic v hedvábí.
+poznamky:
+- n: 1
+  text: |-
+    „Un an et un jor à lui“ – doslova „rok a den u něho (u řemesla)“; míněna je patrně roční praxe po vyučení, než může dělnice sama vést dílnu jako mistrová.
+- n: 2
+  text: |-
+    Listina je na s. 10 datována „léta Páně 1299, v měsíci březnu“; Lespinasse ji v nadpise uvádí jako březen 1300, protože rok se v Paříži tehdy počítal od Velikonoc (tzv. velikonoční styl) a březen 1299 tehdejšího počítání odpovídá březnu 1300 dnešního.

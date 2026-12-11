@@ -1,0 +1,67 @@
+id: '389'
+list: '389'
+strana: recto
+sken: 415
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ou de bazenne, ou de tous autres cuyrs bons et loyaulx dudit mestier, et qu'elles soient ouvrées de bonne soye fine et d'or ou d'argent, ou toutes plaines sans ouvraiges, sans y mettre or de bassin ou ladite soye de capiton, ne meler fil avecques soye en tous les ouvraiges cy-dessus declairez, sur la peine que dessus.
+  cs: |-
+    nebo z bazény {bazenne}, nebo z jakýchkoli jiných dobrých a poctivých kůží řečeného řemesla {mestier}, a ať jsou zdobeny dobrým jemným hedvábím {soye} a zlatem nebo stříbrem, anebo zcela hladké bez zdobení {ouvraiges}, aniž by se na ně dávalo kotlové zlato {or de bassin} nebo řečené odpadové hedvábí {soye de capiton} a aniž by se ve všech výše uvedených výrobcích mísila nit s hedvábím, pod výše uvedeným trestem.
+- typ: odstavec
+  de: |-
+    4. Item, que lesdits bauldriers, esquerots, esquarcelles, barjolettes et tassetes soient doublés de bon cuyr souffisant et cousues de bon fil à deux chefs, sur la peine que dessus.
+  cs: |-
+    4. Dále, řečené bandalíry {bauldriers}, šerpy {esquerots}[^1], tobolky {esquarcelles}, barjolety {barjolettes} a tašky {tassetes} ať jsou podšity dobrou, dostatečnou kůží a sešity dobrou dvojitou nití {fil à deux chefs}, pod výše uvedeným trestem.
+- typ: odstavec
+  de: |-
+    5. Item, que chacun ne puisse faire ne vendre seinct à bander arbaleste que la sangle ne soit faite de fin chanvre et tissue à double fil et doublé d'ouate, couvert de bon cuyr souffisant de cordouan, de basenne ou marocquin corroyé ou de megeys, cousu à deux chefs et ferré de fer; et qui autrement le fera, il paiera ladite amende.
+  cs: |-
+    5. Dále, ať nikdo nesmí dělat ani prodávat pás k napínání kuše {seinct à bander arbaleste}[^2], jehož popruh {sangle} by nebyl zhotoven z jemného konopí, tkán dvojitou nití a podložen vatou {ouate}, potažen dobrou, dostatečnou kůží z kordovánu {cordouan}, bazény nebo vyčiněného marokénu {marocquin corroyé} nebo z jirchy {megeys}[^3], sešit dvojitou nití a okován železem; a kdo to udělá jinak, zaplatí řečenou pokutu {amende}.
+- typ: odstavec
+  de: |-
+    6. Item, que aucun maistre dudit mestier ne puisse avoir que deux apprentis et ne les puisse prendre chacun à moins de trois ans, sur peine que dessus.
+  cs: |-
+    6. Dále, ať žádný mistr řečeného řemesla nesmí mít víc než dva učně {apprentis} a nesmí žádného z nich přijmout na méně než tři roky, pod výše uvedeným trestem.
+- typ: odstavec
+  de: |-
+    7. Item, que aucun ne puisse doresnavant besongner ne tenir ouvrouer dudit mestier en ladite Ville de Paris, s'il n'a esté apprentiz oudit mestier ledit tems de trois ans et qu'il ait fait chef d'euvre oudit mestier; c'est assavoir, une esquarcelle ouvrée de soye fine de toutes sortes d'ouvraiges (1), ung bauldrier ou ung seinct à toute sa tassette, aussy ouvrée de soye fine de toutes sortes d'ouvraiges, et ung seinct d'arbalestre couvert de cuyr de cordouan aussi ouvré de soye de toutes sortes d'ouvraiges; lequel chef d'euvre, après ce qu'il sera par eulx visité assavoir s'il sera bien et deuement fait, et de ce qu'ils trouveront en feront leur rapport en la Chambre du procureur du Roy, ainsy que ont accoustumé faire les jurés des autres mestiers de ladite ville.
+  cs: |-
+    7. Dále, ať nikdo napříště nesmí pracovat ani mít dílnu {ouvrouer} řečeného řemesla v řečeném městě Paříži, nebyl-li v řečeném řemesle učněm po řečenou dobu tří let a nezhotovil-li v řečeném řemesle mistrovský kus {chef d'euvre}; totiž tobolku zdobenou jemným hedvábím se všemi druhy zdobení (1), bandalír nebo pas {seinct} i s jeho taškou {tassette}, rovněž zdobený jemným hedvábím se všemi druhy zdobení, a kušový pás {seinct d'arbalestre} potažený kordovánskou kůží, rovněž zdobený hedvábím se všemi druhy zdobení; kterýžto mistrovský kus [přísežní] prohlédnou {visité}, zda je dobře a řádně udělán, a o tom, co shledají, podají zprávu v kanceláři {Chambre} královského prokurátora {procureur du Roy}, jak to obvykle činí přísežní {jurés} jiných řemesel řečeného města.
+- typ: odstavec
+  de: |-
+    8. Item, que tous ceulx qui par lesdits jurés seront trouvés estre experts et suffisans comme ouvriers dudit mestier seront reçeus en la maistrise dudit mestier, en payant par eux quarente solz parisis, c'est assavoir la moictié au Roy et l'autre moictié auxdits jurés.
+  cs: |-
+    8. Dále, všichni, které řečení přísežní shledají zkušenými a způsobilými jako řemeslníky {ouvriers} řečeného řemesla, budou přijati k mistrovskému právu {maistrise} řečeného řemesla, zaplatí-li čtyřicet pařížských sou {solz parisis}, totiž polovinu králi a druhou polovinu řečeným přísežným.
+- typ: odstavec
+  de: |-
+    9. Item, que les enfens des maistres dudit mestier, qui auront apprins ledit mestier ès hostels de leurs pères ou d'aucuns des maistres dudit mestier, seront reçeus en la franchise dudit mestier sans faire aucun chef d'euvre dudit mestier, pourveu qu'ils soient rapportez estre ouvriers souffisans par lesdits jurés, et en payant par eulx vingt solz parisis à appliquer comme dessus.
+  cs: |-
+    9. Dále, synové mistrů řečeného řemesla, kteří se řečenému řemeslu vyučí v domech svých otců nebo některého z mistrů řečeného řemesla, budou přijati ke svobodě {franchise} řečeného řemesla, aniž by zhotovovali mistrovský kus řečeného řemesla, pokud je řečení přísežní ohlásí jako způsobilé řemeslníky a zaplatí-li dvacet pařížských sou, které se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    10. Item, que les femmes vefves desdits maistres, durant leur vefvage, pourront tenir leur ouvrouer dudit mestier en cestedite Ville de Paris, sans ce qu'elles puissent faire aucun apprentiz fors ceulx qui leur demoureront au temps du trespaz de leursdits maris.
+  cs: |-
+    10. Dále, vdovy po řečených mistrech smějí po dobu svého vdovství držet svou dílnu řečeného řemesla v tomto řečeném městě Paříži, nesmějí však přijímat žádné učně kromě těch, kteří jim zůstanou v době úmrtí jejich řečených manželů.
+- typ: odstavec
+  de: |-
+    11. Item, que aucun des maistres dudit mestier ne puissent fortraire ne bailler à besongner à aprentiz ou serviteurs allouez d'autres maistres dudit mestier
+  cs: |-
+    11. Dále, ať žádný z mistrů řečeného řemesla nesmí přetahovat {fortraire} učně nebo najaté pomocníky {serviteurs allouez}[^4] jiných mistrů řečeného řemesla ani jim dávat práci
+- typ: odstavec
+  de: (1) Ici et à l'art. 3, le mot «ouvraiges» doit indiquer une découpure ou une boiserie.
+  cs: (1) Zde i v čl. 3 má slovo „ouvraiges“ označovat výřezovou práci nebo řezbu[^5].
+poznamky:
+- n: 1
+  text: Esquerots – tentýž nejistý výraz jako „esquertz“ na s. 387; překlad „šerpy“ je pracovní.
+- n: 2
+  text: Pás k napínání kuše – široký pás kušiníka s hákem; kušiník při napínání šlápl do třmenu kuše a hákem na pásu přitáhl tětivu, proto pás musel být pevně tkaný, podložený a okovaný.
+- n: 3
+  text: Mégis (megeys) – jircha, kůže činěná kamencem (bílá, měkká); marocquin corroyé – marokén dále upravený (vyčiněný a promaštěný) koželuhem-řemenářem.
+- n: 4
+  text: Alloué – najatý pomocník, který pracoval u mistra na základě smlouvy, ale nebyl řádným učněm; přetahování cizích učňů a pomocníků stanovy běžně zakazovaly.
+- n: 5
+  text: V tisku „boiserie“ (dřevěné obložení, řezba); možná tisková chyba za „broderie“ (výšivka), což by u hedvábné práce dávalo lepší smysl.

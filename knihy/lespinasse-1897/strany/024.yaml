@@ -1,0 +1,63 @@
+id: '024'
+list: '24'
+strana: verso
+sken: 50
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et de non seeler le demourant comme non loyal, et de soixante sols parisis d'amende à applicquer comme dessus.
+  cs: |-
+    a nezapečetění zbytku jako nepoctivého, a pod pokutou {amende} šedesáti pařížských sou {sols parisis}, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    9. Item, et se ez soyes est trové aulcune malfaçon en tixerie ou façon d'ouvrier et que par la faulte dudit ouvrier ledit ouvrage soyt trouvé de façon differente et moings frappée d'un costé que l'aultre, l'ouvrier l'amendera de troys sols parisis, à appliquer les deus pars au Roy et le tiers ausdis jurez, et ce nonobstant lesditz ouvrages seront coppez et mis hors de ply de marchant, et avecques ce ne seront seellez si la faulte le requiert et il est trouvé que faire se doyt par justice; et à icelle fin seront adportez et mis en justice iceulx ouvrages par les jurez et gardes dudict mestier qui en feront leur rapport.
+  cs: |-
+    9. Item, nalezne-li se v tkaninách {soyes} nějaká vada v tkaní nebo v dělnickém zpracování a shledá-li se, že výrobek je vinou dělníka {ouvrier} zpracován nestejně a na jedné straně méně hustě protlučen {moings frappée}[^1] než na druhé, zaplatí dělník pokutu tří pařížských sou, z čehož dvě třetiny připadnou králi a třetina řečeným přísežným {jurez}; a bez ohledu na to budou takové výrobky rozstříhány a vyřazeny z kupeckého zboží {mis hors de ply de marchant},[^2] a navíc nebudou zapečetěny, bude-li to provinění vyžadovat a shledá-li soud, že se tak má stát; a za tím účelem je přísežní a strážci {gardes} řemesla {mestier} přinesou a předloží soudu a podají o nich zprávu.
+- typ: odstavec
+  de: |-
+    10. Item, et affin que lesdites faultes puissent estre plus evidemment apperçeues et que aulcun ne s'en puisse excuser, chascun maistre sera tenu d'avoir sa marque les unes differentes des aultres, dont le patron sera devers les jurez; laquelle marque ilz seront tenuz mectre au bas de leurs ouvraiges et de ceulx qu'ils mectront en besongne, pour pugnir les deffaillans selon l'exigence des cas et de non seeller et de mectre hors de ply les sayes qui seront trouvées non marquées ou deffectueuses en marque.
+  cs: |-
+    10. Item, aby se řečená provinění dala zřetelněji poznat a nikdo se nemohl vymlouvat, je každý mistr {maistre} povinen mít svou značku {marque}, odlišnou od značek ostatních, jejíž vzor {patron} budou mít u sebe přísežní; tuto značku jsou povinni dávat na spodní konec svých výrobků i těch, které dají zhotovit jiným, aby bylo možné potrestat provinilce podle povahy případu a nezapečetit a vyřadit ze zboží sajety {sayes}, které budou shledány neoznačené nebo s vadnou značkou.
+- typ: odstavec
+  de: |-
+    11. Item, et ne pourra aucun ouvrier dudict mestier prendre la marque d'autre ouvrier et ne marquera de divers seings ne marques, sur peine de dix livres parisis d'amende, à appliquer les huit livres au Roy et les quarante sols aux jurez.
+  cs: |-
+    11. Item, žádný dělník řemesla nesmí užívat značku jiného dělníka ani značit různými znameními či značkami, pod pokutou deseti pařížských liber {livres parisis}, z čehož osm liber připadne králi a čtyřicet sou přísežným.
+- typ: odstavec
+  de: |-
+    12. Item, et ne pourra aucun de quelque estat et condicion qu'il soit, achecter fil hors du marchié ad ce ordené, c'est assavoir, au lieu et place de la Croix Neufve, près Saint-Eustace, affin que chascun ouvrier en son endroict en peust avoir et soy fournir, sur peyne de LX sols parisis d'amende à prendre et lever sur ceulx qui seront trouvez faisans le contraire, à applicquer comme dessus (1).
+  cs: |-
+    12. Item, nikdo, ať je jakéhokoli stavu a postavení, nesmí kupovat přízi {fil} jinde než na trhu k tomu určeném, totiž na místě a prostranství u Nového kříže {Croix Neufve} poblíž kostela Saint-Eustache, aby si jí každý dělník mohl za svůj díl opatřit a zásobit se, pod pokutou šedesáti pařížských sou, kterou je třeba vybrat a vymoci na těch, kdo budou přistiženi, že činí opak, rozdělenou jako výše (1).
+- typ: odstavec
+  de: |-
+    19. Item, seront tenus les conroyeurs de sayes (2) conroyer les sayes à feu competant et eaue chaude raisonnablement, et selon qu'elles le desireront; et se par deffaut de ce lesdis ouvrages en valent moings, lesdis conroyeurs seront tenus reparer la faulte et l'amende par justice, selon l'exigence du cas.
+  cs: |-
+    19. Item, úpravci sajet {conroyeurs de sayes} (2) jsou povinni upravovat sajety při přiměřeném ohni a v přiměřeně horké vodě, podle toho, co budou vyžadovat; a budou-li mít řečené výrobky z toho důvodu menší cenu, jsou řečení úpravci povinni škodu nahradit a zaplatit pokutu podle rozhodnutí soudu, podle povahy případu.
+- typ: odstavec
+  de: |-
+    20. Item, que tous taincturiers qui teindront lesdites sayes seront tenus doresenavant taindre lesdites sayes bien et loyaulment et de bonnes taintures et souffisans, sur peine de reparer le dommage et d'estre pugnis de la faulte.
+  cs: |-
+    20. Item, všichni barvíři {taincturiers}, kteří budou řečené sajety barvit, jsou povinni napříště je barvit dobře a poctivě a dobrými a dostatečnými barvivy, pod trestem náhrady škody a potrestání za provinění.
+- typ: odstavec
+  de: |-
+    21. Item, que toutes les sayes faites en ceste Ville de Paris, qui seront trouvées
+  cs: |-
+    21. Item, všechny sajety zhotovené v tomto Městě Paříži, které budou shledány
+- typ: odstavec
+  de: |-
+    (1) 13, 14, 15. Défense d'envoyer au-devant des arrivages de marchandises; d'acheter avant que les maîtres ne soient fournis; d'amener dans Paris des sayettes qui ne soient visitées. 16, 17. Les conroyeurs de sayettes les répareront pour le mieux; ils mettront les défauts en évidence. 18. Ils poseront deux enseignes à chaque bout de la pièce.
+  cs: |-
+    (1) 13, 14, 15. Zákaz posílat [nákupčí] naproti přivážanému zboží; nakupovat dříve, než se zásobí mistři; přivážet do Paříže sajety {sayettes}, které nebyly prohlédnuty. 16, 17. Úpravci sajet je co nejlépe opraví; vady dají najevo. 18. Na každý konec kusu umístí dvě značky {enseignes}.
+- typ: odstavec
+  de: |-
+    (2) Apprêteurs d'étoffes. Les conroyeurs s'appliquaient aux tissus comme aux cuirs. Les sayettes où il entrait des laines étaient dégraissées et tondues, ainsi que les draps.
+  cs: |-
+    (2) Úpravci látek. Slovo „conroyeur“ se užívalo jak u tkanin, tak u kůží. Sajety, v nichž byla vlna, se odmašťovaly a postříhaly stejně jako sukna {draps}.
+poznamky:
+- n: 1
+  text: '„Frapper“ = přirážet útek paprskem (bidlem); méně „protlučená“ tkanina je řidší.'
+- n: 2
+  text: '„Ply de marchant“ = kupecké složení, v němž se kus látky prodával; „mettre hors de ply“ znamená vyřadit kus z prodeje jako nevyhovující.'

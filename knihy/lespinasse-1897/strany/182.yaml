@@ -1,0 +1,62 @@
+id: '182'
+list: '182'
+strana: verso
+sken: 208
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: I. 1292.
+  cs: I. 1292.
+- typ: odstavec
+  de: Lettres du prévôt de Paris contenant règlement pour les conréeurs de robes (1).
+  cs: List pařížského prévôta obsahující řád pro upravovače rouch {conréeurs de robes} (1).
+- typ: odstavec
+  de: Bibl. nat., ms. Sorbonne, fr. 24069, fol. 31. — Ms. Lamare, fr. 11709, fol. 16.
+  cs: Bibl. nat., ms. Sorbonne, fr. 24069, fol. 31. — Ms. Lamare, fr. 11709, fol. 16.
+- typ: odstavec
+  de: |-
+    L'an de grace mil CC IIIIxx et XI, le mardi devant Pasques, fu enregistrée la lettre qui sensuit, par le mandement de sire Guillaume de Hangest, lors prevost de Paris:
+  cs: |-
+    Léta Páně tisícího dvoustého devadesátého prvního, v úterý před Velikonocemi,[^1] byl z příkazu pana Guillauma de Hangest, tehdejšího pařížského prévôta, zapsán list, který následuje:
+- typ: odstavec
+  de: |-
+    A touz ceus qui ces letres verront, Jehan de Marle, garde de la prevosté de Paris, salut. Comme le commun des conreeurs de robes vere de Paris nous eussent requis que nous leur vosissions acorder une ordenance en leur mestier, por le profist nostre seingneur le Roy et por le commun profist des bones gens de Paris, selonc ce qu'il est ci desouz contenu:
+  cs: |-
+    Všem, kdo tento list uvidí, Jehan de Marle, správce pařížského prévôtství {garde de la prevosté}, pozdrav. Jelikož nás obec {commun} pařížských upravovačů popelčinových rouch {conreeurs de robes vere}[^2] požádala, abychom jim ráčili udělit řád {ordenance} pro jejich řemeslo {mestier}, k prospěchu našeho pána krále a k obecnému prospěchu dobrých lidí Paříže, podle toho, co je obsaženo níže:
+- typ: odstavec
+  de: |-
+    C'est assavoir, que nul dudit mestier ne puisse aloer nul vallet qui gaigne argent ne aprantiz requerre d'alouer devant a ce qu'il aient fini leur servise du mestre entour que il auront esté, et disoient cause por coi; car nul ne doit fortrere a autrui son sergent ne son aprantiz. Car si puis que le vallet est aloez a autre que a son premier mestre ainçois que son terme soit acompli, ne li servira volentier ne de cuer, ainçois quiert achoison, tant comme il puet, a ce que il puisse partir de son mestre; et lesse le vallet a ouvrer avant eure, et puis lessoit l'euvre en couroi et s'en vont, et einsi l'euvre se pert par defaute des vallez, car li mestre ne treuvent que leur conroient puis que li vallet i ont mis la main.
+  cs: |-
+    Totiž aby nikdo z uvedeného řemesla nesměl najmout {aloer} žádného pacholka {vallet}, který pracuje za mzdu, ani se ucházet o najmutí učně {aprantiz}, dokud nedokončí svou službu u mistra, u něhož byli; a uváděli pro to i důvod: nikdo totiž nemá druhému odlákat {fortrere} jeho sluhu {sergent} ani jeho učně. Neboť je-li pacholek najat k jinému než ke svému prvnímu mistrovi dříve, než se jeho lhůta naplní, nebude mu sloužit ochotně ani od srdce, nýbrž bude, jak jen může, hledat záminku, aby od svého mistra mohl odejít; pacholek přestává pracovat před stanovenou hodinou, pak nechával práci rozdělanou při úpravě {en couroi} a odcházejí, a tak se práce vinou pacholků kazí, protože mistři nenacházejí nikoho, kdo by ji dále upravoval, když už na ni pacholci vložili ruku.[^3]
+- typ: odstavec
+  de: |-
+    Derechef, que nus des mestres ne puisse riens donner ne prester à nus des vallez por reson d'aler ou servise de greer peleterie avant qu'il l'aient deservi, car quant il leur baille argent (2).....
+  cs: |-
+    Dále aby žádný z mistrů nesměl nic dát ani půjčit žádnému z pacholků za to, že vstoupí do služby k upravování {greer} kožešin {peleterie}, dříve než si to odslouží; neboť když jim dává peníze (2)…
+- typ: odstavec
+  de: |-
+    (1) Les statuts anciens sont rarement imprimés dans les recueils du XVIIIe siècle. Ceux du 15 février 1294, qui suivent, font exception, suivant le certificat inséré à la page 9 du Recueil de 1763: «Je soussigné, docteur, bibliothécaire et professeur en Sorbonne, certifie à qui il appartiendra que les statuts des maîtres tailleurs de Paris, ci-dessus transcrits, ont été extraits du ms. de la Bibliothèque de la Sorbonne, codex Richelieu 412 (feuillet 168), ont été fidèlement, correctement et mot à mot transcrits par M. Barbazan et par moi, avec lui collationnés sur l'original, et que foi doit être ajoutée à cette copie comme à l'original même; en foi de quoi j'ai signé ce présent certificat. Fait en Sorbonne, ce 27 mars 1759. Ladvocat.»
+  cs: |-
+    (1) Staré stanovy {statuts} jsou ve sbírkách 18. století tištěny jen zřídka. Stanovy z 15. února 1294, které následují, jsou výjimkou, podle osvědčení vloženého na straně 9 sbírky (Recueil) z roku 1763: „Já, níže podepsaný, doktor, knihovník a profesor na Sorbonně, osvědčuji, komu náleží, že výše přepsané stanovy pařížských mistrů krejčích {maîtres tailleurs} byly vyňaty z rukopisu Sorbonnské knihovny, codex Richelieu 412 (list 168), že je pan Barbazan a já věrně, správně a slovo od slova přepsali a spolu s ním porovnali s originálem a že této kopii má být přikládána víra jako originálu samému; na důkaz čehož jsem podepsal toto osvědčení. Dáno na Sorbonně 27. března 1759. Ladvocat.“
+- typ: odstavec
+  de: |-
+    La correction annoncée est souvent fautive; ainsi, à l'article 5, on a imprimé: lesqueux sis premiers des hommes, au lieu de: sis preudeshommes.
+  cs: |-
+    Ohlašovaná správnost je často pochybená; tak v článku 5 bylo vytištěno „lesqueux sis premiers des hommes“ (kteréžto šest prvních z mužů) místo „sis preudeshommes“ (šest počestných mužů).
+- typ: odstavec
+  de: |-
+    A la suite sont également imprimés les statuts des pourpointiers, du 20 juin 1323, et des chaussetiers, d'avril 1346, d'après le même manuscrit de la Sorbonne. Ces deux métiers, de communauté distincte, se ressemblaient par le genre de travail.
+  cs: |-
+    Za nimi jsou podle téhož sorbonnského rukopisu vytištěny rovněž stanovy kabátcářů {pourpointiers} z 20. června 1323 a nohavičkářů {chaussetiers} z dubna 1346. Tato dvě řemesla, tvořící samostatné cechy, si byla podobná druhem práce.
+- typ: odstavec
+  de: (2) La phrase n'est pas achevée. Ce texte a plusieurs parties assez obscures.
+  cs: (2) Věta není dokončena. Tento text má několik dosti nejasných míst.
+poznamky:
+- n: 1
+  text: Rok 1291 podle tehdejšího pařížského počítání let od Velikonoc odpovídá jaru 1292 našeho počítání; odtud datum v nadpisu listiny.
+- n: 2
+  text: Robes vere (vaires) – roucha podšitá nebo lemovaná popelčinou (vair), kožešinou z veverek. Z listiny vyplývá, že upravovači (conreeurs) zpracovávali kožešiny (peleterie), nikoli látky; srov. poznámky (3) a (4) na s. 178.
+- n: 3
+  text: Text listiny je v tisku na několika místech nejasný (viz pozn. 2 editora); překlad střídání času a čísla („přestává… nechával… odcházejí“) zachovává podle originálu.

@@ -1,0 +1,90 @@
+id: '142'
+list: '142'
+strana: verso
+sken: 167
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: présentées les Lettres du Roy nostre Sire, & requis l'effet d'icelles; desquelles la teneur s'ensuit.
+  cs: předložili listinu krále, našeho pána, a žádali o její provedení; její znění následuje.
+- typ: odstavec
+  de: |-
+    CHARLES par la grace de Dieu Roy de France. Au Bailli de Rouen, ou à son Lieutenant: Salut. De la partie des Maistres, Gardes & Ouvriers du mestier de Carderie & de faire Cardes en nostre Ville & Bailliage de Rouen, consors en cette partie, nous a esté exposé que de nouvel ilz ont advisié, & est neccessité au bien de leurdit mestier & de tout le commun d'icelui, & pour le proufit de Nous & de la chose publique, de leur faire & accorder Instruccion & Ordonnance sur le fait de leurdit métier, oultre & par dessus les Ordenances déclarées en noz autres Lettres que autresfois leur avons données & octroyées sur le fait de leurdit mestier de faire cardes, pour ce que ilz ont advisié que en leurdit mestier sont plusieurs ouvrages esquelz ont esté & sont faites contre verité & raison, faulsement & mauvaisement, plusieurs faussetez, fraudes, déceptions & malices, qui se font ᵃ ainçois de nuit que de jour, & y sont commises & perpétrées, & plus seroient se pourveu ne leur estoit de nostre remede, si comme ilz dient, en Nous requerant humblement que pour résister & obvier aus fraudes, malices, mauvaistiez & inconvénients dessus déclarez, & qui pourroient ensuir en leurdit mestier, & qui y sont faites de jour & de nuit, contre le bien de Nous & de la chose publique, & le proufit des bonnes gens dudit mestier, comme dit est, Nous leur vueillons octroyer l'Ordonnance qu'ils ont advisiée par la maniere qui ensuit.
+  cs: |-
+    KAREL, z Boží milosti král Francie, bailliovi {Bailli} rouenskému nebo jeho zástupci {Lieutenant}: pozdrav. Ze strany mistrů {Maistres}, strážců {Gardes} a řemeslníků {Ouvriers} řemesla {mestier} výroby česel {Carderie} a zhotovování česel {Cardes} v našem městě a bailliagi {Bailliage} Rouenu, společníků v této věci, nám bylo předloženo, že nově uvážili – a pro dobro jejich řemesla i celé jeho obce a pro prospěch náš i obecného blaha je to nezbytné –, aby jim byl vydán a povolen předpis a nařízení {Ordonnance} o věcech jejich řemesla, a to nad rámec nařízení {Ordenances} obsažených v jiných našich listinách, které jsme jim kdysi dali a udělili o věcech jejich řemesla výroby česel. Shledali totiž, že v jejich řemesle je mnoho výrobků, při nichž bylo a je proti pravdě a rozumu, falešně a zlovolně pácháno mnoho falšování, podvodů, klamů a zlomyslností, které se dějí ᵃ stejně tak v noci jako ve dne a jsou tam páchány a prováděny; a bylo by jich ještě víc, kdyby se jim nedostalo naší nápravy, jak říkají. Pokorně nás proto žádají, abychom jim – k odporu a k zabránění výše uvedeným podvodům, zlomyslnostem, nepoctivostem a nešvarům i těm, které by v jejich řemesle mohly vzejít a které se v něm dějí ve dne i v noci proti dobru našemu a obecného blaha a proti prospěchu dobrých lidí řečeného řemesla, jak bylo řečeno – ráčili povolit nařízení, které uvážili, v tomto znění:
+- typ: odstavec
+  de: |-
+    (1) Premiérement. Que les ouvriers dudit mestier, ne puissent ou doient ouvrer dudit mestier en vieil (d) fust réparé, pour icelui revendre; mais mettront en leur assiete bon cuir & souffisant, & que les cardes rivetées du cuir de quoy laditte assiete sera; & qui fera le contraire, les cardes ainsi faites, seront ᵇ arses, afin que dores mais en avant, aucun n'en puisse estre deceu.
+  cs: |-
+    (1) Předně. Řemeslníci řečeného řemesla nesmějí ani nemají v tomto řemesle pracovat se starým (d) opraveným dřevem {fust}, aby je pak znovu prodávali; nýbrž do svého podkladu {assiete} dají dobrou a dostatečnou kůži a česla {cardes} [budou] přinýtována {rivetées} kůží, z níž bude onen podklad; kdo učiní opak, takto zhotovená česla budou ᵇ spálena, aby tím napříště nikdo nemohl být oklamán.
+- typ: odstavec
+  de: |-
+    (2) Item. Que nul Maistre dudit mestier, ne mettra vielz fil avec nuef, ne nuef avec vielz, mais fera bon ouvrage, juste & loyal; & qui sera trouvé faisant ou avoir fait le contraire, l'euvre sera arse, comme dessus.
+  cs: |-
+    (2) Item. Žádný mistr řečeného řemesla nedá starý drát {fil}[^1] k novému ani nový ke starému, nýbrž bude dělat dobrou práci, správnou a poctivou; kdo bude přistižen, že činí nebo učinil opak, výrobek bude spálen, jak výše.
+- typ: odstavec
+  de: |-
+    (3) Item. Que chacun Ouvrier dudit mestier, face bon euvre, loyal & souffisant; & qui sera trouvé faisant ou avoir fait le contraire, les cardes seront arses, ou cas toutesvoies que l'en n'y pourroit ou peust (e) mettre amendement raisonnable, par le rapport desdictes Gardes.
+  cs: |-
+    (3) Item. Každý řemeslník řečeného řemesla ať dělá dobrou práci, poctivou a dostatečnou; kdo bude přistižen, že činí nebo učinil opak, česla budou spálena, ovšem jen v tom případě, že by na nich podle zprávy řečených strážců nebylo možno (e) provést přiměřenou nápravu.
+- typ: odstavec
+  de: |-
+    (4) Item. Que nul Maistre dudit mestier ne puisse tenir que un apprentiz, lequel apprentiz sera tenuz servir six ans avant qu'il puisse ᶜ lever ledit mestier; & sera tenuz faire le Serement devant le Bailli ou son Lieutenant, en la présence des Gardes qui lors seront, avant qu'il puisse ou doie ouvrer dudit mestier; & qui fera le contraire, paiera à Nous d'Amende soixante Solz Tournois.
+  cs: |-
+    (4) Item. Žádný mistr řečeného řemesla nesmí mít víc než jednoho učně {apprentiz}; ten učeň bude povinen sloužit šest let, než bude moci ᶜ samostatně provozovat {lever} řečené řemeslo; a bude povinen složit přísahu před bailliem nebo jeho zástupcem za přítomnosti strážců, kteří tehdy budou [v úřadu], dříve než bude smět a moci v řečeném řemesle pracovat; kdo učiní opak, zaplatí nám pokutu {Amende} šedesát sou {Solz} tourských.
+- typ: odstavec
+  de: |-
+    (5) Item. Que tous ceulx dudit mestier, qui bien & loyalment sauront faire cardes, les puissent faire, pourveu qu'ils aient esté apprentiz par le temps dessusdit, & fait leur service bien & deuement, & le Serement devant Justice, présens les Gardes dudit mestier.
+  cs: |-
+    (5) Item. Všichni z řečeného řemesla, kteří budou umět dobře a poctivě dělat česla, je smějí dělat, pokud byli učni po výše řečenou dobu, odsloužili svou službu dobře a řádně a složili přísahu před soudem za přítomnosti strážců řečeného řemesla.
+- typ: odstavec
+  de: |-
+    (6) Item. Que nul Maistre dudit mestier, ne puisse tenir apprentiz, se il n'est ᵈ souffisant de le tenir continuelment à son pain & à son pot, ledit temps durant sanz aucune intervalle, se n'est par ᵉ essoyne ou nécessité de maladie, sur peine d'Amende arbitraire à volonté de Justice.
+  cs: |-
+    (6) Item. Žádný mistr řečeného řemesla nesmí mít učně, není-li ᵈ s to ho po celou řečenou dobu bez jakékoli přestávky nepřetržitě živit u svého chleba a hrnce, ledaže by mu v tom bránila ᵉ řádná omluva nebo nemoc, a to pod pokutou, kterou soud uloží podle svého uvážení.
+- typ: odstavec
+  de: |-
+    (7) Item. Chacun qui lievera ledit mestier, paiera pour ᶠ hansse, comme Maistre, à Nous, quarante Sols Tournois; exceptez ceulx qui seront filz de Maistres, qui n'en payeront que vint Solz Tournois.
+  cs: |-
+    (7) Item. Každý, kdo začne řečené řemeslo samostatně provozovat, zaplatí nám jako mistr ᶠ hansu {hansse} čtyřicet sou tourských; vyjma ty, kdo budou syny mistrů: ti zaplatí jen dvacet sou tourských.
+- typ: odstavec
+  de: ᵃ Ce mot est appar. mis ici pour autant.
+  cs: ᵃ Toto slovo je tu zřejmě položeno místo „autant“ [ainçois].
+- typ: odstavec
+  de: ᵇ brûlées.
+  cs: ᵇ spálena [arses].
+- typ: odstavec
+  de: ᶜ être reçu Maître.
+  cs: ᶜ být přijat za mistra [lever].
+- typ: odstavec
+  de: ᵈ en état.
+  cs: ᵈ schopen [souffisant].
+- typ: odstavec
+  de: ᵉ excuse.
+  cs: ᵉ omluva [essoyne].
+- typ: odstavec
+  de: ᶠ Voy. la Note (h) de la page 743. du 7.ᵉ Vol. de ce Rec.
+  cs: ᶠ Viz poznámku (h) na s. 743 7. svazku této sbírky [hansse].
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: |-
+    (d) Fust.] Voy. sur ce mot, & sur ceux Assiete & rivetées, qui sont plus bas, la Note (b) de la page 273. du sixième Volume de ce Recueil.
+  cs: |-
+    (d) Fust.] K tomuto slovu i ke slovům „assiete“ a „rivetées“, která následují níže, viz poznámku (b) na s. 273 šestého svazku této sbírky.
+- typ: odstavec
+  de: Voyez ibid. sur le mot Fil qui est dans l'article suivant.
+  cs: Tamtéž viz o slově „fil“, které je v následujícím článku.
+- typ: odstavec
+  de: |-
+    (e) Mettre amendement.] En cas qu'on ne pût racommoder l'ouvrage mal fait, & le rendre bon & loyal.
+  cs: |-
+    (e) Mettre amendement.] V případě, že by špatně udělanou práci nebylo možno opravit a učinit dobrou a poctivou.
+poznamky:
+- n: 1
+  text: |-
+    Fil zde neznamená nit, ale drát, z něhož se dělaly zahnuté zuby česla prostrkávané koženým podkladem (assiete) upevněným na dřevěné desce (fust); srov. poznámku editora (d).

@@ -1,0 +1,53 @@
+id: 082
+list: '82'
+strana: verso
+sken: 108
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: câbles de bateaux appelés hunes et chablots, et prescrit la plus grande sévérité dans la visite des cordages. Métier paisible et pratique; aussi le cordier a-t-il traversé les grandes époques commerciales sans crises, sans perturbations, sans progrès. Il est resté stationnaire et n'a pas laissé dans les actes les traces de luttes et de rivalités si fréquentes parmi les classes ouvrières. En 1467, ils forment une bannière parisienne avec les bourreliers; ils sont inscrits au 5e rang dans le rôle des métiers de 1581(1).
+  cs: lodních lan zvaných hunes a chablots a předepisuje co největší přísnost při prohlídce {visite} provazů. Řemeslo {métier} pokojné a praktické; provazník {cordier} proto prošel velkými obdobími obchodu bez krizí, bez otřesů a bez pokroku. Zůstal na místě a nezanechal v listinách stopy bojů a soupeření, tak častých mezi dělnickými vrstvami. Roku 1467 tvoří spolu s chomoutáři jeden pařížský prapor {bannière}; v soupisu řemesel z roku 1581 jsou zapsáni v 5. třídě(1).[^1]
+- typ: odstavec
+  de: Nous passons sans autre circonstance aux unions d'offices où ils sont appelés cordiers-criniers. Portés deux fois pour les jurés et auditeurs des comptes à une taxe de 1,500 livres, la communauté vendit son argenterie et éleva tous les droits administratifs.
+  cs: Bez dalších událostí přecházíme k připojování úřadů {unions d'offices}, kde se nazývají provazníci-žíněníci {cordiers-criniers}. Za úřady přísežných {jurés} a revizorů účtů {auditeurs des comptes} byli dvakrát vyměřeni k dávce 1 500 liber {livres}; cech {communauté} prodal své stříbro a zvýšil všechny správní poplatky.[^2]
+- typ: odstavec
+  de: En 1706, le brevet est à 6 livres, la maîtrise à 110 livres, plus toutes les redevances aux maîtres(2). On reçut quelques maîtres sans qualité au prix de 300 livres. La visite des arrivages se fait toujours comme par le passé et le métier ne semble pas modifié dans sa constitution; il est cité dans le tableau de Savary pour 1750, mais sans état numérique; lors de la réorganisation de 1776, il fut laissé en métier libre.
+  cs: Roku 1706 stojí učební smlouva {brevet} 6 liber, mistrovské právo {maîtrise} 110 liber, k tomu všechny dávky mistrům {maîtres}(2). Několik mistrů bylo přijato bez kvalifikace {sans qualité} za cenu 300 liber. Prohlídka dovezeného zboží se koná stále jako dříve a řemeslo se ve svém zřízení nezdá být změněno; je uvedeno v Savaryho přehledu pro rok 1750, ale bez počtu [mistrů]; při reorganizaci roku 1776 bylo ponecháno jako svobodné řemeslo.
+- typ: odstavec
+  de: La fête de la confrérie des cordiers dédiée à saint Paul, en l'église Sainte-Geneviève-des-Ardents, se célébrait le jour de la conversion de saint Paul, le 25 janvier(3).
+  cs: Svátek bratrstva {confrérie} provazníků, zasvěceného svatému Pavlovi, se v kostele Sainte-Geneviève-des-Ardents slavil v den Obrácení svatého Pavla, 25. ledna(3).
+- typ: nadpis
+  uroven: 2
+  de: I. 1395, 17 janvier.
+  cs: I. 1395, 17. ledna.
+- typ: odstavec
+  de: Lettres du prévôt de Paris contenant les statuts des cordiers, en 14 articles.
+  cs: Listina pařížského prévôta {prévôt de Paris} obsahující stanovy {statuts} provazníků o 14 článcích.
+- typ: odstavec
+  de: Arch. nat., Bannières, 1er vol., Y 7, fol. 63; — 2e vol., Y 8, fol. 94. — Coll. Lamoignon, t. III, fol. 179.
+  cs: Arch. nat., Bannières, 1er vol., Y 7, fol. 63; — 2e vol., Y 8, fol. 94. — Coll. Lamoignon, t. III, fol. 179.
+- typ: odstavec
+  de: 'A tous ceuls qui ces lettres verront, Jehan de Folleville, garde de la prevosté de Paris..... Veus certains poins et articles à nous baillez par escript de par lesdiz cordiers, lesquels ilz ont affermez estre prouffitables et necessaires pour le bien dudit mestier et de la chose publique; desquels poins et articles la teneur s''ensuyt :'
+  cs: 'Všem, kdo tento list uvidí, Jehan de Folleville, strážce pařížského prévôtství {prevosté}….. Shlédnuvše jisté body a články, které nám písemně předložili řečení provazníci a o nichž prohlásili, že jsou užitečné a nezbytné pro dobro řečeného řemesla {mestier} i obecné věci; znění těchto bodů a článků následuje:'
+- typ: odstavec
+  de: 1. Premièrement, que tous ceulx dudit mestier qui auront servy par temps souffisant et qui vouldront lever leur mestier et marchandise de corderie à Paris, paieront d'entrée vint solz parisis, les deux parties au Roy et le tiers aux jurez dudit mestier, pour ledit mestier, excepté les fils de maistres qui en seront quictes.
+  cs: 1. Především, že všichni z řečeného řemesla, kteří sloužili dostatečnou dobu a budou chtít v Paříži zahájit své řemeslo a obchod s provaznickým zbožím, zaplatí vstupné dvacet pařížských sou {solz parisis}, dvě části králi a třetinu přísežným {jurez} řečeného řemesla, pro řečené řemeslo; vyjma synů mistrů {maistres}, kteří od toho budou osvobozeni.
+- typ: odstavec
+  de: 2. Item, que aucun estranger ne autre ne puisse lever à Paris ledit mestier jusques à ce qu'il ait esté examiné par les jurez dudit mestier et que il soit à ce trouvé souffisant; il sera reçeu en paiant trente sols d'entrée, c'est assavoir, au Roy les deux parts et aux jurez la tierce partie.
+  cs: 2. Dále, že žádný cizinec ani nikdo jiný nesmí v Paříži zahájit řečené řemeslo, dokud nebude vyzkoušen přísežnými řečeného řemesla a shledán k tomu způsobilým; bude přijat, zaplatí-li třicet sou vstupného, totiž dvě části králi a třetí část přísežným.
+- typ: odstavec
+  de: (1) Métiers de Paris, t. I, p. 53 et 94. Leurs statuts n'ont pas été renouvelés au XVIe siècle.
+  cs: (1) Métiers de Paris, t. I, p. 53 a 94. Jejich stanovy nebyly v 16. století obnoveny.
+- typ: odstavec
+  de: (2) Ces articles ont été imprimés. In-4°, Paris, Chenault. Il en existe un exemplaire dans la Coll. Delamare, ms. fr. 21793, fol. 183.
+  cs: (2) Tyto články byly vytištěny. In-4°, Paříž, Chenault. Jeden výtisk je v Coll. Delamare, ms. fr. 21793, fol. 183.
+- typ: odstavec
+  de: (3) Livre des confréries, fol. 245.
+  cs: (3) Livre des confréries, fol. 245.
+poznamky:
+- n: 1
+  text: 'Hunes a chablots (chableaux) – silná lana k vlečení a vyvazování říčních lodí. Prapor (bannière) – podle nařízení Ludvíka XI. z června 1467 byla pařížská řemesla rozdělena do praporů městské milice. Soupis řemesel z roku 1581 (rôle des métiers) řadil řemesla do tříd podle výše poplatků.'
+- n: 2
+  text: 'Připojování úřadů (unions d''offices): Ludvík XIV. zřizoval od roku 1691 placené dědičné úřady (přísežní „en titre d''office“, revizoři účtů, pokladníci aj.); cechy je mohly vykoupit a „připojit“ k sobě, aby si zachovaly samosprávu, a náklady kryly zvýšením poplatků a přijímáním mistrů bez kvalifikace.'

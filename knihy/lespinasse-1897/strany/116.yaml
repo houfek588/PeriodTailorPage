@@ -1,0 +1,51 @@
+id: '116'
+list: '116'
+strana: verso
+sken: 142
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    les cuves de teinture en laissant à titre exceptionnel quelques ouvriers restés en dehors. En résumé, l'industrie parisienne de la teinture se confond pour les lainages avec les drapiers-tisserands, luttant dans les temps anciens grâce à la force des règlements et complètement absorbée dans les temps modernes. L'industrie du petit teint est toujours restée médiocre. La seule communauté réellement indépendante est la teinturerie de soies et toiles érigée en 1542.
+  cs: |-
+    barvířské kádě a jen výjimečně ponechaly stranou několik řemeslníků. Shrnuto: pařížské barvířství vlněných látek splývá se soukeníky-tkalci {drapiers-tisserands}; v dávných dobách se drželo díky síle řádů {règlements}, v novější době bylo zcela pohlceno. Barvířství netrvalých barev {petit teint} zůstalo vždy podřadné. Jediným skutečně nezávislým cechem {communauté} je barvířství hedvábí a plátna ustavené roku 1542.
+- typ: odstavec
+  de: |-
+    A la réorganisation de 1776, les divers teinturiers sont réunis aux foulons et tondeurs de draps, avec maîtrise de 500 livres, pour former la quarante-deuxième communauté parisienne.
+  cs: |-
+    Při reorganizaci roku 1776 jsou různí barvíři {teinturiers} sloučeni s valcháři {foulons} a postřihači sukna {tondeurs de draps} v čtyřicátý druhý pařížský cech s poplatkem za mistrovské právo {maîtrise} 500 liber {livres}.
+- typ: odstavec
+  de: Cabinet des médailles.
+  cs: Cabinet des médailles.[^1]
+- typ: nadpis
+  uroven: 2
+  de: I. 1288, 16 avril.
+  cs: I. 1288, 16. dubna.
+- typ: odstavec
+  de: Lettres du prévôt de Paris sur l'apprentissage des teinturiers.
+  cs: Listina pařížského prévôta {prévôt de Paris} o učení {apprentissage} barvířů.
+- typ: odstavec
+  de: Bibl. nat., fr. 24069, fol. 117 v°; — fr. 11709, fol. 104 v°. — Arch. nat., KK. 1336, fol. 78 v°.
+  cs: Bibl. nat., fr. 24069, fol. 117 v°; — fr. 11709, fol. 104 v°. — Arch. nat., KK. 1336, fol. 78 v°.
+- typ: odstavec
+  de: |-
+    A tous ceuls qui ces lettres verront, Pierre Saumiau, garde de la prevosté de Paris, salut. Nous faisons à savoir que vindrent pardevant nous Gieffroy Boichet (suivent 16 noms de maistres), tous maistres teinturiers de Paris, et promistrent pardevant nous, par leurs loyaus seremens, chascuns en droit soy, que euls desoresenavant ne prendront ne pourront prendre aprentis à moins de cinq ans de service; et cest acort ont-il fait pour ce que il estoient si chargez de grant planté de vallez que souvente foiz il en demouroit la moitié en la place qui ne trouvoient ou gaignier, si comme il disoient. Et à ce tenir fermement il ont obligé euls et touz leurs biens où que il soient à justicer au prevost de Paris. En tesmoing de ce nous avons mis en ces lettres le seel de la prevosté de Paris, l'an de grace mil deux cens quatre vins et sept, le dimanche avant Pasques flories(1).
+  cs: |-
+    Všem, kdo tento list uvidí, Pierre Saumiau, správce pařížského prévôtství {garde de la prevosté de Paris}, pozdrav. Oznamujeme, že před nás předstoupili Gieffroy Boichet (následuje 16 jmen mistrů), všichni pařížští mistři barvíři {maistres teinturiers}, a slíbili před námi na svou věrnou přísahu, každý sám za sebe, že napříště nepřijmou ani nebudou smět přijmout učně {aprentis} na méně než pět let služby. Tuto dohodu učinili proto, že byli tak zatíženi velkým množstvím pacholků {vallez}, že jich často polovina zůstávala na náměstí[^2] a nenacházela, kde by si vydělala, jak sami říkali. K pevnému dodržování toho zavázali sebe i všechen svůj majetek, ať je kdekoli, pravomoci pařížského prévôta. Na svědectví toho jsme k tomuto listu připojili pečeť pařížského prévôtství, léta Páně tisícího dvoustého osmdesátého sedmého, v neděli před Květnou nedělí(1).
+- typ: odstavec
+  de: |-
+    (1) 1279. — Arrêt concernant la réclamation des teinturiers contre les tisserands, interdisant à ceux-ci d'avoir des outils et de teindre leurs draps chez eux. (Beugnot, Olim, t. I, p. 151; autre arrêt de 1285 sur le même sujet (Reg. des Métiers, p. 401, n. 2.)
+  cs: |-
+    (1) 1279. — Nález {arrêt} o stížnosti barvířů proti tkalcům {tisserands}, který tkalcům zakazuje mít [barvířské] nástroje a barvit svá sukna {draps} u sebe doma. (Beugnot, Olim, t. I, p. 151; jiný nález z roku 1285 o téže věci (Reg. des Métiers, p. 401, n. 2.)
+- typ: odstavec
+  de: |-
+    1302. — Arrêt autorisant les teinturiers et leurs valets à teindre les draps, laines et fils à leur usage dans la maison de leur maître. (Olim, t. II, p. 459.)
+  cs: |-
+    1302. — Nález, který barvířům a jejich pacholkům povoluje barvit sukna, vlnu a přízi pro vlastní potřebu v domě svého mistra. (Olim, t. II, p. 459.)
+poznamky:
+- n: 1
+  text: 'Pod úvodem jsou v tisku vyobrazeny tři strany jetonů (výřez v edici není): 1. líc s vavřínem ověnčenou hlavou Ludvíka XIV. vpravo a opisem LOUIS LE GRAND PROTECTEUR DES ARTS („Ludvík Veliký, ochránce umění“); 2. rub se sluncem s tváří nad kvetoucími rostlinami, opis DE TE LUX DE LUCE COLORES („Z tebe světlo, ze světla barvy“), v úseči MARCH(ANDS) TEINTU(RIERS) DE BON TEINT („kupci barvíři trvalých barev“); 3. rub jiného jetonu se sluncem nad zahradou s květinovými záhony, opis SANS VOUS JE NE PUIS VIVRE („Bez vás nemohu žít“), v úseči letopočet 1704. Popisek „Cabinet des médailles“ uvádí sbírku, z níž kresby pocházejí.'
+- n: 2
+  text: „En la place“ – na náměstí (zřejmě na místě, kde se pacholci ráno shromažďovali, aby je mistři najali), tedy bez práce.

@@ -1,0 +1,57 @@
+id: '124'
+list: '124'
+strana: verso
+sken: 150
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    23. Item, que aulcun maistre d'icelluy mestier ne pourra tenir aune à mesurer marchandise si elle n'est bonne et juste et telle qu'elle est marquée au Chastellet de Paris sur peine de quarante sols parisis d'amende.
+  cs: |-
+    23. Rovněž žádný mistr {maistre} tohoto řemesla {mestier} nebude smět mít loket {aune} k měření zboží, není-li dobrý a správný a takový, jaký je cejchován v pařížském Châteletu, pod pokutou {amende} čtyřiceti pařížských sou {sols parisis}.
+- typ: odstavec
+  de: |-
+    24. Item, que aulcun maistre d'icelluy mestier ne pourra gaulder thoille verte si elle n'a pied de cuve ainsi qu'il apartient, et qu'elle ne soit taincte bien et deuement de fleurées ou indée de Venise, sur peine de vingt sols parisis d'amende.
+  cs: |-
+    24. Rovněž žádný mistr tohoto řemesla nebude smět barvit rezedou {gaulder} plátno {thoille} na zeleno, nemá-li náležitý základ z kádě {pied de cuve} a není-li dobře a řádně obarveno fleurée nebo benátskou indée[^1], pod pokutou dvaceti pařížských sou.
+- typ: odstavec
+  de: |-
+    25. Item, que aulcun maistre ne aultre ne pourra huiller soye noire, ne charger aultres coulleurs pour plus largement peser et les vendre plus haut pris, à cause du poix, sur peine de dix livres parisis d'amende et de confiscation de la marchandise.
+  cs: |-
+    25. Rovněž žádný mistr ani nikdo jiný nebude smět olejovat černé hedvábí ani zatěžovat jiné barvy, aby více vážily a mohly se kvůli váze prodat za vyšší cenu, pod pokutou deseti pařížských liber {livres parisis} a zabavení zboží.
+- typ: odstavec
+  de: |-
+    26. Item, que lesdits marchans forains ne aultres ne pourront vendre en ladite Ville de Paris aucun fil de soyes taintes ny escroues que premièrement elles ne soient veues et visitées par lesdits maistres et jurez, parce que souventes fois le serviteurs et aultres personnes interposées en desrobent ès boutiques des marchans de la Ville de Paris, dont proviennent plusieurs grans inconveniens, pertes et domages, et ce sur peine de quarante sols parisis d'amende(1).
+  cs: |-
+    26. Rovněž řečení přespolní kupci {marchans forains} ani jiní nebudou smět ve městě Paříži prodávat žádnou hedvábnou přízi barvenou ani surovou {escroues}, dokud ji nejprve neprohlédnou a nezkontrolují řečení mistři a přísežní {jurez}, protože služebníci a jiné nastrčené osoby ji často kradou v krámech pařížských kupců, z čehož vzniká mnoho velkých nepříjemností, ztrát a škod; a to pod pokutou čtyřiceti pařížských sou(1).
+- typ: odstavec
+  de: |-
+    27. Item, que aucuns maistres d'autres mestiers, comme thoilliers, lingères, freppiers, revendeuses et revendresses, ne pourront vendre thoilles ne treillis taints, ni pareillement soyes ne filz de quelque coulleur, au poix ni à l'aulne, si les choses susdites ne sont mises en ouvrages(2) ou si celluy qui les vend n'est maistre mercier ou maistre dudit mestier de tainturier, ou qu'il ne les ayt acheptées des maistres dudit mestier, parce que le plus souvent on les desrobent ès boutiques desdits maistres tainturiers et si commectent plusieurs abbuz, et ce sur peine de quarante sols parisis d'amende.
+  cs: |-
+    27. Rovněž žádní mistři jiných řemesel, jako obchodníci s plátnem {thoilliers}, švadleny prádla {lingères}, vetešníci {freppiers}, překupnice a prodavačky {revendeuses et revendresses}, nebudou smět prodávat barvená plátna ani mřížkovinu {treillis}, ani podobně hedvábí či přízi jakékoli barvy na váhu ani na loket, nejsou-li řečené věci zpracovány ve výrobky(2) nebo není-li ten, kdo je prodává, mistrem kramářem {maistre mercier} nebo mistrem řečeného řemesla barvířů {tainturier}, anebo nekoupil-li je od mistrů řečeného řemesla; protože se tyto věci nejčastěji kradou v krámech řečených mistrů barvířů a páchá se mnoho zneužití; a to pod pokutou čtyřiceti pařížských sou.
+- typ: odstavec
+  de: |-
+    à fourneau, scellez ny à sceller, calendres, poyteaulx, chevilles ne tous autres ustancilles dudit mestier, s'il n'est maistre dudit mestier, sur peine de huict livres parisis d'amende et confiscation des ustancilles.
+  cs: |-
+    s topeništěm, zazděné ani k zazdění, kalandry {calendres}, sloupky {poyteaulx}, kolíky {chevilles}[^2] ani žádné jiné náčiní řečeného řemesla, není-li mistrem řečeného řemesla, pod pokutou osmi pařížských liber a zabavení náčiní.
+- typ: odstavec
+  de: |-
+    (1) 25, de 1559. «Item, que tous les marchans forains ou autres ne pourront exposer en vente toutes sortes de marchandises concernant ledit estat de teinturier, comme soye, demie soye, capiton, filozelle et autres soyes de toutes coulleurs, fils de lin et de chanvre, tant blancs que teints, fils de laine, toilles neufves de lin et de chanvre, et treillis taincts, draps de fil tant de lin que de chanvre, bougrans taincts, fils fortains d'Orleans et d'ailleurs, que prealablement toutes lesdites marchandises ne soient veues et visitées par lesdits jurez et gardes dudit mestier, pour les grandes deceptions et abus qui se commectent esdites marchandises et tainctures, et ce sur peine de huict livres parisis d'amende et de confiscation desdites marchandises malfaites; lesquels jurez seront tenuz visiter lesdites marchandises dedans vingt quatre heures après qu'ils en auront esté advertis, sur peine de tous despens, dommaiges et interests, et de paier le sejour du marchant.
+  cs: |-
+    (1) 25, z roku 1559. „Rovněž žádní přespolní kupci ani jiní nebudou smět vystavovat na prodej žádné druhy zboží týkající se řečeného barvířského stavu, jako hedvábí, polohedvábí, capiton, filozelle[^3] a jiné hedvábí všech barev, lněnou a konopnou přízi, jak bílou, tak barvenou, vlněnou přízi, nová lněná a konopná plátna a barvenou mřížkovinu, lněné i konopné tkaniny, barvený bukram {bougrans}, pevné nitě {fils fortains} z Orléansu a odjinud, dokud všechno řečené zboží nejprve neprohlédnou a nezkontrolují řečení přísežní a strážci {gardes} řečeného řemesla, a to kvůli velkým klamům a zneužitím, k nimž u řečeného zboží a barvení dochází; a to pod pokutou osmi pařížských liber a zabavení řečeného špatně zhotoveného zboží. Řečení přísežní budou povinni řečené zboží prohlédnout do dvaceti čtyř hodin poté, co o něm budou zpraveni, pod trestem náhrady všech nákladů, škod a úroků a zaplacení pobytu kupce.
+- typ: odstavec
+  de: |-
+    26. «Item, que aucuns marchans forains et autres ne pourront vendre en ladite Ville de Paris aucuns fils de soyes tainctes ni escreues, que premièrement elles ne soient veues et visitées par lesdits maistres jurez, pour les abus, frauldes, deceptions et larrecins qui se commectent tous les jours en mectant soyes et demie soyes ensemble et aussi soyes qui sont bruslées, couvertes et parées de bonnes soyes, sur peine de dix livres parisis d'amende.»
+  cs: |-
+    26. „Rovněž žádní přespolní kupci ani jiní nebudou smět ve městě Paříži prodávat žádnou hedvábnou přízi barvenou ani surovou {escreues}, dokud ji nejprve neprohlédnou a nezkontrolují řečení mistři přísežní, a to kvůli zneužitím, podvodům, klamům a krádežím, k nimž každodenně dochází tím, že se mísí hedvábí s polohedvábím a také hedvábí spálené [barvením], zakryté a přikrášlené dobrým hedvábím; pod pokutou deseti pařížských liber.“
+- typ: odstavec
+  de: (2) «Trop bien en façon comme garde robbes et tabliers.»
+  cs: (2) „Ovšem dovoleno, jsou-li zpracovány, například jako zástěry {garde robbes} a zástěrky {tabliers}.“
+poznamky:
+- n: 1
+  text: Zelená se získávala dvojím barvením – modrým základem z kádě (boryt, „fleurée“, nebo indigo, „indée“) a přebarvením žlutou rezedou barvířskou (gaude, odtud „gaulder“).
+- n: 2
+  text: Tento odstavec dokončuje poznámku pod čarou (6) ze s. 123 (článek 23 z roku 1559). Kotle s topeništěm „zazděné“ (scellez) jsou pevně zabudované barvířské kotle; kolíky (chevilles) sloužily k ždímání a natáčení přaden, „poyteaulx“ jsou zřejmě sloupky či stojany k sušení.
+- n: 3
+  text: Capiton – hrubé hedvábí z odpadu (vnější vrstvy kokonů); filozelle (filoselle) – hedvábí spřádané z odpadu kokonů (floretové hedvábí), levnější náhrada hedvábí.

@@ -1,0 +1,55 @@
+id: '125'
+list: '125'
+strana: recto
+sken: 151
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    28. Item, que aulcun maistre d'icelluy mestier ne pourra mectre fil de chanvre avecq fil de lin en bottes, en pellottes, en pièces, ny retordre en quelque manière que ce soit, lyer ne embonger ensemble, ne aussi mectre fil ou soye qui soit moullé ne pourry, car ce seroit faulceté et chose prejudiciable au bien publicq, et ce sur peine de cent sols parisis d'amende et de confiscation de ladite marchandise.
+  cs: |-
+    28. Rovněž žádný mistr {maistre} tohoto řemesla {mestier} nebude smět dávat konopnou přízi s lněnou do svazků, klubek ani kusů, ani je jakýmkoli způsobem skát dohromady, svazovat či spojovat {embonger}[^1], a také nebude smět dávat [do prodeje] přízi či hedvábí, které je vlhké nebo shnilé, neboť by to byl podvod a věc škodlivá obecnému blahu; a to pod pokutou {amende} sto pařížských sou {sols parisis} a zabavení řečeného zboží.
+- typ: odstavec
+  de: |-
+    29. Item, que aulcun dudit mestier ne pourra bresiller fil fortainct ne fil à nappes ne y faire pied de tainct(1), mais taindre en cuve de fleurée ou d'inde, comme il apartient à marquer linges; et si on ne pourra desvider fil en long s'il n'est de lin et le chanvre en long et le fil à nappes carryer en menues escaignes(2) et que le tout soit bien à son esgal portion, sur peine de cent sols parisis d'amende.
+  cs: |-
+    29. Rovněž nikdo z řečeného řemesla nebude smět brazilkou přibarvovat {bresiller} pevnou přízi {fil fortainct} ani přízi na ubrusy {fil à nappes} ani jim dávat barevný základ {pied de tainct}(1), nýbrž [je musí] barvit v kádi s fleurée nebo s indigem {inde}, jak se náleží pro přízi ke značkování prádla. A také se nebude smět navíjet příze do délky, není-li lněná, [smí se navíjet] konopí do délky a příze na ubrusy carryer v malých přadénkách {escaignes}(2), a vše musí být ve správném a stejném podílu[^2]; pod pokutou sto pařížských sou.
+- typ: odstavec
+  de: |-
+    30. Item, que aulcun maistre dudit mestier ne aultres marchans de fil ne pourront doresnavant emporter fil taint retors, ne bougran, ne thoille neufve taincte, parmy la Ville et faulxbourgs de Paris, si les maistres et gardes dudit mestier ne l'ont premièrement veu et visité, parce que les aprentiz et aultres ouvriers dudit mestier pourroient prendre et desrober les fils, laynes et soyes qui leur auroient esté baillez à ouvrer par les maistres tenans ouvriers et iceulx porter vendre, comme plusieurs foys a esté faict au temps passé, et ce sur peine de quarante sols parisis d'amende.
+  cs: |-
+    30. Rovněž žádný mistr řečeného řemesla ani jiní obchodníci s přízí nebudou smět napříště roznášet po městě a předměstích Paříže barvenou skanou přízi, bukram {bougran} ani nové barvené plátno {thoille}, dokud to mistři a strážci {gardes} řečeného řemesla nejprve neprohlédnou a nezkontrolují, protože učni {aprentiz} a jiní dělníci {ouvriers} řečeného řemesla by mohli brát a krást přízi, vlnu a hedvábí, které jim ke zpracování svěřili mistři zaměstnávající dělníky, a nosit je prodávat, jak se v minulosti mnohokrát stalo; a to pod pokutou čtyřiceti pařížských sou.
+- typ: odstavec
+  de: |-
+    31. Item, que aucune personne, quelle que ce soit, ne pourra desguyser ne mectre en aultre ply aucun fil taint, soit de Tournay, Lyon, Orleans ou aultres pays que ce soit, sinon au ply acoustumé ès lieux dont il sera apporté, sur peine de vingt solz parisis d'amende et de confiscation du fil.
+  cs: |-
+    31. Rovněž žádná osoba, ať je kdokoli, nebude smět žádnou barvenou přízi, ať je z Tournai, Lyonu, Orléansu nebo z jakékoli jiné země, přestrojovat ani překládat do jiného složení {ply} než do složení obvyklého v místech, odkud se přiváží, pod pokutou dvaceti pařížských sou a zabavení příze.
+- typ: odstavec
+  de: |-
+    32. Item, si aulcun ouvrier dudit mestier commect faulceté à l'oeuvre qui luy sera baillée pour ouvrer, soit par poix ou charges, icelluy ouvrage baillé gros pour delyé ou mauvais pour bon, il courra en amende.
+  cs: |-
+    32. Rovněž dopustí-li se některý dělník řečeného řemesla podvodu na díle, které mu bude svěřeno ke zpracování, ať už na váze, nebo zatížením, [vydá-li] dílo hrubé za jemné nebo špatné za dobré, propadne pokutě.
+- typ: odstavec
+  de: |-
+    33. Item, que aulcun dudit mestier en callandrant thoilles, demies ostades ostadines, satins de Bruges, samyctz, fustaines ou aultres choses qui se callendrent, ne pourront mectre eaues, savons ny huilles qui soient gras, puantz ou infectz, sur peine de quarante sols parisis d'amende.
+  cs: |-
+    33. Rovněž nikdo z řečeného řemesla nebude smět při kalandrování {callandrant} pláten, polovičních ostad, ostadin, bruggského atlasu {satins de Bruges}, samitů {samyctz}[^3], barchetů {fustaines} nebo jiných věcí, které se kalandrují, používat vodu, mýdlo ani oleje, které by byly mastné, páchnoucí nebo zkažené, pod pokutou čtyřiceti pařížských sou.
+- typ: odstavec
+  de: |-
+    34. Item, que toutes marchandises dudit mestier qui seront aportées en ceste Ville de Paris pour estre revendues par marchans forains ou aultres, fors les merciers, seront menées en la halle de ceste Ville de Paris, destinée pour la vente d'icelles marchandises, avant que estre delyées ou depaquetées, auquel lieu elles seront veues et visitées par les jurez et gardes dudit mestier, lesquels, sitost qu'ils seront appellez pour ce faire, seront tenuz aller faire ladite visitation, et icelle
+  cs: |-
+    34. Rovněž všechno zboží řečeného řemesla, které bude přivezeno do tohoto města Paříže, aby je přespolní kupci {marchans forains} nebo jiní – vyjma kramářů {merciers} – dále prodávali, bude dříve, než bude rozvázáno nebo rozbaleno, dopraveno do haly tohoto města Paříže určené k prodeji takového zboží; tam je prohlédnou a zkontrolují přísežní a strážci {jurez et gardes} řečeného řemesla, kteří budou povinni, jakmile k tomu budou přivoláni, jít řečenou prohlídku {visitation} vykonat, a tu
+- typ: odstavec
+  de: (1) A l'article 15, avec le même sens, «pied de galles», terme de métier dans la teinture.
+  cs: (1) V článku 15 [je] ve stejném smyslu „pied de galles“, odborný výraz barvířství.
+- typ: odstavec
+  de: (2) Art. 29, de 1559, «escongnées».
+  cs: (2) Čl. 29 z roku 1559 [má] „escongnées“.
+poznamky:
+- n: 1
+  text: Embonger – nejasné sloveso, zřejmě „spojit, smotat dohromady“; smyslem článku je zákaz mísit levnější konopnou přízi s lněnou.
+- n: 2
+  text: Druhá část článku 29 je v originálu syntakticky nejasná; překlad volí výklad, že každý druh příze (len, konopí, příze na ubrusy) se má navíjet obvyklým způsobem a v obvyklém množství, aby nedocházelo ke klamání. „Carryer“ viz čl. 21 na s. 123; escaignes (escongnées) – malá přadénka.
+- n: 3
+  text: Samit (samyt) – těžká hedvábná tkanina s osnovním vzorem, ve středověku luxusní látka; satin de Bruges – levnější atlas z Brugg, často s lněnou nebo vlněnou osnovou.

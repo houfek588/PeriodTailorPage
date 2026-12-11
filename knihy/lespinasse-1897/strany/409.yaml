@@ -1,0 +1,60 @@
+id: '409'
+list: '409'
+strana: recto
+sken: 435
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    se il n'est d'or de Paris ou de Chippre, et qu'elles soient cousues à bon poins et suffisans, sanz plaquier à boulie dessus, et que toute euvre enlevée d'or et platte soient cousue à bons poins et parfilé de soie, sus peigne des V s. dessusdiz. Lesquelles choses dessusdictes et une chascune d'icelles li maistres doudit mestier et chascun d'eux par soy ont promis et juré, aus evangiles de Dieu, tenir, garder et acomplir firmement, senz enfreindre, en la manière et par la manière dessusdicte. Ce fu fait le jeudi après la Panthecouste l'an mil CCC XL IIII.
+  cs: |-
+    není-li ze zlata pařížského nebo kyperského, a aby [výrobky] byly šity dobrými a dostatečnými stehy {poins}, bez nalepování {plaquier} na klih {boulie}; a aby všechna vypouklá {enlevée} i plochá zlatá práce byla šita dobrými stehy a olemována {parfilé} hedvábím, pod pokutou výše uvedených V sou {s.}. Všechny tyto výše uvedené věci i každou z nich zvlášť mistři {maistres} řečeného řemesla {mestier}, každý jednotlivě, slíbili a odpřisáhli na Boží evangelia pevně zachovávat, dodržovat a plnit a neporušovat, a to výše uvedeným způsobem. Stalo se ve čtvrtek po Letnicích léta tisícího třístého čtyřicátého čtvrtého.[^1]
+- typ: nadpis
+  uroven: 2
+  de: III. 1399, 25 février.
+  cs: III. 1399, 25. února.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Charles VI portant règlement de la confrérie des boursiers.
+  cs: |-
+    Patentní listina {lettres patentes} Karla VI., která obsahuje řád bratrstva {confrérie} vačkářů {boursiers}.
+- typ: odstavec
+  de: |-
+    Arch. nat., Trésor des chartes, registre 154, pièce 167. — Ordonn. des Rois de France, t. VIII, p. 316. Coll. Lamoignon, t. III, fol. 290.
+  cs: |-
+    Arch. nat., Trésor des chartes, registre 154, pièce 167. — Ordonn. des Rois de France, t. VIII, p. 316. Coll. Lamoignon, t. III, fol. 290.
+- typ: odstavec
+  de: |-
+    Charles, etc. Savoir faisons à tous presens et avenir, Nous avoir reçeu l'umble supplicacion de plusieurs bonnes gens faiseurs de bourses, nez de la nacion du païs de Bretaigne et d'ailleurs, demourans en nostre Ville de Paris, contenant que comme ils aient puis nagaires eu et encores ont voulenté et devocion à saint Brieuc des Vaux, ils en l'onneur et remembrance de Dieu et de la benoite vierge Marie et d'icellui saint, se assembleroient voulentiers une fois l'an, en l'une des eglises de nostredicte Ville, par manière de confrarie pour faire celebrer messes, comme plusieurs autres ont acoustumé de faire, et y faire les ordonnances qui s'ensuivent:
+  cs: |-
+    Karel atd. Oznamujeme všem nynějším i budoucím, že jsme přijali pokornou prosbu několika dobrých lidí, výrobců měšců {faiseurs de bourses}, rodem ze země Bretaně a odjinud, bydlících v našem městě Paříži, která obsahovala, že jelikož od nedávna mají a dosud chovají vůli a zbožnou úctu ke svatému Brieucovi des Vaux, rádi by se ke cti a na památku Boha, blahoslavené Panny Marie a tohoto světce scházeli jednou do roka v jednom z kostelů našeho řečeného města na způsob bratrstva {confrarie}, aby dávali sloužit mše, jak to mnozí jiní obvykle činí, a aby tam ustanovili nařízení, která následují:
+- typ: odstavec
+  de: |-
+    1. C'est assavoir, que quand aucun vouldra soy mestre en ladicte confrarie, il paiera douze deniers parisis pour son entrée, et d'ilecques en avant par chacun an douze deniers au jour de la feste dudit saint.
+  cs: |-
+    1. Totiž, když někdo bude chtít vstoupit do řečeného bratrstva, zaplatí za svůj vstup dvanáct pařížských denárů {deniers parisis} a odtud dále každoročně dvanáct denárů v den svátku řečeného světce.
+- typ: odstavec
+  de: |-
+    2. Item, quand aucun des frères ou seures de ladicte confrarie yront de vie à trespassement, ils seront tenus de laissier à ycelle confrarie une livre de cire ou la value.
+  cs: |-
+    2. Item, když někdo z bratří nebo sester řečeného bratrstva přejde ze života na smrt, bude povinen odkázat tomuto bratrstvu libru vosku nebo její hodnotu.
+- typ: odstavec
+  de: |-
+    3. Item, seu aucun ou aucune se vouloit partir ou mectre hors d'icelle, il sera tenu de paier pour son yssue une livre de cire ou la value.
+  cs: |-
+    3. Item, kdyby někdo nebo některá chtěl z něho odejít nebo vystoupit, bude povinen zaplatit za svůj odchod libru vosku nebo její hodnotu.
+- typ: odstavec
+  de: |-
+    4. Item, lesdits frères et suers seront tenus de faire celebrer une messe dudit saint chacune sepmaine, à tel jour qu'ils vouldront eslire, et en telle esglise de nostredicte Ville que bon leur semblera.
+  cs: |-
+    4. Item, řečení bratři a sestry budou povinni dávat každý týden sloužit mši o řečeném světci, v den, který si zvolí, a v tom kostele našeho řečeného města, který uznají za vhodný.
+- typ: odstavec
+  de: |-
+    5. Item, ils seront tenus de faire celebrer une messe le jour de la feste d'icellui saint, aux despens de ladicte confrarie. Et quand aucun ou aucune des frères ou sueres sera alé de vie à trespassement, lesdis confrères seront tenus de faire
+  cs: |-
+    5. Item, budou povinni dávat sloužit mši v den svátku tohoto světce na náklady řečeného bratrstva. A když někdo nebo některá z bratří nebo sester přejde ze života na smrt, budou řečení spolubratři povinni dát
+poznamky:
+- n: 1
+  text: 'Konec stanov tašnářů z roku 1344. „Plaquier à boulie“ – připevňovat (zlaté ozdoby) pouhým přilepením na vařený klih nebo škrob místo přišití; „euvre enlevée“ = vypouklá (reliéfní, podložená) výšivka, „platte“ = plochá. Zlato pařížské a kyperské (or de Chypre) – zlaté vlákno (dutinky) nejlepší jakosti. Letnice roku 1344 připadly na 23. května, čtvrtek po nich na 27. května, jak listinu datuje editor.'

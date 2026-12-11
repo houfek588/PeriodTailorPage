@@ -1,0 +1,71 @@
+id: '129'
+list: '129'
+strana: recto
+sken: 155
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: VIII. 1656, septembre.
+  cs: VIII. 1656, září.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Louis XIV exemptant les teinturiers de bon teint des réceptions de maîtrises par lettres.
+  cs: |-
+    Patentní listina {Lettres patentes} Ludvíka XIV., která barvíře trvalých barev {teinturiers de bon teint} vyjímá z přijímání do mistrovství na základě [královských] listů {réceptions de maîtrises par lettres}.
+- typ: odstavec
+  de: |-
+    Arch. nat., 6e vol. de Louis XIV, X1a 8661, fol. 64. — Coll. Lamoignon, t. XIII, fol. 616.
+  cs: |-
+    Arch. nat., 6e vol. de Louis XIV, X1a 8661, fol. 64. — Coll. Lamoignon, t. XIII, fol. 616.
+- typ: odstavec
+  de: |-
+    Louis, par la grace de Dieu, Roy de France et de Navarre..... Desirans conceder auxdits exposans un moyen capable de conserver le merite de leur art dans la reputation, le credit, l'utilité et la necessité qu'il s'est acquises dans tous les royaulmes, pour l'honneur du commerce, l'avantage de nos subjets et le bien des habitants de nostre dite Ville de Paris..... Voulons et Nous plaist que doresnavant et à tousjours nul ne puisse estre maistre dudit art en nostre dite Ville, fauxbourgs et banlieue de Paris, s'il n'a subi ledit examen pardevant lesdits jurez en charge, fait les experiences ordinaires et suffizantes aux reglemens intervenus à cest effet, nonobstant toutes lettres de maistrise, soit pour naissances, baptesmes, advènemens à la couronne, mariages, entrées en nos villes, ainsy qu'il a esté fait en faveur des pelletiers, bonnetiers, fourbisseurs, orfèvres, marechaux et selliers. Voulons au contraire que, suivant lesdits statuts, personne ne soit admis audit art qu'en faisant chef d'œuvre et experience, à peine de cassation, nullité de telles receptions et de mille livres d'amende. Donné à Paris au mois de septembre, l'an de grace 1656.
+  cs: |-
+    Ludvík, z Boží milosti král Francie a Navarry… Přejíce si poskytnout řečeným žadatelům {exposans} prostředek, jímž by mohli uchovat zásluhy svého umění v pověsti, vážnosti, užitečnosti a nepostradatelnosti, jichž nabylo ve všech královstvích, ke cti obchodu, k prospěchu našich poddaných a k dobru obyvatel našeho řečeného města Paříže… Chceme a líbí se Nám, aby od nynějška a navždy nikdo nemohl být mistrem {maistre} tohoto umění v našem řečeném městě, na předměstích a v okolí {banlieue} Paříže, nesložil-li řečenou zkoušku před řečenými úřadujícími přísežnými {jurez en charge} a nevykonal-li obvyklé zkoušky {experiences} dostatečné podle předpisů, které k tomu byly vydány, a to bez ohledu na jakékoli mistrovské listy {lettres de maistrise}[^1], ať už [vydané] u příležitosti narození, křtů, nastoupení na trůn, sňatků či vjezdů do našich měst, jak se to již stalo ve prospěch kožešníků {pelletiers}, čepičářů {bonnetiers}, mečířů {fourbisseurs}, zlatníků, podkovářů a sedlářů. Naopak chceme, aby podle řečených stanov {statuts} nebyl k tomuto umění nikdo připuštěn jinak než zhotovením mistrovského kusu {chef d'œuvre} a vykonáním zkoušky, pod trestem zrušení a neplatnosti takového přijetí a pokuty {amende} tisíc liber. Dáno v Paříži v měsíci září léta Páně 1656.
+- typ: nadpis
+  uroven: 2
+  de: IX. 1669, août.
+  cs: IX. 1669, srpen.
+- typ: odstavec
+  de: |-
+    Lettres patentes contenant règlement et disposition nouvelle pour les teintures en grand et bon teint des draps, serges et étoffes de laine à Paris et dans le royaume.
+  cs: |-
+    Patentní listina obsahující řád a nové ustanovení o barvení suken {draps}, serží {serges} a vlněných látek trvalými barvami {en grand et bon teint} v Paříži a v celém království.
+- typ: odstavec
+  de: |-
+    Coll. Lamoignon, t. XV, fol. 529. — Recueil des règlements des manufactures, 1730, t. I, p. 343.
+  cs: |-
+    Coll. Lamoignon, t. XV, fol. 529. — Recueil des règlements des manufactures, 1730, t. I, p. 343.
+- typ: odstavec
+  de: |-
+    Il sera établi deux communautés :
+  cs: |-
+    Zřídí se dva cechy {communautés}:
+- typ: odstavec
+  de: |-
+    Les teinturiers de grand et bon teint des manufactures de laine;
+  cs: |-
+    barvíři trvalých barev pro vlnařské manufaktury;
+- typ: odstavec
+  de: |-
+    Les teinturiers de petit teint qui ne teindront pas en grand ni même en bleu et n'auront pas de cuves, mais simplement des chaudières de cuivre, suivant leur ancien usage.
+  cs: |-
+    barvíři netrvalých barev {teinturiers de petit teint}, kteří nebudou barvit trvalými barvami, a dokonce ani modře, a nebudou mít kádě {cuves}[^2], nýbrž pouze měděné kotle, podle svého starého zvyku.
+- typ: odstavec
+  de: |-
+    1 à 8. Un juré élu chaque année. — Liste des teintures de grand teint. — On marquera tous les draps teints auparavant. — 9. Listes des draps et serges à teindre. — 12. Défense de teindre de blanc en noir. — 15. Règlements pour les écarlates, gris, verts, céladons, rouges divers, orangers, bleus, jaunes, olive, feuilles mortes, nacarats. — 30. Le petit teint fera les tiretaines, sergettes et toutes étoffes de doublures. — 32. Teinture des laines. — 35. Les étoffes seront vérifiées avant
+  cs: |-
+    1–8. Každý rok se zvolí jeden přísežný {juré}. — Seznam barev trvalého barvení. — Všechna dříve obarvená sukna se označí. — 9. Seznamy suken a serží k barvení. — 12. Zákaz barvit z bílé na černou[^3]. — 15. Předpisy pro šarlatovou {écarlates}, šedé, zelené, seladonové {céladons}, různé červené, oranžové, modré, žluté, olivovou, barvu suchého listí {feuilles mortes} a nakarát {nacarats}[^4]. — 30. Barvíři netrvalých barev budou barvit tiretainy {tiretaines}[^5], sergetky {sergettes} a všechny podšívkové látky {étoffes de doublures}. — 32. Barvení vlny. — 35. Látky se před
+poznamky:
+- n: 1
+  text: Lettres de maîtrise – mistrovské listy, které král vydával (prodával) u slavnostních příležitostí (narození a křest prince, nastoupení na trůn, sňatek, slavnostní vjezd do města); jejich držitel se stal mistrem bez učení a mistrovského kusu. Cechy se proti nim bránily a některé, jako zde barvíři trvalých barev, dosáhly výjimky.
+- n: 2
+  text: Cuve – barvířská káď, zvláště káď na kypové (indigové, borytové) modré barvení, které bylo vyhrazeno barvířům trvalých barev; barvíři netrvalých barev barvili jen v kotlích (chaudières).
+- n: 3
+  text: Tj. přímo barvit bílé (nepředbarvené) sukno na černo; podle colbertovských předpisů se kvalitní černá musela nejprve založit modrým podkladem (borytem či indigem).
+- n: 4
+  text: Céladon – bledě šedozelená barva; nacarat – světlá jasně oranžovočervená barva.
+- n: 5
+  text: Tiretaine – levná smíšená tkanina (vlna s lnem nebo konopím), sergette – lehká tenká serž.

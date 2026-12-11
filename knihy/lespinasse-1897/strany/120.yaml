@@ -1,0 +1,72 @@
+id: '120'
+list: '120'
+strana: verso
+sken: 146
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    autres taintures quelconques ne pourront taindre, sur peine de perdre l'euvre et d'estre arse et de restituer à partie son domage, et de soixante sols au Roy et vint sols audits maistres et jurez dudit mestier.
+  cs: |-
+    jinými barvivy barvit nesmějí, pod trestem ztráty díla, které bude spáleno, náhrady škody poškozené straně a pokuty šedesáti sou {sols} králi a dvaceti sou řečeným mistrům {maistres} a přísežným {jurez} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    6. Item, iceulx tainturiers pevent et pourront ouvrer de nuit en toutes saisons, se il leur plaist.
+  cs: |-
+    6. Rovněž tito barvíři {tainturiers} smějí a budou smět pracovat v noci v kteroukoli roční dobu, bude-li se jim líbit.
+- typ: odstavec
+  de: |-
+    7. Item, se aucun tainturier fait faute en aucune faulce ne deffendue coulleur, il sera tenu de amender l'euvre souffisament à ses despens, se amender se puet bonnement, et se non, de paier l'interest raisonnable de partie au dict et au regart des jurez ou autres en ce cognoissans, et au sallaire resonnable desdiz jurez ou autres qui l'euvre visiteront.
+  cs: |-
+    7. Rovněž dopustí-li se některý barvíř chyby nějakou falešnou nebo zakázanou barvou, bude povinen dílo na své náklady dostatečně napravit, lze-li je řádně napravit; a nelze-li, zaplatit straně přiměřenou náhradu podle výroku a uvážení přísežných nebo jiných znalců a přiměřenou odměnu řečeným přísežným nebo jiným, kteří dílo prohlédnou.
+- typ: odstavec
+  de: |-
+    8. Item, que lesdiz tainturiers pueent et pourront taindre pour autruy et non pour eulx, ne pour leur famille, toutes manières de draps, laines et autres choses appartenant oudit mestier, excepté qu'ils pourront taindre pour eulx et pour leurs gens, pour leur user seulement et sans fraude, et en prenant avant toute euvre congié de ce faire aux jurez dudit mestier.
+  cs: |-
+    8. Rovněž že řečení barvíři smějí a budou smět barvit pro jiné, a nikoli pro sebe ani pro svou rodinu, všechny druhy sukna {draps}, vlny a jiných věcí náležejících k řečenému řemeslu {mestier}; vyjma toho, že budou smět barvit pro sebe a pro svou čeleď, jen pro vlastní potřebu a bez podvodu, a to tak, že si k tomu předem vyžádají svolení přísežných řečeného řemesla.
+- typ: odstavec
+  de: |-
+    9. Item, lesdits tainturiers, selon la teneur de leur registre ancien dont ils ont usé jusques à present, n'ont riens paié ne payent de tonlieu ne de coustume de chose qu'ils ayent vendues ne acheté appartenant à leurdit mestier, fors le droit du pois le Roy, quant la chose est pesée au pois le Roy.
+  cs: |-
+    9. Rovněž řečení barvíři podle znění svého starého registru, jehož až dosud užívali, neplatili ani neplatí žádné mýto {tonlieu} ani clo {coustume} z věcí náležejících k jejich řemeslu, které prodali nebo koupili, vyjma poplatku za královskou váhu {pois le Roy}, když se věc váží na královské váze.
+- typ: odstavec
+  de: |-
+    10. Item, iceulx tainturiers demourans en la terre du Roy ou en celle de l'evesque de Paris doivent chacun six sols de haulban et quatre sols pour planches, selon la teneur de leurs anciens registres.
+  cs: |-
+    10. Rovněž tito barvíři sídlící na území krále nebo na území pařížského biskupa platí každý šest sou haulbanu {haulban}[^1] a čtyři sou za prkna, podle znění svých starých registrů.
+- typ: odstavec
+  de: |-
+    11. Item, ceulx qui demeurent en la terre du chamberrier de France doivent chascun an six sols de haulban et ne doivent riens pour planches.
+  cs: |-
+    11. Rovněž ti, kdo sídlí na území francouzského komořího {chamberrier de France}, platí každý ročně šest sou haulbanu a za prkna neplatí nic.
+- typ: odstavec
+  de: |-
+    12. Item, les tainturiers demeurans en la terre du Temple ne doivent chascun que quatre sols, par chascun an, pour planches, selon la teneur de leurs anciens registres.
+  cs: |-
+    12. Rovněž barvíři sídlící na území Templu platí každý jen čtyři sou ročně za prkna, podle znění svých starých registrů.
+- typ: odstavec
+  de: |-
+    13. Item, et s'il avenoit que les maistres dudit mestier esleus par justice eussent ou aient affaire de conseil pour faire aucune visitation appartenante audit mestier, ils pourront faire assembler par un sergent du Roy les maistres et varlets dudit mestier tel comme bon leur semblera, jusques au nombre de six seulement; et se aucun en est deffaillant sans vraie essoine, il paiera, pour chascun deffault, dix sols d'amende(1).
+  cs: |-
+    13. Rovněž přihodí-li se, že by mistři řečeného řemesla zvolení soudem potřebovali radu k provedení nějaké prohlídky {visitation} náležející k řečenému řemeslu, budou moci skrze královského soudního sluhu {sergent du Roy} svolat mistry a pacholky {varlets} řečeného řemesla, jaké uznají za vhodné, avšak nejvýše šest; a nedostaví-li se někdo z nich bez řádné omluvy {essoine}, zaplatí za každé nedostavení deset sou pokuty {amende}(1).
+- typ: odstavec
+  de: |-
+    En tesmoing de ce nous avons fait mectre à ces lettres le seel de la prevosté de Paris. Ce fut fait le vendredy VIe jour de juillet, l'an de grace mil CCCLXXV(2).
+  cs: |-
+    Na svědectví toho jsme k tomuto listu dali připojit pečeť pařížského prévôtství. Stalo se v pátek 6. dne července léta Páně MCCCLXXV(2).
+- typ: odstavec
+  de: (1) 14. Le valet qui n'achève pas le service dû à son maître ne pourra se louer ailleurs.
+  cs: (1) 14. Pacholek {valet}, který nedokončí službu, již dluží svému mistrovi, se nebude smět najmout jinde.
+- typ: odstavec
+  de: 15. La veuve d'un maître pourra continuer le métier avec un ouvrier capable, mais sans apprentis.
+  cs: 15. Vdova po mistrovi bude moci pokračovat v řemesle se schopným dělníkem {ouvrier}, avšak bez učňů {apprentis}.
+- typ: odstavec
+  de: |-
+    (2) 1383, 17 novembre. — Sentence du prévôt de Paris sur la teinture noire de moulée, dite noir de chaudière: «A touz ceulx qui ces presentes lettres verront, Audoin Chauveron..... eu sur ce grande deliberation tant auxdits avocas et procureur du Roy, comme aux gens de mestiers cy-dessus nommez,
+  cs: |-
+    (2) 1383, 17. listopadu. — Rozhodnutí pařížského prévôta {Sentence du prévôt de Paris} o černém barvení moulée, zvaném kotlová čerň {noir de chaudière}: „Všem, kdo tento list uvidí, Audoin Chauveron… po důkladné poradě o tom jak s řečenými královskými advokáty a prokurátorem {procureur du Roy}, tak s lidmi výše jmenovaných řemesel,
+poznamky:
+- n: 1
+  text: Haulban (hauban) – roční dávka placená králi, jíž si řemeslníci („haubaniers“) vykupovali osvobození od některých tržních poplatků; „prkna“ (planches) jsou zřejmě poplatek za užívání prkenných lávek či stánků, přesný význam nejistý. Komoří Francie (chambrier de France) a řád templářů měli v Paříži vlastní pozemkovou vrchnost a soudní obvod.

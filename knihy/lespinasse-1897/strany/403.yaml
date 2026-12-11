@@ -1,0 +1,72 @@
+id: '403'
+list: '403'
+strana: recto
+sken: 429
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    raffiné. Il se composait de cinq pièces: bourse ronde à carrés de cuir garnis de pendants; bourse de velours brodée d'or et d'argent, avec pendants, crépines et boutons; gibecière maroquin avec fer et ressort doublée de soie; autre gibecière maroquin à fer cambré; collet de maroquin à usage d'homme bien taillé.
+  cs: |-
+    vytříbené práce. Skládal se z pěti kusů: kulatý měšec {bourse ronde} s koženými cípy {carrés} opatřenými přívěsky {pendants}; sametový měšec vyšitý zlatem a stříbrem, s přívěsky, třásněmi {crépines} a knoflíky; brašna {gibecière} z marokénu {maroquin} s rámem {fer} a perem {ressort}, podšitá hedvábím; další brašna z marokénu s prohnutým rámem {fer cambré}; a dobře střižený pánský kolet {collet} z marokénu.[^1]
+- typ: odstavec
+  de: |-
+    La confirmation de Louis XIV, de décembre 1659, fournit un nouveau texte de statuts en quarante-neuf articles, rappelant les mêmes règlements et les mêmes conditions de travail (1). Divers arrêts fixent leur situation à l'égard des gantiers, des peaussiers et des tailleurs.
+  cs: |-
+    Potvrzení Ludvíka XIV. z prosince 1659 přináší nové znění stanov {statuts} o čtyřiceti devíti článcích, které opakuje tytéž řády a tytéž pracovní podmínky (1). Různé nálezy {arrêts} vymezují jejich postavení vůči rukavičkářům {gantiers}, koželuhům-kožešníkům {peaussiers} a krejčím {tailleurs}.
+- typ: odstavec
+  de: |-
+    Pour les offices, ils obtinrent l'union des jurés moyennant 3,000 livres, et les inspecteurs, en 1745, pour 6,000 livres. Ces sommes indiquent un métier peu important et surtout peu nombreux. Un dernier texte de statuts vient, en 1750, avec quarante-sept articles contenant les mêmes détails de fabrication; exception est faite pour l'époque moderne, où les règlements ne visent que les questions de personnes et d'administration financière.
+  cs: |-
+    Pokud jde o úřady {offices}, dosáhli připojení úřadů přísežných {jurés} za 3 000 liber {livres} a roku 1745 úřadů inspektorů za 6 000 liber. Tyto částky svědčí o řemesle málo významném a hlavně málo početném. Poslední znění stanov přichází roku 1750 se čtyřiceti sedmi články, které obsahují tytéž podrobnosti výroby; to je pro novější dobu výjimka, neboť tehdy se řády jinak týkají jen otázek osob a finanční správy.
+- typ: odstavec
+  de: |-
+    Depuis le XVIe siècle, ils avaient fabriqué le vêtement en cuir, d'abord le collet ou petit manteau, puis, au XVIIe siècle, les caleçons, camisoles et brayers ou culottes en peau de chamois. Le «brayer» se retrouve dans le chef-d'œuvre, en 1750, avec une bourse et gibecière mais dans le sens de bandages. Savary les cite dans son tableau des communautés. En 1776, ils formèrent la vingt-troisième commmunauté avec les gantiers et ceinturiers, le prix de maîtrise étant porté à 400 livres. Malgré ses règlements fréquents et très étendus, la place des boursiers dans la population ouvrière n'avait que bien peu d'importance, comme celle des gainiers, miroitiers, doreurs sur cuir et autres métiers d'art (2).
+  cs: |-
+    Od 16. století zhotovovali kožený oděv, nejprve kolet neboli krátký plášť {petit manteau}, potom v 17. století spodky {caleçons}, kamizoly {camisoles} a brayery neboli kalhoty ke kolenům z kamzičí kůže {culottes en peau de chamois}. „Brayer“ se objevuje i v mistrovském kusu {chef-d'œuvre} z roku 1750 spolu s měšcem {bourse} a brašnou, avšak ve smyslu bandáže [kýlního pásu]. Savary je uvádí ve svém přehledu cechů. Roku 1776 vytvořili spolu s rukavičkáři a výrobci opasků {ceinturiers} dvacátý třetí cech {communauté}; poplatek za mistrovské právo {maîtrise} byl zvýšen na 400 liber. Přes časté a velmi obsáhlé řády mělo postavení vačkářů {boursiers} mezi pracujícím obyvatelstvem jen pramalý význam, podobně jako postavení pouzdrařů {gainiers}, zrcadlářů {miroitiers}, zlatičů kůže {doreurs sur cuir} a jiných uměleckých řemesel (2).
+- typ: nadpis
+  uroven: 2
+  de: I. 1323, 24 février.
+  cs: I. 1323, 24. února.
+- typ: odstavec
+  de: |-
+    Sentence du prévôt de Paris qui contient les statuts des boursiers de lièvre et de chevrotin (3).
+  cs: |-
+    Rozhodnutí {sentence} pařížského prévôta, které obsahuje stanovy vačkářů zhotovujících měšce ze zaječích kožek a z kůzlečiny (3).
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. fr. 24069, fol. 43 v°. — Ms. fr. 11709, fol. 5. — Coll. Lamoignon, t. I, fol. 471.
+  cs: |-
+    Bibl. nat., ms. fr. 24069, fol. 43 v°. — Ms. fr. 11709, fol. 5. — Coll. Lamoignon, t. I, fol. 471.
+- typ: odstavec
+  de: |-
+    A touz ceus qui ces lettres verront, Jehan Loncle, garde de la prevosté de Paris, salut. Comme les bonnes gens et tout le commun du mestier des boursiers de bourses de lièvres et de chevrotin de la Ville de Paris nous eussent supplié et requis..... Avons fait, ordené et establi les poins et les articles qui s'ensuivent:
+  cs: |-
+    Všem, kdo tento list uvidí, Jehan Loncle, správce pařížského prévôtství {garde de la prevosté}, pozdrav. Jelikož nás dobří lidé a celá obec řemesla {mestier} vačkářů, kteří zhotovují měšce ze zaječích kožek a z kůzlečiny ve městě Paříži, prosili a žádali..... učinili, nařídili a ustanovili jsme body a články, které následují:
+- typ: odstavec
+  de: |-
+    1. Que nuls ne nulles doudit mestier face faire, vende ne achete bourses de lièvres et de chevrotins forrées de mouton, ne bourses de mouton forrées de lyèvre.
+  cs: |-
+    1. Aby nikdo, muž ani žena, z řečeného řemesla nedával zhotovovat, neprodával ani nekupoval měšce ze zaječích kožek a z kůzlečiny podšité skopovou kožešinou {mouton} ani měšce ze skopovice podšité zaječí kožešinou.
+- typ: odstavec
+  de: |-
+    (1) Voir les articles 31 à 48, liste de tous les objets de fabrication.
+  cs: |-
+    (1) Viz články 31 až 48, seznam všech vyráběných předmětů.
+- typ: odstavec
+  de: |-
+    (2) Statuts et règlements des maîtres boursiers, colletiers, pochetiers, caleçonniers, faiseurs de brayers, gibecières, mascarines, escarcelles de draps d'or, d'argent et de buffle. Paris, Vaugon, 1713, in-4°. — Grou, 1733, in-8°. — Valade, 1774, in-12. — Desprez, 1756, in-4°.
+  cs: |-
+    (2) Statuts et règlements des maîtres boursiers, colletiers, pochetiers, caleçonniers, faiseurs de brayers, gibecières, mascarines, escarcelles de draps d'or, d'argent et de buffle. Paris, Vaugon, 1713, in-4°. — Grou, 1733, in-8°. — Valade, 1774, in-12. — Desprez, 1756, in-4°.[^2]
+- typ: odstavec
+  de: |-
+    (3) En tête du manuscrit de la Sorbonne, un dessin représente une bourse carrée, entourée de clous à pointes et soutenue par une ganse en soie ou en cuir.
+  cs: |-
+    (3) V záhlaví sorbonnského rukopisu je kresba čtverhranného měšce, lemovaného hřebíčky s hroty a zavěšeného na hedvábné nebo kožené šňůrce {ganse}.
+poznamky:
+- n: 1
+  text: 'Collet (kolet) je v kontextu vačkářů kožený oděv kryjící trup a ramena – kolet, kabátec bez rukávů nebo s krátkými křidélky, nošený přes kabátec (známý „collet de buffle“ z buvolí kůže); editor ho vykládá jako „petit manteau“. Nejde o límec, jak zní obecné heslo glosáře collet. Carrés (v listinách quarrés, carres) jsou podle vysvětlení editora (s. 413, pozn. 2) rohy či cípy měšce; fer = kovový rám (rozvírací uzávěr) brašny, ressort = pero rámu.'
+- n: 2
+  text: 'Název tisku stanov se ponechává v originále: „Stanovy a řády mistrů vačkářů, koletářů, výrobců kapes (pochetiers), spodků (caleçonniers), brayerů [kýlních pásů a kalhot], brašen, maskarin a tobolek ze zlatohlavu, stříbrohlavu a z buvolí kůže“. Mascarine – nejasný druh drobného koženého výrobku (snad pouzdro či maska); slovníky ho neuvádějí.'

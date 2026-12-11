@@ -1,0 +1,67 @@
+id: '410'
+list: '410'
+strana: verso
+sken: 436
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    chanter, le jour des obsèques dudit defunt, une messe de Requiem aux despens d'icelle.
+  cs: |-
+    zpívat v den pohřbu řečeného zesnulého zádušní mši {messe de Requiem} na náklady bratrstva.
+- typ: odstavec
+  de: |-
+    Nous leur voullons donner congié et licence d'eulx assembler toutes et quantes fois que bon leur semblera pour les causes dessusdictes. Pour quoy Nous, ces choses considerées, approuvans et louans le bon propos desdiz supplians, à iceulx avons donné et donnons de grace especial par ces presentes congié et licence d'eulx assembler toutes et quantes fois, et en icelle eglise de nostredicte Ville que bon leur semblera, pour le fait de ladicte confrarie (1)..... Donné à Paris le vingt cinquiesme jour de fevrier, l'an de grace mil trois cens quatre vingt et dix huit, le dix neuviesme de nostre règne.
+  cs: |-
+    [Prosili], abychom jim ráčili dát svolení a povolení scházet se, kdykoli a kolikrát uznají za dobré, z výše uvedených důvodů. Proto My, uvážíce tyto věci a schvalujíce a chválíce dobrý úmysl řečených prosebníků, jsme jim ze zvláštní milosti touto listinou dali a dáváme svolení a povolení scházet se kdykoli a kolikrát [budou chtít], a to v tom kostele našeho řečeného města, který uznají za dobrý, kvůli záležitostem řečeného bratrstva {confrarie} (1)..... Dáno v Paříži dvacátého pátého dne února léta Páně tisícího třístého devadesátého osmého, devatenáctého roku našeho panování.[^1]
+- typ: nadpis
+  uroven: 2
+  de: IV. 1489, 15 avril.
+  cs: IV. 1489, 15. dubna.
+- typ: odstavec
+  de: |-
+    Sentence du prévôt de Paris, homologative de statuts pour les boursiers, en 7 articles.
+  cs: |-
+    Rozhodnutí {sentence} pařížského prévôta schvalující stanovy {statuts} vačkářů {boursiers}, o 7 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre vert neuf, Y 6¹, fol. 147. — Coll. Lamoignon, t. V, fol. 177.
+  cs: |-
+    Arch. nat., Livre vert neuf, Y 6¹, fol. 147. — Coll. Lamoignon, t. V, fol. 177.
+- typ: odstavec
+  de: |-
+    A tous ceuls qui ces presentes lettres verront, Jaques d'Estouteville..... augmentant et diminuant lesdites anciennes ordonnances, avons adjousté à icelles les poins et articles cy-après declairez:
+  cs: |-
+    Všem, kdo tento list uvidí, Jaques d'Estouteville..... rozšiřujíce a zkracujíce řečená stará nařízení, jsme k nim připojili body a články níže vyhlášené:
+- typ: odstavec
+  de: |-
+    1. Premièrement que toutes bources de chevrotin doivent estre doublées de bon cuir conroyé d'alun, et en la doubleure desdictes bources, peut bien avoir une cousture du long de la bource, et au chevrotin du dessus, ne doit avoir trou, s'il n'est rentraict bien et souffisament. Et aussy lesdictes bources seront cousues à doublon tout au long des carrés, et s'il y a enture au doublon, elle sera entée bien et deuement et le doublon croisé et entier; au fons auront bon pendant de cuir et bonnes reinforces dedens le pendant, et atachez à point feutifs ou à courant à tour entier, ou à pendant de fil, bien et souffisamment attaché. Et aussy que les bources soient bien seurfillées de fil ou de soye. Et semblablement, une gibecière à fer, couverte de cuir, de soye ou autres bonnes estoffes, qu'elles quelles soient, sera doublée de cuir, de toille ou autre bonne estoffe; et aussy
+  cs: |-
+    1. Především, aby všechny měšce {bources} z kůzlečiny {chevrotin} byly podšity dobrou kůží vydělanou kamencem {cuir conroyé d'alun}; v podšívce {doubleure} řečených měšců smí být jeden šev po délce měšce, ale v kůzlečině svrchní strany nesmí být díra, není-li dobře a dostatečně zapošita {rentraict}. A řečené měšce budou také po celé délce cípů {carrés} šity se zdvojeným proužkem {à doublon}; a je-li proužek nastavován {enture}, bude nástavek proveden dobře a řádně a proužek bude křížený a celistvý. U dna budou mít dobrý kožený přívěsek {pendant} a uvnitř přívěsku dobré výztuhy {reinforces}, a [přívěsek bude] připevněn stehy „feutifs“ nebo stahovací šňůrou {courant} vedenou dokola, nebo [měšec bude mít] přívěsek z nitě, dobře a dostatečně připevněný. A také aby měšce byly dobře obšity {seurfillées} nití nebo hedvábím. A podobně brašna s rámem {gibecière à fer}, potažená kůží, hedvábím nebo jinými dobrými látkami, ať jsou jakékoli, bude podšita kůží, plátnem {toille} nebo jinou dobrou látkou; a také[^2]
+- typ: odstavec
+  de: |-
+    (1) 1415, 1er mars. — Lettres de Tanneguy du Chastel, prévôt de Paris, relatives aux statuts des boursiers. (Mention dans Lamoignon, t. IV, fol. 112.)
+  cs: |-
+    (1) 1415, 1. března. – Listina Tanneguye du Chastel, pařížského prévôta, týkající se stanov vačkářů. (Zmínka v Lamoignon, t. IV, fol. 112.)
+- typ: odstavec
+  de: |-
+    1432, 18 octobre. — Sentence de Simon Morlier, prévôt de Paris, homologative d'un accord entre les tassetiers et les boursiers. (Mention dans Lamoignon, t. IV, fol. 234.)
+  cs: |-
+    1432, 18. října. – Rozhodnutí Simona Morliera, pařížského prévôta, schvalující dohodu mezi tašnáři {tassetiers} a vačkáři. (Zmínka v Lamoignon, t. IV, fol. 234.)
+- typ: odstavec
+  de: |-
+    1447, 21 août. — Arrêt prescrivant que les tassetiers ne pourraient faire ni clouer leurs tassettes de clous d'étain, de plomb, de peautre, ni de coquilles de poisson, sur la demande des courroyers. (Mention dans Lamoignon, t. IV, fol. 327.)
+  cs: |-
+    1447, 21. srpna. – Nález {arrêt} nařizující na žádost řemenářů {courroyers}, že tašnáři nesmějí zhotovovat ani přibíjet na své taštičky {tassettes} hřebíčky z cínu, olova, cínové slitiny {peautre} ani z rybích lastur. (Zmínka v Lamoignon, t. IV, fol. 327.)
+- typ: odstavec
+  de: |-
+    1463, 7 septembre. — Arrêt du Parlement portant que les jurés des boursiers pourront faire des visites dans les galeries du palais avec l'autorisation du bailli. (Coll. Delamare, ms. fr. 21792, fol. 200.)
+  cs: |-
+    1463, 7. září. – Nález parlamentu, podle něhož přísežní {jurés} vačkářů smějí se svolením bailliho konat prohlídky {visites} v galeriích [Justičního] paláce. (Coll. Delamare, ms. fr. 21792, fol. 200.)
+poznamky:
+- n: 1
+  text: 'První věta navazuje na prosbu suplikantů na předchozí straně (editor vypustil část textu). Rok 1398 je počítán od Velikonoc, 25. února 1398 starého stylu = 25. února 1399; devatenáctý rok panování Karla VI. (od září 1380) tomu odpovídá. Poznámka (1) je v tisku sázena ve dvou sloupcích jako soupis aktů.'
+- n: 2
+  text: 'Kůže vydělaná kamencem (cuir conroyé d''alun) – bílá jircha, měkká a světlá. Doublon = zdvojený proužek kůže všitý do švu mezi cípy (carrés) měšce jako lem a výztuha; enture = nastavení (napojení) proužku. Pendant – přívěsek (dlouhý třapec či poutko) na dně měšce. Courant = stahovací šňůra, jíž se měšec zavíral. „Point feutif“ (jinde „point fautif“, „points faillys“) – druh stehu, jehož přesný význam se nepodařilo zjistit; ponechán v originále.'

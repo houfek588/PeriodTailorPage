@@ -1,0 +1,62 @@
+id: '406'
+list: '406'
+strana: verso
+sken: 432
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    2. Item, quiconques fera tassetes ou tasses et sursains (1) non ferrés, en la Ville et banlieue de Paris, il sera tenuz à faire poins suffisans selon ce que l'euvre le dessira. Et qui fera le contraire, il paiera et sera tenuz de paier six soulz d'amande, c'est assavoir quatre soulz au Roy et deux soulz aux maistres qui garderont ledit mestier.
+  cs: |-
+    2. Item, kdokoli bude ve městě Paříži a v jejím okolí {banlieue} zhotovovat taštičky {tassetes} neboli tašky {tasses} a neokované nadpásy {sursains} (1), je povinen dělat dostatečné stehy {poins}, jak to bude práce vyžadovat. A kdo bude jednat jinak, zaplatí a bude povinen zaplatit šest sou {soulz} pokuty {amande}, totiž čtyři sou králi a dvě sou mistrům {maistres}, kteří budou řečené řemeslo {mestier} střežit.
+- typ: odstavec
+  de: |-
+    3. Item, il fera de la tassete ou tasses le couvercle tout de vache, et tout le remenent de veau ou de vaiche, qui voudra, c'est assavoir le fons, le ferment et la pièce neite (2) dedanz et le ferment, le fons et le cuvecle fouré dedanz de cuir blanc ou d'autre cuir suffisant; et chascune pièce dedenz sera d'un mesme cuir, c'est à savoir d'un cuir blanc, vert, vermeil ou d'autre cuir suffisant; et sera li fons cousu à deux chiez et le ferment orllé suffisaument. Et qui autrement le fera doires en avant l'evre sera tenue et reputée pour fausse, et sera arse, et paiera l'amande, exceptées les tassetes ou tasses de VI poces cousu ou au dessous, don mancion sera faite ci dessous.
+  cs: |-
+    3. Item, víko {couvercle} taštičky neboli tašky udělá [tašnář] celé z hovězí kůže a celý zbytek z telecí nebo z hovězí, jak bude chtít, totiž dno {fons}, uzávěr {ferment} a vnitřní díl „neite“ (2); a uzávěr, dno a víko budou uvnitř podšity {fouré} bílou usní nebo jinou dostatečnou kůží; a každý vnitřní díl bude z téže kůže, totiž z bílé, zelené, červené nebo jiné dostatečné usně; a dno bude sešito dvojitou nití {à deux chiez} a uzávěr dostatečně olemován {orllé}. A kdo to napříště udělá jinak, jeho výrobek bude pokládán a považován za falešný a bude spálen a [výrobce] zaplatí pokutu; vyjímají se taštičky neboli tašky, které mají po sešití šest palců {poces} nebo méně, o nichž bude zmínka níže.[^1]
+- typ: odstavec
+  de: |-
+    4. Item, et quiconques fera tassetes ou tasses de VI poces cousues ou au dessous, faire les pourra telles, et de celle estoffe comme il li plaira, et qu'elles soient fourées dedenz de cuir blanc ou d'autre cuir, s'il li plait, ou cas où le covecle ne seroit de vache, ou quel cas il faudra qu'elles soient estoffées ausin bien comme dessus VI poces, sauf le fons, le fremant et la pièce noire (3) qui pouront faire de bazenne bone. Et qui sera trové faisant le contraire, il paiera la dessusdicte amande, et seront lesdictes tasses arses.
+  cs: |-
+    4. Item, kdokoli bude zhotovovat taštičky neboli tašky, které mají po sešití šest palců nebo méně, smí je dělat takové a z takového materiálu {estoffe}, jak se mu zlíbí, a smí je uvnitř podšít bílou usní nebo jinou kůží, bude-li chtít, v případě, že by víko nebylo z hovězí kůže; v kterémžto případě budou muset být vypraveny stejně dobře jako ty nad šest palců, vyjma dna, uzávěru a „černého“ dílu (3), které smějí dělat z dobré bazany {bazenne}. A kdo bude přistižen, že jedná jinak, zaplatí výše uvedenou pokutu a řečené tašky budou spáleny.[^2]
+- typ: odstavec
+  de: |-
+    5. Item, que toutes tassetes ou tasses qui seront estoffées ou garnies de chevretins soient toutes estoffées de chevretins ou de lièvre, et le fons et le fermant de veel ou de vache; et sera le covecle, le fons et le fremen fouré de cuir blanc ou d'autre cuir suffisant. Et quiconques fera le contraire, il paiera ladite amende et sera l'euvre arsse, excepté lesdictes tasses de VI poces cousus ou au dessous, desquelles le covecle seroit de vache. Et pouront faire tels traianz, comme il leur plaira, mais qui soient de bon cuir et soffisant.
+  cs: |-
+    5. Item, aby všechny taštičky neboli tašky, které budou vypraveny nebo opatřeny kůzlečinou {chevretins}, byly celé vypraveny kůzlečinou nebo zaječinou a dno a uzávěr [byly] z telecí nebo hovězí kůže; a víko, dno a uzávěr budou podšity bílou usní nebo jinou dostatečnou kůží. A kdokoli bude jednat jinak, zaplatí řečenou pokutu a výrobek bude spálen, vyjma řečených tašek o šesti palcích po sešití nebo menších, jejichž víko by bylo z hovězí kůže. A smějí dělat řemínky {traianz} takové, jak se jim zlíbí, jen ať jsou z dobré a dostatečné kůže.[^3]
+- typ: odstavec
+  de: |-
+    6. Item, que nuls dudit mestier ne poura avoir dores en avant aucun aprantiz qui soient leur allouez à mains de IIII ans de terme et au dessus. Et de ce seront faites lettres soubz le scel du Chastellet on d'autre seel autanticle (4); et pour ce ne seront-il mie reçeus au chief des IIII ans, se il n'est trouvé suffisant ou regart des dessusdicts.
+  cs: |-
+    6. Item, aby nikdo z řečeného řemesla napříště nesměl mít žádného učně {aprantiz}, který by u něho nebyl najat na dobu čtyř let a delší. A o tom budou vyhotoveny listiny pod pečetí Châteletu nebo pod jinou autentickou pečetí (4); a přesto nebudou [učni] po uplynutí čtyř let přijati, nebudou-li podle posouzení výše uvedených shledáni způsobilými.
+- typ: odstavec
+  de: |-
+    7. Item, que lidiz maistres ne puisse pandent le terme dessusdict vandre ne quitter ses aprantiz, se il n'est qui soit au lit de la mort ou d'autre longue maladie malade, ou qu'il voise en son voiage d'oustre mer, ou qu'il deschiect de son estat
+  cs: |-
+    7. Item, aby řečení mistři nesměli během řečené doby své učně prodat ani propustit, ledaže by [mistr] ležel na smrtelné posteli nebo byl stižen jinou dlouhou nemocí, nebo by se vydal na svou zámořskou pouť, nebo by upadl ze svého stavu
+- typ: odstavec
+  de: |-
+    (1) Sorte de ceinture large, ornée souvent de clous ou de pierreries. «III onces de perles pour mectre à une seurceinte à cordelier.» (Comptes de l'argenterie, t. II, p. 38.)
+  cs: |-
+    (1) Druh širokého pásu, často zdobeného hřebíčky nebo drahokamy. „III onces de perles pour mectre à une seurceinte à cordelier“ [tři unce perel k nasazení na nadpás se šňůrou]. (Comptes de l'argenterie, t. II, p. 38.)
+- typ: odstavec
+  de: '(2) Ms. Châtelet: «neitte».'
+  cs: '(2) Ms. Châtelet: „neitte“.'
+- typ: odstavec
+  de: |-
+    (3) Ms. Châtelet: «noire». Ces deux termes art. 3 et 4, doivent être une incorrection de copie.
+  cs: |-
+    (3) Ms. Châtelet: „noire“. Oba tyto výrazy v čl. 3 a 4 jsou zřejmě chybou opisovače.[^4]
+- typ: odstavec
+  de: '(4) Ms. Châtelet: «autentique».'
+  cs: '(4) Ms. Châtelet: „autentique“.'
+poznamky:
+- n: 1
+  text: 'Tasse / tassete – taška, taštička nošená u pasu (srov. něm. Tasche); couvercle (covecle) = víko neboli klopa, fons = dno, ferment (fremant) = uzávěr (ústí s přezkou či zápinkou). „Cousu à deux chiez“ (à deux chefs) = šité dvojitou (dvoupramennou) nití. „VI poces cousu“ – míra tašky po sešití (šest palců, asi 16 cm).'
+- n: 2
+  text: 'Smysl ustanovení není zcela jasný: malé tašky smějí být libovolné, jestliže víko není z hovězí kůže; je-li víko hovězí, musí být vypraveny jako velké (srov. konec čl. 5). Bazane (bazenne) = ovčí kůže vydělaná tříslem, levnější podšívková useň.'
+- n: 3
+  text: 'Traianz (traiants, tirants) – zřejmě řemínky či šňůrky, jimiž se taška stahovala nebo zavěšovala.'
+- n: 4
+  text: 'V tisku je konec slova „copi[e]“ nedotištěn (sken je v tomto místě úplný); v přepisu doplněno „copie.“'

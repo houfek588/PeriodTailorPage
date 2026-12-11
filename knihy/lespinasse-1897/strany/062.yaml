@@ -1,0 +1,49 @@
+id: '062'
+list: '62'
+strana: verso
+sken: 88
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TITRE V. LINGÈRES, TOILIÈRES, CANEVASSIÈRES.
+  cs: TITUL V. ŠVADLENY PRÁDLA, OBCHODNICE S PLÁTNEM, OBCHODNICE S KANAVOU.
+- typ: odstavec
+  de: |-
+    D'azur à une fasce dentelée d'argent, surmontée d'une aune couchée de même, marquée de sable, et en pointe d'une paire de ciseaux camars d'or ouverts en sautoir (1).
+  cs: |-
+    V modrém štítě stříbrné zubaté břevno, nad ním ležící loket {aune} téže barvy s černými dílky a v patě štítu zlaté nůžky s tupými hroty {ciseaux camars}, rozevřené do ondřejského kříže (1).[^1]
+- typ: odstavec
+  de: |-
+    Le commerce de la lingerie débute à Paris dans des temps très reculés par un privilège de vendeuses de toiles et autres objets de friperie, installées dans une partie des Halles près des Saints Innocents. Ce privilège, déjà ancien lorsque Philippe Auguste lui consacra les lettres patentes de janvier 1189, fut confirmé successivement jusqu'au milieu du XVIe siècle et même plus tard. Les lettres du prévôt de Paris de 1303, qui ouvrent notre série, montrent le caractère charitable de cette concession royale; elles expriment en langage naïf l'énergie et la persévérance que nous remarquerons dans la suite des temps chez les lingères.
+  cs: |-
+    Obchod s prádlem {lingerie} začíná v Paříži ve velmi dávných dobách privilegiem prodavaček plátna {toiles} a jiných vetešnických předmětů {friperie}, usazených v části tržnice Halles u [hřbitova] Neviňátek (Saints Innocents). Toto privilegium, které bylo staré už tehdy, když mu Filip August věnoval patentní listinu {lettres patentes} z ledna 1189, bylo postupně potvrzováno až do poloviny 16. století a ještě později. Listina pařížského prévôta {prévôt de Paris} z roku 1303, jíž naše řada začíná, ukazuje dobročinnou povahu této královské výsady; prostým jazykem vyjadřuje energii a vytrvalost, kterou budeme u švadlen prádla {lingères} pozorovat i v dalších dobách.
+- typ: odstavec
+  de: |-
+    La construction d'une nouvelle halle aux cuirs les prive de leur place attitrée. Les lingères adressent une réclamation au Parlement, et celui-ci donne ordre au prévôt de Paris d'attribuer une place fixe à chacun de ceux qui y avaient droit: basaniers, vendeurs de petits souliers et lingères.
+  cs: |-
+    Stavba nové tržnice kůží {halle aux cuirs} je připraví o jejich vyhrazené místo. Švadleny prádla podají stížnost parlamentu {Parlement} a ten nařídí pařížskému prévôtovi, aby přidělil pevné místo každému, kdo na ně měl právo: prodavačům ovčinové kůže {basaniers}[^2], prodavačům malých střevíců a švadlenám prádla.
+- typ: odstavec
+  de: |-
+    D'autre part, il y avait à côté des lingères une association de canevassiers également marchands de toiles et régulièrement constitués en métier, avec statuts présentés à Étienne Boileau (2). Ces statuts primitifs furent augmentés en 1293 par Guillaume de Hangest, puis renouvelés entièrement par Jean de Folleville, le 4 mars 1396. Le métier devait être accaparé par les clercs ou gens habitant les territoires ecclésiastiques et profitant de leur immunité fiscale pour éluder aussi les règlements ouvriers. Les trois articles de 1293 visent leurs fraudes et malices de tout genre; il fut convenu que les deux auneurs jurés seraient purs laïques.
+  cs: |-
+    Vedle švadlen prádla existovalo kromě toho sdružení obchodníků s kanavou {canevassiers}, kteří rovněž obchodovali s plátnem a byli řádně ustaveni jako řemeslo {métier} se stanovami {statuts} předloženými Étiennu Boileauovi (2). Tyto původní stanovy rozšířil roku 1293 Guillaume de Hangest a 4. března 1396 je zcela obnovil Jean de Folleville. Řemeslo si patrně přivlastňovali klerikové nebo lidé bydlící na církevních územích, kteří využívali své daňové imunity k tomu, aby obcházeli i řemeslné řády. Tři články z roku 1293 se zaměřují na jejich podvody a zlomyslnosti všeho druhu; bylo ujednáno, že oba přísežní měřiči {auneurs jurés} budou čistí laici.
+- typ: odstavec
+  de: |-
+    Dans aucun de ces règlements, on ne fait allusion à une fabrication ou tissage de canevas ou autres pièces de linge; les canevassiers étaient donc, par exception aux traditions ouvrières du moyen âge, de simples marchands d'objets importés du dehors. Les articles énumèrent les droits à acquitter par les toiles à leur entrée dans Paris, les diverses conditions de vente imposées aux forains, direction fixe et déballage aux Halles, acquittement des droits, visite, réception
+  cs: |-
+    V žádném z těchto řádů se nemluví o výrobě nebo tkaní kanavy {canevas} či jiných kusů lněného zboží {linge}; obchodníci s kanavou tedy byli, na rozdíl od středověkých řemeslných tradic, prostými obchodníky se zbožím dováženým zvenčí. Články vypočítávají poplatky, které se platily z pláten při vstupu do Paříže, a různé podmínky prodeje uložené přespolním {forains}: přímou cestu do Halles a vybalení tam, zaplacení poplatků, ohledání {visite}, převzetí
+- typ: odstavec
+  de: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 303; — Blasons, t. XXIII, fol. 88.
+  cs: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 303; — Blasons, t. XXIII, fol. 88.
+- typ: odstavec
+  de: (2) Livre des Métiers, Introd., p. LXX et 121, statuts en 18 articles.
+  cs: (2) Livre des Métiers, Introd., p. LXX et 121, stanovy o 18 článcích.
+poznamky:
+- n: 1
+  text: 'Nad erbovním popisem je v tisku vyobrazen erb: štít šrafovaný vodorovně (modrá), přes střed široké tečkované (stříbrné) břevno se zubatými okraji, nad ním vodorovně ležící loketní měřítko rozdělené na čtyři dílky, v patě zkřížené nůžky. Samostatný výřez obrázku v edici není. Ciseaux camars – nůžky se zaoblenými (tupými) hroty.'
+- n: 2
+  text: 'Basaniers – prodavači a zpracovatelé basane, tj. vyčiněné ovčí kůže (ovčiny) užívané na levnou obuv a podšívky.'

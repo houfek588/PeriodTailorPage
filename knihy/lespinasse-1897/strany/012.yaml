@@ -1,0 +1,83 @@
+id: '012'
+list: '12'
+strana: verso
+sken: 38
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    pour le proufit commun de la Ville de Paris et des bonnes gens qui frequentent ledit mestier, avons ordené et adjousté, avecques ce que dessus est dit, les poins et articles qui s'ensuivent :
+  cs: |-
+    ku společnému prospěchu města Paříže a dobrých lidí, kteří s řečeným řemeslem obchodují, jsme k tomu, co je řečeno výše, nařídili a připojili body a články, které následují:
+- typ: odstavec
+  de: |-
+    1. C'est assavoir, que nul dudit mestier ne face ruban de flourin de Montpellier pour ce qu'il n'est ne bon ne souffisans; et qui le fera, l'euvre sera arse, et charra en l'amende du Roy cil qui le fera.
+  cs: |-
+    1. Totiž, aby nikdo z řečeného řemesla nedělal stuhy z montpellierského floretu {flourin de Montpellier}[^1], protože není dobrý ani dostatečný; kdo by tak učinil, zboží bude spáleno a ten, kdo je udělal, propadne královské pokutě {amende du Roy}.
+- typ: odstavec
+  de: |-
+    2. Item, que quiconques fera coutouère de fleurin de Montpellier, l'euvre sera arse, et celui qui le fera sera en l'amende du Roy. Mès quiconques vouldra faire franges de fleurin de Montpellier faire le peut, mès qu'il soient pures et de chiez mellés avecques ce, se il veulent.
+  cs: |-
+    2. Item, kdo by udělal šněrovací tkanici {coutouère} z montpellierského floretu, zboží bude spáleno a ten, kdo je udělal, propadne královské pokutě. Kdo však chce dělat třásně z montpellierského floretu, smí tak činit, pokud budou čisté, popřípadě, chce-li, smíšené s „chiés“ {chiez}[^2].
+- typ: odstavec
+  de: |-
+    3. Item, que nuls ne soit si hardiz de flourer las de soye de fleurin de Montpellier que l'euvre ne soit arse, et est fausse euvre, et celui qui le fera sera en l'amende du Roy.
+  cs: |-
+    3. Item, ať se nikdo neodváží prokládat hedvábné šňůry {las de soye} montpellierským floretem, jinak bude zboží spáleno, neboť je to falešné zboží, a ten, kdo je udělal, propadne královské pokutě.
+- typ: odstavec
+  de: |-
+    4. Item, que nuls ne face coutouère fourrée de fil que elle ne soit arse, et celui qui la fera sera en l'amende du Roy. Et avecques ce, toutes coutouères doivent estre de cinq aunes de lonc, et qui autrement le fera, il sera en l'amende du Roy.
+  cs: |-
+    4. Item, ať nikdo nedělá šněrovací tkanici vycpanou lněnou nití, jinak bude spálena a ten, kdo ji udělal, propadne královské pokutě. A kromě toho musí být všechny šněrovací tkanice dlouhé pět loktů {aunes}; kdo by to dělal jinak, propadne královské pokutě.
+- typ: odstavec
+  de: |-
+    5. Item, que tous rubans de soye aient cinq aunes de lonc, seur paine de l'amende du Roy.
+  cs: |-
+    5. Item, všechny hedvábné stuhy mají být dlouhé pět loktů, pod královskou pokutou.
+- typ: odstavec
+  de: |-
+    6. Item, que touz rubans de fil à bourciers aient cinq aunes de lonc, seur paine de l'amende le Roy.
+  cs: |-
+    6. Item, všechny lněné stuhy pro výrobce měšců {bourciers} mají být dlouhé pět loktů, pod královskou pokutou.
+- typ: odstavec
+  de: |-
+    7. Item, quiconques voudra ouvrer de soye oudit mestier, qu'il euvre tout de pure soye sans chiés, faire le puet. Et qui voudra ouvrer de chiés tout purs, faire le puet; et qui autrement le fera, il sera en l'amende du Roy.
+  cs: |-
+    7. Item, kdo chce v řečeném řemesle pracovat s hedvábím, smí tak činit, pokud pracuje jen z čistého hedvábí bez „chiés“. A kdo chce pracovat jen z čistých „chiés“, smí tak činit; kdo by to dělal jinak, propadne královské pokutě.
+- typ: odstavec
+  de: |-
+    8. Item, que nul dudit mestier de la Ville de Paris ne puisse mettre personne nulle en euvre qui viengne de hors, se il ne monstre que il ait fait son service aus us et aus coustumes dudit mestier et du registre, sur paine de l'amende du Roy, et que il soit à ce souffisant.
+  cs: |-
+    8. Item, nikdo z řečeného řemesla města Paříže nesmí zaměstnat nikoho, kdo přichází odjinud, pokud ten neprokáže, že si odsloužil svou službu podle zvyklostí a obyčejů řečeného řemesla a rejstříku a že je k tomu způsobilý, pod královskou pokutou.
+- typ: odstavec
+  de: |-
+    9. Item, que nuls ne nulles puissent ne ne doient ouvrer à nulle feste que commun de ville foire et qui sont conmandées à garder, sur paine de l'amende du Roy.
+  cs: |-
+    9. Item, nikdo, muž ani žena, nesmí a nemá pracovat o žádném svátku, který světí celé město a který je přikázáno zachovávat, pod královskou pokutou.
+- typ: odstavec
+  de: |-
+    10. Item, que nulle personne dudit mestier qui soit en service à autrui, ne se puisse louer à autrui dudit mestier, jusques à tant que il aura fait son terme à son mestre, sur paine de l'amende le Roy, se ainsi n'est que il parle avant à son mestre qu'il s'aloue à autre personne.
+  cs: |-
+    10. Item, nikdo z řečeného řemesla, kdo je ve službě u jiného, se nesmí nechat najmout u někoho jiného z řečeného řemesla, dokud svému mistrovi {mestre} neodslouží svou dobu, pod královskou pokutou, leda by se se svým mistrem předem domluvil, že se najme u jiného.
+- typ: odstavec
+  de: |-
+    11. Item, que nuls mestres ne puissent prendre ne alouer autrui vallet ne mettre en euvre tant qu'il doie service à autrui mestre dudit mestier, sur peine de l'amende le Roy.
+  cs: |-
+    11. Item, žádný mistr nesmí přijmout ani najmout cizího pacholka {vallet} ani mu dát práci, dokud je povinen službou jinému mistrovi řečeného řemesla, pod královskou pokutou.
+- typ: odstavec
+  de: |-
+    12. Item, que nuls ne nulle dudit mestier ne puisse faire ruban de fil de deux toises se il n'est de huit filz et tout retours, sur paine de l'amende le Roy.
+  cs: |-
+    12. Item, nikdo z řečeného řemesla, muž ani žena, nesmí dělat lněnou stuhu dvousáhovou {de deux toises}[^3], není-li z osmi nití a celá ze skané příze, pod královskou pokutou.
+poznamky:
+- n: 1
+  text: |-
+    Flourin (fleurin) de Montpellier – floretové hedvábí (z odpadu a poškozených zámotků) z Montpellier, které stanovy pokládají za nedostatečně jakostní pro stuhy a tkanice.
+- n: 2
+  text: |-
+    „Chiés“ (chiez, chief, chef) – smysl nejistý; patrně odpadový materiál z konců osnovy (odstřižky, „hlavy“ kusu), jímž se nahrazovalo hedvábí. Editor (s. 13, pozn. 1) vykládá příbuzné „queuvètes“ ve smyslu krajů či konce (hlavy) látky, od lat. caput, z něhož odvozuje i „chef, chiés“. Termín ponechávám v originále.
+- n: 3
+  text: |-
+    Toise – sáh, pařížská míra délky o 6 stopách (asi 1,95 m); „dvousáhová stuha“ je tedy stuha dlouhá asi 3,9 m.

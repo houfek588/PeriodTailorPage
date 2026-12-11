@@ -1,0 +1,70 @@
+id: '191'
+list: '191'
+strana: recto
+sken: 217
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de Paris, sur peine de confiscation des habitz desquels ils seront trouvez saisis et de quatre escus d'amende.
+  cs: |-
+    Paříž, pod trestem zabavení oděvů {habitz}, s nimiž budou přistiženi, a pokuty čtyř écu {escus}.
+- typ: odstavec
+  de: |-
+    9. Item, aucuns maistres dudit mestier ne pourront tenir deux bouticques, sur peine de l'amende que dessus (1).
+  cs: |-
+    9. Dále žádní mistři uvedeného řemesla nesmějí držet dva krámy {bouticques}, pod výše uvedenou pokutou (1).
+- typ: odstavec
+  de: |-
+    15. Item, quiconque sera maistre tailleur d'habits à Paris et il taille et oeuvre mal en une robbe ou habillement, ordonnant mal le drap ou taille, ou par l'ignorance de sa taille, le meffaict sera veu et visité par lesditz maistres jurez, et s'ils raportent par leur serment que la robbe ou habillement soit empiré pour mal tailler ou par la faulte, coulpe et ignorance du tailleur, le tailleur rendra le dommage à qui la robbe ou accoustrement sera; et si paiera cinq sols à Nous, cinq sols à la confrairie pour emploier à faire dire le service divin et donner aux pauvres dudit mestier.
+  cs: |-
+    15. Dále, skrojí-li a zpracuje-li kdokoli, kdo bude v Paříži mistrem krejčím oděvů {maistre tailleur d'habits}, špatně roucho {robbe} nebo oděv {habillement} tím, že sukno {drap} špatně rozvrhne nebo špatně stříhá, anebo z neznalosti svého střihu {taille}, uvedení přísežní mistři {maistres jurez} chybu prohlédnou a ohledají; a uvedou-li při své přísaze, že roucho či oděv byly poškozeny špatným stříháním nebo chybou, vinou a neznalostí krejčího, nahradí krejčí škodu tomu, komu roucho nebo úbor {accoustrement} patří, a navíc zaplatí pět sou Nám a pět sou bratrstvu {confrairie}, jež se použijí na sloužení bohoslužeb a na almužny chudým uvedeného řemesla.
+- typ: odstavec
+  de: |-
+    16. Item, qui fera pourpoinct, qu'il soit tout estoffé de soye ou de fil ou d'estoffes mesmes; et qui fera le contraire, le pourpoinct sera despecé, et Nous paiera ung escu d'amende et demy escu à ladicte confrairie.
+  cs: |-
+    16. Dále, kdo bude zhotovovat kabátec {pourpoinct}, ať je celý vyplněn {estoffé} hedvábím nebo lnem či látkou téhož druhu; kdo bude jednat proti tomu, kabátec bude rozřezán a [výrobce] zaplatí Nám pokutu jednoho écu a půl écu uvedenému bratrstvu.
+- typ: odstavec
+  de: |-
+    17. Item, que nul ne mectra laynes ne estouppes ou fillaces en pourpoinct qu'il fera; et qui fera le contraire, ledit pourpoinct sera ardz, sur peine de pareille somme.
+  cs: |-
+    17. Dále, aby nikdo nedával vlnu, koudel {estouppes} ani pačesy {fillaces} do kabátce, který bude dělat; kdo bude jednat proti tomu, uvedený kabátec bude spálen, pod pokutou téže výše.
+- typ: odstavec
+  de: |-
+    18. Item, que chacun tailleur pourra faire tailler pourpoinct ou autres habitz à qui le commandera, de telles estoffes qu'on luy baillera; neantmoings aucun ne pourra tailler ne tenir ouvrouer s'il n'est maistre, sur peine de vingt escus d'amende pour chacune fois qu'il sera trouvé faisant le contraire, dont moictié à Nous et moictié à ladicte confrairie.
+  cs: |-
+    18. Dále, aby každý krejčí směl krojit kabátec nebo jiné oděvy pro každého, kdo si je objedná, z takových látek {estoffes}, jaké mu budou dány; nikdo však nesmí stříhat ani držet dílnu {ouvrouer}, není-li mistr, pod pokutou dvaceti écu pokaždé, když bude přistižen, že jedná proti tomu, z níž polovina připadne Nám a polovina uvedenému bratrstvu.
+- typ: odstavec
+  de: |-
+    19. Item, deffenses sont faictes à toutes personnes, de quelque estat, qualité ou condition qu'ils soient, d'entreprendre sur ledict estat de tailleur, sur peine de vingt escus d'amende, moictié à Nous et moictié à ladicte confrairie.
+  cs: |-
+    19. Dále se všem osobám jakéhokoli stavu, postavení či poměrů zakazuje zasahovat do uvedeného krejčovského stavu {estat de tailleur}, pod pokutou dvaceti écu, z níž polovina připadne Nám a polovina uvedenému bratrstvu.
+- typ: odstavec
+  de: |-
+    20. Item, en ensuyvant la coustume observée par ledit mestier de tailleur d'habits, voullons que toutes et quantesfois que par lesdits jurez et gardes d'icelluy mestier, presens et advenir, sera faict, passé et creé aucun maistre d'icelluy mestier, que chacun maistre passé Nous paie dix sols parisis avec tel don vollontaire (2) qu'ils vouldront faire à ladicte confrairie, selon sa puissance et faculté, pour ayder à continuer le divyn service et autres choses necessaires deppendant dudit mestier, desquels dix sols nostre receveur du domaine de Paris baillera audict maistre passé quictance suffisante, au cas qu'il luy apparoisse du serment fait pardevant nostredit procureur.
+  cs: |-
+    20. Dále, v souladu se zvyklostí zachovávanou uvedeným řemeslem krejčích oděvů, chceme, aby pokaždé, kdy uvedení nynější i budoucí přísežní a strážci {jurez et gardes} tohoto řemesla učiní, přijmou a ustaví nějakého mistra tohoto řemesla, každý přijatý mistr {maistre passé} zaplatil Nám deset pařížských sou {sols parisis} spolu s takovým dobrovolným darem (2), jaký budou chtít dát uvedenému bratrstvu podle svých sil a možností, na pomoc k pokračování bohoslužeb a k jiným nezbytným věcem souvisejícím s uvedeným řemeslem; o těchto deseti sou vydá náš výběrčí pařížského královského panství {receveur du domaine} uvedenému přijatému mistrovi dostatečnou stvrzenku, bude-li mu prokázáno, že složil přísahu před naším uvedeným prokurátorem.
+- typ: odstavec
+  de: |-
+    (1) 10. Les veuves de maîtres continueront le métier, sans prendre de nouveaux apprentis.
+  cs: |-
+    (1) 10. Vdovy po mistrech budou v řemesle pokračovat, aniž by přijímaly nové učně {apprentis}.
+- typ: odstavec
+  de: 11. Chômage des fêtes commandées.
+  cs: 11. Svěcení přikázaných svátků {chômage des fêtes commandées}.
+- typ: odstavec
+  de: |-
+    12. Défense aux valets de travailler en dehors de chez leurs maîtres et sans avoir fini leur temps.
+  cs: |-
+    12. Zákaz, aby pacholci {valets} pracovali mimo dům svých mistrů a dříve, než dokončí svou dobu.
+- typ: odstavec
+  de: 13. Défense de soustraire les valets sans la permission de leur maître.
+  cs: 13. Zákaz odlákávat pacholky bez svolení jejich mistra.
+- typ: odstavec
+  de: 14. Le valet laissant une tâche inachevée payera un écu d'amende.
+  cs: 14. Pacholek, který zanechá práci nedokončenou, zaplatí pokutu jednoho écu.
+- typ: odstavec
+  de: (2) Fixé à 30 sols par an, art. 31 de 1660.
+  cs: (2) Stanoveno na 30 sou ročně, čl. 31 [stanov] z roku 1660.

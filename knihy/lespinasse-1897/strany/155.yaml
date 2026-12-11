@@ -1,0 +1,60 @@
+id: '155'
+list: '155'
+strana: recto
+sken: 181
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: V. 1407, 23 décembre.
+  cs: V. 1407, 23. prosince.
+- typ: odstavec
+  de: |-
+    Arrêt du Parlement contenant les statuts et règlements des drapiers et des courtiers de draps, en 41 articles.
+  cs: |-
+    Nález parlamentu {Arrêt du Parlement} obsahující stanovy {statuts} a nařízení soukeníků {drapiers} a dohodců sukna {courtiers de draps}, ve 41 článcích.
+- typ: odstavec
+  de: |-
+    Livre rouge vieil, Y 2, fol. 244-261 v°. — Livre rouge neuf, Y 6⁴, fol. 82. Coll. Lamoignon, t. III, fol. 457.
+  cs: |-
+    Livre rouge vieil, Y 2, fol. 244-261 v°. — Livre rouge neuf, Y 6⁴, fol. 82. Coll. Lamoignon, t. III, fol. 457.
+- typ: odstavec
+  de: |-
+    C'est l'advis que les commissaires de la Court de Parlement ont eu avecques le lieutenant du prevost de Paris, les advocas et procureur du Roy ou Chastellet de Paris et autres, sur le fait des ordonnances touchans la drapperie et drappiers de Paris, et leur confrarie (1) :
+  cs: |-
+    Toto je dobrozdání, na němž se komisaři parlamentního soudu {Court de Parlement} usnesli s místodržitelem {lieutenant} pařížského prévôta, s královskými advokáty a prokurátorem {procureur du Roy} při pařížském Châtelet a s jinými ve věci nařízení {ordonnances} týkajících se soukenictví {drapperie} a soukeníků {drappiers} Paříže a jejich bratrstva {confrarie} (1):
+- typ: odstavec
+  de: |-
+    1. Premièrement que tous les drappiers de ladite Ville de Paris seront tenus gecter aux loz pour leurs places des hales de Paris, chascun an, par deux fois, cest assavoir, le jeudi après la Thiphaine et le jeudi après la Saint Père et Saint Pol, appellé avecques eulx à ce faire le procureur du Roy ou Chastellet de Paris.
+  cs: |-
+    1. Předně, že všichni soukeníci řečeného města Paříže budou povinni každý rok dvakrát losovat {gecter aux loz} o svá místa v pařížských tržnicích {hales}, totiž ve čtvrtek po Třech králích a ve čtvrtek po svátku svatého Petra a Pavla, a přizvat k tomu královského prokurátora při pařížském Châtelet.
+- typ: odstavec
+  de: |-
+    2. Item, que les drappiers qui gecteront au grant loz pour lesdites places seront tenus de paier chacun treize sols parisis, et ceulx qui gecteront au petis los seront tenus de paier douze solz parisis, pour soustenir leur confrarie de Saint Nicolas qui est fondée en l'eglise des Sains Innocens à Paris, en la chapelle de Saint Nicolas, et aussi pour convertir en messes qui seront dites et celebrées en ladite chapelle, pour le Roy nostre sire, sa noble lignée, ses predecesseurs et lesdiz drappiers et bienffaicteurs à ladite confrarie, sans ce qu'ils soient desoremais tenuz de faire le past, disner, assemblée, ne les autres charges dont ès anciennes ordenances faites sur ladite confrairie est plus à plain faite mention.
+  cs: |-
+    2. Item, že soukeníci, kteří budou o řečená místa losovat ve velkém losu {grant loz}[^1], budou povinni zaplatit každý třináct pařížských sou {sols parisis} a ti, kteří budou losovat v malém losu, budou povinni zaplatit dvanáct pařížských sou, a to na udržování svého bratrstva svatého Mikuláše, které je založeno v pařížském kostele Saints-Innocents, v kapli svatého Mikuláše, a také na mše, které se budou sloužit a slavit v řečené kapli za krále, našeho pána, za jeho vznešený rod a jeho předchůdce i za řečené soukeníky a dobrodince řečeného bratrstva, aniž by napříště byli povinni pořádat hostinu {past}, oběd, shromáždění ani nést jiná břemena, o nichž se podrobněji zmiňují stará nařízení vydaná o řečeném bratrstvu.
+- typ: odstavec
+  de: |-
+    3. Item, que nuls ne pourra changier sa place en la hale où il aura gecté au loz, ne passer oultre sa dite place, se ce n'estoit par le congié des maistres du mestier, ou pour aucun accident qui seroit advenu comme en temps de pluyes ou pour aucun peril et necessité evidant, sur peine d'un marc d'argent fin, à appliquer moictié au Roy et moictié à la confrarie des diz drappiers.
+  cs: |-
+    3. Item, že nikdo nesmí změnit v tržnici své místo, které si vylosoval, ani přejít za své řečené místo, leda se svolením mistrů {maistres} řemesla, anebo kvůli nějaké nehodě, která by se přihodila, například za deště, nebo kvůli nějakému zjevnému nebezpečí a nutnosti, pod pokutou jedné hřivny ryzího stříbra {marc d'argent fin}, napolovic králi a napolovic bratrstvu řečených soukeníků.
+- typ: odstavec
+  de: |-
+    4. Item, pour ce que tous marchans forains, qui font et feront descendre leurs draps à Paris, en la hale d'en hault, pour vendre, sont et seront tenus de paier au Roy nostre sire, pour chascun drap entier, six deniers parisis, et les acheteurs
+  cs: |-
+    4. Item, poněvadž všichni přespolní kupci {marchans forains}, kteří dávají a budou dávat dopravit svá sukna {draps} k prodeji do Paříže, do horní tržnice {hale d'en hault}, jsou a budou povinni platit králi, našemu pánu, z každého celého sukna šest pařížských denárů {deniers parisis}, a kupující
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    c'est assavoir Guillaume Amy, etc., auxquels courratiers nous avons donné congié et licence d'avoir chapperons de livrée pour plus grant congnoissance avoir d'eulx; et deffendons à tous que nul ne s'entremecte du fait dudit courretage se ce ne sont les dessus nommez, sur les paines dessusdites. Donné soubz nostre signet, le samedy neufviesme jour de decembre, l'an mil quatre cens deux. » (Arch. nat., Livre rouge vieil, Y 2, fol. 205 v°. — Coll. Lamoignon, t. III, fol. 320.)
+  cs: |-
+    totiž Guillaume Amy atd., kterým dohodcům {courratiers} jsme dali svolení a povolení nosit livrejové kápě {chapperons de livrée}, aby byli lépe rozpoznatelní; a zakazujeme všem, aby se kdokoli zabýval řečeným dohodcovstvím {courretage}, nejsou-li to výše jmenovaní, pod výše řečenými pokutami. Dáno pod naší pečetí v sobotu devátého dne prosince léta tisícího čtyřstého druhého.“ (Arch. nat., Livre rouge vieil, Y 2, fol. 205 v°. — Coll. Lamoignon, t. III, fol. 320.)
+- typ: odstavec
+  de: |-
+    (1) Ce texte est précédé des formules latines de l'arrêt contenant l'exposé.
+  cs: |-
+    (1) Tomuto textu předcházejí latinské formule nálezu obsahující výklad věci.
+poznamky:
+- n: 1
+  text: Soukeníci losovali o prodejní místa v tržnici ve dvou skupinách („velký“ a „malý“ los), patrně podle velikosti stánku či obchodu; poplatek z losu šel bratrstvu.

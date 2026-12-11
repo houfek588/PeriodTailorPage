@@ -1,0 +1,35 @@
+# Knižní výjimky glosáře – Ordonnances des rois de France, sv. VIII (Secousse 1750), listiny 1397–1403.
+# Přepisy sdílených hesel platí jen pro tuto knihu (viz nastroje/glosar_io.py, vrstva 3).
+hesla:
+- id: kabatecnik
+  cs: kabátcář
+  hledat:
+  - \bkabátcář\w*
+  pozn: Pourpointier – řemeslník šijící kabátce (pourpoints); v Troyes 1400 v jednom cechu se šiči a jupkaři.
+- id: prisezni
+  tvary: [juré, jurez, jurés, maistres jurez, maistre juré, jurez et gardes]
+  nahradit_tvary: true
+- id: strazce
+  tvary: [garde, gardes, gardes du mestier]
+- id: lieutenant
+  vynechat: true
+- id: zastupce
+  tvary: [lieutenant, lieutenans, lieuxtenans, lieuxtenant, lieutenant général]
+- id: prevot-pariz
+  tvary: [prévost de Paris, prevost de Paris, prévôt de Paris]
+  nahradit_tvary: true
+- id: prevot
+  tvary: [prévost, prevost, prévôt]
+- id: oblek
+  vynechat: true
+- id: odev
+  tvary: [habit, habits]
+- id: sukne
+  vynechat: true
+- id: jupka
+  tvary: [gippon, gipon, jupon]
+  nahradit_tvary: true
+- id: delnik
+  cs: řemeslník
+  hledat:
+  - \břemeslní\w*

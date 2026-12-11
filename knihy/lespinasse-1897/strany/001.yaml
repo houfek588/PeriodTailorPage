@@ -1,0 +1,47 @@
+id: '001'
+list: '1'
+strana: recto
+sken: 27
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: LES MÉTIERS DE PARIS.
+  cs: ŘEMESLA PAŘÍŽE.
+- typ: nadpis
+  uroven: 1
+  de: SIXIÈME PARTIE. TISSUS, ÉTOFFES, VÊTEMENT.
+  cs: ŠESTÁ ČÁST. TKANINY, LÁTKY, ODĚV.
+- typ: nadpis
+  uroven: 1
+  de: TITRE I. OUVRIERS EN SOIE. — TISSUTIERS-RUBANIERS.
+  cs: TITUL I. HEDVÁBNÍCI. — STUŽKAŘI.
+- typ: odstavec
+  de: |-
+    De gueules à une épingle d'argent posée en pal, surmontée en chef d'une navette plate, accostée à dextre d'un couteau à couper le velours et de pinces pour tirer les dents des peignes, et à senestre d'une paire de ciseaux, d'une passette et d'une aiguille, le tout posé en pal et d'argent (1).
+  cs: |-
+    V červeném štítě stříbrný špendlík postavený na kůl, nad ním v hlavě štítu plochý člunek {navette}, provázený vpravo nožem na řezání sametu a kleštěmi na vytahování zubů z paprsků {peignes} a vlevo nůžkami, navlékacím háčkem {passette} a jehlou, vše postavené na kůl a stříbrné (1).[^1]
+- typ: odstavec
+  de: |-
+    L'industrie parisienne de la soie occupait plusieurs communautés d'ouvriers et d'ouvrières qui ont subi de nombreuses transformations. Au XIIIe siècle, ce sont, d'après le Livre des Métiers, les filaresses de soie à grands et à petits fuseaux (2), employées à dévider, filer, doubler et retordre les fils de soie destinés au tissage; les laceurs de fil et de soie (3) fabriquant des lacs ou
+  cs: |-
+    Pařížské hedvábnictví zaměstnávalo několik cechů {communautés} dělníků a dělnic, které prošly mnoha proměnami. Ve 13. století to byly podle Livre des Métiers přadleny hedvábí {filaresses de soie} na velkých a malých vřetenech (2), které hedvábné nitě určené k tkaní navíjely, předly, zdvojovaly a skaly; dále šňůraři {laceurs de fil et de soie} (3), kteří vyráběli šňůry {lacs} nebo
+- typ: odstavec
+  de: |-
+    (1) D'Hozier, Armorial, texte, t. XXV, fol. 212. Armoiries dessinées d'après le texte et le revers du jeton ci-dessous.
+  cs: |-
+    (1) D'Hozier, Armorial, texte, sv. XXV, fol. 212. Erb je nakreslen podle textu a podle rubu níže vyobrazeného jetonu.
+- typ: odstavec
+  de: |-
+    (2) Livre des Métiers, titres XXXV et XXXVI, p. 68, chacun en 12 articles, métier qui n'a plus de statuts en raison de son peu d'importance et de sa dépendance des métiers de tissage; il faisait le filage et dévidage des soies. Les fuseaux furent plus tard remplacés par le rouet et le moulinage et aujourd'hui par les grandes fabriques dites « filatures ».
+  cs: |-
+    (2) Livre des Métiers, tituly XXXV a XXXVI, s. 68, každý o 12 článcích; řemeslo, které pro svůj malý význam a pro svou závislost na tkalcovských řemeslech už další stanovy {statuts} nemá; zabývalo se předením a navíjením hedvábí. Vřetena později nahradil kolovrat a skaní na skacích strojích {moulinage} a dnes velké továrny zvané „přádelny“ {filatures}.
+- typ: odstavec
+  de: |-
+    (3) Titre XXXIV, p. 66, statuts en 13 articles. Voir ci-dessous, pièce III.
+  cs: |-
+    (3) Titul XXXIV, s. 66, stanovy o 13 článcích. Viz níže, listina III.
+poznamky:
+- n: 1
+  text: |-
+    Nad popisem je v tisku vyobrazen erb: červený (svisle šrafovaný) štít, v hlavě vodorovně položený plochý tkalcovský člunek s cívkou, pod ním v řadě nástroje postavené na kůl – zahnutý nůž na řezání sametového vlasu, kleště, uprostřed velký špendlík s kulovitou hlavičkou, nůžky, navlékací háček a jehla. Vyobrazení v edici není vyříznuto. „Navlékací háček“ (passette) slouží tkalci k provlékání nití osnovy zuby paprsku; „paprsek“ (peigne) je hřebenovitá část tkalcovského stavu, jejíž zuby (třtiny) oddělují nitě osnovy.

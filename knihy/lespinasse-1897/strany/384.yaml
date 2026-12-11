@@ -1,0 +1,73 @@
+id: '384'
+list: '384'
+strana: verso
+sken: 410
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    8. Item, nul corroier ne doit ouvrer de nuit, se ce n'est depuis la Saint Remy jusques à karesme prenant et jusques à cuevrefeu seulement; et que ce soit en leur ouvrouer et non ailleurs, sur paine de quinze souls parisis d'amende, c'est assavoir dix souls parisis au Roy et cinq souls aux trois maistres qui garderont le mestier.
+  cs: |-
+    8. Dále žádný řemenář {corroier} nesmí pracovat v noci, leda od svatého Remigia do masopustu {karesme prenant}[^1], a to jen do večerního zvonu {cuevrefeu}[^2]; a to ve své dílně {ouvrouer} a nikde jinde, pod pokutou {amende} patnácti pařížských sou {souls parisis}, totiž deset pařížských sou králi a pět sou třem mistrům, kteří budou nad řemeslem {mestier} bdít.
+- typ: odstavec
+  de: |-
+    9. Item, que nul corroier ne euvre à feste Notre Dame ne d'Apostre, sur paine de ladite amende.
+  cs: |-
+    9. Dále, ať žádný řemenář nepracuje o svátku Panny Marie ani o svátku apoštola, pod řečenou pokutou.
+- typ: odstavec
+  de: |-
+    10. Item, et pource que li corroier ne vont pas à la foire Saint Germain, ils doivent chacun an quarente souls parisis. Et ad ces quarente souls parisis paier sont communs, merciers, coustelliers, tabletiers, orfeuvres et tous ceulx qui estaux tiennent ès halles de la mercerie de Paris, soit dessus ou dessouz. Et cueille l'en ces quarente souls tant que la foire Saint Germain siet, par estaux, selon ce que chacun tient d'estal, c'est assavoir, de siz piez, deux deniers, et demy estal, un denier, et de quartier, maille.
+  cs: |-
+    10. Dále, protože řemenáři nejezdí na trh u Saint-Germain {foire Saint Germain}[^3], platí každý rok čtyřicet pařížských sou. A na placení těchto čtyřiceti pařížských sou se podílejí společně kramáři {merciers}, nožíři {coustelliers}, výrobci tabulek {tabletiers}[^4], zlatníci {orfeuvres} a všichni, kdo drží stánky {estaux} v halách kramářského zboží {halles de la mercerie} v Paříži, ať nahoře, nebo dole. A těchto čtyřicet sou se vybírá po dobu, kdy trh u Saint-Germain trvá, podle stánků, podle toho, kolik stánku kdo drží, totiž ze šesti stop {piez} dva denáry, z polovičního stánku jeden denár a ze čtvrtiny halíř {maille}[^5].
+- typ: odstavec
+  de: |-
+    11. Item, quiconque soit courroyer à Paris et mespreigne ou fasse contre les choses dessus dites ou en aucunes d'icelles, il encourra, pour chacune mesprenture, en l'amende dessus dite.
+  cs: |-
+    11. Dále, kdokoli je v Paříži řemenářem {courroyer} a provinil by se nebo jednal proti výše řečeným věcem nebo proti některé z nich, propadne za každý přestupek výše řečené pokutě.
+- typ: odstavec
+  de: |-
+    12. Item, que nul ne face courroye de deux pièces ne cloue courroie sans river, car elles ne sont ne bonnes ne loyaul; et se aucunes en sont faictes, que elles soient arses devant l'uis de celui sur qui elles seront ainsi trouvées, et lui condempnez en l'amende dessus dite, à paier au Roi, se il ne treuve son garent.
+  cs: |-
+    12. Dále, ať nikdo nedělá řemen {courroye} ze dvou kusů ani nepobíjí řemen cvočky bez roznýtování, neboť takové nejsou ani dobré, ani poctivé; a budou-li nějaké takové zhotoveny, ať jsou spáleny před dveřmi toho, u koho budou takto nalezeny, a on ať je odsouzen k výše řečené pokutě, splatné králi, neukáže-li svého ručitele {garent}[^6].
+- typ: odstavec
+  de: |-
+    13. Item, que nul ne doie faire courroyes d'estain, c'est assavoir clouer, ferrer de plonc, de piautre, de coquille de poisson ne de bois, ne faire molles à faire boucles, ne mordans, ne fermures à faire saintures, à Paris ne ailleurs, sur peine de l'amende dessus dite, memement que après deliberation et advis sur ce eu avecques plusieurs maistres, comme orfèvres, potiers d'estain, merciers et plusieurs autres personnes d'autres mestiers en ce congnoissans, eu leurs sermens aux sains Evangiles de Dieu, fu ja pieça ladite euvre tesmoingnée et tenue estre faulse et comme telle condempnée, si comme par les lettres de ordenance sur ce faictes, confermées par le Roy notre dit Seigneur, en las de soye et cire vert, appert plus à plein.
+  cs: |-
+    13. Dále, ať nikdo nedělá řemeny s cínem {estain}, totiž ať je nepobíjí cvočky ani je nekove olovem, peautrem {piautre}[^7], rybí lasturou ani dřevem, ani nedělá formy {molles} na odlévání přezek {boucles}, nákončí {mordans}[^8] ani spon {fermures} k opaskům {saintures}, v Paříži ani jinde, pod výše řečenou pokutou, zvláště proto, že po poradě a dobrém zdání, jež se o tom konaly s mnoha mistry, jako se zlatníky, cínaři {potiers d'estain}, kramáři a mnoha jinými osobami z jiných řemesel, které se v tom vyznají, a po jejich přísaze na svatá Boží evangelia bylo již dávno řečené dílo dosvědčeno a uznáno za falešné a jako takové odsouzeno, jak plněji vyplývá z listin nařízení {lettres de ordenance}, které byly o tom vydány a potvrzeny králem, naším řečeným pánem, na hedvábné šňůře a pod zeleným voskem {en las de soye et cire vert}[^9].
+- typ: odstavec
+  de: |-
+    14. Item, que nul ne doie couldre courroye, se ce n'est tout de fil ou tout de soye. Et qui sera trouvé faisant le contraire, il paiera l'amende dessus dite, et seront les courroyes arses comme faulses, devant son huiz.
+  cs: |-
+    14. Dále, ať nikdo nešije řemen jinak než celý nití {fil}, nebo celý hedvábím {soye}. A kdo bude přistižen, že činí opak, zaplatí výše řečenou pokutu a řemeny budou jako falešné spáleny před jeho dveřmi.
+- typ: odstavec
+  de: |-
+    15. Item, que nul varlet ne autre courroyer ne puist ouvrer de courroierie à nul homme, se il n'est courroier. Et que cil qui fera le contraire paie l'amende dessus dite.
+  cs: |-
+    15. Dále, ať žádný pacholek {varlet} ani jiný řemenář nesmí pracovat v řemenářském řemesle {courroierie} pro nikoho, kdo sám není řemenářem. A kdo učiní opak, ať zaplatí výše řečenou pokutu.
+- typ: odstavec
+  de: |-
+    16. Item, que nul ne puist bailler à faire sainture ou sains de cuir ou de fil ou de soye, ou de laine ou d'autre matière, à nuls, se eulx ne les font de tous points.
+  cs: |-
+    16. Dále, ať nikdo nesmí nikomu zadávat k zhotovení opasky {sainture} nebo pasy {sains} z kůže, z nitě, z hedvábí, z vlny nebo z jiného materiálu, ledaže je [ti, kdo je zadávají,] zhotovují ve všech kusech sami[^10].
+poznamky:
+- n: 1
+  text: Svatý Remigius (Saint Remi) – 1. října; „karesme prenant“ – začátek postní doby, tj. masopust (masopustní úterý). Noční práce byla tedy dovolena jen v zimním půlroce.
+- n: 2
+  text: Couvre-feu – večerní zvon, kterým se ve středověkých městech ohlašovalo zhasínání ohňů a konec denní práce.
+- n: 3
+  text: Výroční trh u opatství Saint-Germain-des-Prés (foire Saint-Germain), konaný v postní době; řemesla, která se ho neúčastnila, platila místo toho paušální poplatek.
+- n: 4
+  text: Tabletiers – výrobci psacích tabulek (destiček potažených voskem), hracích desek a drobných předmětů ze dřeva, kosti a slonoviny.
+- n: 5
+  text: Maille (obole) – drobná mince v hodnotě poloviny denáru; zde tedy poplatek ze čtvrtiny stánku.
+- n: 6
+  text: „Se il ne treuve son garent“ – nenajde-li (neukáže-li) svého ručitele, tj. toho, od koho zboží nabyl a kdo za ně odpovídá.
+- n: 7
+  text: Peautre (piautre) – měkká slitina cínu s olovem, méněcenná proti čistému cínu.
+- n: 8
+  text: Mordant – kovové nákončí opasku (jazýček), které se zasouvá do přezky.
+- n: 9
+  text: Tj. listina zpečetěná zelenou voskovou pečetí zavěšenou na hedvábné šňůře – forma královských listin s trvalou platností.
+- n: 10
+  text: „Se eulx ne les font de tous points“ – zákaz zadávat práci jiným (zejména neřemenářům); kdo opasky prodává, musí je celé vyrábět sám. Spodní polovina strany 384 je v tisku prázdná, text pokračuje článkem 17 na s. 385 (nejde o vadu skenu).

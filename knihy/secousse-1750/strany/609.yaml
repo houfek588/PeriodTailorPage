@@ -1,0 +1,83 @@
+id: '609'
+list: '609'
+strana: recto
+sken: 634
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: mestier comme Maistre ou Maistresse, selon ce que dessus est dit.
+  cs: řemesla {mestier} jakožto mistr nebo mistryně, jak je řečeno výše.
+- typ: odstavec
+  de: |-
+    (9) Item. Les aprentisses dudit mestier seront tenues paier V. Solz Tournois d'entrée aux Gardes dudit mestier, & quant ladicte aprentisse sera quicte, la Maistresse sera tenue avec les Gardes de tourner vers le Viconte de Rouen, ou son Lieutenant, pour la faire jurer comme Maistresse; & quant elle sera jurée comme Maistresse, elle sera tenue paier deux Solz VI. Deniers aux Gardes dudit mestier, & dix Solz Tournois au Roy, pour la ᵃ Hanse; & les filles de Maistre & Maistresse, ne paieront que demie-Hanse.
+  cs: |-
+    (9) Item. Učnice {aprentisses} řečeného řemesla budou povinny zaplatit strážcům {Gardes} řečeného řemesla 5 tourských sou {Solz Tournois} vstupného; a když bude řečená učnice vyučena {quicte}, bude [její] mistryně {Maistresse} povinna dostavit se se strážci k vikomtovi {Viconte} v Rouenu nebo k jeho zástupci {Lieutenant}, aby ji dala zapřisáhnout jako mistryni; a když bude zapřisáhnuta jako mistryně, bude povinna zaplatit 2 sou 6 denárů {Deniers} strážcům řečeného řemesla a 10 tourských sou králi za ᵃ hansu {Hanse}; dcery mistra a mistryně zaplatí jen poloviční hansu.
+- typ: odstavec
+  de: |-
+    (10) Item. Que nul ne nulle ne face ne ne face faire tissus de soye, qui se vende à pois, qui ne soit tout de soie bonne & loyale, pour ce que ce est chose décevable au peuple de y mettre autre chose, sur peine de ardre iceulx tissus, & de dix Solz d'amende; les deux pars au Roy, & le tiers ausdiz Gardes.
+  cs: |-
+    (10) Item. Nikdo, muž ani žena, nesmí tkát ani dávat tkát hedvábné pásky {tissus de soye} prodávané na váhu, které by nebyly celé z dobrého a poctivého hedvábí, neboť přidávat do nich něco jiného je klamání lidu; [a to] pod trestem spálení takových pásků a pokuty {amende} 10 sou: dvě třetiny králi a třetinu řečeným strážcům.
+- typ: odstavec
+  de: |-
+    (11) Item. Pour garder ledit mestier, il y ara deux hommes & quatre femmes jurez & establiz par ledit Viconte ou son Lieutenant, pour garder & visiter ledit mestier, qui se remueront chascun an au terme de Noel, & à ycellui terme de Noel, demoura un des deux hommes & deux desdictes quatre femmes, pour conseiller ceulx qui après vendront pour estre Gardes dudit mestier, & feront Serement devant Justice; lesquelx Gardes nouveaulx seront esleus par les Gardes, ᵇ au conseil d'aucuns dudit mestier; & se aucun ou aucune dudit mestier, qui ainsi seront esleuz ou jurez, estoient refusans ou délaians de aidier à faire la dicte visitacion avec les autres ou partie d'iceulx, le contredisant ou délaiant, s'il n'avoit raisonnable & juste excusacion, paiera pour chascune fois du reffus ou délay, cinq Solz d'amende; moitié au Roy, & moitié ausdis Gardes.
+  cs: |-
+    (11) Item. K dozoru nad řečeným řemeslem budou dva muži a čtyři ženy, zapřisáhnutí {jurez} a ustanovení řečeným vikomtem nebo jeho zástupcem, aby nad řečeným řemeslem dohlíželi a konali v něm prohlídky {visiter}. Budou se každý rok střídat o vánočním termínu, a v tomto vánočním termínu zůstane [v úřadě] jeden z obou mužů a dvě z řečených čtyř žen, aby radili těm, kdo po nich nastoupí jako strážci řečeného řemesla; a [noví strážci] složí přísahu {Serement} před soudem {Justice}. Tyto nové strážce zvolí strážci ᵇ s radou některých [příslušníků] řečeného řemesla. A kdyby někdo, muž či žena, z řečeného řemesla, kdo bude takto zvolen nebo zapřisáhnut, odmítal nebo odkládal pomáhat při řečené prohlídce {visitacion} s ostatními nebo s částí z nich, ten, kdo se vzpírá nebo otálí, zaplatí, nemá-li rozumnou a spravedlivou omluvu, za každé odmítnutí nebo odklad 5 sou pokuty, z poloviny králi a z poloviny řečeným strážcům.
+- typ: odstavec
+  de: |-
+    (12) Item. Que nul ou nulle dudit mestier ne ouvre fors de lueur de jour, jusques à jour faillant, sur peine de cinq Solz d'amende; moitié au Roy, & moitié ausdiz Gardes, & de faire nouvel Serement.
+  cs: |-
+    (12) Item. Nikdo, muž ani žena, z řečeného řemesla nesmí pracovat jinak než za denního světla, až do soumraku, pod pokutou 5 sou, z poloviny králi a z poloviny řečeným strážcům, a pod povinností složit novou přísahu.
+- typ: odstavec
+  de: |-
+    (13) Item. Les Gardes dudit mestier aront povoir de prendre & de arrester les faulses euvres, ᶜ atout Sergent & sans Sergent, où ilz trouveront la faulte, & la porter à ladicte Justice, pour icelle estre punie selon ce que dessus est dit; lesquelx Gardes seront creus par leurs Seremens de ce que eulx ou deulx ou trois d'iceulx, ou cas que il n'y aroit hayne apparante, rapporteront avoir trouvé sur le fait de la visitacion dudit mestier.
+  cs: |-
+    (13) Item. Strážci řečeného řemesla budou mít moc zabavovat a zadržovat vadné výrobky, ᶜ se soudním sluhou {Sergent} i bez něho, kdekoli najdou prohřešek, a odnést je řečenému soudu, aby byl [prohřešek] potrestán podle toho, co je řečeno výše. Strážcům se bude na jejich přísahu věřit v tom, co oni nebo dva či tři z nich ohlásí, že při prohlídce řečeného řemesla zjistili, pokud by [mezi nimi a obviněným] nebylo zjevné nepřátelství.
+- typ: odstavec
+  de: |-
+    (14) Item. Et se aucune Maistresse estoit mise ᵈ en Religion, elle pourra bien ouvrer dudit mestier, sans avoir aprentisse; & s'il estoit trouvé qu'elle eust aprentisse, elle l'amendera de vint Solz; moitié à Justice, & moitié aux Gardes, & sur peine de perdre la franchise dudit mestier.
+  cs: |-
+    (14) Item. A kdyby některá mistryně vstoupila ᵈ do řádu {en Religion}, smí řečené řemeslo dále provozovat, ale bez učnice; a zjistí-li se, že učnici má, zaplatí za to pokutu 20 sou, z poloviny soudu a z poloviny strážcům, a [to] pod trestem ztráty práva {franchise} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    (15) Item. Nul ne nulle dudit mestier ne pourra bailler euvre à faire hors de la dicte Ville & Banlieue de Rouen, pour revendre en ladicte Ville, se n'est à personne qui soit du Serement dudit mestier en ladicte Ville, ou qui ait apris ledit mestier en Ville de Lay; & se aucun Marchant de dehors apporte tissus à vendre en ladicte Ville, se les Gardes les treuvent, ilz les visiteront, affin que s'il y a fraude ou mauvaistié, de les condempner, & se ilz sont bons & marchans, ilz leur seront délivrez.
+  cs: |-
+    (15) Item. Nikdo, muž ani žena, z řečeného řemesla nesmí zadávat práci mimo řečené město a předměstský okrsek {Banlieue} Rouenu, aby ji pak prodával v řečeném městě, leda osobě, která je v řečeném městě zavázána přísahou řečeného řemesla, nebo která se řečenému řemeslu vyučila v městě s vlastním zřízením {Ville de Lay}. A přinese-li nějaký cizí kupec {Marchant de dehors} pásky na prodej do řečeného města a strážci je najdou, prohlédnou je, aby je odsoudili, je-li v nich podvod nebo nekalost; jsou-li však dobré a prodejné {marchans}, budou mu vydány.
+- typ: odstavec
+  de: |-
+    (16) Item. Nul ne nulle ne pourront ouvrer ne faire ledit mestier, devant que eulx aient fait le Serement de faire bonne euvre & loyal, & à garder ceste ordonnance.
+  cs: |-
+    (16) Item. Nikdo, muž ani žena, nesmí v řečeném řemesle pracovat ani je provozovat, dokud nesloží přísahu, že bude dělat dobrou a poctivou práci a dodržovat toto nařízení {ordonnance}.
+- typ: odstavec
+  de: |-
+    (17) Item. Que nul Maistre ou Maistresse dudit mestier ne puissent mettre aprentis ou apprentisse en oeuvre, jusques à tant que ilz aient fait Serement devant ledit Viconte ou son Lieutenant, de faire bonne oeuvre & loial dudit mestier.
+  cs: |-
+    (17) Item. Žádný mistr {Maistre} ani mistryně řečeného řemesla nesmí dát učně {aprentis} nebo učnici do práce, dokud [ti] nesloží přísahu před řečeným vikomtem nebo jeho zástupcem, že budou v řečeném řemesle dělat dobrou a poctivou práci.
+- typ: odstavec
+  de: |-
+    (18) Item. Que nul Maistre ne Maistresse ne puissent avoir aprentis ou aprentisse dudit mestier, se ilz ne leur (c) somment tout entièrement aprendre ou faire aprendre icellui mestier tant de taindre comme d'ourdir, par personne qui soit Maistresse & du Serement dudit mestier.
+  cs: |-
+    (18) Item. Žádný mistr ani mistryně nesmí mít učně nebo učnici řečeného řemesla, jestliže se jim (c) nezaváží {somment}, že je celé toto řemeslo naučí nebo dají naučit, jak barvení {taindre}, tak snování {ourdir}, a to osobou, která je mistryní a je zavázána přísahou řečeného řemesla.
+- typ: odstavec
+  de: ᵃ Voyez les Tables des mat. des Vol. de ce Rec. à ce mot.
+  cs: ᵃ Viz Tables des mat. svazků této sbírky pod tímto heslem [Hanse].
+- typ: odstavec
+  de: ᵇ avec le conseil.
+  cs: ᵇ s radou [au conseil].
+- typ: odstavec
+  de: ᶜ avec Sergent.
+  cs: ᶜ se soudním sluhou [atout].
+- typ: odstavec
+  de: ᵈ dans un Couvent.
+  cs: ᵈ do kláštera [en Religion].
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: |-
+    (c) Somment.] Je ne sçai ce que signifie ici ce mot, au milieu duquel il y a trois jambages sans point avec une abréviation. Il semble qu'il devroit y avoir, si ils ne leur promettent; s'ils ne s'engagent.
+  cs: |-
+    (c) Somment.] Nevím, co zde toto slovo znamená; uprostřed má tři svislé tahy bez tečky se zkratkovým znaménkem. Zdá se, že by tu mělo stát „si ils ne leur promettent“, tj. pokud jim neslíbí, pokud se nezaváží.
+poznamky: []

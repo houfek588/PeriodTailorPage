@@ -1,0 +1,65 @@
+id: '395'
+list: '395'
+strana: recto
+sken: 421
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ferrures soient de fer. Pourront aussy lesditz ceinturiers de fer, fonte, cuyvre et laton et leurs successeurs à l'advenir, faire et vendre toutes sortes d'ouvrages de fer, fonte, cuyvre et laton, tant pour ceintures à hommes que pour ceintures et demy ceints à femmes.
+  cs: |-
+    kování {ferrures} ze železa. Řečení výrobci opasků {ceinturiers} ze železa, litiny, mědi a mosazi a jejich nástupci budou také smět v budoucnu dělat a prodávat všechny druhy výrobků ze železa, litiny, mědi a mosazi, jak pro mužské opasky {ceintures}, tak pro ženské opasky a polopasy {demy ceints}.
+- typ: odstavec
+  de: |-
+    7. Item, que nul maistre ceinturier ne pourra faire ceinture brodée d'or et soye au petit mestier, velours, satin et maroquin et autres estoffes qui ne soient toutes d'une pièce, tant dessus que dedans et le dessoubz qui est la doubleure, sur peyne de demy escu d'amende, assavoir moictyé au Roy et l'autre moictyé aux jurez. Et aussy ne pourront lesdits ceinturiers mettre du cuir dedans lesdites ceintures, sy ce n'est du cuir de tannerye et qu'il soit tout d'une pièce et que ce soit vache ou veau fort sans aucune deffectuosité.
+  cs: |-
+    7. Dále, žádný mistr výrobce opasků nesmí dělat opasek vyšívaný zlatem a hedvábím {soye} na malém stávku {au petit mestier}[^1], ze sametu {velours}, atlasu {satin}, marokénu {maroquin} a jiných látek {estoffes}, které by nebyly celé z jednoho kusu, jak svrchní strana, tak vnitřek i spodek, jímž je podšívka {doubleure}, pod pokutou {amende} půl écu {escu}, totiž polovinu králi a druhou polovinu přísežným {jurez}. A řečení výrobci opasků také nesmějí dávat do řečených opasků jinou kůži než koželužsky činěnou {cuir de tannerye}, a ta musí být celá z jednoho kusu a musí to být hovězina nebo silná telecina bez jakékoli vady.
+- typ: odstavec
+  de: |-
+    8. Item, que tous maistres ne pourront faire aulcunes ceintures de buffe qu'elles ne soient tout d'une pièce tant dessus que dessoubz, sur peyne de demy escu d'amende, moictié au Roy et l'autre moictié aux jurez.
+  cs: |-
+    8. Dále, žádní mistři nesmějí dělat opasky z buvolí kůže {buffe}[^2], které by nebyly celé z jednoho kusu, jak svrchu, tak zespodu, pod pokutou půl écu, polovinu králi a druhou polovinu přísežným.
+- typ: odstavec
+  de: |-
+    9. Item, que tous maistres ceinturiers ne pourront faire ceinture de mouton, en quelque sorte que ce soit, sur peine d'estre bruslées devant la maison dudit maistre qui les aura faictes et de l'amende de deux escus.
+  cs: |-
+    9. Dále, žádní mistři výrobci opasků nesmějí dělat opasky z ovčí kůže {mouton}, ať jakéhokoli druhu, pod trestem spálení [opasků] před domem řečeného mistra, který je zhotovil, a pod pokutou dvou écu.
+- typ: odstavec
+  de: |-
+    10. Item, il est deffendu à tous maistres ceinturiers d'employer peaux de lièvre, autrement dit castors, et toutes sortede cuir de megis en quelque sorte que ce soit, sur peine d'estre bruslées devant la maison de celluy qui les aura faictes et de deux escus d'amende.
+  cs: |-
+    10. Dále se všem mistrům výrobcům opasků zakazuje užívat zaječí kůže, jinak zvané „bobří“ {castors}[^3], a jakoukoli jirchu {cuir de megis}, ať jakéhokoli druhu, pod trestem spálení [výrobků] před domem toho, kdo je zhotovil, a pod pokutou dvou écu.
+- typ: odstavec
+  de: |-
+    11. Item, que nuls maistres ceinturiers ne pourront mectre aulcunes ferrures de fonte sur ceintures à hommes, ains seront les ferrures de fer forgé, sur peine de l'amende cy dessus.
+  cs: |-
+    11. Dále, žádní mistři výrobci opasků nesmějí dávat na mužské opasky žádné litinové kování {ferrures de fonte}, nýbrž kování bude z kovaného železa, pod výše uvedenou pokutou.
+- typ: odstavec
+  de: |-
+    12. Item, que nuls maistres ceinturiers ne pourront applicquer et emploier boucles de trois pièces, si ce n'est sur les ceintures de cuir simple, et ne pourront lesdites boucles de trois pièces estre enrichis ni enjolivés, sur peine de l'amende cy dessus.
+  cs: |-
+    12. Dále, žádní mistři výrobci opasků nesmějí nasazovat a užívat trojdílné přezky {boucles de trois pièces}, leda na opasky z obyčejné kůže, a řečené trojdílné přezky nesmějí být obohacovány ani zdobeny, pod výše uvedenou pokutou.
+- typ: odstavec
+  de: |-
+    13. Item, que nuls maistres ceinturiers ne pourront hors de leurs maisons bailler ceintures, tant pour couldre que pour ferrer ny aultrement, si ce n'est à maistre ou maistresse, sur peine de l'amende cy dessus.
+  cs: |-
+    13. Dále, žádní mistři výrobci opasků nesmějí mimo svůj dům zadávat opasky k šití, k okování ani jinak, leda mistrovi nebo mistrové {maistresse}, pod výše uvedenou pokutou.
+- typ: odstavec
+  de: |-
+    14. Item, que nul maistre ou maistresse ne pourront prendre en leur maison aulcunes filles pour leur montrer à travailler, couldre ni enrichir aulcune ceinture, ny obliger, sy ce ne sont filles de maistres, à peine de l'amende cy dessus.
+  cs: |-
+    14. Dále, žádný mistr ani mistrová nesmějí přijmout do svého domu žádné dívky, aby je učili pracovat na opasku, šít jej nebo zdobit, ani je smlouvou zavazovat {obliger}, nejsou-li to dcery mistrů, pod výše uvedenou pokutou.
+- typ: odstavec
+  de: |-
+    15. Item, que nul maistre ceinturier ne pourra donner ou remettre le temps à son apprenty ny vendre ou transporter sondit apprenty, ains fault que ledit maistre le baille aux jurez et gardes avec son obligé, pour lui pourveoir de maistres, pour achever ledit temps qui luy restera; et si ledit apprenty n'a volonté d'estre dudit mestier, il sera tenu de renoncer en Chastellet, sur peine de deux escus d'amende, moictyé au Roy et moictyé aux jurez.
+  cs: |-
+    15. Dále, žádný mistr výrobce opasků nesmí svému učni {apprenty} darovat ani prominout [zbývající] dobu ani řečeného učně prodat nebo převést [na jiného], nýbrž řečený mistr ho musí odevzdat přísežným a strážcům {gardes} spolu s jeho učební smlouvou {obligé}, aby mu opatřili mistry k dokončení doby, která mu zbývá; a nebude-li řečený učeň chtít zůstat v řečeném řemesle {mestier}, bude povinen se ho v Châteletu zříci, pod pokutou dvou écu, polovinu králi a polovinu přísežným.
+poznamky:
+- n: 1
+  text: „Au petit mestier“ – výklad nejistý; patrně práce na malém (stužkovém, deskovém) stávku nebo v malém vyšívacím rámu, tj. úzký zdobený pás.
+- n: 2
+  text: Buffe (buffle) – silná kůže z buvola nebo tura, činěná tukem (tzv. buvolovice), užívaná na vojenské řemení a kabátce.
+- n: 3
+  text: Tj. zaječí kožky vydávané za dražší bobří; zákaz směřuje proti podvodu. „Toutes sortede“ je tisková chyba předlohy (za „toutes sortes de“), ponechána.

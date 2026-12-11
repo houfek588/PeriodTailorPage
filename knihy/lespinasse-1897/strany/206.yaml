@@ -1,0 +1,53 @@
+id: '206'
+list: '206'
+strana: verso
+sken: 232
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Les pourpointiers faisaient aussi la houppelande ou grand garnement en soie ou camelot, parfois simple avec une toile, parfois bourrée de coton ou fourrée de panne.
+  cs: |-
+    Kabátcáři {pourpointiers} zhotovovali také houppelandu {houppelande} neboli velký oděv {grand garnement} z hedvábí nebo kamelotu {camelot}, někdy jednoduchou s plátnem {toile}, jindy vycpanou bavlnou nebo podšitou kožešinou {panne}.
+- typ: odstavec
+  de: |-
+    Une mode consistait à faire des robes en soie bordées de bandes de drap ordinairement en écarlate(1); on permettait de réappliquer ces bandes sur des robes neuves, pourvu qu'elles fussent encore convenables et peu portées. Dans les doublures, on utilisait aussi des morceaux de soie ou de toiles appelés «escroes».
+  cs: |-
+    Jedna móda spočívala v tom, že se šaty {robes} z hedvábí lemovaly pruhy sukna {drap}, obvykle šarlatu {écarlate}(1); tyto pruhy se směly znovu našít na nové šaty, pokud byly ještě slušné a málo nošené. Do podšívek {doublures} se používaly také kousky hedvábí nebo plátna, nazývané „escroes“.[^1]
+- typ: odstavec
+  de: |-
+    Ce texte de statuts est précieux pour l'explication de certains termes du métier. Ceux des tailleurs sont moins clairs et moins détaillés; en les rapprochant les uns des autres ainsi que des textes descriptifs empruntés ailleurs, la question si complexe du vêtement pourra recevoir certains renseignements nouveaux. Ils constatent dans leur ensemble que nos pères portaient des vêtements doublés d'étoffes, de fourrures, de bourre de coton, toujours lourds et épais, pour se défendre contre le froid et les intempéries, mais il est au moins extraordinaire que, dans les articles traitant de la confection, il ne soit pas fait de distinction entre les vêtements d'hiver et d'été. Dans les statuts modernes de 1660 pour les tailleurs et les pourpointiers, époque où le confortable semblait déjà pénétrer dans les mœurs, il n'est fait aucune allusion aux changements de saison. L'art et l'élégance passaient avant l'hygiène que l'on recherche surtout aujourd'hui dans le vêtement, comme dans les autres conditions de la vie.
+  cs: |-
+    Toto znění stanov {statuts} je cenné pro výklad některých řemeslných výrazů. Stanovy krejčích {tailleurs} jsou méně jasné a méně podrobné; srovnáním jedněch s druhými i s popisnými texty odjinud může tak složitá otázka oděvu získat některé nové poznatky. Celkově dokládají, že naši předkové nosili oděvy podšité látkami, kožešinami a bavlněnou vatou {bourre de coton}, vždy těžké a silné, aby se chránili před zimou a nepřízní počasí; je však přinejmenším podivuhodné, že v článcích o zhotovování oděvů se nerozlišuje mezi oděvy zimními a letními. Ani v novějších stanovách krejčích a kabátcářů z roku 1660, z doby, kdy pohodlí, jak se zdá, již pronikalo do mravů, není o střídání ročních období ani zmínka. Umění a elegance měly přednost před zdravím, o něž dnes usilujeme především v oděvu, stejně jako v ostatních stránkách života.
+- typ: odstavec
+  de: |-
+    Quelques actes paraissent encore. Louis XI, par lettres du 24 juin 1467, interdit aux valets pourpointiers le travail en chambre et exige la présence de l'ouvrier dans l'atelier d'un maître. Henri II, en 1547, prescrit aux jurés des deux métiers pourpointiers et couturiers-tailleurs de ne pas visiter les ateliers les uns des autres. Ces visites entraînaient toujours des querelles et des désordres contraires à la bonne harmonie du travail. En 1588, les pourpointiers sont maintenus dans le droit de faire carder leurs laines chez eux par des valets cardeurs.
+  cs: |-
+    Objevuje se ještě několik listin. Ludvík XI. listinou z 24. června 1467 zakazuje kabátcářským pacholkům {valets pourpointiers} práci po bytech {travail en chambre} a vyžaduje, aby dělník pracoval v dílně některého mistra. Jindřich II. roku 1547 nařizuje přísežným {jurés} obou řemesel, kabátcářů a krejčích {couturiers-tailleurs}, aby si navzájem neprohlíželi dílny; tyto prohlídky {visites} totiž vždy vedly k hádkám a nepořádkům, které škodily dobré svornosti v práci. Roku 1588 se kabátcářům potvrzuje právo dávat si u sebe doma mykat vlnu mykačskými pacholky {valets cardeurs}.
+- typ: odstavec
+  de: |-
+    En 1614, un nouveau texte s'inspire entièrement des anciens règlements; ils peuvent faire des pourpoints, jupes, jupons, mandilles, roupilles, saies, casaques et autres appelés jaques et houppelandes, en toute sorte d'étoffes et d'ornements, à mesure ou sans mesure; pour l'exécution de leur travail, ils tiendront des soies, draperies et autres pièces d'étoffes; le tout essentiellement neuf et n'ayant jamais servi ailleurs, soit en dedans, soit par-dessus.
+  cs: |-
+    Roku 1614 vychází nové znění, které se plně opírá o staré řády; kabátcáři smějí zhotovovat kabátce {pourpoints}, kazajky {jupes}, krátké kazajky {jupons}, mandily {mandilles}, ropilly {roupilles}, sajony {saies}, kazaky {casaques} a jiné [oděvy] zvané jaky {jaques} a houppelandy, ze všech druhů látek a ozdob, na míru i bez míry; k provádění své práce budou mít na skladě hedvábí, sukna {draperies} a jiné kusy látek – vše zásadně nové a nikde jinde dříve nepoužité, ať uvnitř, nebo navrchu.
+- typ: odstavec
+  de: |-
+    Les quatre jurés pourpointiers se réservent la visite des magasins des fripiers pour le cas où ils emploieraient des étoffes neuves. Ils exercent aussi une surveillance active dans les foires et dans les endroits d'arrivage de marchandises foraines pour en vérifier la qualité.
+  cs: |-
+    Čtyři přísežní kabátcáři {jurés pourpointiers} si vyhrazují prohlídku skladů vetešníků {fripiers} pro případ, že by tito používali nové látky. Bedlivě dohlížejí také na výročních trzích a v místech, kam se dováží přespolní zboží {marchandises foraines}, aby ověřovali jeho jakost.
+- typ: odstavec
+  de: |-
+    Au XVIIe siècle, les changements successifs de la mode et l'unification dans la forme des vêtements rendaient bien difficile l'existence de deux métiers distincts. Un arrêt du 31 août 1641(2) prescrit aux pourpointiers de se borner à faire tous les genres de vêtements courts «non excedans les genoux» sans entreprendre sur le travail des tailleurs, manteaux, robes et autres habits longs. Les statuts de toutes les époques en disent beaucoup moins que ces deux lignes pour la classification des deux métiers; mais leur existence simultanée était devenue impossible, ils fusionnèrent par délibération du 28 juillet 1655 et firent rédiger un texte de statuts communs homologué par lettres patentes de mai 1660. En raison de cette fusion, ils n'ont ni armoiries, ni jetons, ni éditions de leurs statuts.
+  cs: |-
+    V 17. století činily postupné změny módy a sjednocování střihu oděvů souběžnou existenci dvou samostatných řemesel velmi obtížnou. Nález {arrêt} z 31. srpna 1641(2) nařizuje kabátcářům, aby se omezili na zhotovování všech druhů krátkých oděvů „nesahajících pod kolena“ a nezasahovali do práce krejčích, tj. plášťů {manteaux}, talárů {robes} a jiných dlouhých oděvů {habits longs}. Stanovy všech dob říkají o rozlišení obou řemesel mnohem méně než tyto dva řádky; jejich souběžná existence se však stala nemožnou, a tak se usnesením z 28. července 1655 spojily a daly sepsat společné stanovy, schválené patentní listinou {lettres patentes} z května 1660. Vzhledem k tomuto spojení nemají kabátcáři ani erb {armoiries}, ani žetony {jetons}, ani tištěná vydání svých stanov.
+- typ: odstavec
+  de: |-
+    (1) Écarlate, drap de qualité supérieure et d'un prix plus élevé. Il y en avait de toutes nuances, rouge, rosé, brun, etc. (Voir Douet d'Arcq, Comptes de l'argenterie, liste des prix des draps et autres étoffes.)
+  cs: |-
+    (1) Šarlat {écarlate} – sukno vyšší jakosti a vyšší ceny. Vyrábělo se ve všech odstínech, červené, růžové, hnědé atd. (Viz Douet d'Arcq, Comptes de l'argenterie, ceník suken a jiných látek.)
+- typ: odstavec
+  de: (2) Ci-dessus, p. 194, note.
+  cs: (2) Viz výše, [[194|s. 194]], pozn.
+poznamky:
+- n: 1
+  text: 'Escroes (escroues) – ve středověké francouzštině proužky, odstřižky látky nebo pergamenu; zde zbytky hedvábí a plátna, které se zpracovávaly do podšívek a vycpávek.'

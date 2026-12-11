@@ -1,0 +1,54 @@
+id: '407'
+list: '407'
+strana: recto
+sken: 433
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    par aucune fortune, ou que l'aprantiz se mariast. Et en yceux cas le poura quitter ou delaissier. Et qui fera le contraire, il paiera l'amende dessusdicte, et sera l'aprantiz en la pourveence des maistres.
+  cs: |-
+    nějakou nehodou, nebo kdyby se učeň {aprantiz} oženil. V těchto případech ho smí propustit nebo opustit. A kdo bude jednat jinak, zaplatí výše uvedenou pokutu {amende} a o učně se postarají mistři {maistres}.
+- typ: odstavec
+  de: |-
+    8. Item, s'il avenoit que aucune personne eust levé ledit mestier et prins aucuns aprantiz au terme dessusdit, et l'aprantiz si despaitist de chez son maistre, avant que son terme feust acompliz, et un autre dudit mestier le preist par devers soy, celui que l'on prandroit ou prandra, lui saichant que son terme ne soit pas acompli, sera à XV s. d'amande, X s. au Roy et V s. au maistres du mestier. Et sera tenuz de randre l'aprantiz à sondit premier maistre pour faire et acomplir son service jusques au terme dessusdit. Et pour aucune cause se deffaut de faire sondict service avant ledit terme, qu'il ne soit reçeuz oudit mestier jusques à tant qu'il ait parfait son terme à sondit maistre.
+  cs: |-
+    8. Item, kdyby se stalo, že by někdo otevřel řečené řemeslo {mestier} a přijal nějaké učně na výše uvedenou dobu a učeň by od svého mistra utekl dříve, než by jeho doba byla naplněna, a jiný z řečeného řemesla by ho vzal k sobě, ten, kdo by ho vzal nebo vezme, ač ví, že jeho doba není naplněna, propadne pokutě XV sou {s.}, z toho X sou králi a V sou mistrům řemesla. A bude povinen vrátit učně jeho řečenému prvnímu mistrovi, aby u něho konal a dokončil svou službu až do výše uvedené lhůty. A jestliže [učeň] z jakékoli příčiny svou službu před řečenou lhůtou nedokončí, nebude do řečeného řemesla přijat, dokud svému mistrovi neodslouží celou svou dobu.
+- typ: odstavec
+  de: |-
+    9. Item, que chascun maistre dudict mestier poura introduire ses anfans ou mestier dessusdit sans aucuns prejudice, lesquels pouront ovrer oudit mestier et tenir leur ovreour toutefoiz qu'il seront suffisant et qu'il sera regardé des maistres ou de ceux que le prevost il commettra. Et se la fille d'aucun mestre se marie à aucun qui ne soit dudit mestier, que son mari ne puisse ouvré d'ycelui mestier, jusques à tant qu'il ait esté aprantiz par le temps dessuzdit et qu'il saiche faire le mestier.
+  cs: |-
+    9. Item, každý mistr řečeného řemesla smí bez jakékoli újmy uvést do výše uvedeného řemesla své děti; ty smějí v řečeném řemesle pracovat a mít svou dílnu {ovreour}, kdykoli budou způsobilé a kdykoli to uznají mistři nebo ti, které k tomu prévôt určí. A provdá-li se dcera některého mistra za někoho, kdo není z řečeného řemesla, nesmí její manžel v tomto řemesle pracovat, dokud nebude po výše uvedenou dobu učněm a nebude řemeslo umět.
+- typ: odstavec
+  de: |-
+    10. Item, que nulz dudit mestier, soit maistres ou valez ou aprantiz, ne puisse ovrer ou faire ouvrer oudit mestier au jour de dymenche et feste de Nostre Dame, ne à feste d'apostre, ne à nulle autre feste que conmun de ville foire, par leur serement, ne aussi au semadi depuis ce que le darain cop de vespres sera sonné à la paroisse où il demeure. Et qui sera trouvé faisant le contraire, il paiera V s. des quex li Roys nostre Sire aura III s. et les maistres du mestier II s.
+  cs: |-
+    10. Item, aby nikdo z řečeného řemesla, ať mistr, pacholek {valez} nebo učeň, nesměl pracovat ani dávat pracovat v řečeném řemesle v neděli a o svátku Panny Marie ani o svátku apoštola ani o žádném jiném svátku, který obec města světí, a to pod svou přísahou; ani v sobotu poté, co ve farnosti, kde bydlí, odbije poslední úder nešpor. A kdo bude přistižen, že jedná jinak, zaplatí V sou, z nichž král, náš pán, dostane III sou a mistři řemesla II sou.
+- typ: odstavec
+  de: |-
+    11. Item, s'il avenoit que aucuns maistres eust loué aucun vallet à certain terme, ledit varlet ne peust laissier sondit maistre jusques à tant qu'il ait fait et acompli son service, sur la poine des V s. dessusdiz. Et neantmoins faudra qu'il acomplise son service s'il ne renonçoit du tout audit mestier.
+  cs: |-
+    11. Item, kdyby se stalo, že by některý mistr najal nějakého pacholka {vallet} na určitou dobu, řečený pacholek nesmí svého mistra opustit, dokud nevykoná a nedokončí svou službu, pod pokutou výše uvedených V sou. A přesto bude muset službu dokončit, ledaže by se řečeného řemesla zcela vzdal.
+- typ: odstavec
+  de: |-
+    12. Item, que nuls maistres dudit mestier ne puisse bailler tasses à coudre ou à taallier à ouvriers, pour faire hors de son hostel, sur paine de ladicte amande dessusdicte, se se n'estoit à genz du mestier et qui fussent souffisants de faire au regart des susdits.
+  cs: |-
+    12. Item, aby žádný mistr řečeného řemesla nesměl dávat tašky {tasses} k šití nebo ke stříhání {taallier} dělníkům {ouvriers}, aby je dělali mimo jeho dům, pod výše uvedenou pokutou, ledaže by to byli lidé z řemesla, kteří by byli podle posouzení výše uvedených způsobilí tu práci udělat.
+- typ: odstavec
+  de: |-
+    13. Item, que nuls ne peut lever ledit mestier s'il ne l'achate du prevost ou receveur de Paris pour le Roy, lequel mestier coustera XX s. à appliquer desdiz XX s., XV s. au Roy et V s. aux maistres dudict mestier, excepté filz de maistre qui franchement le pouront faire, comme dit est.
+  cs: |-
+    13. Item, aby nikdo nesměl otevřít řečené řemeslo, nekoupí-li si ho od prévôta nebo od pařížského výběrčího {receveur} jménem krále; řečené řemeslo bude stát XX sou, z nichž připadne XV sou králi a V sou mistrům řečeného řemesla; vyjímají se synové mistrů, kteří to smějí učinit bezplatně, jak bylo řečeno.
+- typ: odstavec
+  de: |-
+    14. Item, que toutes tassetes qui seront estouffées de soie, soient garnies dessoz et dessus de vaiche ou de veel, et que dores en avant nulles tassetes ne soient faites à hors cambre fendues (1).
+  cs: |-
+    14. Item, aby všechny taštičky {tassetes}, které budou vypraveny {estouffées} hedvábím, byly vespod i navrchu opatřeny hovězí nebo telecí kůží a aby napříště žádné taštičky nebyly dělány „à hors cambre fendues“ (1).[^1]
+- typ: odstavec
+  de: (1) Passage obscur transcrit de même au manuscrit du Châtelet.
+  cs: (1) Nejasné místo, stejně přepsané i v rukopisu Châteletu.
+poznamky:
+- n: 1
+  text: 'Výraz „à hors cambre fendues“ ponechán bez překladu; snad jde o taštičky s rozříznutým (otevřeným) vnějším oddílem či ohybem (cambre = prohnutí, srov. „fer cambré“ – prohnutý rám), tedy o odbytou práci. Výklad je nejistý.'

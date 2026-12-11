@@ -1,0 +1,69 @@
+id: '245'
+list: '245'
+strana: recto
+sken: 271
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: I. 1367, février.
+  cs: I. 1367, únor.
+- typ: odstavec
+  de: |-
+    Lettres de Charles V confirmatives des statuts des ouvriers de gants, chapeaux et bonnets de laine au tricot, en 16 articles.
+  cs: |-
+    Listina Karla V., kterou se potvrzují stanovy {statuts} výrobců pletených vlněných rukavic, klobouků a čepic {bonnets}, o 16 článcích {articles}.
+- typ: odstavec
+  de: |-
+    Arch. nat., Trésor des Chartes, JJ. 97, pièce 1. — Ordonn. des Rois de France, t. IV, p. 702. Coll. Lamoignon, t. II, fol. 336.
+  cs: |-
+    Arch. nat., Trésor des Chartes, JJ. 97, pièce 1. — Ordonn. des Rois de France, t. IV, p. 702. Coll. Lamoignon, t. II, fol. 336.
+- typ: odstavec
+  de: |-
+    Charles, par la grace de Dieu, Roy de France. Savoir faisons à touz presens et avenir, que comme par les coustumes, usages, privilèges ou ordenances anciennement enregistrez en nostre Chastellet de Paris, sur le fait du mestier des ouvriers, en nostre Ville de Paris et forbours d'icelle, de gans, d'aumuces, birettes(1), de chappiaux et de bonnez de laine et de tout autre ouvrage fait à l'esguille, appartenant oudit mestier, lesdiz ouvriers soient tenuz, doient et aient acoustumé de faire leurdit mestier et ouvrer d'icellui en certaine manière, pour et au profit de Nous, de nostre Royaume et de la chose publique, si comme Nous avons entendu par leur supplication, et que il dient estre ou registre en nostredit Chastellet.
+  cs: |-
+    Karel, z Boží milosti král Francie. Oznamujeme všem nynějším i budoucím, že jelikož podle zvyklostí, obyčejů, výsad či nařízení {ordenances} odedávna zapsaných v našem pařížském Châteletu ohledně řemesla {mestier} řemeslníků {ouvriers} v našem městě Paříži a jeho předměstích, kteří zhotovují rukavice, almucie {aumuces}, biretty {birettes}(1), klobouky {chappiaux} a čepice {bonnez} z vlny a jakoukoli jinou práci dělanou jehlou, jež k řečenému řemeslu náleží, jsou řečení řemeslníci povinni, mají a odedávna zvykli vykonávat své řemeslo a pracovat v něm určitým způsobem, k prospěchu a užitku Našemu, našeho království i obecné věci, jak jsme se dozvěděli z jejich prosby a jak podle jejich slov stojí v knize v řečeném našem Châteletu.
+- typ: odstavec
+  de: |-
+    1. C'est assavoir, que quicunques saura ouvrer ou mestier de faire des chappiaux de bonnez(2), gans de laine et les appartenances du mestier, faire le pourra, mais que il ait fait le serement et que il soit à ce souffisans.
+  cs: |-
+    1. Totiž, že kdokoli bude umět pracovat v řemesle výroby klobouků z bonnetu {chappiaux de bonnez}(2), vlněných rukavic a všeho, co k řemeslu patří, smí je vykonávat, jen když složil přísahu a je k tomu způsobilý.
+- typ: odstavec
+  de: |-
+    2. Item, que nulz du mestier ne puist ouvrer à personne nule, se il n'est maistres du mestier ou souffisans, qui sache ouvrer de cisailles et de chardons, et fouler sur selle, ou femme du mestier, ou enfans du maistre, pour tenir ouvriers; excepté tant que toulz ceulz qui du mestier ont esté et seront marchans pourront baillier leur lainne à ouvrer souffisament pour ouvrer en la maison desdiz ouvriers et non ailleurs, pour juste pris raisonnable; et ad ce porront li ouvriers estre contrains, se il ne leur plaist.
+  cs: |-
+    2. Dále, že nikdo z řemesla nesmí pracovat pro nikoho, kdo není mistrem {maistres} řemesla nebo k tomu způsobilý, tj. neumí pracovat s nůžkami a s bodláky {chardons} a valchovat na sedle {selle}, anebo není ženou z řemesla či dítětem mistra, aby mohl dělníky zaměstnávat; vyjma toho, že všichni, kdo z řemesla byli a budou kupci {marchans}, mohou dávat svou vlnu k řádnému zpracování, aby se zpracovala v domě řečených dělníků a nikde jinde, za spravedlivou a přiměřenou cenu; a k tomu mohou být dělníci přinuceni, i kdyby se jim nechtělo.
+- typ: odstavec
+  de: |-
+    3. Item, que nulz ne puisse ne ne doie bailler ne mettre autrui ouvrier en euvre, c'est à dire de la cousture ne de l'appareillier, sur painne de l'amende.
+  cs: |-
+    3. Dále, že nikdo nesmí ani nemá dávat práci cizímu dělníkovi ani jej zaměstnávat, totiž při šití nebo úpravě {appareillier}, pod pokutou {amende}.
+- typ: odstavec
+  de: |-
+    4. Item, que nulz ne puist prendre que un apprentiz à moins de cinq ans, ne en avoir plus d'un; et durant le terme, il ne porra ouvrer que à son maistre.
+  cs: |-
+    4. Dále, že nikdo nesmí vzít učně {apprentiz} na méně než pět let ani jich mít víc než jednoho; a po tu dobu smí učeň pracovat jen pro svého mistra.
+- typ: odstavec
+  de: |-
+    5. Item, chascun pourra ouvrer du fil de lainne ouvrée au touret, mais que l'aumuce soit bien flouée; et qui fera autrement, il paiera ladicte amende.
+  cs: |-
+    5. Dále, každý smí pracovat s vlněnou přízí upředenou na kolovratu {touret}, jen musí být almucie dobře vyvalchovaná {flouée}[^1]; kdo udělá jinak, zaplatí řečenou pokutu.
+- typ: odstavec
+  de: |-
+    6. Item, que nulz ne puisse alouer ouvrier, sur painne de l'amende, que pour
+  cs: |-
+    6. Dále, že nikdo nesmí pod pokutou najmout dělníka jinak než na
+- typ: odstavec
+  de: |-
+    (1) L'aumusse était un capuchon couvrant les épaules. La birrette ou barrette, son diminutif, était une calotte ronde servant d'insignes à divers titres chez les ecclésiastiques.
+  cs: |-
+    (1) Almucie {aumusse} byla kápě zakrývající ramena. Biretta neboli baretta {barrette}, její zdrobnělina, byla kulatá čepička, která u duchovních sloužila jako odznak různých hodností.
+- typ: odstavec
+  de: |-
+    (2) Le terme «chappiaux de bonnez», souvent porté ici, indique une coiffure en étoffe tricotée, tandis que le feutre était la matière spécialement réservée au chapeau.
+  cs: |-
+    (2) Výraz „chappiaux de bonnez“, který se zde často vyskytuje, označuje pokrývku hlavy z pletené látky, kdežto plst byla materiálem vyhrazeným zvlášť pro klobouk.
+poznamky:
+- n: 1
+  text: Flouée – nejasný tvar, patrně „foulée“ (vyvalchovaná, zplstěná); v textu stanov jde o požadavek, aby almucie z příze předené na kolovratu byla řádně zvalchovaná. Ponecháno podle tisku.

@@ -1,0 +1,54 @@
+id: '121'
+list: '121'
+strana: recto
+sken: 147
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: V. 1542, septembre.
+  cs: V. 1542, září.
+- typ: odstavec
+  de: Lettres patentes de François Ier approuvant les statuts des teinturiers de soies et toiles, en 36 articles.
+  cs: Patentní listina {Lettres patentes} Františka I. schvalující stanovy {statuts} barvířů hedvábí a plátna {teinturiers de soies et toiles} o 36 článcích {articles}.
+- typ: odstavec
+  de: Arch. nat., grand livre jaune, Y 6⁵, fol. 98. — Coll. Lamoignon, t. VI, fol. 691.
+  cs: Arch. nat., grand livre jaune, Y 6⁵, fol. 98. — Coll. Lamoignon, t. VI, fol. 691.
+- typ: odstavec
+  de: |-
+    Ce sont les articles que le procureur du Roy au Chastelet(1) de Paris et les maistres jurez et gardes dudit mestier de tainturier de soyes et thoilles, tant neufves que vieilles, et de tous fils, lins, chanvres, laynes, draps de soyes, sçavoir est: veloux, satins, damas, taffetas, camelotz, ostades, demyes ostades, ostadines, serges de soye, estamynes, fustaines et tous autres menuz draps de soye et filz, en la Ville de Paris, requerant que le bon plaisir dudit seigneur soit iceulx status ordonner confirmer et approuver par edit, statut et ordonnance royal, pour eviter aux mallefaçons, frauldes et abbuz qui se commectent chascun jour oudit estat et mestier de tainturier:
+  cs: |-
+    Toto jsou články, které [předkládají] královský prokurátor {procureur du Roy} v pařížském Châteletu(1) a mistři přísežní a strážci {maistres jurez et gardes} řečeného řemesla barvířů hedvábí a plátna, jak nového, tak starého, a veškeré příze, lnu, konopí, vlny a hedvábných látek, totiž sametu {veloux}, atlasu {satins}, damašku {damas}, taftu {taffetas}, kamelotu {camelotz}, ostad, polovičních ostad a ostadin[^1], hedvábných serží {serges de soye}, etamínu {estamynes}, barchetu {fustaines} a všech ostatních drobných látek z hedvábí a příze ve městě Paříži, a žádají, aby se řečenému pánu zalíbilo tyto stanovy nařídit, potvrdit a schválit ediktem, stanovou a královským nařízením, aby se zabránilo špatné práci, podvodům a zneužitím, k nimž v řečeném stavu a řemesle barvířském každodenně dochází:
+- typ: odstavec
+  de: |-
+    1. Premièrement, que aucun du mestier de tainturier de soye, fil, thoilles et laynes ne pourront doresnavant lever icellui mestier de tainturier de soye, fil, laines et thoilles en la Ville, faulxbourgs et banlieue de Paris, s'il n'a esté apprentiz oudit mestier à Paris l'espace de cinq ans ou quatre ans pour le moings, finiz et accompliz, ou servy oudit mestier comme varlet dudit mestier l'espace de huit ans, en usant tousjours dudit mestier avec lesditz maistres; et qu'il soit trouvé expert, ydoisne et suffisant par les preud'hommes jurez et gardes dudit mestier.
+  cs: |-
+    1. Především, že nikdo z řemesla barvířů hedvábí, příze, plátna a vlny nebude napříště smět zřídit toto řemeslo barvíře hedvábí, příze, vlny a plátna ve městě, na předměstích a v okolí Paříže, nebyl-li v řečeném řemesle v Paříži v učení {apprentiz} po dobu pěti let nebo nejméně čtyř let, ukončených a dovršených, nebo nesloužil-li v řečeném řemesle jako pacholek {varlet} po dobu osmi let, a to po celou dobu v řemesle u řečených mistrů; a musí ho poctiví muži {preud'hommes}, přísežní a strážci řečeného řemesla, shledat zkušeným, vhodným a způsobilým.
+- typ: odstavec
+  de: |-
+    tainturiers, tisserans, foulons, chapeliers et aumussiers et plusieurs autres en ce congnoissans, et entendue la matière susdite, et tout veu et consideré ce qui faisoit à veoir et considerer, avons ordené et ordenons par ces presentes que l'en porra ouvrer doresnavant, licitement, en la Ville de Paris et ès forbours, de ladite teinture de moullée ès denrées et en la manière cy-après esclarcie, pourveu qu'elle soit bonne et loyale et marchande, c'est à savoir: en chesnes à faire draps gris et fillets pour faire tappis, en chappeaux de feustre et de bièvre, en aumussettes neufves et vieilles, en fustaines brouellées, sarge de Bonneval et vieilles robes pour aucunes gens vestir et pour leur user, et sans les vendre, en gros bureau d'Auvergne, en gros draps blanchets dont l'aune ne passera point huict sols, et en serges pour faire chambres noires, et que ce ne soit pas pour vendre; et en aultres choses deffendons ladite teinture pour les fraudes et inconveniens qui en pourroient advenir, et quant aux draps et aumussettes leur seront rendus pour en faire leur proufit. En tesmoing de ce..... Ce fut fait en jugement oudit Chastelet le XVIIe jour de novembre, l'an de grace M CCC IVxx III.» (Bannières, 1er vol., Y 7, fol. 74. — Coll. Lamoignon, t. II, fol. 662.)
+  cs: |-
+    [totiž] s barvíři, tkalci {tisserans}, valcháři {foulons}, kloboučníky {chapeliers}, výrobci almucí {aumussiers}[^2] a mnoha dalšími znalci, a vyslechnuvše výše řečenou věc a shlédnuvše a uváživše vše, co bylo třeba shlédnout a uvážit, nařídili jsme a tímto listem nařizujeme, že napříště bude ve městě Paříži a na předměstích dovoleno pracovat s řečeným barvením moulée {moullée} na zboží a způsobem níže objasněným, pokud bude dobré, poctivé a obchodovatelné, totiž: na osnovy k výrobě šedých suken a na přízi k výrobě koberců, na plstěné a bobří klobouky, na nové i staré almužky {aumussettes}, na barchety brouellées {fustaines brouellées}, serž z Bonnevalu a na staré šaty {robes}, aby je někteří lidé nosili a užívali, a ne aby je prodávali, na hrubé auvergneské sukno bureau {bureau}, na hrubá bílá sukna {draps blanchets}, jejichž loket {aune} nepřesáhne cenu osmi sou, a na serže k výrobě černých čalounění komnat {chambres noires}[^3], a to ne na prodej. Na jiné věci řečené barvení zakazujeme kvůli podvodům a nepříjemnostem, které by z něho mohly vzejít; a pokud jde o sukna a almužky, budou jim vráceny, aby z nich měli užitek. Na svědectví toho… Stalo se při soudním jednání v řečeném Châteletu 17. dne listopadu léta Páně MCCCLXXXIII.“ (Bannières, 1er vol., Y 7, fol. 74. — Coll. Lamoignon, t. II, fol. 662.)
+- typ: odstavec
+  de: |-
+    1420, 24 mai. — Statuts des teinturiers de fil et de toile à filandiers, par Gilles de Clamecy, prévôt de Paris.
+  cs: |-
+    1420, 24. května. — Stanovy barvířů příze a plátna pro přadláky {filandiers}, vydané Gillesem de Clamecy, pařížským prévôtem.
+- typ: odstavec
+  de: |-
+    Ce texte était dans deux manuscrits aujourd'hui perdus: Ms. de la Cour des Comptes, fol. 31. — Livre noir, fol. 139. — Mention dans Lamoignon, t. IV, fol. 81, et dans la Table des manuscrits des Métiers (Arch. nat., K. 1050, fol. 4).
+  cs: |-
+    Tento text byl ve dvou dnes ztracených rukopisech: Ms. de la Cour des Comptes, fol. 31. — Livre noir, fol. 139. — Zmínka v Lamoignon, t. IV, fol. 81, a v Table des manuscrits des Métiers (Arch. nat., K. 1050, fol. 4).
+- typ: odstavec
+  de: |-
+    (1) Les articles sont précédés de l'avis du Conseil privé et du Châtelet et des lettres patentes de François Ier, datées de Saint-Just-sur-Lyon, septembre 1542.
+  cs: |-
+    (1) Článkům předchází dobrozdání Tajné rady {Conseil privé} a Châteletu a patentní listina Františka I. datovaná v Saint-Just-sur-Lyon v září 1542.
+poznamky:
+- n: 1
+  text: Ostade (z vlám. Hondschoote, „hostade“) – lehká česaná vlněná tkanina, často s příměsí hedvábí; demyes ostades a ostadines jsou její lehčí a levnější varianty.
+- n: 2
+  text: Tento odstavec a dva následující pokračují v poznámce pod čarou (2) ze s. 120 (rozhodnutí z roku 1383 a soupis aktu z roku 1420). Almuce (aumusse) – kožešinou podšitá pokrývka hlavy a ramen, zejména kanovnická; aumussette je její zdrobnělina.
+- n: 3
+  text: Chambres noires – souprava černých závěsů a čalounění komnaty (smuteční výzdoba). Fustaines brouellées – druh barchetu, bližší význam nejistý; sarge de Bonneval – serž z Bonnevalu; bureau – hrubé vlněné sukno.

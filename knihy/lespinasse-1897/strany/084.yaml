@@ -1,0 +1,45 @@
+id: 084
+list: '84'
+strana: verso
+sken: 110
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: et souffisant comme celle du jour, sur peine de cinq sols, les deux parts au Roy et le tiers auxdits jurez.
+  cs: a spolehlivý jako za dne, pod pokutou {peine} pěti sou {sols}, dvě části králi a třetina řečeným přísežným {jurez}.
+- typ: odstavec
+  de: 11. Item, que ceulx dudit mestier qui seront trouvez faisant le contraire des poins et articles cy dessus declairez paieront les amendes et forfaictures tant de fois comme ils ou aucuns d'eulx encharront en chacune des choses dessusdites.
+  cs: 11. Dále, že ti z řečeného řemesla {mestier}, kteří budou přistiženi, že jednají proti výše uvedeným bodům a článkům, zaplatí pokuty {amendes} a propadné {forfaictures} tolikrát, kolikrát se oni nebo někdo z nich proviní v kterékoli z výše uvedených věcí.
+- typ: odstavec
+  de: 12. Item, que chacun an deux preud'hommes dudit mestier, pour l'election de tout le commun d'icellui mestier, seront esleus maistres et jurez oudit mestier et renouvellez chacun an, par-devant le prevost de Paris, à ce present ou appellé le procureur du Roy et le receveur ou l'un d'eulx, lesquels preudhommes jureront de bien et loyaument et dilligemment garder ledit mestier et tous les poins et articles dessus escripts, et de rapporter pardevers ledit prevost, procureur du Roy ou receveur, sans faveur, hayne ou epargne, toutes les offences, et par tant de foys comme ils les trouveront, pour en faire pugnition et garder le droit comme il appartiendra.
+  cs: 12. Dále, že každý rok budou volbou celé obce řečeného řemesla zvoleni dva bezúhonní muži {preud'hommes} z řečeného řemesla za mistry {maistres} a přísežné v řečeném řemesle a budou každý rok obnovováni před pařížským prévôtem {prevost de Paris} za přítomnosti nebo po předvolání královského prokurátora {procureur du Roy} a výběrčího {receveur} nebo jednoho z nich; tito bezúhonní muži odpřisáhnou, že budou dobře, poctivě a pilně střežit řečené řemeslo a všechny výše zapsané body a články a že budou řečenému prévôtovi, královskému prokurátorovi nebo výběrčímu bez přízně, nenávisti či shovívavosti oznamovat všechny přestupky, a to tolikrát, kolikrát je zjistí, aby byly potrestány a právo zachováno, jak náleží.
+- typ: odstavec
+  de: 13. Item, que les maistres et jurez dudit mestier auront povoir et pourront visiter, en la Ville et banlieue de Paris, ez hostels des cordiers, selliers, bourreliers, des espiciers, cordouenniers, ferrons, savetiers, lingières, et partout aillieurs où ils trouveront aucunes denrées appartenant oudit mestier, pour en faire leur rapport et relation, pour y garder le droit du Roy, comme de raison sera.
+  cs: 13. Dále, že mistři a přísežní řečeného řemesla budou mít moc a smějí ve městě a předměstí Paříže prohlížet {visiter} domy provazníků {cordiers}, sedlářů, chomoutářů, kořenářů, ševců z kordovánu, obchodníků se železem, příštipkářů, švadlen prádla {lingières} a všude jinde, kde naleznou nějaké zboží náležející k řečenému řemeslu, aby o tom podali zprávu a hlášení a zachovali v tom královo právo, jak bude rozumné.
+- typ: odstavec
+  de: 14. Item, que tous les cordiers de la Ville de Paris seront quictes et ne devront rien de peage, travers, chaussées, places, coustumes et autres redevances qui à cause dudit mestier pourroit appartenir à payer au Roy, pour ce que ils livrent pour neant, et à leurs despens, toutes les cordes qu'il faut avoir et sont necessaires ou faict de la justice du Roy, nostre Sire, touteffois que mestier en est.....
+  cs: 14. Dále, že všichni provazníci města Paříže budou osvobozeni a nebudou nic dlužni na mýtu, průjezdném, silničném, tržném, clech a jiných dávkách, které by z titulu řečeného řemesla měly být placeny králi, protože zdarma a na vlastní náklady dodávají všechny provazy, jichž je zapotřebí a které jsou nezbytné k výkonu spravedlnosti krále, našeho pána, kdykoli je toho třeba…..
+- typ: odstavec
+  de: Ce fut fait ou Chastellet de Paris, le dimanche XVIIe jour de janvier, l'an de grace mil trois cens quatre vingt quatorze.
+  cs: Stalo se v pařížském Châteletu v neděli 17. dne ledna léta Páně tisícího třístého devadesátého čtvrtého.[^1]
+- typ: nadpis
+  uroven: 2
+  de: II. 1467, 24 juin.
+  cs: II. 1467, 24. června.
+- typ: odstavec
+  de: Lettres patentes de Louis XI confirmant 3 articles pour les cordiers.
+  cs: Patentní listina {lettres patentes} Ludvíka XI. potvrzující 3 články pro provazníky.
+- typ: odstavec
+  de: Arch. nat., Bannières, 1er vol., Y 7, fol. 63; — 2e vol., Y 8, fol. 94. — Coll. Lamoignon, t. IV, fol. 493. Coll. Delamare, fr. 21793, fol. 174. — Ordonn. des Rois de France, t. XVI, p. 622.
+  cs: Arch. nat., Bannières, 1er vol., Y 7, fol. 63; — 2e vol., Y 8, fol. 94. — Coll. Lamoignon, t. IV, fol. 493. Coll. Delamare, fr. 21793, fol. 174. — Ordonn. des Rois de France, t. XVI, p. 622.
+- typ: odstavec
+  de: 'Loys, par la grace de Dieu, Roy de France..... desirans ledit mestier estre entretenu en bonne pollice, avons ordonné et ordonnons :'
+  cs: 'Ludvík, z Boží milosti král Francie….. přejíce si, aby řečené řemeslo bylo udržováno v dobrém pořádku, nařídili jsme a nařizujeme:'
+- typ: odstavec
+  de: 1. Que doresnavant aucun ne pourra besongner ne soy entremectre dudit
+  cs: 1. Že napříště nikdo nesmí pracovat v řečeném řemesle ani se jím zabývat
+poznamky:
+- n: 1
+  text: 'Rok 1394 je počítán podle tehdejšího pařížského zvyku, kdy nový rok začínal o Velikonocích; podle dnešního počítání jde o 17. ledna 1395 (tak datuje i editor). Tento den byl skutečně nedělí. Dávky ve čl. 14: péage = mýto, travers = průjezdné (poplatek za průchod územím), chaussées = silniční poplatek, places = tržné (poplatek za místo na trhu), coustumes = cla a obvyklé dávky ze zboží.'

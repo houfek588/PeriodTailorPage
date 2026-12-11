@@ -1,0 +1,64 @@
+id: '404'
+list: '404'
+strana: verso
+sken: 430
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    2. Item, que il ne facent ne facent faire, vendent ou achatent gybesières de lyèvre qui ne soient estofées de fin cuer de soie entièrement, ne bourses aussi.
+  cs: |-
+    2. Item, aby nezhotovovali ani nedávali zhotovovat, neprodávali ani nekupovali brašny {gybesières} ze zaječích kožek, které by nebyly celé vypraveny {estofées} jemným hedvábím nejlepší jakosti {fin cuer de soie}, a stejně tak ani měšce {bourses}.[^1]
+- typ: odstavec
+  de: |-
+    3. Item, que nulles bourses ne gibesières de mouton qu'eles quelles soient, il ne vendent ne facent vendre pour de lièvres.
+  cs: |-
+    3. Item, aby žádné měšce ani brašny ze skopovice {mouton}, ať jsou jakékoli, neprodávali ani nedávali prodávat jako zaječí.
+- typ: odstavec
+  de: |-
+    4. Item, que nulles petites boursetes de lyèvres il ne facent, ne ne facent faire, qui ne soient aussi bien garnies dehors et dedens comme les grans.
+  cs: |-
+    4. Item, aby nezhotovovali ani nedávali zhotovovat žádné malé měšečky {boursetes} ze zaječích kožek, které by nebyly zvenčí i uvnitř stejně dobře vypraveny jako velké.
+- typ: odstavec
+  de: |-
+    5. Item, que nus ne nules dudit mestier ne mestent ou facent mectre en bources de lièvres, pelles ne perrerie aucune qui ne soient fine et loyaus.
+  cs: |-
+    5. Item, aby nikdo, muž ani žena, z řečeného řemesla {mestier} nevkládal ani nedával vkládat do měšců ze zaječích kožek perly ani drahokamy, které by nebyly pravé a poctivé.
+- typ: odstavec
+  de: |-
+    6. Item, que nus ne nules ne puisse appeler ou faire appeler autre marchant, ne monstrer ses darrées pour appeler, jusques à tant que il soit partis du marchant en qui hostel ou auquel estal il aura esté.
+  cs: |-
+    6. Item, aby nikdo, muž ani žena, nesměl volat nebo dávat volat cizího kupce ani mu ukazovat své zboží {darrées}, aby ho přivolal, dokud kupec neodejde od obchodníka, v jehož domě nebo u jehož krámu {estal} byl.[^2]
+- typ: odstavec
+  de: |-
+    7. Item, que nus ne nulles dudit mestier ne euvre ou face ouvrer dudit mestier, et comment que ce soit, à feste annuel, à feste de Nostre Dame, à feste d'Apostre, ne à samadi puis que vespres nostre Dame soient sonnées.
+  cs: |-
+    7. Item, aby nikdo, muž ani žena, z řečeného řemesla nepracoval ani nedával pracovat v řečeném řemesle, ať jakkoli, o výročním svátku, o svátku Panny Marie, o svátku apoštola ani v sobotu poté, co u Panny Marie odzvoní nešpory.[^3]
+- typ: odstavec
+  de: |-
+    8. Item, que se aucuns ou aucune dudit mestier ou marchant mesprent en aucune chose contre les poins ou aucuns des poins dessusdis, il paiera cinc solz d'amende, moitié au Roy et la moitié à deus des preudeshommes dudit mestier qui ou mestier devant dit seroient establiz chascun an par nous ou par nos successeurs, prevos de Paris, pour garder de par le Roy ledit mestier selonc les poins dessus esclarcis, et pour raporter à nous ou à nostre lieutenant, à nos successeurs ou à leurs lieustenans, toutes les mesprentures, fauces euvres et malefaçons qu'il porront trouver ou savoir oudit mestier, appellé avecques eux un sergant du Chastellet qui a greignour sureté rapportera lesdictes mesprentures.
+  cs: |-
+    8. Item, jestliže se někdo nebo některá z řečeného řemesla nebo kupec v něčem proviní proti výše uvedeným bodům nebo proti některému z nich, zaplatí pět sou {solz} pokuty {amende}, polovinu králi a polovinu dvěma bezúhonným mužům {preudeshommes} řečeného řemesla, kteří budou v řečeném řemesle každý rok ustanoveni námi nebo našimi nástupci, pařížskými prévôty, aby jménem krále střežili řečené řemeslo podle výše vyložených bodů a aby nám nebo našemu lieutenantovi, našim nástupcům nebo jejich lieutenantům oznamovali všechny přestupky, falešné výrobky a špatné práce, které v řečeném řemesle naleznou nebo o nichž se dozvědí; přiberou si k tomu soudního sluhu {sergant} z Châteletu, který pro větší jistotu řečené přestupky oznámí.
+- typ: odstavec
+  de: |-
+    9. Item, que yceus deus preudeshommes et ledit sergent porront aler par les hostieux de touz les ouvriers dudit mestier pour savoir et chercher et mectre yceus à serement, se il ont point de euvre faite contre les poins dessus esclarcis; et à ce faire seront tenuz de obeir aus deus diz preudeshommes, sus la paine dessusdite, touz ceuz dudit mestier.
+  cs: |-
+    9. Item, tito dva bezúhonní muži a řečený soudní sluha mohou chodit po domech všech řemeslníků řečeného řemesla, zjišťovat, pátrat a brát je pod přísahu, zda nemají nějaké výrobky zhotovené proti výše vyloženým bodům; a všichni z řečeného řemesla budou povinni řečeným dvěma bezúhonným mužům v tom vyhovět pod výše uvedenou pokutou.
+- typ: odstavec
+  de: |-
+    10. Item, que lesdiz deus preudeshommes porront aler par les ouvreoirs et estaus des mestres de Paris pour savoir que de l'euvre dudit mestier fète contre les poins ou aucuns des poins dessusdiz il ne vendent. Et se ainssi estoit que il y en trouvassent, les mestres seroient tenus à leur dire de qui il auront achaté; parquoy se aucuns dudit mestier leur a vendu, pugnicion en puist estre fète en telle manière que les autres y pregnent exemple. C'est assavoir que il paiera l'amende de cinc sols dessus diz en la manière dessus dite, et sera l'euvre forfaite et rendra le domaige au marchant à qui il aura vendue.
+  cs: |-
+    10. Item, řečení dva bezúhonní muži mohou chodit po dílnách {ouvreoirs} a krámech pařížských mistrů {mestres}, aby zjistili, zda neprodávají výrobky řečeného řemesla zhotovené proti výše uvedeným bodům nebo proti některému z nich. A kdyby tam nějaké našli, budou mistři povinni jim říci, od koho je koupili, aby v případě, že jim je prodal někdo z řečeného řemesla, mohl být potrestán tak, aby si z toho ostatní vzali příklad. Totiž zaplatí výše uvedenou pokutu pěti sou výše uvedeným způsobem, výrobek propadne a kupci, jemuž ho prodal, nahradí škodu.
+- typ: odstavec
+  de: |-
+    11. Item, que lesdiz deus preudeshommes jurront sus saintes euvangiles, devant nous ou nostre lieutenant, que le mestier dessus dit bien et loiaument, selonc les poins dessusdit, sans crestre ne amenuisier pour amour ne pour haine, pour perte ne pour gaagne, bien et loialment il garderont et raporteront toutes les
+  cs: |-
+    11. Item, řečení dva bezúhonní muži odpřisáhnou na svatá evangelia před námi nebo naším lieutenantem, že výše uvedené řemeslo dobře a věrně podle výše uvedených bodů, nic nepřidávajíce ani neubírajíce z lásky ani z nenávisti, pro ztrátu ani pro zisk, dobře a věrně budou střežit a že budou oznamovat všechny
+poznamky:
+- n: 1
+  text: 'Cuer de soie (cœur de soie, „jádro hedvábí“) – hedvábí nejlepší jakosti, na rozdíl od odpadového hedvábí (fleuret, filoselle). Estofer / étoffer = vypravit, opatřit výbavou (podšívkou, lemy, šňůrkami).'
+- n: 2
+  text: 'Obvyklý zákaz středověkých řemeslnických řádů: nikdo nesmí přetahovat kupce, který si prohlíží zboží u jiného prodavače. Darrées (denrées) = zboží.'
+- n: 3
+  text: 'Výroční svátky (festes annuels) byly Vánoce, Velikonoce, Letnice a Všech svatých (případně Nanebevzetí P. Marie). „Vespres nostre Dame“ = nešpory zvoněné v katedrále Notre-Dame, podle nichž se v Paříži řídil konec sobotní práce.'

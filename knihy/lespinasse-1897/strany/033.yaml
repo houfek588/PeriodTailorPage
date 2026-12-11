@@ -1,0 +1,96 @@
+id: '033'
+list: '33'
+strana: recto
+sken: 59
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    18. Item, que nul ne se pourra ingerer doresnavant de tenir ouvrouer dudit mestier de tissutier rubannier, ouvrier en drap d'or, d'argent, soye et de tous autres ouvrages, tant larges que estroicts, faicts à l'espée, à la tavelle, à la marche, à la tire, à la griffe, au carlet, à la navette, au peigne, haulte et basse lisse et bas mestier, de quelque largeur que ce soit, où il y ait or et argent ou soye ourdie ou tissue, et generallement toutes sortes de passemens qui se font audict mestier de haulte et basse lisse, franges nouées et non nouées, tissues et ourdies, de tous les aultres ouvraiges que lesdicts tissutiers font et ont faict et peuvent faire de tout temps et ancienneté, comme ils ont accoustumé de faire jusques à present en nostre dicte Ville, cité, faulxbours et banlieue de Paris, s'il n'a esté reçeu et passé maistre en la forme et manière que dessus est dit et declaré, sur peine de deux escus et demy d'amende applicables comme dessus.
+  cs: |-
+    18. Dále, že nikdo se nadále nesmí opovážit vést dílnu {ouvrouer} řečeného řemesla stužkaře {tissutier rubannier}, výrobce zlatohlavu, stříbrohlavu {drap d'or, d'argent}, hedvábných a všech jiných výrobků, ať širokých, či úzkých, dělaných mečíkem {espée}, na tavelle, se šlapadly {marche}, na tahovém stavu {tire}, na „griffe“, na „carlet“, člunkem {navette}, s paprskem {peigne}, na stavu vysokého i nízkého brda {haulte et basse lisse} a na nízkém stavu {bas mestier}, jakékoli šíře, v nichž je zlato a stříbro nebo hedvábí v osnově či v útku {ourdie ou tissue}, a vůbec všech druhů pasamánů {passemens}, které se v řečeném řemesle dělají na stavu vysokého i nízkého brda, třásní {franges} vázaných i nevázaných, tkaných i snovaných, [ani] všech ostatních výrobků, které řečení stužkaři dělají, dělali a odedávna dělat mohou, jak to až dosud bývají zvyklí dělat v našem řečeném Městě, Cité, předměstích a okolí Paříže, pokud nebyl přijat a nestal se mistrem výše popsaným a stanoveným způsobem, pod pokutou {amende} dvou a půl écu {escus}, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    19. Item, nul ne pourra tenir ouvrouer dudit mestier en la Ville, cité et banlieue de Paris, s'il n'est maistre, et ne pourra aucunement ouvrer ne faire ouvrer pour vendre, s'il n'est, comme dict est, reçeu maistre, sur peyne de confiscation des ouvraiges et des outils et de deux escus et demy d'amende, applicables moictié à Nous et moictié aux jurez dudit mestier.
+  cs: |-
+    19. Dále, nikdo nesmí vést dílnu řečeného řemesla ve Městě, Cité a okolí Paříže, není-li mistrem, a nesmí nijak pracovat ani dávat pracovat na prodej, není-li, jak řečeno, přijat za mistra, pod trestem zabavení {confiscation} výrobků i nástrojů a pokuty dvou a půl écu, které připadnou napůl Nám a napůl přísežným {jurez} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    20. Item, nul ne pourra tenir deux ouvrouers en ceste Ville et banlieue de Paris, sur peine d'ung escu sol applicable comme dessus.
+  cs: |-
+    20. Dále, nikdo nesmí mít dvě dílny v tomto městě a okolí Paříže, pod pokutou jednoho écu se sluncem {escu sol},[^1] rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    21. Item, le compagnon qui sera loué à ung maistre de ceste Ville de Paris pour certain temps ne pourra se louer à ung autre maistre jusques à ce que le temps soit expiré; et est deffendu à tous autres maistres de ne le relouer ne le mectre en besongne sans le congé et consentement dudit maistre dont il sort, sur peine d'ung escu audit maistre et d'ung autre escu audit compaignon, applicable comme dessus.
+  cs: |-
+    21. Dále, tovaryš {compagnon}, který se na určitou dobu najme u některého mistra tohoto města Paříže, se nesmí najmout u jiného mistra, dokud ta doba neuplyne; a všem ostatním mistrům se zakazuje znovu ho najímat nebo mu dávat práci bez dovolení a souhlasu mistra, od něhož odchází, pod pokutou jednoho écu pro řečeného mistra a dalšího écu pro řečeného tovaryše, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    22. Item, nul compaignon dudit mestier ne pourra laisser son maistre où il aura commencé une pièce d'ouvraige que premièrement elle ne soit parfaicte, et
+  cs: |-
+    22. Dále, žádný tovaryš řečeného řemesla nesmí opustit mistra, u něhož začal nějaký kus práce, dokud ho nejprve nedokončí, a
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    5, 6. L'obligation sera passée devant les jurés; les enfants du maître ne lui seront pas comptés comme apprentis.
+  cs: |-
+    5, 6. Učňovský závazek {obligation} se uzavře před přísežnými {jurés}; mistrovy děti se mu nebudou počítat za učně.
+- typ: odstavec
+  de: |-
+    7. Certificat de bonne vie et mœurs pour être admis à faire le chef-d'œuvre.
+  cs: |-
+    7. K připuštění ke zhotovení mistrovského kusu {chef-d'œuvre} je třeba osvědčení o dobrém životě a mravech.
+- typ: odstavec
+  de: |-
+    8. Le chef-d'œuvre reçu, l'aspirant payera 1 tiers d'écu au Roi, 1 tiers à la confrérie, 1 écu pour le métier, 50 sols à chaque juré.
+  cs: |-
+    8. Po přijetí mistrovského kusu zaplatí uchazeč 1 třetinu {tiers} écu králi, 1 třetinu bratrstvu {confrérie}, 1 écu řemeslu a 50 sou {sols} každému přísežnému.
+- typ: odstavec
+  de: |-
+    9. Le compagnon fournira son brevet d'apprenti pour obtenir du travail.
+  cs: |-
+    9. Tovaryš předloží svou učební smlouvu {brevet d'apprenti}, aby dostal práci.
+- typ: odstavec
+  de: |-
+    10. Chaque maître n'aura qu'un compagnon voulant gagner la maîtrise.
+  cs: |-
+    10. Každý mistr smí mít jen jednoho tovaryše, který se uchází o mistrovské právo {maîtrise}.
+- typ: odstavec
+  de: |-
+    11. Les compagnons étrangers devront prouver qu'ils ont fait leur temps d'apprentissage.
+  cs: |-
+    11. Cizí tovaryši musí prokázat, že si odbyli učňovskou dobu.
+- typ: odstavec
+  de: |-
+    12. Le compagnon épousant une fille de maître passera maître avec droits réduits et sans faire le chef-d'œuvre.
+  cs: |-
+    12. Tovaryš, který se ožení s mistrovou dcerou, se stane mistrem se sníženými poplatky a bez zhotovení mistrovského kusu.
+- typ: odstavec
+  de: |-
+    13. Les enfants de ce compagnon devront faire l'apprentissage et le chef-d'œuvre.
+  cs: |-
+    13. Děti takového tovaryše se musí vyučit a zhotovit mistrovský kus.
+- typ: odstavec
+  de: |-
+    14. Les fils de maîtres passeront maîtres à l'âge de vingt ans.
+  cs: |-
+    14. Mistrovští synové se stanou mistry ve dvaceti letech.
+- typ: odstavec
+  de: |-
+    15. Le maître qui s'absente de Paris perdra ses apprentis, et les jurés les pourvoiront d'un autre maître.
+  cs: |-
+    15. Mistr, který se vzdálí z Paříže, přijde o své učně {apprentis} a přísežní jim opatří jiného mistra.
+- typ: odstavec
+  de: |-
+    16. La veuve continuera le métier et conservera les apprentis, sans en prendre de nouveau.
+  cs: |-
+    16. Vdova bude v řemesle pokračovat a podrží si učně, nové však nepřijme.
+- typ: odstavec
+  de: |-
+    17. Le compagnon marié à une veuve passera maître, comme les fils de maîtres.
+  cs: |-
+    17. Tovaryš, který se ožení s vdovou, se stane mistrem stejně jako mistrovští synové.
+poznamky:
+- n: 1
+  text: 'Écu sol (écu au soleil) – francouzská zlatá mince s malým sluncem nad štítem, ražená od roku 1475; v době těchto stanov (1585) měla úřední hodnotu 3 livry (60 sou).'

@@ -1,0 +1,37 @@
+id: '297'
+list: '297'
+strana: recto
+sken: 322
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Confirmation d'un Règlement fait pour les Tisserands de la Ville de Rouen.
+  cs: (a) Potvrzení řádu vydaného pro tkalce ve městě Rouenu.
+- typ: odstavec
+  de: CHARLES VI. à Paris, le 16. d'Octobre 1398.
+  cs: Karel VI. V Paříži, 16. října 1398.
+- typ: odstavec
+  de: CHARLES, &c. Savoir faisons à tous présens & avenir, Nous avoir veues les Lettres desquelles la teneur s'ensuit.
+  cs: KAREL atd. Oznamujeme všem přítomným i budoucím, že jsme viděli listinu, jejíž znění následuje.
+- typ: odstavec
+  de: |-
+    A Tous ceulx qui ces présentes Lettres verront ou orront, Jehan de la Tuille Bailli de Rouen & de Gisors: Salut. Comme plusieurs des Maistres, Ouvriers & Compaignons du mestier de tistre en linge, tenans ᵉ ouvreurs & demourans en la Ville & Banlieue de Rouen, se feussent trais pardevers nous, & nous eussent exposé & donné à entendre que oudit mestier se faisoient & commettoient de jour en jour plusieurs décepcions & faulx ouvrages par aucuns qui dudit mestier s'entremettoient, laquelle
+  cs: |-
+    Všem, kdo tuto listinu uvidí nebo uslyší, Jehan de la Tuille, bailli {Bailli} rouenský a gisorský: pozdrav. Poněvadž se na nás obrátilo několik mistrů {Maistres}, řemeslníků {Ouvriers} a tovaryšů {Compaignons} řemesla {mestier} tkaní plátna {tistre en linge}, kteří mají ᵉ dílny {ouvreurs} a bydlí ve městě Rouenu a jeho předměstském okrsku {Banlieue}, a předložili nám a dali nám na srozuměnou, že se v řečeném řemesle den co den dějí a páchají mnohé klamy a falešné výrobky ze strany některých, kteří se tímto řemeslem zabývají, kterážto
+- typ: odstavec
+  de: ᵉ ouvroirs.
+  cs: ᵉ dílny [ouvreurs = ouvroirs].
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: (a) Trésor des Chartres, Registre 153. Pièce V.ᶜ VI. (506)
+  cs: (a) Trésor des Chartres, Registre 153. Pièce V.ᶜ VI. (506)
+- typ: odstavec
+  de: |-
+    Il y a dans cette Pièce plusieurs termes sur lesquels je n'ai rien trouvé ni dans le Dict. du Commerce par Savary, ni ailleurs.
+  cs: |-
+    V této listině je několik výrazů, o nichž jsem nic nenašel ani v Dict. du Commerce od Savaryho, ani jinde.

@@ -1,0 +1,49 @@
+id: '373'
+list: '373'
+strana: recto
+sken: 399
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: II. 1395, 21 décembre.
+  cs: II. 1395, 21. prosince.
+- typ: odstavec
+  de: |-
+    Lettres du prévôt de Paris contenant les statuts des pelletiers fourreurs, en 11 articles.
+  cs: |-
+    Listina pařížského prévôta {prévôt de Paris} obsahující stanovy {statuts} kožešníků podšívačů {pelletiers fourreurs} o 11 článcích.
+- typ: odstavec
+  de: Arch. nat., Livre rouge vieil, Y 2, fol. 129-138 v°.
+  cs: Arch. nat., Livre rouge vieil, Y 2, fol. 129-138 v°.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces lettres verront, Jehan, seigneur de Folleville (1)..... les poins et articles contenus oudit ancien registre par nous veus, recolez et leuz en leur presence mot à mot, avons corrigié, diminué, restrains et ramenez en la fourme, ordre et manière qui s'ensuit :
+  cs: |-
+    Všem, kdo tento list uvidí, Jehan, pán z Folleville (1)….. body a články obsažené v řečeném starém rejstříku, které jsme v jejich přítomnosti slovo od slova prohlédli, přezkoumali a přečetli, jsme opravili, zkrátili, omezili a uvedli do této podoby, pořádku a způsobu:
+- typ: odstavec
+  de: |-
+    1. Pour ce que plusieurs fourreurs, moins souffisans et expers oudit mestier, se sont entremis ou temps passé du faict dudit mestier de fourreur et qu'ilz, par leur non souffisant et moins souffisant experience, ont commis et encores de jour en jour comettent oudit mestier plusieurs grans faultes, mauvestiez et larrecins, nous avons ordené et ordenons que aucun doresenavant ne puisse lever ne tenir ouvrouoir de fourreur en ladicte Ville de Paris, s'il n'est à ce trouvé expert et souffisant par les maistres jurez dudit mestier et tesmoingnié de loialté.
+  cs: |-
+    1. Protože se několik podšívačů {fourreurs}, v řečeném řemesle {mestier} méně způsobilých a znalých, v minulosti pouštělo do řečeného podšívačského řemesla a pro svou nedostatečnou či méně dostatečnou zkušenost se v řečeném řemesle dopustili a dosud den ze dne dopouštějí mnoha velkých chyb, nepoctivostí a krádeží, nařídili jsme a nařizujeme, aby napříště nikdo nesměl v řečeném městě Paříži zřídit ani vést podšívačskou dílnu {ouvrouoir}, nebude-li k tomu mistry přísežnými {maistres jurez} řečeného řemesla shledán znalým a způsobilým a nebude-li mu dosvědčena poctivost.
+- typ: odstavec
+  de: |-
+    2. Item, se un fourreur est appellé avecques un seigneur ou autre personne pour conseiller à achater aucunes denrées, il sera tenuz de justement et loialment conseiller ycelui seigneur ou autre personne avecques laquelle il sera appellé, senz le lessier decevoir à son escient de celui qui vendra lesdites pelleteries pour convoitise de gaignier ou d'avoir avantage; et s'il est trouvé avoir fait ou faisant le contraire, en ce cas il sera tenu de restituer et restituera à l'achateur d'icelles pelleteries tout tel dommage, comme il pourra avoir eu et soustenu par le moien de la decepcion devant dite en telle valeur et estimacion comme les jurez dudit mestier rapporteront. Et si l'amendera icelui fourreur au Roy de telle amende comme il sera regardé de laquelle paine.
+  cs: |-
+    2. Dále, bude-li podšívač přizván k nějakému pánovi nebo jiné osobě, aby radil při nákupu nějakého zboží, bude povinen řečenému pánovi nebo jiné osobě, k níž bude přizván, radit spravedlivě a poctivě a nedopustit vědomě, aby je ten, kdo bude řečené kožešiny {pelleteries} prodávat, oklamal, [a to] z touhy po výdělku nebo prospěchu; a shledá-li se, že učinil nebo činí opak, bude v takovém případě povinen nahradit a nahradí kupci těchto kožešin veškerou škodu, kterou mohl utrpět a nést v důsledku řečeného podvodu, v takové výši a ocenění, jaké určí přísežní {jurez} řečeného řemesla. A týž podšívač zaplatí navíc králi pokutu {amende}, jaká bude uznána za přiměřenou.
+- typ: odstavec
+  de: |-
+    3. Item, avons ordené et ordenons que se un fourreur, par imperice, par ynorence ou autrement, taille mauvaisement ou autrement que à point un garnement qui baillé lui aura esté à fourrer, en ce cas ycelui fourreur sera tenu de restituer et restituera à l'achateur complaignant à qui le garnement appartendra tout tel dommage et interest comme il aura eu et aura par la faulte et coulpe d'icelui fourreur, et l'amendera au regart de justice.
+  cs: |-
+    3. Dále jsme nařídili a nařizujeme, že jestliže podšívač z nezkušenosti {imperice}, z nevědomosti nebo jinak přistřihne špatně nebo jinak než náležitě oděv {garnement}, který mu byl dán k podšití kožešinou {fourrer}, bude v takovém případě týž podšívač povinen nahradit a nahradí stěžujícímu si kupci, jemuž oděv patří, veškerou škodu a ujmu, kterou utrpěl a utrpí vinou a proviněním téhož podšívače, a zaplatí pokutu podle uvážení soudu.
+- typ: odstavec
+  de: |-
+    4. Item, et s'aucun fourreur est chargiés de fourrer aucuns garnemens pour quelque personne que ce soit, il sera tenu de fourrer iceulx bien et loialment au proffit de la personne qui lui aura baillé à fourrer, et si sera tenu de lui rendre
+  cs: |-
+    4. Dále, bude-li některý podšívač pověřen podšít kožešinou nějaké oděvy pro kohokoli, bude povinen je podšít dobře a poctivě ku prospěchu osoby, která mu je dala k podšití, a bude též povinen jí vrátit
+- typ: odstavec
+  de: |-
+    (1) Noms des officiers du Châtelet, de sept pelletiers et de dix fourreurs qui ont discuté les statuts avec le prévôt.
+  cs: |-
+    (1) [Následují] jména úředníků Châteletu {Châtelet}, sedmi kožešníků {pelletiers} a deseti podšívačů, kteří stanovy s prévôtem projednali.

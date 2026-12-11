@@ -1,0 +1,43 @@
+id: '011'
+list: '11'
+strana: recto
+sken: 37
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: III. 1327, 25 mars.
+  cs: III. 1327, 25. března.
+- typ: odstavec
+  de: |-
+    Lettres de Hugues de Crusy, prévôt de Paris, vidimant les statuts des laceurs de fil et accordant 18 nouveaux articles aux dorelotiers, leurs successeurs.
+  cs: |-
+    List pařížského prévôta {prévôt de Paris} Hugua de Crusy, kterým vidimuje stanovy šňůrařů {laceurs de fil} a uděluje 18 nových článků dorelotiérům {dorelotiers}, jejich nástupcům.
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 269. — Arch. nat., ms. Châtelet, KK. 1336, fol. 32 v°. Coll. Lamoignon, t. I, fol. 312.
+  cs: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 269. — Arch. nat., ms. Châtelet, KK. 1336, fol. 32 v°. Coll. Lamoignon, t. I, fol. 312.
+- typ: odstavec
+  de: |-
+    A tous ceuz qui ces lettres verront, Hugues de Crusy, garde de la prevosté de Paris, salut. Sachent tuit que l'an de grace MCCCXXVI, le samedi après miquaresme, veismes estre contenu ès registres du Chastelet de Paris, ou tiltre des dorelotiers, ce qui s'ensuit : A tous ceus (1).....
+  cs: |-
+    Všem, kdo tento list uvidí, Hugues de Crusy, správce pařížského prévôtství {garde de la prevosté de Paris}, pozdrav. Vězte všichni, že jsme léta Páně 1326, v sobotu po polovině půstu {miquaresme}[^1], viděli v rejstřících pařížského Châtelet {Chastelet}, v titulu dorelotiérů, obsaženo toto: Všem, kdo… (1).....
+- typ: odstavec
+  de: |-
+    Et comme ceulz dudit mestier des dorelotiers de la Ville de Paris feussent venus pardevers nous et nous eussent dit que ou registre dessus escript y avoit poi mis, par ce que il fu fait pieça et que pour ce pluseurs fraudes, malices et decevances avoient esté faites oudit mestier, et de jour en jour fesoient sans estre de ce pugniz. Ceulx qui tielx fraudes et decevances faisoient ou grant dommage des marcheans et des autres gens qui usoient dudit mestier et des dorelotiers et en grant deception du peuple. Si nous requeroient et ont requis tout le commun dudit mestier que nous, pour oster et eschiver toutes fraudes et decevances qui oudit mestier ont esté faites jusques cy et pour le proufit commun de la Ville de Paris et de ceuz qui ont, achatent et usent dudit mestier, nous audit registre feissions adjouster les poins et articles qui s'ensuivent, et nous, enclinans à leur requeste qui nous semble estre juste, nous eussions commis en lieu de nous honorable homme et discret mestre Jehan Pascot, nostre lieutenant, pour faire veoir, visiter et regarder deuement lesdiz poins et articles, et mettre et adjouster oudit registre dessus escript, lequel mestre Jehan ait appellé par devant lui ceus dudit mestier des dorelotiers et leur eut fait lire lesdiz poins et articles, et demanda par leurs seremens se ce estoit le proufit commun de adjouster oudit registre les diz poins et articles, les quiex dirent que ce estoit le proufit commun de la Ville de Paris et du commun peuple. Et ce oy, nous, à la relacion dudit mestre Jehan, de l'acort, volenté et assentement du commun dudit mestier et
+  cs: |-
+    A když lidé řečeného řemesla dorelotiérů města Paříže přišli k nám a řekli nám, že ve výše zapsaném rejstříku je ustanoveno málo, protože byl sepsán už dávno, a že se proto v řečeném řemesle dopustili mnoha podvodů, zlomyslností a klamů a den co den se jich dopouštějí, aniž by za to byli trestáni; ti, kdo se takových podvodů a klamů dopouštěli, tak činili k velké škodě kupců a jiných lidí, kteří výrobků řečeného řemesla a dorelotiérů užívali, a k velkému oklamání lidu. Proto nás celá obec {commun} řečeného řemesla žádala a požádala, abychom k odstranění a odvrácení všech podvodů a klamů, k nimž v řečeném řemesle až dosud docházelo, a k společnému prospěchu města Paříže i těch, kdo výrobky řečeného řemesla mají, kupují a užívají, dali do řečeného rejstříku připsat body a články, které následují. A my, nakloněni jejich žádosti, která se nám zdá spravedlivá, jsme na své místo pověřili ctihodného muže a rozvážného mistra Jehana Pascota, našeho lieutenanta {lieutenant}, aby řečené body a články náležitě prohlédl, posoudil a přezkoumal a vepsal je a připojil do výše zapsaného rejstříku. Řečený mistr Jehan předvolal před sebe lidi řečeného řemesla dorelotiérů, dal jim řečené body a články přečíst a otázal se jich pod přísahou, zda je ku společnému prospěchu připojit řečené body a články do řečeného rejstříku; oni pak řekli, že je to ku společnému prospěchu města Paříže i obecného lidu. Když jsme to vyslechli, my, na zprávu řečeného mistra Jehana, se souhlasem, vůlí a svolením obce řečeného řemesla a
+- typ: odstavec
+  de: |-
+    (1) 1300, 4 février. — Lettres vidimant les statuts des laceurs de fil donnés par Étienne Boileau : « A tous ceus qui ces lettres verront, Guillaume Tibout, garde de la prevosté de Paris, salut. Nous faisons assavoir que nous, l'an de grace mil CC quatre vins et XIX, le mardy après la Chandeleur, veismes le registre des laceurs de fil et de soye en la fourme qui s'ensuit : « Quiconques veult estre laceur de fil et de soye et de laz. » (Viennent ensuite les 13 articles du Livre des Métiers, titre XXXIV, p. 66 de notre édition.) « En tesmoing de ce nous avons cest transcript fait seeller du seel de la prevosté de Paris; fait l'an mil CC quatre vins et diz et nuef, le jeudi dessus dis. »
+  cs: |-
+    (1) 1300, 4. února. — List vidimující stanovy šňůrařů {laceurs de fil}, které vydal Étienne Boileau: „Všem, kdo tento list uvidí, Guillaume Tibout, správce pařížského prévôtství, pozdrav. Oznamujeme, že jsme léta Páně 1299, v úterý po Hromnicích, viděli rejstřík šňůrařů {laceurs de fil et de soye} v tomto znění: ‚Kdo chce být šňůrařem lněných i hedvábných nití a šňůr {laz}…‘“ (Dále následuje 13 článků Livre des Métiers, titul XXXIV, s. 66 našeho vydání.) „Na svědectví toho jsme dali tento opis zpečetit pečetí pařížského prévôtství; dáno léta 1299, ve čtvrtek výše řečený.“[^2]
+poznamky:
+- n: 1
+  text: |-
+    „Miquaresme“ (mi-carême) – střed postní doby (čtvrtek třetího postního týdne, popř. čtvrtá postní neděle Laetare, česky Družebná). Rok 1326 je v textu udán podle tehdejšího počítání let od Velikonoc; podle dnešního počítání jde o březen 1327 (Velikonoce připadly 12. dubna 1327). Datum 25. března v nadpise je editorovo; s „sobotou po polovině půstu“ se přesně nekryje.
+- n: 2
+  text: |-
+    Opis je datován „v úterý po Hromnicích“, závěrečná formule však uvádí „ve čtvrtek výše řečený“ – rozpor je v předloze; editor listinu datuje 4. února, tj. čtvrtkem (Hromnice 2. února 1300 připadly na úterý). Rok 1299 podle velikonočního počítání odpovídá únoru 1300 dnešního počítání.

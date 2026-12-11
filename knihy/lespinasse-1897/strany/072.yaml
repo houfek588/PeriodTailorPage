@@ -1,0 +1,53 @@
+id: '072'
+list: '72'
+strana: verso
+sken: 98
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    que fil, comme aussi ledit hallier ne pourra revendre ne faire revendre aucune desdites marchandises pour les abbus qui s'en pourroient ensuivre, sur les mesmes peines et de l'amende cy devant dite, applicable comme dessus.
+  cs: |-
+    nebo přízi; rovněž řečený správce tržnice {hallier} nesmí žádné z řečeného zboží přeprodávat ani dávat přeprodávat kvůli zneužívání, které by z toho mohlo vzejít, pod týmiž tresty a výše řečenou pokutou {amende}, jež se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    5. Item, quiconque sera trouvé avoir acheté à Paris d'aucuns marchans forains aucune toille hors halle sera en la peine de l'amende susdite, à applicquer ainsy que dit est.
+  cs: |-
+    5. Dále, kdo bude přistižen, že v Paříži koupil od některých přespolních obchodníků {marchans forains} jakékoli plátno {toille} mimo tržnici, propadne výše řečené pokutě, jež se rozdělí, jak řečeno.
+- typ: odstavec
+  de: |-
+    6. Item, que tous marchans forains qui descendront et feront descharger toiles ès halles de Paris seront tenus payer hallage, pour chacun chariot de toilles, quatre sols parisis, pour chacune charette, deux sols et pour chacune charge de cheval, douze deniers.
+  cs: |-
+    6. Dále, všichni přespolní obchodníci, kteří budou v pařížských tržnicích {halles} skládat a dávat vykládat plátno, jsou povinni zaplatit tržné {hallage}: za každý vůz plátna čtyři pařížská sou {sols parisis}, za každou káru dvě sou a za každý koňský náklad dvanáct denárů {deniers}.
+- typ: odstavec
+  de: |-
+    7. Item, que nuls marchans forains ne pourront livrer toilles et marchandises qu'ils auront vendues auxdites halles plustost et jusqu'à ce qu'elles ayent esté veues et visitées par les maistresses jurées dudit estat, pour y garder le droit du Roy et repparer la faulte qui y pourroit estre, sur peine de forfaicture et de l'amende dessusdicte.
+  cs: |-
+    7. Dále, žádní přespolní obchodníci nesmějí vydat plátno a zboží, které v řečených tržnicích prodají, dokud je přísežné mistrové {maistresses jurées} řečeného stavu {estat} neprohlédnou a nezkontrolují {visitées}, aby byla zachována práva krále a napravena případná vada, pod trestem propadnutí [zboží] {forfaicture} a výše řečené pokuty.
+- typ: odstavec
+  de: |-
+    8. Item, aucun marchant forain ne pourra vendre en destail tant ès dites halles que ailleurs, dans ceste Ville de Paris, aucunes toilles, canevas, treillis, ne autres sortes de marchandises concernant ledit estat, sur peine de confiscation de leursdites marchandises, qui sera applicable moitié au Roy et l'autre moitié aux maistresses jurées.
+  cs: |-
+    8. Dále, žádný přespolní obchodník nesmí v tomto městě Paříži, ať v řečených tržnicích, nebo jinde, prodávat v drobném žádné plátno, kanavu {canevas}, hrubé plátno {treillis} ani jiné druhy zboží týkající se řečeného stavu, pod trestem zabavení řečeného zboží, které připadne z poloviny králi a z druhé poloviny přísežným mistrovým.
+- typ: odstavec
+  de: |-
+    9. Item, nulle ne pourra estre reçeue maistresse thoillière lingère qu'elle n'ait fait son apprentissage au logis d'une desdites maistresses de ceste Ville de Paris, et y demeurant actuellement, et qu'elle n'ait esté obligée par l'espace de trois ans ou plus, et qu'elle n'ait fait service deux ans, après son apprentissaige chez l'une desdictes maistresses, ainsy que dit est cy devant, après lequel temps elle pourra estre reçeue maistresse, en appellant les maistresses jurées dudit estat, faisant apparoir de son brevet d'apprentissage et du service qu'elle aura fait depuis iceluy, laquelle fera le serment par devant le procureur du Roy au Chastellet de Paris.
+  cs: |-
+    9. Dále, žádná nesmí být přijata za mistrovou obchodnici s plátnem a švadlenu prádla {maistresse thoillière lingère}, pokud se nevyučila {apprentissage} v domě některé z řečených mistrových tohoto města Paříže, kde také skutečně bydlela, pokud nebyla [učební smlouvou] vázána po dobu tří let nebo déle a pokud po svém vyučení nesloužila dva roky u některé z řečených mistrových, jak bylo řečeno výše; po uplynutí této doby může být přijata za mistrovou za přítomnosti přísežných mistrových řečeného stavu, prokáže-li se svou učební smlouvou {brevet d'apprentissage} a službou, kterou po ní vykonala; přísahu složí před královským prokurátorem {procureur du Roy} při pařížském Châteletu.
+- typ: odstavec
+  de: |-
+    10. Item, ne pourront lesdites maistresses avoir et prendre plus d'une apprentisse pendant le temps et espace de trois ans, ains se contenteront d'une à la fois, sur peine de pareille somme de dix livres parisis d'amende, applicable comme dessus.
+  cs: |-
+    10. Dále, řečené mistrové nesmějí po dobu tří let mít a přijmout více než jednu učnici {apprentisse}, nýbrž se spokojí s jednou najednou, pod pokutou ve stejné výši deseti pařížských liber {livres parisis}, jež se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    11. Item, que tous aulneurs de ladite halle seront tenus d'aller aulner au logis des maistresses et bourgeois de ceste Ville de Paris les toiles qui auront esté par eux achetées en icelle halle, et leur sera payé par le vendeur la somme de six deniers parisis pour compte, sans que l'acheteur soit tenu payer aucune chose.
+  cs: |-
+    11. Dále, všichni měřiči {aulneurs} řečené tržnice jsou povinni chodit do domů mistrových a měšťanů tohoto města Paříže měřit loktem plátno, které v této tržnici koupili, a prodávající jim zaplatí šest pařížských denárů za kus {compte}, aniž by kupující byl povinen cokoli platit.
+- typ: odstavec
+  de: |-
+    12. Item, tous crocheteurs gaigne deniers ne entreront dedans la halle plus avant que à l'entrée de la porte, s'ils ne sont apellés des marchans pour aider à descharger la marchandise qui sera arrivée ou pour les charger de marchandises
+  cs: |-
+    12. Dále, žádní nosiči {crocheteurs} a nádeníci {gaigne deniers} nesmějí vstupovat do tržnice dál než ke vchodu brány, nejsou-li přivoláni obchodníky, aby pomohli vyložit přivezené zboží nebo aby si naložili zboží

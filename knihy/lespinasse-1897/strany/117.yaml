@@ -1,0 +1,50 @@
+id: '117'
+list: '117'
+strana: recto
+sken: 143
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: II. 1292, février.
+  cs: II. 1292, únor.
+- typ: odstavec
+  de: Ordonnance concernant les tisserands et teinturiers de draps.
+  cs: Nařízení {Ordonnance} týkající se tkalců {tisserands} a barvířů sukna {teinturiers de draps}.
+- typ: odstavec
+  de: Bibl. nat., ms. Sorbonne, fr. 24069, fol. 167 v°. — Ms. Lamare, fr. 11709, fol. 102 v°. Coll. Lamoignon, t. I, fol. 283.
+  cs: Bibl. nat., ms. Sorbonne, fr. 24069, fol. 167 v°. — Ms. Lamare, fr. 11709, fol. 102 v°. Coll. Lamoignon, t. I, fol. 283.
+- typ: odstavec
+  de: |-
+    En l'an mil deux cens quatre vingt et onze, le dyemanche devant les Brandons, fu commandé de la Court à sire Jehan de Marle, lors prevost de Paris, le commandement qui s'ensuit et l'ordenance fete par la Court entre les tainturiers et les tesseranz de Paris. Et fu commandé à enregistrer pour les apesier:
+  cs: |-
+    Léta tisícího dvoustého devadesátého prvního, v neděli před Brandons[^1], uložil soudní dvůr {Court} panu Jehanovi de Marle, tehdejšímu pařížskému prévôtovi {prevost de Paris}, následující rozkaz a nařízení, které dvůr vydal mezi barvíři {tainturiers} a tkalci {tesseranz} Paříže. A bylo nařízeno je zapsat, aby se tím usmířili:
+- typ: odstavec
+  de: |-
+    1. Ce est ce que le commun des tesseranz de Paris et le commun des tainturiers doivent jurer par le commandement noz seingneurs et noz mestres qui sont du Conseil le Roy, c'est assavoir que le commun des tesseranz jurront sur Sainz que il ne porteront ne ne feront porter dras filez, lainnes por teindre, hors de la Ville de Paris, tant comme lesdiz tainturiers leur feront et voudront fere bone teinture et leel et aussi bon marché comme il auroient ailleurs.
+  cs: |-
+    1. Toto je, co mají obec tkalců Paříže a obec barvířů odpřisáhnout na rozkaz našich pánů a našich mistrů, kteří zasedají v Radě krále {Conseil le Roy}: totiž že obec tkalců odpřisáhne na svaté ostatky, že nebudou vynášet ani dávat vynášet sukna {dras}, přízi a vlnu k barvení mimo město Paříž, dokud jim řečení barvíři budou barvit a budou chtít barvit dobře a poctivě a stejně levně, jako by to měli jinde.
+- typ: odstavec
+  de: |-
+    2. Item, que pour empirement de la Ville de Paris il ne porteront ne feront porter teindre hors, ne por la ville damager, ne por contenz, ne por plet, ne pour haine qui ait esté entre eus et lesdiz tainturiers, il ne porteront ne ne feront porter teindre hors de la ville de Paris.
+  cs: |-
+    2. Rovněž že k újmě města Paříže nebudou vynášet ani dávat vynášet [nic] k barvení ven; ani aby městu uškodili, ani kvůli sváru, ani kvůli soudní při, ani kvůli nenávisti, která mezi nimi a řečenými barvíři byla, nebudou vynášet ani dávat vynášet [nic] k barvení mimo město Paříž.
+- typ: odstavec
+  de: |-
+    3. Item, li tainturier de Paris jurront sur Sains que bon marchié, leel et convenable, il feront de la teinture aus tesseranz de Paris et de bone tainture et leel leur teindront, et que pour plet, por contens ne por haine qui ait esté entre eus et lesdiz tesserans, plus chier marchié ne pire tainture ne leur feront ne feront faire(1).
+  cs: |-
+    3. Rovněž barvíři Paříže odpřisáhnou na svaté ostatky, že budou tkalcům Paříže barvit za dobrou, poctivou a přiměřenou cenu a budou jim barvit dobrou a poctivou barvou a že kvůli při, sváru ani nenávisti, která mezi nimi a řečenými tkalci byla, jim nebudou účtovat vyšší cenu ani dělat horší barvení, ani to nedají dělat(1).
+- typ: odstavec
+  de: |-
+    (1) Ce sont les noms des tesseranz et des teinturiers de Paris qui firent ledit serment en l'an et jour dessusdiz. C'est assavoir ceuls qui font teindre: premierement, Nicholas Ascelin, Jehan de Monstereul, Pierre Aladent, Pierre de Chaalons, Poince de Reins, Eude Leleu, Robert Maujour, Thibaut de Daumart, Ourri de Boissi, Jehan Le Cauchois, Climent Le Vallet, Mahi Lechapelier, Audri Dannuel, Michiel du Mesnil, Rogier Dorli, Symon Mahonnet, Jehan Quarré, Jehan Piéferré, Rogier de Colombes, Courrat Martin, Touzsains de Baillenval, Jehan de Gonniz, Robert de Tocigny le jeune, Nicholas Dannueul, Robert Cato, Jehan Daugo, Jehan Duplessie, Jehan Tassin, Mati de Caain, Jehan de Biauvez, Oudin de Gonniz, Henri Daundi, Ernoul Lerat, Jaquet Lerat, Pierre de Chalo, Guillaume du Mostier, Guillaume Taschier, Jacques Lescremisseeur, Robert Larive, Henri de Baigneus, Nicholas de Saint Vaast, Jehan du Moustier, Giles de Fontenay, Raoul d'Ateinville, Pierre Duplessie, Jehan de Tour, Engebert de Saint Vaast, Jorge de Baillenval, Pierre d'Estampes, Vincent de Gonnesse, Johannot de Marselles, Estiene de Chalon, Jacques Blondel, Pierre Daunay, Yves Daugo, Climent de Saint Verain, Jehan Grabriol, Garnier de Torci, Mati de Chalon.
+  cs: |-
+    (1) Toto jsou jména tkalců a barvířů Paříže, kteří složili řečenou přísahu v roce a dni výše uvedeném. Totiž ti, kdo dávají barvit: nejprve Nicholas Ascelin, Jehan de Monstereul, Pierre Aladent, Pierre de Chaalons, Poince de Reins, Eude Leleu, Robert Maujour, Thibaut de Daumart, Ourri de Boissi, Jehan Le Cauchois, Climent Le Vallet, Mahi Lechapelier, Audri Dannuel, Michiel du Mesnil, Rogier Dorli, Symon Mahonnet, Jehan Quarré, Jehan Piéferré, Rogier de Colombes, Courrat Martin, Touzsains de Baillenval, Jehan de Gonniz, Robert de Tocigny mladší, Nicholas Dannueul, Robert Cato, Jehan Daugo, Jehan Duplessie, Jehan Tassin, Mati de Caain, Jehan de Biauvez, Oudin de Gonniz, Henri Daundi, Ernoul Lerat, Jaquet Lerat, Pierre de Chalo, Guillaume du Mostier, Guillaume Taschier, Jacques Lescremisseeur, Robert Larive, Henri de Baigneus, Nicholas de Saint Vaast, Jehan du Moustier, Giles de Fontenay, Raoul d'Ateinville, Pierre Duplessie, Jehan de Tour, Engebert de Saint Vaast, Jorge de Baillenval, Pierre d'Estampes, Vincent de Gonnesse, Johannot de Marselles, Estiene de Chalon, Jacques Blondel, Pierre Daunay, Yves Daugo, Climent de Saint Verain, Jehan Grabriol, Garnier de Torci, Mati de Chalon.
+- typ: odstavec
+  de: |-
+    Ce sont les noms des mestres tainturiers de Paris qui firent ledit serement en l'an et ou jour desusdiz: premierement, Pierre Paridan, Pierre de Fontenay, Jehan Touse, Jehan de Gouvrines,
+  cs: |-
+    Toto jsou jména mistrů barvířů {mestres tainturiers} Paříže, kteří složili řečenou přísahu v roce a dni výše uvedeném: nejprve Pierre Paridan, Pierre de Fontenay, Jehan Touse, Jehan de Gouvrines,
+poznamky:
+- n: 1
+  text: Brandons (dimanche des Brandons) – první postní neděle, pojmenovaná podle pochodní zapalovaných toho dne. Rok 1291 je počítán starým stylem (od Velikonoc), proto edice datuje listinu únorem 1292.

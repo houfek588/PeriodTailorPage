@@ -1,0 +1,90 @@
+id: '161'
+list: '161'
+strana: recto
+sken: 187
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    office et de l'exercice d'icellui, et s'il vouloit perseverer, qu'il soit punis par le prevost de Paris d'amende arbitraire et condempnez à rendre aux vint quatre courratiers jurez tout le prouffit qu'il aura reçeu soubz umbre dudit office de courraterie de draps (1).
+  cs: |-
+    úřadu i jeho výkonu; a kdyby v tom chtěl pokračovat, budiž pařížským prévôtem {prevost} potrestán pokutou podle uvážení a odsouzen k tomu, aby dvaceti čtyřem přísežným {jurez} dohodcům {courratiers} vrátil veškerý zisk, který pod záminkou řečeného úřadu dohodce sukna {draps} obdržel (1).
+- typ: odstavec
+  de: |-
+    ..... Actum et datum Parisius, in Parlamento nostro, die vicesimo tertio decembris, anno Domini millesimo quadringentesimo septimo.
+  cs: |-
+    ..... Jednáno a dáno v Paříži v našem parlamentu dne dvacátého třetího prosince léta Páně tisícího čtyřstého sedmého.
+- typ: nadpis
+  uroven: 2
+  de: VI. 1435, 18 mars.
+  cs: VI. 1435, 18. března.
+- typ: odstavec
+  de: |-
+    Lettres du prévôt de Paris confirmant les statuts donnés aux drapiers par Hugues Aubriot, en 1373.
+  cs: |-
+    Listina pařížského prévôta, kterou se potvrzují stanovy, jež soukeníkům {drapiers} dal Hugues Aubriot roku 1373.
+- typ: odstavec
+  de: Arch. nat., Livre vert vieil 2e, Y 4, fol. 24.
+  cs: Arch. nat., Livre vert vieil 2e, Y 4, fol. 24.
+- typ: odstavec
+  de: |-
+    A tous ceuls qui ces presentes lettres verront, Simon Morhier, chevalier..... garde de la prevosté de Paris..... Et mesmement quant aux drappiers tixerans de draps d'icelle ville, lesquels registres, statuz et ordonnances furent reformez pour l'utilité faire d'icelluy mestier de bien en mieulx, en l'an mil trois cens soixante treize, par feu de bonne memoire Hugues Aubriot, en ce temps prevost de Paris..... par la forme et manière que plus à plain est contenu et desclairé ez lettres qui de ce furent faictes et publiées, le jeudi xxiiie jour d'aoust, l'an dessusdit, desquelles lettres la teneur est telle : A tous ceuls (2).....
+  cs: |-
+    Všem, kdo tento list uvidí, Simon Morhier, rytíř..... správce pařížského prévôtství {prevosté}..... A zvláště pokud jde o soukeníky, tkalce sukna {drappiers tixerans de draps} tohoto města, jejichž registry, stanovy {statuz} a nařízení {ordonnances} byly roku tisícího třístého sedmdesátého třetího reformovány ve prospěch tohoto řemesla {mestier}, aby se měnilo k lepšímu, zesnulým Huguesem Aubriotem dobré paměti, tehdejším pařížským prévôtem..... způsobem a formou, jak je to plněji obsaženo a vyloženo v listině, která o tom byla vyhotovena a vyhlášena ve čtvrtek 23. dne srpna výše řečeného roku a jejíž znění je toto: Všem, kdo (2).....
+- typ: odstavec
+  de: |-
+    Et au seurplus seront tenus iceuls tixerans, tainturiers, foulons, lanneurs et drappiers, de leur mestier garder selon les statuz et registres fais du temps dudit feu Hugues Aubriot, cy dessus inserez, et sur les peines dedenz contenues, duquel registre ensemble de ces presentes ung chacun pourra avoir copie à ses despens qui avoir vouldra, afin que nul n'ait cause de prendre ignorance au contraire des choses qui y sont contenues. En tesmoing de ce, nous avons faict mectre à ces letres le seel de la prevosté de Paris, le vendredi xviiie jour du mois de mars, l'an de grace mil cccc trente quatre (3).
+  cs: |-
+    A nadto jsou tito tkalci {tixerans}, barvíři {tainturiers}, valcháři {foulons}, počesávači {lanneurs}[^1] a soukeníci povinni provozovat své řemeslo podle stanov a registrů vydaných za času řečeného zesnulého Huguese Aubriota, jež jsou výše vloženy, a pod tresty v nich obsaženými. Z tohoto registru i z této listiny si každý, kdo bude chtít, může na vlastní náklad pořídit opis, aby nikdo neměl důvod dovolávat se neznalosti věcí v nich obsažených. Na svědectví toho jsme dali k této listině přivěsit pečeť pařížského prévôtství, v pátek 18. dne měsíce března léta Páně tisícího čtyřstého třicátého čtvrtého[^2] (3).
+- typ: odstavec
+  de: |-
+    (1) 35. Même salaire pour les courtiers.
+  cs: |-
+    (1) 35. Stejná odměna pro dohodce {courtiers}.
+- typ: odstavec
+  de: |-
+    36. Défense d'être à la fois courtier et marchand.
+  cs: |-
+    36. Zákaz být zároveň dohodcem a kupcem.
+- typ: odstavec
+  de: |-
+    37. L'un des 24 courtiers n'agira jamais contre un de ses confrères, sauf si le marchand appelle deux courtiers.
+  cs: |-
+    37. Žádný z 24 dohodců nikdy nebude jednat proti některému ze svých druhů, ledaže kupec přivolá dva dohodce.
+- typ: odstavec
+  de: |-
+    38. Le courtier ne révélera pas le secret de son marchand.
+  cs: |-
+    38. Dohodce nevyzradí tajemství svého kupce.
+- typ: odstavec
+  de: |-
+    39. Celui qui sera trouvé indigne sera remplacé.
+  cs: |-
+    39. Kdo bude shledán nehodným, bude nahrazen.
+- typ: odstavec
+  de: |-
+    40. Le prévôt pourra modérer les peines encourues, selon son gré et sa juste appréciation.
+  cs: |-
+    40. Prévôt může propadlé tresty zmírnit podle své vůle a spravedlivého uvážení.
+- typ: odstavec
+  de: |-
+    41. Maintien des anciens règlements auxquels il n'est pas dérogé. (Publiées au Châtelet, le 10 janvier suivant, 1408.)
+  cs: |-
+    41. Zachování dřívějších předpisů, které tímto nejsou změněny. (Vyhlášeno v Châtelet 10. ledna následujícího roku 1408.)
+- typ: odstavec
+  de: |-
+    (2) Suit le texte des lettres de 1373. Pièce IV.
+  cs: |-
+    (2) Následuje text listiny z roku 1373. Listina IV.
+- typ: odstavec
+  de: |-
+    (3) 1431, 27 mars. — Arrêt du Parlement entre drapiers, tailleurs d'habits et fripiers. (Coll. Lamoignon, t. IV, fol. 228; d'après un registre du Conseil.)
+  cs: |-
+    (3) 1431, 27. března. — Nález parlamentu {Arrêt du Parlement} ve sporu mezi soukeníky, krejčími {tailleurs d'habits} a vetešníky {fripiers}. (Coll. Lamoignon, t. IV, fol. 228; podle registru Rady.)
+poznamky:
+- n: 1
+  text: 'Lanneur (laneur) – řemeslník, který na suknu počesával vlas štětkami (bodláky soukenickými), tzv. počesávač či česač sukna; tento úkon předcházel postřihování.'
+- n: 2
+  text: 'Datováno podle tehdejšího pařížského zvyku, kdy rok začínal Velikonocemi: 18. březen 1434 starého stylu odpovídá 18. březnu 1435, proto editor listinu datuje rokem 1435.'

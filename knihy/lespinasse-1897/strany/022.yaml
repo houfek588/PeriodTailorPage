@@ -1,0 +1,51 @@
+id: '022'
+list: '22'
+strana: verso
+sken: 48
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et marchande et de bonnes taintures, afin que aucun n'en soit deçeu; et pareillement que aucun ne face ouvrage dudit mestier qui ne soit bien et loyaument fait et tixu, sur peine de vint solz parisis d'amende à appliquer comme dessus et de restituer à partie.
+  cs: |-
+    a prodejného hedvábí a dobrých barev, aby tím nikdo nebyl oklamán; a stejně tak nikdo nebude dělat výrobek řemesla {mestier}, který by nebyl dobře a poctivě zhotoven a utkán, pod pokutou {amende} dvaceti pařížských sou {solz parisis}, rozdělenou jako výše, a s povinností nahradit škodu poškozenému.
+- typ: odstavec
+  de: |-
+    15. Item, que aucuns ouvriers dudit mestier ne se pourront doresnavant alouer pour ouvrer ès hostels des marchans, bourgois et autres, ne illec faire ouvrage au prouffit d'iceulx marchans, bourgois ne autres, se iceulx marchans, bourgois ou leurs femmes ne soient dudit mestier, appropriez et reçeuz, et qu'ils aient paié les devoirs comme dessus, se ce n'estoit par l'adveu d'aucuns desdiz maistres du mestier, ouquel cas faire le pourront.
+  cs: |-
+    15. Item, žádní dělníci {ouvriers} řemesla se nesmějí napříště najímat k práci v domech kupců, měšťanů a jiných ani tam pracovat ve prospěch těchto kupců, měšťanů či jiných, nejsou-li tito kupci, měšťané nebo jejich ženy z řemesla, do něho řádně přijati a nezaplatili-li poplatky {devoirs} jako výše; leda se souhlasem některého z mistrů {maistres} řemesla, v kterémžto případě tak činit smějí.
+- typ: odstavec
+  de: |-
+    16. Item, aucun maistre ne pourra faire ou faire faire faulse entavelure ne ourture de fil ou de florin, ne faire euvre enlevée où il y ait fil ou florin, et se telle euvre est trouvée, elle sera arse pour ce que telle euvre est faulse, et paiera l'ouvrier soixante sols parisis d'amende à appliquer comme dessus.
+  cs: |-
+    16. Item, žádný mistr nesmí dělat ani dávat dělat falešný okraj {entavelure}[^1] ani osnovu {ourture} z nitě nebo z floretu {florin}, ani dělat vyvýšenou práci {euvre enlevée}, v níž by byla nit nebo floret; bude-li takový výrobek nalezen, bude spálen, protože je falešný, a dělník zaplatí šedesát pařížských sou pokuty, rozdělené jako výše.
+- typ: odstavec
+  de: |-
+    17. Item, que aucun dudit mestier ne puisse besongnier dudit mestier à jour de dimenche ou d'autre feste commandée à garder en saincte Eglise, sur peine de dix sols parisis d'amende, moictié au Roy et moictié aux jurez.
+  cs: |-
+    17. Item, nikdo z řemesla nesmí v řemesle pracovat v neděli ani o jiném svátku, který svatá církev přikazuje světit, pod pokutou deseti pařížských sou, napůl králi a napůl přísežným {jurez}.
+- typ: odstavec
+  de: |-
+    18. Item, que les femmes ouvrières et qui besongent dudit mestier de present en la Ville de Paris seront maistresses oudit mestier, se estre le veullent, en paiant pour leur nouvelle maistrise et entrée douze sols parisis, comme dit est cy dessus des hommes; et pareillement pourront avoir deux apprentisses chacune à quatre ans et non plus, se ce n'estoit du consentement des dictes apprentises; et ledit tems fini, que lesdictes apprentisses porront estre reçeues maistresses en faisant chef d'euvre et paiant autelle somme, à appliquer en la manière comme dit est dessus.
+  cs: |-
+    18. Item, ženy, které jsou nyní v Městě Paříži dělnicemi a pracují v řemesle, budou v řemesle mistryněmi {maistresses}, budou-li jimi chtít být, zaplatí-li za své nové mistrovství {maistrise} a vstup dvanáct pařížských sou, jak je výše řečeno o mužích; a stejně tak smějí mít každá dvě učednice {apprentisses} na čtyři roky a ne déle, leda se souhlasem řečených učednic; a po uplynutí této doby mohou být řečené učednice přijaty za mistryně, zhotoví-li mistrovský kus {chef d'euvre} a zaplatí-li stejnou částku, rozdělenou způsobem výše řečeným.
+- typ: odstavec
+  de: |-
+    19. Item, et que en effect et substance tous les poins et articles cy dessus contenuz seront communs et s'extendront et appliqueront tant aux femmes que aux hommes, soit qu'il touche la maistrise ou les ouvrages ou autres choses dudit mestier.
+  cs: |-
+    19. Item, všechny výše obsažené body a články budou svým účinkem a podstatou společné a budou se vztahovat a uplatňovat jak na ženy, tak na muže, ať se týkají mistrovství, výrobků nebo jiných věcí řemesla.
+- typ: odstavec
+  de: |-
+    20. Item, et se il advenoit que telles femmes ou filles qui auroient esté apprentisses et maistresses se mariassent à aucun homme qui ne feust de honneste estat, vye et governement, en ce cas lesdictes femmes ne pourroient tenir ledit mestier durant ledit mariage avec leurs dits maris.
+  cs: |-
+    20. Item, kdyby se stalo, že by se takové ženy nebo dívky, které byly učednicemi a mistryněmi, provdaly za muže, který by nebyl počestného stavu, života a chování, nesmějí v takovém případě řečené ženy po dobu tohoto manželství se svými řečenými muži řemeslo provozovat.
+- typ: odstavec
+  de: |-
+    21. Item, et que oudit mestier aura quatre hommes jurez et gardes dudit mestier qui seront esleuz par la communaulté dudit mestier pour visiter et rapporter les faultes dudit mestier, tant hommes que femmes, et jureront lesdits jurez par devant nous ou nostre lieutenant bien et loyaument garder les dits statuz et ordonnances, et rapporter les faultes qu'ils trouveront en la chambre dudit procureur du Roy; desquels quatre jurez, toutesfois que mestier en sera, chascun an deux s'en deschargeront et partiront, et y en mettra l'en deux autres en leurs
+  cs: |-
+    21. Item, v řemesle budou čtyři muži, přísežní a strážci {gardes} řemesla, které zvolí obec {communaulté} řemesla, aby prováděli prohlídky {visiter} a oznamovali provinění v řemesle, ať jde o muže, nebo ženy; řečení přísežní před námi nebo naším zástupcem {lieutenant} odpřisáhnou, že budou dobře a poctivě zachovávat řečené stanovy {statuz} a nařízení a že provinění, která naleznou, oznámí v úřadovně {chambre} řečeného královského prokurátora; z těchto čtyř přísežných, kdykoli bude třeba, každý rok dva odstoupí a odejdou a na jejich
+poznamky:
+- n: 1
+  text: 'Entavelure (od „tavelle“, tkalcovský stav na úzké stuhy a pásky): nejspíš okraj či lem pásku; výklad není jistý. „Euvre enlevée“ = práce s vyvýšeným (plastickým) vzorem.'

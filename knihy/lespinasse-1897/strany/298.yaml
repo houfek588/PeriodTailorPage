@@ -1,0 +1,61 @@
+id: '298'
+list: '298'
+strana: verso
+sken: 324
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    12. Item, la marchandise qui sera apportée en nostredicte Ville de Paris sera lotie à la communaulté dudit mestier et ne pourra estre veue ny acheptée par un seul maistre seullement, ains en la presence de trois ou quatre maistres d'icelluy mestier; et ou cas que lesdits trois ou quatre maistres d'icelluy mestier eussent achepté ladite marchandise sans en advertir ladite communaulté, ladicte marchandise acheptée comme dit est sera confisquée, et les achepteurs condamnez à l'amende.
+  cs: |-
+    12. Item, zboží, které bude přivezeno do našeho řečeného města Paříže, bude rozděleno na podíly {lotie} mezi cech {communaulté} řečeného řemesla {mestier} a nesmí si je prohlížet ani kupovat jediný mistr sám, nýbrž jen za přítomnosti tří nebo čtyř mistrů téhož řemesla; a kdyby řečení tři nebo čtyři mistři téhož řemesla řečené zboží koupili, aniž by o tom uvědomili řečený cech, bude takto koupené zboží zabaveno a kupci odsouzeni k pokutě {amende}.
+- typ: odstavec
+  de: |-
+    13. Item, deffenses seront faictes à toutes personnes de n'achepter aucunes plumes servant audit mestier, au devant et par derrière, en ladite Ville de Paris ny en la banlieue d'icelle, en peine de l'amende et confiscation de ladite marchandise, applicable comme dessus.
+  cs: |-
+    13. Item, všem osobám bude zakázáno kupovat jakékoli peří sloužící řečenému řemeslu, ať naproti [zboží], nebo za zády [cechu],[^1] v řečeném městě Paříži i v jeho okolí, pod trestem pokuty a konfiskace řečeného zboží, s naložením jako výše.
+- typ: odstavec
+  de: |-
+    14. Item, les enfans des maistres et maitresses qui seront reçeuz en vertu dudit edit et suivant les presens articles, auront pareils et semblables privilleiges que ceulx qui seront reçeus par cy après; et au regart des enfans de ceux deceddez auparavant le present reglement, ne pourront joyr d'aucun privilleige, ains seront tenus faire comme les aprentis.
+  cs: |-
+    14. Item, děti mistrů a mistrových {maistres et maitresses}, kteří budou přijati na základě řečeného ediktu {edit} a podle těchto článků, budou mít stejné a podobné výsady jako [děti] těch, kdo budou přijati později; pokud jde o děti těch, kdo zemřeli před tímto nařízením, nebudou moci požívat žádné výsady, nýbrž budou povinny postupovat jako učni {aprentis}.
+- typ: odstavec
+  de: |-
+    15. Item, ne seront tenus les maistres dudit mestier faire part ni lottir les marchandises de plume qu'ils iront achepter à Rouen ou à trente lieues à la ronde de la Ville de Paris, lesquels maistres ne pourront aller au devant des denrées ni achepter la marchandise destinée pour vendre à Paris estant en chemin pour y estre apportée.
+  cs: |-
+    15. Item, mistři řečeného řemesla nebudou povinni dávat podíl ani rozdělovat na podíly peří, které pojedou nakoupit do Rouenu nebo do okruhu třiceti mil {lieues} kolem města Paříže; tito mistři však nesmějí vycházet naproti zboží ani kupovat zboží určené k prodeji v Paříži, které je na cestě, aby tam bylo dovezeno.
+- typ: odstavec
+  de: |-
+    16. Item, pourront lesdits maistres faire toutes sortes de panaches, tant pour le Roy, princes, seigneurs et gentilshommes, de combat, de quelque habillement de teste, chappeaux et bonnets de masquarades, soit pour hommes, femmes et enfans; et aussy les pourront taindre en toutes sortes de coulleurs, enrichir et enjoliver d'or et d'argent et de telle estoffe en quelque sorte que ce soit, à la volonté de ceux qui les commanderont.
+  cs: |-
+    16. Item, řečení mistři smějí dělat všechny druhy chocholů {panaches}, ať pro krále, knížata, pány a šlechtice, bojové, na jakoukoli ozdobu hlavy {habillement de teste}, na klobouky a maškarní čepice {bonnets de masquarades}, ať pro muže, ženy, či děti; a smějí je také barvit všemi barvami, bohatě zdobit a vyšperkovat zlatem a stříbrem a jakýmkoli materiálem {estoffe}, podle vůle těch, kdo si je objednají.
+- typ: odstavec
+  de: |-
+    17. Item, pourront les maistres dudit mestier faire bouquets et chappeaux pour les eglises, et aussy autres bouquets pour chappeaux et bonnets pour hommes, femmes et enfans, mesme pour lesdits bonnets de mascarades ou autres bouquets à mectre sur les buffets et lits, et les enrichir, enjoliver d'or et d'argent et de soye et de telles estoffes que besoing sera et qu'il plaira au Roy, princes et autres de les commander.
+  cs: |-
+    17. Item, mistři řečeného řemesla smějí dělat kytice {bouquets} a věnce {chappeaux} pro kostely a také jiné kytice na klobouky a čepice pro muže, ženy i děti, rovněž na řečené maškarní čepice, nebo jiné kytice, které se dávají na kredence a lůžka, a bohatě je zdobit a vyšperkovat zlatem, stříbrem, hedvábím {soye} a takovými materiály, jakých bude třeba a jaké ráčí objednat král, knížata a jiní.
+- typ: odstavec
+  de: 4. L'apprenti sera pris en présence des gardes et inscrit au registre.
+  cs: 4. Učeň {apprenti} bude přijat za přítomnosti strážců {gardes} a zapsán do rejstříku.
+- typ: odstavec
+  de: 5. Les veuves continueront le métier, sauf nouveau mariage.
+  cs: 5. Vdovy budou v řemesle {métier} pokračovat, pokud se znovu neprovdají.
+- typ: odstavec
+  de: 6, 7. Elles pourront garder les apprentis et en obliger de nouveaux, si elles continuent le commerce.
+  cs: 6, 7. Smějí si ponechat učně a zavazovat si nové, budou-li v obchodě pokračovat.
+- typ: odstavec
+  de: 8. Défense de se passer les apprentis d'un maître à l'autre, sans un motif tout particulier.
+  cs: 8. Zákaz předávat si učně od jednoho mistra k druhému bez zcela zvláštního důvodu.
+- typ: odstavec
+  de: 9. Les fils de maîtres, chez leur père ou chez un autre maître, ne compteront pas comme apprentis.
+  cs: 9. Synové mistrů, ať u svého otce, nebo u jiného mistra, se nebudou počítat jako učni.
+- typ: odstavec
+  de: 10. Les compagnons épousant des veuves seront traités comme fils de maîtres.
+  cs: 10. Tovaryši {compagnons}, kteří se ožení s vdovami [po mistrech], budou posuzováni jako mistrovští synové.
+- typ: odstavec
+  de: 11. Ils préviendront leur maître un mois avant leur départ et ne se placeront pas sans certificat donné par lui.
+  cs: 11. Tovaryši oznámí mistrovi svůj odchod měsíc předem a bez vysvědčení od něho nenastoupí jinam.
+poznamky:
+- n: 1
+  text: '„Au devant et par derrière“ – zřejmě: ani vycházením naproti zboží před jeho příchodem na trh (předkupnictví), ani tajně, mimo společné rozdělení na podíly podle čl. 12. Výklad je přibližný.'

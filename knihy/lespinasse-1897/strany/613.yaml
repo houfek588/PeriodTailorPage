@@ -1,0 +1,148 @@
+id: '613'
+list: '613'
+strana: recto
+sken: 639
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    cuirs depecés et mis en œuvre par les maistres de Paris, dudit estat, soit Ville et fauxbourgs, y demeurans, sur peine de confiscation de leurs marchandises et de l'amende contenue en l'ordonnance, applicable comme dessus(1).
+  cs: |-
+    kůže budou rozkrajovat a zpracovávat pařížští mistři {maistres} řečeného stavu {estat}, kteří bydlí ve městě nebo na předměstích, pod trestem zabavení {confiscation} zboží a pokuty {amende} stanovené v nařízení, připadající jako výše(1).
+- typ: odstavec
+  de: |-
+    (1) 22. Le maître n'aura qu'une seule boutique, sauf pendant trois mois, à l'occasion d'un changement de résidence.
+  cs: |-
+    (1) 22. Mistr bude mít jen jeden krám, s výjimkou tří měsíců při změně bydliště.
+- typ: odstavec
+  de: |-
+    23. Les maîtres ne vendront leurs marchandises que dans leurs boutiques ou échoppes.
+  cs: |-
+    23. Mistři budou prodávat své zboží jen ve svých krámech nebo stáncích {échoppes}.
+- typ: odstavec
+  de: |-
+    24. Ils fermeront leurs boutiques les dimanches et fêtes.
+  cs: |-
+    24. V neděli a o svátcích budou mít krámy zavřené.
+- typ: odstavec
+  de: |-
+    25. Ils ne transporteront aucune marchandise en foire sans la faire visiter.
+  cs: |-
+    25. Nepovezou na jarmark {foire} žádné zboží, aniž by je dali prohlédnout.
+- typ: odstavec
+  de: |-
+    26. Les jurés feront un rapport sur cette visite.
+  cs: |-
+    26. Přísežní {jurés} o této prohlídce {visite} podají zprávu.
+- typ: odstavec
+  de: |-
+    27. Les marchandises venant du dehors seront également visitées et loties entre les maîtres par le clerc de la communauté.
+  cs: |-
+    27. Zboží přivážené zvenčí bude rovněž prohlédnuto a písař {clerc} cechu {communauté} je rozdělí na podíly {loties} mezi mistry.
+- typ: odstavec
+  de: |-
+    28. Les jurés recevront six deniers tournois par douzaine de paires de gants qu'ils visiteront.
+  cs: |-
+    28. Přísežní dostanou šest denárů tourských {deniers tournois} z každého tuctu párů rukavic, které prohlédnou.
+- typ: odstavec
+  de: |-
+    29. Les cuirs blancs de mégis corroyés et passés à l'alun devront être déposés à la halle aux cuirs pendant vingt-quatre heures.
+  cs: |-
+    29. Bílé jirchářské kůže {cuirs blancs de mégis} vydělané a upravené kamencem {passés à l'alun} musí být na dvacet čtyři hodin uloženy v kožní tržnici {halle aux cuirs}.
+- typ: odstavec
+  de: |-
+    30. Nuls autres que les maîtres gantiers ne pourront tailler, couper, façonner ni laver aucuns gants;
+  cs: |-
+    30. Nikdo jiný než mistři rukavičkáři {maîtres gantiers} nesmí krojit, stříhat, zhotovovat ani prát žádné rukavice;
+- typ: odstavec
+  de: |-
+    31. Garnir, enjoliver, ni parfumer aucuns gants, suivant arrêt du 4 avril 1573.
+  cs: |-
+    31. ani je opatřovat, zdobit či navoňovat, podle nálezu {arrêt} ze 4. dubna 1573.
+- typ: odstavec
+  de: |-
+    32. Les maîtres gantiers parfumeurs payeront 3 sols 8 deniers parisis chaque année au jour de la Saint-André d'hiver.
+  cs: |-
+    32. Mistři rukavičkáři-voňavkáři {gantiers parfumeurs} zaplatí každý rok na den svatého Ondřeje zimního 3 sou {sols} 8 denárů pařížských {deniers parisis}.
+- typ: odstavec
+  de: |-
+    1668, 19 juillet. — Arrêt du Parlement confirmant la sentence du 4 janvier 1667 et portant règlement des saisies opérées par les gantiers. (Coll. Lamoignon, t. XV, fol. 355, d'après recueil de 1748.)
+  cs: |-
+    1668, 19. července. — Nález parlamentu {arrêt du Parlement}, který potvrzuje rozhodnutí {sentence} ze 4. ledna 1667 a upravuje zabavování {saisies} prováděné rukavičkáři. (Coll. Lamoignon, t. XV, fol. 355, d'après recueil de 1748.)
+- typ: odstavec
+  de: |-
+    1680, 16 juillet. — Sentence de police déclarant que les gantiers forains vendront leurs marchandises sous quinzaine en gros, sinon elles seront scellées jusqu'à la première foire. (Ibid., t. XVI, fol. 1042.)
+  cs: |-
+    1680, 16. července. — Policejní rozhodnutí {sentence de police}, podle něhož přespolní {forains} rukavičkáři prodají své zboží ve velkém do čtrnácti dnů, jinak bude zapečetěno až do příštího jarmarku. (Ibid., t. XVI, fol. 1042.)
+- typ: odstavec
+  de: |-
+    1691, 8 mai. — Déclaration de Louis XIV unissant aux gantiers parfumeurs les offices de jurés pour la somme de 16,000 livres. La maîtrise coûtera 200 livres, la jurande 150 livres, le brevet 12 livres, l'ouverture de boutique 12 livres, l'étal en foire 6 livres à chaque fois. (Ibidem., t. XVIII, fol. 77. — Collection Rondonneau, AD, XI, 19.)
+  cs: |-
+    1691, 8. května. — Deklarace {déclaration} Ludvíka XIV., kterou se k cechu rukavičkářů-voňavkářů připojují úřady přísežných {offices de jurés} za částku 16 000 liber {livres}. Mistrovské právo {maîtrise} bude stát 200 liber, přísežnictví {jurande} 150 liber, učební smlouva {brevet} 12 liber, otevření krámu 12 liber, stánek na jarmarku pokaždé 6 liber. (Ibidem., t. XVIII, fol. 77. — Collection Rondonneau, AD, XI, 19.)
+- typ: odstavec
+  de: |-
+    1692, 7 février. — Arrêt du Parlement qui permet aux gantiers de préparer les cuirs, papiers et taffetas des éventails et de les livrer aux éventaillistes pour être ornés et enjolivés, sans pouvoir en vendre d'autres que ceux qu'ils ont travaillés. Les jurés éventaillistes pourront visiter les boutiques des gantiers assistés d'un juré de ce métier. (Coll. Lamoignon, t. XVIII, fol. 611. — Recueil de 1748, p. 21.)
+  cs: |-
+    1692, 7. února. — Nález parlamentu, který rukavičkářům povoluje připravovat kůže, papíry a tafty {taffetas} na vějíře a dodávat je vějířníkům {éventaillistes} k ozdobení a zkrášlení, aniž by směli prodávat jiné než ty, které sami zpracovali. Přísežní vějířníci smějí prohlížet krámy rukavičkářů za účasti jednoho přísežného tohoto řemesla. (Coll. Lamoignon, t. XVIII, fol. 611. — Recueil de 1748, p. 21.)
+- typ: odstavec
+  de: |-
+    1693, 16 janvier. — Sentence défendant aux jurés gantiers de recevoir des apprentis à la maîtrise avant l'achèvement de leur temps d'apprentissage. (Coll. Lamoignon, t. XIX, fol. 1.)
+  cs: |-
+    1693, 16. ledna. — Rozhodnutí zakazující přísežným rukavičkářům přijímat učně {apprentis} k mistrovskému právu před uplynutím jejich učňovské doby. (Coll. Lamoignon, t. XIX, fol. 1.)
+- typ: odstavec
+  de: |-
+    1701, 3 mai. — Arrêt du Conseil d'État autorisant les gantiers à recevoir chaque année deux maîtres sans qualité, en faisant expérience et en payant les droits ordinaires, pour le prix de 500 livres, qui seront entièrement consacrées au payement des dettes.
+  cs: |-
+    1701, 3. května. — Nález Státní rady {arrêt du Conseil d'État}, který rukavičkářům povoluje přijímat každý rok dva mistry bez kvalifikace {maîtres sans qualité}, kteří vykonají zkoušku {expérience} a zaplatí obvyklé poplatky, za cenu 500 liber, jež budou celé použity na splácení dluhů.
+- typ: odstavec
+  de: |-
+    1706, 22 février. — Déclaration du Roi confirmant l'union des offices de jurés et d'auditeurs des comptes et unissant aux gantiers les offices de trésoriers-payeurs, avec 280 livres de gages annuels pour la somme de 14,000 de principal et 1,400 livres de 2 sols pour livre.
+  cs: |-
+    1706, 22. února. — Královská deklarace, která potvrzuje připojení úřadů přísežných a revizorů účtů {auditeurs des comptes} a připojuje k rukavičkářům úřady pokladníků-výplatčích {trésoriers-payeurs} s ročním služným {gages} 280 liber za částku 14 000 [liber] jistiny a 1 400 liber přirážky dvou sou z libry {2 sols pour livre}.
+- typ: odstavec
+  de: |-
+    1. Le brevet coûtera 24 livres, l'ouverture de boutique 24 livres.
+  cs: |-
+    1. Učební smlouva bude stát 24 liber, otevření krámu 24 liber.
+- typ: odstavec
+  de: |-
+    2. Les fils de maîtres nés avant maîtrise payeront 150 livres.
+  cs: |-
+    2. Synové mistrů narození dříve, než otec získal mistrovské právo, zaplatí 150 liber.
+- typ: odstavec
+  de: |-
+    3. Les maîtres seront tenus de prêter les sommes qui leur seront fixées d'après état de répartition.
+  cs: |-
+    3. Mistři budou povinni půjčit částky, které jim budou stanoveny podle rozpisu {état de répartition}.
+- typ: odstavec
+  de: |-
+    4. Il sera établi des droits, savoir: 12 deniers par douzaine de paire de gants; 12 deniers par livre de pommade et huile de senteur; 24 deniers par pinte d'eau de fleurs d'orange, qui seront supprimés après extinction de la dette.
+  cs: |-
+    4. Zavedou se poplatky, totiž: 12 denárů {deniers} z tuctu párů rukavic; 12 denárů z libry pomády a vonného oleje; 24 denárů z pinty vody z pomerančových květů {eau de fleurs d'orange}; po umoření dluhu budou zrušeny.
+- typ: odstavec
+  de: |-
+    5. Défense à tout autre que les gantiers parfumeurs et les merciers, de vendre des objets du métier.
+  cs: |-
+    5. Všem kromě rukavičkářů-voňavkářů a kramářů {merciers} se zakazuje prodávat předměty tohoto řemesla {métier}.
+- typ: odstavec
+  de: |-
+    6. Permission aux jurés de faire des visites dans tous les endroits privilégiés.
+  cs: |-
+    6. Přísežným se povoluje konat prohlídky ve všech privilegovaných místech {endroits privilégiés}.
+- typ: odstavec
+  de: |-
+    (Recueil de 1743, fol. 13. — Coll. Lamoignon, t. XXII, fol. 1005.)
+  cs: |-
+    (Recueil de 1743, fol. 13. — Coll. Lamoignon, t. XXII, fol. 1005.)
+- typ: odstavec
+  de: |-
+    1719, 24 mars. — Sentence de police homologative d'une délibération des gantiers.
+  cs: |-
+    1719, 24. března. — Policejní rozhodnutí, kterým se schvaluje usnesení {délibération} rukavičkářů.
+- typ: odstavec
+  de: |-
+    1. Il sera fait un état des quittances et titres de la communauté;
+  cs: |-
+    1. Bude sepsán soupis stvrzenek a listin cechu;

@@ -25,6 +25,19 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   látek (s. 4–33, převodní věty jako `seznam`), výklad šifer (s. 36), 135 střihů (s. 37–172, výřezy plánů
   `obrazky/traca-NNN.jpg` z pracovní dvojjazyčné sazby), tabulky spotřeby (s. 173–190, bloky `tabulka`). BNE Digital
   snímá dvojstrany: `sken.stran_na_snimek: 2` + `id_skoky`. Import: `nastroje/archiv/import_alcega.py`.
+- `lespinasse-1897` (René de Lespinasse, Les métiers et corporations de la ville de Paris, sv. III, Paříž 1897 –
+  **francouzsky**, `jazyk: fr`; edice listin 1270–1789 s úvody editora). Jen vybrané tituly: I–XIX (textil a oděv,
+  s. 1–302), XXVI–XXIX (kožešníci, řemenáři, vačkáři a kalhotáři, vetešníci, s. 367–436), XLII (rukavičkáři,
+  s. 605–615). Id stran `001`–`615` = strana tisku, `titul`; `sken` = strana PDF (= strana tisku + 26), v Gallice
+  snímek f = strana PDF − 2. Originál z OCR Gallica opravený podle skenu, náhledy `obrazky/sken-NNNN.png` (800 px,
+  4 odstíny šedi). Import: `nastroje/archiv/import_lespinasse.py`.
+- `secousse-1750` (Ordonnances des rois de France de la troisième race, sv. VIII, vyd. D.-F. Secousse, Paříž 1750 –
+  **francouzsky**, `jazyk: fr`; listiny Karla VI. 1395–1403). Jen 11 listin pro textilní a oděvní řemesla (Rouen,
+  Paříž, Troyes, Provins, Abbeville, Lormoye, 1397–1403) na s. 141–145, 297–302, 332–343, 384–389, 507–509, 513–514,
+  548–553, 606–611; na krajních stranách se text jiných listin vynechává. Id stran = strana tisku, `titul`; `sken` =
+  strana PDF (= strana tisku + 25), v Gallice snímek f = strana PDF − 2. PDF nemá textovou vrstvu: originál přepsán ze
+  skenu (pomocné OCR Tesseract v `zdroje/ocr/`), marginální glosy editora jako odstavce s horním indexem, poznámky pod
+  sazbou „NOTE(S)“. Náhledy `obrazky/sken-NNNN.png` (1100 px, 4 odstíny šedi). Import: `nastroje/archiv/import_secousse.py`.
 
 ## Zdroje
 
@@ -33,3 +46,5 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
 | burguen-1618 | Bibliothèque nationale de France (Gallica) | [ark:/12148/bpt6k8549738](https://gallica.bnf.fr/ark:/12148/bpt6k8549738) (V-2980; f = strana PDF − 2) | nekomerční užití s uvedením „Source gallica.bnf.fr / BnF“ |
 | garsault-1769 | Bibliothèque nationale de France (Gallica) | [ark:/12148/bpt6k1067622n](https://gallica.bnf.fr/ark:/12148/bpt6k1067622n) (Rés. V-3934 (2); f = strana PDF − 2) | nekomerční užití s uvedením „Source gallica.bnf.fr / BnF“ |
 | alcega-1580 | Biblioteca Nacional de España (BNE Digital) | [R/7641](https://bnedigital.bne.es/bd/es/card?id=78a8a5d5-1944-43dc-b1ff-0e614c20b81e) (snímek = ⌊(strana PDF + základ) / 2⌋, viz kniha.yaml) | volné dílo, uvedení zdroje BNE |
+| lespinasse-1897 | Bibliothèque historique de la Ville de Paris (Gallica) | [ark:/12148/bpt6k5541512j](https://gallica.bnf.fr/ark:/12148/bpt6k5541512j) (f = strana PDF − 2) | nekomerční užití s uvedením „Source gallica.bnf.fr / Ville de Paris / Bibliothèque historique“ |
+| secousse-1750 | Bibliothèque nationale de France (Gallica) | [ark:/12148/bpt6k1189716](https://gallica.bnf.fr/ark:/12148/bpt6k1189716) (f = strana PDF − 2) | nekomerční užití s uvedením „Source gallica.bnf.fr / BnF“ |

@@ -1,0 +1,68 @@
+id: '046'
+list: '46'
+strana: verso
+sken: 72
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Nous ne voyons pas de dispositions prises pour les autres offices, sauf une nouvelle contribution d'une livre par maîtresse pour les droits des inspecteurs des jurés en 1745.
+  cs: |-
+    Pro ostatní úřady {offices} nevidíme žádná přijatá opatření, kromě nového příspěvku jedné libry {livre} od každé mistrové {maîtresse} na poplatky inspektorů přísežných {inspecteurs des jurés} roku 1745.
+- typ: odstavec
+  de: |-
+    Le tableau de Savary pour 1750 les porte sans état numérique. Enfin, en 1776, n'étant pas comprises dans les nouvelles communautés, les linières-filassières furent laissées en métier libre.
+  cs: |-
+    Savaryho přehled pro rok 1750 je uvádí bez údaje o počtu. Konečně roku 1776, kdy nebyly zahrnuty do nových cechů {communautés}, zůstaly lnářky-prodavačky přediva {linières-filassières} svobodným řemeslem {métier libre}.[^1]
+- typ: nadpis
+  uroven: 2
+  de: I. 1293, 26 novembre.
+  cs: I. 1293, 26. listopadu.
+- typ: odstavec
+  de: Addition d'un article aux statuts des liniers.
+  cs: Doplnění článku do stanov lnářů.
+- typ: odstavec
+  de: Bibl. nat., ms. Lamare, fr. 11709, fol. 65. — Coll. Lamoignon, t. I, fol. 291.
+  cs: Bibl. nat., ms. Lamare, fr. 11709, fol. 65. — Coll. Lamoignon, t. I, fol. 291.
+- typ: odstavec
+  de: |-
+    Item, l'an de grâce mil deux cent quatre vint et treize, le dymanche devant la saint Andry, fu accordé de touz les liniers de Paris, que l'addicion cy-dessous nommée fust adjoustée avec le registre dessusdit :
+  cs: |-
+    Dále, léta Páně tisícího dvoustého devadesátého třetího, v neděli před svatým Ondřejem,[^2] se všichni lnáři {liniers} pařížští usnesli, aby níže uvedený dodatek {addicion} byl připojen k výše řečenému registru:
+- typ: odstavec
+  de: |-
+    Nuls ne nulles du mestier dessusdit ne face par nuit chose qui oudit mestier apparteigne, c'est assavoir, de cooter, de cerancier et de ploier. Et se ainsi estoit que aucun fust trouvé mesprenant contre aucunes de ces choses devant dites, il devra six sols parisis, desquiex nostre sire le Roy aura quatre sols pour s'amende et les deux mestres du mestier deux sols pour leur paine.
+  cs: |-
+    Nikdo, muž ani žena, z výše řečeného řemesla nesmí v noci dělat nic, co k řečenému řemeslu náleží, totiž „cooter“, vochlovat {cerancier} a skládat {ploier}.[^3] A kdyby se stalo, že by byl někdo přistižen, jak se proti některé z výše řečených věcí prohřešuje, zaplatí šest pařížských sou {sols parisis}, z nichž náš pán král dostane čtyři sou jako svou pokutu {amende} a dva mistři řemesla dvě sou za svou námahu.
+- typ: nadpis
+  uroven: 2
+  de: II. 1302, 28 octobre.
+  cs: II. 1302, 28. října.
+- typ: odstavec
+  de: Sentence autorisant les liniers à apporter des marchandises du dehors.
+  cs: Rozhodnutí, jež povoluje lnářům přivážet zboží zvenčí.
+- typ: odstavec
+  de: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 169 v°. — Ms. Lamare, fr. 11709, fol. 65. Arch. nat., ms. Châtelet, KK, 1336, fol. 108 v°. — Coll. Lamoignon, t. I, fol. 340.
+  cs: |-
+    Bibl. nat., ms. Sorbonne, fr. 24069, fol. 169 v°. — Ms. Lamare, fr. 11709, fol. 65. Arch. nat., ms. Châtelet, KK, 1336, fol. 108 v°. — Coll. Lamoignon, t. I, fol. 340.
+- typ: odstavec
+  de: |-
+    ..... Au samedi après la sainte Luce qui fu l'an de grace mil ccc et deux ..... consideré et regardé tout ce qui de droit et raison nous povoit et devoit esmouvoir, avons dit et pronuncié et par droit que les devant diz Guillaume le Cordier et si compaignons, liniers et marcheans de hors, povoient aporter et pevent vendre à Paris leur derrées de lin bones et soufisans non contrestant l'ordenance desusdite..... Ce fu fait par devant nous et par nous Guillaume de Rains, auditeur ou Chastellet de Paris, l'an et le samedi dessusdiz(1).
+  cs: |-
+    ..... V sobotu po svaté Lucii, léta Páně tisícího třístého druhého[^4] ..... uvážívše a zváživše vše, co nás po právu a rozumu mohlo a mělo pohnout, jsme řekli a prohlásili, a to po právu, že výše řečený Guillaume le Cordier a jeho druhové, lnáři a přespolní kupci {marcheans de hors}, mohli přivážet a smějí v Paříži prodávat své dobré a náležité lněné zboží {derrées de lin}, nehledě na výše řečené nařízení {ordenance}..... Stalo se před námi a námi, Guillaumem de Rains, auditorem {auditeur} v pařížském Châteletu, léta a v sobotu výše řečených(1).
+- typ: odstavec
+  de: |-
+    (1) 1458, 18 avril. — Sentence rendue par Robert d'Estouteville ordonnant que les jurés liniers et chanvriers pourront visiter les marchandises, bien que leurs statuts ne le portent pas. (Mention
+  cs: |-
+    (1) 1458, 18. dubna. — Rozhodnutí vydané Robertem d'Estouteville, jímž se nařizuje, že přísežní lnáři a konopáři smějí prohlížet zboží, ačkoli to jejich stanovy neobsahují. (Zmínka
+poznamky:
+- n: 1
+  text: 'Filassière – prodavačka přediva, tj. vochlovaného lnu a konopí připraveného k předení (filasse). Při reorganizaci cechů ediktem z srpna 1776 nebylo toto řemeslo zařazeno do žádného z nově zřízených cechů a zůstalo volné.'
+- n: 2
+  text: 'Svátek sv. Ondřeje je 30. listopadu; neděle před ním připadla roku 1293 (juliánsky) na 29. listopadu, editor však uvádí 26. listopadu. Ponecháno podle tisku.'
+- n: 3
+  text: 'Tři úpravy lnu podle Boileauových stanov (srov. úvod na [[045|s. 45]]): „cooter“ (côter), editorem vykládané jako předení, se nejspíše týká třídění či ručního zpracování lnu po hrstích; přesný význam je nejistý, proto ponecháno v originálním tvaru. „Cerancier“ (sérancer) = vochlovat, česat len na vochli; „ploier“ (plier) = skládat upravený len do svazků k prodeji.'
+- n: 4
+  text: 'Svátek sv. Lucie připadá na 13. prosince; editorovo datum 28. října 1302 tomu neodpovídá (podle juliánského kalendáře šlo navíc o neděli). Možná jde o písařovu záměnu za sv. Lukáše (Luc, 18. října) – sobota po něm by byla 20. října 1302. Datum ponecháno podle tisku.'

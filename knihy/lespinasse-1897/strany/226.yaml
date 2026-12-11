@@ -1,0 +1,48 @@
+id: '226'
+list: '226'
+strana: verso
+sken: 252
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ces presentes, ensemble les huit articles, il face lire et enregistrer ez registres et cartulaires anciens dudist Chastellet de Paris..... Deffendant à tous tailleurs, frippiers, ravaudeurs, chambrelans et autres de n'aller ne venir au contraire, sur les peines contenues esdiz articles..... Données à Paris, au mois d'aoust, l'an de grace mil cinq cens soixante douze et de nostre regne le douziesme.
+  cs: |-
+    tento list spolu s osmi články dal přečíst a zapsat do starých rejstříků a kartulářů řečeného pařížského Châteletu … Zakazujeme všem krejčím {tailleurs}, vetešníkům {frippiers}, správkařům {ravaudeurs}, fušerům {chambrelans}[^1] a jiným, aby tomu jakkoli odporovali, pod tresty obsaženými v řečených článcích … Dáno v Paříži v měsíci srpnu léta Páně tisícího pětistého sedmdesátého druhého a našeho panování dvanáctého.
+- typ: odstavec
+  de: |-
+    Ensuivent lesdits articles :
+  cs: |-
+    Následují řečené články:
+- typ: odstavec
+  de: |-
+    1. Item, que aulcun, quel qu'il soyt, de la Ville de Paris ou d'ailleurs ne puisse venir à chef d'oeuvre s'il n'a esté apprentils deux ans en ladicte Ville de Paris, avec ung maistre aiant faict chef d'oeuvre et non autres, et qu'il ayt faict droitz et debvoirs envers les maistres jurez et gardes dudit mestier et de la confrairie, en la manière et ainsy que on a accoustumé de faire.
+  cs: |-
+    1. Item, aby nikdo, ať je kdokoli, z města Paříže či odjinud, nesměl přistoupit k mistrovskému kusu {chef d'oeuvre}, pokud se dva roky neučil {apprentils} v řečeném městě Paříži u mistra, který sám zhotovil mistrovský kus, a ne u jiných, a pokud neodvedl poplatky a nesplnil povinnosti {droitz et debvoirs} vůči přísežným mistrům {maistres jurez} a strážcům {gardes} řečeného řemesla {mestier} a vůči bratrstvu {confrairie}, tak a tím způsobem, jak se obvykle činí.
+- typ: odstavec
+  de: |-
+    2. Item, que aucun, quel qu'il soit, ne puisse vendre ni achepter pour vendre chausses à homme ne à femme, s'il n'est maistre chaussetier dedans la Ville de Paris, sur peine de cent sols parisis d'amende, moictié au Roy nostre sire et l'autre moictié auxdicts maistres jurez et confrairie, et de confiscation desdictes chausses qui seront trouvées en leurs possessions par lesdicts maistres jurez, lesquels pourront aller visiter touteffois que bon leur semblera, partout en ladicte Ville et banlieue de Paris, pour obvier aux frauldes et deceptions qui ont esté par cy-devant et peuvent estre cy après faictes.
+  cs: |-
+    2. Item, aby nikdo, ať je kdokoli, nesměl prodávat ani skupovat k dalšímu prodeji nohavice {chausses} pro muže ani pro ženy, není-li mistrem nohavičkářem {maistre chaussetier} v městě Paříži, a to pod pokutou {amende} sto sou pařížských {sols parisis}, z níž polovina připadne králi, našemu pánu, a druhá polovina řečeným přísežným mistrům a bratrstvu, a pod zabavením {confiscation} řečených nohavic, které u nich řečení přísežní mistři najdou. Ti smějí konat prohlídky {visiter}, kdykoli se jim zlíbí, všude v řečeném městě a jeho předměstském obvodu {banlieue}, aby se předešlo podvodům a klamům, jichž se kdo dopustil dříve a mohl by se dopustit i napříště.
+- typ: odstavec
+  de: |-
+    3. Item, que aucun autre, quel qu'il soit, de ladicte Ville de Paris ou d'ailleurs ne puisse lever estal ne ouvrouer de chaussetier, s'il n'est maistre dedans Paris, ou fils de maistre par chef d'oeuvre, ce ne sont ceulx à qui il Nous plaira donner ladicte franchise à notre nouvel advennement, lesquels en pourront joir leur vie durant, et qu'ils soient temoignez suffizans.
+  cs: |-
+    3. Item, aby nikdo jiný, ať je kdokoli, z řečeného města Paříže či odjinud nesměl zřídit nohavičkářský stánek {estal} ani dílnu {ouvrouer}, není-li mistrem v Paříži nebo mistrovským synem, a to na základě mistrovského kusu, s výjimkou těch, jimž se Nám zlíbí udělit řečenou svobodu [řemesla] {franchise} při Našem nástupu na trůn[^2]; ti jí smějí užívat po celý svůj život, budou-li osvědčeni jako dostatečně zběhlí.
+- typ: odstavec
+  de: |-
+    4. Item, que aucun maistre dudict mestier ne puisse avoir ne tenir que deux apprentilz et à moings de deux ans entiers, depuis la date et jour que le brevet ou obligation sera passé, sans rien compter du temps precedent; et ledit maistre ne pourra donner ne diminuer aucun temps desdits deux ans audit apprenty, et aussy ne pourra ledict apprenty gaigner ladicte franchise, s'il n'est couchant et levant, buvant et mangeant en la maison de sondict maistre, sur peine audit maistre dudict apprenty de dix livres parisis d'amende, moictié au Roy nostre sire et moictié à ladite confrairie.
+  cs: |-
+    4. Item, aby žádný mistr řečeného řemesla nesměl mít ani držet víc než dva učně {apprentilz}, a to ne na kratší dobu než celé dva roky ode dne a data, kdy bude učební smlouva {brevet} či závazek {obligation} uzavřen, aniž se započte jakákoli předchozí doba. Řečený mistr nesmí řečenému učni nic z řečených dvou let prominout ani zkrátit a řečený učeň rovněž nemůže dosáhnout řečené svobody [řemesla], pokud nebude v domě svého řečeného mistra uléhat i vstávat, pít i jíst, a to pod pokutou deseti liber pařížských {livres parisis} pro mistra řečeného učně, z níž polovina připadne králi, našemu pánu, a polovina řečenému bratrstvu.
+- typ: odstavec
+  de: |-
+    5. Item, que les maistres qui auront des apprentys seront tenuz porter pardevers lesdits jurez les brevets ou obligations qu'ils auront de leurs apprentils dedans quinzaine ensuivant, pour par lesdits maistres jurez faire enregistrer les noms et surnoms desdits apprentys en la chambre du procureur du Roy au Chastellet de Paris, et paiera ledit apprenty pour le droict douze sols parisis; c'est assavoir, huict sols au Roy et quatre sols parisis auxdits jurez pour leurs peines et droict d'ancienneté, sur peine aux maistres desdicts apprentys de cent sols parisis d'amende, moictié au Roy et l'autre moictié à ladite confrairie.
+  cs: |-
+    5. Item, aby mistři, kteří budou mít učně, byli povinni přinést řečeným přísežným učební smlouvy či závazky, které budou mít se svými učni, do čtrnácti dnů [od jejich uzavření], aby řečení přísežní mistři dali zapsat jména a příjmení řečených učňů v kanceláři {chambre} královského prokurátora {procureur du Roy} v pařížském Châteletu. Řečený učeň zaplatí jako poplatek dvanáct sou pařížských, totiž osm sou králi a čtyři sou pařížských řečeným přísežným za jejich námahu a podle starého práva {droict d'ancienneté}, a to pod pokutou sto sou pařížských pro mistry řečených učňů, z níž polovina připadne králi a druhá polovina řečenému bratrstvu.
+poznamky:
+- n: 1
+  text: '„Chambrelans“ – řemeslníci, kteří nebyli mistry cechu a pracovali načerno ve svých světnicích (chambres); vetešníci (frippiers) a správkaři (ravaudeurs) opravovali a prodávali obnošené šaty.'
+- n: 2
+  text: 'Francouzští králové udělovali při nástupu na trůn (a při jiných slavnostních příležitostech) v každém řemesle určitý počet mistrovských listů (lettres de maîtrise) bez učení a mistrovského kusu. Karel IX. nastoupil na trůn roku 1560.'

@@ -1,0 +1,58 @@
+id: '101'
+list: '101'
+strana: recto
+sken: 127
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    celluy à qui sera ledit drap, pour chacune raie, de douze sols parisis, à appliquer comme dessus.
+  cs: |-
+    ten, komu řečené sukno {drap} patří, za každý pruh pokutu dvanácti pařížských sou {sols parisis} k rozdělení jako výše.
+- typ: odstavec
+  de: |-
+    28. Item, que tous leurs draps soient de aussy bonne laine ou millieu que sur les lisières et que les lisières soient faites les plus egales en longueur que faire se pourra, sur peine de vint sols parisis d'amende dont lesdits jurez auront le tiers.
+  cs: |-
+    28. Item, aby všechna jejich sukna byla uprostřed z tak dobré vlny jako na okrajích {lisières} a aby okraje byly zhotoveny co nejstejnoměrněji na délku, jak jen to lze, pod pokutou {amende} dvaceti pařížských sou, z níž řečení přísežní {jurez} dostanou třetinu.
+- typ: odstavec
+  de: |-
+    29. Item, que nul dudit mestier ne puisse faire faire draps pour vendre ou il y ait testins, bourres grateuses, pesnes ne seurtontures, pour ce que ce n'est pas laine loyalle ne marchande, sur peine de confiscation du drap et de ladicte amende de vint sols parisis, dont les jurez auront le tiers.
+  cs: |-
+    29. Item, aby nikdo z řečeného řemesla {mestier} nesměl dávat zhotovovat na prodej sukna, v nichž by byla odpadová vlna {testins}, vyčesaná chlupatina {bourres grateuses}, zbytky osnovy {pesnes} nebo postřižky {seurtontures}[^1], neboť to není poctivá ani obchodní vlna, pod trestem zabavení sukna a řečené pokuty dvaceti pařížských sou, z níž přísežní dostanou třetinu.
+- typ: odstavec
+  de: |-
+    30. Item, que nul ne puisse prendre de quelque personne que ce soit draps à fouler et parer, en ceste Ville de Paris, se il n'est maistre passé oudit mestier et ait paié les droiz et devoirs pour ce deubz, sur peine de quarante sols parisis d'amende, dont iceulx jurez auront le tiers.
+  cs: |-
+    30. Item, aby nikdo v tomto městě Paříži nesměl od kohokoli přijímat sukna k valchování a úpravě, není-li v řečeném řemesle uznaným mistrem {maistre passé} a nezaplatil-li poplatky a dávky, které jsou za to povinné, pod pokutou čtyřiceti pařížských sou, z níž tito přísežní dostanou třetinu.
+- typ: odstavec
+  de: |-
+    31. Item, que nul quel qu'il soit ne puisse porter ne faire porter, ou envoyer hors de ceste Ville de Paris, aucuns draps qui aient esté faicts en icelle ville, pour iceulx parer, fouler ne ordonner hors d'icelle ville, pour obvier et remedier à plusieurs inconveniens qui s'en pourroient ensuir, se ainsy n'est que avant ce que iceulx draps soient portez hors d'icelle ville pour fouler, et aussy quand ils seront rapportez en ceste dicte ville, et seront foulez et parez, ils soient veus et visitez par les jurez dudit mestier, assavoir se ils seront bien et deuement appareillez et se en iceulx sera commise aucune faulte, sur lesdictes peines de quarante sols parisis à appliquer les deux parts au Roy et le tiers aux jurez.
+  cs: |-
+    31. Item, aby nikdo, ať je kdokoli, nesměl nosit, dávat nosit ani posílat z tohoto města Paříže sukna zhotovená v tomto městě, aby byla mimo město upravena, vyvalchována nebo zpracována, a to k zamezení a odvrácení mnoha nepříjemností, které by z toho mohly vzejít; ledaže by tato sukna dříve, než budou vynesena z města k valchování, a také když budou do řečeného města přinesena zpět vyvalchovaná a upravená, prohlédli a ohledali {visitez} přísežní řečeného řemesla, zda jsou dobře a řádně upravena a zda se na nich nestala nějaká chyba, pod řečenými pokutami čtyřiceti pařížských sou, z nichž dvě třetiny připadnou králi a třetina přísežným.
+- typ: odstavec
+  de: |-
+    32. Item, que nul ne puisse mectre ne faire mectre ès tresmes de quelconques draps que ce soient aucune teinture de moulée, que on appelle noir de chaudière, par ce qu'elle n'est pas bonne, loyalle ne prouffitable pour la drapperie, sur peine de vint sols parisis d'amende à appliquer comme dessus, et de eslizer tout au long le drap, mais pourront mectre et faire mectre ès draps qui contendront dix-huit aulnes ou environ quatre ou cinq livres de tanné et non plus, et de plus, plus, et de moins, moins.
+  cs: |-
+    32. Item, aby nikdo nesměl do útku {tresmes} jakýchkoli suken přidávat ani dát přidávat barvivo z brusičského kalu {moulée}, kterému se říká kotlová čerň {noir de chaudière}[^2], neboť není dobré, poctivé ani prospěšné pro soukenictví {drapperie}, pod pokutou dvaceti pařížských sou k rozdělení jako výše a pod trestem odříznutí okraje sukna po celé délce; smějí však do suken, která měří osmnáct loktů {aulnes} nebo přibližně tolik, přidávat nebo dát přidat čtyři nebo pět liber tříslové barvy {tanné} a ne víc, a do větších víc, do menších méně.
+- typ: odstavec
+  de: |-
+    33. Item, et pour aider à soustenir la confrairie dudit mestier, comme acoustumé a esté et est de tout temps en iceluy mestier, ung chacun maistre d'icellui mestier paiera et sera tenu paier à la dite confrarie, pour chacune sepmaine, deux deniers parisis, et semblablement chacun ouvrier dudit mestier gaignant argent sera pareillement tenu paier à ladite confrarie, par chacune sepmaine en laquelle il aura besongné et ouvré par trois jours entiers, deux deniers parisis.
+  cs: |-
+    33. Item, a aby se pomohlo udržovat bratrstvo {confrairie} řečeného řemesla, jak bylo a je v tomto řemesle odedávna zvykem, každý mistr tohoto řemesla zaplatí a je povinen platit řečenému bratrstvu každý týden dva pařížské denáry {deniers parisis}, a stejně tak každý dělník {ouvrier} řečeného řemesla, který si vydělává peníze, je rovněž povinen platit řečenému bratrstvu za každý týden, v němž pracoval a konal práci tři celé dny, dva pařížské denáry.
+- typ: odstavec
+  de: |-
+    34. Item, ung chacun ouvrier reçeu oudit mestier sera tenu paier ses aumosnes et autres redevances à ladite confrarie deuement, par chascun an, pour icelle soustenir et à ce quelle ne se deschée, sinon lui sera interdit et deffendu ledit mestier.
+  cs: |-
+    34. Item, každý dělník přijatý do řečeného řemesla je povinen řádně každý rok platit řečenému bratrstvu své almužny a jiné dávky, aby se udrželo a neupadlo; jinak mu bude řečené řemeslo zapovězeno a zakázáno.
+- typ: odstavec
+  de: |-
+    35. Item, tous ceulx dudit mestier sont et seront tenus venir et assembler à la
+  cs: |-
+    35. Item, všichni z řečeného řemesla jsou a budou povinni přicházet a shromažďovat se na
+poznamky:
+- n: 1
+  text: 'Výčet méněcenných vlnařských surovin, jejichž přesný význam není jistý: testins – patrně krátká odpadová vlna (z hlavy či nohou ovce), bourres grateuses – chlupatina vyčesaná štětkou při počesávání sukna, pesnes (pennes) – zbytky osnovních nití na konci kusu, seurtontures – vlna z (opakovaného) postřihování sukna.'
+- n: 2
+  text: 'Moulée – kal z brusných kamenů nožířů (směs jemných železných pilin a kamenného prachu), z něhož se se dřevem duběnek či olše vařila levná černá barva („kotlová čerň“); poškozovala vlnu, proto byla zakázána. Tanné – tříslová (hnědá) barva z dubové kůry.'

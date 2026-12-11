@@ -1,0 +1,66 @@
+id: '609'
+list: '609'
+strana: recto
+sken: 635
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    4. Item, pource que plusieurs qui ne sont pas du mestier se sont efforciés et efforcent de vendre gans à Paris sans ce qu'ils aient esté visitez par les regars dudit mestier, par quoy plusieurs gans autres que bons ont esté et sont vendus de jour en jour et plusieurs gens deçeus, est ordené que doresnavant nul qui ne soit du mestier et ait fait le serment en la Ville et banlieue de Paris, ne pourra vendre gans jusques à ce qu'ils aient esté visités par les regars du mestier; et se il est trouvé faisant le contraire, iceluy qui ce fera paiera dix solz d'amende par la manière dessusdite, et à chascune fois qu'il en sera repris; et seront les gans acquis au chamberier se il sont trouvés.
+  cs: |-
+    4. Rovněž proto, že se mnozí, kdo nejsou z řemesla {mestier}, pokoušeli a pokoušejí prodávat v Paříži rukavice, aniž by je prohlédli ohledači {regars} řečeného řemesla, takže se den co den prodávalo a prodává mnoho rukavic, které nejsou dobré, a mnoho lidí bývá oklamáno, nařizuje se, že napříště nikdo, kdo není z řemesla a nesložil přísahu ve městě Paříži a v jeho okolí {banlieue}, nesmí prodávat rukavice, dokud je neprohlédnou ohledači řemesla; a bude-li přistižen, že jedná opačně, zaplatí ten, kdo to učiní, výše řečeným způsobem pokutu {amende} deset sou {solz}, a to pokaždé, když v tom bude přistižen; a rukavice, budou-li nalezeny, propadnou komořímu {chamberier}.
+- typ: odstavec
+  de: |-
+    5. Item, que nul ne puist estre maistre du mestier en la Ville de Paris et banlieue s'il n'a esté trois ans au mestier apprenty en icelle ville et banlieue, et qu'il soit rapporté par les jurez dudit mestier qu'il soit suffisant ouvrier.
+  cs: |-
+    5. Rovněž nikdo nesmí být mistrem {maistre} řemesla ve městě Paříži a okolí, nebyl-li tři roky učněm {apprenty} v řemesle v tomto městě a okolí a neosvědčí-li přísežní {jurez} řečeného řemesla, že je dostatečně zručný řemeslník.
+- typ: odstavec
+  de: |-
+    6. Item, nuls gantier de Paris ne puet porter gans par la Ville de Paris se ce n'est à son estal et à sa maison; et qui le feroit, il seroit en l'amende dessusdite.
+  cs: |-
+    6. Rovněž žádný pařížský rukavičkář {gantier} nesmí roznášet rukavice po městě Paříži jinam než na svůj stánek {estal} a do svého domu; a kdo by tak činil, propadne výše řečené pokutě.
+- typ: odstavec
+  de: |-
+    En tesmoing de ce, nous avons fait metre à ces lettres le seel de la prevosté de Paris. Ce fu fet l'an mil trois cens cinquante sept, le XXe jour du mois de decembre(1).
+  cs: |-
+    Na svědectví toho jsme dali k tomuto listu přivěsit pečeť pařížského prévôtství. Stalo se léta tisícího třístého padesátého sedmého, dvacátého dne měsíce prosince(1).
+- typ: nadpis
+  uroven: 2
+  de: III. 1467, 24 juin.
+  cs: III. 1467, 24. června.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Louis XI confirmatives des statuts des gantiers de 1357 et y ajoutant 1 article.
+  cs: |-
+    Patentní listina {lettres patentes} Ludvíka XI., kterou se potvrzují stanovy {statuts} rukavičkářů z roku 1357 a přidává se k nim 1 článek.
+- typ: odstavec
+  de: |-
+    Arch. nat., Y 7, fol. 59. — Ordonn. des Rois de France, t. XVI, fol. 622. — Coll. Delamare, fr. 21795, fol. 133. Coll. Lamoignon, t. IV, fol. 523.
+  cs: |-
+    Arch. nat., Y 7, fol. 59. — Ordonn. des Rois de France, t. XVI, fol. 622. — Coll. Delamare, fr. 21795, fol. 133. Coll. Lamoignon, t. IV, fol. 523.
+- typ: odstavec
+  de: |-
+    Loys, par la grace de Dieu, Roy de France..... Reçeue avons l'umble supplicacion des maistres et jurez du mestier de ganterie(2)..... voulons qu'ils soient entretenuz, gardez et observez, et que lesdis supplians en joyssent et usent ainsi qu'ils en ont par cy devant joy et usé justement et raisonablement. Et de nostre plus ample grace, pour ce qu'ils Nous ont faict remonstrer que le tems et
+  cs: |-
+    Ludvík, z Boží milosti král Francie..... Obdrželi jsme pokornou prosbu mistrů a přísežných rukavičkářského řemesla {mestier de ganterie}(2)..... chceme, aby [stanovy] byly zachovávány, dodržovány a plněny a aby jich řečení prosebníci požívali a užívali tak, jak jich dosud spravedlivě a rozumně požívali a užívali. A z naší hojnější milosti, protože nám dali předložit, že v době a
+- typ: odstavec
+  de: |-
+    (1) 1371, 18 décembre. — Sentence de Hugues Aubriot ajoutant 1 article aux anciens règlements des gantiers. (Mention dans Lamoignon, t. II, fol. 468, d'après le Livre noir.)
+  cs: |-
+    (1) 1371, 18. prosince. — Rozhodnutí {sentence} Huguese Aubriota[^1], které ke starým řádům rukavičkářů přidává 1 článek. (Mention dans Lamoignon, t. II, fol. 468, d'après le Livre noir.)
+- typ: odstavec
+  de: |-
+    1426, 20 juillet. — Lettres patentes de Henri V, roi de France et d'Angleterre, sur la supplique des maîtres jurés bacheliers du métier de gantier à Paris, les autorisant à établir dans l'église des Saints-Innocents une confrérie dédiée à sainte Anne, à y faire célébrer l'office divin, «à s'assembler en lieu convenable et à élire aucuns d'eux pour le gouvernement d'icelle confrairie». (Recueil des gantiers de 1717, p. 21. — AD, XI, 19.)
+  cs: |-
+    1426, 20. července. — Patentní listina Jindřicha V.[^2], krále Francie a Anglie, vydaná na prosbu mistrů přísežných a bakalářů {maîtres jurés bacheliers} rukavičkářského řemesla v Paříži, která jim povoluje zřídit v kostele Saints-Innocents bratrstvo {confrérie} zasvěcené svaté Anně, dávat tam sloužit bohoslužby, „scházet se na vhodném místě a volit některé ze svého středu ke správě tohoto bratrstva“. (Recueil des gantiers de 1717, p. 21. — AD, XI, 19.)
+- typ: odstavec
+  de: |-
+    (2) Suit la transcription des statuts du 20 décembre 1357.
+  cs: |-
+    (2) Následuje opis stanov z 20. prosince 1357.
+poznamky:
+- n: 1
+  text: 'Hugues Aubriot (asi 1320–1391), pařížský prévôt v letech 1367–1381 za Karla V., stavitel Bastily a dalších veřejných staveb.'
+- n: 2
+  text: 'Jindřich V. Anglický zemřel roku 1422; v roce 1426 byl „králem Francie a Anglie“ jeho syn Jindřich VI. (za něhož vládl regent vévoda z Bedfordu). Údaj editora je patrně chybný, viz též s. 606, pozn. (2).'

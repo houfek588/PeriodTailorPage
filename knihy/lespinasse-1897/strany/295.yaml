@@ -1,0 +1,31 @@
+id: '295'
+list: '295'
+strana: recto
+sken: 321
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: 7. Défense de prendre un compagnon sans le congé de son maître.
+  cs: 7. Zákaz přijmout tovaryše {compagnon} bez propouštěcího listu {congé} od jeho mistra.[^1]
+- typ: odstavec
+  de: 8. Chaque maître aura un registre pour inscrire le jour d'entrée et de sortie des compagnons.
+  cs: 8. Každý mistr povede rejstřík, do něhož bude zapisovat den nástupu a odchodu tovaryšů.
+- typ: odstavec
+  de: 9. Un modèle d'enregistrement sera imprimé aux frais de la communauté.
+  cs: 9. Vzor zápisu bude vytištěn na náklady cechu {communauté}.
+- typ: odstavec
+  de: 10, 11. Les compagnons ne tiendront aucune assemblée. Ils travailleront de cinq heures du matin jusqu'à neuf heures du soir, sauf deux heures.
+  cs: 10, 11. Tovaryši nebudou konat žádná shromáždění. Budou pracovat od pěti hodin ráno do devíti hodin večer, s výjimkou dvou hodin [přestávky].
+- typ: odstavec
+  de: 12. Le salaire des ouvriers teinturiers sera fixé à 40 sols pour le travail de la journée complète. (Collection Lamoignon, t. XXXVIII, fol. 436.)
+  cs: 12. Mzda dělníků barvířů {ouvriers teinturiers} se stanoví na 40 sou {sols} za práci celého dne. (Collection Lamoignon, t. XXXVIII, fol. 436.)
+- typ: odstavec
+  de: 1749, 21 février. — Arrêt du Conseil d'État pour règlement des comptes des deniers communs et de jurande de la communauté des chapeliers. (Ibid., fol. 590.)
+  cs: 1749, 21. února. — Nález Státní rady {Conseil d'État} o vyúčtování společných peněz a peněz přísežného úřadu {jurande} cechu kloboučníků {chapeliers}. (Ibid., fol. 590.)
+- typ: odstavec
+  de: 1751, 30 avril. — Sentence homologative des prix à exiger pour les chapeaux de castor. (Ibid., t. XL, fol. 22.)
+  cs: 1751, 30. dubna. — Rozhodnutí schvalující ceny, které se smějí požadovat za bobří klobouky {chapeaux de castor}. (Ibid., t. XL, fol. 22.)
+poznamky:
+- n: 1
+  text: 'Pokračování výčtu článků usnesení kloboučníků schváleného nálezem parlamentu z 31. července 1748 (začátek na předchozí straně). Zbytek strany je v tisku prázdný; titul XVIII zde končí.'

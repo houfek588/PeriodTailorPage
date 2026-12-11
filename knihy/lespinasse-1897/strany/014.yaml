@@ -1,0 +1,42 @@
+id: '014'
+list: '14'
+strana: verso
+sken: 40
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    appelé le mestier de doreloterie, faire le pourra, pourveu que il soit souffisant à ce et que il ait fait son chef d'œuvre bien et souffisament devant les maistres du mestier, en la manière qui s'ensuit, c'est assavoir : une pièce de ruban croisetée d'or et de soie, item une pièce de ruban eschiquetée d'or et de soye, item une pièce de ruban tout blanc de soye blanche, item une pièce de franges coupponnée de trois ou quatre couleurs de soye à chappelet d'or, et sera le chappellet eschiquetté d'or et de soye, item une pièce de coustouère à lacier de soye vermeille, item une pièce de fil de lin à trois liches et à quatre filz. Et paiera d'entrée vint sols parisis au Roy et dix à la confrairie de la Conception Nostre Dame, establye par ledit mestier, et dix sols aux maistres d'iceluy mestier.
+  cs: |-
+    nazývaného řemeslem doreloterie {doreloterie}, smí tak činit, bude-li k tomu způsobilý a vykoná-li dobře a náležitě před mistry {maistres} řemesla svůj mistrovský kus {chef d'œuvre}, a to takto: kus stuhy křížkované {croisetée} zlatem a hedvábím, item kus stuhy šachovnicové {eschiquetée} ze zlata a hedvábí, item kus stuhy celé bílé z bílého hedvábí, item kus třásní dělených {coupponnée} do tří nebo čtyř barev hedvábí se zlatou hlavicí {chappelet}[^1], přičemž hlavice bude šachovnicová ze zlata a hedvábí, item kus šněrovací tkanice {coustouère à lacier} ze šarlatového hedvábí, item kus z lněné nitě na tři listy brda {liches} a čtyři nitě. A při vstupu zaplatí dvacet sou pařížských {sols parisis} králi, deset bratrstvu {confrairie} Početí Panny Marie, které řečené řemeslo založilo, a deset sou mistrům téhož řemesla.
+- typ: odstavec
+  de: |-
+    2. Item, les maistres et maistresses tenant ouvrouer dudit mestier pourront avoir ouvriers et ouvrières d'icellui mestier, gaignans argent, tant comme bon leur semblera.
+  cs: |-
+    2. Item, mistři a mistrové {maistresses}, kteří mají dílnu {ouvrouer} řečeného řemesla, smějí mít dělníky a dělnice téhož řemesla pracující za mzdu, kolik se jim zlíbí.
+- typ: odstavec
+  de: |-
+    3. Item, les maistres et maistresses d'icellui mestier pourront prendre et avoir avecques eulx et en leurs hostels jusques au nombre de trois apprentis ou apprentisses, et non plus, et à six ans de service, avecques lesquels apprentis et apprentisses ils pourront le mestier à leurs enfans procreés de leur propre corps monstrer et non à autres, sauf que, en la fin du temps du premier apprentiz ou apprentisse qui aura achevé son service et temps d'apprentissage, ils en pourront prendre un autre, par la manière que dit est. Et ou cas que aucuns d'iceulx apprentis ou apprentisses se deffuiront avant ce que ilz aient parfait leur terme et le temps d'apprentissage, bien et suffisamment, aucun dudit mestier ne les pourra tenir ny mectre en euvre, se ce n'est par le congié et licence de son maistre ou maistresse. Et qui autrement le fera, il encherra en vint sols d'amende, à appliquer moictié au Roy et moictié à la confrairie et aux maistres dudit mestier, pour chascune foiz que il sera trouvé avoir offendu contre les poins devant diz ou aucuns d'iceulx.
+  cs: |-
+    3. Item, mistři a mistrové téhož řemesla smějí přijmout a mít u sebe ve svých domech nejvýše tři učně nebo učnice {apprentis ou apprentisses}, a ne více, a to na šest let služby; vedle těchto učňů a učnic smějí řemeslu učit své vlastní, z jejich těla zplozené děti, a nikoho jiného. Teprve když skončí doba prvního učně nebo učnice, který vykoná svou službu a učební dobu {temps d'apprentissage}, smějí přijmout jiného, způsobem výše řečeným. A kdyby někteří z těchto učňů nebo učnic utekli dříve, než dobře a náležitě dokončí svou dobu a čas učení, nikdo z řečeného řemesla je nesmí držet ani zaměstnávat, leda se svolením a dovolením jejich mistra nebo mistrové. Kdo by jednal jinak, propadne pokutě {amende} dvaceti sou, která připadne napolovic králi a napolovic bratrstvu a mistrům řečeného řemesla, a to za každý případ, kdy se zjistí, že se provinil proti výše řečeným bodům nebo některému z nich.
+- typ: odstavec
+  de: |-
+    4. Item, les fils et les filles desdiz maistres et maistresses pourront lever et tenir ledit mestier franchement, sanz le achecter ne paier pour ce aucune entrée ou redevance au Roy, à la confrairie ne aux maistres dudit mestier, pourveu que ils soient souffisans oudit mestier et qu'ils aient fait leur chief d'œuvre bien et suffisaument, par la manière que dit est.
+  cs: |-
+    4. Item, synové a dcery řečených mistrů a mistrových smějí řečené řemeslo založit a provozovat bezplatně, aniž by je kupovali nebo za ně platili jakékoli vstupné či poplatek králi, bratrstvu nebo mistrům řečeného řemesla, pokud jsou v řečeném řemesle způsobilí a vykonali dobře a náležitě svůj mistrovský kus způsobem výše řečeným.
+- typ: odstavec
+  de: |-
+    5. Item, iceulx enfans ne pourront tenir aucuns apprentis ou apprentisses tant qu'ils soient en subjeccion de père et de mère, sur paine de soixante sols parisis d'amende, à appliquer moictié au Roy et moictié à la confrairie et aux jurez dudit mestier.
+  cs: |-
+    5. Item, tyto děti nesmějí mít žádné učně ani učnice, dokud jsou v moci otce a matky, pod pokutou šedesáti sou pařížských, která připadne napolovic králi a napolovic bratrstvu a přísežným {jurez} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    6. Item, que tous ceulx et icelles qui vouldront ouvrer dudit mestier et qui auront esté apprentis ou apprentisses en icellui, après leur terme et temps d'apprentissage fini, seront tenuz de ouvrer à façon, c'est assavoir : que les maistres et maistresses dudit mestier leur bailleront à ouvrer jusques à ce que ils aient fait
+  cs: |-
+    6. Item, všichni, muži i ženy, kteří budou chtít pracovat v řečeném řemesle a kteří v něm byli učni nebo učnicemi, budou po skončení své učební doby povinni pracovat ve mzdě {à façon}, totiž tak, že jim mistři a mistrové řečeného řemesla budou dávat práci, dokud nevykonají
+poznamky:
+- n: 1
+  text: |-
+    Chappelet (chapelet) – doslova „věneček“; zde patrně tkaná hlavice (horní pruh) třásní, z níž třásně visí. Podle předpisu má být šachovnicově vzorovaná zlatem a hedvábím.

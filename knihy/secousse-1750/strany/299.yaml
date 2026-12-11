@@ -1,0 +1,89 @@
+id: '299'
+list: '299'
+strana: recto
+sken: 324
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    (4) Item. Chacun qui levra ledit mestier, paiera au Roy nostre S. vint Soulz pour sa ᵃ hanse dudit mestier, & aus Gardes, cinq Soulz pour leur peine & travail d'avoir examiné ledit Maistre & rapporté à justice sa souffisance; excepté les filz de Maistre qui ne paieront que demie ᵇ hanlse au Roy, & deux Solx six Deniers aux Gardes.
+  cs: |-
+    (4) Item. Každý, kdo začne řečené řemeslo {mestier} samostatně provozovat, zaplatí králi, našemu pánu, dvacet sou {Soulz} jako svou ᵃ hansu {hanse} za řečené řemeslo a strážcům {Gardes} pět sou za jejich námahu a práci s vyzkoušením řečeného mistra {Maistre} a s podáním zprávy soudu o jeho způsobilosti; vyjma syny mistrů, kteří zaplatí králi jen poloviční ᵇ hansu a strážcům dva sou a šest denárů {Deniers}.
+- typ: odstavec
+  de: |-
+    (5) Item. Que aucun demourant en ladicte Ville & Banlieue de Rouen, ou dehors, ne pourra ou devra ouvrer dudit mestier en la dicte Ville & Banlieue, jusques à ce qu'il aura fait le Serement devant Justice, de faire bonne euvre loyal & de garder ceste présente Ordonnance; & ne pourra ou devra aucun Maistre dudit mestier, mettre en œuvre Aprentif ou Ouvrier, jusques à ce qu'il aura fait ledit Serement, sur peine de dix Solz d'Amende au Roy nostre S. & deux Solz VI. Deniers aux Gardes, que paiera le Maistre qui aura mis en œuvre ledit Apprentif ou Ouvrier.
+  cs: |-
+    (5) Item. Nikdo, kdo bydlí v řečeném městě Rouenu a jeho předměstském okrsku {Banlieue} nebo mimo ně, nesmí ani nemá v řečeném městě a okrsku pracovat v řečeném řemesle, dokud nesloží před soudem přísahu, že bude dělat dobrou a poctivou práci a zachovávat toto nařízení {Ordonnance}; a žádný mistr řečeného řemesla nesmí ani nemá zaměstnat učně {Aprentif} nebo řemeslníka {Ouvrier}, dokud ten řečenou přísahu nesloží, pod pokutou {Amende} deseti sou pro krále, našeho pána, a dvou sou a šesti denárů pro strážce, kterou zaplatí mistr, jenž řečeného učně nebo řemeslníka zaměstnal.
+- typ: odstavec
+  de: |-
+    (6) Item. Que doresenavant aucun ne pourra ou devra lichier fors de blanc estaim sans sain & aux lames qui sont du ᶜ Boujon ordonné oudit mestier, & pourra avoir sa lame refachon jusques à la moitié de ce qu'il vouldra sans coulleur, & qui sera doresenavant trouvé faisant le contraire, paiera pour chacune fois qu'il sera trouvé, dix Solz d'Amende dont le Roy aura les deux pars, & les Gardes dudit mestier le tiers, & se aucun prent œuvre à faire & fait monter son œuvre à sa lame, il pourra parfaire son œuvre en mettant à sa lame amendement par le congié des Gardes.
+  cs: |-
+    (6) Item. Napříště nikdo nesmí ani nemá navádět [osnovu] {lichier}[^1] jinak než bílou česanou přízí {estaim} bez tuku {sain}, a to do paprsků {lames}, které odpovídají ᶜ míře {Boujon} předepsané v řečeném řemesle; a smí si dát svůj paprsek upravit {refachon} až o polovinu toho, co bude chtít, bez podvodu {sans coulleur}; kdo bude napříště přistižen, že činí opak, zaplatí za každý případ, kdy bude přistižen, deset sou pokuty, z níž král dostane dvě třetiny {deux pars} a strážci řečeného řemesla třetinu {tiers}. A jestliže někdo přijme práci a navede ji do svého paprsku, smí ji dokončit, když se svolením strážců svůj paprsek opraví.
+- typ: odstavec
+  de: |-
+    (7) Item. Nul ne pourra ou devra ouvrer dudit mestier, de nuit, mais seulement de la lueur du jour, sur peine de dix Solz d'Amende pour chacune fois qu'il y sera trouvé, dont le Roy nostre S. aura les deux pars, & les Gardes dudit mestier, le tiers.
+  cs: |-
+    (7) Item. Nikdo nesmí ani nemá pracovat v řečeném řemesle v noci, nýbrž jen za denního světla, pod pokutou deseti sou za každý případ, kdy při tom bude přistižen, z níž král, náš pán, dostane dvě třetiny a strážci řečeného řemesla třetinu.
+- typ: odstavec
+  de: |-
+    (8) Item. Se aucun Maistre dudit mestier est trouvé faisant ou avoir fait toilles ou (b) doubliers trop estrois à mesurer au Boujon de Rouen, il l'amendera de dix Solz Tournois pour chacune fois quil y sera trouvé, dont le Roy nostre S. aura les deux pars, & les Gardes dudit mestier, le tiers; & se ledit ouvrage estoit trouvé faisant ou avoir ᵈ fait par un Ouvrier ou Apprentis dudit mestier, sans le congié du Maistre, l'Ouvrier ou Apprentis paiera ladicte Amende de dix Solz, dont le Roy aura les deux pars, & les Gardes le tiers.
+  cs: |-
+    (8) Item. Bude-li některý mistr řečeného řemesla přistižen, že dělá nebo udělal plátna {toilles} nebo (b) ubrousky {doubliers} příliš úzké podle měření rouenskou mírou {Boujon}, zaplatí za to pokutu deseti sou tourských za každý případ, kdy při tom bude přistižen, z níž král, náš pán, dostane dvě třetiny a strážci řečeného řemesla třetinu; a bude-li shledáno, že takový výrobek dělá nebo ᵈ udělal řemeslník nebo učeň řečeného řemesla bez svolení mistra, zaplatí řečenou pokutu deseti sou řemeslník nebo učeň, a král z ní dostane dvě třetiny a strážci třetinu.
+- typ: odstavec
+  de: |-
+    (9) Item. Que nul Maistre dudit mestier ne pourra ou devra avoir que un Apprentis, lequel Apprentis sera tenus servir d'icellui mestier, trois ans avant quil puisse avoir acquis ledit mestier, ne lever ycellui mestier comme Maistre d'icellui; sauf qu'il pourra bien avoir un filz de Maistre avec ledit Apprentis, pour ouvrer dudit mestier, & le servir bien & deuement.
+  cs: |-
+    (9) Item. Žádný mistr řečeného řemesla nesmí ani nemá mít víc než jednoho učně {Apprentis}; ten učeň bude povinen sloužit v tomto řemesle tři roky, než bude moci řečené řemeslo získat nebo je samostatně provozovat jako jeho mistr; vyjma to, že mistr smí mít vedle řečeného učně ještě syna některého mistra, aby pracoval v řečeném řemesle a sloužil mu dobře a řádně.
+- typ: odstavec
+  de: |-
+    (10) Item. Se un Apprentis se départ du service de son Maistre avant les trois ans accomplis, ledit Maistre pourra prendre un autre Aprentis ou cas que le premier Aprentis vouldra renoncier au mestier.
+  cs: |-
+    (10) Item. Odejde-li učeň ze služby svého mistra před uplynutím tří let, smí si řečený mistr vzít jiného učně v tom případě, že se první učeň bude chtít řemesla vzdát.
+- typ: odstavec
+  de: |-
+    (11) Item. Se aucun enfant filz de Maistre demouroit orfelin, & il vouloit aprendre ledit mestier, lui estant en aage souffisant de ycellui apprendre, ceulx dudit mestier lui seront tenus faire aprendre ledit mestier à leurs despens.
+  cs: |-
+    (11) Item. Zůstane-li některé dítě, syn mistra, sirotkem a bude se chtít řečenému řemeslu vyučit, až bude v dostatečném věku, aby se mu učil, budou ti z řečeného řemesla povinni dát ho řečenému řemeslu vyučit na vlastní náklady.
+- typ: odstavec
+  de: |-
+    (12) Item. Se aucun est trouvé ou repris d'avoir porté en gage ou vendu fil cheannes de fil de ᵉ toilles, touailles, doubliers ou autres choses appartenantes audit mestier, ᶠ qu'il lui aient été baillées à faire, il sera banny d'ouvrer dudit mestier en ladicte Ville & Banlieue, an & jour; & au surplus à l'Ordonnance de Justice; & se aprez l'an & le jour passé, il ᵍ vint requerre à Justice & aux Gardes dudit mestier, qu'il soit receu à ouvrer dudit mestier, il y sera receu & renouvellera son serement, & paiera pleine hanse au Roy & aux Gardes dudit mestier, comme s'il venist comme Maistre de nouvel audit mestier.
+  cs: |-
+    (12) Item. Bude-li někdo přistižen nebo usvědčen, že dal do zástavy nebo prodal nit [či] osnovy {cheannes} z nití na ᵉ plátna, ručníky {touailles}, ubrousky nebo jiné věci příslušející k řečenému řemeslu, ᶠ které mu byly svěřeny ke zhotovení, bude mu na rok a den zakázáno pracovat v řečeném řemesle v řečeném městě a okrsku, a dále [bude potrestán] podle rozhodnutí soudu; a jestliže po uplynutí roku a dne ᵍ přijde a požádá soud a strážce řečeného řemesla, aby byl znovu připuštěn k práci v řečeném řemesle, bude připuštěn, obnoví svou přísahu a zaplatí králi a strážcům řečeného řemesla plnou hansu, jako by do řečeného řemesla přicházel nově jako mistr.
+- typ: odstavec
+  de: (13) Item. Aucun dudit mestier ne pourra ou devra entreprendre à faire aucune
+  cs: (13) Item. Nikdo z řečeného řemesla nesmí ani nemá převzít k dokončení {entreprendre à faire} žádný
+- typ: odstavec
+  de: ᵃ Voy. le 7.ᵉ Vol. de ce Rec. p. 117. Note (c)
+  cs: ᵃ Viz 7. svazek této sbírky, s. 117, pozn. (c) [hanse].
+- typ: odstavec
+  de: ᵇ corr. hanse comme ci-dessus.
+  cs: ᵇ oprav na „hanse“ jako výše [hanlse].
+- typ: odstavec
+  de: ᶜ Voy. les Tables des mat. des Vol. de ce Rec. au mot Boujon & Boujonneurs.
+  cs: ᶜ Viz rejstříky svazků této sbírky pod hesly Boujon a Boujonneurs.
+- typ: odstavec
+  de: ᵈ supp. esté.
+  cs: ᵈ doplň „esté“ [avoir fait].
+- typ: odstavec
+  de: ᵉ Voy. ci-dessus Note (b)
+  cs: ᵉ Viz výše poznámku (b) [toilles].
+- typ: odstavec
+  de: ᶠ qui.
+  cs: ᶠ které [qu'il].
+- typ: odstavec
+  de: ᵍ corr. vient.
+  cs: ᵍ oprav na „vient“ [vint].
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: |-
+    (b) Doubliers.] Suiv. le Trésor de Borel aux mots Doublieres & Touaillons, ils signifient des Serviettes; peut-être Toilles avoit-il la même signification. On lit ci-dessous dans l'art. 12.... de Toilles, Touailles, Doubliers.
+  cs: |-
+    (b) Doubliers.] Podle Trésor de Borel u hesel „Doublieres“ a „Touaillons“ znamenají ubrousky; snad mělo stejný význam i slovo „Toilles“. Níže v čl. 12 se čte: … „de Toilles, Touailles, Doubliers“.
+poznamky:
+- n: 1
+  text: |-
+    Článek obsahuje tkalcovské výrazy, jež editor nenašel ve slovnících (viz jeho poznámku na s. 297); překlad je proto jen pravděpodobný. „Lichier“ souvisí nejspíš s „lice/lisse“ (nitěnka), tj. navádění osnovy do nitěnek; „estaim“ je dlouhá česaná příze, „sain“ tuk (sádlo), „lame“ paprsek nebo listové brdo, jehož hustota určovala šíři a dostavu plátna; „Boujon“ byla úřední rouenská míra (měřidlo) šíře látek, podle níž je měřili a značili úředníci „boujonneurs“. „Refachon“ = předělání, úprava; „sans coulleur“ = bez záminky, bez podvodu.

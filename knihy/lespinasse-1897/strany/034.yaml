@@ -1,0 +1,75 @@
+id: '034'
+list: '34'
+strana: verso
+sken: 60
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    d'advertir ledit maistre ung mois devant que de s'en aller, sur peine audit compaignon d'ung escu d'amende applicable comme dessus.
+  cs: |-
+    musí řečeného mistra upozornit měsíc předtím, než odejde, pod pokutou {amende} jednoho écu {escu} pro řečeného tovaryše, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    23. Item, que aucun maistre dudit mestier ne pourra substraire compaignon d'aultruy sans prealablement sçavoir si ledit compagnon a contenté sondit maistre, sur peine de ung escu d'amende applicable comme dessus; et aussy ledit compaignon ne pourra donner faulx à entendre au maistre où il yra demander de la besongne, sur peine de pareille somme applicable comme dessus.
+  cs: |-
+    23. Dále, že žádný mistr řečeného řemesla nesmí přetáhnout cizího tovaryše {compaignon}, aniž by se předem přesvědčil, zda řečený tovaryš svého mistra uspokojil, pod pokutou jednoho écu, rozdělenou jako výše; a rovněž řečený tovaryš nesmí uvést v omyl mistra, u něhož se bude ucházet o práci, pod pokutou stejné částky, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    24. Item, que les ouvraiges dudit mestier, de quelque sorte qu'ils soient, tant larges qu'estroicts, qu'ils font ou feront et distribueront en ladicte Ville, cité, faulxbours et banlieue de Paris, seront bons, loyaulx et non fardez ne fourrez, assavoir de fil, de layne ny cotton, ains de bonnes estoffes, tant en ung endroict que en l'autre, et toutesfois pourront y employer toutes estoffes provenans de la soye; aultrement lesdits ouvraiges seront bruslez comme faulx et les contrevenans condemnez en ung escu d'amende applicable comme dessus.
+  cs: |-
+    24. Dále, že výrobky řečeného řemesla, ať jsou jakéhokoli druhu, široké či úzké, které dělají nebo budou dělat a prodávat v řečeném Městě, Cité, předměstích a okolí Paříže, budou dobré a poctivé, nebudou přikrášlované ani vycpávané {fardez ne fourrez}, totiž nití, vlnou ani bavlnou, nýbrž z dobrých materiálů {estoffes}, a to na jedné straně stejně jako na druhé; smějí však do nich použít všechny materiály pocházející z hedvábí; jinak budou řečené výrobky spáleny jako falešné a provinilci odsouzeni k pokutě jednoho écu, rozdělené jako výše.
+- typ: odstavec
+  de: |-
+    25. Item, pourront faire velours, satin, damas et taffetas, drap d'or et d'argent fin, plains, frizez et figurez de toutes façons.
+  cs: |-
+    25. Dále, smějí dělat samet {velours}, atlas {satin}, damašek {damas} a taft {taffetas}, zlatohlav a stříbrohlav {drap d'or et d'argent} z ryzího kovu, hladké, kadeřavé {frizez} i vzorované všemi způsoby.
+- typ: odstavec
+  de: |-
+    26. Item, toutes gazes de soye enrichies d'or et d'argent, crespes aussy enrichis d'or et d'argent, lamés et tocqués d'or et d'argent fin.
+  cs: |-
+    26. Dále, všechny hedvábné gázy {gazes} zdobené zlatem a stříbrem, rovněž krepy {crespes} zdobené zlatem a stříbrem, protkávané plíškem {lamés} a lehce zlacené {tocqués} ryzím zlatem a stříbrem.
+- typ: odstavec
+  de: |-
+    27. Item, toutes sortes de satin et taffetas barrez enrichis d'or et d'argent fin et de soye se pourront emboutir et eslever bien et deuement par tresmes, à la navette par son envers, sçavoir est de fil layne et cotton et à descouvert.
+  cs: |-
+    27. Dále, všechny druhy pruhovaného {barrez} atlasu a taftu, zdobeného ryzím zlatem a stříbrem a hedvábím, se smějí řádně a náležitě vycpávat a vyvyšovat {emboutir et eslever} útky {tresmes}, člunkem po rubu, totiž nití, vlnou a bavlnou, a nekrytě {à descouvert}.[^1]
+- typ: odstavec
+  de: |-
+    28. Item, toutes sortes d'ouvraiges et toilles de soye ou demye soye se pourront barer, brocher et enrichir d'or et d'argent fin ou de soye, et aussy emboutir et eslever de la mesme façon que dessus.
+  cs: |-
+    28. Dále, všechny druhy hedvábných nebo polohedvábných výrobků a pláten {toilles} se smějí pruhovat, brokátovat {brocher} a zdobit ryzím zlatem a stříbrem nebo hedvábím a také vycpávat a vyvyšovat týmž způsobem jako výše.
+- typ: odstavec
+  de: |-
+    29. Item, se pourront faire toutes sortes de toilles d'argent faulx, plaines et figurées de toutes façons, qui seront touteffois marquées de lizières differentes, affin que l'on puisse discerner et congnoistre l'or et l'argent fin d'avec le faulx.
+  cs: |-
+    29. Dále, smějí se dělat všechny druhy pláten z nepravého stříbra, hladkých i vzorovaných všemi způsoby, která však budou označena odlišnými okraji {lizières}, aby bylo možné rozeznat a poznat ryzí zlato a stříbro od nepravého.
+- typ: odstavec
+  de: |-
+    30. Item, satins, serges, camelots, burails plains et figurez, de toutes sortes de façons, qui se font et pourront faire cy après tresmées de fil, layne ou coton, lesquels ouvrages seront bonnes et loyalles et bien garnies de soye, tant à la petite que grande navette, haulte et basse lisse, rubans, tissus, passemens; et feront tous les ouvrages marquez comme faux de lizières differentes, à celle fin que les achepteurs les puissent congnoistre.
+  cs: |-
+    30. Dále, atlasy, serže {serges}, kameloty {camelots} a buraily {burails},[^2] hladké i vzorované, všech druhů a způsobů, které se dělají a budou moci dělat, s útkem z nití, vlny nebo bavlny; tyto výrobky budou dobré a poctivé a dobře opatřené hedvábím, ať se tkají malým, či velkým člunkem {navette}, na stavu vysokého i nízkého brda {haulte et basse lisse}, [ať jde o] stuhy {rubans}, pásky {tissus}, či pasamány {passemens}; a všechny takové výrobky označí jako nepravé odlišnými okraji, aby je kupci mohli poznat.
+- typ: odstavec
+  de: |-
+    31. Item, se pourront faire trippe de velours à poil de soye sur chesne de fil, et autre trippe de velours comme à poil de sayette et chesne aussy de fil.
+  cs: |-
+    31. Dále, smějí se dělat tripové samety {trippe de velours}[^3] s hedvábným vlasem na osnově z nití a jiné tripové samety, například s vlasem ze sajety {sayette} a rovněž s osnovou z nití.
+- typ: odstavec
+  de: |-
+    32. Item, que toutes sortes d'ouvraiges servans à faire tapis, ciels, rideaulx, pavillons et autres ameublemens, se pourront faire avec chesnes tant de soye, fil, layne que de coton, lesquels ouvraiges seront marqués comme dessus.
+  cs: |-
+    32. Dále, že všechny druhy výrobků, z nichž se zhotovují koberce {tapis}, nebesa {ciels}, závěsy {rideaulx}, baldachýny {pavillons} a jiné bytové zařízení {ameublemens}, se smějí dělat s osnovami {chesnes} jak z hedvábí, nití, vlny, tak z bavlny; tyto výrobky budou označeny jako výše.
+- typ: odstavec
+  de: |-
+    33. Item, se pourront faire toutes sortes de bons bazins, fustaines plaines frizées, figurées avec chesnes de fil tresmées de sayette ou coton.
+  cs: |-
+    33. Dále, smějí se dělat všechny druhy dobrých bazinů {bazins} a barchetů {fustaines}, hladkých, kadeřavých i vzorovaných, s osnovami z nití a útkem ze sajety nebo bavlny.
+poznamky:
+- n: 1
+  text: 'Emboutir et eslever par tresmes – vytvářet na látce plastický, vyvýšený vzor pomocí výplňových útků vedených člunkem po rubu tkaniny; výplňové útky smějí být z levnějšího materiálu (lněné nitě, vlny, bavlny). Smysl slov „à descouvert“ (nekrytě, viditelně) není zcela jasný; patrně znamená, že výplň nesmí být zakrývána a vydávána za hedvábí.'
+- n: 2
+  text: 'Burail (bourail) – lehká, tenká látka z hedvábí, floretu nebo vlny, často s hedvábnou osnovou a vlněným útkem, podobná kamelotu.'
+- n: 3
+  text: 'Tripe de velours – levnější „samet“ s vlasem z vlny nebo sajety (případně hedvábí) na lněné nebo konopné osnově, používaný hlavně na čalounění a nábytek; obdoba pozdějšího plyše.'

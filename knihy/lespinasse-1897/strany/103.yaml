@@ -1,0 +1,51 @@
+id: '103'
+list: '103'
+strana: recto
+sken: 129
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: IV. 1467, 24 juin.
+  cs: IV. 1467, 24. června.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Louis XI confirmant les statuts des foulons de 1443 et y ajoutant 5 articles.
+  cs: |-
+    Patentní listina {Lettres patentes} Ludvíka XI., kterou se potvrzují stanovy {statuts} valchářů {foulons} z roku 1443 a připojuje se k nim 5 článků.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre jaune petit, Y. 5, fol. 121. — Bannières, 1ᵉʳ vol., Y 7, fol. 20. Coll. Lamoignon, t. IV, fol. 501. — Coll. Delamare, fr. 21794, fol. 226. Ordonn. des Rois de France, t. XVI, p. 586.
+  cs: |-
+    Arch. nat., Livre jaune petit, Y. 5, fol. 121. — Bannières, 1ᵉʳ vol., Y 7, fol. 20. Coll. Lamoignon, t. IV, fol. 501. — Coll. Delamare, fr. 21794, fol. 226. Ordonn. des Rois de France, t. XVI, p. 586.
+- typ: odstavec
+  de: |-
+    Loys, par la grace de Dieu, Roy de France (1)..... Et en oultre dient ledits supplians que leurs dites ordonnances et statuz anciens ne sont pas assez amples et que, depuis le temps qu'elles furent faites et establies, plusieurs choses se sont muées et changées dudit mestier, par lesquelles il n'est si requis ne de si grant prouffit qu'il souloit estre, pourquoy leur est besoing, tant pour le prouffit de la communaulté dudit mestier que pour le bien de la drapperie et du commun peuple, restraindre en aucunes parties leurs diz statuz et les eslargir en aucuns autres poins, autrement ils ne sauroient bonnement vivre ne eulx entretenir oudit mestier. Nous, ce consideré, statuons et declairons, affin que lesdits supplians puissent mieux emploier leur temps et assouvir d'une venue leur ouvraige et par ce moien avoir et gaigner leurs vies (2) :
+  cs: |-
+    Ludvík, z Boží milosti král Francie (1)… A dále řečení prosebníci uvádějí, že jejich řečená stará nařízení {ordonnances} a stanovy {statuz} nejsou dost obsáhlé a že od doby, kdy byly vydány a zavedeny, se v řečeném řemesle {mestier} mnohé věci proměnily a změnily, takže už není tolik žádané ani tak výnosné, jako bývalo; proto potřebují, jak pro prospěch pospolitosti {communaulté} řečeného řemesla, tak pro dobro soukenictví {drapperie} a obecného lidu, v některých částech své řečené stanovy zúžit a v jiných bodech rozšířit, jinak by nemohli řádně žít ani se v řečeném řemesle uživit. Uvážíce to, ustanovujeme a prohlašujeme, aby řečení prosebníci mohli lépe využít svůj čas, dokončit svou práci najednou a tím se uživit a vydělat si na živobytí (2):
+- typ: odstavec
+  de: |-
+    5. Et pour ce qu'ils Nous ont faict remonstrer que par leursdites anciennes ordonnances et statuz les diz supplians ont plaine visitation sur les laines qu'ils mectent en euvre..... avons declairé et declairons que lesdiz peigneurs, cardeurs et arçonneurs n'auront quelque visitation et ne prendront les droiz de leur confrarie, dont mention est faite en leurs lettres, fors seulement sur ceulx qui ouvreront et besongneront desditz trois mestiers, en tenant leur ouvrouer à part et en leurs hostels et domicilles seulement, et non pas sur lesdiz supplians, ne sur ceulx qui sont comprins soubz leur bannière, mais seront et demoureront iceulx supplians en leurs libertez, franchises et statuz, et en joyront ainsy qu'ils ont par cy devant fait et accoustumé de faire d'ancienneté..... Donné à Chartres le XXIIIᵉ jour de juing, l'an de grace mil quatre cent soixante sept et de nostre regne le sixiesme.
+  cs: |-
+    5. A protože nám dali předložit, že podle svých řečených starých nařízení a stanov mají řečení prosebníci plné právo prohlídky {visitation} vlny, kterou zpracovávají…, prohlásili jsme a prohlašujeme, že řečení česači {peigneurs}, mykači {cardeurs} a lukaři {arçonneurs}[^1] nebudou mít žádné právo prohlídky a nebudou vybírat poplatky pro své bratrstvo {confrarie}, o nichž se mluví v jejich listech, leda jen od těch, kdo pracují a konají práci v řečených třech řemeslech a mají vlastní dílnu {ouvrouer} jen ve svých domech a obydlích, a nikoli od řečených prosebníků ani od těch, kdo patří pod jejich korouhev {bannière}; ti prosebníci budou a zůstanou při svých svobodách, výsadách {franchises} a stanovách a budou jich užívat tak, jak to dosud činili a odedávna bývali zvyklí… Dáno v Chartres dne 23. června léta Páně tisíc čtyři sta šedesát sedm a našeho panování šestého[^2].
+- typ: odstavec
+  de: (1) Suit la transcription des lettres de 1443.
+  cs: (1) Následuje opis listiny z roku 1443.
+- typ: odstavec
+  de: (2) 1. Ils pourront travailler à toute heure et à leur gré.
+  cs: (2) 1. Smějí pracovat v kteroukoli hodinu a podle své vůle.
+- typ: odstavec
+  de: 2. Aucun ne pourra prendre des draps à fouler s'il n'est reçu maître, à peine de 60 sols d'amende.
+  cs: 2. Nikdo nesmí přijímat sukna k valchování, není-li přijat za mistra {maître}, pod pokutou {amende} 60 sou.
+- typ: odstavec
+  de: 3. Les jurés tisserands ne pourront visiter les foulons que pour le fait de tisserand et non pour le foulage.
+  cs: 3. Přísežní tkalci {jurés tisserands} smějí u valchářů provádět prohlídku jen co do tkalcovské práce, nikoli co do valchování.
+- typ: odstavec
+  de: 4. Deux apprentis par atelier et pour un service de trois ans.
+  cs: 4. Dva učni {apprentis} na dílnu, a to na tříletou službu.
+poznamky:
+- n: 1
+  text: 'Arçonneur – lukař, dělník, který vlnu (nebo srst) načechrával a čistil kmitající strunou lučce (arçon); spolu s česači a mykači tvořil skupinu přípravných vlnařských řemesel.'
+- n: 2
+  text: 'Text listiny uvádí 23. června („XXIIIᵉ jour de juing“), kdežto editorův nadpis 24. června; rozpor je v tisku.'

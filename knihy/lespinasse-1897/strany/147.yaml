@@ -1,0 +1,66 @@
+id: '147'
+list: '147'
+strana: recto
+sken: 173
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    quatre du vendeur et troys de l'acheteur. Et pour ce fu et a esté ordené, de si longtemps qu'il n'est memoire du contraire, que aucuns ne vendent draps à detail èsdites halles d'en haut de Paris, fors tant seulement ès halles ordonnées d'ancienneté à ce, pour la conservation de nostre droit royal et des libertez et franchises que lesdits marchans drappiers et les autres de Paris ont et doivent avoir, en ladicte halle, plus que les forains; que ès halles du commun ne en autres ne soyent venduz aucuns draps à detail, excepté tant seulement ès halles et lieux qui sont ordonnez et acoustumez de vendre à detail anciennement.
+  cs: |-
+    čtyři od prodávajícího a tři od kupujícího. A proto bylo a jest nařízeno, a to odedávna, takže nikdo nepamatuje opak, aby nikdo neprodával sukna {draps} v drobném {à detail} v řečených horních tržnicích {halles d'en haut} Paříže, leda jen v tržnicích k tomu odedávna určených, k zachování našeho královského práva a svobod a výsad, které řečení kupci soukeníci {marchans drappiers} a ostatní Pařížané v řečené tržnici mají a mít mají oproti přespolním {forains}; a aby se v obecných tržnicích {halles du commun} ani v jiných neprodávala žádná sukna v drobném, vyjma jen tržnice a místa, která jsou odedávna určena a obvyklá k drobnému prodeji.
+- typ: odstavec
+  de: |-
+    15. Item, que aucun ne coppe d'un drap entier, èsdictes halles d'en haut, moins de la moitié, et que ce soit à cellui qui aura acheté le pareil entier paravant, pour eschever (1) la perte de nostre droit.
+  cs: |-
+    15. Item, ať nikdo v řečených horních tržnicích neustřihne z celého sukna méně než polovinu, a to jen tomu, kdo předtím koupil celé sukno téhož druhu, aby se zabránilo (1) ztrátě našeho práva.
+- typ: odstavec
+  de: |-
+    16. Item, que aucuns ne face le contraire de ces deux articles dessusdiz, sur peine de perdre le drap qui sera vendu et coppé tant seulement, qui ainsi le copperoit ou venderoit à detail (2), moitié à applicquer à nous et l'autre moitié à ladite confrarie.
+  cs: |-
+    16. Item, ať nikdo nejedná proti těmto dvěma výše řečeným článkům {articles}, pod pokutou ztráty toliko sukna, které bude prodáno a ustřiženo, pro toho, kdo by je takto stříhal nebo prodával v drobném (2); polovina připadne nám a druhá polovina řečenému bratrstvu {confrarie}.
+- typ: odstavec
+  de: |-
+    17. Item, que aucuns ne vendent drap, de quelques pais qu'ilz soyent, èsdictes halles d'en hault, se ilz n'ont leur ancienne moison ou au moins demy drap à deux chiefz, et sur les peines dessusdites à applicquer comme dessus.
+  cs: |-
+    17. Item, ať nikdo v řečených horních tržnicích neprodává sukna, z jaké země by byla, nemají-li svou starou míru {moison}, anebo aspoň [nejde-li o] poloviční sukno {demy drap} se dvěma konci {chiefz}[^1], pod výše řečenými pokutami, jež připadnou jako výše.
+- typ: odstavec
+  de: |-
+    18. Item, que aucuns marchans forains ne puissent acheter draps l'un de l'autre en halle, pour revendre en ladite halle ne ès foires aussi pour revendre en icelles foires, sur peine comme dessus.
+  cs: |-
+    18. Item, ať žádní přespolní kupci {marchans forains} nesmějí kupovat sukna jeden od druhého v tržnici, aby je v řečené tržnici dále prodávali, ani na jarmarcích {foires}, aby je na týchž jarmarcích dále prodávali, pod pokutou jako výše.
+- typ: odstavec
+  de: |-
+    19. Item, que nuls quelz qu'ilz soyent, de quelconque condicion qu'il soit, ne puisse vendre en chambre ne ailleurs, se ce n'est ès lieux acoustumez, sur peine comme dessus, car, parce que l'en y a vendu trop lonctemps, nostre droit y a esté perdu et recelé, et les halles descheues et descheent chascun jour.
+  cs: |-
+    19. Item, ať nikdo, ať je kdokoli a jakéhokoli postavení, nesmí prodávat v soukromé světnici {en chambre} ani jinde než na obvyklých místech, pod pokutou jako výše; neboť tím, že se tam po příliš dlouhou dobu prodávalo, naše právo tam bylo ztraceno a zatajováno a tržnice upadly a den ze dne upadají.
+- typ: odstavec
+  de: |-
+    20. Item, que nul couratier ne autres ne achatent aux lieux deffenduz, si comme dessus est dit, sur peine d'un marc d'argent fin comme dessus.
+  cs: |-
+    20. Item, ať žádný dohodce {couratier} ani jiní nenakupují na zakázaných místech, jak je výše řečeno, pod pokutou jedné hřivny ryzího stříbra {marc d'argent fin} jako výše.
+- typ: odstavec
+  de: |-
+    21. Item, se aucuns drappiers ou foulons sont venuz à Paris, qu'il ne puissent vendre leur draps en gros en la Ville de Paris, fors tant seulement ez halles d'en haut acoustumées à ce faire, se ilz ne lievent estal de drapperie comme habitans de Paris, pour y garder nostre droit et y garder les poins dessus diz, et sur peine de perdre les denrées, et moitié comme dessus.
+  cs: |-
+    21. Item, přijdou-li do Paříže nějací soukeníci {drappiers} nebo valcháři {foulons}, ať nesmějí prodávat svá sukna ve velkém v městě Paříži jinde než jen v horních tržnicích, kde je to obvyklé, nezřídí-li si soukenický krám {estal de drapperie} jako obyvatelé Paříže; to proto, aby tam bylo zachováno naše právo a dodržovány výše řečené body, a to pod pokutou ztráty zboží, jež připadne napolovic jako výše.
+- typ: odstavec
+  de: |-
+    22. Item, que les drappiers qui font ou font faire draps à Paris, et qui mectent en halle de Biauvaiz, ne puissent vendre leurs draps ne achater autres draps, pour revendre à detail en ladite halle ne ailleurs en la Ville de Paris, autrement que ont fait leurs predecesseurs d'ancienneté, pour la coustume de nostre droit royal.
+  cs: |-
+    22. Item, ať soukeníci, kteří v Paříži vyrábějí nebo dávají vyrábět sukna a dávají je do beauvaiské tržnice[^2], nesmějí prodávat svá sukna ani kupovat jiná sukna k dalšímu drobnému prodeji v řečené tržnici ani jinde v městě Paříži jinak, než jak to odedávna činili jejich předchůdci, kvůli zvyklosti našeho královského práva.
+- typ: odstavec
+  de: (1) Eschever, eschiver, éviter.
+  cs: (1) Eschever, eschiver = vyhnout se, zabránit.
+- typ: odstavec
+  de: |-
+    (2) Il n'y a pas d'amende. Le drap saisi est vendu au compte du fisc et de la confrérie.
+  cs: |-
+    (2) Pokuta se neukládá. Zabavené sukno se prodá na účet královské pokladny a bratrstva.
+poznamky:
+- n: 1
+  text: Moison – stanovená velikost (délka a šíře) kusu sukna podle místa výroby. Poloviční sukno „se dvěma konci“ je neporušená polovina kusu, která má na obou koncích původní značené konce (chiefs), tedy nebyla rozstříhána.
+- n: 2
+  text: Halle de Beauvais (Biauvaiz) – jedna ze síní pařížských Halles, původně vyhrazená soukeníkům z Beauvais; podle stanov z roku 1407 (čl. 11) v jejím sousedství stála síň Blancs-Manteaux, kde prodávali pařížští tkalci sukna vlastní výroby.

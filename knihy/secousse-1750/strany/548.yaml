@@ -1,0 +1,60 @@
+id: '548'
+list: '548'
+strana: verso
+sken: 573
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Réglement pour la Communauté des Tailleurs de Paris.
+  cs: (a) Řád pro cech krejčích v Paříži.
+- typ: odstavec
+  de: CHARLES VI. à Paris, en Décembre 1402.
+  cs: Karel VI. V Paříži, v prosinci 1402.
+- typ: odstavec
+  de: |-
+    CHARLES par la grace de Dieu Roy de France. Savoir faisons à tous présens & advenir, Nous avoir receuë l'umble supplicacion des Jurez & Gardes du mestier de la Confrarie des Tailleurs de Robes de nostre bonne Ville de Paris, contenant que comme ᵇ dès si long-temps qu'il n'est mémoire du contraire, oudit mestier ait eu pour le bien & augmentation d'icellui & de la chose publique, certaines Ordonnances & Statuz, selon lesquelz les Maistres & ᶜ Varlez dudit mestier ont acoustumé d'ouvrer; & par espécial ou temps de feu Jehan Bernier Chevalier,
+  cs: |-
+    Karel, z Boží milosti král Francie. Oznamujeme všem přítomným i budoucím, že jsme přijali pokornou prosbu přísežných {Jurez} a strážců {Gardes} řemesla {mestier} bratrstva {Confrarie} krejčích šatů {Tailleurs de Robes} z našeho dobrého města Paříže, v níž se praví, že uvedené řemeslo mělo ᵇ od tak dávných časů, že lidská paměť nepamatuje opak, pro své dobro a vzrůst i pro obecné blaho jistá nařízení {Ordonnances} a stanovy {Statuz}, podle nichž mistři {Maistres} a ᶜ pacholci {Varlez} uvedeného řemesla obvykle pracují; a zvláště že za času zesnulého Jehana Berniera, rytíře,
+- typ: odstavec
+  de: ᵇ de. T. C.
+  cs: ᵇ de [místo dès] – T. C.[^1]
+- typ: odstavec
+  de: ᶜ Compagnons.
+  cs: ᶜ tovaryši [Varlez].
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: (a) Livre jaune petit du Châtelet de Paris, folio 27. verso.
+  cs: (a) Livre jaune petit du Châtelet de Paris, folio 27. verso.
+- typ: odstavec
+  de: |-
+    Avant ces Lettres, il y a dans le Registre: Ordonnances nouvelles du mestier de Tailleurs de Robbes.
+  cs: |-
+    Před touto listinou je v registru [nadpis]: Ordonnances nouvelles du mestier de Tailleurs de Robbes [Nová nařízení řemesla krejčích šatů].
+- typ: odstavec
+  de: |-
+    Ces Lettres sont aussi au Trésor des Chart. Reg. 157. Pièce 322. fol. 254. recto. Elles sont presqu'entièrement conformes à la 2.ᵉ copie tirée du Registre du Châtelet.
+  cs: |-
+    Tato listina je také v Trésor des Chart. Reg. 157. Pièce 322. fol. 254. recto. Téměř úplně se shoduje s 2. opisem převzatým z registru Châteletu.
+- typ: odstavec
+  de: |-
+    Ces Lettres sont aussi au fol. 9. recto du premier Livre des Bannières du Châtelet de Paris.
+  cs: |-
+    Tato listina je také na fol. 9. recto prvního Livre des Bannières du Châtelet de Paris.
+- typ: odstavec
+  de: |-
+    Louis XI. par ses Lettres du mois de Juin 1467, confirma les Lettres de Charles VI. & y fit quelques changemens. Les Lettres de Louis XI seront imprimées à leur rang dans la suite de ce Recueil.
+  cs: |-
+    Ludvík XI. svou listinou z června 1467 potvrdil listinu Karla VI. a provedl v ní některé změny. Listina Ludvíka XI. bude otištěna na svém místě v dalším průběhu této sbírky.
+- typ: odstavec
+  de: |-
+    Ces Lettres de Louis XI sont dans le même Registre vidimées dans des Lettres du mois d'Août 1484. folio 86. recto.
+  cs: |-
+    Tato listina Ludvíka XI. je v témž registru pojata do vidimusu {vidimées} listiny z měsíce srpna 1484, folio 86. recto.
+poznamky:
+- n: 1
+  text: 'Marginální glosy této listiny uvádějí odchylná čtení jiných opisů pod zkratkami: T. C. = opis v Trésor des Chartes (Reg. 157, pièce 322), 2.ᵉ cop. = druhý opis v Livre jaune petit du Châtelet (patrně fol. 86, ve vidimusu listiny Ludvíka XI. z roku 1467, pojaté do listiny ze srpna 1484), B. = opis v prvním Livre des Bannières du Châtelet (fol. 9); viz poznámku (a). Editor tiskne text podle prvního opisu v Livre jaune petit (fol. 27 v°). Na této straně T. C. čte místo „dès“ „de“.'

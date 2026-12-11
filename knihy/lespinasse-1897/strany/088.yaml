@@ -1,0 +1,71 @@
+id: 088
+list: '88'
+strana: verso
+sken: 114
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Le rôle de 1581 ainsi que les actes administratifs suivants ne mentionnent plus que les cardeurs de laines; confirmations simples de statuts en 1594 et 1606; texte nouveau en 1691 et unions d'offices. Ces deux métiers de faiseurs de cardes et cardeurs de laines se faisant suite l'un à l'autre ont dû représenter la même communauté d'ouvriers.
+  cs: |-
+    Soupis řemesel {rôle} z roku 1581 i následující správní akty uvádějí už jen mykače vlny {cardeurs de laines}; prostá potvrzení stanov {statuts} v letech 1594 a 1606; nové znění roku 1691 a připojování úřadů {unions d'offices}. Tato dvě řemesla {métiers}, výrobci mykadel {faiseurs de cardes} a mykači vlny, která na sebe navazují, musela představovat týž cech {communauté} řemeslníků.
+- typ: odstavec
+  de: |-
+    Les statuts du 22 juin 1691 se ressentent d'une longue absence de règlements. Tandis que, pour cette époque, les articles portent seulement sur les augmentations des droits pour répondre aux emprunts et aux impôts de tout genre, les cardeurs offrent des statuts complets : élection, visites et comptes des trois jurés, apprentissage de trois ans, chef-d'œuvre, maîtrise de 30 livres réduite à 15 pour les fils de maîtres, franchise pour les compagnons épousant la fille d'un maître, etc. La confrérie est dédiée aux saints Roch et Blaise; les maîtres donnent une cotisation de 20 sols, un pain béni à tour de rôle, et doivent assister aux offices de la fête des patrons et aux obsèques des confrères décédés. Quand on employait des ouvriers du dehors appelés troupiers, il fallait verser la cotisation annuelle de 20 sols par homme à la confrérie.
+  cs: |-
+    Stanovy z 22. června 1691 nesou stopy dlouhé doby bez řádů {règlements}. Zatímco v této době se články [jiných cechů] týkají jen zvyšování poplatků, aby se dostálo půjčkám a daním všeho druhu, mykači předkládají úplné stanovy: volbu, prohlídky {visites} a účty tří přísežných {jurés}, tříleté učení {apprentissage}, mistrovský kus {chef-d'œuvre}, mistrovské právo {maîtrise} za 30 liber {livres}, snížené na 15 pro mistrovské syny, osvobození [od poplatků] pro tovaryše {compagnons}, kteří se ožení s mistrovou dcerou, atd. Bratrstvo {confrérie} je zasvěceno svatým Rochovi a Blažejovi; mistři platí příspěvek 20 sou {sols}, střídavě obstarávají svěcený chléb a musí se účastnit bohoslužeb o svátku patronů a pohřbů zemřelých spolubratrů. Když se zaměstnávali cizí dělníci zvaní „troupiers“, bylo třeba odvádět bratrstvu roční příspěvek 20 sou za každého muže.
+- typ: odstavec
+  de: |-
+    Le travail consistait à carder, peigner, arsonner la laine et le coton, couper le poil de castor, lièvre et lapin, teindre ces matières aux couleurs demandées et les apprêter de façon à les livrer bonnes à mettre en œuvre. Les cardeurs fournissaient les drapiers et principalement, aux époques modernes, les chapeliers de feutre(1); ils furent souvent en difficultés avec ces deux métiers et les merciers pour des questions de fabrication, mais la seule chose qu'ils obtinrent fut l'autorisation de vendre tous les produits sortant de leurs ateliers. Ils acquittèrent leurs offices de jurés pour 300 livres(2) et furent rendus libres à la réorganisation de 1776. Leurs statuts ont été publiés en 1739(3) et 1742.
+  cs: |-
+    Práce spočívala v mykání, česání a načechrávání lukem {arsonner} vlny a bavlny, stříhání srsti bobra, zajíce a králíka, barvení těchto surovin na požadované barvy a v jejich úpravě tak, aby se dodávaly způsobilé ke zpracování. Mykači zásobovali soukeníky {drapiers} a v novější době hlavně kloboučníky {chapeliers} vyrábějící plstěné klobouky(1); s těmito dvěma řemesly a s kramáři {merciers} měli často spory o otázky výroby, jediné, čeho však dosáhli, bylo povolení prodávat všechny výrobky ze svých dílen. Své úřady přísežných vykoupili za 300 liber(2) a při reorganizaci roku 1776 byli prohlášeni za svobodné řemeslo. Jejich stanovy vyšly tiskem v letech 1739(3) a 1742.[^1]
+- typ: nadpis
+  uroven: 2
+  de: I. 1407, 28 novembre.
+  cs: I. 1407, 28. listopadu.
+- typ: odstavec
+  de: |-
+    Sentence du prévôt de Paris homologative de statuts pour les faiseurs de cardes, en 16 articles.
+  cs: |-
+    Rozhodnutí {sentence} pařížského prévôta {prévôt de Paris} schvalující stanovy výrobců mykadel o 16 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Livre rouge vieil, Y 2, fol. 255 v°. — Coll. Lamoignon, t. III, fol. 446.
+  cs: |-
+    Arch. nat., Livre rouge vieil, Y 2, fol. 255 v°. — Coll. Lamoignon, t. III, fol. 446.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces lettres verront, Guillaume de Tignouville, garde de la prevosté de Paris, salut. Savoir faisons que..... veuz à ceste fin par pluseurs et iteratives foys certaines ordonnances autreffois faictes sur ledict mestier par feu Hugues Aubriot, jadiz prevost de Paris(4); veuz aussi certains motifs à nous baillez par lesdiz ouvriers et faiseurs de cardes, et par l'advis, conseil et deliberacion des advocas et procureur du Roy oudit Chastellet, en corrigant et augmentant
+  cs: |-
+    Všem, kdo tento list uvidí, Guillaume de Tignonville, strážce pařížského prévôtství {prevosté}, pozdrav. Oznamujeme, že….. shlédnuvše za tím účelem několikrát a opakovaně jistá nařízení {ordonnances}, která o řečeném řemesle {mestier} kdysi vydal zesnulý Hugues Aubriot, bývalý pařížský prévôt(4), shlédnuvše také jisté návrhy, které nám předložili řečení dělníci a výrobci mykadel, a na radu, s poradou a po uvážení královských advokátů a prokurátora {procureur du Roy} v řečeném Châteletu, opravujíce a rozšiřujíce
+- typ: odstavec
+  de: |-
+    (1) Voir ci-dessous : Chapeliers, statuts de 1578, art. 2 et 16.
+  cs: |-
+    (1) Viz níže: Kloboučníci, stanovy z roku 1578, čl. 2 a 16.
+- typ: odstavec
+  de: |-
+    (2) Ils ne paraissent pas pour les autres offices. Savary les cite en 1750, mais ils devaient se confondre avec les métiers de la chapellerie.
+  cs: |-
+    (2) U ostatních úřadů se neobjevují. Savary je uvádí roku 1750, ale museli již splývat s kloboučnickými řemesly.
+- typ: odstavec
+  de: |-
+    (3) Paris, Vve Valleyre, in-4°.
+  cs: |-
+    (3) Paříž, vdova Valleyre, in-4°.
+- typ: odstavec
+  de: |-
+    (4) Le texte de ces statuts a probablement disparu; il est coté ainsi, sans indication de sources, dans la table de Dupré.
+  cs: |-
+    (4) Text těchto stanov se patrně ztratil; v Dupréově rejstříku je bez udání pramene zapsán takto:
+- typ: odstavec
+  de: |-
+    1377, 3 août. — Ordonnance relative aux cardeurs et faiseurs de cardes à carder la laine. (Arch. nat., 1880, t. VII, fol. 11.)
+  cs: |-
+    1377, 3. srpna. — Nařízení týkající se mykačů a výrobců mykadel k mykání vlny. (Arch. nat., 1880, t. VII, fol. 11.)[^2]
+poznamky:
+- n: 1
+  text: 'Arsonner (arçonner) – načechrávat vlnu nebo srst kmitající tětivou luku (arçon), jak to dělali hlavně kloboučníci před plstěním. Troupiers – přespolní nebo potulní dělníci najímaní mistry na práci.'
+- n: 2
+  text: 'Údaj „Arch. nat., 1880“ je otištěn tak v tisku; jde zřejmě o tiskovou chybu (místo signatury fondu), kterou edice ponechává beze změny.'

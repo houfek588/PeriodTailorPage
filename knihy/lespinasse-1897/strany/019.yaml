@@ -1,0 +1,57 @@
+id: 019
+list: '19'
+strana: recto
+sken: 45
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ancien. Lesquels trois esleus ensemble feront le serment en tel cas accoustumé d'ancienneté de bien et diligemment visiter toutes manières de denrées et marchandises appartenans oudit mestier, garder les poins et articles devant declerés et de rapporter audit prevost ou procureur dudit seigneur ou au receveur oudit Chastellet toutes les faultes et mesprentures qu'ils pourront trouver et savoir contre icelles. Et pourront iceulx jurés visiter et avoir visitation en tous lieux où il aura ouvrage dudit mestier, en la Ville et banlieue de Paris, c'est assavoir, ez hostels des tapiciers, merciers, chazubliers, chapelliers, selliers et tous autres qui dudit mestier usent, et pourront prendre, lever et arrester tous faulx et mauvais ouvrages qu'ils pourront trouver. Et pareillement auront visitation sur toutes les denrées qui vendront de dehors touchans ledit mestier, avant ce que les marchans qui les aient admenées les puissent vendre, deslyer ne exposer en vente; et se icelles denrées sont trouvées faulses, elles seront confisquées au Roy, nostre sire, et l'admenderont les infracteurs d'amende voluntaire..... Et ad ce que ainsi soit fait et que icelles nos ordonnances demeurent en bonne stabilité, nous avons faict mectre à ces presentes le seel de la prevosté de Paris. Données le vendredi quatriesme jour de janvier, l'an de grace mil quatre cens et trois.
+  cs: |-
+    starý. Tito tři zvolení společně složí přísahu {serment}, jak je v takovém případě odedávna obvyklé, že budou dobře a pilně prohlížet {visiter} všechny druhy zboží náležejícího k řečenému řemeslu {mestier}, dbát na výše vyložené body a články a že řečenému prévôtovi nebo prokurátorovi řečeného pána či výběrčímu {receveur} v Châteletu oznámí všechna provinění a přestupky {mesprentures}, které proti nim zjistí a o nichž se dozvědí. Tito přísežní {jurés} smějí také provádět prohlídky a mít právo prohlídky {visitation} na všech místech v Městě a předměstském okrsku {banlieue} Paříže, kde budou výrobky řečeného řemesla, totiž v domech čalouníků {tapiciers}, galanterníků {merciers}, výrobců kasulí {chazubliers}, kloboučníků {chapelliers}, sedlářů {selliers} a všech ostatních, kdo výrobky řečeného řemesla užívají, a smějí brát, odnášet a zabavovat všechny falešné a špatné výrobky, které naleznou. Stejně tak budou mít právo prohlížet všechno zboží týkající se řečeného řemesla, které přijde zvenčí, dříve než je kupci, kteří je přivezli, budou smět prodávat, rozbalovat či vystavovat na prodej; a shledá-li se, že je takové zboží falešné, bude zabaveno ve prospěch krále, našeho pána, a provinilci to odčiní libovolnou pokutou {amende voluntaire}[^1] … Aby se tak dělo a aby tato naše nařízení {ordonnances} zůstala pevně v platnosti, dali jsme k této listině přivěsit pečeť pařížského prévôtství {prevosté de Paris}. Dáno v pátek čtvrtého dne měsíce ledna léta Páně tisícího čtyřstého třetího.[^2]
+- typ: nadpis
+  uroven: 2
+  de: V. 1425, 29 novembre.
+  cs: V. 1425, 29. listopadu.
+- typ: odstavec
+  de: |-
+    Lettres du prévôt de Paris vidimant les statuts des tissus de soie, en 9 articles (1).
+  cs: |-
+    Listina pařížského prévôta, která vidimuje stanovy {statuts} výrobců hedvábných pásků {tissus de soie} o 9 článcích (1).
+- typ: odstavec
+  de: |-
+    Arch. nat., Trésor des Chartes, JJ, 173, pièce 292. — Ordonn. des Rois de France, t. XIII, p. 108 (2).
+  cs: |-
+    Arch. nat., Trésor des Chartes, JJ, 173, pièce 292. — Ordonn. des Rois de France, t. XIII, p. 108 (2).
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces lettres verront, Symon Morhyer, garde de la prevosté de Paris, salut. Savoir faisons que nous, l'an de grace mil cccc et vint-cinq, le jeudi vint neufiesme jour de novembre, veismes et leumes mot à mot, entre les ordonnances faictes sur le faict de la pollice et governement des mestiers de la Ville de Paris, enregistrées ez livres et registres du Chastellet de Paris, l'ordonnance faicte sur le faict du mestier de tixus de soye de ladicte Ville de Paris, dont la teneur s'ensuit (3) :
+  cs: |-
+    Všem, kdo tento list uvidí, Symon Morhyer, správce pařížského prévôtství {garde de la prevosté de Paris}, pozdrav. Oznamujeme, že jsme léta Páně 1425, ve čtvrtek dvacátého devátého dne měsíce listopadu, viděli a slovo od slova přečetli mezi nařízeními vydanými o pořádku a správě řemesel Města Paříže, zapsanými v knihách a registrech pařížského Châteletu, nařízení vydané o řemesle hedvábných pásků {tixus de soye} v řečeném Městě Paříži, jehož znění následuje (3):
+- typ: odstavec
+  de: |-
+    Et nous à ce present transcript, en tesmoing de ce, avons mis le seel de ladicte prevosté de Paris, l'an et jour dessus dis.
+  cs: |-
+    A na svědectví toho jsme k tomuto opisu přivěsili pečeť řečeného pařížského prévôtství, léta a dne výše řečeného.
+- typ: odstavec
+  de: |-
+    (1) Ces lettres de Simon Morhyer sont confirmées par lettres patentes de Henri VI, roi d'Angleterre, soi-disant roi de France, datées de Paris, décembre 1425.
+  cs: |-
+    (1) Tuto listinu Simona Morhyera potvrdil patentní listinou {lettres patentes} Jindřich VI., král anglický a samozvaný král francouzský, daná v Paříži v prosinci 1425.
+- typ: odstavec
+  de: |-
+    (2) Mention dans la collection Lamoignon, t. IV, fol. 281, d'après l'ancien Livre noir, fol. 229.
+  cs: |-
+    (2) Zmínka ve sbírce Lamoignon, t. IV, fol. 281, podle starého Livre noir, fol. 229.
+- typ: odstavec
+  de: |-
+    (3) Suivent les neuf articles des règlements des tissus de soie compris dans le Livre des Métiers, ms. de la Sorbonne, fr. 24069, fol. 59 v°, et de notre édition, titre XXXVIII, p. 74.
+  cs: |-
+    (3) Následuje devět článků řádu výrobců hedvábných pásků obsažených v Livre des Métiers, rukopis Sorbonny, fr. 24069, fol. 59 v°, a v našem vydání, titul XXXVIII, s. 74.
+poznamky:
+- n: 1
+  text: '„Amende voluntaire“ (arbitraire) = pokuta, jejíž výši určí soudce podle uvážení. Tečky za slovem jsou výpustka editora.'
+- n: 2
+  text: 'Datováno podle tehdejšího počítání roku od Velikonoc: 4. ledna „1403“ odpovídá 4. lednu 1404 podle dnešního kalendáře, proto nadpis listiny IV uvádí rok 1404.'

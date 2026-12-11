@@ -1,0 +1,46 @@
+id: '071'
+list: '71'
+strana: recto
+sken: 97
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: IV. 1594, septembre.
+  cs: IV. 1594, září.
+- typ: odstavec
+  de: |-
+    Lettres patentes de Henri IV confirmant les statuts des toilières, lingères, canevassières, en 23 articles.
+  cs: |-
+    Patentní listina {lettres patentes} Jindřicha IV. potvrzující stanovy {statuts} obchodnic s plátnem {toilières}, švadlen prádla {lingères} a obchodnic s kanavou {canevassières}, o 23 článcích.
+- typ: odstavec
+  de: |-
+    Arch. nat., Ordonn., 2e vol. de Henri IV, X1a 8642, fol. 122. — Coll. Lamoignon, t. IX, fol. 771. Coll. Delamare, fr. 21796, fol. 1, impr.
+  cs: |-
+    Arch. nat., Ordonn., 2e vol. de Henri IV, X1a 8642, fol. 122. — Coll. Lamoignon, t. IX, fol. 771. Coll. Delamare, fr. 21796, fol. 1, impr.
+- typ: odstavec
+  de: |-
+    Ce sont les statuts, ordonnances et articles que les maistresses jurées thoilières et lingères requièrent estre confirmez et approuvez par le Roy :
+  cs: |-
+    Toto jsou stanovy, nařízení {ordonnances} a články, o jejichž potvrzení a schválení králem žádají přísežné mistrové {maistresses jurées} obchodnice s plátnem a švadleny prádla:
+- typ: odstavec
+  de: |-
+    1. Que nulle ne pourra estre reçeue maistresse toillière lingère, ne vendre toiles et canevas en ceste Ville de Paris, ne tenir boutique, qu'elle n'ait esté apprentisse, sur les maistresses de ceste ville, le tems et espace de trois ans ou plus; et ledit temps d'apprentissage finy et expiré, seront tenus les apprentisses servyr encore deux ans ou plus comme filles de bouticques ou servantes à gages en telles maisons et telles maistresses dudit estat qu'elles adviseront, pour puis après pouvoir estre reçeues maistresses en iceluy, sans que les femmes qui sont et auront esté mariées, estant devenues veufves, puissent estre reçeues pour apprentisses audit estat, et n'y seront reçeues que les filles seulement.
+  cs: |-
+    1. Žádná nesmí být přijata za mistrovou obchodnici s plátnem a švadlenu prádla {maistresse toillière lingère}, prodávat v tomto městě Paříži plátno {toiles} a kanavu {canevas} ani mít krám, pokud nebyla učnicí {apprentisse} u mistrových tohoto města po dobu tří let nebo déle; a po uplynutí řečené učňovské doby {apprentissage} jsou učnice povinny sloužit ještě dva roky nebo déle jako krámské dívky {filles de bouticques} nebo služky za mzdu v takových domech a u takových mistrových řečeného stavu {estat}, jaké si zvolí, aby pak mohly být v tomto stavu přijaty za mistrové; ženy, které jsou nebo byly vdané a ovdověly, nemohou být do řečeného stavu přijaty za učnice, přijímány budou pouze dívky.
+- typ: odstavec
+  de: |-
+    2. Item, tous marchans forains amenans toiles, treillis, canevas et autres marchandises dudit estat en ceste Ville de Paris, soit par charrette, chevaux ou autrement, seront tenus venir tout droit descharger et descendre leurs marchandises ès halles aux toiles de ladite Ville de Paris et non ailleurs, pour y estre vendues, sur peine de forfaicture et de six livres parisis d'amende pour la première fois et de plus grande somme ou confiscation de marchandise et autre amende arbitraire pour la seconde fois, pour esviter au grand abbus qui s'y commet journellement, attendu que, pour le peu d'amende portée par les precedentes ordonnances, lesdits marchans ne se soucient pas de delinquer et vendre leurs marchandises ès hostelleries et autres lieux hors lesdites halles, applicable ladite amende moitié au Roy et l'autre moitié auxdites maistresses jurées dudit estat.
+  cs: |-
+    2. Dále, všichni přespolní obchodníci {marchans forains}, kteří přivážejí do tohoto města Paříže plátno, hrubé plátno {treillis}, kanavu a jiné zboží řečeného stavu, ať na káře, na koních nebo jinak, jsou povinni jet přímo do tržnice s plátnem {halles aux toiles} řečeného města Paříže, a nikam jinam, a tam své zboží vyložit a složit, aby tam bylo prodáno, pod trestem propadnutí [zboží] {forfaicture} a pokuty {amende} šesti pařížských liber {livres parisis} poprvé a vyšší částky nebo zabavení zboží a jiné pokuty podle uvážení {amende arbitraire} podruhé; má se tak zamezit velkému zneužívání, k němuž tu denně dochází, neboť kvůli nízkým pokutám stanoveným předchozími nařízeními se řečení obchodníci nijak neostýchají přestupovat [předpisy] a prodávat své zboží v hostincích a na jiných místech mimo řečené tržnice; řečená pokuta připadne z poloviny králi a z druhé poloviny řečeným přísežným mistrovým řečeného stavu.
+- typ: odstavec
+  de: |-
+    3. Item, ne pourront lesdites maistresses aller ne envoyer au devant desditz marchands forains, ny achepter leursdites marchandises ailleurs que esdites halles de Paris, et après que lesdites marchandises y auront esté deschargées, sur les mesmes peines de dix livres parisis d'amende pour la première fois et du double pour la seconde fois, ou d'autre amende arbitraire applicable moitié au Roy et l'autre moitié auxdites maistresses jurées.
+  cs: |-
+    3. Dále, řečené mistrové nesmějí řečeným přespolním obchodníkům vycházet ani posílat naproti ani kupovat jejich zboží jinde než v řečených pařížských tržnicích, a to teprve poté, co tam bude zboží vyloženo, pod týmiž tresty, totiž pokutou deseti pařížských liber poprvé a dvojnásobnou podruhé, nebo jinou pokutou podle uvážení, jež připadne z poloviny králi a z druhé poloviny řečeným přísežným mistrovým.
+- typ: odstavec
+  de: |-
+    4. Item, quiconque sera hallier dans ladite halle ne souffrira aucune regratière en ladite halle pour y revendre, en aucune manière que ce soit, tant toile
+  cs: |-
+    4. Dále, kdokoli bude správcem tržnice {hallier} v řečené tržnici, nestrpí v ní žádnou překupnici {regratière}, která by tam jakýmkoli způsobem přeprodávala, ať plátno,

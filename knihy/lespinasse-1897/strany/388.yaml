@@ -1,0 +1,64 @@
+id: '388'
+list: '388'
+strana: verso
+sken: 414
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    se bon leur semble, selon aussy icelles ordonnances et sans despens de ceste presente poursuicte, et pour cause, par nostre sentence, jugement et par droit. En tesmoing de ce, nous avons fait mectre à ces presentes le scel de ladite prevosté de Paris. Ce fut fait et prononcé en jugement oudit Chastellet, en la presence de Simon Frolo, ou nom et comme procureur desdits demandeurs d'une part, et de Raoul Duhammel comme procureur desdits deffendeurs, d'autre part, le mercredy vingtiesme jour de decembre, l'an mil quatre cens quatre vingt six.
+  cs: |-
+    bude-li se jim to líbit, rovněž podle týchž nařízení {ordonnances}, a bez náhrady nákladů tohoto přítomného řízení, a to z dobrých důvodů, naším rozhodnutím, rozsudkem a po právu. Na svědectví toho jsme dali k této listině připojit pečeť řečeného pařížského prévôtství. Stalo se a bylo vyhlášeno při soudním zasedání v řečeném Châteletu za přítomnosti Simona Frola, jménem a jako zástupce {procureur} řečených žalobců na straně jedné, a Raoula Duhammela jako zástupce řečených žalovaných na straně druhé, ve středu dvacátého dne prosince léta tisícího čtyřstého osmdesátého šestého.
+- typ: nadpis
+  uroven: 2
+  de: III. 1493, 14 août.
+  cs: III. 1493, 14. srpna.
+- typ: odstavec
+  de: |-
+    Sentence du prévôt de Paris homologative des statuts pour le métier de ceints, bourses en cuir, etc., en 14 articles.
+  cs: |-
+    Rozhodnutí pařížského prévôta, kterým se schvalují stanovy {statuts} řemesla výrobců pasů {ceints}, kožených měšců {bourses en cuir} atd., o 14 článcích.
+- typ: odstavec
+  de: Arch. nat., Livre bleu, Y 6², fol. 42 v°. — Coll. Lamoignon, t. V, fol. 292.
+  cs: Arch. nat., Livre bleu, Y 6², fol. 42 v°. — Coll. Lamoignon, t. V, fol. 292.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces presentes lettres verront, Jacques d'Estouteville..... Ordonnons que les dessus nommez ouvriers et autres qui doresnavant besongneront en ceste Ville de Paris et vendront denrées et marchandises dudit mestier de sainctz et bauldriers, seront tenus et subgectz de tenir, garder et observer de point en point, sans aucune enfraincte, doresnavant à tousjours perpetuellement, les statutz et ordonnances contenus et declairez ès articles qui ensuyvent, sur les peines et par les ordres, forme et manières contenues en iceulx:
+  cs: |-
+    Všem, kdo tento list uvidí, Jacques d'Estouteville..... Nařizujeme, že výše jmenovaní řemeslníci {ouvriers} a jiní, kteří budou napříště pracovat v tomto městě Paříži a prodávat zboží a výrobky řečeného řemesla {mestier} pasů {sainctz} a bandalírů {bauldriers}, budou povinni a zavázáni zachovávat, dodržovat a plnit bod po bodu, bez jakéhokoli porušení, napříště navždy a trvale stanovy {statutz} a nařízení obsažená a vyhlášená v článcích, které následují, pod tresty a podle řádů, formy a způsobů v nich obsažených:
+- typ: odstavec
+  de: |-
+    1. Premièrement, que tous seinctz ou bauldriers soient faiz de bon cuyr de cordouan ou maroquin, ou de bon cuyr de bazenne ou de tous autres cuyrs de toutes coulleurs que on les vouldra faire, sanz ce que on les puisse faire de cuyr gras, lequel cuyr soit bon et loyal selon le jugement des maistres jurez dudit mestier, sur peine de vingt sols parisis d'amende à appliquer la moictié au Roy nostre dit Seigneur et l'autre moictié auxdits jurez.
+  cs: |-
+    1. Předně, všechny pasy {seinctz} nebo bandalíry ať jsou zhotoveny z dobré kordovánské kůže {cuyr de cordouan} nebo z marokénu {maroquin}[^1], nebo z dobré bazény {bazenne}, nebo z jakýchkoli jiných kůží všech barev, z jakých je kdo bude chtít dělat, avšak tak, že je nikdo nesmí dělat z mastné kůže {cuyr gras}[^2]; a ta kůže ať je dobrá a poctivá podle úsudku přísežných mistrů {maistres jurez} řečeného řemesla, pod pokutou {amende} dvaceti pařížských sou {sols parisis}, z níž polovina připadne králi, našemu řečenému pánu, a druhá polovina řečeným přísežným.
+- typ: odstavec
+  de: |-
+    2. Item, que tout l'ouvraige que l'en fera sur lesdits sainctz soit ouvré d'or, de soye ou d'argent bon et loyal au dict des maistres jurez dudit mestier, sanz ce qu'en iceulx on puisse mectre aucun or de bassin ne aucune soye de capiton, sinon ès houppes de bources d'iceulx ouvraiges, sur la peine que dessus et confiscation desdits ouvraiges.
+  cs: |-
+    2. Dále, veškerá práce, která se bude na řečených pasech dělat, ať je provedena zlatem, hedvábím {soye} nebo stříbrem, dobrým a poctivým podle výroku přísežných mistrů řečeného řemesla, aniž by se na ně smělo dávat jakékoli „kotlové zlato“ {or de bassin}[^3] nebo jakékoli odpadové hedvábí {soye de capiton}[^4], leda na střapce {houppes} měšců {bources} u těchto výrobků, pod výše uvedeným trestem a s konfiskací řečených výrobků.
+- typ: odstavec
+  de: |-
+    3. Item, que aucun dudit mestier ne puisse aussy faire ne faire faire ou vendre esquarcelle (1) ne barjolette (2), qu'elles ne soient de bon cuyr de cordouan
+  cs: |-
+    3. Dále, ať nikdo z řečeného řemesla nesmí ani dělat, ani dávat dělat či prodávat tobolku {esquarcelle} (1) ani barjoletu {barjolette} (2), nejsou-li z dobré kordovánské kůže
+- typ: odstavec
+  de: |-
+    (1) Sorte de bourse, carrée du bas, ornée souvent de riches broderies et fixée à la ceinture. On y mettait divers ustensiles, de la monnaie, des sceaux, etc.
+  cs: |-
+    (1) Druh měšce, dole čtverhranného, často zdobeného bohatými výšivkami a připevněného k opasku. Nosily se v něm různé drobné předměty, peníze, pečetidla atd.
+- typ: odstavec
+  de: |-
+    (2) Sorte de sac, ainsi nommé pour sa composition en cuirs de diverses couleurs, ou sa forme de barillet. Les boursiers et ceinturiers faisaient indistinctement les mêmes objets en cuir.
+  cs: |-
+    (2) Druh vaku, pojmenovaného tak podle toho, že byl složen z kůží různých barev, nebo podle svého tvaru soudku. Měšťáci {boursiers} a výrobci opasků {ceinturiers} dělali tytéž kožené předměty bez rozdílu.
+poznamky:
+- n: 1
+  text: Kordovan (cordouan) – jemná kozí kůže činěná „córdobským“ způsobem; marokén (maroquin) – kozinka činěná sumachem a barvená, původem ze severní Afriky.
+- n: 2
+  text: Cuir gras – kůže napuštěná tukem (mazaná), tužší a těžší, užívaná na řemeny a postroje; na jemné opasky nebyla připuštěna.
+- n: 3
+  text: Or de bassin – napodobenina zlata, tenký plíšek z tepané mosazi („kotlovina“, z níž se tepaly mísy a kotle), případně jen slabě pozlacený; za poctivé zlato se nepovažoval.
+- n: 4
+  text: Soie de capiton – hrubé hedvábí spředené z odpadu a z vnější vrstvy zámotků (floret), méněcenné proti pravému hedvábí.

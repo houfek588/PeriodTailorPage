@@ -1,0 +1,52 @@
+id: '279'
+list: '279'
+strana: recto
+sken: 305
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    8. Item, que nul ne pourra metre varlet ne apprentis d'autruy en euvre, se ce n'est du congié du maistre ou de celuy à qui il est alloué, en peine de xx sols d'amende; c'est assavoir, xiiij sols au Roy et vj sols aux jurez; et autant en paiera le varlet comme le maistre.
+  cs: |-
+    8. Item, nikdo nesmí zaměstnat cizího pacholka {varlet} ani učně {apprentis}, leda se svolením mistra {maistre} nebo toho, u něhož je najat {alloué}, pod pokutou {amende} 20 sous {sols}, totiž 14 sous králi a 6 sous přísežným {jurez}; a pacholek zaplatí tolik co mistr.
+- typ: odstavec
+  de: |-
+    9. Item, que nuls foulons ne autres desdits mestiers ne pourront prendre aumuces à fouler, se ce n'est des mestiers dessusdits, sur peine de xx sols d'amende; c'est assavoir, xiiij sols au Roy et vj aux jurez.
+  cs: |-
+    9. Item, žádní valcháři {foulons} ani jiní z řečených řemesel {mestiers} nesmějí přijímat almuce {aumuces} k valchování od nikoho jiného než od výše řečených řemesel, pod pokutou 20 sous, totiž 14 sous králi a 6 přísežným.
+- typ: odstavec
+  de: |-
+    10. Item, que nuls cousturiers ne cousturières d'aumuces à l'esguille ne puissent prendre aumuces à coudre, se ce n'est des maistres d'iceulx mestiers tenans ouvrouer, ou qui ont levé leurs mestiers, pour plusieurs larcins de file de laine à drapper et autres mauvais larcins qui s'en peuvent ensuir, de tixerans ou filleresses de laine, ou cardeurs ou tainturiers qui pourroient faire plusieurs larcins ès choses dessusdites, sur peine de l'amende de vint sols; c'est assavoir, xiiij sols au Roy et vj aux jurez; et aussi pour les cousturiers et cousturières qui y feroient plusieurs larcins ou retiendroient du fil de leur maistre.
+  cs: |-
+    10. Item, žádní šičové ani švadleny jehlou zhotovovaných almucí {cousturiers ne cousturières d'aumuces à l'esguille}[^1] nesmějí přijímat almuce k šití od nikoho jiného než od mistrů těchto řemesel, kteří mají dílnu {ouvrouer} nebo si řemeslo samostatně zařídili, a to kvůli mnohým krádežím vlněné příze určené na sukno {file de laine à drapper} a jiným zlým krádežím, které z toho mohou vzejít ze strany tkalců {tixerans}, přadlen vlny {filleresses de laine}, mykačů {cardeurs} nebo barvířů {tainturiers}, kteří by se mohli dopouštět mnoha krádeží ve výše řečených věcech; pod pokutou dvaceti sous, totiž 14 sous králi a 6 přísežným; a také kvůli šičům a švadlenám, kteří by se při tom dopouštěli mnoha krádeží nebo zadržovali přízi svého mistra.
+- typ: odstavec
+  de: |-
+    11. Item, que nul ne pourra ouvrer de chapellerie ne d'aumuces jusques à tant que le premier coup de Saint Jacques soit sonné au matin, ou que la gaite ait corné au Chastellet. Et aussi, que nul dudit mestier ne face besongne oultre couvrefeu, sur peine de vij sols d'amende; c'est assavoir, v sols au Roy et ij sols aux jurez.
+  cs: |-
+    11. Item, nikdo nesmí pracovat v kloboučnictví {chapellerie} ani na almucích, dokud ráno nezazní první úder [zvonu] od svatého Jakuba nebo dokud noční hlídka {gaite} nezatroubí na Châteletu. A rovněž nikdo z řečeného řemesla nesmí pracovat po večerním zvonění {couvrefeu}, pod pokutou 7 sous, totiž 5 sous králi a 2 sous přísežným.[^2]
+- typ: odstavec
+  de: |-
+    12. Item, que les foulons qui ont esté reçeus à fouler demeureront foulons au point et en l'estat là où ils sont reçeus, et ne pourront tondre, carder ne chardonner, ne ouvrer de sizaille, sur peine de xx sols d'amende; c'est assavoir, xiiij sols au Roy et vj sols aux jurez; et se ils en veulent ouvrer, il conviendra, se ils ouvrent des choses dessusdites, qu'ils soient souffisans et examinez par les jurez du mestier. Et qui fera le contraire, il l'amendera de l'amende dessusdite; et qu'il face son chief d'oeuvre de tous poins, c'est assavoir. tondre, fouler et appareiller.
+  cs: |-
+    12. Item, valcháři, kteří byli přijati k valchování, zůstanou valcháři v tom stavu a postavení, v němž byli přijati, a nesmějí postřihovat {tondre}, mykat {carder} ani vyčesávat štětkou {chardonner}, ani pracovat nůžkami {sizaille}, pod pokutou 20 sous, totiž 14 sous králi a 6 sous přísežným; a chtějí-li tak pracovat, bude třeba, aby byli, budou-li dělat výše řečené věci, způsobilí a vyzkoušení {examinez} přísežnými řemesla. A kdo učiní opak, zaplatí výše řečenou pokutu; a ať zhotoví svůj mistrovský kus {chief d'oeuvre} ve všech bodech, totiž postřihovat, valchovat a upravovat {appareiller}.
+- typ: odstavec
+  de: |-
+    13. Item, que nul ne pourra ouvrer depuis vespres au samedy, ne à veille de Nostre-Dame, ne mettre avant au dimanche, ne vendre ne acheter auxdites festes de Nostre-Dame; mais aux dimanches et auxdites festes de Nostre-Dame, aura quatre personnes desdiz mestiers, tenanz ouvrouers, qui mectront avant pour servir ceulx qui auront necessité et pour les trespassans; et y mectra chacun à son tour. Et qui fera le contraire, il paiera dix sols d'amende; c'est assavoir, vj sols au Roy et iiij sols aux jurez.
+  cs: |-
+    13. Item, nikdo nesmí pracovat od nešpor v sobotu ani v předvečer svátku Panny Marie, ani v neděli vykládat zboží {mettre avant}, ani o řečených svátcích Panny Marie prodávat nebo kupovat; ale o nedělích a o řečených svátcích Panny Marie budou čtyři osoby z řečených řemesel, které mají dílnu, vykládat zboží, aby posloužily těm, kdo budou mít potřebu, a pocestným; a každý je bude vykládat, až na něho přijde řada. A kdo učiní opak, zaplatí pokutu deset sous, totiž 6 sous králi a 4 sous přísežným.
+- typ: odstavec
+  de: |-
+    14. Item, tous ceulx qui prendront aumuces à fouler ou tondre de sizaille ou de chardon appareiller, se il les empirent par deffault de leur appareil, et qu'elles soient trouvées faulses par les jurez, paieront l'amende de vij sols; c'est assavoir, v sols au Roy, ij aux jurez; et si paieront l'aumuce à celui à qui ils l'auront prise.
+  cs: |-
+    14. Item, všichni, kdo přijmou almuce k valchování nebo k postřihování nůžkami či k úpravě štětkou, zaplatí, pokud je pokazí vadnou úpravou {appareil} a přísežní je shledají vadnými, pokutu 7 sous, totiž 5 sous králi a 2 přísežným; a kromě toho zaplatí almuci tomu, od koho ji převzali.
+- typ: odstavec
+  de: |-
+    15. Item, que nul ne nulle ne pourra allouer varlet d'autrui jusques à ung mois près de la fin de son service, sur peine de xv sols d'amende; c'est assavoir,
+  cs: |-
+    15. Item, nikdo, muž ani žena, nesmí najmout {allouer} cizího pacholka dříve než měsíc před koncem jeho služby, pod pokutou 15 sous, totiž
+poznamky:
+- n: 1
+  text: '„Aumuces à l''esguille“ (almuce „na jehle“) byly patrně pletené nebo jehlou šité almuce, na rozdíl od valchovaných plstěných; srov. čl. 22 („aumuces faites à l''esguille“). Římské číslice tisku jsou v překladu převedeny na arabské.'
+- n: 2
+  text: 'První ranní zvonění u kostela Saint-Jacques (patrně Saint-Jacques-de-la-Boucherie) a troubení noční hlídky na Châteletu oznamovaly rozednění a začátek pracovního dne; „couvrefeu“ (večerka, doslova „přikrytí ohně“) bylo večerní zvonění, po němž se nesmělo pracovat.'

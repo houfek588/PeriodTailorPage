@@ -1,0 +1,50 @@
+id: '513'
+list: '513'
+strana: recto
+sken: 538
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Lettres qui règlent l'usage qui sera fait des deniers communs du métier des Foulons & des Lanneurs de la Ville de Lormoye.
+  cs: (a) Listina, která upravuje, jak se mají užívat společné peníze řemesla valchářů a česačů v městě Lormoye.
+- typ: odstavec
+  de: CHARLES VI. à Paris, en Mai 1402.
+  cs: Karel VI. V Paříži, v květnu 1402.
+- typ: odstavec
+  de: |-
+    CHARLES, &c. Savoir faisons à tous présens & avenir, Nous avoir esté exposé de la partie des Maistres Foulons & Lanneurs de la Ville de (b) Lormoye, que comme tous yceulx Foulons & Lanneurs soient tenuz de paier chascun an seize Deniers Parisis pour ij Messes qui sont chantées en l'Eglise de Saint Jehan de Lourmoye, l'une du Saint Esperit, le Lundi, & l'autre de Requiem, le Vendredi, par chascune sepmaine de l'an, & ne pevent aler en besongne jusques à ce que lesdictes Messes soient chantées aux jours dessus nommez, & chascun d'iceulx qui n'est à ladicte Messe, est tenuz de payer XII Deniers Parisis; & aussi tous ceulx qui viennent de dehors faire leur mestier en ladicte Ville, sont tenuz, doivent & paient chascun pour une foiz, six Solz Parisis, pour leur bien-venue, & quant ilz veullent ouvrer & prendre tâche desdiz Maistres, ilz doivent & paient chascun pour une foiz, quinze Solz Parisis; & tous ceulx tant venuz de dehors comme de ladicte Ville, pourveu qu'il ait servi trois ans ᵇ en bonne aprise, chascun d'iceulx doit & paie pour lever & tenir ᶜ ouvrouer de son mestier, cent Solz Parisis; & avec ce, quant il advient que aucun d'iceulx dudit mestier, va de vie à trespassement en la dicte Ville, ilz sont tous tenuz de aler & estre à la Messe, & lui faire & tenir compaignie jusques à son enterrement, & ᵈ convoier aus torches dudit mestier, sur peine de paier par chascun des défaillans, douze Deniers Parisis; & se aucun dudit mestier se marie dehors la Ville, il doit dix Solz Parisis, & s'il se marie en ladicte Ville, il ne doit que cinq Solz Parisis; & fault que à la Messe d'icellui qui se marie, tous les dessusdiz soient, ou senon, sont tenuz de paier chascun XII. Deniers Parisis; & y a ordenée une certaine personne de par ledit mestier, qui va faire les semonces d'ostel en ostel, tant pour faire compagnie audit trespassé, comme pour estre à la Messe dudit marié; & avec ce, sont tenuz tous les dessus nommez d'estre la veille de Sainte Croix en Septembre, aux Vespres & à la Messe pour acompaigner leur
+  cs: |-
+    Karel atd. Všem přítomným i budoucím oznamujeme, že nám mistři {Maistres} valcháři {Foulons} a česači {Lanneurs} z města (b) Lormoye[^1] předložili toto: Všichni tito valcháři a česači jsou povinni platit každý rok šestnáct denárů {Deniers} pařížských na dvě mše, které se zpívají v kostele svatého Jana v Lourmoye každý týden v roce, jedna k Duchu svatému v pondělí a druhá zádušní {Requiem} v pátek; a nesmějí jít do práce, dokud nejsou ty mše v uvedené dny odzpívány, a každý z nich, kdo na té mši není, je povinen zaplatit dvanáct denárů pařížských. Také všichni, kdo přicházejí odjinud provozovat své řemeslo {mestier} v řečeném městě, jsou povinni zaplatit a platí každý jednou provždy šest sou {Solz} pařížských za své uvítání; a když chtějí pracovat a brát práci od řečených mistrů, platí každý jednou provždy patnáct sou pařížských. Všichni, ať přišli odjinud, nebo jsou z řečeného města, pokud sloužili tři roky ᵇ v řádném učení, platí každý za to, že otevře a vede ᶜ dílnu {ouvrouer} svého řemesla, sto sou pařížských. Kromě toho, když se stane, že některý z příslušníků toho řemesla v řečeném městě zemře, jsou všichni povinni jít na mši a být na ní, doprovázet ho až k jeho pohřbu a ᵈ jít v průvodu s pochodněmi {torches} řemesla, pod pokutou dvanácti denárů pařížských, kterou zaplatí každý, kdo se nedostaví. Jestliže se někdo z toho řemesla ožení mimo město, platí deset sou pařížských, a jestliže se ožení v řečeném městě, platí jen pět sou pařížských; a na svatební mši toho, kdo se žení, musí být všichni výše uvedení, jinak je každý povinen zaplatit dvanáct denárů pařížských. Řemeslo k tomu ustanovilo určitou osobu, která chodí od domu k domu a obesílá [členy], ať už k doprovodu řečeného zemřelého, nebo k účasti na mši řečeného ženicha. Kromě toho jsou všichni výše jmenovaní povinni být v předvečer zářijového svátku svatého Kříže[^2] na nešporách a na mši, aby doprovázeli svou
+- typ: odstavec
+  de: ᵇ en bon apprentissage.
+  cs: ᵇ v dobrém učení [en bonne aprise].
+- typ: odstavec
+  de: ᶜ boutique.
+  cs: ᶜ dílna, krám [ouvrouer].
+- typ: odstavec
+  de: ᵈ aller au convoi avec des torches, ou accompagner ceux qui les portent.
+  cs: ᵈ jít v pohřebním průvodu s pochodněmi nebo doprovázet ty, kdo je nesou [convoier aus torches].
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: (a) Trésor des Chartres, Registre 157. Pièce IIIIˣˣ XIX. (99.)
+  cs: (a) Trésor des Chartres, Registre 157. Pièce IIIIˣˣ XIX. (99.)
+- typ: odstavec
+  de: |-
+    (b) Lormoye.] Elle est nommée plus bas Lourmoye. C'est apparemment Lormoye dans la Beauce, Diocèse & Election de Chartres. Voyez le Dictionnaire universel de la France, à ce mot.
+  cs: |-
+    (b) Lormoye.] Níže se nazývá Lourmoye. Je to patrně Lormoye v Beauce, v chartreské diecézi a v chartreské elekci[^3]. Viz Dictionnaire universel de la France, heslo Lormoye.
+poznamky:
+- n: 1
+  text: |-
+    Editor místo ztotožňuje s Lormoye v Beauce (pozn. b). Dnes jde nejspíš o obec Lormaye (dép. Eure-et-Loir), která sousedí s Nogent-le-Roi; tomu odpovídá i to, že listinu dříve vydal bailli z Mantes, Nogent-le-Roi, Anet, Bréval a Montchauvet (s. 514).
+- n: 2
+  text: |-
+    „la veille de Sainte Croix en Septembre“ – předvečer svátku Povýšení svatého Kříže (14. září), tedy 13. září.
+- n: 3
+  text: |-
+    Élection – finanční a daňový obvod královské správy (pod vedením „élus“), do něhož se Francie v 18. století členila vedle diecézí.
