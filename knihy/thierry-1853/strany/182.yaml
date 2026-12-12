@@ -1,0 +1,57 @@
+id: '182'
+list: '182'
+strana: verso
+sken: 266
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sont avant visetez par lesdis eswars, sur peine de xx solz d'amende, les xvi solz à la ville et iiii solz ausdis eswars, pour oster les mauvaises oeuvres quant aux marchans forains, à paine de xx solz d'amende que paiera l'acheteur qui l'achetera pour revendre, à applicquier à ladicte ville.
+  cs: |-
+    je předtím neprohlédli uvedení ohledači {eswars}, pod pokutou {amende} 20 sou {solz}, z toho 16 sou městu a 4 sou uvedeným ohledačům, aby se u přespolních kupců {marchans forains} odstranila špatná díla; [a to] pod pokutou 20 sou ve prospěch uvedeného města, kterou zaplatí kupující, jenž [zboží] koupí, aby je dále prodal.
+- typ: odstavec
+  de: |-
+    16. Item, les ouvriers dudit mestier ne porront taindre ne faire taindre leurs aumuches en boure, en bresil, ne en foeul ne en autres taintures ou couleurs faulces ou mauvaises, mais seront tenus de les taindre ou faire taindre en bonnes couleurs, loyaux et marchandes, et sy ne porront vendre aucunes de leurs denrées taintes, se elles ne sont taintes en bonnes couleurs et marchandes bien et loyaument appareillées, et qui fera le contraire il paiera xx solz d'amende à ladicte ville, et aussy ne les porront vendre comme tains en graine ou en demy-graine, se elles ne sont véritablement ainsy taintes, sur paine d'amende voluntaire et de ardoir les denrées devant leurs maisons, et s'ilz en sont coustumiers, d'estre privé du mestier, et en estre tellement pugny que ce soit example à tous, et pareillement des autrez tainturiers.
+  cs: |-
+    16. Item, řemeslníci {ouvriers} uvedeného řemesla {mestier} nesmějí barvit ani dávat barvit své kukly {aumuches} barvivem z vlněného odpadu {boure}, brazilkou {bresil} ani „foeulem“ {foeul}[^1] ani jinými falešnými či špatnými barvivy nebo barvami, nýbrž budou povinni je barvit nebo dávat barvit dobrými, poctivými a obchodovatelnými barvami; a nesmějí prodávat žádné své barvené zboží {denrées}, není-li obarveno dobrými a obchodovatelnými barvami a dobře a poctivě upraveno; kdo učiní opak, zaplatí uvedenému městu pokutu 20 sou. Rovněž je nesmějí prodávat jako barvené červcem {graine} nebo polovičním červcem {demy-graine}[^2], nejsou-li opravdu takto obarveny, pod pokutou podle uvážení {amende voluntaire} a pod trestem spálení zboží před jejich domy; a dopouštějí-li se toho opakovaně, budou zbaveni řemesla a potrestáni tak, aby to bylo výstrahou všem; a totéž platí o ostatních barvířích {tainturiers}.
+- typ: odstavec
+  de: |-
+    17. Item, seront par nous ordonnés deux proudommes souffissans dudit mestier qui seront eswars et viseteront ensamble les aumuches, bonnetz et autres choses dessusdicts en ledicte ville et banlieue d'Amiens, et raporteront le faulseté qu'ilz y trouveront pardevers nous, pour en faire paier les amendes et ce qu'il appartenra par raison en estre fait.
+  cs: |-
+    17. Item, ustanovíme dva způsobilé bezúhonné muže {proudommes} z uvedeného řemesla, kteří budou ohledači a budou společně prohlížet {viseteront} kukly, čepice {bonnetz} a jiné výše uvedené věci v uvedeném městě Amiens a jeho předměstském okrsku {banlieue}, a nepoctivosti {faulseté}, které přitom zjistí, nám oznámí, abychom za ně dali vybrat pokuty a učinili, co bude po právu.
+- typ: odstavec
+  de: |-
+    18. Item, que lesdis eswars viseteront toutes les aumuches et bonnetz que on amenra de dehors pour vendre en ladicte ville d'Amiens, et tireront et metteront les mauvais hors des bons, desquelz mauvais sera fait comme dit est, et aront lesdis eswars, pour leurs paines et visitations, quatre solz de chacun cent.
+  cs: |-
+    18. Item, že uvedení ohledači prohlédnou všechny kukly a čepice, které se přivezou odjinud na prodej do uvedeného města Amiens, a vyberou a oddělí špatné od dobrých; se špatnými se naloží, jak bylo řečeno, a uvedení ohledači dostanou za svou námahu a prohlídky {visitations} čtyři sou z každého sta [kusů].
+- typ: odstavec
+  de: |-
+    19. Item, lesdis eswars viseteront samblablement toutes les mitaines, cauchettes et coiffes à affuler de nuit, qui seront amenées en ladite ville pour vendre, et aront pour leurs paines de la groisse de coiffes, de mitaines et de cauchettes, iii solz, et meteront les mauvaises hors des bonnes, pour en faire comme dessus.
+  cs: |-
+    19. Item, uvedení ohledači podobně prohlédnou všechny palčáky {mitaines}, punčochy {cauchettes} a noční čepce {coiffes à affuler de nuit}, které se přivezou do uvedeného města na prodej, a dostanou za svou námahu z každého veletuctu {groisse}[^3] čepců, palčáků a punčoch 3 sou; a oddělí špatné od dobrých, aby se s nimi naložilo jako výše.
+- typ: odstavec
+  de: |-
+    20. Item, que tous ceulx qui amenront en icelle ville aucunes denrées appartenans audit mestier, ne porront deslier leurs fardeaux où lesdites denrées seront, ne les vendre, sans apeler lesdis eswars, pour les viseter en la manière que dit est ; et qui sera trouvé faisant le contraire, le marchant à qui les denrées seront paiera xx solz d'amende, xiiii solz à ladicte ville et vi solz ausdis eswars, et celui qui les achétera paiera xx solz, c'est assavoir xvi solz à la ville et iiii solz ausdis eswars ou à ceulx qui l'accuseront.
+  cs: |-
+    20. Item, že všichni, kdo přivezou do tohoto města nějaké zboží náležející k uvedenému řemeslu, nesmějí rozvázat své balíky {fardeaux}, v nichž bude uvedené zboží, ani je prodávat, aniž přivolají uvedené ohledače, aby je prohlédli způsobem, jak bylo řečeno; a bude-li někdo přistižen, že činí opak, zaplatí kupec, jemuž zboží patří, pokutu 20 sou, z toho 14 sou uvedenému městu a 6 sou uvedeným ohledačům, a ten, kdo je koupí, zaplatí 20 sou, totiž 16 sou městu a 4 sou uvedeným ohledačům nebo těm, kdo ho udají.
+- typ: odstavec
+  de: |-
+    21. Item, se aucunes denrées de fauses estoffes sont trouvées ès maisons
+  cs: |-
+    21. Item, jestliže v domech naleznou nějaké zboží z falešných materiálů {estoffes}
+poznamky:
+- n: 1
+  text: |-
+    Zakázaná nestálá barviva. Bresil – brazilka, červené barvivo z dřeva brazilského stromu (Caesalpinia), levná náhražka
+    červce a mořeny. Boure (bourre) – patrně tzv. „rouge de bourre“, nestálé červené barvivo získávané z kozích chlupů a vlněného odpadu předem obarveného mořenou; pozdější barvířské předpisy ho zakazovaly.
+    Foeul (feuil, folium) – patrně fialové barvivo z rostliny Chrozophora tinctoria („tournesol en drapeaux“, folium).
+    Výklad slov boure a foeul je nejistý.
+- n: 2
+  text: |-
+    Graine – červec (kermes), drahé a stálé šarlatové barvivo; „demy-graine“ – barvení napůl červcem a napůl levnějším
+    barvivem (zejména mořenou). Prodávat takové zboží jako barvené čistým červcem bylo podvodem.
+- n: 3
+  text: |-
+    Groisse (grosse) – veletucet, 12 tuctů = 144 kusů.

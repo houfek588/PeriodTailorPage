@@ -1,0 +1,26 @@
+id: '806'
+list: '806'
+strana: verso
+sken: 890
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    En tesmoing de ce, nous avons faict mectre nostre scel à cesdictes présentes.
+  cs: |-
+    Na svědectví toho jsme k této listině dali připojit naši pečeť {scel}.
+- typ: odstavec
+  de: |-
+    Données à Bloys, le unziesme jour d'apvril l'an de grâce mil cinq cens soixante et douze et de nostre reigne le douziesme. Ainsy signé sur le reply, par le roy en son conseil, Dolu. Leues, publiées et registrées, oy et ce consentant le procureur général du roy, à Paris en parlement, le premier jour de juillet l'an mil cinq cens soixante et douze. Ainsi signé : Du Tillet. Collation est faicte à l'original. Signé : Du Tillet.
+  cs: |-
+    Dáno v Blois 11. dne měsíce dubna léta Páně 1572, ve dvanáctém roce našeho kralování. Na ohybu {reply}[^1] podepsáno: Z rozkazu krále v jeho radě, Dolu. Přečteno, vyhlášeno a zapsáno do rejstříku po vyslechnutí a se souhlasem královského generálního prokurátora {procureur général du roy}, v Paříži v parlamentu, 1. dne měsíce července roku 1572. Podepsáno: Du Tillet. Opis byl porovnán s originálem {collation}. Podepsáno: Du Tillet.
+- typ: odstavec
+  de: |-
+    Arch. nation., section judic., reg. du parlem. de Paris, 7ᵉ volume des ordonn. de Charles IX, cote 2 F, fol. 43 vº. — Arch. de l'hôtel de ville d'Amiens, liasse cotée X, nº 7, 14ᵉ dossier, pièce nº 2.
+  cs: |-
+    Arch. nation., section judic., reg. du parlem. de Paris, 7ᵉ volume des ordonn. de Charles IX, cote 2 F, fol. 43 vº. — Arch. de l'hôtel de ville d'Amiens, liasse cotée X, nº 7, 14ᵉ dossier, pièce nº 2.
+poznamky:
+- n: 1
+  text: |-
+    Reply (repli) – přehnutý dolní okraj listiny (plika), na němž se psala kancelářská poznámka a podpis královského sekretáře (zde Dolu); Du Tillet byl písařem (greffier) pařížského parlamentu.

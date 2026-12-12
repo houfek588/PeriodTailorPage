@@ -1,0 +1,55 @@
+id: '347'
+list: '347'
+strana: recto
+sken: 362
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    en la maison d'un maistre peintre esgard, et ainsi des autres; laquelle pièce et chef d'œuvre sera par luy faicte et achevée, le tout pour estre du prix et valeur de xl sols, et sy sera tenu le dit nouveau maistre derechef, quand la pièce et chef d'œuvre sera faicte et achevée, assembler les maistres et esgards pour visiter le dit chef d'œuvre, lequel chef d'œuvre visité et passé, demeurera tout à plain au proffit du dit nouveau maistre, moyennant que le dit nouveau maistre sera tenu de payer et bailler aux dits maistres esgards la somme de l sols pour la visitation dudit chef-d'œuvre, laquelle somme sera la moitié à la dicte confrérie de saint Luc, et l'autre moitié à la volonté des dits maistres, et sy sera tenu le dit nouveau maistre entrer et estre de la confrérie de saint Luc.
+  cs: |-
+    v domě mistra malíře, který je ohledačem {esgard}, a tak i ostatní; a tento kus a mistrovský kus {chef d'œuvre} jím bude zhotoven a dokončen, to vše tak, aby měl cenu a hodnotu 40 sou {sols}; a řečený nový mistr {maistre} bude dále povinen, až bude kus a mistrovský kus zhotoven a dokončen, svolat mistry a ohledače, aby řečený mistrovský kus prohlédli {visiter}; a tento mistrovský kus, prohlédnutý a schválený {passé}, zůstane zcela ve vlastnictví řečeného nového mistra, s tím, že řečený nový mistr bude povinen zaplatit a odevzdat řečeným mistrům ohledačům částku 50 sou za prohlídku {visitation} řečeného mistrovského kusu; z této částky připadne polovina řečenému bratrstvu {confrérie} svatého Lukáše a druhá polovina podle uvážení řečených mistrů; a řečený nový mistr bude také povinen vstoupit do bratrstva svatého Lukáše a být jeho členem.
+- typ: odstavec
+  de: |-
+    27. Item, tous maistres anciens et nouveaux des dits stils et mestier seront tenus doresnavant que, quand il plaira à nostre Redempteur que l'un d'iceux maistres ira de vie à trespas, aller tous ensemble accompagner le corps du dit maistre trespassé, sur l'amende de six deniers pour chacune fois, s'il n'y a légitime empeschement, comme estre dehors de la ville et autres.
+  cs: |-
+    27. Item, všichni mistři, staří i noví, řečených odvětví {stils} a řemesla {mestier} budou napříště povinni, když se našemu Vykupiteli zalíbí, aby některý z těchto mistrů odešel z tohoto světa, jít všichni společně doprovodit tělo řečeného zesnulého mistra; pod pokutou {amende} šesti denárů {deniers} za každý případ, není-li řádné překážky, jako je pobyt mimo město a podobně.
+- typ: odstavec
+  de: |-
+    28. Item, pareillement seront tenus d'aller aux noces les dits maistres, quand un maistre ou compagnon ou plusieurs des dits stils et mestier se marieront, sur l'amende de six deniers tournois pour mettre et employer comme dessus.
+  cs: |-
+    28. Item, stejně budou řečení mistři povinni chodit na svatby, když se bude ženit mistr nebo tovaryš {compagnon} nebo více [osob] z řečených odvětví a řemesla; pod pokutou šesti tourských denárů, které se dají a použijí jako výše.
+- typ: odstavec
+  de: |-
+    29. Item, si aucun fils de maistre veut tenir son mestier, il sera tenu de faire chef d'œuvre, et avecq ce payera seulement et pour toutes choses la somme de xx sols, la moitié à avoir cire pour la dite confrérie et chapelle, et l'autre moitié à la volonté des maistres.
+  cs: |-
+    29. Item, chce-li některý mistrovský syn {fils de maistre} provozovat své řemeslo, bude povinen zhotovit mistrovský kus a kromě toho zaplatí jen, a to za všechno, částku 20 sou, polovinu na vosk {cire} pro řečené bratrstvo a kapli a druhou polovinu podle uvážení mistrů.
+- typ: odstavec
+  de: |-
+    En tesmoing de ce, nous avons mis nostre scel aux causes à ces présentes lettres et estatuts et ordonnances, qui furent faictes et publiées en nostre grand eschevinage, le iiiᵉ jour de febvrier l'an mil cinq cens et huict.
+  cs: |-
+    Na svědectví toho jsme k této listině {lettres}, stanovám {estatuts} a nařízením {ordonnances} připojili svou soudní pečeť {scel aux causes}; byly vydány a vyhlášeny v našem velkém konšelstvu {grand eschevinage}[^1] 3. dne února léta 1508[^2].
+- typ: odstavec
+  de: |-
+    Ainsy signé sur le reply : J. de la Fresnay.
+  cs: |-
+    Podepsáno na záhybu {reply}[^3]: J. de la Fresnay.
+- typ: odstavec
+  de: |-
+    Archiv. d'Abbeville, Registre aux délibérations de la ville d'Abbeville, de 1508 à 1511.
+  cs: |-
+    Archiv. d'Abbeville, Registre aux délibérations de la ville d'Abbeville, de 1508 à 1511.
+poznamky:
+- n: 1
+  text: |-
+    *Grand eschevinage* – plné (velké) zasedání konšelstva, na rozdíl od běžných schůzí užšího sboru.
+- n: 2
+  text: |-
+    Podle starého stylu (rok začínal o Velikonocích); podle dnešního počtu 3. února 1509, jak uvádí editor
+    na okraji ([[342|s. 342]]).
+- n: 3
+  text: |-
+    *Reply* (repli) – přehnutý dolní okraj listiny, na němž se podepisoval písař nebo sekretář, který listinu
+    vyhotovil.

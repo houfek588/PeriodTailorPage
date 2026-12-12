@@ -1,0 +1,56 @@
+id: '253'
+list: '253'
+strana: recto
+sken: 268
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de dehors que ilz ne soient avant visettés par les dis eswars, sur paine de xx solz d'amende, les xvi solz à la ville et quatre solz aus dis eswars, lesquels eswars seront tenus de aler faire le dit eswart incontinent que requis en seront, pour hoster les malvaises œuvres des bonnetts, à paine de xx solz d'amende que paiera l'achetteur qui l'achettera pour revendre, à applicquier à le dicte ville; et au regard des marchans de la dicte ville, ilz porront deschargier leurs aumuches, bonetts et mitaines et cauchettes sans appeller les dis eswars, mais iceulx eswars porront aler viseter, se il leur plaist, leurs dictes denrées en leurs hosteux.
+  cs: |-
+    zvenčí, pokud je uvedení ohledači {eswars} předem neprohlédnou {visettés}, pod pokutou {amende} 20 sou {solz}, z nichž 16 sou připadne městu a 4 sou uvedeným ohledačům; tito ohledači jsou povinni vykonat uvedené ohledání {eswart} neprodleně, jakmile o ně budou požádáni, aby vyřadili špatně udělané čepice {bonnetts}, pod pokutou 20 sou, kterou zaplatí kupec, jenž [takové zboží] koupí, aby je dál prodal, a která připadne uvedenému městu. Pokud jde o kupce z uvedeného města, ti smějí vykládat své kukly {aumuches}, čepice, palčáky {mitaines} a punčošky {cauchettes}, aniž by přivolali uvedené ohledače; ohledači však mohou, uznají-li to za vhodné, jít toto jejich zboží {denrées} prohlédnout {viseter} v jejich domech.
+- typ: odstavec
+  de: |-
+    18. Item, les ouvriers du dit mestier ne porront taindre ne faire teindre leurs aumuches ou bonnetts en poupre, [veul, ne en feul?] ne en autres taintures ou couleurs faulses et malvaises, mais seront tenus de taindre ou faire taindre en boines couleurs, léaux et marchandes, et sy ne porront aucunement vendre de leurs denrées taintes, se elles ne sont taintes en boines coulleurs et marchandes, bien et loyalment appareilliés, et qui fera le contraire il paiera xx solz d'amende à la dite ville, et sy ne les porront vendre comme tains en graine ou en demy grayne, se elles ne sont véritablement ainsy taintes, sur paine d'amende volontaire et de ardoir les denrées devant leurs maisons, et, se ilz en sont coustumés, estre privés du mestier et en estre tellement pugnis que ce soit exemple à tous, et pareillement des aultres teinturiers.
+  cs: |-
+    18. Item, řemeslníci {ouvriers} uvedeného řemesla {mestier} nesmějí barvit ani dávat barvit své kukly nebo čepice nachovou barvou {poupre}[^1], [veul, ne en feul?], ani jinými falešnými a špatnými barvivy nebo barvami, nýbrž jsou povinni barvit nebo dávat barvit dobrými barvami, poctivými a obchodovatelnými; a nesmějí nijak prodávat své barvené zboží, není-li obarveno dobrými a obchodovatelnými barvami a dobře a poctivě upraveno {appareilliés}; kdo by jednal opačně, zaplatí uvedenému městu pokutu 20 sou. A nesmějí je prodávat jako barvené červcem {en graine} nebo napůl červcem {en demy grayne}[^2], nejsou-li tak skutečně obarveny, pod pokutou podle uvážení {amende volontaire} [konšelů] a pod trestem spálení zboží před jejich domy; a dopouštějí-li se toho opakovaně, budou zbaveni řemesla a potrestáni tak, aby to bylo výstrahou všem; a totéž platí o ostatních barvířích {teinturiers}.
+- typ: odstavec
+  de: |-
+    19. Item, seront par nous ordonnés deux preud'hommes souffissans du dit mestier avec ung eschevin, qui seront eswars et visiteront ensemble les aumuches, bonnetts et aultres choses dessus dites en la dite ville et banllieue d'Abbeville, rapporteront le faulseté qu'ilz y trouveront par devers nous, pour en faire paier les amendes et ce qu'il appartiendra raison estre fait, sans prendre congnoissance de cause, à paine de vint solz parisis et pour chacune fois que ce feront.
+  cs: |-
+    19. Item, ustanovíme dva způsobilé {souffissans} bezúhonné muže {preud'hommes} z uvedeného řemesla spolu s jedním konšelem {eschevin}, kteří budou ohledači a budou společně prohlížet {visiteront} kukly, čepice a ostatní výše uvedené věci v uvedeném městě a předměstském okrsku {banllieue} Abbeville a nepoctivost {faulseté}, kterou při tom najdou, oznámí nám, abychom za ni dali zaplatit pokuty a učinit, co bude podle práva náležet; sami však nesmějí ve věci rozhodovat {sans prendre congnoissance de cause}[^3], pod pokutou 20 pařížských sou {solz parisis}, a to pokaždé, když by tak učinili.
+- typ: odstavec
+  de: |-
+    20. Item, que les dis eswars viseteront toutes les aumuches et bonnetts que on amènera du dehors pour vendre en la dite ville d'Abbeville, et thireront et metteront les malvais hors des bons, lesquelz malvais ne seront souffers estre vendus en la dicte ville.
+  cs: |-
+    20. Item, uvedení ohledači prohlédnou všechny kukly a čepice, které se přivezou zvenčí na prodej do uvedeného města Abbeville, a špatné vyberou a oddělí od dobrých; tyto špatné se v uvedeném městě nesmějí prodávat.
+- typ: odstavec
+  de: |-
+    21. Item, les dis eswars viseteront pareillement toutes mytaines, cauchettes et coiffes à affuller de nuyt quy seront amenées en le dicte ville pour vendre, et metteront les malvaises hors des bonnes pour ent faire comme dessus.
+  cs: |-
+    21. Item, uvedení ohledači stejně tak prohlédnou všechny palčáky {mytaines}, punčošky {cauchettes} a čepce na noc {coiffes à affuller de nuyt}, které se přivezou do uvedeného města na prodej, a špatné oddělí od dobrých, aby se s nimi naložilo jako výše.
+- typ: odstavec
+  de: |-
+    22. Item, que, se aucunes denrées de faulses estoffes sont trouvées ès maisons des dis eswars, cellui sur qui le faux ouvrage sera trouvé paiera xxx solz d'amende, c'est assavoir xx solz à la ville et x solz aux encuseurs, et sera le faux ouvrage ars.
+  cs: |-
+    22. Item, najde-li se nějaké zboží z falešných materiálů {faulses estoffes} v domech uvedených ohledačů[^4], zaplatí ten, u koho bude falešný výrobek {faux ouvrage} nalezen, pokutu 30 sou, totiž 20 sou městu a 10 sou udavačům {encuseurs}, a falešný výrobek bude spálen.
+- typ: odstavec
+  de: |-
+    23. Item, deffendons à tous les maistres du dit mestier qu'ilz ne achattent, ne faicent ou soeuffrent achetter par eulx, leurs femmes, maisnies ou aultres, en
+  cs: |-
+    23. Item, zakazujeme všem mistrům {maistres} uvedeného řemesla, aby sami nebo prostřednictvím svých manželek, čeledi {maisnies} či jiných osob kupovali nebo dávali či dovolovali kupovat,
+poznamky:
+- n: 1
+  text: |-
+    Poupre (pourpre) – „nachová“ barva; v textilní praxi 15. století zpravidla levné a nestálé barvivo z lišejníků (orseille), proto zakázané. Slova v hranaté závorce „[veul, ne en feul?]“ jsou nejisté čtení editora (nejasné názvy dalších barviv), ponechaná v původní podobě.
+- n: 2
+  text: |-
+    En graine – barvené červcem (kermes, „grain“), nejdražším a nejstálejším červeným barvivem; „en demy graine“ – barvené směsí červce s levnějším barvivem.
+- n: 3
+  text: |-
+    Sans prendre congnoissance de cause – ohledači věc pouze oznámí konšelstvu, sami ji nesoudí a pokuty neukládají; pokuta 20 sou se zřejmě vztahuje na ohledače, kteří by tuto zásadu porušili.
+- n: 4
+  text: |-
+    „ès maisons des dis eswars“ – doslova „v domech uvedených ohledačů“; snad je míněno zboží, které ohledači najdou v domech [řemeslníků], nebo naopak zboží v domech samotných ohledačů (ti byli sami členy řemesla), na které upozorní udavači. Překládáno doslova.

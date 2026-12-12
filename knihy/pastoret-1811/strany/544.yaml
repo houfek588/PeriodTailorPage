@@ -1,0 +1,47 @@
+id: '544'
+list: '544'
+strana: verso
+sken: 629
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Approbation de quelques Articles ajoutés aux Statuts des Drapiers de Rouen (b), sur l'argent donné ou dépensé par les Maîtres nouvellement reçus.
+  cs: (a) Schválení některých článků připojených ke stanovám soukeníků v Rouenu (b) o penězích, které dávají nebo utrácejí nově přijatí mistři.
+- typ: odstavec
+  de: Louis XI, à Rouen, Août 1462.
+  cs: Ludvík XI., v Rouenu, srpen 1462.
+- typ: odstavec
+  de: |-
+    LOYS, par la grace de Dieu, Roy de France; sçavoir faisons à tous presens et advenir, que comme les prevost, eschevins et freres de la charité du Saint-Sacrement, séant en l'esglise Saint-Nicaise de nostre ville de Rouen, et plusieurs des maistres du mestier de tistre (c) en draps en la drapperie de Rouen, nous ayent fait exposer que ladicte charité qui est fondée et establie de grant ancienneté, est maintenue et soustenue en la pluspart par les maistres et ouvriers dudit mestier de tistre; et en icelle, avec le service divin qui se y fait, sont faictes et accomplies plusieurs euvres charitables, et par especial sont donnez et aumosnez, chacune sepmaine, certains deniers aux freres d'icelle charité, qui sont anciens, malades, pouvres et indigens, et qui, pour occasion desdictes choses, ne pevent plus gaigner leurs vies: et pour ce que lesdiz exposans doubtoient que les deniers de leurdicte charité ne peussent fournir, sans avoir aucun ayde, à continuer aux charges de ladicte charité et entretenement du divin service, eussent entre eulx et d'un commun assentement advisé certains vins et boissons accoustumez estre payez par lesdiz maistres et ouvriez dudit mestier de tistre en draps, pour les vinaiges dudit mestier estre appliquez et convertis en ladicte charité, selon la forme et maniere declairée en certains articles contenuz ès lectres sur ce faictes et passées du consentement desdiz exposans, par le bailly dudit lieu de Rouen, appellé nostre procureur, desquelles la teneur s'ensuit:
+  cs: |-
+    Ludvík, z Boží milosti král Francie. Oznamujeme všem přítomným i budoucím: prévôt {prevost}, konšelé {eschevins} a bratři bratrstva {charité}[^1] Nejsvětější svátosti, sídlícího v kostele Saint-Nicaise v našem městě Rouenu, a mnozí z mistrů {maistres} řemesla {mestier} tkaní (c) sukna {draps} v rouenském soukenictví {drapperie} nám dali přednést, že toto bratrstvo, které je založeno a zřízeno od pradávna, je z největší části udržováno a podporováno mistry a řemeslníky {ouvriers} uvedeného tkalcovského řemesla; a že se v něm vedle bohoslužby, která se tam koná, konají a vykonávají mnohé skutky milosrdenství, a zvláště že se každý týden dávají a jako almužna rozdělují jisté peníze bratřím tohoto bratrstva, kteří jsou staří, nemocní, chudí a nuzní a kteří si z těchto příčin už nemohou vydělávat na živobytí. A protože se uvedení předkladatelé {exposans} obávali, že by peníze jejich bratrstva bez jakékoli pomoci nestačily k tomu, aby bratrstvo mohlo nadále nést své závazky a udržovat bohoslužbu, usnesli se mezi sebou a ve společné shodě, že jisté víno a pitky {boissons}, které obvykle platí uvedení mistři a řemeslníci tkalcovského řemesla sukna, totiž pitné {vinaiges}[^2] tohoto řemesla, se mají věnovat a obrátit ve prospěch uvedeného bratrstva podle formy a způsobu vyložených v jistých článcích {articles} obsažených v listině {lectres}, kterou o tom se souhlasem uvedených předkladatelů vydal a vyhotovil bailli {bailly} téhož místa Rouenu za přizvání našeho prokurátora {procureur} a jejíž znění následuje:
+- typ: odstavec
+  de: |-
+    A TOUS ceulx qui ces presentes lectres verront et orront, Pierres Daron, lieutenant general de noble homme monsieur Guillaume Cousinot, chevalier, seigneur de Montereul-sur-le-Bois, conseiller et chambellan du Roy nostre seigneur, et son bailly de Rouen, salut.
+  cs: |-
+    Všem, kdo tuto listinu uvidí a uslyší, Pierres Daron, generální zástupce {lieutenant general} urozeného muže pana Guillauma Cousinota, rytíře, pána z Montereul-sur-le-Bois, rady a komořího krále, našeho pána, a jeho bailliho v Rouenu, pozdrav.
+- typ: odstavec
+  de: |-
+    Comme les prevost, eschevins et freres de la charité du Saint-Sacrement, séant en l'esglise de Saint-Nicaise de Rouen, et plusieurs des maistres du mestier de tistre en draps en la drapperie de Rouen, nous ayent puis n'a gueres exposé que ladicte charité qui est ordonnée et establie de grant ancienneté en ladicte perroisse Saint-Nicaise, est maintenue et soustenue en la plus grande partie par les maistres et ouvriers dudit mestier de tistre en draps, lesquelz presque tous sont freres, serviteurs et gouverneurs de ladicte charité, en laquelle, avec le service divin qui y est celebré, sont faictes et accomplies plusieurs euvres charitables; par especial, sont baillez, donnez et aumosnez, chascune sepmaine, certains deniers aux freres de ladicte charité qui sont malades, anciens, pouvres et indigens, pour cause desquelles indigences ilz ne pourroient gaigner leurs vies, et lesquelz, moyennant lesdictes aumosnes, sont aucunement substantez et soustenuz, et aultrement seroient contrains
+  cs: |-
+    Prévôt, konšelé a bratři bratrstva Nejsvětější svátosti, sídlícího v kostele Saint-Nicaise v Rouenu, a mnozí z mistrů řemesla tkaní sukna v rouenském soukenictví nám nedávno přednesli, že toto bratrstvo, které je od pradávna zřízeno a ustaveno v uvedené farnosti Saint-Nicaise, je z největší části udržováno a podporováno mistry a řemeslníky tkalcovského řemesla sukna, z nichž téměř všichni jsou bratry, služebníky a správci tohoto bratrstva; že se v něm vedle bohoslužby, která se tam slouží, konají a vykonávají mnohé skutky milosrdenství, a zvláště že se každý týden dávají, rozdělují a jako almužna udílejí jisté peníze {deniers} bratřím tohoto bratrstva, kteří jsou nemocní, staří, chudí a nuzní a pro tuto nouzi si nemohou vydělat na živobytí; tito bratři jsou díky uvedeným almužnám jakžtakž živeni a podporováni, jinak by byli nuceni
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: (a) Trésor des chartes, reg. 198, pièce 440.
+  cs: (a) Trésor des chartes, reg. 198, pièce 440.
+- typ: odstavec
+  de: (b) Voir le tome XIII, pages 55 et suiv. 68 et suiv.; et le tome XIV, pages 472 et suiv.
+  cs: (b) Viz svazek XIII, s. 55 a násl., 68 a násl.; a svazek XIV, s. 472 a násl.
+- typ: odstavec
+  de: (c) Faire un tissu.
+  cs: (c) Zhotovovat tkaninu [tistre].
+poznamky:
+- n: 1
+  text: 'Charité – v Normandii zbožné bratrstvo (často spjaté s řemeslem), které pečovalo o bohoslužby, pohřby a podporu chudých a nemocných členů. V jeho čele stáli prévôt a konšelé (échevins) – volení představení bratrstva, nikoli městští úředníci.'
+- n: 2
+  text: 'Vinaiges (pitné) – obvyklé dávky v penězích nebo na víně, jimiž nový tovaryš při nástupu (výdělek prvního dne) a nový mistr při zřízení dílny „zapíjeli“ své přijetí do řemesla; články je mění na peněžité příspěvky bratrstvu.'

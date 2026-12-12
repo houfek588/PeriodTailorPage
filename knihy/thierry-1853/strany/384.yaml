@@ -1,0 +1,40 @@
+id: '384'
+list: '384'
+strana: verso
+sken: 468
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    l'eswart d'icelles, pour hoster toutes faveurs et suspicions, moiennant que on puist assez trouver des gens de l'estat de ladite saieterie congnoissans le fait desdites saies.
+  cs: |-
+    k ohledání {eswart} [saie], aby se vyloučila jakákoli protekce a podezření, ovšem za předpokladu, že se najde dost lidí ze sajetářského stavu {estat}, kteří se v saie {saies} vyznají.
+- typ: odstavec
+  de: |-
+    35. Item, et sy ne porront nulz dudit mestier estre mis esdis offices, s'il ne est légitime et de léal mariage.
+  cs: |-
+    35. Item, a nikdo z řečeného řemesla {mestier} nesmí být dosazen do řečených úřadů {offices}, není-li z řádného a poctivého manželského lože.
+- typ: odstavec
+  de: |-
+    36. Item, et se aucunes questions se mouvoient entre lesdis eswars et aultres commis, il leur sera interdit et deffendu l'exercise, jusques à ce qu'ilz seront accordez et remys ensamble.
+  cs: |-
+    36. Item, a kdyby mezi řečenými ohledači {eswars} a jinými pověřenci {commis} vznikly nějaké spory, bude jim zakázáno a zapovězeno vykonávat [úřad], dokud se neusmíří a znovu nedohodnou.
+- typ: odstavec
+  de: |-
+    Toutes lesquelles ordonnances nous avons ordonné et ordonnons estre tenus de point en point par la manière qu'elles sont cy-dessus, à tousjours, sans enfraindre, sur les paines que dessus et tout à nostre vollenté et rappel. Du iiiiᵉ jour de juing mil ccccᶜ iiiiˣˣ, en l'eschevinage tenu ledit jour.
+  cs: |-
+    Všechna tato nařízení {ordonnances} jsme nařídili a nařizujeme, aby byla dodržována bod po bodu tak, jak jsou výše uvedena, navždy a bez porušení, pod výše uvedenými tresty, a to vše podle naší vůle a do našeho odvolání. Dne 4. června roku 1480, v konšelstvu {eschevinage} konaném téhož dne.[^1]
+- typ: odstavec
+  de: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 215 vº, 216, 217 et 218 rº et vº.
+  cs: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 215 vº, 216, 217 et 218 rº et vº.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Datum je v tisku psáno „mil ccccᶜ iiiiˣˣ“ – tisíc čtyři sta a čtyřikrát dvacet (quatre-vingts), tj. 1480; horní „ᶜ“ za „cccc“ je patrně sazečský přepis zkratky „cens“.
+- n: 2
+  text: |-
+    Písmeno označení registru je v tisku sázeno malou kapitálkou; na skenu je čitelné jako „N“ (textová vrstva Gallica má „n“), shodně s jinými citacemi tohoto registru v edici.

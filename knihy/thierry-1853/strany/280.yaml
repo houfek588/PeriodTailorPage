@@ -1,0 +1,71 @@
+id: '280'
+list: '280'
+strana: verso
+sken: 364
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    2. Item, que ladite visitacion faicte, lesdis eswars seront tenus de nous faire rapport de ce que trouvé auront touchant ledit chief-d'œuvre, et que lesdis eswars auront pour leur peine et travail de ce faire v solz, que paiera celui qui ainsy léveroit ledict mestier, avec dix solz, pour estre receu au serment dudit chief-d'œuvre¹, au prouffit des eswars, maistres et compagnons dudit mestier pour boire ensamble, ainsi qu'ils ont de coustume.
+  cs: |-
+    2. Item, aby po vykonání uvedené prohlídky {visitacion} byli uvedení ohledači {eswars} povinni podat nám zprávu o tom, co shledali ohledně uvedeného mistrovského kusu {chief-d'œuvre}, a aby uvedení ohledači dostali za svou námahu a práci 5 sou {solz}, které zaplatí ten, kdo by takto zřizoval dílnu v uvedeném řemesle {mestier}, spolu s deseti sou za přijetí k přísaze o uvedeném mistrovském kusu¹, ve prospěch ohledačů, mistrů {maistres} a tovaryšů {compagnons} uvedeného řemesla na společné pití, jak mají ve zvyku.
+- typ: odstavec
+  de: |-
+    3. Item, que se ledit chief-d'œuvre est trouvé ydonne et souffissant par le rapport desdis eswars, que celui qui le aura fait sera receu audit mestier par faisant le serement en tel cas acoustumé², en paiant pour sa maistrise vingt solz pour une fois.
+  cs: |-
+    3. Item, bude-li uvedený mistrovský kus podle zprávy uvedených ohledačů shledán způsobilým a řádným, aby ten, kdo jej zhotovil, byl přijat do uvedeného řemesla složením přísahy {serement} v takovém případě obvyklé² a zaplatil za své mistrovství {maistrise} jednou provždy dvacet sou.
+- typ: odstavec
+  de: |-
+    4. Item, que nulz ne puist lever ledit mestier, que préallablement il n'ait esté apprentis d'icellui mestier en ladicte ville ou aultre ville de loy, par l'espace de deux ans completz, soubz ung des maistres et compagnons dudit mestier de tondeur à secque table, qui ne s'entremette d'autre mestier que de tondre à secque table, et non pas de laver ne de fouler draps, et que de ce il face apparoir, et que son maistre soubz qui il aura demouré et aprins sondit mestier se soit tenu et tiengne content de lui et de son service, et aussy qu'il soit ouvrier ydonne et souffissant et ait acompli ce que dit est.
+  cs: |-
+    4. Item, aby nikdo nesměl zřídit dílnu v uvedeném řemesle {lever ledit mestier}, dokud předtím nebyl učněm {apprentis} tohoto řemesla v uvedeném městě nebo v jiném městě s vlastním právem {ville de loy} po dobu dvou celých let u některého z mistrů a tovaryšů uvedeného řemesla postřihačů na suchém stole {tondeur à secque table}, který se nezabývá jiným řemeslem než postřihem na suchém stole, a nikoli praním ani valchováním {fouler} suken; a aby to prokázal a aby jeho mistr, u něhož pobýval a vyučil se svému řemeslu, s ním a s jeho službou byl a je spokojen; a také aby byl způsobilým a řádným řemeslníkem {ouvrier} a splnil, co bylo řečeno.
+- typ: odstavec
+  de: |-
+    5. Item et avec ce, que doresenavant aucuns des subgetz de ladicte ville en notre jurisdicion ne porra porter ne envoier tondre aucuns draps en la terre du Hocquet ne ailleurs, hors des mettes de nostredite jurisdicion, non plus que l'en y puelt porter biltre ne parer draps, sur et à paine de quarante solz par amende, à applicquier: moictié à ladicte ville, le quart à cellui ou ceulx qui ce feront venir à congnoissance, et l'autre quart aux maistres, compagnons dudit mestier, et de confiscation des draps qui ainsi y auroient esté tondus, se ainsy est qu'ilz soient trouvés mal fais, tondus et retrais, pour en faire à nostre bon plaisir et voulenté.
+  cs: |-
+    5. Item a k tomu, aby napříště nikdo z poddaných {subgetz} uvedeného města v naší pravomoci {jurisdicion} nesměl nosit ani posílat k postřihu žádná sukna {draps} na území Hocquet[^1] ani jinam mimo hranice {mettes} naší uvedené pravomoci, stejně jako tam nelze nosit [sukna] k „biltre“[^2] ani k úpravě {parer}, pod pokutou {amende} čtyřiceti sou, z níž polovina připadne uvedenému městu, čtvrtina tomu nebo těm, kdo to oznámí, a druhá čtvrtina mistrům, tovaryšům uvedeného řemesla; a pod zabavením {confiscation} suken, která by tam byla takto postřižena, ukáže-li se, že jsou špatně zhotovena, postřižena a sražena {retrais}[^3], abychom s nimi naložili podle svého uznání a vůle.
+- typ: odstavec
+  de: |-
+    6. Item, que nul des maistrez et compagnons dudit mestier ne porra ouvrer ne soy entremettre d'icellui mestier en ladicte ville, que préalablement il n'ait baillé cauxcion souffissant pour reffonder, se mestier est, les albus, frauldes, cautelles et déchoites que l'en poeut faire et commettre, tant en l'exercice dudit mestier comme en vendicion, transport et eschange de draps ou autrement, de la somme de quinze livres.
+  cs: |-
+    6. Item, aby žádný z mistrů a tovaryšů uvedeného řemesla nesměl v uvedeném městě pracovat ani se tímto řemeslem zabývat, dokud předtím nesloží dostatečnou kauci {cauxcion} ve výši patnácti liber {livres}, z níž by bylo lze nahradit, bude-li třeba, zneužití {albus}[^4], podvody, úskoky a úbytky {déchoites}[^5], jichž se lze dopustit a jež lze spáchat jak při provozování uvedeného řemesla, tak při prodeji, přepravě a výměně suken, nebo jinak.
+- typ: odstavec
+  de: |-
+    7. Item, que chacun apprentis dudit mestier, incontinent qu'il venra en
+  cs: |-
+    7. Item, aby každý učeň uvedeného řemesla, jakmile vstoupí do
+- typ: odstavec
+  de: |-
+    ¹ C'était, à ce qu'il semble, l'attestation que le chef-d'œuvre était bien de l'apprenti qui voulait passer maître.
+  cs: |-
+    ¹ Šlo, jak se zdá, o potvrzení, že mistrovský kus je skutečně dílem učně, který se chtěl stát mistrem.
+- typ: odstavec
+  de: |-
+    ² Cet autre serment consistait à jurer que le nouveau maître s'acquitterait avec exactitude des devoirs et obligations que lui imposaient les statuts du métier.
+  cs: |-
+    ² Tato další přísaha spočívala v tom, že nový mistr přísahal, že bude svědomitě plnit povinnosti a závazky, které mu ukládají stanovy {statuts} řemesla.
+poznamky:
+- n: 1
+  text: |-
+    *La terre du Hocquet* – území Le Hocquet u Amiens. Editor tento článek v komentáři ([[278|s. 278]])
+    shrnuje jako zákaz dávat sukna k postřihu „v obvodu biskupovy soudní pravomoci“; šlo tedy zřejmě
+    o území mimo pravomoc města.
+- n: 2
+  text: |-
+    *Biltre* – slovo nejasného významu, editor ho nevysvětluje; podle souvislosti další úkon úpravy sukna
+    (vedle postřihu a „parer“, úpravy), který se rovněž nesměl provádět mimo městskou pravomoc. Snad jde
+    o chybu registru nebo tisku za *tistre* (tkát): „porter tistre ne parer draps“ = nosit sukna k tkaní
+    ani k úpravě. Ponecháno v původní podobě.
+- n: 3
+  text: |-
+    *Retrais* (od *retraire*, srazit, zkrátit) – sukno sražené, tj. srovnané a zkrácené navlhčením a sušením
+    při konečné úpravě; ustálená dvojice „tondus et retrais“ se v amienských řádech opakuje
+    (viz [[053|s. 53]]). Výklad není zcela jistý.
+- n: 4
+  text: |-
+    *Albus* – tvar tisku (nebo registru) za *abus*, zneužití.
+- n: 5
+  text: |-
+    *Déchoites* – ztráty, úbytky; editor v úvodu ([[279|s. 279]]) vykládá tuto kauci jako náhradu „déchet des
+    marchandises“, tj. úbytku na svěřeném zboží.

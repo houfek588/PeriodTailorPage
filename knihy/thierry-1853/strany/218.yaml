@@ -1,0 +1,29 @@
+id: '218'
+list: '218'
+strana: verso
+sken: 302
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sergenz constraindre et justicher tous ceulz qui seront reffusans de paier ce à quoy ilz seront assiz et an quoy ilz encherront.
+  cs: |-
+    soudních sluhů {sergenz} donutit a potrestat {justicher} všechny, kdo by odmítli zaplatit to, čím budou obloženi a čemu propadnou.
+- typ: odstavec
+  de: |-
+    Laquelle ordonnance et statut nous avons enjoinct et par ces présentes enjoindons aux dessus nommez cauchetiers de garder, tenir, paier, furnir et entretenir, sur les peines et amendes dessus déclairiés, jusques en nostredicte voulenté et rappel. En tesmoing de ce nous avons mis nostre seel aux causes à ces lettres, données à Amiens en nostre eschevinage, le mardi second jour de mars l'an mil iiiiᶜ cinquante-cincq, pardevant sire Guillaume de Béri, maieur, sire Pierre de May, sire Jehan de Saint-Fuscien, sire Philippe de Morviller, Pierre du Gard, Jacque de Gouy, Pierre le Coincte, Jehan Murgale, Colart le Rendu, Jehan le Carpentier et Guillaume Cardon, eschevins et pluiseurs autres.
+  cs: |-
+    Toto nařízení {ordonnance} a stanovu {statut} jsme uložili a touto listinou ukládáme výše jmenovaným nohavičkářům {cauchetiers}, aby je zachovávali, dodržovali, platili, plnili a udržovali pod výše vyloženými tresty a pokutami {amendes}, podle naší řečené vůle a do našeho odvolání. Na svědectví toho jsme k této listině {lettres} připojili svou soudní pečeť {seel aux causes}. Dáno v Amiens v našem konšelstvu {eschevinage} v úterý 2. dne měsíce března léta 1455[^1], před panem Guillaumem de Béri, starostou {maieur}, panem Pierrem de May, panem Jehanem de Saint-Fuscien, panem Philippem de Morviller, Pierrem du Gard, Jacquem de Gouy, Pierrem le Coincte, Jehanem Murgalem, Colartem le Rendu, Jehanem le Carpentier a Guillaumem Cardonem, konšely {eschevins}, a mnoha jinými.
+- typ: odstavec
+  de: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 57 v°, et 58 r° et v°.
+  cs: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 57 v°, et 58 r° et v°.
+poznamky:
+- n: 1
+  text: |-
+    Datum je ve starém stylu (rok počítaný od Velikonoc): „mil iiiiᶜ cinquante-cincq“ (1455) odpovídá podle
+    dnešního počítání 2. březnu 1456, jak uvádí editor v úvodu na [[216|s. 216]]; tento den připadl
+    (podle juliánského kalendáře) skutečně na úterý.

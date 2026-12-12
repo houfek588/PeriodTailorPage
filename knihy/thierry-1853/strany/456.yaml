@@ -1,0 +1,47 @@
+id: '456'
+list: '456'
+strana: verso
+sken: 540
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    supplians estre gardez et entretenus sans enfraindre, sur paines et amendes telles que dessus. En tesmoing, etc. — Du second jour de septembre mil cccc quatre-vingtz et douze.
+  cs: |-
+    prosebníci zachovávali a dodržovali a neporušovali, pod tresty a pokutami {amendes}, jak jsou výše uvedeny. Na svědectví toho atd. – Dáno 2. září roku 1492.
+- typ: odstavec
+  de: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 201 v°, 2ᵉ cote.
+  cs: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 201 v°, 2ᵉ cote.
+- typ: odstavec
+  de: 1492. 2 octobre.
+  cs: 1492, 2. října.
+- typ: odstavec
+  de: |-
+    Sur ce que Gilles Delebarre, Pierre Deletombe, Jehan Deusin, Simon Bucaille et Jehan Gasson, tous maistres ouvriers jurez du mestier de haute lisse, voz [sic] humbles et obéissans subgetz, nous avoient fait présenter certaine requeste en nostre eschevinage, par laquelle ilz requéroient que, pour le bien et entreténement dudit mestier, et oultre et avec les briefz et ordonnances par nous à eulx naguères baillez et ordonnez sur le fait dudit mestier, il nous pleust leur accorder aucuns pointz et articles qu'ilz avoient advisé entre eulx, veux lesquelz et sur ce eu conseil et advis, nous ausdis supplians, pour le bien de la chose publicque et entreténement d'icellui mestier, avons ordonné et ordonnons à iceulx supplians les pointz et articles cy-aprez déclariez :
+  cs: |-
+    Gilles Delebarre, Pierre Deletombe, Jehan Deusin, Simon Bucaille a Jehan Gasson, všichni přísežní mistři řemeslníci {maistres ouvriers jurez} řemesla {mestier} vysokého stavu {haute lisse}, vaši [sic] pokorní a poslušní poddaní, nám dali předložit v našem konšelstvu {eschevinage} jistou žádost, v níž žádali, abychom jim pro dobro a udržení tohoto řemesla nad rámec a vedle řádů {briefz} a nařízení {ordonnances}, které jsme jim nedávno o tomto řemesle vydali a nařídili, ráčili přiznat jisté body a články {articles}, na nichž se mezi sebou usnesli. Když jsme je shlédli a o tom se poradili a uvážili, nařídili jsme a nařizujeme uvedeným prosebníkům pro obecné blaho a udržení tohoto řemesla body a články níže uvedené:
+- typ: odstavec
+  de: |-
+    1. Primes, que s'il est trouvé cy-aprez par les eswars dudit mestier, en visitant par eulx les pièces d'œuvre qui aront esté faictes par les maistres d'icellui mestier, que icelles pièces d'œuvre, c'est assavoir pas de satin, coulombettes roiez, satin de Bruges de xviii aulnes de long et de large demy-aulne demy-quartier, baucquers de iiii aulnes et demye de long et de large six quartiers, draps d'or et baudequins de la longueur de iiii aulnes et ung quartier à l'aune de ladite ville d'Amiens, ne soient de longueurs, largeurs que dessus, et que la faulte soit par les ouvriers faisant lesdites pièces d'œuvres, iceulx ouvriers en ce cas seront escheux pour chacune fois en amende de x solz, à applicquer : la moictié aux eswars et l'autre moictié à la confrairie dudit mestier.
+  cs: |-
+    1. Předně, zjistí-li napříště ohledači {eswars} uvedeného řemesla při prohlídce {visitant} kusů díla zhotovených mistry {maistres} tohoto řemesla, že tyto kusy díla – totiž atlasové kusy {pas de satin}[^1], pruhované kolombety {coulombettes roiez}, bruggský atlas {satin de Bruges} o délce 18 loktů {aulnes} a šířce půl lokte a půl čtvrtky {quartier}, lavicové pokrývky {baucquers} o délce 4½ lokte a šířce šesti čtvrtek, zlatohlavy {draps d'or} a baldekýny {baudequins} o délce 4 loktů a jedné čtvrtky, vše podle lokte města Amiens – nemají výše uvedenou délku a šířku, a že chyba je na straně řemeslníků {ouvriers}, kteří uvedené kusy díla zhotovili, propadnou tito řemeslníci v takovém případě pokaždé pokutě {amende} 10 sou {solz}, jež připadne z poloviny ohledačům a z druhé poloviny bratrstvu {confrairie} tohoto řemesla.
+- typ: odstavec
+  de: |-
+    2. Item, et s'il est trouvé par lesdis eswars que lesdites pièces d'ouvrages dessus déclarées ne soient point en ladite largeur et longueur, par la coulpe et faulte des maistres d'icellui mestier qui aront ourdi sur le mestier lesdites pièces trop courtes, iceulx maistres seront pareillement escheux en amende de dix solz, à applicquer comme dessus.
+  cs: |-
+    2. Item, zjistí-li uvedení ohledači, že výše uvedené kusy díla nemají uvedenou šířku a délku vinou a chybou mistrů tohoto řemesla, kteří uvedené kusy nasnovali {ourdi} na stavu {mestier} příliš krátké, propadnou tito mistři rovněž pokutě deseti sou, jež připadne jako výše.
+- typ: odstavec
+  de: |-
+    3. Item, que nulz maistres dudit mestier ne porront ouvrer ne faire ouvrer en ladite ville d'icellui mestier, que l'ouvrage ne soit bon, léal et marchant; et s'il est trouvé que icellui ouvrage ne soit bon, léal ne marchant, lesdis eswars porront prendre ledit ouvrage, qui sera confisqué à ladite ville. Et sy seront tenus paier iceulx maistres, pour chascune fois qu'ilz seront trouvez avoir fait ledit malvais ouvrage, pareille amende de xx solz, c'est assavoir : x solz à ladite ville, v solz aux eswars et autres v solz à ladite confrairie.
+  cs: |-
+    3. Item, žádní mistři tohoto řemesla nesmějí ve městě v tomto řemesle pracovat ani dávat pracovat jinak, než aby bylo dílo dobré, poctivé a kupecké jakosti {marchant}; a zjistí-li se, že dílo není dobré, poctivé ani kupecké jakosti, smějí je ohledači zabrat a bude zabaveno {confisqué} ve prospěch města. A tito mistři budou kromě toho povinni zaplatit pokaždé, když budou přistiženi, že takové špatné dílo zhotovili, rovněž pokutu 20 sou, a to 10 sou městu, 5 sou ohledačům a dalších 5 sou uvedenému bratrstvu.
+- typ: odstavec
+  de: |-
+    4. Item, se lesdites pièces d'œuvre que feront iceulx maistres sont
+  cs: |-
+    4. Item, budou-li kusy díla, které tito mistři zhotoví,
+poznamky:
+- n: 1
+  text: 'Pas de satin – výraz je nejasný; snad zkomolené „pans“ (díly, kusy) nebo „draps de satin“ (atlasové látky). Překládáno „atlasové kusy“. Quartier = čtvrtka lokte; měří se amienským loktem.'

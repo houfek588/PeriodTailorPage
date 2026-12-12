@@ -1,0 +1,55 @@
+id: '072'
+list: '072'
+strana: verso
+sken: 87
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    kemanda de par les eskevins que tes dras il ne faisist plus, et que chil dras il fesist taindre en noire burnette et nient en autre couleur. Et en jura lx sols. Si ne prinst on xxx 1306 (sic).
+  cs: |-
+    bylo nařízeno {kemanda}, aby taková sukna už nedělal a aby to sukno dal obarvit na černý brunet {noire burnette}, a na žádnou jinou barvu. A bylo mu za to přisouzeno {en jura} 60 sou {sols}, z čehož se 30 nevybralo.[^1] 1306 (sic).[^2]
+- typ: odstavec
+  de: |-
+    Bibl. imp. collect. de Dom Grenier, vol. 59 (ixᵉ paq. art. 5), fol. 128 vº.
+  cs: |-
+    Bibl. imp. collect. de Dom Grenier, vol. 59 (ixᵉ paq. art. 5), fol. 128 vº.
+- typ: nadpis
+  uroven: 2
+  de: II.
+  cs: II.
+- typ: odstavec
+  de: 1384. 9 Décembre.
+  cs: 9. prosince 1384.
+- typ: odstavec
+  de: |-
+    Le ixᵉ jour de décembre l'an m ccc lxxxiv, un demi drap de couleur de ganet fu trouvé en le possession de Jehan le Fevre, tisserant, au quel il faloit iii fieux du compte qu'il devoit avoir, et pour cheste cause fu jugié par les eskevins à ycellui estre ars, et fu ars le dit jour, sire Jehan Landée adonc maieur.
+  cs: |-
+    Dne 9. prosince léta 1384 bylo u Jehana le Fevre, tkadlce {tisserant}, nalezeno půl sukna {demi drap} žlutavé barvy {couleur de ganet}[^3], kterému chyběly 3 nitě {fieux} z počtu {compte}, jaký mělo mít; a z té příčiny konšelé {eskevins} rozhodli, že má být spáleno {ars}; a bylo spáleno téhož dne. Starostou {maieur} byl tehdy pan Jehan Landée.
+- typ: odstavec
+  de: |-
+    Bibl. imp. collect. de Dom Grenier, vol. 91 (xivᵉ paq. nº 3), p. 152.
+  cs: |-
+    Bibl. imp. collect. de Dom Grenier, vol. 91 (xivᵉ paq. nº 3), p. 152.[^4]
+poznamky:
+- n: 1
+  text: |-
+    *Et en jura lx sols. Si ne prinst on xxx* – výklad nejistý. *Jura* chápu jako soudní výrok konšelů (přísežných
+    soudců), tj. „přisoudili mu 60 sou“; možné je i „přísahal (zavázal se) za to 60 sou“. Druhá věta doslova
+    „a nevzalo se 30“, tj. polovina pokuty byla zřejmě prominuta (nebo za „xxx“ něco v předloze chybí – v tisku
+    je za číslem mezera).
+- n: 2
+  text: |-
+    „1306 (sic)“ – datum je v předloze a editor je označuje jako pochybné; podle data na okraji komentáře
+    („1360-1384“, [[071|s. 71]]) jde nejspíš o přesmyk číslic místo 1360.
+- n: 3
+  text: |-
+    *Ganet* – nejspíš pikardský tvar slova *jaunet* (žlutavý; pikardské *g* odpovídá francouzskému *j*, srov.
+    *gardin* = jardin). Výklad nejistý. *Fieux* = fils (nitě); editor v komentáři mluví o útku (*trame*), ač
+    „počet“ (*compte*) sukna se obvykle udával podle nití osnovy.
+- n: 4
+  text: |-
+    Níže začíná kus VIII (Charte d'Édouard Iᵉʳ … sur le serment que lui demandait la commune d'Abbeville) a pod
+    čarou jsou jeho poznámky ¹–²; nepřepisuje se.

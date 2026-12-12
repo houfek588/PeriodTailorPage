@@ -1,0 +1,32 @@
+id: '282'
+list: '282'
+strana: verso
+sken: 366
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    son apprentis dudit mestier, sur paine de xl solz d'amende à appliquier comme dessus.
+  cs: |-
+    svého učně {apprentis} v uvedeném řemesle {mestier}, pod pokutou {amende} 40 sou {solz}, která připadne, jak je výše uvedeno.
+- typ: odstavec
+  de: |-
+    15. Item et avec ce, que tous les maistres et compagnons dudit mestier yront et seront tenus de aler eulx ou leurs femmes aux honneurs des nopces, enterremens ou services de ceulx dudit mestier, sur et à paine de huit deniers d'amende, au prouffit du cierge iiiiᵈ, et aux compagnons dudit mestier iiiiᵈ, se ainsy n'est qu'il y ayt excusacion légitisme.
+  cs: |-
+    15. Item a k tomu, aby všichni mistři {maistres} a tovaryši {compagnons} uvedeného řemesla chodili a byli povinni chodit, oni sami nebo jejich ženy, na čestnou účast {honneurs} při svatbách, pohřbech nebo zádušních mších {services} těch, kdo patří k uvedenému řemeslu, pod pokutou osmi denárů {deniers}: 4 denáry ve prospěch svíce {cierge} a 4 denáry tovaryšům uvedeného řemesla, ledaže by měli řádnou omluvu {excusacion légitisme}[^1].
+- typ: odstavec
+  de: |-
+    Toutes lesquelles choses nous avons accordé auxdits tondeurs à secque table, en nostre voulenté et rappel. En tesmoing de ce avons mis nostre seel aux causes à ces lettres, données à Amiens en nostredit eschevinage, le xᵉ jour de décembre l'an mil cccc lx et quatre.
+  cs: |-
+    Všechny tyto věci jsme uvedeným postřihačům na suchém stole {tondeurs à secque table} udělili podle naší vůle a do našeho odvolání. Na svědectví toho jsme k této listině {lettres} připojili svou soudní pečeť {seel aux causes}. Dáno v Amiens v našem uvedeném konšelstvu {eschevinage} 10. dne prosince léta 1464.
+- typ: odstavec
+  de: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 51 et 52.
+  cs: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 51 et 52.
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „légitisme“ (zřejmě tisková nebo písařská chyba za *légitime*, řádný, oprávněný).

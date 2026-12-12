@@ -1,0 +1,62 @@
+id: '181'
+list: '181'
+strana: recto
+sken: 265
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ouvriers meteroit en oeuvre autrement que dit est, dont ladite ville ara la moictié, et le cierge dudit mestier l'autre moictié.
+  cs: |-
+    řemeslníky {ouvriers} zaměstnal jinak, než je řečeno; z ní připadne polovina uvedenému městu a druhá polovina svíci {cierge} uvedeného řemesla {mestier}.
+- typ: odstavec
+  de: |-
+    8. Item, que nul ne porra mettre varlet ne aprentis d'aultrui en oeuvre, se ce n'est du congié du maistre ou de celui à qui il sera loué, à paine de xx solz d'amende, xiiii solz à la ville et vi solz ausdis eswars, et autant en paiera le varlet comme le maistre.
+  cs: |-
+    8. Item, že nikdo nesmí zaměstnat cizího pacholka {varlet} ani učně {aprentis}, leda se svolením mistra {maistre} nebo toho, k němuž je najat, pod pokutou {amende} 20 sou {solz}, z toho 14 sou městu a 6 sou uvedeným ohledačům {eswars}; a stejně tolik zaplatí pacholek jako mistr.
+- typ: odstavec
+  de: |-
+    9. Item, que nulz foulons ne autres dudit mestier ne porront prendre aumuches ne bonnetz à fouler, se ce n'est de ceulx d'icellui mestier tenans ouvroir ou qui ont levé leur mestier, pour pluiseurs larrechins de demourans de filz de laines à drapper et autrez mauvais larchins qui s'en porroient ensievir de tisserans, filleresses de laines, cardeurs ou tainturiers, qui porroient faire pluiseurs larrechins ès choses dessusdites, et aussy pour les cousturiers ou cousturières, quy y porroient faire pluiseurs larrechins, ou retenroient du filé de leur maistre, à paine de xx solz d'amende, xiiii solz à ladicte ville, et vi solz ausdis eswars.
+  cs: |-
+    9. Item, že žádní valcháři {foulons} ani jiní z uvedeného řemesla nesmějí přijímat kukly {aumuches} ani čepice {bonnetz} k valchování, leda od příslušníků tohoto řemesla, kteří mají dílnu {ouvroir} nebo si řemeslo založili, a to kvůli četným krádežím zbytků vlněné příze určené na sukno {filz de laines à drapper} a jiným zlým krádežím, jichž by se při tom mohli dopouštět tkalci {tisserans}, přadleny vlny {filleresses de laines}, mykači {cardeurs} nebo barvíři {tainturiers}, kteří by mohli na výše uvedených věcech páchat četné krádeže, a také kvůli šičům a švadlenám {cousturiers ou cousturières}[^1], kteří by se tu mohli dopouštět četných krádeží nebo zadržovat přízi {filé} svého mistra; pod pokutou 20 sou, z toho 14 sou uvedenému městu a 6 sou uvedeným ohledačům.
+- typ: odstavec
+  de: |-
+    10. Item, tous ceulx qui prenderont aumuches ou bonnetz à fouler, à tondre et appareillier, et ilz les empirent par deffault de leur apareil, et qu'ilz soient trouvez faulx par lesdis eswars, ilz paieront amende de vii solz, v solz à la ville et ii solz ausdis eswars, et sy paieront le labeur de l'aumuche ou bonnet à cellui de qui il l'aront prins.
+  cs: |-
+    10. Item, všichni, kdo přijmou kukly nebo čepice k valchování, postřihování a úpravě a zhorší je vadnou úpravou {apareil}, takže je uvedení ohledači shledají vadnými {faulx}, zaplatí pokutu 7 sou, z toho 5 sou městu a 2 sou uvedeným ohledačům, a nadto nahradí práci na kukle nebo čepici tomu, od koho ji převzali.
+- typ: odstavec
+  de: |-
+    11. Item, que nul ne porra retaindre ne faire retaindre vieses aumuches ne bonnetz de laine, pour vendre comme noeuf, sur paine de xx solz d'amende, xiiii solz à la ville et vi solz ausdis eswars.
+  cs: |-
+    11. Item, že nikdo nesmí přebarvovat ani dávat přebarvovat staré kukly ani vlněné čepice, aby je prodával jako nové, pod pokutou 20 sou, z toho 14 sou městu a 6 sou uvedeným ohledačům.
+- typ: odstavec
+  de: |-
+    12. Item, se aucuns cousturiers ou cousturières d'aumuches ou de bonnetz à l'aguille font mauvaise cousture ou mauvaisement fachonnée, ilz paieront iiii solz d'amende, iii solz à la ville et xii deniers aux eswars, et sy sera l'aumuche ou bonnet despechié et refait à leurs despens.
+  cs: |-
+    12. Item, jestliže někteří šiči nebo švadleny kukel nebo čepic dělaných jehlou {à l'aguille}[^2] ušijí špatný šev {cousture} nebo [výrobek] špatně vytvarují, zaplatí pokutu 4 sou, z toho 3 sou městu a 12 denárů {deniers} ohledačům; a kukla nebo čepice bude rozpárána a na jejich náklady znovu zhotovena.
+- typ: odstavec
+  de: |-
+    13. Item, se une femme vesve se remarie à homme qui ne soit dudit mestier, elle porra bien tenir ledit mestier et avoir ung varlet souffissant du mestier pour icellui gouverner et le faict de sa marchandise, mais elle ne sen mary ne porront prendre aprentis, ne icellui mary ouvrer dudit mestier, sur peine de xx solz, à applicquier : xiiii solz à la ville et vi solz ausdis eswars.
+  cs: |-
+    13. Item, jestliže se vdova {femme vesve} znovu provdá za muže, který není z uvedeného řemesla, smí uvedené řemeslo dál provozovat a mít způsobilého {souffissant} pacholka z řemesla, aby řídil je i její obchod; ale ani ona, ani její manžel nesmějí přijímat učně a tento manžel nesmí v uvedeném řemesle pracovat, pod pokutou 20 sou, rozdělenou takto: 14 sou městu a 6 sou uvedeným ohledačům.
+- typ: odstavec
+  de: |-
+    14. Item, une femme vesve ne porra prendre apprentis tant qu'elle soit vesve, s'elle ne lui scet souffisamment monstrer ledit mestier, et par l'ordonnance desdis eswars, à paine de xx solz d'amende à applicquier comme dessus.
+  cs: |-
+    14. Item, vdova nesmí, dokud je vdovou, přijmout učně, neumí-li ho uvedenému řemeslu dostatečně naučit, a [jen] podle rozhodnutí uvedených ohledačů, pod pokutou 20 sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    15. Item, que nulz ne porront vendre aumuches ne bonnetz faiz à l'aguille ne aultre marchandise appartenant audit mestier venant de dehors, se ilz ne
+  cs: |-
+    15. Item, že nikdo nesmí prodávat kukly ani čepice dělané jehlou ani jiné zboží náležející k uvedenému řemeslu, které přichází odjinud, pokud
+poznamky:
+- n: 1
+  text: |-
+    Šiči a švadleny (cousturiers, cousturières) tu nejsou krejčí, ale řemeslníci a ženy, kteří pro čepičáře sešívali
+    a dokončovali kukly a čepice (srov. čl. 12); mistr jim svěřoval přízi, a proto se obával jejího zadržování.
+- n: 2
+  text: |-
+    „Bonnetz à l'aguille“ – čepice dělané jehlou, tj. nejspíš pletené na jehlicích (aiguille znamená jehlu i pletací
+    jehlici); pletením čepic, punčoch a palčáků se čepičářství odlišovalo od řemesel pracujících s tkaninou.

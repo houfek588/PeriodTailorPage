@@ -1,0 +1,47 @@
+id: 091
+list: 091
+strana: recto
+sken: 175
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: XXXIII. STATUTS COMPLÉMENTAIRES DE LA CORPORATION DES TISSERANDS.
+  cs: XXXIII. Doplňkové stanovy cechu tkalců
+- typ: odstavec
+  de: |-
+    L'ordonnance suivante, rendue par l'échevinage à la requête des tisseurs de toile, est le complément des statuts du 17 décembre 1354¹ et de ceux du 11 juillet 1407². L'un des articles qu'elle renferme oblige les tisseurs de toile à présenter aux magistrats municipaux une personne dépendant de la juridiction échevinale, qui se porte pour eux caution de cent sous parisis. Cette somme est destinée à indemniser des fraudes et extorsions commises par les tisseurs les habitants qui en auraient été victimes. L'obligation de fournir une caution est un fait à noter dans l'histoire industrielle de cette époque; les statuts des parmentiers d'Amiens nous en ont seuls jusqu'ici offert un exemple³.
+  cs: |-
+    Následující nařízení {ordonnance}, vydané konšelstvem {échevinage} na žádost tkalců plátna {tisseurs de toile}, doplňuje stanovy {statuts} ze 17. prosince 1354¹ a stanovy z 11. července 1407². Jeden z jeho článků ukládá tkalcům plátna předvést městským úředníkům osobu podléhající soudní pravomoci konšelů, která se za ně zaručí kaucí {caution} ve výši sto pařížských sou {sous parisis}. Z této částky se mají odškodnit obyvatelé, kteří by se stali obětí podvodů a vydírání ze strany tkalců. Povinnost složit kauci je pozoruhodná skutečnost v dějinách řemeslné výroby té doby; dosud jsme se s ní setkali jen ve stanovách amienských krejčích {parmentiers}³.
+- typ: odstavec
+  de: 1423. 19 février.
+  cs: 19. února 1423.
+- typ: odstavec
+  de: |-
+    Sachent tout chil qui cest escript verront ou orront que, par les maire et eschevins de le ville et cité d'Amiens, à le requeste des gens du mestier de tistre toilles en la ville et banlieue d'Amiens, et de leur consentement, en augmentant et ampliant les briefz sur ce autreffois fais et iceulx demourans en leur force et vertu, a esté et est fait et ordonné par lesdis maire et eschevins, en leur voulenté et rappel, ce qui s'ensieut:
+  cs: |-
+    Vězte všichni, kdo tento zápis {escript} uvidí nebo uslyší, že starosta {maire} a konšelé {eschevins} města a obce Amiens na žádost lidí z řemesla tkaní plátna {mestier de tistre toilles} ve městě a předměstském okrsku {banlieue} Amiens a s jejich souhlasem, rozšiřujíce a doplňujíce řády {briefz}[^1], které o tom byly vydány již dříve a zůstávají v platnosti a účinnosti, učinili a nařídili a činí a nařizují, podle své vůle a s výhradou odvolání, co následuje:
+- typ: odstavec
+  de: |-
+    1. Primes, que aucun en ladicte ville et banlieue ne soit receu à lever ledit mestier comme maistre, se à ce faire il n'est ydonne et souffissant, et que comme tel il soit certiffié et tesmongnié par les eswars dudit mestier, et aussy que à iceulx eswars il ait fait serment que bien deuement et loyaument il gardera, fera et exercera icellui mestier, avec les briefz, ordonnance et estatus anchiens et ces présens fais et ordonnez pour le fait et exercitute d'icellui.
+  cs: |-
+    1. Předně, nikdo nesmí být v uvedeném městě a předměstském okrsku připuštěn k tomu, aby začal provozovat {lever} uvedené řemeslo {mestier} jako mistr {maistre}, není-li k tomu schopný a způsobilý {souffissant} a není-li mu to osvědčeno a dosvědčeno ohledači {eswars} uvedeného řemesla; a musí také těmto ohledačům přísahat, že bude toto řemeslo dobře, řádně a poctivě zachovávat, provozovat a vykonávat podle starých řádů, nařízení {ordonnance} a stanov {estatus} i podle těchto nynějších, vydaných a nařízených pro jeho provozování a výkon.
+- typ: odstavec
+  de: |-
+    2. Item, que chacun qui volra lever ledit mestier en ladicte ville et banlieue et, avant ce que faire et lever le puist, sera tenu de faire et baillier cauxion souffissante, par devers lesdis maire et eschevins, de personne subgete et justichable à le loy et jurisdicion d'icelle ville, de la somme de cent solz parisis, pour rendre, restituer et récompenser tous les abus et extorcions qu'ilz porroient faire et commettre ou fait et exercite dudit mestier.
+  cs: |-
+    2. Item, každý, kdo bude chtít začít provozovat uvedené řemeslo v uvedeném městě a předměstském okrsku, je povinen dříve, než to bude smět učinit, složit u uvedeného starosty a konšelů dostatečnou kauci {cauxion} ve výši sto pařížských sou {solz parisis}, a to skrze osobu podřízenou právu a soudní pravomoci tohoto města, aby se z ní nahradilo, vrátilo a odčinilo všechno zneužití a vydírání, jichž by se [tkalci] mohli dopustit při provozování a výkonu uvedeného řemesla.
+- typ: odstavec
+  de: ¹ Voy. t. Iᵉʳ, p. 568.
+  cs: ¹ Viz I. svazek, s. 568.
+- typ: odstavec
+  de: ² Voy. ci-dessus, p. 28.
+  cs: ² Viz výše, [[028|s. 28]].
+- typ: odstavec
+  de: ³ Voy. ci-dessus, p. 49, un acte du 23 avril 1408.
+  cs: ³ Viz výše, [[049|s. 49]], listinu z 23. dubna 1408.
+poznamky:
+- n: 1
+  text: |-
+    Briefz (brefs) – psané řády řemesla vydávané konšelstvem a zapisované do městského registru „aux brefs et statuts“, z něhož editor listiny otiskuje.

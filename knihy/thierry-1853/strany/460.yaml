@@ -1,0 +1,38 @@
+id: '460'
+list: '460'
+strana: verso
+sken: 544
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    la drapperie et pareurs en ceste ville d'Amiens nous eussent nagaires fait présenter certaine requeste en nostre eschevinage, par laquelle ilz requéroient que, pour le bien de ladite drapperie et desdits maistres et compaignons, meismement de la chose publicque en icelle ville, il nous pleust leur accorder briefz et ordonnances, ainsi que aient les maistres et compaignons de pluiseurs aultres mestiers en icelle ville d'Amiens; savoir faisons que, veue ladite requeste et sur ce eu conseil et advis audit eschevinage, nous, pour le bien desdicts supplians, de ladicte drapperie et de ladicte chose publicque, avons ordonné et ordonnons à iceux supplians, par fourme de briefz et ordonnances, les poins et articles cy-après déclariez :
+  cs: |-
+    soukenictví {drapperie} a úpravci {pareurs} v tomto městě Amiens nám nedávno dali v našem konšelstvu {eschevinage} předložit jistou žádost, v níž prosili, abychom jim pro dobro soukenictví i těchto mistrů {maistres} a tovaryšů {compaignons}, a zvláště pro obecné dobro tohoto města, ráčili udělit řády {briefz} a nařízení {ordonnances}, jaké mají mistři a tovaryši mnoha jiných řemesel {mestiers} v tomto městě Amiens, oznamujeme, že jsme po zhlédnutí uvedené žádosti a po poradě a uvážení v konšelstvu pro dobro prosebníků {supplians}, soukenictví a obecného dobra těmto prosebníkům formou řádů a nařízení ustanovili a ustanovujeme body a články {articles} níže vyložené:
+- typ: odstavec
+  de: |-
+    1. C'est assavoir, que doresenavant nul ne pourra en ladicte ville estre aprentis pour servir ung des maistres dudit mestier, que préalablement et ainchois icellui aprentis ne ait fait serment par devant les eswars dudit mestier de servir bien et deuement le maistre où il sera mis pour aprendre ledit mestier le temps de deux ans continuelz, sans lesquelz acomplir il ne sera receu pour passer maistre, pour lequel serment et entrée première il fera en icelluy, ledit aprentis sera tenus paier ausdicts eswars cincq solz.
+  cs: |-
+    1. Totiž: odnynějška nesmí nikdo v tomto městě být učněm {aprentis} u některého z mistrů řemesla {mestier}, dokud tento učeň nejprve nesloží před ohledači {eswars} řemesla přísahu, že bude dobře a náležitě sloužit mistrovi, k němuž bude dán, aby se vyučil řemeslu, po dobu dvou nepřetržitých let; dokud je nedovrší, nebude připuštěn k tomu, aby se stal mistrem. Za tuto přísahu a za první vstup, který do řemesla učiní, je učeň povinen zaplatit ohledačům pět sou {solz}.
+- typ: odstavec
+  de: |-
+    2. Item, s'il advient que ledit aprentis se départe auparavant lesdicts deux ans finis, se n'est par le faulte et coulpe de sondit maistre, il sera tenu en ce cas recommancer ses années de nouveau et prendre nouvel maistre pour le servir deux ans continuelz, après lesquelz deux ans acomplis, il sera tenu faire certiffier par le maistre qu'il aura servi comme aprentis esdis deux ans qu'il a bien et deuement servi et comme ung aprentis doit faire, afin de en faire registre, dont, pour son yssue et pour le enregistrer ou registre dudit mestier, ledit aprentis sera tenu paier autre somme de cincq solz.
+  cs: |-
+    2. Item, stane-li se, že uvedený učeň odejde před uplynutím uvedených dvou let, a nebude-li to vinou a proviněním jeho mistra, bude v takovém případě povinen začít svá léta znovu od začátku a vzít si nového mistra, jemuž bude sloužit dva nepřetržité roky. Po dovršení těchto dvou let bude povinen dát si od mistra, jemuž v těchto dvou letech sloužil jako učeň, potvrdit, že sloužil dobře a náležitě, jak má učeň činit, aby se to zapsalo; za svůj výstup [z učení] a za zápis do rejstříku {registre} řemesla je učeň povinen zaplatit další částku pět sou.
+- typ: odstavec
+  de: |-
+    3. Item, aussy nul ne pourra ouvrer ne besongner en ladicte ville comme maistre dudit mestier, que premièrement il n'ait fait ung chief-d'œuvre bien et souffissamment et paié les drois du chierge et de la confrairie d'icelluy.
+  cs: |-
+    3. Item, rovněž nesmí nikdo v tomto městě pracovat ani dělat jako mistr řemesla, dokud předtím dobře a dostatečně nezhotoví mistrovský kus {chief-d'œuvre} a nezaplatí poplatky {drois} na svíci {chierge}[^1] a bratrstvu {confrairie} tohoto řemesla.
+- typ: odstavec
+  de: |-
+    4. Item, que, pour ledit chief-d'œuvre faire, celui qui voulra passer maistre sera tenu de demander aux eswars dudit mestier, et qu'ilz lui seront tenus baillier ung drap qui par eulx sera visité s'il est ou poeust estre souffissant pour ledit chief-d'œuvre, et icellui drap aporter en la maison d'un des plus anciens eswars dudit mestier ou en la maison de aultre telle personne qu'il plaira ausdicts eswars pour le mieulx adviser, pour en icelle y faire ledit chief-d'œuvre par icelui qui vorra passer maistre, à l'aide de ung compaignon qu'il porra prendre pour son aide, pourveu que icelluy compaignon ait esté apprentis soubz l'un des maistres de ladicte ville, ausquelz maistres et eswars, pour les drois de livrer ledit drap et pour leur paine, leur sera paié comme il est de usaige le salaire du paraige d'icelluy drap.
+  cs: |-
+    4. Item, kdo se bude chtít stát mistrem {passer maistre}, je povinen k zhotovení uvedeného mistrovského kusu požádat [o sukno] ohledače řemesla a ti jsou povinni mu dát sukno {drap}, které prohlédnou, zda je nebo může být pro mistrovský kus vyhovující. Toto sukno má [uchazeč] donést do domu některého z nejstarších ohledačů řemesla nebo do domu jiné osoby, jak se ohledačům uzdá za nejlepší, aby v něm ten, kdo se bude chtít stát mistrem, mistrovský kus zhotovil s pomocí tovaryše, kterého si smí vzít na pomoc, pokud se tento tovaryš vyučil u některého z mistrů tohoto města. Těmto mistrům a ohledačům se za právo vydat sukno a za jejich námahu zaplatí, jak je obyčejem, mzda za úpravu {paraige} tohoto sukna.
+poznamky:
+- n: 1
+  text: |-
+    Chierge (cierge) – cechovní svíce, kterou řemeslo udržovalo v kostele či kapli svého bratrstva; poplatky „na svíci“
+    tvořily vedle poplatků bratrstvu společnou pokladnu řemesla.

@@ -1,0 +1,57 @@
+id: '050'
+list: '050'
+strana: verso
+sken: 134
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    un sergent de la ville¹ (art. 13). L'exercice du métier de parmenterie est interdit aux chaussetiers (art. 7), et l'échevinage défend aux parmentiers de vendre du drap en détail (art. 6). D'après l'article 5, les nouveaux maîtres doivent déposer un cautionnement de cent sous parisis pour la première année, afin que s'ilz tailloient mal ung habit, qu'ilz en peussent restituer les bonnes gens. En outre, s'ils gâtent la façon d'un habit, ils payeront deux canes de vin à leurs confrères² (art. 4). Les bourgeois peuvent porter plainte contre les ouvriers parmentiers qui livreront de mauvais ouvrages, et l'article 12, qui est un corollaire des articles 4 et 5, fixe un délai de quinze jours pour les réclamations. Presque toutes les amendes sont partagées de la manière suivante: moitié pour la ville, un quart pour les eswards, et l'autre quart pour le cierge du métier.
+  cs: |-
+    městského soudního sluhu {sergent}¹ (čl. 13). Výkon krejčovského řemesla {métier de parmenterie} je zakázán nohavičkářům {chaussetiers} (čl. 7) a konšelstvo {échevinage} zakazuje krejčím {parmentiers} prodávat sukno {drap} v drobném (čl. 6). Podle článku 5 musí noví mistři {maîtres} na první rok složit kauci {cautionnement} sto pařížských sou {sous parisis}, „aby, kdyby špatně skrojili nějaký oděv {habit}, mohli dobrým lidem nahradit škodu“. Zkazí-li kromě toho ušití {façon} oděvu, zaplatí svým spolubratrům {confrères} dva džbány {canes} vína² (čl. 4). Měšťané si mohou stěžovat na krejčovské řemeslníky {ouvriers}, kteří odvedou špatnou práci, a článek 12, který z článků 4 a 5 vyplývá, stanoví pro stížnosti lhůtu patnácti dnů. Téměř všechny pokuty {amendes} se dělí takto: polovina připadá městu, čtvrtina ohledačům {eswards} a druhá čtvrtina na svíci {cierge} řemesla.
+- typ: odstavec
+  de: 1408. 23 avril.
+  cs: 23. dubna 1408.
+- typ: odstavec
+  de: |-
+    Sachent tout cil qui cest escript verront ou orront que, par les maire et eschevins de le ville d'Amiens, à la requeste des gens du mestier de parmenterie de ladicte ville, et de leur accord et consentement ou de la greigneur et plus saine partie d'iceulx pour ce assemblez pardevant lesdis maire et eschevins, a esté et est ordonné, pour le bien et prouffit commun, ce qui s'ensieut:
+  cs: |-
+    Vězte všichni, kdo tento zápis {escript} uvidí nebo uslyší, že starosta {maire} a konšelé {eschevins} města Amiens na žádost lidí z krejčovského řemesla {mestier de parmenterie} v uvedeném městě a s jejich svolením a souhlasem, popřípadě s [souhlasem] větší a rozumnější části z nich, kteří se za tím účelem shromáždili před uvedeným starostou a konšely, nařídili a nařizují pro obecné dobro a prospěch to, co následuje:
+- typ: odstavec
+  de: |-
+    1. Primes, que aucuns privés et estranges maistres ou aprentis ne puist lever ledit mestier en ladicte ville, sans estre examinez et sermentez par les maistrez jurez dudit mestier se il est à ce souffisant ou non.
+  cs: |-
+    1. Předně, aby žádný mistr {maistres} ani učeň {aprentis}, ať místní {privés}, nebo cizí {estranges}, nesměl v uvedeném městě zřídit uvedené řemeslo, aniž by byl přísežnými mistry {maistrez jurez} uvedeného řemesla vyzkoušen [z toho], zda je k tomu způsobilý {souffisant}, či nikoli, a vzat do přísahy.
+- typ: odstavec
+  de: |-
+    2. Item, que tous ceulz qui seront trouvez ouvrans dudit mestier en cambre ou en aultre lieu secret, sans estre examinez ou sermentés par les maistrez dudit mestier, ou qu'il y ait maistre dudit mestier qui ait livré l'ouvrage, seront enqueux en amende de xx solz parisis, à applicquier moictié au prouffit de ladicte ville d'Amiens, v solz parisis aux maistrez et eswars dudit mestier et v solz au prouffit du chierge d'icellui mestier.
+  cs: |-
+    2. Item, aby všichni, kdo budou přistiženi, že pracují v uvedeném řemesle v komoře {cambre} nebo na jiném skrytém místě, aniž by byli mistry uvedeného řemesla vyzkoušeni nebo vzati do přísahy a aniž by práci dodal {livré l'ouvrage} některý mistr uvedeného řemesla[^1], propadli pokutě 20 pařížských sou {solz parisis}, z nichž polovina připadne uvedenému městu Amiens, 5 pařížských sou mistrům a ohledačům {eswars} uvedeného řemesla a 5 sou ve prospěch svíce {chierge} tohoto řemesla.
+- typ: odstavec
+  de: |-
+    3. Item, que tous ceulz qui seront de nouvel maistrez jurez dudit mestier paieront pour leur bienvenue x solz parisis, à applicquier, v solz ausdis maistres eswars, pour l'exercice et vacacion qu'il convient faire audit office, et v solz au prouffit dudit cierge.
+  cs: |-
+    3. Item, aby všichni, kdo se nově stanou přísežnými mistry uvedeného řemesla, zaplatili jako uvítací poplatek {bienvenue} 10 pařížských sou, z nichž 5 sou připadne uvedeným mistrům ohledačům za práci a čas, které je třeba věnovat uvedenému úřadu {office}, a 5 sou ve prospěch uvedené svíce.
+- typ: odstavec
+  de: |-
+    4. Item, que ceulx qui seront receux en maistre oudit mestier, touteffois qu'ilz
+  cs: |-
+    4. Item, aby ti, kdo budou přijati za mistry v uvedeném řemesle, pokaždé když
+- typ: odstavec
+  de: |-
+    ¹ La désobéissance envers les eswards donnait lieu à des amendes très-fortes contre ceux qui s'en rendaient coupables. Le registre aux délibérations de l'échevinage d'Amiens, de 1455 à 1460, contient plusieurs condamnations prononcées pour ce fait.
+  cs: |-
+    ¹ Neposlušnost vůči ohledačům byla trestána velmi vysokými pokutami. Registr usnesení amienského konšelstva z let 1455 až 1460 obsahuje několik odsouzení vynesených pro tento přečin.
+- typ: odstavec
+  de: ² Il y a peu d'exemples de ces sortes d'amendes; presque toutes étaient en argent.
+  cs: ² Příkladů takových pokut je málo; téměř všechny pokuty byly peněžité.
+poznamky:
+- n: 1
+  text: |-
+    „Sans estre examinez … ou qu'il y ait maistre dudit mestier qui ait livré l'ouvrage“ – čtu jako druhou část
+    záporné podmínky („bez“ – ou zde ve významu „ani“): trestá se tajná práce nevyzkoušeného řemeslníka, za níž
+    nestojí žádný mistr, který by práci odvedl zákazníkovi; práce pacholka pro mistra trestná není. Možné je i opačné
+    čtení (trest pro toho, komu mistr práci tajně zadal). *Cambre* (pikardsky = *chambre*) – soukromá komnata, na rozdíl
+    od veřejně přístupné dílny. *Cane* (v komentáři editora) – pikardská a flanderská míra na víno, džbán.

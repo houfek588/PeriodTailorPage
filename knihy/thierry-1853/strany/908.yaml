@@ -1,0 +1,47 @@
+id: '908'
+list: '908'
+strana: verso
+sken: 992
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    en blanc; et lesdits saieteurs seront tenuz porter leurs coings à ceste fin et peine d'amende arbitraire.
+  cs: |-
+    na bílo {en blanc}; a řečení sajetáři {saieteurs} budou povinni za tímto účelem svá razidla {coings} přinést, pod libovolnou pokutou {amende arbitraire}.
+- typ: odstavec
+  de: |-
+    Permectons aussi aux marchans, tant habitans que forains, de pouvoir achepter ladite saieterye en blanc et de la pouvoir transporter hors de laditte ville incontinent après qu'elle sera foullée et tournée, sans estre abstrainctz, se bon ne leur semble, de la faire teindre et accoustrer de tous poinctz en icelle ville, en paiant touteffois par les achepteurs tous droictz d'imposition, visitacions et plombs, comme celles qui y sont entièrement teintes et accoustrées.
+  cs: |-
+    Dovolujeme také kupcům, jak místním, tak přespolním {forains}, kupovat řečené sajetářské zboží {saieterye} nebarvené, na bílo, a vyvážet je z řečeného města, jakmile bude vyvalchováno {foullée} a obráceno {tournée}, aniž by byli povinni, nebude-li se jim to zdát dobré, dát je v tomto městě obarvit a ve všem upravit {accoustrer}; kupující však zaplatí všechny poplatky z dávek {droictz d'imposition}, za prohlídky {visitacions} a za plomby {plombs} stejně jako za zboží, které je zde úplně obarveno a upraveno.[^1]
+- typ: odstavec
+  de: |-
+    De toutes lesquelles amendes les esgardz ou accusateurs auront ung tiers.
+  cs: |-
+    Ze všech těchto pokut {amendes} dostanou ohledači {esgardz} nebo žalobci {accusateurs} třetinu {tiers}.
+- typ: odstavec
+  de: |-
+    Les autres articles des ordonnances et reiglemens dudit estat de saieterie qui ne sont contenues à ces présentes demeurans en leur force et vertu. Ce que avons ordonné estre publié à son de trompe et cry public par les carfours de ladite ville et au marché au fillé, à ce que aucun n'en prétende cause d'ignorance.
+  cs: |-
+    Ostatní články {articles} nařízení {ordonnances} a řádů {reiglemens} řečeného sajetářského řemesla {estat de saieterie}, které nejsou obsaženy v této listině, zůstávají v platnosti a účinnosti. To jsme nařídili vyhlásit za zvuku trubky a veřejným vyvoláním na křižovatkách řečeného města a na trhu s přízí {marché au fillé}, aby se nikdo nemohl vymlouvat na neznalost.
+- typ: odstavec
+  de: |-
+    Fait en nostredit eschevinage, le xiiiᵉ jour de mars mil vᶜ soixante dix-huit.
+  cs: |-
+    Dáno v našem řečeném konšelstvu {eschevinage} 13. dne března 1578.
+- typ: odstavec
+  de: |-
+    Publié à son de trompe et cry public par les carfours et lieux accoustumez à faire criz et publicacions en la ville d'Amyens et au marché au fillé d'icelle, le quatorzième jour de mars mil cinq cens soixante-dix-huict.
+  cs: |-
+    Vyhlášeno za zvuku trubky a veřejným vyvoláním na křižovatkách a místech obvyklých pro provolávání a vyhlášky ve městě Amiens a na jeho trhu s přízí 14. dne března 1578.
+- typ: odstavec
+  de: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux chartes coté Q 1, fol. 204 rº à 206 rº.
+  cs: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux chartes coté Q 1, fol. 204 rº à 206 rº.
+poznamky:
+- n: 1
+  text: |-
+    *Tournée* – význam nejistý; patrně dokončovací úkon po valchování (obrácení, napnutí či přeměření kusu), po němž byla látka připravena k barvení a úpravě. *Accoustrer* – upravit, apretovat (postřih, kalandrování, lisování). Smyslem ustanovení je, že nebarvené saie a sajety lze vyvážet k obarvení jinam, ale městské poplatky se z nich platí stejně jako ze zboží dokončeného v Amiens.

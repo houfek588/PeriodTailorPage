@@ -1,0 +1,64 @@
+id: '247'
+list: '247'
+strana: recto
+sken: 331
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    faicte et là où il y ara à dire, et le aporter pardevers nous, pour en faire et ordonner ainsy qu'il appartenra.
+  cs: |-
+    zhotovené a s vadou {là où il y ara à dire}, a přinášeli je k nám, abychom s nimi naložili a rozhodli o nich, jak bude náležet.
+- typ: odstavec
+  de: |-
+    4. Item, que tous les tapissiers ouvrans dudit mestier en ladite ville d'Amiens seront tenus doresenavant de faire ledit mestier bien justement et loyaument, et faire leurs couvertures et ouvrages de bonne estoffe, c'est assavoir que nulz ne mette plus quelque taincture de waide en couverture et ouvrage là où il y ara poil, sur peine d'amende de xxˢ à applicquier à ladite ville, et de l'ouvrage en estre fait à nostre voulenté.
+  cs: |-
+    4. Item, aby všichni tapiséři {tapissiers} pracující v uvedeném řemesle {mestier} v uvedeném městě Amiens byli napříště povinni provozovat uvedené řemeslo dobře, spravedlivě a poctivě a zhotovovat své přikrývky {couvertures} a výrobky z dobrého materiálu {estoffe}; totiž aby nikdo už nedával žádnou barvu z borytu {taincture de waide} do přikrývky a výrobku, v nichž bude srst {poil}, pod pokutou {amende} 20 sou ve prospěch uvedeného města, přičemž s výrobkem se naloží podle naší vůle.
+- typ: odstavec
+  de: |-
+    5. Item, que nulz ne puist faire aucunes couvertures et ouvrages là où il y ait poil de plus grant layeur que de x quartiers, mais que l'en œuvre de gardelin bon et souffisant ou de poil de vacque ou de chièvre, qui en volra faire, et que l'en ne puist tiltre de poil de vacque tout pur là où il y ait boure, et porront ouvrer, se bon leur samble, desdites estoffes de gardelin, poil de vacque et de chièvre, en viii quartiers, ix quartiers ou x quartiers de large au plus. Et qui vouldra faire couvretoirs ou aultre ouvrage audit mestier de plus grant layeur que de celle dessusdite, que ledit ouvrage soit fait de boure ou de layne tout pur sur fil de canvre ou de lin, sur x solz d'amende à ladite ville.
+  cs: |-
+    5. Item, aby nikdo nesměl zhotovovat žádné přikrývky a výrobky, v nichž je srst, širší {de plus grant layeur} než 10 čtvrtek {quartiers}; ať však ten, kdo je chce dělat, pracuje z dobrého a řádného gardelinu {gardelin}[^1] nebo z kravské či kozí srsti; a aby se nesmělo tkát {tiltre} z čisté kravské srsti tam, kde je vlněný odpad {boure}[^2]. Z uvedených materiálů, z gardelinu, kravské a kozí srsti, smějí pracovat, uznají-li to za dobré, v šíři 8, 9 nebo nejvýše 10 čtvrtek. A kdo bude chtít zhotovovat přikrývky {couvretoirs} nebo jiný výrobek uvedeného řemesla širší, než je výše uvedená šíře, ať je tento výrobek zhotoven z čistého vlněného odpadu nebo z čisté vlny {layne} na konopné nebo lněné niti {fil}, pod pokutou 10 sou ve prospěch uvedeného města.
+- typ: odstavec
+  de: |-
+    6. Item, que lesdis tapissiers porront faire couvretures de xi quartiers de large et de trois aunes de toute laieur, monte ou avalle chacun son quartier, et que chacune couverture ait trois quartiers plus de long que de lé. Et sera chacun maistre dudit mestier tenu de faire à par soy une merque toute diverse des autrez, sur peine de x solz d'amende, à applicquier à ladicte ville.
+  cs: |-
+    6. Item, aby uvedení tapiséři směli zhotovovat přikrývky široké 11 čtvrtek a [také] tři lokte {aunes} v plné šíři, [s odchylkou] o čtvrtku nahoru nebo dolů {monte ou avalle chacun son quartier}[^3], a aby každá přikrývka byla o tři čtvrtky delší než široká {lé}. A každý mistr {maistre} uvedeného řemesla bude povinen mít pro sebe značku {merque} zcela odlišnou od ostatních, pod pokutou 10 sou ve prospěch uvedeného města.
+- typ: odstavec
+  de: |-
+    7. Item, que deux maistres dudit mestier ne puissent ouvrer ne tenir ouvroir ensamble, en commun prouffit ne faire à part, mais chacun à par soy, pour éviter aux frauldes et déchoites qui en porroient advenir, sur et à paine de xx solz d'amende, à applicquier moictié à ladicte ville et l'autre moictié aux eswars et compagnons dudit mestier.
+  cs: |-
+    7. Item, aby dva mistři uvedeného řemesla nesměli pracovat ani mít dílnu {ouvroir} společně, na společný zisk ani na podíl {à part}, nýbrž každý sám za sebe, aby se předešlo podvodům a úbytkům {déchoites}, které by z toho mohly vzejít, pod pokutou 20 sou, z níž polovina připadne uvedenému městu a druhá polovina ohledačům {eswars} a tovaryšům {compagnons} uvedeného řemesla.
+- typ: odstavec
+  de: |-
+    8. Item, que aucuns des maistres et compagnons d'icellui mestier ne puist mettre quelque varlet en œuvre, pour tant qu'il soit loué ou obligié à servir et à faire sa besongne à autre maistre que à celui à qui il ouvrera, sur x solz d'amende, à applicquier moictié à ladicte ville et l'autre ausdis eswars et compagnons.
+  cs: |-
+    8. Item, aby žádný z mistrů a tovaryšů tohoto řemesla nesměl zaměstnat žádného pacholka {varlet}, pokud je najat nebo zavázán sloužit a dělat svou práci jinému mistrovi než tomu, u něhož bude pracovat, pod pokutou 10 sou, z níž polovina připadne uvedenému městu a druhá uvedeným ohledačům a tovaryšům.
+- typ: odstavec
+  de: |-
+    9. Item, se aucuns varlez de dehors viennent pour ouvrer dudit mestier en ladicte ville, faire le porront, et gaigneront leur loyer et feront le mieulx qu'ilz porront par l'espace de xv jours seullement, et s'ilz y demeurent et œuvrent à plus desdis xv jours, ilz seront tenus paier pour une foiz au cierge dudit mestier xii deniers.
+  cs: |-
+    9. Item, přijdou-li nějací přespolní pacholci {varlez de dehors} pracovat v uvedeném řemesle do uvedeného města, smějí tak činit, vydělávat si svou mzdu {loyer} a činit, co nejlépe dovedou, po dobu pouhých 15 dní; zůstanou-li tam a budou-li pracovat déle než uvedených 15 dní, budou povinni zaplatit jednou provždy na svíci {cierge} uvedeného řemesla 12 denárů {deniers}.
+- typ: odstavec
+  de: |-
+    10. Item, que se aucuns maistres dudit mestier va de vie à trespas, la femme
+  cs: |-
+    10. Item, odejde-li některý mistr uvedeného řemesla z tohoto světa, bude žena
+poznamky:
+- n: 1
+  text: |-
+    *Gardelin* – slovo, které se jinde v edici nevyskytuje a které editor nevysvětluje; podle souvislosti levnější
+    textilní materiál (snad hrubá nebo odpadová vlna či příze) uváděný spolu s kravskou a kozí srstí. Ponechávám
+    v původní podobě.
+- n: 2
+  text: |-
+    *Boure* (bourre) – zde vlněný odpad (chomáčky a krátká vlákna vlny, česanina), nikoli hedvábný odpad.
+    Věta „que l'en ne puist tiltre de poil de vacque tout pur là où il y ait boure“ je nejasná: buď zakazuje
+    tkát z čisté kravské srsti výrobky, které mají být z vlněného odpadu, nebo míchat obojí; překládám doslovně.
+- n: 3
+  text: |-
+    Místo je nejasné. Nejspíš se povolují přikrývky široké 11 čtvrtek (2¾ lokte) až tři lokte (12 čtvrtek)
+    v celé šíři, s odchylkou jedné čtvrtky nahoru nebo dolů; délka má šířku převyšovat o tři čtvrtky.
+    Čtvrtka (*quartier*) = čtvrt lokte.

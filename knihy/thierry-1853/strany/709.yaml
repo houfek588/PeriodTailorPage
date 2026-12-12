@@ -1,0 +1,34 @@
+id: '709'
+list: '709'
+strana: recto
+sken: 793
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    même des objets de travail, et les frais de maîtrise étaient très-onéreux pour ceux qui voulaient se faire recevoir maîtres des deux métiers. En 1562, les eswards des pourpointiers et des couturiers demandèrent de concert à l'échevinage la réunion des deux bannières: leur requête fut soumise au procureur pour office, et les magistrats municipaux, sur le rapport et d'après les conclusions de cet officier, décidèrent qu'à l'avenir les pourpointiers et les couturiers ne formeraient qu'une seule corporation; ils imposèrent en outre aux deux métiers réunis l'obligation d'entretenir le même nombre de seaux à incendie qu'au temps où ils étaient séparés.
+  cs: |-
+    předmětů jejich práce, a výlohy spojené s přijetím za mistra {maîtrise} byly velmi tíživé pro ty, kdo se chtěli dát přijmout za mistry obou řemesel. Roku 1562 požádali ohledači {eswards} kabátcářů a šičů společně konšelstvo {échevinage} o sloučení obou korouhví {bannières}: jejich žádost byla předložena úřednímu prokurátorovi {procureur pour office}[^1] a městští radní {magistrats municipaux} na základě zprávy a podle závěrů tohoto úředníka rozhodli, že kabátcáři a šiči budou napříště tvořit jediný cech {corporation}; obě sloučená řemesla navíc zavázali udržovat stejný počet hasicích věder {seaux à incendie} jako v době, kdy byla oddělena.
+- typ: odstavec
+  de: 1562. 19 mars.
+  cs: 19. března 1562.[^2]
+- typ: odstavec
+  de: |-
+    Comme Fremyn le Scellier, Claude Pennyer, Jehan Dostevel et Claude Maronner, maistres et esgardz cousturiers et pourpoinctiers, nous ayent présenté certaine requeste par escript contenant que, combien que desdicts deux mestiers de cousturiers et pourpointiers ne se debvoit faire que une seulle bannyère, attendu que ce sont mestiers quy se poeuvent tenir et exercer par ung homme seul, soit cousturier ou pourpointier, comme n'estant que ung seul et mesmes mestier, touteffoies plusieurs desdicts mestiers faisoyent d'iceulx mestiers deux bannières et confréries, en quoy y avoit grant fraiz pour iceulx quy voulloyent estre desdicts deux mestiers, en tant qu'il convenoit de chascun mestier passer maistre; et sy avoit plus que, à raison desdicts deux mestiers, survenoyent entre eulx plusieurs différendz, en quoy ilz frestyoyent l'un l'aultre tant par procez et aultrement, à leur destriment et scandal publicq; ce considéré, requéroyent qu'il nous pleust ordonner que, pour éviter à telz fraiz et inconvénients, que desdicts deux mestiers n'y auroit que une seulle bannière et une seulle confrérie et que les esgardz quy par chacun an seroyent commis, seroyent esgardz desdictz deux mestiers, disans pour y parvenir que la plus saine partye des maistres desdicts mestiers le consentoyent, mesmes requéroyent l'entérinement de ladicte requeste, selon qu'il apparoissoit par certain acte . . . . . donné le xxviᵉ jour de febvrier mil vᶜ lxi; laquelle requeste ayons ordonné estre communicquée au procureur pour office de ladicte ville, pour, luy oy, en ordonner comme de raison, ce quy ait du depuis esté faict, ensemble ledict consentement porté par ledict acte du xxvi février; lequel procureur ayt requis lesdicts requeste et consentement estre communiquée aux contredisans d'icelle requeste, pour dire ce que bon leur sembleroit sommièrement, pour, leur responce oye, faire telle requeste et consentement qu'il verroit estre à faire par raison, ce que ayons ordonné estre faict, et suivant ce lesdicts esgardz ayent faict
+  cs: |-
+    Fremyn le Scellier, Claude Pennyer, Jehan Dostevel a Claude Maronner, mistři {maistres} a ohledači {esgardz} šičů {cousturiers} a kabátcářů {pourpoinctiers}, nám předložili jistou písemnou žádost {requeste}, v níž uváděli: Ačkoli z řečených dvou řemesel {mestiers} šičů a kabátcářů měla být jen jedna korouhev {bannyère}, neboť jde o řemesla, která může mít a provozovat jediný člověk, ať šič, nebo kabátcář, jako by to bylo jediné a totéž řemeslo, přesto mnozí z řečených řemesel z nich udělali dvě korouhve a dvě bratrstva {confréries}; to přinášelo velké výlohy těm, kdo chtěli patřit k oběma řemeslům, protože se museli stát mistry v každém z nich zvlášť. Navíc mezi nimi kvůli řečeným dvěma řemeslům vznikaly četné spory, v nichž se navzájem napadali[^3] jak soudními přemi {procez}, tak jinak, ke své škodě a k veřejnému pohoršení. Vzhledem k tomu žádali, abychom ráčili nařídit, aby pro odvrácení takových výloh a nepříjemností byla z řečených dvou řemesel jen jedna korouhev a jedno bratrstvo a aby ohledači, kteří budou každoročně ustanoveni, byli ohledači obou řemesel; a na podporu toho uváděli, že s tím souhlasí rozumnější část {plus saine partye} mistrů řečených řemesel, kteří rovněž žádali o vyhovění {entérinement} řečené žádosti, jak bylo patrno z jisté listiny {acte} […][^4] vydané 26. dne února 1561. Tuto žádost jsme nařídili předat úřednímu prokurátorovi řečeného města, abychom po jeho vyslechnutí rozhodli, jak je správné, což se poté stalo, spolu s řečeným souhlasem obsaženým v řečené listině z 26. února. Řečený prokurátor žádal, aby řečená žádost a souhlas byly předány odpůrcům této žádosti, aby stručně řekli, co uznají za dobré, a aby on pak, až vyslechne jejich odpověď, podal takový návrh {requeste} a dal takový souhlas, jaký uzná za správný; to jsme nařídili provést, a řečení ohledači podle toho dali
+poznamky:
+- n: 1
+  text: |-
+    *Procureur pour office* – městský prokurátor, úředník konšelstva, který z moci úřadu (*pour office*) hájil zájmy města a obecného blaha a podával k žádostem svá stanoviska (*conclusions*); nezaměňovat s královským prokurátorem.
+- n: 2
+  text: |-
+    Datum je v tisku na okraji vedle začátku listiny. Listina sama je datována „19. dne března 1561“ (s. 711) a dovolává se aktu z 26. února 1561: v Amiens se tehdy rok počítal od Velikonoc (Velikonoce 1562 připadly na 29. března), takže podle dnešního počítání jde o 26. února a 19. března 1562, jak uvádí editor.
+- n: 3
+  text: |-
+    Tisk má *frestyoyent*, slovo jinde nedoložené (snad tisková chyba nebo zkomolenina v registru). Překlad „navzájem se napadali“ se řídí souvislostí (*l'un l'aultre tant par procez et aultrement* – „jeden druhého jak soudními přemi, tak jinak“).
+- n: 4
+  text: |-
+    V tisku tečky (*acte . . . . . donné*): editor zde vynechal nebo nepřečetl slovo či několik slov registru (patrně označení, kým nebo před kým byl akt pořízen).

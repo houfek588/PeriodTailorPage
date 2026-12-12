@@ -1,0 +1,58 @@
+id: '363'
+list: '363'
+strana: recto
+sken: 378
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    10. Item, s'il est trouvé que la dite marchandise ne soit bonne et léalle par les ditz esgardz, seront justiciés les dites pièces, c'est assavoir de hoster les entrebattes et ne porteront ne fer ne seaulx de la dite ville; et pour chacune saye escherra en amende de quatre solz, et pour chacun sattin mal ouvré ou qu'il y aura faulte deux solz, à applicquer aux dits esgardz; et porront les dits maistres sayettiers, à quy appartiendra la marchandise, le mettre en conseil de cincq hommes maistres par dessus les dits esgardz, et, s'ilz sont d'advis que la pièce soit bonne, sera ferrée d'un fer de conseil, différent aux fers des esgardz; et de toutes les pièces quy seront trouvées bonnes ou ferrées du dit fer de conseil, sera payé pour le droit de la ville pour chacun d'icelle xii deniers, et de chacun sattin vi deniers, que en recevera le fermier, avecq deux deniers de la saye et ung denier du satin, au droit des esgardz.
+  cs: |-
+    10. Item, shledají-li řečení ohledači {esgardz}, že řečené zboží {marchandise} není dobré a poctivé, naloží se s řečenými kusy podle práva, totiž odstraní se [z nich] vetkané značky {entrebattes}[^1] a nebudou nést ani pečetidlo {fer}, ani pečeti {seaulx} řečeného města; a za každou saie {saye} propadne [výrobce] pokutě {amende} 4 sou {solz} a za každý špatně zpracovaný nebo vadný atlas {sattin} 2 sou, jež připadnou řečeným ohledačům; a řečení mistři sajetáři {maistres sayettiers}, jimž bude zboží patřit, je mohou předložit nad řečené ohledače radě {conseil} pěti mužů mistrů; a budou-li ti toho mínění, že kus je dobrý, bude zaplombován {ferrée} pečetidlem rady {fer de conseil}, odlišným od pečetidel ohledačů; a ze všech kusů, které budou shledány dobrými neboli zaplombovány řečeným pečetidlem rady, se zaplatí jako poplatek {droit} města z každé [saie] 12 denárů {deniers} a z každého atlasu 6 denárů, které vybere nájemce {fermier} spolu se 2 denáry ze saie a 1 denárem z atlasu jako poplatkem ohledačů.
+- typ: odstavec
+  de: |-
+    11. Item, au dit lieu ordonné à visiter les dits sayes ou satins sera mys ung coffre fermé de cincq serrures, là où s'enfermera les coingz et fers de la dite ville, de quoy le fermier ou commys pour la ville aura l'une des clefz, sans lequel on ne porra ouvrir le dit coffre : deux eschevins ad ce par nous ordonnez, chacun une clef, dont l'une de leurs clefz porront ouvrir les deux serrures, et deux des gardes pour le moins, et en l'absence des autres, les deux autres clefz différentes.
+  cs: |-
+    11. Item, na řečeném místě určeném k prohlídce řečených saie nebo atlasů bude postavena truhla uzavřená pěti zámky, do níž se budou zamykat razidla {coingz} a pečetidla řečeného města; od ní bude mít jeden klíč nájemce neboli pověřenec {commys} města, bez něhož se řečená truhla nebude moci otevřít; dva konšelé {eschevins}, které k tomu určíme, [budou mít] každý jeden klíč, přičemž jeden z jejich klíčů bude moci otevřít oba [jejich] zámky;[^2] a nejméně dva ze strážců {gardes}, a to i v nepřítomnosti ostatních, [budou mít] dva zbývající, odlišné klíče.
+- typ: odstavec
+  de: |-
+    12. Item, ne porront les ditz maistres besongner en tenant ouvroir en la dite ville, que premièrement ne soyent venus quérir et prendre leur enseigne ou mercque en la maison de la ville, et en ce faisant seront tenuz d'appeller les ditz esgardz, pour savoir s'il sont maistres suffisant pour avoir leur enseigne, de faire les devoirs comme dessus et de payer xii deniers pour le greffier.
+  cs: |-
+    12. Item, řečení mistři nesmějí v řečeném městě pracovat a mít dílnu {ouvroir}, dokud si nejprve nepřijdou vyžádat a převzít své znamení neboli značku {mercque} na radnici {maison de la ville}; a přitom budou povinni přivolat řečené ohledače, aby se zjistilo, zda jsou způsobilými {suffisant} mistry, kteří mohou mít své znamení, splnit své povinnosti jako výše a zaplatit 12 denárů pro písaře {greffier}.
+- typ: odstavec
+  de: |-
+    13. Item, que nulz maistres sayettiers ne porront besongner à la chandelle ou lumière, à peine de x solz d'amende, à aplicquier moictié aus esgardz et l'autre à le confrairie.
+  cs: |-
+    13. Item, žádní mistři sajetáři nesmějí pracovat při svíčce nebo [jiném] světle, pod pokutou 10 sou, jež připadne z poloviny ohledačům a z druhé poloviny bratrstvu {confrairie}.
+- typ: odstavec
+  de: |-
+    14. Item, nulz conrreurs ne foullons ne porront conroyer ne fouller saye ne satin qu'il n'ait esté faitz en la dite ville et qu'il ne soit ferré du petit fer escheant du mestier; et, s'il est trouvé aultre marchandise estrange à eulx portée pour conroyer ou fouller, la dite marchandise seroit perdue et le conrreur ou foullon quy l'auroit receu seroit escheu en lx solz d'amende à nostre vollunté.
+  cs: |-
+    14. Item, žádní apretéři {conrreurs} ani valcháři {foullons} nesmějí apretovat {conroyer} ani valchovat {fouller} saie ani atlas, který by nebyl vyroben v řečeném městě a nebyl zaplombován malým pečetidlem {petit fer} příslušejícím řemeslu {mestier}; a shledá-li se, že jim bylo k apretování nebo valchování doneseno jiné, cizí zboží, řečené zboží propadne a apretér nebo valchář, který by je přijal, propadne pokutě 60 sou podle naší vůle.
+- typ: odstavec
+  de: |-
+    15. Item, nul ne porra vendre en ceste ville que bonne et léalle marchandise et ferrée des seaulx des bonnes villes de la dite enseigne.
+  cs: |-
+    15. Item, nikdo nesmí v tomto městě prodávat jiné zboží než dobré a poctivé a zaplombované pečetěmi dobrých měst řečené korouhve {enseigne}.[^3]
+- typ: odstavec
+  de: |-
+    16. Item, que tous callandreurs, quant la marchandise sera callandrée, sera tenu d'y mectre son sceau; et ne porra icelluy callandreur faire pacquetz ne fardeaulx sans évocquer les dictz eswardz pour visitter sy les sceaux sont bons et s'il y a point de marchandise estrange fourrée parmy les dictz pacquetz; et là où
+  cs: |-
+    16. Item, každý kalandrář {callandreur} bude povinen, jakmile bude zboží kalandrováno {callandrée}, připojit k němu svou pečeť {sceau}; a tento kalandrář nesmí dělat balíky {pacquetz} ani žoky {fardeaulx}, aniž by přivolal řečené ohledače {eswardz}, aby prohlédli, zda jsou pečeti dobré a zda mezi řečené balíky není vstrčeno nějaké cizí zboží; a kde
+poznamky:
+- n: 1
+  text: |-
+    Entrebattes (entrebat, entrebacte, entrebade) – vetkané značky: pruh nebo pásek s písmeny či znamením mistra,
+    vetkaný na začátku a na konci kusu, podle něhož se poznal výrobce (srov. čl. 18–19 na [[364|s. 364]]: lněná nebo
+    konopná nit na začátku a konci kusu a vetkané znamení mistra). Stejně je chápou amienské stanovy z roku 1511
+    („mis et tissu son enseigne et entrebatte“, thierry-1853, s. 549) i nařízení, které ukládá nechat při skládání
+    na očích „les deux entrebades“ na obou koncích kusu (thierry-1853, s. 813). Odstraněním vetkaných značek a
+    odepřením pečetidla a pečetí přišel vadný kus o všechny známky řádného zboží. Výklad „vady tkaní“ u téhož výrazu
+    ve stanovách z roku 1480 (thierry-1853, s. 381) souvislosti neodpovídá.
+- n: 2
+  text: |-
+    Rozdělení klíčů není zcela jasné: truhla má pět zámků, klíče má nájemce (1), dva konšelé (2) a dva strážci (2). Věta „dont l'une de leurs clefz porront ouvrir les deux serrures“ snad znamená, že kterýkoli z obou konšelských klíčů otevře oba konšelské zámky, aby stačila přítomnost jednoho konšela. Editor v komentáři ([[360|s. 360]]) uvádí jen pět klíčů pro pět zámků.
+- n: 3
+  text: |-
+    „Des bonnes villes de la dite enseigne“ – patrně měst, v nichž se provozuje toto řemeslo (sajetářství) a která mají vlastní pečeti zboží; „enseigne“ zde nejspíš znamená řemeslo či korouhev jako v úvodu listiny ([[360|s. 360]]), ne znamení mistra.

@@ -1,0 +1,51 @@
+id: '455'
+list: '455'
+strana: recto
+sken: 539
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    par manière de briefz, pour iceulx par eulx estre gardez et entretenus; savoir faisons que, veux lesdis pointz et articles, et sur ce eu conseil et advis en nostre eschevinage, nous à iceulx supplians avons accordé par forme de briefz les poinctz et articles cy-après déclariez :
+  cs: |-
+    jako řád {briefz}, aby je zachovávali a dodržovali. Oznamujeme tedy, že když jsme uvedené body a články {articles} shlédli a o tom se v našem konšelstvu {eschevinage} poradili a uvážili, přiznali jsme těmto prosebníkům formou řádu body a články níže uvedené:
+- typ: odstavec
+  de: |-
+    1. C'est assavoir, que nulz des maistres dudit mestier de haute lisse en ladite ville d'Amiens ne porront avoir avec eulx que ung apprentis, se ce ne sont les enffans du maistre, pour apprendre ledit mestier, par l'espace de iii ans, sans ce que icelluy apprentis se puist partir de la maison de son maistre qu'il n'y ait cause raisonnable, et que premièrement il ne ait fait ses apprentissages et demouré ledit temps de iii ans; et s'il advenoit que ledit apprentis se parteist auparavant lesdis iii ans, il sera privé de plus pooir ouvrer et besongner dudit mestier, et sy se porront iceulx maistres pourveoir d'un autre apprentis, au bout de xl jours aprez que icellui apprentis se seroit party.
+  cs: |-
+    1. Totiž: nikdo z mistrů {maistres} řemesla {mestier} vysokého stavu {haute lisse} v Amiens nesmí mít u sebe více než jednoho učně {apprentis}, nejde-li o mistrovy děti, aby se tomuto řemeslu učil po dobu 3 let; a tento učeň nesmí opustit dům svého mistra bez rozumného důvodu a dříve, než dokončí učení {apprentissages} a nezůstane tam celé 3 roky. Kdyby učeň odešel před uplynutím těch 3 let, bude zbaven možnosti nadále pracovat a provozovat toto řemeslo; a mistři si budou moci opatřit jiného učně po 40 dnech od jeho odchodu.
+- typ: odstavec
+  de: |-
+    2. Item, que aucuns ne porront besongner dudit mestier en ladite ville d'Amiens, s'ilz ne ont fait leurs apprentissages par ledit temps de iii ans, pour sçavoir ouvrer et besongner dudit mestier, lesquelz seront tenus faire chef-d'œuvre de l'une des pièches d'œuvres dessus déclariez, telle qu'il plaira ausdis maistres, et avec ce paier pour les drois dudit mestier la somme de lx solz, moictié à ladite ville et l'autre moictié aux maistres et compaignons dudit mestier.
+  cs: |-
+    2. Item, nikdo nesmí v Amiens provozovat toto řemeslo, pokud se mu neučil po uvedenou dobu 3 let, aby je uměl a mohl v něm pracovat; a takoví budou povinni zhotovit jako mistrovský kus {chef-d'œuvre} jeden z výše uvedených kusů díla, jaký se bude mistrům líbit, a kromě toho zaplatit jako poplatky {drois} řemesla částku 60 sou {solz}, polovinu městu a druhou polovinu mistrům a tovaryšům {compaignons} řemesla.
+- typ: odstavec
+  de: |-
+    3. Item, que ceulx qui aroient esté ainsy receux à laditte maistrise et qui vouldroient avoir varlez aprentis pour ouvrer et besongner dudit mestier de hautte lisse, seront tenus de paier, pour la première fois qu'ilz besongneront dudit mestier, la somme de c s. ausdits maistres et compaignons dudit mestier.
+  cs: |-
+    3. Item, ti, kdo budou takto přijati k mistrovskému právu {maistrise} a budou chtít mít pacholky {varlez} a učně, aby pracovali a provozovali řemeslo vysokého stavu, budou povinni zaplatit, až budou toto řemeslo poprvé provozovat, částku 100 sou mistrům a tovaryšům řemesla.
+- typ: odstavec
+  de: |-
+    4. Item, que les filz de maistre d'icellui mestier qui aront fait leurs apprentissages ledit temps de trois ans et qui vouldront besongner dudit mestier, seront tenus de faire chef-d'œuvre tel que dessus est dit et qu'il plaira ausdis maistres, sans qu'ilz soient tenus paier que la moictié des autres ausdits maistres ne autrez pour les droix dudit mestier.
+  cs: |-
+    4. Item, mistrovští synové tohoto řemesla, kteří se vyučili po uvedenou dobu tří let a budou chtít řemeslo provozovat, budou povinni zhotovit mistrovský kus, jak je řečeno výše a jak se bude mistrům líbit, přičemž nebudou povinni platit mistrům ani jiným jako poplatky řemesla víc než polovinu toho, co platí ostatní.
+- typ: odstavec
+  de: |-
+    5. Item, que nulz ne porront lever mestier en ladite ville d'Amiens, ne aussy besongner d'icellui mestier, se ce n'est dessoubz maistre, s'il n'est passé maistre d'icellui mestier en ville de loy, sur paine, pour chacune fois qu'ilz auront esté trouvez avoir fait le contraire, de xx solz d'amende, à applicquer : moictié à ladite ville et l'autre moictié ausdis maistres et compaignons dudit mestier.
+  cs: |-
+    5. Item, nikdo nesmí v Amiens začít samostatně provozovat řemeslo {lever mestier} ani v tomto řemesle pracovat jinak než pod mistrem, pokud se nestal mistrem tohoto řemesla ve městě s vlastním právem {ville de loy}[^1], a to pod pokutou {amende} 20 sou pokaždé, když bude přistižen, že jednal proti tomu; pokuta připadne z poloviny městu a z druhé poloviny mistrům a tovaryšům řemesla.
+- typ: odstavec
+  de: |-
+    6. Item, ne pourront deux maistres dudit mestier ouvrans tenir ouvroir ensemble en commun prouffit ne faire à part, mais chacun à par soy, pour éviter aux frauldes qui s'en porroient enssievir, sur pareille paine de xx solz et à applicquer comme dessus.
+  cs: |-
+    6. Item, dva mistři tohoto řemesla, kteří sami pracují, nesmějí mít společnou dílnu {ouvroir} ani se společným ziskem, ani [každý] na svůj účet, nýbrž každý má pracovat sám pro sebe, aby se předešlo podvodům, které by z toho mohly vzejít; pod stejnou pokutou 20 sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    Tous lesquelz pointz et articles nous avons ordonné et ordonnons ausdis
+  cs: |-
+    Všechny tyto body a články jsme nařídili a nařizujeme, aby je uvedení
+poznamky:
+- n: 1
+  text: 'Ville de loy – město s vlastním právem, tj. se zřízenou samosprávou (loi = městské zřízení a soudní pravomoc konšelů), kde se řemeslo řídilo stanovami a mistrovství bylo řádně doložitelné.'

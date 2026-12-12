@@ -1,0 +1,36 @@
+id: '474'
+list: '474'
+strana: verso
+sken: 559
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    (a) Statuts et Réglemens de police, pour l'exercice du métier de Tailleur à Bordeaux.
+  cs: |-
+    (a) Stanovy a policejní řády pro výkon krejčovského řemesla v Bordeaux.
+- typ: odstavec
+  de: |-
+    Louis XI, à Bordeaux, Mai 1462.
+  cs: |-
+    Ludvík XI., v Bordeaux, květen 1462.
+- typ: odstavec
+  de: |-
+    LOYS, par la grace de Dieu, Roy de France; sçavoir faisons à tous presens et advenir, nous avoir receue l'umble supplicacion des maistres taillandiers et cousturiers de nostre ville et cité de Bordeaulx, contenant que, pour le bien de la chose publicque de nostredicte ville, et obvier à plusieurs grans abuz et maux qui se sont faiz le temps passé par plusieurs qui n'estoient pas ouvriers dudit mestier, et au grant dommaige qu'ilz faisoient à plusieurs qui leur bailloient ouvraige à faire, lesditz maistres ouvriers dudit mestier se sont traiz pardevers le maire ou soubz-maire et jurez de nostredicte ville et cité de Bordeaulx, qui ont à gouverner la police de ladicte ville, lesquelz, à la requeste d'iceulx maistres ouvriers dudit mestier,
+  cs: |-
+    Ludvík, z Boží milosti král Francie. Oznamujeme všem přítomným i budoucím, že jsme přijali pokornou prosbu mistrů {maistres} krejčích {taillandiers} a šičů {cousturiers} z našeho města a cité Bordeaux[^1], v níž se uvádí, že pro obecné blaho našeho řečeného města a aby se předešlo mnoha velkým zlořádům a škodám, jichž se v minulosti dopouštěli mnozí, kdo nebyli řemeslníky {ouvriers} řečeného řemesla {mestier}, i velké škodě, kterou působili mnohým, kdo jim svěřovali práci, obrátili se řečení mistři řemeslníci řečeného řemesla na starostu {maire} nebo podstarostu {soubz-maire} a juráty {jurez} našeho řečeného města a cité Bordeaux, jimž přísluší spravovat veřejný pořádek {police} řečeného města; ti na žádost těchto mistrů řemeslníků řečeného řemesla
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: |-
+    (a) Trésor des chartes, registre 198, pièce 380.
+  cs: |-
+    (a) Trésor des chartes, registre 198, pièce 380.
+poznamky:
+- n: 1
+  text: |-
+    „Ville et cité“ – Bordeaux jako město (obec s městskou správou) i jako „cité“, staré biskupské a správní středisko; dvojice je ustálená formule listin. Jurátové {jurez} jsou členové městské rady Bordeaux (jurade), kterou vedl starosta (maire), v jeho zastoupení podstarosta (soubz-maire). Vložené stanovy, které jurade vydala 30. června 1460 v gaskonštině, král potvrdil v květnu 1462 během svého pobytu v Bordeaux.

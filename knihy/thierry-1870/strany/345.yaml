@@ -1,0 +1,71 @@
+id: '345'
+list: '345'
+strana: recto
+sken: 360
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    aux peintres appartient, sur et à peine de lx sols d'amende pour chacune fois que les dits plombiers seront trouvés faisant le contraire.
+  cs: |-
+    to přísluší malířům {peintres}; pod pokutou {amende} 60 sou {sols} za každý případ, kdy budou řečení olováři {plombiers} přistiženi, že jednají opačně.
+- typ: odstavec
+  de: |-
+    15. Item, que nuls du mestier et stil de verrier ne pourra ne debvra faire ne livrer pièce ne ouvrage de verre, se le dit verre n'est bien cuit, et faire tant que les estoffes et peintures viennent bien sur le dit verre, et, s'il advenoit que en cuisant au four le dit verre fust cassé ou rompu, nuls des dits verriers ne le debvront mettre en œuvre, que iceux verriers ne mettent du plomb à la dite rompure ou brisure.
+  cs: |-
+    15. Item, že nikdo z řemesla {mestier} a odvětví {stil} sklenářského {verrier} nesmí ani nemá zhotovovat ani dodávat kus ani dílo ze skla, není-li řečené sklo dobře vypálené, a musí dbát, aby barvy {estoffes} a malby na řečeném skle dobře vyšly; a kdyby se stalo, že by řečené sklo při vypalování v peci prasklo nebo se rozbilo, nikdo z řečených sklenářů je nemá osadit, aniž by tito sklenáři do řečeného prasknutí nebo zlomu vložili olovo[^1].
+- typ: odstavec
+  de: |-
+    16. Item, que nuls des dits verriers ne debvront estoffer sur le dit verre de coulleur ne peintures faictes à l'huile, se n'est que aucuns marchands à qui appartiendroient les dits ouvrages les voulussent avoir fait à sa plaisance, ou se n'est pour faire aucunes petites couleurs, comme couleur de sang, ou armoiries.
+  cs: |-
+    16. Item, že žádní z řečených sklenářů nemají na řečeném skle malovat {estoffer} olejovou barvou ani olejovými malbami, leda že by je nějací kupci {marchands}, jimž by řečená díla patřila, chtěli mít udělaná podle své libosti, anebo leda pro nějaké drobné barvy, jako je krvavá barva, nebo pro erby.
+- typ: odstavec
+  de: |-
+    17. Item, que nuls verriers ne debvront mettre en œuvre en leurs dits ouvrages viel verre pour neuf.
+  cs: |-
+    17. Item, že žádní sklenáři nemají do svých řečených děl dávat staré sklo místo nového.
+- typ: odstavec
+  de: |-
+    18. Item, s'il advenoit qu'à un panniau de blanc verre neuf il y eut une lezeigne cassée ou rompue, les dits verriers ne doivent point mettre à la dite rompure plomb ni soudure; mais il y doibt estre remis par les dits verriers une nouvelle lezeigne, sur l'amende de xl sols, à applicquier comme dessus.
+  cs: |-
+    18. Item, kdyby se stalo, že by v tabuli {panniau} z nového bílého skla bylo prasklé nebo rozbité kosočtverečné sklíčko {lezeigne}[^2], nemají řečení sklenáři do řečeného zlomu dávat olovo ani pájku, nýbrž řečení sklenáři tam mají vsadit nové kosočtverečné sklíčko; pod pokutou 40 sou, která připadne jako výše.
+- typ: odstavec
+  de: |-
+    19. Item, que nuls du mestier et stil d'enlumineurs ou historieurs sur parchemin ou pappier ne debvront faire ne livrer en leurs ouvrages or party pour fin or, ne aussy ne debvront mettre ne livrer ouvrage d'azur petit pour fin azur, sur la dite amende.
+  cs: |-
+    19. Item, že nikdo z řemesla a odvětví iluminátorů {enlumineurs} neboli malířů výjevů {historieurs}[^3] na pergamenu nebo papíře nemá ve svých dílech zhotovovat ani dodávat polozlato {or party} jako ryzí zlato {fin or} a také nemá používat ani dodávat dílo z podřadné modři {azur petit} jako ryzí modř {fin azur}; pod řečenou pokutou.
+- typ: odstavec
+  de: |-
+    20. Item, que nuls du mestier et stil de tapissier ne se debvront mesler ne entremettre du mestier de brodeur, mais tisseront leurs tapis et ouvrages de laine et filets boins et loyaux, sans en iceulx filets y avoir nulle fraude et de bonne teinture, sur l'amende.
+  cs: |-
+    20. Item, že se nikdo z řemesla a odvětví tapisérského {tapissier} nemá plést do řemesla vyšívačského {brodeur} ani se jím zabývat, nýbrž budou tkát své koberce {tapis} a výrobky z vlny {laine} a z nití {filets} dobrých {boins}[^4] a poctivých, aniž by v těchto nitích byl jakýkoli podvod, a dobře barvených; pod pokutou.
+- typ: odstavec
+  de: |-
+    21. Item, que nuls maistres des dits mestiers et stil de peintres, tailleurs d'images, plombiers, verriers, brodeurs, enlumineurs et tapissiers dessus dits, ne pourront avoir ne tenir en leurs dits mestier, nuls apprentis qu'ils ne soient tenus estre en la maison des dits maistres sujets et apprentis le temps et espace de iii ans durant et continuels, lesquels apprentis, chacun pour sa bienvenue, seront tenus payer la somme de x sols, à sçavoir moitié des dits dix solz à la confrérie de saint Luc, et l'autre moitié à la volonté des maistres; et ne pourront les dits apprentis ne debvront partir hors du service de leurs dits maistres, sans avoir faict et servi les dites trois années d'apprentissage. Et, s'il advenoit que les dits apprentis s'en allassent hors de la maison et service des dits maistres, sans avoir faict les dites iii années, sans maladie ou sans autre empeschement légitime, iceux apprentis ne se pourront lever ne servir austre maistre, que leur dit premier
+  cs: |-
+    21. Item, že žádní mistři {maistres} výše řečených řemesel a odvětví malířů, řezbářů obrazů {tailleurs d'images}, olovářů, sklenářů, vyšívačů, iluminátorů a tapisérů nesmějí mít ani držet ve svých řečených řemeslech žádné učně {apprentis}, kteří by nebyli povinni pobývat v domě řečených mistrů jako podřízení a učni po dobu tří let nepřetržitě; tito učni budou povinni zaplatit každý za svůj uvítací poplatek {bienvenue} částku 10 sou, totiž polovinu z řečených deseti sou {solz} bratrstvu {confrérie} svatého Lukáše a druhou polovinu podle uvážení mistrů; a řečení učni nesmějí ani nemají odejít ze služby svých řečených mistrů, aniž by odbyli a odsloužili řečené tři roky učení {apprentissage}. A kdyby se stalo, že by řečení učni odešli z domu a služby řečených mistrů, aniž by odbyli řečené tři roky, a to bez nemoci nebo bez jiné řádné překážky, nesmějí se tito učni nechat najmout {se lever}[^5] ani sloužit jinému mistrovi, dokud jejich řečený první
+poznamky:
+- n: 1
+  text: |-
+    Výklad podle smyslu: zápor „ne … que … ne“ znamená „aniž by“ – sklo malované a rozbité při vypalování se
+    smí osadit jen tak, že se zlom spojí olověným páskem. U nového bílého skla (čl. 18) se naopak rozbité
+    sklíčko musí vyměnit.
+- n: 2
+  text: |-
+    *Lezeigne* – pikardská podoba slova *losange*, kosočtverečné sklíčko zasazené do olověné mřížky okenní
+    tabule (*panniau*, panneau).
+- n: 3
+  text: |-
+    *Historieur* – malíř „historií“, tj. figurálních výjevů a miniatur v rukopisech a tiscích, na rozdíl
+    od iluminátora, který zdobil iniciály a okraje. *Azur* – modrá barva z azuritu nebo drahého ultramarínu;
+    *azur petit* je levnější, méně sytá modř.
+- n: 4
+  text: |-
+    *Boins* – podle tisku, zřejmě tisková chyba nebo písařský tvar za *bons*.
+- n: 5
+  text: |-
+    *Se lever* – v souvislosti nejspíš za *se louer* („nechat se najmout“), srov. dále „se pourra le dit apprenti
+    relouer à un aultre maistre“ ([[346|s. 346]]); jinde v textu znamená *lever leur mestier* „založit si
+    řemeslo“.

@@ -1,0 +1,25 @@
+id: '559'
+list: '559'
+strana: recto
+sken: 643
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: CXCV. ORDONNANCE DE L'ÉCHEVINAGE POUR INTERDIRE AUX SAYÉTEURS D'AMIENS LE TRAVAIL HORS DE LA VILLE.
+  cs: CXCV. Nařízení konšelstva, kterým se sajetářům v Amiens zakazuje pracovat mimo město.
+- typ: odstavec
+  de: |-
+    Une ordonnance échevinale du 28 novembre 1614 avait défendu aux maîtres sayéteurs d'Amiens d'aller exercer leur métier hors de l'enceinte de la ville et d'emmener avec eux leurs apprentis, sans en avoir obtenu l'autorisation des magistrats municipaux¹. Mais cette prohibition resta sans effet, et au bout de quatre ans l'échevinage fut obligé de prendre de nouvelles mesures pour la faire exécuter rigoureusement. Au mois de décembre 1518, il rendit une ordonnance portant que tous les maîtres et apprentis reçus et assermentés à Amiens qui exerceraient leur industrie hors des murs de la ville perdraient leurs droits et priviléges, et seraient rayés du livre où l'on inscrivait les gens du métier; que ceux qui étaient déjà partis devraient, sous la même peine, rentrer à Amiens avant le jour des Rois suivant, et que les sayéteurs ne pourraient faire sortir de la ville des instruments nécessaires à leur travail.
+  cs: |-
+    Nařízení konšelstva z 28. listopadu 1614[^1] zakázalo mistrům {maîtres} sajetářům {sayéteurs} v Amiens odcházet provozovat své řemeslo {métier} za městské hradby a brát s sebou své učně {apprentis}, pokud k tomu nezískají povolení městských úředníků¹. Tento zákaz však zůstal bez účinku a po čtyřech letech bylo konšelstvo nuceno přijmout nová opatření, aby jej přísně prosadilo. V prosinci 1518 vydalo nařízení {ordonnance}, podle něhož všichni mistři a učni přijatí a zavázaní přísahou v Amiens, kteří by provozovali svou výrobu za městskými hradbami, ztratí svá práva a výsady a budou vyškrtnuti z knihy, do níž se zapisovali příslušníci řemesla; ti, kdo už odešli, se pod stejným trestem musejí vrátit do Amiens do nejbližšího svátku Tří králů; a sajetáři nesmějí vynášet z města nástroje potřebné ke své práci.
+- typ: odstavec
+  de: |-
+    ¹ Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 237 r°. — Voy. aussi deux autres ordonnances du 19 mars 1515 (ibid., fol. 237 v°), et du 21 juin 1515 (ibid., fol. 238 r° et 239 r°.)
+  cs: |-
+    ¹ Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 237 r°. – Viz též dvě další nařízení, z 19. března 1515 (ibid., fol. 237 v°) a z 21. června 1515 (ibid., fol. 238 r° a 239 r°).
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba: „1614“ místo 1514. Plyne to ze souvislosti („au bout de quatre ans“ – nové nařízení je z prosince 1518) i z umístění zápisu v registru N, fol. 237 r°, hned před nařízeními z let 1515 (fol. 237 v° a 238–239), jak uvádí editor v poznámce. Čtení „1614“ je na skenu zřetelné.

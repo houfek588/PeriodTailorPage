@@ -1,0 +1,52 @@
+id: '314'
+list: '314'
+strana: verso
+sken: 329
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    jaquès ou jaquettes, qu'ilz soient empliz tous de boure ou de cotton et chacun de bon emplage mis à par lui comme dit est.
+  cs: |-
+    jaky {jaquès} nebo krátké jaky {jaquettes}, ať jsou celé vycpané {empliz} vlněným odpadem {boure} nebo bavlnou {cotton}, a to každý dobrou vycpávkou {emplage} jednoho druhu, jak bylo řečeno.
+- typ: odstavec
+  de: |-
+    5. Item, se aultres que ceulx du dit mestier vœult faire faire de ses estoffes aucuns pourpoints, jaquès ou jaquettes, tous d'estoupes, de boure ou d'autres estoffes que du cotton et boure de soye, faire le porront et les autres ouvriers du dit mestier non.
+  cs: |-
+    5. Item, chce-li si někdo jiný než lidé z uvedeného řemesla {mestier} dát ze svého materiálu {estoffes} udělat nějaké kabátce {pourpoints}, jaky nebo krátké jaky celé z koudele {estoupes}, z vlněného odpadu nebo z jiných materiálů než z bavlny a hedvábného odpadu {boure de soye}, smějí mu je [řemeslníci] udělat; jinak však řemeslníci {ouvriers} uvedeného řemesla [takové výrobky dělat] nesmějí[^1].
+- typ: odstavec
+  de: |-
+    6. Item, que nul ne puist lever ne tenir ouvroir en chambre secrètement ne ailleurs du dit mestier de pourpointier en la dite ville, s'il n'est trouvé ouvrier souffissant par le dit des eswars du dit mestier et par eulx passé ouvrier, que premièrement et anchoix qu'il puist lever ne ouvrer du dit mestier aultrement que dessus est déclairié.
+  cs: |-
+    6. Item, nikdo nesmí v uvedeném městě zřídit si v uvedeném kabátcářském řemesle {mestier de pourpointier} [živnost] ani mít dílnu {ouvroir}, tajně v komoře ani jinde, nebude-li výrokem ohledačů {eswars} uvedeného řemesla shledán způsobilým {souffissant} řemeslníkem a jimi za řemeslníka uznán, a to nejprve a dříve, než smí řemeslo zřídit nebo v něm pracovat jinak, než je výše vyloženo[^2].
+- typ: odstavec
+  de: |-
+    7. Item, que aucuns du dit mestier, parmentiers, viesiers, frepiers de la dite ville ne aultres ne puissent faire ne faire faire aucuns pourpoins, jaquès ou jaquettes pour vendre ou faire vendre en icelle ville, qu'ilz ne soient emplis d'autres estoffes ne fais par aultre manière que dessus est déclairié, sur et à peine de xx solz d'amende, à appliquier comme dessus est dit, et iceux ouvrages estre ars, comme dit est, audevant de la maison du faiseur ou du vendeur; et aussy que les dits viesiers ne puissent vendre aucuns pourpoins de fustaine qu'ilz ne soient noirchis avant qu'ilz les vendent, sur et à paine dessus dites.
+  cs: |-
+    7. Item, nikdo z uvedeného řemesla, ani krejčí {parmentiers}, starinářové {viesiers} či vetešníci {frepiers}[^3] uvedeného města, ani nikdo jiný nesmí dělat ani dávat dělat žádné kabátce, jaky nebo krátké jaky, aby je v tomto městě prodával nebo dával prodávat, které by byly vycpány jinými materiály nebo udělány jiným způsobem, než je výše vyloženo, a to pod pokutou {amende} 20 sou {solz}, jež se rozdělí, jak bylo řečeno výše, a pod trestem spálení těchto výrobků {ouvrages}, jak bylo řečeno, před domem výrobce nebo prodavače; a také uvedení starinářové nesmějí prodávat žádné barchetové {fustaine} kabátce, nebudou-li před prodejem začerněny {noirchis}[^4], pod výše uvedenými tresty.
+- typ: odstavec
+  de: |-
+    8. Item, que nulz des dits pourpointiers ne aultres, ne mette hors et avant de son estal pour faire monstre, le jour de dimanche, feste d'Appostres, ne aultres festes solempnelles, aucuns pourpoins ne aultres choses du dit mestier, mais les tiennent en leurs maisons, closement, pour l'onneur et solempnité des dites festes, à paine de x solz d'amende, à appliquier les deux pars à la dite ville et le tierch aux eswars qui seront pour le temps.
+  cs: |-
+    8. Item, nikdo z uvedených kabátcářů {pourpointiers} ani nikdo jiný nesmí v neděli, o svátcích apoštolů ani o jiných slavných svátcích vynášet a vystavovat před svým krámem {estal} na odiv {pour faire monstre} žádné kabátce ani jiné věci uvedeného řemesla, nýbrž ať je mají zavřené ve svých domech, ke cti a slávě uvedených svátků, pod pokutou 10 sou, z níž dvě třetiny připadnou uvedenému městu a třetina ohledačům, kteří budou toho času v úřadě.
+- typ: odstavec
+  de: Archives d'Abbeville, Registre des statuts, etc. p. 305.
+  cs: Archives d'Abbeville, Registre des statuts, etc. p. 305.[^5]
+poznamky:
+- n: 1
+  text: |-
+    Smysl článku není zcela jasný. Zřejmě: kdo dodá vlastní materiál, smí si dát udělat kabátec i s vycpávkou, kterou čl. 2–4 na prodej nepřipouštějí (koudel, vlněný odpad apod.); řemeslníci sami takové kabátce na prodej dělat nesmějí. Ustanovení navazuje na čl. 4 amienských stanov kabátcářů z roku 1429 (thierry-1853, s. 111), kde se kabátce s takovou vycpávkou musely začernit.
+- n: 2
+  text: |-
+    Článek je převzat z čl. 5 amienských stanov kabátcářů (thierry-1853, s. 111), kde ještě následuje povinnost zaplatit mistrům 10 sou; v abbevillské podobě je věta zkrácena a odkazuje na poplatky „výše vyložené“ (čl. 1).
+- n: 3
+  text: |-
+    Viesier i frepier (fripier) označují obchodníky se starými šaty a jiným použitým zbožím; v překladu je rozlišujeme jako starináře a vetešníky (stejně jako v amienských stanovách, thierry-1853, s. 111).
+- n: 4
+  text: |-
+    Začernění (noirchir) mělo zřejmě viditelně označit kabátce s nedovolenou nebo horší vycpávkou, aby kupující nebyl oklamán.
+- n: 5
+  text: |-
+    Pod tímto údajem začíná na straně kus LI (stanovy výrobců dřeváků, „Statuts des patiniers“), který do edice nepatří a není přepsán.

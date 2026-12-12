@@ -1,0 +1,42 @@
+id: '493'
+list: '493'
+strana: recto
+sken: 577
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    pièces d'ouvrages d'icelluy mestier aux ouvriers demourans esdictes terres, sur paine d'amende de xx solz parisis, à applicquier comme dessus.
+  cs: |-
+    kusy práce tohoto řemesla {mestier} řemeslníkům {ouvriers} bydlícím na uvedených územích, pod trestem pokuty {amende} 20 pařížských sou {solz parisis}, jež připadne jako výše.
+- typ: odstavec
+  de: |-
+    18. Item, que doresnavant, quant il adviendra que aucun dudict mestier voeullent passer maistre d'icelluy mestier, ilz seront tenus paier, pour le disner de tous lesdicts compaignons et maistres, la somme de cincquante solz seullement.
+  cs: |-
+    18. Item, kdykoli se od nynějška stane, že by se někdo z uvedeného řemesla chtěl stát mistrem {maistre} tohoto řemesla, bude povinen zaplatit na oběd {disner} všech uvedených tovaryšů {compaignons} a mistrů částku pouze padesáti sou.
+- typ: odstavec
+  de: |-
+    19. Item, et pour ce qu'il advient souvent que aucuns varletz dudict mestier ouvrans et besongnians soubz lesdicts maistres délaissent et abandonnent iceulx maistres pour aller à leur advantaige ouvrer avec lesdicts telliers desdictes terres de monsseigneur l'évesque et chappitre ou aultres sur autre maistre, au moien de quoy lesdicts supplians ne poeuvent despescher lesdictes toilles dont ilz se chargent; sur quoy les bonnes gens à qui lesdictes toilles appartiennent demouerent abusez et leur ouvrage retardé, il est ordonné, pour à ce pourveoir, que doresnavant puis que lesdicts varletz auront fait une pièce d'œuvre soubz leursdicts maistres et yceux montent la seconde pièce sur le mestier, que deppuis laditte seconde pièce mise sur l'estil, ilz ne porront laisser ne habandonner leursdicts maistres, sur payne de xx solz parisis d'amende, à applicquier comme dessus.
+  cs: |-
+    19. Item, protože se často stává, že někteří pacholci {varletz} uvedeného řemesla, kteří pracují a dělají u uvedených mistrů, tyto mistry opouštějí a nechávají je, aby šli pro svůj prospěch pracovat k uvedeným tkalcům plátna {telliers} z řečených území pana biskupa a kapituly nebo jinam k jinému mistrovi, a proto uvedení prosebníci {supplians} nemohou vyřídit plátna {toilles}, jejichž zhotovení na sebe vzali, takže dobří lidé, jimž tato plátna patří, zůstávají oklamáni a jejich zakázka se zdržuje, nařizuje se k nápravě, že od nynějška, jakmile uvedení pacholci zhotoví u svých mistrů jeden kus práce a ti napnou druhý kus na stav, nebudou od chvíle, kdy je tento druhý kus na stavu {estil}, smět své mistry opustit ani je nechat, pod trestem pokuty 20 pařížských sou, jež připadne jako výše.
+- typ: odstavec
+  de: |-
+    20. Item, quant aucun maistre dudit mestier sera par lesdicts eswars trouvé ouvrant hors heure, c'est assavoir par avant quatre heures du matin et aprez noeuf heures du vespre, celluy ou ceulx qui dudit mestier ce feront escherront en admende de cincq solz parisis, à applicquier: moictié à ladicte confrairie et l'autre moictié ausdicts eswars.
+  cs: |-
+    20. Item, když uvedení ohledači {eswars} přistihnou některého mistra uvedeného řemesla při práci mimo stanovenou dobu, totiž před čtvrtou hodinou ranní a po deváté hodině večerní, ten nebo ti z uvedeného řemesla, kdo to udělají, propadnou pokutě pěti pařížských sou, z níž polovina připadne uvedenému bratrstvu {confrairie} a druhá polovina uvedeným ohledačům.
+- typ: odstavec
+  de: |-
+    Tous lesquels poins et articles dessusdicts nous avons ordonné et ordonnons estre tenus, entretenus et gardez par lesdicts supplians et leursdicts serviteurs, sur pareilles paines et admendes que dessus, et oultre avec ce avons ordonné et ordonnons que nulz desdicts supplians ne leursdicts varletz ne porront doresnavant, pour le bien de la chose publicque et de ladicte ville, ne vendre ne achetter toilles ne fillés à autruy, sur paine pour chacune fois d'amende de lx solz parisis, à applicquier: moictié à ladicte ville, xx solz parisis ausdicts cierges et x solz parisis ausdicts eswars qui les accuseront. En tesmoing, etc..... Du xiiiᵉ jour de novembre l'an mil cincq cens et deux, en nostre eschevinage.
+  cs: |-
+    Všechny tyto výše uvedené body a články {articles} jsme nařídili a nařizujeme, aby je uvedení prosebníci a jejich služebníci {serviteurs} drželi, zachovávali a dodržovali pod stejnými tresty a pokutami jako výše; a mimoto jsme nařídili a nařizujeme, že žádní z uvedených prosebníků ani jejich pacholků nebudou od nynějška pro obecné dobro i dobro uvedeného města smět prodávat ani kupovat plátna ani přízi {fillés} pro jiné,[^1] pod trestem pokuty 60 pařížských sou za každý případ, jež připadne takto: polovina uvedenému městu, 20 pařížských sou uvedeným svícím {cierges} a 10 pařížských sou uvedeným ohledačům, kteří je udají. Na svědectví toho atd. Dne 13. listopadu léta 1502, v našem konšelstvu {eschevinage}.
+- typ: odstavec
+  de: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 225 v° (2ᵉ cote) à 227 v°.
+  cs: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 225 v° (2ᵉ cote) à 227 v°.
+poznamky:
+- n: 1
+  text: |-
+    „Ne vendre ne achetter toilles ne fillés à autruy“ – smysl patrně je, že tkalci nesmějí s plátnem a přízí obchodovat (jako překupníci či zprostředkovatelé pro cizí účet), nýbrž jen tkát na zakázku z příze, kterou jim svěří zákazníci.

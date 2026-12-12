@@ -1,0 +1,62 @@
+id: '069'
+list: '069'
+strana: recto
+sken: 84
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: V. ORDONNANCE DE L'ÉCHEVINAGE D'ABBEVILLE RELATIVE À LA DRAPERIE DE CETTE VILLE ET À CELLE DE SAINT-RIQUIER.
+  cs: V. Nařízení abbevillského konšelstva o soukenictví tohoto města a o soukenictví v Saint-Riquier[^1]
+- typ: odstavec
+  de: |-
+    Les marchands d'Abbeville avaient, dans une localité qui peut être Saumur ou Samer, en Picardie, une maison qui, aux jours de foire, leur servait d'entrepôt et d'auberge. Par l'acte suivant, l'échevinage décide que les drapiers d'Abbeville qui se rendront aux foires payeront, par chaque pièce de drap qu'ils y porteront, un sou tournois pour acquitter le prix du loyer de la maison de Saumur. En même temps il déclare que, tant que les marchands de drap d'Abbeville et de Saint-Riquier commerceront dans les mêmes lieux, les draps de Saint-Riquier seront reçus à Abbeville aux mêmes conditions qu'ils l'étaient au moment où saint Louis alla à la croisade¹.
+  cs: |-
+    Abbevillští kupci {marchands} měli v místě, kterým může být Saumur nebo Samer v Pikardii, dům, který jim ve dnech jarmarku {foire} sloužil za sklad a hostinec. Následující listinou konšelstvo {échevinage} rozhoduje, že abbevillští soukeníci {drapiers}, kteří pojedou na jarmarky, zaplatí z každého kusu sukna {drap}, který tam povezou, jedno tourské sou {sou tournois} na úhradu nájemného za dům v Saumuru. Zároveň prohlašuje, že dokud budou kupci se suknem {marchands de drap} z Abbeville a ze Saint-Riquier obchodovat na týchž místech, budou sukna ze Saint-Riquier v Abbeville přijímána za stejných podmínek, za jakých byla přijímána v době, kdy svatý Ludvík odešel na křížovou výpravu¹.
+- typ: odstavec
+  de: 1302-1303. 13 Mars.
+  cs: 13. března 1302–1303.
+- typ: odstavec
+  de: |-
+    Il est otorisé ke li markeans qui vont ad festes pairont un tournois de cascun drap ke il porteront ad festes, à paier xˡ de tournois à paier le maison de Saum... et se markeant vont à Saum... ils paieront les xˡ de tournois pour cel maison, et li drap qui seront liés en cheste vile ne se mouveront de cheste vile devant chou k'il aront paié.
+  cs: |-
+    Schvaluje se {otorisé}, aby kupci {markeans}, kteří jezdí na jarmarky {festes}, platili jeden tourský [sou] {tournois} z každého sukna, které na jarmarky povezou, na zaplacení 10 tourských liber {xˡ de tournois} za dům v Saum…; a pojedou-li kupci do Saum…, zaplatí za ten dům těch 10 tourských liber; a sukna, která budou svázána v tomto městě, se z tohoto města nehnou, dokud nebude zaplaceno.[^2]
+- typ: odstavec
+  de: |-
+    Et s'avons convens à chiaus de Saint-Rikier, ke, tant que nous vaurons et il vauront, nous recheverons leur draperie débonairement, en autel point que nous le rechumes au tans [ke] li roi Lowis ala outre mer.
+  cs: |-
+    A dohodli jsme se {convens} s těmi ze Saint-Riquier, že dokud budeme chtít my i oni, budeme jejich sukna {draperie} ochotně přijímat, za stejných podmínek, za jakých jsme je přijímali v době, [kdy] král Ludvík odešel za moře.
+- typ: odstavec
+  de: |-
+    Il est estauli ke li telier paient d'un drap tistre, du Noel d'isi à le Tousains, iiiiˢ, et de le Tousains d'isi au Noel, xlᵈ, et puent croistre xiiᵈ à iiii draps bruns, brunettes, fleurs de pêche, sarrasins en toutes saisons, et ont juré que plus n'en prendront, mais chil qui atains en seroit seroit xxˢ à le vile, et ont juré que
+  cs: |-
+    Ustanovuje se {estauli}, aby tkalci {telier} brali za utkání jednoho sukna od Vánoc do Všech svatých 4 sou a od Všech svatých do Vánoc 40 denárů {xlᵈ}[^3]; u čtyř [druhů] suken – hnědých {bruns}, brunetů {brunettes}, [barvy] broskvového květu {fleurs de pêche} a „saracénských“ {sarrasins}[^4] – smějí po celý rok {en toutes saisons} přidat 12 denárů. A přísahali, že víc za to nebudou brát; kdo by však byl usvědčen {atains}, propadne městu 20 sou. A přísahali, že
+- typ: odstavec
+  de: ¹ Voyez plus haut, p. 29, un acte de 1254 sur la draperie d'Abbeville.
+  cs: ¹ Viz výše [[029|s. 29]] listinu z roku 1254 o abbevillském soukenictví.[^5]
+poznamky:
+- n: 1
+  text: |-
+    Horní část strany zaujímá konec kusu IV (rozhodnutí konšelstva o pozůstalosti zločince), který se nepřepisuje.
+- n: 2
+  text: |-
+    „Saum…“ – jméno místa je v předloze (opisu Dom Greniera) zkrácené nebo poškozené; editor je doplňuje jako
+    Saumur, nebo Samer (Pas-de-Calais). *Ad festes* = aux fêtes, tj. na jarmarky (trhy), *un tournois* = jeden
+    tourský peníz; editor jej v komentáři vykládá jako tourské sou. Z vybraných peněz se měla uhradit roční částka
+    10 tourských liber (*xˡ*) za nájem domu. *Liés* – svázaná, zabalená do balíků k odvozu.
+- n: 3
+  text: |-
+    *Ke li telier paient d'un drap tistre* – doslova „aby tkalci platili z utkaného sukna“; smysl celé pasáže
+    (tkalci přísahají, že víc nevezmou; nesmějí žádat přídavek) ukazuje, že jde o mzdu tkalců za utkání kusu,
+    proto „brali“. Zimní mzda (od Všech svatých do Vánoc, kdy je den krátký) je nižší: 40 denárů = 3 sou 4 denáry
+    proti 4 sou.
+- n: 4
+  text: |-
+    *Sarrasins* – druh sukna, snad tmavý („saracénský“) nebo sukno nazvané podle saracénského vzoru; výklad nejistý.
+    *Brunettes* – jemné tmavé sukno (viz [[029|s. 29]]); *fleurs de pêche* – sukno barvy broskvového květu.
+- n: 5
+  text: |-
+    Svatý Ludvík (Ludvík IX.) byl na první křížové výpravě v letech 1248–1254; ceník sukna z ledna 1254 pochází
+    právě z této doby, proto na něj editor odkazuje. Listina sama rok neuvádí, takže míněna může být i Ludvíkova
+    druhá výprava (1270).

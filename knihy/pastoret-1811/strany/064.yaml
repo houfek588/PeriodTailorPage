@@ -1,0 +1,49 @@
+id: '064'
+list: '064'
+strana: verso
+sken: 149
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    chose ferme et estable à tousjours, nous avons fait mectre nostre seel à ces presentes; sauf en autres choses nostre droit, et l'autrui en toutes.
+  cs: |-
+    pevné a stálé navždy, dali jsme k této listině připojit svou pečeť {seel}, s výhradou našeho práva v jiných věcech a práva kohokoli jiného ve všech.
+- typ: odstavec
+  de: |-
+    Donné à Tours ou moys de Janvier, l'an de grace mil CCCC cinquante, et de nostre regne le XXIX.ᵉ
+  cs: |-
+    Dáno v Tours v měsíci lednu léta Páně 1450, našeho kralování 29.[^1]
+- typ: odstavec
+  de: 'Et signé en marge: Par le Roy, à la relation du conseil, ROLANT.'
+  cs: 'A podepsáno na okraji: Z rozkazu krále, na zprávu rady, ROLANT.'
+- typ: odstavec
+  de: |-
+    Lesquels supplians nous aient fait requerir umblement que pareillement leur voulsissions confermer lesdits privileges: pourquoi nous, ces choses considerées, voulans entretenir les faiz de nosdits predecesseurs, lesdits privileges et toutes et chascune les choses èsdites lettres dessus transcriptes, avons approuvées et ratiffiées, approuvons et ratiffions de grace especial, plaine puissance et auctorité royal par lesdites presentes, par lesquelles nous donnons en mandement au gouverneur de ladite ville de la Rochelle et à tous noz autres justiciers et officiers presens et aduenir, et à chascun d'eulx si comme à lui appartiendra, que lesdits supplians facent, seuffrent et laissent joyr et user desdits privileges, ainsi qu'ils en ont joy et usé le temps passé, et selon la forme et teneur desdites lectres dessus transcriptes, sans leur faire ou donner, ne souffrir estre fait ou donné ores ne pour le temps auenir, aucun empeschement au contraire, en quelque maniere que ce soit; ainsi, se fait, mis ou donné leur estoit aucunement au contraire, le repparent, et mectent ou facent repparer et remectre sans delai au premier estat et deu. Et afin que ce soit chose ferme et estable à tousiours, nous avons fait mectre notre séel à ces presentes, sauf nostre droit et l'autruy en toutes.
+  cs: |-
+    Tito prosebníci {supplians} nás dali pokorně žádat, abychom jim rovněž ráčili potvrdit uvedené výsady {privileges}. Proto jsme my, po uvážení těchto věcí a chtějíce zachovávat činy svých uvedených předchůdců, uvedené výsady i všechny a každou z věcí obsažených ve výše opsaných listinách {lettres} schválili a ratifikovali a touto listinou ze zvláštní milosti, z plné moci a královské autority schvalujeme a ratifikujeme; a touto listinou přikazujeme guvernérovi {gouverneur} uvedeného města La Rochelle a všem našim ostatním soudním {justiciers} i jiným úředníkům {officiers}, nynějším i budoucím, a každému z nich, jak mu přísluší, aby uvedené prosebníky nechali a dopustili požívat a užívat uvedených výsad, jak jich požívali a užívali v minulosti, a to podle podoby a znění výše opsané listiny, aniž by jim nyní nebo v budoucnu jakýmkoli způsobem činili nebo kladli jakoukoli překážku nebo dopustili, aby byla činěna či kladena; naopak[^2], byla-li by jim proti tomu nějaká činěna, kladena nebo dávána, ať ji odstraní a věc uvedou nebo dají bez prodlení uvést do původního a náležitého stavu. A aby to bylo pevné a stálé navždy, dali jsme k této listině připojit svou pečeť, s výhradou našeho práva a práva kohokoli jiného ve všech [věcech].
+- typ: odstavec
+  de: |-
+    Donné à Paris ou moys de Septembre, l'an de grace mil CCCC soixante-et-ung, et de nostre regne le premier.
+  cs: |-
+    Dáno v Paříži v měsíci září léta Páně 1461, našeho kralování prvního.
+- typ: odstavec
+  de: 'Ainsi signé: Par le Roy, à la relation du conseil, J. CHASTEL. Visa. Contentor. CHALIGAUT.'
+  cs: 'Takto podepsáno: Z rozkazu krále, na zprávu rady, J. CHASTEL. Visa. Contentor. CHALIGAUT.[^3]'
+poznamky:
+- n: 1
+  text: |-
+    Karel VII. kraloval od října 1422; jeho 29. rok vlády běžel od října 1450 do října 1451. Leden „1450“ je tedy
+    počítán podle velikonočního stylu a odpovídá lednu 1451 n. st.
+- n: 2
+  text: |-
+    Tisk má „ainsi, se fait…“; podle smyslu a podle obdobné formule v listině pro Montivilliers ([[033|s. 33]])
+    jde o *ainçois* (naopak).
+- n: 3
+  text: |-
+    *Visa* – záznam kancléřství, že listina byla zkontrolována (vidována) před zpečetěním; *Contentor* („jsem
+    uspokojen“) – poznámka úředníka (zde Chaligaut), že poplatky za zpečetění byly zaplaceny. Pokračování listiny
+    Ludvíka XI. („Lesquels supplians…“) tu na rozdíl od s. 32 nemá v tisku marginální mezititulek „Suite des Lettres
+    de Louis XI.“.

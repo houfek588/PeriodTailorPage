@@ -1,0 +1,33 @@
+id: '547'
+list: '547'
+strana: recto
+sken: 632
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Gaultier, Macé Merot, Vatier Blondel et Jehan le Prince, tous lesquelz nous dirent et tesmoignerent qu'ilz avoient veu et visité lesdiz articles, lesquelz leur sembloient utiles, prouffitables et raisonnables, tant pour l'accroissement de ladicte charité et service divin, que pour le bien et honneur de leurdit mestier, et les auroient agréables pour eulx et leurs successeurs, en tant que faire le pourroient. En tesmoing de ce, nous avons scellé ces presentes de nostre scel, et, à greigneur congnoissance, y a esté mis le grand scel aux causes dudit bailliaige.
+  cs: |-
+    Gaultier, Macé Merot, Vatier Blondel a Jehan le Prince; ti všichni nám prohlásili a dosvědčili, že uvedené články {articles} viděli a prohlédli a že se jim zdají užitečné, prospěšné a rozumné, jak pro vzrůst uvedeného bratrstva {charité} a bohoslužby, tak pro dobro a čest jejich řemesla {mestier}, a že je mají za milé za sebe i za své nástupce, pokud to mohou učinit. Na svědectví toho jsme tuto listinu zpečetili svou pečetí {scel} a pro větší věrohodnost k ní byla připojena velká soudní pečeť {grand scel aux causes} uvedeného bailliage {bailliaige}.
+- typ: odstavec
+  de: Ce fut fait l'an de grace mil CCCC soixante, le xxviij.ᵉ jour d'Octobre.
+  cs: Stalo se léta Páně 1460, 28. dne října.
+- typ: odstavec
+  de: 'Ainsi signé: JEHAN D''AUTENY.'
+  cs: 'Takto podepsáno: JEHAN D''AUTENY.'
+- typ: odstavec
+  de: |-
+    En nous humblement requerant par lesdiz exposans, que les choses dessusdictes, ainsi par eulx advisées, faictes et passées, voulsissions avoir agréables, seauves et estables, et icelles louer et approuver, en tant que mestier est. Nous, les choses dessusdictes considerées, mesmement que lesdiz deniers sont convertis et employez en bonnes et charitables euvres, inclinans à la requeste desdiz exposans, lesdiz articles et tout le contenu en iceux avons agréables, et par ces presentes, de grace especial, les louons, ratiffions et approuvons, et voullons que lesdiz exposans et leurs successeurs en joyssent et usent plainement. Si donnons en mandement par ces mesmes presentes au bailly de Rouen, et à tous noz autres justiciers ou à leurs lieuxtenans, et à chascun d'eulx si comme à luy appartendra, que de noz presens grace, approbacion, ratifficacion et octroy, ilz facent et laissent iceulx exposans et leurs successeurs joyr et user paisiblement, sans leur faire ou donner, ne souffrir estre fait ou donné aucun destourbier ou empeschement au contraire; lequel se fait, mis ou donné avoit esté ou estoit, le mectent ou facent mectre sans delay au premier estat et deu. Et affin que ce soit chose ferme et estable à tousiours, nous avons fait mectre nostre scel à ces presentes; sauf en autres choses nostre droit, et l'autruy en toutes.
+  cs: |-
+    A uvedení předkladatelé {exposans} nás pokorně žádali, abychom výše uvedené věci, jak je oni navrhli, učinili a stvrdili, ráčili mít za milé, platné a stálé[^1] a chválit a schválit je, pokud je toho třeba. My jsme po uvážení výše uvedených věcí, zvláště toho, že uvedené peníze {deniers} jsou obraceny a vynakládány na dobré a milosrdné skutky, vyhovujíce žádosti uvedených předkladatelů, tyto články a všechen jejich obsah měli za milé a touto listinou je ze zvláštní milosti chválíme, ratifikujeme a schvalujeme a chceme, aby jich uvedení předkladatelé a jejich nástupci plně užívali a požívali. Proto touto listinou přikazujeme bailliovi {bailly} v Rouenu a všem našim ostatním soudním úředníkům {justiciers} nebo jejich zástupcům {lieuxtenans}, a každému z nich, jak mu bude příslušet, aby tyto předkladatele a jejich nástupce nechali a dovolili pokojně užívat a požívat této naší milosti, schválení, ratifikace a udělení, aniž by jim proti tomu činili nebo kladli nebo dopouštěli činit či klást jakékoli rušení nebo překážku; a kdyby nějaká byla nebo byla učiněna, způsobena či kladena, ať to bez odkladu uvedou nebo dají uvést do původního a náležitého stavu. A aby to bylo pevné a stálé navždy, dali jsme k této listině připojit naši pečeť, s výhradou našeho práva v jiných věcech a práva kohokoli jiného ve všech.
+- typ: odstavec
+  de: Donné à Rouen, ou moys d'Août, l'an de grace mil CCCC soixante-deux, et de nostre regne le deuxiesme.
+  cs: Dáno v Rouenu v měsíci srpnu léta Páně 1462, našeho kralování druhého.
+- typ: odstavec
+  de: 'Signé: Par le Roy, à la rellacion du conseil. ROLANT. Visa. Contentor. DUBAN.'
+  cs: 'Podepsáno: Z rozkazu krále, na zprávu rady. ROLANT. Visa. Contentor. DUBAN.'
+poznamky:
+- n: 1
+  text: 'Tisk má „agréables, seauves et estables“ (ověřeno ve skenu). Obvyklá formule zní „agréables, fermes et estables“; „seauves“ je patrně „saulves“ (zachované, nedotčené), případně chyba opisu za „seures“ (jisté). Překlad volí obecné „platné“.'

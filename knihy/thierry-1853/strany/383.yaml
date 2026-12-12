@@ -1,0 +1,55 @@
+id: '383'
+list: '383'
+strana: recto
+sken: 467
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    maistres dudit mestier, et se aucuns le font, il leur sera interdit et deffendu sur certaines et grosses paines à applicquer à ladite ville.
+  cs: |-
+    mistry {maistres} řečeného řemesla {mestier}; a budou-li to někteří dělat, bude jim to zakázáno a zapovězeno pod jistými a těžkými tresty, jež připadnou řečenému městu.
+- typ: odstavec
+  de: |-
+    28. Item, avons ordonné qu'il y aura fers pour doresnavant sceller toutes bonnes saies, et aussy qu'il y aura six hommes commis par chacun an pour l'eswart desdites saies, qui seront ouvriers et congnoissans en ladite marchandise, lesquelz feront serment par devant nous qu'ilz ne passeront riens qui ne soit bon, juste et léal, mesmement prometteront de tenir bon tout ce que par eulx aura esté scellé et passé, en tous païs, places et lieux où le marchandise se pourra mener et estendre.
+  cs: |-
+    28. Item, nařídili jsme, že budou pečetidla {fers}, jimiž se budou odnynějška pečetit všechny dobré saie {saies}, a také že bude každý rok ustanoveno šest mužů k ohledání {eswart} řečených saie; budou to řemeslníci {ouvriers} a znalci řečeného zboží {marchandise} a složí před námi přísahu, že nepropustí nic, co není dobré, správné a poctivé, a rovněž slíbí, že budou ručit za všechno, co zapečetí a propustí, ve všech zemích, místech a krajích, kam se zboží bude moci vyvážet a rozšířit.
+- typ: odstavec
+  de: |-
+    29. Item, seront tenus lesdis eswars, touteffois qu'ilz seront requis par les ouvriers ou marchans, de eswarder lesdites saies taintes en la place à ce ordonnée, sans y faire faulte, affin que marchandise ne cesse, sur et à paine de xx solz parisis d'amende, à applicquier à ladite ville.
+  cs: |-
+    29. Item, řečení ohledači {eswars} budou povinni, kdykoli je o to požádají řemeslníci nebo kupci {marchans}, ohledat {eswarder} řečené obarvené saie na místě k tomu určeném, a to bez prodlení, aby obchod neustával, pod pokutou {amende} 20 pařížských sou {solz parisis}, jež připadne řečenému městu.
+- typ: odstavec
+  de: |-
+    30. Item, aussy seront tenus iceulx eswars de aller férer du petit fer avant ladite ville trois fois la sepmaine, est assavoir le mardi après disner, le joeudi pareillement et le samedi du matin, ou plus souvent se faire le poevent, sur pareille amende.
+  cs: |-
+    30. Item, tito ohledači budou také povinni chodit po řečeném městě pečetit {férer} malým pečetidlem {petit fer} třikrát týdně, totiž v úterý po obědě, ve čtvrtek rovněž a v sobotu ráno, nebo častěji, budou-li moci, pod stejnou pokutou.
+- typ: odstavec
+  de: |-
+    31. Item, que lesdis eswars auront pour leur paine et pour le plonc de chacune saie qu'ilz yront sceller du petit seau avant ladite ville ii deniers, et pour les grans seaux qui se mecteront ausdites saies en la maison et place ordonnée ès halles de ladite ville, pour les eswarder, pareillement ii deniers.
+  cs: |-
+    31. Item, řečení ohledači budou mít za svou námahu a za olověnou plombu {plonc}[^1] z každé saie, kterou půjdou po řečeném městě pečetit malou pečetí {petit seau}, 2 denáry {deniers}, a za velké pečeti {grans seaux}, které se budou přikládat k řečeným saie v domě a na místě v tržnici {halles} řečeného města, určeném k jejich ohledání, rovněž 2 denáry.
+- typ: odstavec
+  de: |-
+    32. Item, que lesdis eswars ne pourront mectre nulles saies à ung fer que ilz ne les aient mises devant sept ouvriers, lesquelz par leurs sermens jugeront lesdites saies justement, selon leur advis et oppinion, et ce qui sera jugié par eulx bon sera feré de deux fers samblables qui se appellera le fer des jurez, qui sera différent au fer desdis eswars, et ce qui sera jugié malvais ne portera que le fer desdis eswars, affin que les marchans estrangiers en puissent avoir congnoissance.
+  cs: |-
+    32. Item, řečení ohledači nesmějí žádnou saie opatřit pečetidlem, dokud ji nepředloží sedmi řemeslníkům, kteří řečené saie na svou přísahu spravedlivě posoudí podle svého uvážení a mínění; a co uznají za dobré, bude opatřeno dvěma stejnými pečetidly, jež se bude nazývat pečetidlo přísežných {fer des jurez} a bude se lišit od pečetidla řečených ohledačů {fer desdis eswars}; a co bude uznáno za špatné, ponese jen pečetidlo řečených ohledačů, aby to cizí kupci {marchans estrangiers} mohli poznat.[^2]
+- typ: odstavec
+  de: |-
+    33. Item, avons aussy ordonné que lesdis eswars renouvelleront chacun an leur fer, et que le vielz sera rompu, mesmes que au fer de l'année présente sera mise A et ès aultres années enssievans, B, C, D, et aultres lectres comme il sera ordonné, affin que, se aucunes faulte est trouvé ès saies des années courans sur lesdites lectres, on puist congnoistre qui avoit esté les eswars pour l'année de ladite faulte commise, et sera escript au pappier ou registre des eswars d'icelle ville, coment le fer des eswars sera merquié d'an en an, quel lectre il portera, et les noms desditz eswars pour chacune année.
+  cs: |-
+    33. Item, nařídili jsme také, že řečení ohledači každý rok obnoví své pečetidlo a že staré bude zlomeno; a to tak, že na pečetidlo letošního roku se dá [písmeno] A a v dalších následujících letech B, C, D a jiná písmena, jak bude nařízeno, aby se v případě, že by se na saie z běžících let shledala nějaká vada, dalo podle řečených písmen poznat, kdo byli ohledači v roce, kdy byla řečená vada spáchána; a do knihy neboli registru {pappier ou registre} ohledačů tohoto města se zapíše, jak bude pečetidlo ohledačů rok od roku označeno, jaké písmeno ponese, a jména řečených ohledačů pro každý rok.
+- typ: odstavec
+  de: |-
+    34. Item, que nulz marchans, varletz de marchans saieteurs, conreteurs, tainturiers ne foullons ne porront estre fais dudit mestier de saieterie ne de
+  cs: |-
+    34. Item, žádní kupci, pacholci {varletz} kupců-sajetářů {marchans saieteurs}, apretéři {conreteurs}, barvíři {tainturiers} ani valcháři {foullons} nesmějí být ustanoveni [do úřadů] řečeného sajetářského řemesla {mestier de saieterie} ani
+poznamky:
+- n: 1
+  text: |-
+    Plonc (plomb) – olověná plomba přivěšená k saie, do níž se pečetidlem (fer) vtiskl otisk; ohledači si za ni účtovali i materiál. Malou plombu se znakem města dostávala každá saie vyrobená v Amiens, velké pečeti (čl. 17, 32) jen kusy uznané v tržnici za dobré.
+- n: 2
+  text: |-
+    Věta je v tisku nejasná: „sera feré de deux fers samblables qui se appellera le fer des jurez“ – doslova „bude opatřeno dvěma stejnými pečetidly, které se bude nazývat pečetidlo přísežných“. Podle čl. 17–18 ([[381|s. 381]]) nese dobrá saie „dvě velké pečeti“, horší jen jednu; dobrá saie tedy zřejmě dostala dva stejné otisky pečetidla přísežných, špatná jen otisk pečetidla ohledačů. Editor v úvodu ([[378|s. 378]]) shrnuje, že dobré saie se pečetí pečetidlem přísežných i pečetidlem ohledačů.

@@ -1,0 +1,109 @@
+id: pastoret-1811
+nazev: Nařízení francouzských králů – stanovy krejčích a soukeníků za Ludvíka XI. (1461–1462)
+nazev_orig: Ordonnances des rois de France de la troisième race. Quinzième volume
+podtitul: 'Výběr z 15. svazku (listiny Ludvíka XI. z let 1461–1463): stanovy krejčích a kabátcářů v La Rochelle a Poitiers, gaskonské stanovy krejčích (šičů) v Bordeaux a listiny pro soukeníky v Montivilliers a Rouenu.'
+autor: Claude-Emmanuel de Pastoret
+autor_razeni: 'Pastoret, Claude-Emmanuel de'
+autor_zivot: 'Claude-Emmanuel-Joseph-Pierre de Pastoret (1755–1840), právník, politik a člen Institutu; po přestávce způsobené revolucí obnovil vydávání sbírky Ordonnances des rois de France de la troisième race (sv. XV–XX). Patnáctý svazek otevírá jeho pojednání o veřejných příjmech francouzského království; k prvním listinám připojil poznámky i Armand-Gaston Camus.'
+vydani: 'Paříž, Imprimerie impériale, 1811 (Ordonnances des rois de France de la troisième race, sv. XV)'
+rok: 1811
+katalog: 'Bibliothèque nationale de France (digitalizace Gallica bpt6k1086868)'
+rozsah: 'Úvodní pojednání (82 s.) + 892 s. s tabulkami a rejstříky, folio; v edici s. 30–33, 60–64, 402–405, 474–478, 544–547'
+jazyk: fr          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje FRANCOUZSKÝ text a tvary
+jazyk_orig: francouzština 15. století (listiny), gaskonština (stanovy v Bordeaux) a francouzština 1811 (nadpisy a poznámky editora)
+popis: >-
+  Patnáctý svazek velké královské edice francouzských zákonů a privilegií obsahuje v chronologickém pořadí listiny
+  Ludvíka XI. od jeho nástupu na trůn v červenci 1461 do června 1463, otištěné hlavně podle registrů Trésor des
+  Chartes. Vedle politických, finančních a městských privilegií jsou mezi nimi i královská potvrzení cechovních stanov.
+  Edice vybírá pět listin pro textilní a oděvní řemesla: stanovy soukeníků v Montivilliers (září 1461, s potvrzenými
+  stanovami z roku 1435), výsady a stanovy krejčích a kabátcářů v La Rochelle (září 1461), stanovy krejčovského
+  a kabátcářského řemesla v Poitiers (březen 1462), stanovy šičů (krejčích) v Bordeaux v gaskonštině (květen 1462) a dva
+  články připojené ke stanovám rouenských soukeníků ve prospěch jejich bratrstva (srpen 1462).
+prekladatel: Překlad s pomocí LLM ze skenu Gallica, revize AI 2026
+strankovani: strany
+strany_poznamka: >-
+  Edice čísluje strany podle tisku. Zařazeny jsou jen strany s vybranými listinami; na krajních stranách (30, 60, 402,
+  474 a 33, 64, 405, 478, 547) je v tisku i začátek nebo konec jiné listiny, který se nepřepisuje ani nepřekládá.
+  Marginální záhlaví (Louis XI, místo a datum vydání) se uvádí jen jednou na začátku listiny.
+zdroj_textu: 'Francouzský (a gaskonský) text je přepsán ze skenu Gallica (PDF bez textové vrstvy; pomocné OCR Tesseract).'
+
+sken:
+  instituce: Bibliothèque nationale de France
+  kratce: BnF
+  portal: gallica.bnf.fr
+  paticka: 'Sken: Bibliothèque nationale de France (Gallica)'
+  signatura: 'Gallica bpt6k1086868'
+  id: bpt6k1086868
+  url_dilo: https://gallica.bnf.fr/ark:/12148/bpt6k1086868
+  # Gallica nemá 2 průvodní listy ze začátku PDF: snímek f = strana PDF − 2 (neověřeno); strana tisku N = strana PDF N + 85.
+  zaklad_id: -2
+  url_strana: https://gallica.bnf.fr/ark:/12148/bpt6k1086868/f{erara_id}.item
+  # Náhledy lokální (Gallica IIIF bývá nespolehlivá, viz burguen-1618), výška 1100 px, 4 odstíny šedi.
+  url_obrazek: obrazky/sken-{sken4}.png
+  licence: 'Volné dílo; digitalizace Gallica – nekomerční užití volné s uvedením zdroje „Source gallica.bnf.fr / Bibliothèque nationale de France“'
+  poznamka: 'Sken = strana PDF stažená z Gallica (977 stran: 1–2 průvodní listy Gallica, 3 titul, strana tisku N = PDF N + 85). Náhledy skenů jsou zmenšené kopie oříznuté na zrcadlo sazby, uložené u edice (obrazky/sken-NNNN.png).'
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je FRANCOUZSKY, tři vrstvy: (a) nadpisy listin, marginální záhlaví a poznámky editora
+  (francouzština 1811: Priviléges, connoître, avoit, Lettres de Louis XI), (b) listiny Ludvíka XI. a do nich vložené
+  listiny Karla VII. a městských rad ve střední francouzštině 15. stol. (mestier, lesditz, iceulx, ouvrouer, solz
+  tournois), (c) stanovy krejčích v Bordeaux v GASKONŠTINĚ (lo mestey deus cordureys, juratz, sotz-mayer, avem
+  ordenat); editor k nim dává vysvětlivky jako poznámky pod čarou „(a) Est venu.“ PDF nemá textovou vrstvu – originál
+  se PŘEPISUJE ZE SKENU (pomocné OCR v zdroje/ocr/ je čteno anglickým modelem: akcenty a cedily chybí nebo jsou
+  zkomolené, „l“/„I“/„{“, „4“ za „à“, marginálie a sloupce poznámek jsou vmíchané do řádků). Tisk 1811 nemá dlouhé ſ.
+  Pravopis tisku zachovej (u/v, i/j, y, chybějící akcenty v listinách, apostrofy, velká písmena: Roy, Maistres);
+  kurzívu nevyznačuj. Iniciálu (velké L/C na začátku listiny) spoj se slovem („LOYS“, „CHARLES“). Živé záhlaví
+  (ORDONNANCES DES ROIS DE FRANCE / DE LA TROISIÈME RACE), číslo strany a archovou signaturu (Tome XV. / H h h)
+  vynech.
+
+  STRUKTURA: úroveň 1 = nadpis listiny editora i s odkazem na poznámku: „(a) Lettres de Louis XI portant confirmation
+  des Priviléges des Tailleurs et Pourpointiers de la Rochelle (b).“ / „(a) Listina Ludvíka XI., kterou potvrzuje
+  výsady krejčích a kabátcářů v La Rochelle (b).“ Hned za ním jeden odstavec s marginálním záhlavím listiny
+  („Louis XI, à Paris, Septembre 1461.“ / „Ludvík XI., v Paříži, září 1461.“); na dalších stranách se marginální
+  záhlaví opakuje – tam ho vynech. Marginální mezititulek „Suite des Lettres de Louis XI.“ (pokračování listiny po
+  vložené listině) je nadpis úrovně 3 („Pokračování listiny Ludvíka XI.“) před odstavcem, u něhož stojí. Odstavce
+  listiny čleň podle sazby; každý článek („(1) Premierement…“, „(2) Item. Que…“) je samostatný odstavec, číslo článku
+  ponech. Formule závěru (Donné à Paris…; Ainsi signé: Par le Roy… Visa. Contentor. …) jsou samostatné odstavce.
+  Pokračuje-li odstavec z předchozí strany, nastav `pokracovani: true`; slovo rozdělené přes hranici stran ponech celé
+  na straně, kde začíná.
+  Odkazy v textu: poznámky editora „(a)“, „(b)“ ponech v závorce jako v tisku. Pak následuje sazba poznámek: nadpis
+  úrovně 2 „NOTE.“ / „NOTES.“ (→ „POZNÁMKA.“ / „POZNÁMKY.“) a každá poznámka „(a) …“ jako samostatný odstavec (sazba je
+  ve dvou sloupcích: nejdřív levý, pak pravý; poznámka přecházející přes sloupec nebo stranu se spojí / má
+  `pokracovani: true`). Tytéž písmena se na každé straně počítají znovu.
+  KRAJNÍ STRANY: na stranách, kde listina začíná nebo končí, přepisuj JEN vybranou listinu a její poznámky; text
+  i poznámky jiných listin na téže straně vynech (sem nepatří).
+
+  PŘEKLAD: listiny věrně a srozumitelně současnou češtinou (bez archaizace, ale se zachováním právnických formulí:
+  „Ludvík, z Boží milosti král Francie. Oznamujeme všem přítomným i budoucím…“, „Na svědectví toho…“, „Dáno v Paříži
+  v měsíci září léta Páně 1461, našeho kralování prvního.“). Poznámky editora (Pastoret, Camus) věcně a plynule;
+  citace pramenů a literatury (Registre du Trésor des chartes, IXˣˣ XVIII [198], pièce xvij; Choppin, Coutume de Paris;
+  du Cange) ponech nepřeložené (v `cs` stejně jako v `de`). Gaskonské vysvětlivky editora („(a) Est venu.“) přelož
+  a v hranatých závorkách uveď vysvětlované gaskonské slovo z textu: „(a) Přišlo [bengud].“ Osobní jména ve
+  francouzské (gaskonské) podobě (Raoul Esclumeau, Pierre de Comberel), panovníky česky (Ludvík XI., Karel VII.).
+  Data: „au mois de Septembre“ → „v měsíci září“; letopočty a čísla psaná římsky nebo slovy převeď v překladu na
+  arabské („mil CCCC soixante-et-ung“ → „1461“). Datum „Mars 1461“ (před Velikonocemi) = březen 1462 n. st.: text
+  ponech, vysvětli jen jednou v poznámce u listiny z Poitiers.
+
+  TERMINOLOGIE (výchozí, viz glosář; jako secousse-1750 a secousse-1755): mestier = řemeslo, maistre = mistr,
+  maistres jurez = přísežní mistři, jurez = přísežní, gardes = strážci, visiteurs = ohledači, varlet / varlez =
+  pacholek, garçon = pacholek (pomocník), compaignon = tovaryš, apprentiz = učeň, ouvrier = řemeslník, ouvrouer /
+  tenir ouvrouer = dílna / mít dílnu, chef-d'œuvre = mistrovský kus, confrarie / confrérie = bratrstvo, charité =
+  bratrstvo (charité v Normandii), statuz / ordonnances = stanovy / nařízení, article = článek, amende = pokuta,
+  forfaicture = propadnutí, maire = starosta, eschevins = konšelé, pers = pairové, jurade / juratz (Bordeaux) =
+  jurade / jurátové (městská rada), sotz-mayer / soubz-maire = podstarosta, prevost (Bordeaux) = prévôt, commune =
+  obec (komuna), bailli = bailli, viconte = vikomt, lieutenant = zástupce, procureur du Roy = královský prokurátor,
+  seneschal = senešal, sergent = soudní sluha, Lettres = listina, vidimus = vidimus, supplians / exposans =
+  prosebníci / předkladatelé. Peníze: livre = libra, sol / solz = sou, denier = denár, parisis / tournois = pařížský /
+  tourský, réal = reál.
+  Řemesla a zboží: tailleur de robbes = krejčí (šatů), taillenderie = krejčovství (krejčovské řemeslo), taillendier =
+  krejčí, pourpointier / prepointier = kabátcář, pourpointerie / prepointerie = kabátcářství, pourpoint / prepoint =
+  kabátec, couturier / cousturier = šič, cordurey (gaskonsky) = šič (krejčí), garnemens / garnimens = oděvy (části
+  oděvu), habitz = šaty (oděvy), robbe = šat (sukně, plášť – podle kontextu), drapier = soukeník, drapperie = soukenictví,
+  drap = sukno, demi-drap = půlsukno, tixerant / tisserand = tkadlec, mestier de tistre en draps = tkalcovství sukna,
+  foulon = valchář, fouler / appareiller = valchovat / upravovat, tondeur = postřihač, teinturier = barvíř, laine =
+  vlna, trame = útek, ourdir / chaîne = snovat / osnova, lisière = okraj (kraj sukna), escarlate = šarlat (sukno),
+  graine / demi-graine = červec (barvení „v zrnu“), seel de plomb = olověná pečeť (plomba), barre = pruh (vada tkaní).
+  Původní termín uváděj při prvním výskytu na straně ve složené závorce v podobě z tisku: „kabátcář {pourpointier}“.
+  Nejasná slova (vysvětluje-li je editor v poznámce, drž se jeho výkladu) zapiš do zprávy.

@@ -1,0 +1,59 @@
+id: '052'
+list: '052'
+strana: verso
+sken: 136
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Jacque de Cocquerel, Pierre du Gard, Jehan de May, Jehan de Wailly, Pierre Waignet, Jehan Marlot et Jehan Lecoincte, eschevins, le lundi xxiiiᵉ jour d'avril l'an mil cccc et huit.
+  cs: |-
+    Jacque de Cocquerel, Pierre du Gard, Jehan de May, Jehan de Wailly, Pierre Waignet, Jehan Marlot a Jehan Lecoincte, konšelé {eschevins}; v pondělí 23. dne dubna léta 1408.
+- typ: odstavec
+  de: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 109 rº et vº.
+  cs: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 109 rº et vº.
+- typ: nadpis
+  uroven: 1
+  de: XXI. ORDONNANCE DE L'ÉCHEVINAGE RELATIVE AU MÉTIER DES TONDEURS DE DRAPS.
+  cs: XXI. Nařízení konšelstva o řemesle postřihačů sukna
+- typ: odstavec
+  de: |-
+    Les statuts des tondeurs de draps à fresque-table¹, donnés par l'échevinage d'Amiens le 25 février 1409, se composent de cinq articles. Les articles 2 et 3 fixent la durée du travail quotidien, et obligent celui qui veut lever le métier à faire un chef-d'œuvre. D'après l'article 5, le maire et les échevins se réservent le droit de nommer chaque année deux eswards, pour eswarder et adviser les ouvrages sortis des ateliers des tondeurs; ils ordonnent que les draps apportés du dehors et trouvés mal tondus soient confisqués. Le produit des amendes pour infraction aux statuts est réparti entre les eswards du métier, qui perçoivent un cinquième, et la ville, à laquelle appartient le reste.
+  cs: |-
+    Stanovy {statuts} postřihačů sukna „na mokrém stole“ {tondeurs de draps à fresque-table}¹, vydané amienským konšelstvem {échevinage} 25. února 1409, mají pět článků {articles}. Články 2 a 3 stanoví délku denní práce a ukládají tomu, kdo si chce zřídit řemeslo {métier}, aby zhotovil mistrovský kus {chef-d'œuvre}. Podle článku 5 si starosta {maire} a konšelé {échevins} vyhrazují právo jmenovat každý rok dva ohledače {eswards}, kteří mají „ohledávat a posuzovat“ {eswarder et adviser} výrobky vycházející z dílen postřihačů; nařizují také, aby sukna {draps} přivezená zvenčí, která budou shledána špatně postřižená, byla zabavena. Výnos pokut {amendes} za porušení stanov se dělí mezi ohledače řemesla, kteří dostávají pětinu, a město, jemuž náleží zbytek.
+- typ: odstavec
+  de: 1409. 25 février.
+  cs: 25. února 1409.
+- typ: odstavec
+  de: |-
+    Sachent tout chil qui cest escript verront ou orront que, par les maire et eschevins de le cité d'Amiens, à le requeste des gens du mestier des tondeurs de draps à fresque table de le ville d'Amiens, pour le bien et prouffit commun, et pour obvier à pluiseurs frauldes et deffaultes qui souvent estoient faictes et commises oudit mestier, a esté et est ordonné, en le voulenté et ou rappel desdits maire et eschevins, ce qui s'ensieut:
+  cs: |-
+    Vězte všichni, kdo tento zápis {escript} uvidí nebo uslyší, že starosta a konšelé {eschevins} města Amiens na žádost lidí z řemesla {mestier} postřihačů sukna na mokrém stole {tondeurs de draps à fresque table} ve městě Amiens, pro obecné dobro a prospěch a aby se zabránilo mnohým podvodům a vadám, které se v uvedeném řemesle často páchaly a dělaly, nařídili a nařizují podle vůle a s výhradou odvolání uvedených starosty a konšelů to, co následuje:
+- typ: odstavec
+  de: |-
+    1. Primes, que aucun maistre dudit mestier ne poeut ne porra avoir et tenir en sa maison quelque vallet d'icellui mestier comme son famillier domesticque, sinon seullement qu'il soit aprentis d'icellui mestier.
+  cs: |-
+    1. Předně, aby žádný mistr {maistre} uvedeného řemesla nesměl a nemohl mít a chovat ve svém domě jako člena své domácnosti {famillier domesticque} nějakého pacholka {vallet} tohoto řemesla, ledaže by byl učněm {aprentis} tohoto řemesla.
+- typ: odstavec
+  de: |-
+    2. Item, que les maistres d'icellui mestier en porront ouvrer s'il leur plaist à commencher à ouvrer au matin à le clocque au jour au beffroy, jusques à heure de le première clocque de vespre au beffroy sonnant, et non autrement. Et les varletz dudit mestier en porront ouvrer depuis le clocque aux ouvriers du matin jusques à le clocque aux ouvriers du vespre et non plus.
+  cs: |-
+    2. Item, aby mistři tohoto řemesla mohli, bude-li se jim líbit, začínat ráno práci při ranním zvonu {clocque au jour} na zvonici {beffroy} a pracovat až do hodiny, kdy na zvonici zazní první večerní zvon, a jinak ne. A pacholci {varletz} uvedeného řemesla mohou pracovat od ranního zvonu řemeslníků {clocque aux ouvriers} do večerního zvonu řemeslníků, a ne déle[^1].
+- typ: odstavec
+  de: |-
+    ¹ Ce qui doit s'entendre: a table mouillée.
+  cs: |-
+    ¹ Čemuž je třeba rozumět: „na mokrém stole“ {à table mouillée}[^2].
+poznamky:
+- n: 1
+  text: |-
+    *Clocque aux ouvriers* – zvon, kterým se v Amiens (jako v jiných severních soukenických městech) ráno a večer
+    ohlašoval začátek a konec práce námezdních řemeslníků (pacholků); mistři mohli podle článku pracovat déle, až do prvního
+    večerního zvonění.
+- n: 2
+  text: |-
+    Postřihači „na mokrém stole“ stříhali sukno navlhčené na postřihačském stole – na rozdíl od postřihačů „na
+    suchém stole“ (*à sèche table*). *Fresque* (pikardsky „čerstvý“) je podle editorova výkladu totéž co *mouillée*
+    („mokrý“), proto překládáme „na mokrém stole“. Tisk má v poznámce „a table“ bez akcentu.

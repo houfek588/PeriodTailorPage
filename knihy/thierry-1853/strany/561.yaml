@@ -1,0 +1,30 @@
+id: '561'
+list: '561'
+strana: recto
+sken: 645
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    le jour des Roys prochain venant pour tous délays, aussy sur peine de perdre lesdis droiz et previlliéges par nous donnez à eulx et leurs successeurs, et d'estre royez et traihiez d'icellui livre, et oultre avons ordonné et ordonnons que les sayeteurs d'icelle ville ne autres ne porront transporter hors desdis murs et fermetté d'icelle ville aucuns estilles, calandres ne autres ouvroirs servans à icelluy mestier, à peine de confiscacion desdictz estilles, calandres et ouvroirs et d'amende arbitraire, à appliquier à ladicte ville.
+  cs: |-
+    nejbližšího svátku Tří králů {jour des Roys} jako nejzazší lhůty, rovněž pod trestem ztráty uvedených práv a výsad {previlliéges}, které jsme jim a jejich nástupcům dali, a vyškrtnutí a vymazání z této knihy; a mimoto jsme nařídili a nařizujeme, že sajetáři {sayeteurs} tohoto města ani nikdo jiný nebudou smět vynášet za uvedené hradby a opevnění {fermetté} tohoto města žádné stavy {estilles}, kalandry {calandres}[^1] ani jiné nástroje {ouvroirs}[^2] sloužící tomuto řemeslu {mestier}, pod trestem zabavení {confiscacion} těchto stavů, kalandrů a nástrojů a pokuty podle uvážení {amende arbitraire}, jež připadne uvedenému městu.
+- typ: odstavec
+  de: |-
+    Publié le premier jour de décembre an mil vᶜ et dix-huit, à son de trompe, aux lieux accoustumez à faire criz et publications.
+  cs: |-
+    Vyhlášeno prvního dne prosince léta 1518 za zvuku trubky na místech obvyklých pro provolávání a vyhlášky.
+- typ: odstavec
+  de: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux chartes coté M, fol. 130 v°.
+  cs: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux chartes coté M, fol. 130 v°.
+poznamky:
+- n: 1
+  text: |-
+    Kalandr (calandre) – lis s válci, v němž se hotová látka hladila a leštila pod tlakem, často za tepla; při výrobě saie a sajet byl součástí konečné úpravy zboží.
+- n: 2
+  text: |-
+    „Ouvroirs“ zde neznamená dílny jako jinde v textu, ale pracovní zařízení a nástroje; editor v úvodu ([[559|s. 559]]) mluví o „instruments nécessaires à leur travail“.

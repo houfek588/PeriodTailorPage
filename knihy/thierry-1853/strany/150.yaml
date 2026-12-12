@@ -1,0 +1,28 @@
+id: '150'
+list: '150'
+strana: verso
+sken: 234
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: LIX. ORDONNANCE DE L'ÉCHEVINAGE SUR LE MÉTIER DE LA DRAPERIE.
+  cs: LIX. Nařízení konšelstva o soukenickém řemesle.
+- typ: odstavec
+  de: |-
+    En 1442, les eswards des tisserands de draps exposèrent à l'échevinage d'Amiens qu'il existait dans le métier de draperie certains usages qui n'avaient point été jusqu'alors ratifiés par des règlements écrits, et ils demandèrent que ces usages fussent sanctionnés par une ordonnance municipale. Les articles présentés au nom des drapiers n'ont rien qui mérite une mention particulière; ils furent tous, après enquête, approuvés par le maire et les échevins, à l'exception de celui qui défendait aux drapiers, sous peine de cinq sous d'amende, de louer des ouvriers un autre jour que le lundi.
+  cs: |-
+    Roku 1442 vyložili ohledači {eswards} tkalců sukna {tisserands de draps} amienskému konšelstvu {échevinage}, že v soukenickém řemesle {métier de draperie} existují jisté zvyklosti, které dosud nebyly potvrzeny psanými řády {règlements}, a žádali, aby tyto zvyklosti byly stvrzeny městským nařízením {ordonnance}. Články {articles} předložené jménem soukeníků {drapiers} neobsahují nic, co by zasluhovalo zvláštní zmínku; po vyšetření je starosta {maire} a konšelé {échevins} schválili všechny s výjimkou toho, který soukeníkům pod pokutou {amende} pěti sou zakazoval najímat řemeslníky {ouvriers} jindy než v pondělí.
+- typ: odstavec
+  de: 1442. 5 février.
+  cs: 5. února 1442.
+- typ: odstavec
+  de: |-
+    A tous ceulz qui ces présentes lettres verront, les maire et eschevins de la ville et cité d'Amiens, salut. Savoir faisons que, sur ce que les eswars des tisserans de draps de nostredicte ville nous avoient présenté une requeste contenant comme ils nous eussent remonstré que, au dehors des choses contenues ès briefz de leurdit mestier, nulz d'icellui mestier ne povoit ouvrer en sa maison que à deux mestiers, sur l'amende de dix solz; item, que nulz ne pooit porter, ne faire porter ouvrage hors de leur maison, ne faire à aultruy, quant il leur estoit apporté, pour les faultes que on y povoit faire, sur l'amende de v solz; item, qu'ilz ne pooient desmonter une pièce de drap, quant elle leur estoit apportée affaire et qu'elle estoit sur le mestier, se n'estoit par deffaulte de traime, s'il ne plaisoit à cellui à qui ladicte pièce de drap appartenoit, et sans le congié des eswars dudit mestier, sur pareille amende de v solz; item, que s'il y avenoit aucunes nopces ou corps de ceux dudit mestier, que chacun maistre estoit tenu d'y aler, sur l'amende de xiii deniers; item, que nul d'icellui mestier ne devoit louer varlet, fors en lundi en la place accoustumée, et sur l'amende de v solz; item, que nul ne pooit faire drap de sourtontures, qu'il n'y eust lizière reffendue d'un rot de coton, sur l'amende de xx solz, lesquelles amandes devoient appartenir moictié à la ville et moictié ausditz eswars; et sy ne povoient nulz varletz forains venir ouvrer en ladicte ville, qu'ilz ne paiassent une journée pour la première année, qui devoit estre au prouffit du chierge dudit mestier; et requéroient lesditz eswars que ces choses et ordonnances nous leur veussissions accorder, considéré que de tout tamps par ci-devant icelles
+  cs: |-
+    Všem, kdo uvidí tuto listinu {lettres}, starosta {maire} a konšelé {eschevins} města a obce Amiens, pozdrav. Oznamujeme, že ohledači {eswars} tkalců sukna {tisserans de draps} našeho řečeného města nám předložili žádost, v níž nám vyložili, že kromě věcí obsažených v řádech {briefz} jejich řemesla {mestier} nesměl nikdo z tohoto řemesla pracovat ve svém domě na více než dvou stavech {mestiers}, pod pokutou {amende} deseti sou {solz}; item, že nikdo nesměl vynášet ani dávat vynášet práci ze svého domu ani ji dávat dělat jinému, když mu byla přinesena, kvůli chybám, které se při tom mohly stát, pod pokutou 5 sou; item, že nesměli sejmout kus {pièce} sukna ze stavu, když jim byl přinesen ke zpracování a byl už na stavu, ledaže by to bylo pro nedostatek útku {traime} nebo by si to přál ten, komu uvedený kus sukna patřil, a nikoli bez svolení ohledačů uvedeného řemesla, pod stejnou pokutou 5 sou; item, že připadla-li nějaká svatba nebo pohřeb {nopces ou corps} někoho z uvedeného řemesla, byl každý mistr {maistre} povinen jít na ně, pod pokutou 13 denárů {deniers}; item, že nikdo z tohoto řemesla nesměl najímat pacholka {varlet} jinak než v pondělí na obvyklém místě, a to pod pokutou 5 sou; item, že nikdo nesměl dělat sukno z postřižků {sourtontures}[^1], aniž by mělo okraj {lizière} oddělený jedním zubem paprsku {rot} bavlny, pod pokutou 20 sou; tyto pokuty měly připadat z poloviny městu a z poloviny uvedeným ohledačům; a také žádní přespolní {forains} pacholci nesměli přijít pracovat do uvedeného města, aniž by za první rok zaplatili jeden denní výdělek {journée}, který měl připadnout ve prospěch svíce {chierge} uvedeného řemesla. A uvedení ohledači žádali, abychom jim tyto věci a nařízení {ordonnances} povolili, vzhledem k tomu, že od nepaměti tato
+poznamky:
+- n: 1
+  text: |-
+    Sourtontures – patrně vlněný chlup odstřižený při postřihování sukna (tonture, tonte), z něhož se dělalo méně hodnotné sukno; okraj s bavlnou ho měl na první pohled odlišit. Rot (ros, roes) je tkalcovský paprsek; „un rot de coton“ je zřejmě jedna mezera (zub) paprsku protažená bavlněnými nitěmi. Srov. čl. 3 nařízení z roku 1413 o bavlněných nitích v okraji bílého sukna ([[059|s. 59]]).

@@ -1,0 +1,90 @@
+id: '381'
+list: '381'
+strana: recto
+sken: 465
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    mectre sur lesdites trois aies ung pot de grouvel, qui est de fleur d'avoine.
+  cs: |-
+    na řečené tři saie[^1] [mají] dát jeden hrnec grouvelu {grouvel}, což je ovesná mouka.
+- typ: odstavec
+  de: |-
+    10. Item, ne porront les taincturiers de ladite ville taindre de burgaige couleur de noir.
+  cs: |-
+    10. Item, barvíři {taincturiers} řečeného města nesmějí barvit burgaigem {burgaige}[^2] na černou barvu.
+- typ: odstavec
+  de: |-
+    11. Item, et de tous aultres coulleurs qui se feront par les taincturiers, qui ne seront bonnes et où il y ara tache villaine pourquoy le saie ne puist passer pour bonne et léalle marchandise, le tainturier perdera sa taincture et l'amendera d'amende de xx solz parisis, à applicquier comme dessus.
+  cs: |-
+    11. Item, a u všech ostatních barev, které barvíři udělají, nebudou-li dobré a bude-li na [saie] ošklivá skvrna, kvůli níž saie nemůže projít jako dobré a poctivé zboží {marchandise}, přijde barvíř o [mzdu za] své barvení a zaplatí pokutu {amende} 20 pařížských sou {solz parisis}, jež připadne jako výše.
+- typ: odstavec
+  de: |-
+    12. Item, que le conreur desdites saies ne soit sy ozé de apporter ne mectre quelque saie en la main desdis eswars, se elles ne sont en longueur et en largeur telles que dit est, sur et à paine de xx solz pour chacune fois, à applicquier comme dessus.
+  cs: |-
+    12. Item, apretér {conreur} řečených saie se nesmí opovážit donést nebo dát do rukou řečeným ohledačům {eswars} jakoukoli saie, nemají-li [saie] délku a šíři, jak je řečeno, pod pokutou 20 sou za každý případ, jež připadne jako výše.
+- typ: odstavec
+  de: |-
+    13. Item, que ledit conreur sera tenu, à chacun trou, routure ou tache qu'il trouvera sur chacune saie, de y mettre enseigne de fillé pendant hors de ladite saie, tellement que on puist congnoistre.
+  cs: |-
+    13. Item, řečený apretér bude povinen ke každé díře, trhlině {routure} nebo skvrně, kterou na kterékoli saie najde, připevnit znamení z nitě {fillé} visící ze saie ven, aby se to dalo poznat.
+- typ: odstavec
+  de: |-
+    14. Item, sera aussy ledit conreur tenu de muchier et queudre l'enseigne de le saie, ung quartier de parfont en icelle, affin que l'eswart ne puist congnoistre l'ouvrier, pour hoster toutes faveurs, et ce sur pareille amende.
+  cs: |-
+    14. Item, řečený apretér bude také povinen ukrýt a zašít značku {enseigne} saie čtvrtku [lokte] {quartier} hluboko dovnitř, aby ohledač {eswart} nemohl poznat řemeslníka {ouvrier} – aby se vyloučila jakákoli protekce –, a to pod stejnou pokutou.[^3]
+- typ: odstavec
+  de: |-
+    15. Item, ne pourront tous saieteurs faire ne faire faire saies quelles qu'elles soient de fillé sienable, sur et à paine de copper ladite saie le bon du lez et le mauvais de l'autre, sur paine de ladite amende comme dessus.
+  cs: |-
+    15. Item, žádní sajetáři {saieteurs} nesmějí dělat ani dát dělat saie jakéhokoli druhu z příze „sienable“ {fillé sienable},[^4] pod trestem, že se řečená saie rozstřihne – dobrý díl po jedné straně {lez} a špatný po druhé –, a pod řečenou pokutou jako výše.
+- typ: odstavec
+  de: |-
+    16. Item, ne pourra pareillement nulz desdis saieteurs faire ne faire faire saies où il y ait taches ne divers rompues, sur et à paine de v solz parisis pour chacune fois, à applicquier ausdis eswars et commis.
+  cs: |-
+    16. Item, žádný z řečených sajetářů rovněž nesmí dělat ani dát dělat saie, na nichž by byly skvrny nebo různá přetržení {divers rompues},[^5] pod pokutou 5 pařížských sou za každý případ, jež připadne řečeným ohledačům a pověřencům {commis}.
+- typ: odstavec
+  de: |-
+    17. Item, que toutes saies bonnes, justes et léalles faictes en ladite ville d'Amiens, tant en fachon comme en coulleurs quelles qu'elles soient, porteront deux grans seaulx en la monstre de desseure, ainsy que on faisoit en ladicte ville de Franchise et ailleurs.
+  cs: |-
+    17. Item, všechny dobré, správné a poctivé saie vyrobené v řečeném městě Amiens, jak co do zpracování {fachon}, tak co do barev, ať jsou jakékoli, ponesou dvě velké pečeti {seaulx} na horním čele kusu {monstre de desseure},[^6] jak se to dělalo v řečeném městě Franchise i jinde.
+- typ: odstavec
+  de: |-
+    18. Item, et les autres saies qui seront mendres par faulte de fillé ne porteront que ung seau, et se telles saies est d'aventure vendue pour bonne, ou avec les bonnes, l'ouvrier qui le aura fait sera tenu de restituer au marchant une bonne saie ou en faire son gré.
+  cs: |-
+    18. Item, ostatní saie, které budou horší kvůli vadné přízi {fillé}, ponesou jen jednu pečeť; a bude-li taková saie náhodou prodána jako dobrá nebo spolu s dobrými, řemeslník, který ji vyrobil, bude povinen dát kupci {marchant} náhradou dobrou saie nebo ho jinak uspokojit.
+- typ: odstavec
+  de: |-
+    19. Item, toutes aultres saies qui seront trouvées aians tache et autres rompues par mauvais ouvrage, ne porteront point le sceau, mais seront les ouvriers condempnez à hoster les entrebactes et en amende de xx solz parisis, à applicquier comme dessus.
+  cs: |-
+    19. Item, všechny ostatní saie, které budou shledány se skvrnou a jinými přetrženími {rompues} vinou špatné práce, nebudou nést pečeť {sceau}, nýbrž řemeslníci budou odsouzeni k tomu, aby vetkané značky {entrebactes}[^7] odstranili, a k pokutě 20 pařížských sou, jež připadne jako výše.
+- typ: odstavec
+  de: |-
+    20. Item, avons délibéré que le lieu et place estant entre le puich de derrière le beffroy et les halles de ladite ville, sera et l'avons ordonné pour doresenavant apporter vendre fillés de saiette, les jours de vendredi et samedi, et que
+  cs: |-
+    20. Item, usnesli jsme se – a tak jsme to i nařídili –, že místo a prostranství mezi studnou za městskou zvonicí {beffroy} a tržnicí {halles} řečeného města bude odnynějška místem, kam se bude v pátek a v sobotu přinášet na prodej sajetová příze {fillés de saiette}, a že
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „aies“: na skenu je před slovem mezera po nevytištěném písmenu, jde o „saies“ (srov. předchozí řádek čl. 9 na s. 380). Přepis ponechává podobu tisku.
+- n: 2
+  text: |-
+    Burgaige – výraz se nepodařilo spolehlivě určit. Patrně levné barvivo nebo barvicí postup, který dával nestálou černou barvu; zákaz pak chrání jakost černých saie. Výklad je nejistý.
+- n: 3
+  text: |-
+    Značka (enseigne) je tu značka výrobce vetkaná nebo všitá do saie (srov. čl. 22 na [[382|s. 382]]); apretér ji před ohledáním zakryje, aby ohledači posuzovali kus nestranně, bez ohledu na to, kdo ho utkal.
+- n: 4
+  text: |-
+    „Fillé sienable“ – tvar je nejasný (snad zkomolené „dissemblable“, nestejnorodý, nebo místní výraz pro vadnou přízi). Z trestu vyplývá, že jde o saie tkanou z nestejné příze – dobré na jedné straně (šíři, lez) a špatné na druhé –, kterou úřad rozstřihne a tak oddělí dobrou část od špatné.
+- n: 5
+  text: |-
+    „Divers rompues“ (a v čl. 19 „autres rompues“) – nejspíš „různá přetržená [místa]“, tj. přetržené nitě osnovy nebo útku; čtení „divers“ je jisté ze skenu, smysl ne zcela.
+- n: 6
+  text: |-
+    Monstre de desseure – horní (vnější) čelo složeného kusu látky, které se ukazovalo kupci (monstre = ukázka); sem se přivěšovaly plomby s pečetí, aby byly vidět bez rozkládání kusu.
+- n: 7
+  text: |-
+    Entrebactes (entrebattes, entrebades) – vetkané značky: pruh se znamením mistra, vetkaný na začátku a na konci kusu (srov. s. 549 „tissu son enseigne et entrebatte“ a s. 813 „les deux entrebades“). Vadná saie bez pečeti nesměla nést značku mistra, proto ji řemeslník musel odstranit.

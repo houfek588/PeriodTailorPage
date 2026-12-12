@@ -1,0 +1,119 @@
+id: '476'
+list: '476'
+strana: verso
+sken: 561
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    maridat, poyra tenir, empres la mort deudeyt son mestre, lo deyt obraduy obert, et usar deudeyt mestey; per ainsi que, premeyrament, sia examinat per losdeytz quatre visitors, cum dessus est deyt.
+  cs: |-
+    oženil, smí po smrti řečeného svého mistra mít řečenou otevřenou dílnu {obraduy} a provozovat řečené řemeslo {mestey}; ovšem tak, že bude nejprve vyzkoušen řečenými čtyřmi ohledači {visitors}, jak je řečeno výše.
+- typ: odstavec
+  de: |-
+    (4) Item. Et si aucun companhon deudeyt mestey volt tenir obraduy en la presente civitat, et es trouvat sufficient per losdeytz quatre mestres visitors o la maier partida d'aquelz (a), pour tenir et levar obraduy, seya tengut de pagar per entradas doz (b) escutz à la deyta confrayria; et plus, paguera los dreyez de la bourguesia à la civitat et lo disnar ausdeytz mestres entro (c) à la soma de doz francs bordales.
+  cs: |-
+    (4) Item. A chtěl-li by některý tovaryš {companhon} řečeného řemesla mít v tomto městě dílnu a bude-li řečenými čtyřmi mistry ohledači nebo jejich větší částí (a) shledán dost schopným, aby mohl mít a zřídit dílnu, bude povinen zaplatit řečenému bratrstvu {confrayria} jako vstupné {entradas} dva (b) écu {escutz}; a dále zaplatí městu poplatky za měšťanské právo {bourguesia} a řečeným mistrům oběd {disnar}, a to až (c) do výše dvou bordeauxských franků {francs bordales}[^1].
+- typ: odstavec
+  de: |-
+    (5) Item. Et si aucun es trovat, da questa hora en avant, en lodeyt mestey, qui leva obraduy paio que en lo forma et maniera suydeytz, pag[…]a per tantas devets (d) cum sera trobat fader la contrari, seys francs bordales, applicados, las doas pars de ladeyta soma à las obras et reparacions de la vila, la trissa part à la confrayria deudeyt mestey, et la quarta aux quatre mestres visitors deudeyt mestey pour leur pena et tribalh (e).
+  cs: |-
+    (5) Item. A bude-li od této chvíle v řečeném řemesle přistižen někdo, kdo zřídí dílnu jinak než[^2] v podobě a způsobem výše řečeným, zaplatí[^3] tolikrát (d), kolikrát bude přistižen, že jedná naopak, šest bordeauxských franků, které připadnou takto: dva díly řečené částky na stavby a opravy města, třetí díl bratrstvu řečeného řemesla a čtvrtý čtyřem mistrům ohledačům řečeného řemesla za jejich námahu a práci (e)[^4].
+- typ: odstavec
+  de: |-
+    (6) Item. Que nulh barlet deudeyt mestey nessia si ardit de laissat son mestre per allar demorar am ung autre, sans son conget et licencia, et sans que lo terme et service que sera tingud de far et servir, sera fait, accabat et complit; et asso (f), sotz la pena de seyssanta et cinq solz bordales d'esmenda, applicados coma dessus en l'article precedent: et assamedis, que deugun (g) deu mestey de cordurey nossia tingud de recebre los autruys barletz, sine en los cas susdeytz, et sotz la pena que dessus.
+  cs: |-
+    (6) Item. Žádný pacholek {barlet} řečeného řemesla ať se neopováží opustit svého mistra a odejít pracovat k jinému bez jeho svolení a povolení a dříve, než bude doba a služba, kterou je povinen odpracovat a odsloužit, odbyta, dokončena a splněna; a to (f)[^5] pod pokutou {esmenda} šedesáti pěti bordeauxských sou {solz bordales}, které připadnou jako výše v předchozím článku {article}; a rovněž, aby nikdo (g) z řemesla šičů {cordurey} nesměl přijímat cizí pacholky, leda v případech výše řečených, a to pod výše uvedenou pokutou.
+- typ: odstavec
+  de: |-
+    (7) Item. Si aucuns mestres deudeyt mestey gastan o affolan (h) jupons o autres obratges (i), sia en talhan o cosan (k), ou autrement per inadvertansa et insufficiensa, seran tingudt de reparar et emendar tot lo dompmatge que donat y auran, ad aquetz de cuy (l) lodeyt obratge sera et appartendra, et paguera esmenda arbitraria, laqual esmenda sera distribuida comme dessus en l'article precedent.
+  cs: |-
+    (7) Item. Jestliže někteří mistři řečeného řemesla zkazí nebo poškodí (h) jupky {jupons} nebo jiné výrobky {obratges} (i), ať při stříhání, nebo při šití (k), anebo jinak z nepozornosti a neschopnosti, budou povinni nahradit a napravit veškerou škodu, kterou tím způsobili, těm, jimž (l) řečený výrobek bude náležet a patřit, a zaplatí pokutu podle uvážení {esmenda arbitraria}; tato pokuta bude rozdělena jako výše v předchozím článku.
+- typ: odstavec
+  de: |-
+    (8) Item. Et si y a aucuns servidors deudeyt mestey qui gastan o affolan en la maneyre susdeyta aucun obratge, que sian tingudt de lo repparar et esmendar, et pagueran ladeyta esmenda cum dessus es deyt deus mestres.
+  cs: |-
+    (8) Item. A jsou-li nějací služebníci {servidors} řečeného řemesla, kteří výše řečeným způsobem zkazí nebo poškodí nějaký výrobek, ať jsou povinni jej nahradit a napravit a zaplatí řečenou pokutu, jak je výše řečeno o mistrech.
+- typ: odstavec
+  de: |-
+    (9) Item. Ordenam que nulh mestre cordurey nossia si ausat, de la festa de Penthecosta primeyrament venent en la, de far jupons per vendre, que no y metem au plus petit doas tellas que sia tot au long et tres tellas ne bas deus sans en bat (m), et l'estoffe que y metran que sia coton bon et marchant, sans y mectre ne palava (n), ne borre (o), ne autre estoffe. E preceptat que si y ait aucun qui bolle (p) que hom losses jupon, que les mestres cordureys lo poyran faro far de tan tellas o estoffes que los sera bailhat, o los sera dit que los fornissan; et si sont trouvaz fadan lo contrari, so es (q) que no y mecten las tellas et lo garnissat de l'estoffe susdeyt et en la maneyra susdeyta, sino in lo cas susdeyt, lodeyt jupon
+  cs: |-
+    (9) Item. Nařizujeme, aby se od nejbližších svatodušních svátků žádný mistr šič neopovážil šít jupky na prodej, aniž by do nich dal nejméně dvě vrstvy plátna {tellas}, které by procházely po celé délce, a tři vrstvy plátna dole [ne bas deus], aniž by se k tomu cokoli přidávalo (m)[^6]; a látka {estoffe}, kterou do nich dají [jako vycpávku], ať je dobrá a prodejná bavlna {coton}, aniž by do nich dávali vlnu {palava} (n), koudel {borre} (o) nebo jinou látku. Vyjma[^7] případu, že by někdo chtěl (p), aby se mu [hom losses] jupka [ušila]: pak mu ji mistři šiči budou smět [faro] ušít z tolika vrstev plátna nebo látek, kolik jim bude dáno nebo kolik jim bude řečeno, aby dodali. A budou-li přistiženi, že jednají naopak, to jest (q), že do nich nedávají vrstvy plátna a vycpávku {garnissat} z výše řečené látky a výše řečeným způsobem, pokud nejde o výše řečený případ, řečená jupka
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: (a) La plus grande partie d'entre eux.
+  cs: (a) Větší část z nich [la maier partida d'aquelz].
+- typ: odstavec
+  de: (b) Deux.
+  cs: (b) Dva [doz].
+- typ: odstavec
+  de: (c) Jusque.
+  cs: (c) Až do [entro].
+- typ: odstavec
+  de: (d) Autant de fois que.
+  cs: (d) Tolikrát, kolikrát [per tantas devets].
+- typ: odstavec
+  de: (e) Salaire.
+  cs: (e) Mzda [pena et tribalh].
+- typ: odstavec
+  de: (f) Et aussi.
+  cs: (f) A také [et asso].
+- typ: odstavec
+  de: (g) Personne.
+  cs: (g) Nikdo [deugun].
+- typ: odstavec
+  de: |-
+    (h) Endommagent (affoler exprime ordinairement, blesser, estropier).
+  cs: |-
+    (h) Poškozují [gastan o affolan] (affoler obvykle znamená zranit, zmrzačit).
+- typ: odstavec
+  de: (i) Ouvrages.
+  cs: (i) Výrobky, práce [obratges].
+- typ: odstavec
+  de: (k) En taillant ou cousant.
+  cs: (k) Při stříhání nebo šití [en talhan o cosan].
+- typ: odstavec
+  de: (l) A ceux de qui.
+  cs: (l) Těm, jimž [ad aquetz de cuy].
+- typ: odstavec
+  de: (m) Sans qu'on y ajoute rien.
+  cs: (m) Aniž by se k tomu cokoli přidávalo [sans en bat].
+- typ: odstavec
+  de: (n) Il doit y avoir lana, laine.
+  cs: (n) Má tu stát lana, vlna [místo palava].
+- typ: odstavec
+  de: (o) Proprement, étoupe.
+  cs: (o) Vlastně koudel [borre].
+- typ: odstavec
+  de: (p) Veuille. On n'entend pas bien les mots suivans.
+  cs: (p) Chtěl by [bolle]. Následujícím slovům dobře nerozumíme.
+- typ: odstavec
+  de: (q) C'est-à-dire.
+  cs: (q) To jest [so es].
+poznamky:
+- n: 1
+  text: |-
+    Bordeauxský (bordelaiský) frank, sou a libra (franc, sol bordalés) – početní měna Bordeaux a Guyenne, odlišná od pařížské a tourské. Écu (escut) je zlatá mince.
+- n: 2
+  text: |-
+    „Paio que“ je nejasné, snad porušené „sino que“ nebo „autrament que“; smysl („jinak než“) vyplývá ze souvislosti.
+- n: 3
+  text: |-
+    Na skenu zakrývá konec slova na konci řádku inkoustová skvrna: čitelné je „pag…a“ (snad „paga“ nebo „pagua“, zaplatí). Skvrna zasahuje i slovo „lodeyt“ o řádek výše (čtení jisté).
+- n: 4
+  text: |-
+    Pokuta se patrně dělí na čtyři díly: dva (tj. polovina) připadnou městu, jeden (čtvrtina) bratrstvu a jeden (čtvrtina) ohledačům. Stejně v článcích 6, 7 a 14. Obrat „las doas pars“ (dva díly) znamenal v listinách často dvě třetiny („tierce part“ = zbylá třetina); protože tu však následuje i „čtvrtý díl“, jde nejspíš o dělení na čtvrtiny.
+- n: 5
+  text: |-
+    Editor vykládá „et asso“ jako „et aussi“ (a také, vysvětlivka f); gaskonské „asso“ (aquò) je však ukazovací zájmeno „to“, proto překlad „a to pod pokutou“.
+- n: 6
+  text: |-
+    Místo je nejisté. Jupka (gipon) byla prošívaný kabátec z několika vrstev plátna (tellas) vycpaný bavlnou; článek předepisuje nejmenší počet vrstev – dvě po celé délce a tři „ne bas deus“, snad ve spodní části (u boků, u šosů). Vysvětlivka editora (m) se vztahuje k nejasnému „sans en bat“.
+- n: 7
+  text: |-
+    „E preceptat“ je zjevně chyba za „exceptat“ (vyjma). Slova „hom losses jupon“ a „faro far“ nejsou jasná ani editorovi (viz vysvětlivku p). Snad jde o chybné čtení rukopisu: „que hom lo fes jupon“ (aby mu někdo udělal jupku; dlouhé ſ čtené jako s) a „far o far far“ (udělat nebo dát udělat). Smysl je patrně ten, že na zakázku z dodaného materiálu smí mistr jupku ušít podle přání zákazníka.

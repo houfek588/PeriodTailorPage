@@ -1,0 +1,71 @@
+id: '252'
+list: '252'
+strana: verso
+sken: 267
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    des eswars, à peine de vint solz d'amende à prendre sur le maistre qui tels ouvriers metteront en œuvre aultrement que dit est, dont la ville ara xiv solz et le chierge du dit mestier vi solz.
+  cs: |-
+    ohledačům {eswars}, pod pokutou {amende} 20 sou {solz}, kterou zaplatí mistr {maistre}, jenž by takové řemeslníky {ouvriers} zaměstnal jinak, než bylo řečeno; z ní dostane město 14 sou a svíce {chierge} uvedeného řemesla {mestier} 6 sou.
+- typ: odstavec
+  de: |-
+    9. Item, que nul ne porra mettre varlet ne aprentis d'aultruy en œuvre, se n'est du congié du maistre ou de cellui à qui il sera loué, à paine de xx solz d'amende, xiv solz à la ville et vi solz aus dits eswars, et autant en paiera le varlet comme le maistre.
+  cs: |-
+    9. Item, nikdo nesmí zaměstnat cizího pacholka {varlet} ani učně {aprentis} bez svolení mistra nebo toho, u koho je najat, pod pokutou 20 sou, z nichž 14 sou připadne městu a 6 sou uvedeným ohledačům; a pacholek zaplatí tolik co mistr.
+- typ: odstavec
+  de: |-
+    10. Item, que nulz foullons ne aultres du dit mestier ne porront prendre aumuches ne bonnettes à fouler qu'ilz ne soient eswardez par les maistres du dit mestier, assavoir se ilz seront bien lachiés ou non ou que ce soit ceulx du dit mestier, sur paine de xx solz d'amende, xiv solz à la ville et vi solz aux eswars.
+  cs: |-
+    10. Item, žádní valcháři {foullons} ani jiní z uvedeného řemesla nesmějí přijímat kukly {aumuches} ani čepičky {bonnettes} k valchování {fouler}, dokud je mistři uvedeného řemesla neohledají {eswardez}, totiž zda jsou dobře upletené {lachiés}[^1], či nikoli, nebo zda jsou od lidí z uvedeného řemesla; pod pokutou 20 sou, z nichž 14 sou připadne městu a 6 sou ohledačům.
+- typ: odstavec
+  de: |-
+    11. Item, que nulz cousturiers ou cousturières d'aumuches et de bonnetts à l'aguille ne porront faire bonnetts ne aumuches à eulx meismes, mais ils en porront bien faire à aultruy, à paine de xx solz d'amende, xiv solz à la ville et vi solz aus dis eswars.
+  cs: |-
+    11. Item, žádní šiči {cousturiers} ani švadleny {cousturières} kukel a čepic pracovaných jehlou {à l'aguille}[^2] nesmějí dělat čepice {bonnetts} ani kukly na svůj vlastní účet, ale smějí je klidně dělat pro jiné; pod pokutou 20 sou, z nichž 14 sou připadne městu a 6 sou uvedeným ohledačům.
+- typ: odstavec
+  de: |-
+    12. Item, que tous ceulx qui prendront aumuches ou bonnettes à filler, à tondre, à aparillier, et ilz les empirent par deffaulte de leur appareil, et qu'ilz soient trouvés faulx par les dis eswars, ilz paieront amende de vii solz et deux solz aus dis eswars, et sy paieront le valeur de l'aumuche ou bonnet à cellui de qui ilz le aront prins.
+  cs: |-
+    12. Item, všichni, kdo přijmou kukly nebo čepičky k předení {filler}[^3], k postřihování {tondre} nebo k úpravě {aparillier} a poškodí je vadnou úpravou {appareil} a budou uvedenými ohledači shledáni nepoctivými, zaplatí pokutu 7 sou a 2 sou uvedeným ohledačům[^4] a kromě toho nahradí cenu kukly nebo čepice tomu, od koho ji přijali.
+- typ: odstavec
+  de: |-
+    13. Item, que nulz ne porra retaindre ou faire retaindre viesses aumuches et bonnetts de layne pour vendre comme nœuf, sur paine de xx solz d'amende, xiv solz à la ville et vi solz aus dis eswars.
+  cs: |-
+    13. Item, nikdo nesmí přebarvovat {retaindre} ani dávat přebarvovat staré kukly a vlněné čepice {bonnetts de layne}, aby je prodával jako nové, pod pokutou 20 sou, z nichž 14 sou připadne městu a 6 sou uvedeným ohledačům.
+- typ: odstavec
+  de: |-
+    14. Item, se aucuns cousturiers ou cousturières d'aumuches ou de bonnetts à l'aguille font malvaise cousture ou malvaisement faichonnée, ilz paieront quatre solz d'amende, trois solz à la ville et douze deniers aus dis eswards, et sy sera l'aumuche ou bonnet despeschié et refait à leurs dépens.
+  cs: |-
+    14. Item, ušijí-li někteří šiči nebo švadleny kukel nebo čepic pracovaných jehlou špatný šev {cousture} nebo špatně tvarovaný {malvaisement faichonnée}, zaplatí pokutu 4 sou, z nichž 3 sou připadnou městu a 12 denárů {deniers} uvedeným ohledačům, a kukla nebo čepice bude na jejich náklad rozpárána {despeschié} a udělána znovu.
+- typ: odstavec
+  de: |-
+    15. Item, se une vesve femme se remarie à homme qui ne soit point du dit mestier, elle porra bien tenir le dit mestier et avoir ung varlet souffissant du mestier pour icellui gouverner et le fait de sa marchandise, mais elle ne son mary ne porront prendre aprentis ne icelluy mary ouvrer du dit mestier, sur paine de xx solz, à applicquier: xiv solz à la ville et six solz aus dis eswars.
+  cs: |-
+    15. Item, provdá-li se vdova znovu za muže, který není z uvedeného řemesla, smí si uvedené řemeslo ponechat a mít způsobilého {souffissant} pacholka z řemesla, který bude řemeslo i její obchod vést; ale ani ona, ani její manžel nesmějí přijímat učně a tento manžel nesmí v uvedeném řemesle pracovat, pod pokutou 20 sou, jež se rozdělí takto: 14 sou městu a 6 sou uvedeným ohledačům.
+- typ: odstavec
+  de: |-
+    16. Item, une femme vesve ne porra prendre aprentis tant qu'elle soit vesve, si elle ne lui scet souffissamment monstrer le dit mestier et par l'ordonnance des dis eswars, sur paine de xx solz d'amende à applicquier comme dessus.
+  cs: |-
+    16. Item, vdova nesmí, dokud je vdovou, přijmout učně, nedovede-li ho uvedenému řemeslu náležitě naučit, a [smí tak učinit jen] podle rozhodnutí {ordonnance} uvedených ohledačů, pod pokutou 20 sou, jež se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    17. Item, que nulz marchans forains ne porront vendre aumuches ne bonnetts fais à l'aguille ne aultres marchandises appartenant au dit mestier venans
+  cs: |-
+    17. Item, žádní přespolní kupci {marchans forains} nesmějí prodávat kukly ani čepice pracované jehlou ani jiné zboží náležející k uvedenému řemeslu, které přichází
+poznamky:
+- n: 1
+  text: |-
+    Lachiés (laciés, od lacier „proplétat, splétat“) – patrně upletené; čepice a kukly se pletly a teprve potom valchovaly (srov. editorův úvod na [[249|s. 249]]).
+- n: 2
+  text: |-
+    À l'aguille (à l'aiguille) – „jehlou“, tj. ručně šité, popř. pletené na jehlicích; na rozdíl od výrobků, které se podle editora zhotovovaly týmž postupem jako sukno.
+- n: 3
+  text: |-
+    Filler – v tisku tak; u hotových kukel a čepic nedává „příst“ dobrý smysl, snad jde o chybu zápisu nebo tisku za „fouler“ (valchovat), srov. čl. 10. Překládáno podle tisku.
+- n: 4
+  text: |-
+    „amende de vii solz et deux solz aus dis eswars“ – není jasné, zda ohledači dostanou 2 sou navíc ke 7 sou pokuty, nebo zda jsou 2 sou součástí sedmisoudové pokuty (zbytek městu, jako v ostatních článcích).

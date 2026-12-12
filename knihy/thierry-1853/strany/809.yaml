@@ -1,0 +1,45 @@
+id: '809'
+list: '809'
+strana: recto
+sken: 893
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    CCLXXXIV. ORDONNANCE DE L'ÉCHEVINAGE D'AMIENS RELATIVE AU MÉTIER DE SAYÉTERIE.
+  cs: |-
+    CCLXXXIV. Nařízení amienského konšelstva o sajetářském řemesle.
+- typ: odstavec
+  de: |-
+    L'échevinage d'Amiens rendit le 17 avril 1573 une ordonnance fort détaillée sur le métier de sayéterie. Cet acte, divisé en vingt-neuf articles, rappelle en général, sauf des variantes en ce qui touche la partie technique, les anciens règlements. Les articles 12, 13, 14 et 21, sont particulièrement remarquables; ils présentent des dispositions qui ne se rencontrent point dans les statuts antérieurs¹.
+  cs: |-
+    Amienské konšelstvo {échevinage} vydalo 17. dubna 1573 velmi podrobné nařízení {ordonnance} o sajetářském řemesle {métier de sayéterie}. Tento akt, rozdělený do dvaceti devíti článků {articles}, celkově opakuje – až na odchylky v technické části – staré řády {règlements}. Zvlášť pozoruhodné jsou články 12, 13, 14 a 21; obsahují ustanovení, s nimiž se v dřívějších stanovách {statuts} nesetkáváme¹.
+- typ: odstavec
+  de: |-
+    1573. 17 avril.
+  cs: |-
+    1573, 17. dubna.
+- typ: odstavec
+  de: |-
+    De par les maieur, prévost, eschevins de la ville et cité d'Amiens.
+  cs: |-
+    Jménem starosty {maieur}, prévôta {prévost} a konšelů {eschevins} města a obce Amiens.
+- typ: odstavec
+  de: |-
+    Pour pourveoir aux plainctes à nous faictes tant par les marchands de satins que par les forains, et reigler l'estat et manufacture de la saieterye qui se faict en ladicte ville selon qu'elle mérite et le cours qu'elle a entre marchans, après avoir sur le tout oy lesdictz marchans, maistres saieteurs, maistres de la confrairye dudict estat, les esgardz tant en blancq sur l'estille, aulneurs, foullons, esgardz sur le foullaige, sur la guelde, conroieurs, tainturiers, calendreurs, que les esgardz en noir d'icelle saieterye, le tout communiqué au procureur pour office de ladicte ville, et diverses fois consulté en nostre eschevinaige; nous, à meure délibéracion de conseil, avons par manière de provision et tant que autrement par nous en sera ordonné, dict et ordonné, disons et ordonnons ce qui s'ensuict.
+  cs: |-
+    Abychom vyhověli stížnostem, které nám podali jak obchodníci s atlasy {marchands de satins}, tak přespolní kupci {forains}, a abychom upravili sajetářské řemeslo {estat} a výrobu {manufacture de la saieterye}, která se provozuje v řečeném městě, podle toho, co si zaslouží, a podle odbytu, jaký má mezi obchodníky, vyslechli jsme o tom všem řečené obchodníky, mistry sajetáře {maistres saieteurs}, mistry bratrstva {confrairye} řečeného řemesla, ohledače {esgardz} jak na bílo při stavu {en blancq sur l'estille}[^1], měřiče {aulneurs}, valcháře {foullons}, ohledače valchování {foullaige} a borytu {guelde}, apretéry {conroieurs}[^2], barvíře {tainturiers} a kalandráře {calendreurs}, tak i ohledače na černo {esgardz en noir} tohoto sajetářství; vše jsme sdělili úřednímu prokurátorovi {procureur pour office} řečeného města a několikrát o tom rokovali v našem konšelstvu {eschevinaige}. Po zralé poradě jsme pak prozatímně {par manière de provision} a dokud o tom jinak nerozhodneme, řekli a nařídili, říkáme a nařizujeme, co následuje.
+- typ: odstavec
+  de: |-
+    ¹ On trouve à la Bibliothèque nationale une pièce imprimée portant le titre de : Règlement de l'état de la sayéterie de la ville et cité d'Amiens, ordonné et arresté par M. le bailli d'Amiens ou son lieutenant, suivant l'arrêt de la cour de parlement par forme de provision. Paris, Jean Charron, 1572, in-4°.
+  cs: |-
+    ¹ V Národní knihovně (Bibliothèque nationale) se nachází tištěný kus s názvem: Règlement de l'état de la sayéterie de la ville et cité d'Amiens, ordonné et arresté par M. le bailli d'Amiens ou son lieutenant, suivant l'arrêt de la cour de parlement par forme de provision [Řád sajetářského řemesla města a obce Amiens, nařízený a ustanovený panem baillim v Amiens nebo jeho zástupcem podle nálezu parlamentního soudu, prozatímně]. Paris, Jean Charron, 1572, in-4°.
+poznamky:
+- n: 1
+  text: |-
+    Ohledači „na bílo“ (esgardz en blancq) prohlíželi sajetářské zboží v surovém, nebarveném stavu – přímo na tkalcovském stavu (sur l'estille) a po sejmutí z něj –, kdežto ohledači „na černo“ (esgardz en noir) zboží obarvené a dokončené; další ohledači dozírali na valchování (sur le foullaige) a na barvení borytem (sur la guelde, guède). Překlad drží doslovné „na bílo / na černo“.
+- n: 2
+  text: |-
+    Conroieur (conroyeur) – řemeslník, který látku po valchování upravoval (apretoval) k prodeji; slovo je odvozeno od conroyer „upravit, vystrojit“. Vedle něj jsou jmenováni kalandráři (calendreurs), kteří látku hladili a leštili ve válcovém lisu (kalandru).

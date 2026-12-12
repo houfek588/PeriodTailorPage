@@ -1,0 +1,46 @@
+id: 058
+list: 058
+strana: verso
+sken: 142
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: XXVII. ORDONNANCE COMPLÉMENTAIRE DE L'ÉCHEVINAGE SUR LE MÉTIER DE DRAPERIE.
+  cs: XXVII. Doplňkové nařízení konšelstva o soukenickém řemesle
+- typ: odstavec
+  de: |-
+    Nous avons publié précédemment diverses ordonnances relatives à la draperie d'Amiens¹. La pièce qu'on va lire, en date du 18 octobre 1413, complète ces ordonnances. Les deux premiers articles portent que les draps de tout genre fabriqués à Amiens auront désormais en largeur un demi-quartier de plus qu'auparavant. D'après l'article 5, les tisserands de draps sont tenus d'avoir chacun une marque particulière et de l'apposer sur les étoffes, afin qu'on puisse reconnaître et punir ceux qui contreviendront aux règlements du métier. Jusqu'à la publication de l'acte de 1413, les draps n'avaient été marqués que d'une espèce de sceau municipal, au moyen duquel les eswards témoignaient de la bonne qualité des marchandises.
+  cs: |-
+    Již dříve jsme otiskli různá nařízení {ordonnances} týkající se amienského soukenictví {draperie}¹. Listina, kterou předkládáme, ze dne 18. října 1413, tato nařízení doplňuje. První dva články {articles} stanoví, že sukna {draps} všech druhů vyráběná v Amiens budou mít nadále na šířku o půl čtvrtky {demi-quartier} víc než dosud. Podle článku 5 je každý tkadlec sukna {tisserands de draps} povinen mít vlastní značku {marque} a vyznačovat ji na látkách {étoffes}, aby bylo možné poznat a potrestat ty, kdo poruší řády {règlements} řemesla {métier}. Až do vydání listiny z roku 1413 se sukna značila jen jakousi městskou pečetí {sceau}, kterou ohledači {eswards} osvědčovali dobrou jakost zboží.
+- typ: odstavec
+  de: 1413. 18 octobre.
+  cs: 18. října 1413.
+- typ: odstavec
+  de: |-
+    Sachent tout chil qui cest escript verront ou orront que, par les maire et eschevins de le ville et cité d'Amiens, par l'advis et délibération de la greigneur et plus saine partie des tainturiers, pareurs et tisserans de draps de le ville d'Amiens, a esté et est ordonné sur le fait et mestier de ledicte drapperie, pour le bien et prouffit commun, en le voulenté et ou rappel desdiz maire et eschevins, ce qui s'ensieut:
+  cs: |-
+    Vězte všichni, kdo tento zápis {escript} uvidí nebo uslyší, že starosta {maire} a konšelé {eschevins} města a obce Amiens z rady a po uvážení větší a rozumnější části barvířů {tainturiers}, úpravců {pareurs} a tkalců sukna {tisserans de draps} města Amiens nařídili a nařizují ve věci uvedeného soukenického řemesla {mestier de ledicte drapperie}, pro obecné dobro a prospěch, podle vůle uvedeného starosty a konšelů a s výhradou jejich odvolání, co následuje:
+- typ: odstavec
+  de: |-
+    1. Primes, affin que les drapz qui seront fais et tissus en ladicte ville soient plus largues et plus plantureux, que les laines, esquelles seront fais et tissus les draps de xviiiᶜ et demy, soient eslarguies demy-quartier, et partant contenra le drap treize quartiers.
+  cs: |-
+    1. Předně, aby sukna {drapz}, která se budou dělat a tkát v uvedeném městě, byla širší a vydatnější: vlněné osnovy {laines}[^1], na nichž se budou dělat a tkát sukna o 1850 [nitích][^2], ať se rozšíří o půl čtvrtky {demy-quartier}, a sukno tak bude mít třináct čtvrtek.
+- typ: odstavec
+  de: |-
+    ¹ Voy., dans le tome Iᵉʳ, les ordonnances de 1308, p. 368; de 1340, p. 475; de 1345, p. 519; de 1368, p. 631; et dans le tome II, celles de 1409, p. 52 et 53.
+  cs: |-
+    ¹ Viz v I. svazku nařízení z roku 1308, s. 368; z roku 1340, s. 475; z roku 1345, s. 519; z roku 1368, s. 631; a ve II. svazku nařízení z roku 1409, [[052|s. 52]] a [[053|53]].[^3]
+poznamky:
+- n: 1
+  text: |-
+    „Laines“ jsou zde zřejmě vlněné osnovy natažené na stavu (případně tkanina na stavu): rozšiřuje se jejich šíře, a tím šíře hotového sukna. Čtvrtka (quartier) = čtvrt lokte; sukno o třinácti čtvrtkách je tedy široké 3¼ lokte.
+- n: 2
+  text: |-
+    V tisku „draps de xviiiᶜ et demy“, tj. osmnáct a půl sta. Sukna se v soukenických řádech rozlišovala podle „počtu“ (compte, viz čl. 3 na [[059|s. 59]]), tj. podle počtu nití osnovy ve stovkách; čím vyšší počet, tím jemnější a hustší sukno.
+- n: 3
+  text: |-
+    Čtení „p. 475“ a „de 1345“ je nejisté – číslice jsou ve skenu poškozené (přečteno „4?5“ a „134?“). Editor na
+    [[053|s. 53]] uvádí tytéž stanovy soukeníků jako „1308 … t. I, p. 340“ a „1346 … p. 519“; rozdíly (368/340,
+    1345/1346) jsou v tisku, ponechány.

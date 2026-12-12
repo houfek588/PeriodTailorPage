@@ -1,0 +1,57 @@
+id: '509'
+list: '509'
+strana: recto
+sken: 524
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    bannières et esgardz du dit mestier, faisant leurs quatre courses, deux solz pour chacune course, chacun an, au prouffit des ditz maieurs de bannières et esgardz.
+  cs: |-
+    korouhve {maieurs de bannières} a ohledačům {esgardz} řečeného řemesla {mestier} při jejich čtyřech obchůzkách {courses} dvě sou {solz} za každou obchůzku, každý rok, ve prospěch řečených starostů korouhve a ohledačů.
+- typ: odstavec
+  de: |-
+    19. Item, deffenses sont faictes aus dits maieurs de bannières, maistres et esgardz du dit mestier, de faire aucune composition, faisant leur course, aux viésiers, frippiers et autres personnes, pour leur donner permission de travailler à eux deffendue, à peine de soixante solz d'amende, applicable au prouffit de la dite confrérie; lesquels viésiers et frippiers seront tenus paier, pour la course des dits maistres et esgardz, trois solz au prouffit d'iceux.
+  cs: |-
+    19. Item, řečeným starostům korouhve, mistrům {maistres} a ohledačům řečeného řemesla se zakazuje uzavírat při jejich obchůzce se starináři {viésiers}, vetešníky {frippiers} a jinými osobami jakoukoli úplatnou dohodu {composition}, jíž by jim dávali povolení k práci, která je jim zakázána, pod pokutou {amende} šedesáti sou ve prospěch řečeného bratrstva {confrérie}; řečení starináři a vetešníci budou povinni platit za obchůzku řečených mistrů a ohledačů tři sou v jejich prospěch.
+- typ: odstavec
+  de: |-
+    20. Item, les dits maistres, estans nommez en charge de maieur de bannière et d'esgardz, seront tenus de paier aux autres maistres du dit mestier pour la première fois la somme de six livres chacun, et pour la seconde fois moitié, le tout applicable à la communauté du dit mestier; et en cas que les dits maistres nommez ne se trouvent à la despence, le tout se prendra aussy bien en leur absence que présence.
+  cs: |-
+    20. Item, řečení mistři, budou-li jmenováni do úřadu starosty korouhve a ohledače, budou povinni zaplatit ostatním mistrům řečeného řemesla poprvé každý šest liber {livres} a podruhé polovinu, a to vše ve prospěch cechu {communauté} řečeného řemesla; a pokud by se řečení jmenovaní mistři na hostinu {despence} nedostavili, vybere se celá částka v jejich nepřítomnosti stejně jako v přítomnosti.
+- typ: odstavec
+  de: |-
+    21. Item, sy aucun maistre ne se trouve au jour assigné pour faire la nomination des maieurs de bannière et esgardz, après y avoir esté semond, iceux maistres deffaillans seront tenus de paier chacun dix solz d'amende, applicable à la dite confrérie pour l'entreténement du divin service, dont le dit bastonnier demeurera responsable.
+  cs: |-
+    21. Item, nedostaví-li se některý mistr ve stanovený den ke jmenování starostů korouhve a ohledačů, ačkoli k tomu byl obeslán, zaplatí tito nepřítomní mistři každý deset sou pokuty ve prospěch řečeného bratrstva na udržování bohoslužby, za kterou bude odpovídat řečený bâtonnier {bastonnier}.
+- typ: odstavec
+  de: |-
+    22. Item, quand aucun maistre ira de vie à trespas, ung chacun maistre d'icelluy [mestier] sera tenu d'assister à l'enterrement, à peine de cincq solz d'amende chacun, applicable pour faire prier Dieu pour les trespassez; auquel jour, le bastonnier sera tenu faire chanter la messe de requiem pour l'âme du deffunt ou deffunde, laquelle sera avancée au chappellain de la dite confrérie sur celle qu'il debvra chanter le dimanche enssuivant.
+  cs: |-
+    22. Item, když některý mistr odejde z tohoto života, bude každý mistr tohoto [řemesla] povinen zúčastnit se pohřbu, pod pokutou pěti sou pro každého, která se použije na modlitby za zemřelé; toho dne bude bâtonnier povinen dát zpívat zádušní mši {messe de requiem} za duši zesnulého nebo zesnulé, a ta bude kaplanovi {chappellain} řečeného bratrstva započtena na mši, kterou má zpívat následující neděli.[^1]
+- typ: odstavec
+  de: |-
+    23. Item, quand quelque maistre s'allira par mariage, et que les anciens maistres d'icelluy mestier, maieurs de bannière et esgardz, luy porteront l'enseigne avecq les tambours battant, il sera tenu leur paier la somme de soixante solz, suivant la manière accoustumée d'ancienneté.
+  cs: |-
+    23. Item, když se některý mistr ožení a starší mistři {anciens maistres} tohoto řemesla, starostové korouhve a ohledači mu za víření bubnů přinesou korouhev {enseigne}, bude povinen zaplatit jim šedesát sou, podle odedávna zavedeného zvyku.
+- typ: odstavec
+  de: |-
+    24. Item, quand aucun maistre ouvrira sa bouticque, il sera tenu de paier, pour son ouverture de bouticque, aus dits maieur de bannières et esgardz, en faisant leur course, vingt solz.
+  cs: |-
+    24. Item, když některý mistr otevře svůj krám {bouticque}, bude povinen zaplatit za otevření krámu řečeným starostům korouhve a ohledačům při jejich obchůzce dvacet sou.
+- typ: odstavec
+  de: |-
+    25. Item, quand l'un des dits maistres du dit mestier sera nommé et esleu bastonnier de la dite confrérie, icelluy sera tenu de paier la somme de dix livres, quy sera emploiée suivant l'advis des dits maieurs de bannière et esgardz et six des plus anciens maistres.
+  cs: |-
+    25. Item, když bude některý z řečených mistrů řečeného řemesla jmenován a zvolen bâtonnierem řečeného bratrstva, bude povinen zaplatit deset liber, které se použijí podle uvážení řečených starostů korouhve a ohledačů a šesti nejstarších mistrů.
+- typ: odstavec
+  de: |-
+    Fait et arresté en la chambre du conseil de l'eschevinage de la ville d'Abbeville, ouy et du consentement du procureur du Roy, le treiziesme jour d'avril
+  cs: |-
+    Učiněno a usneseno v radní síni konšelstva {eschevinage} města Abbeville, po vyslechnutí a se souhlasem královského prokurátora {procureur du Roy}, třináctého dne dubna
+poznamky:
+- n: 1
+  text: |-
+    Tj. zádušní mše za zemřelého mistra se kaplanovi bratrstva započte jako nedělní mše, kterou by jinak sloužil (bratrstvo ji tedy neplatí dvakrát). *Avancer* – doslova „předsunout“.

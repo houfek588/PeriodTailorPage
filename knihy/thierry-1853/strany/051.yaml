@@ -1,0 +1,73 @@
+id: '051'
+list: '051'
+strana: recto
+sken: 135
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    fauront à taillier ung abit et il y sont reprins, avec le restitucion pour ce faicte, seront enqueux ausdis maistres de deux canes de vin, chacune kane au pris de ii solz parisis.
+  cs: |-
+    pochybí při stříhání oděvu {abit} a budou z toho usvědčeni, propadli kromě náhrady, která se za to poskytne, uvedeným mistrům {maistres} dva džbány {canes} vína, každý džbán v ceně 2 pařížských sou {solz parisis}.
+- typ: odstavec
+  de: |-
+    5. Item, que lesdis receux en maistre dudit mestier bailleront cauxion souffissant jusques à cent solz parisis pour le premier an, affin que s'ilz tailloient mal ung habit, qu'ilz en peussent restituer les bonnes gens.
+  cs: |-
+    5. Item, aby ti, kdo byli přijati za mistry uvedeného řemesla {mestier}, dali na první rok dostatečnou kauci {cauxion} až do výše sto pařížských sou, aby, kdyby špatně skrojili nějaký oděv {habit}, mohli dobrým lidem nahradit škodu.
+- typ: odstavec
+  de: |-
+    6. Item, que les maistrez jurez dudit mestier ne autrez quelconques ouvrant d'icellui mestier, ne porra ou devra vendre drap à détail, sur l'amende de xx solz, à applicquier moictié à ledicte ville, v s. ausdis eswars pour ledit exercice et vacacion dudit office, et v s. au prouffit dudit cierge.
+  cs: |-
+    6. Item, aby přísežní mistři {maistrez jurez} uvedeného řemesla ani kdokoli jiný, kdo v tomto řemesle pracuje, nesměl a neměl prodávat sukno {drap} v drobném, pod pokutou {amende} 20 sou, z nichž polovina připadne uvedenému městu, 5 sou uvedeným ohledačům {eswars} za uvedenou práci a čas věnovaný uvedenému úřadu {office} a 5 sou ve prospěch uvedené svíce {cierge}.
+- typ: odstavec
+  de: |-
+    7. Item, que aucun cauchetier ne puist ouvrer de parmenterie, sur l'amende de xxˢ parisis, qui sera convertie par trois parties comme dessus; et que iceux cauchetiers seront tenus de contribuer aux frais des draps des corps.
+  cs: |-
+    7. Item, aby žádný nohavičkář {cauchetier} nesměl pracovat v krejčovství {parmenterie}, pod pokutou 20 pařížských sou, která se rozdělí na tři díly jako výše; a aby tito nohavičkáři byli povinni přispívat na náklady pohřebních suken {draps des corps}[^1].
+- typ: odstavec
+  de: |-
+    8. Item, que de tous quiefs d'ostel, l'omme ou le femme, seront tenus d'estre aux honneurs de corps et de nopces ausdits maistres et autrez dudit mestier, et s'il en sont défaillans, il seront tenus de paier iiii d. pour chacune fois qu'ilz seront défaillans, eulz deuement dépriez qu'ilz y soient, s'il sont en le ville, ou qu'il n'y ait excusacion légitime, et que à ce paier il seront constraint par le varlet ou sergent dudit mestier.
+  cs: |-
+    8. Item, aby ze všech hlav domácností {quiefs d'ostel} muž nebo žena byli povinni účastnit se pohřebních a svatebních poct {honneurs de corps et de nopces} u uvedených mistrů a dalších příslušníků uvedeného řemesla; a kdo se nedostaví, bude povinen zaplatit 4 denáry {d.} pokaždé, když se nedostaví, byl-li k tomu řádně požádán a je-li ve městě, ledaže by měl zákonnou omluvu; a k tomuto placení je donutí sluha neboli soudní sluha {varlet ou sergent} uvedeného řemesla.
+- typ: odstavec
+  de: |-
+    9. Item, que dudit mestier de parmenterie seront fais deux eswars, qui seront notables et souffisans personnes.
+  cs: |-
+    9. Item, aby z uvedeného krejčovského řemesla {mestier de parmenterie} byli ustanoveni dva ohledači, kteří budou váženými a způsobilými {souffisans} osobami.
+- typ: odstavec
+  de: |-
+    10. Item, que tous ceulz qui se volront aidier du drap seront tenus de contribuer aux frais du drap et du cierge.
+  cs: |-
+    10. Item, aby všichni, kdo budou chtít užívat [pohřebního] sukna, byli povinni přispívat na náklady sukna a svíce.
+- typ: odstavec
+  de: |-
+    11. Item, que tous ceulz qui tenront ledit mestier et en ouvreront à estal levé seront tenus et constrains à tenir et entretenir tous les poins et articles contenus en ce présent brief, sur les peines et en le manière que dit est dessus.
+  cs: |-
+    11. Item, aby všichni, kdo budou provozovat uvedené řemeslo a pracovat v něm s otevřeným krámem {à estal levé}[^2], byli povinni a donuceni zachovávat a dodržovat všechny body a články {articles} obsažené v tomto řádu {brief}, pod tresty a způsobem, jak je řečeno výše.
+- typ: odstavec
+  de: |-
+    12. Item, que aucun ne sera désormais receu à soy doloir de le fachon d'aucun ouvrage de parmenterie à lui fait en ledicte ville, ne à faire pour ce demande ou poursuite à l'encontre de l'ouvrier ou parmentier, puis que celui à qui l'abit sera l'ara receu et tenu en se maison l'espace de xv jours et plus.
+  cs: |-
+    12. Item, aby napříště nikdo nebyl připuštěn ke stížnosti na zpracování {fachon} jakékoli krejčovské práce, která mu byla v uvedeném městě zhotovena, ani k tomu, aby kvůli tomu vznášel nárok nebo vedl stíhání proti řemeslníkovi {ouvrier} neboli krejčímu {parmentier}, jakmile ten, komu oděv patří, jej převzal a měl ve svém domě po dobu 15 dní a déle.
+- typ: odstavec
+  de: |-
+    13. Item, en tous les cas dessusdis ou aucuns d'iceulz, se aucun voloit estre désobéissant vers lesdits eswars à ce commis, iceulx eswars porront prendre ung sergent, lequel leur prestera, par licence desdis maire et eschevins, aide, jusques à l'accomplissement de ces présens briefz et de leur teneur.
+  cs: |-
+    13. Item, kdyby ve všech výše uvedených případech nebo v některém z nich chtěl někdo neuposlechnout uvedených ohledačů k tomu ustanovených, mohou si tito ohledači vzít soudního sluhu {sergent}, který jim se svolením uvedeného starosty {maire} a konšelů {eschevins} poskytne pomoc až do splnění tohoto řádu {briefz} a jeho znění.
+- typ: odstavec
+  de: |-
+    Lesquellez ordonnances furent faictes en l'eschevinage d'Amiens, en le voulenté et ou rappel desdiz maire et eschevins, par sire Clément Lenormant, maieur d'Amiens; présens: sire Willaume de Conty, sire Fremin Piédeleu, sire Jehan de Hangard, Jacque Clabault, Jehan Plantehaie, Thumas de Courchelles,
+  cs: |-
+    Tato nařízení {ordonnances} byla učiněna v amienském konšelstvu {eschevinage} podle vůle a s výhradou odvolání uvedených starosty a konšelů, a to panem Clémentem Lenormantem, starostou {maieur} Amiens; přítomni: pan Willaume de Conty, pan Fremin Piédeleu, pan Jehan de Hangard, Jacque Clabault, Jehan Plantehaie, Thumas de Courchelles,
+poznamky:
+- n: 1
+  text: |-
+    „Draps des corps“ – pohřební sukna (příkrovy), která bratrstvo půjčovalo na pohřby svých členů; srov. čl. 10 a
+    pohřební sukno tkalců na [[027|s. 27]]. Nohavičkáři tedy patřili ke krejčovskému bratrstvu, ač nesměli
+    vykonávat krejčovskou práci.
+- n: 2
+  text: |-
+    „À estal levé“ – doslova „se zřízeným stánkem (pultem)“, tj. veřejně jako samostatní mistři s vlastní dílnou
+    a prodejním pultem.

@@ -1,0 +1,28 @@
+id: '237'
+list: '237'
+strana: recto
+sken: 252
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    justice; car ainsi nous plaist-il et voulons estre fait, et aus diz supplians l'avons octroié et octroyons de grace espéciale par ces présentes, non obstant quelconques lettres subreptices impétrées ou à impétrer à ce contraires. — Donné à Saint-Quentin en Vermendoiz, le xxviᵉ jour de décembre l'an de grace mil cccc et seize.
+  cs: |-
+    učinění spravedlnosti {justice}; neboť tak se nám líbí a chceme, aby se stalo, a řečeným prosebníkům {supplians} jsme to udělili a touto listinou ze zvláštní milosti udělujeme, bez ohledu na jakékoli podloudně vymožené listiny {lettres subreptices}, které by tomu odporovaly, ať již byly vydány, nebo budou vydány. – Dáno v Saint-Quentin ve Vermandois 26. dne prosince léta Páně 1416.
+- typ: odstavec
+  de: |-
+    Par monseigneur le Daulphin, à la relacion du conseil, Jehan.
+  cs: |-
+    Z rozkazu pana dauphina, na zprávu rady, Jehan[^1].
+- typ: odstavec
+  de: |-
+    Collection de M. Demarsy, à Beauvais.
+  cs: |-
+    Collection de M. Demarsy, à Beauvais.
+poznamky:
+- n: 1
+  text: |-
+    Jméno podepsaného sekretáře je v tisku vysázeno kapitálkami (JEHAN). Pod listinou začíná kus IV (rozsudek
+    konšelstva ve věci urážky obyvatel Abbeville, 1418) s poznámkou pod čarou, který do edice nepatří a není přepsán.

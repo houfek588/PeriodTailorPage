@@ -1,0 +1,66 @@
+id: '479'
+list: '479'
+strana: recto
+sken: 563
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et savoir le nombre des maistres besongnans dudict mestier en icelle ville d'Amiens.
+  cs: |-
+    a vědět počet mistrů {maistres}, kteří v tomto městě Amiens v řemesle {mestier} pracují.
+- typ: odstavec
+  de: |-
+    15. Item, ancoires nulz maistres d'icelluy mestier ne porront louer ne retenir varletz à journées dudit mestier, s'ilz ne les louent en la place où de toute anchienneté ilz ont acoustumé louer varletz le lundi au matin, se n'estoit que iceulx varletz eussent servy la sepmaine devant lesdicts maistres, que en la fin de ladicte sepmaine ilz les reteinssent de nouveau, sur paine de x solz d'amende, à applicquier : moictié audit cierge et l'autre moictié ausdicts eswars; et quant aux autrez jours de la sepmaine, lesdicts maistres les porront louer où bon leur semblera.
+  cs: |-
+    15. Item, dále žádní mistři tohoto řemesla nesmějí najímat ani si ponechávat pacholky {varletz} řemesla na denní práci {à journées}, nenajímají-li je na místě, kde odedávna bývali zvyklí najímat pacholky v pondělí ráno, leda by tito pacholci sloužili týmž mistrům předchozí týden a ti si je na konci týdne znovu ponechali; pod pokutou {amende} 10 sou {solz}, rozdělenou takto: polovina na svíci {cierge} a druhá polovina ohledačům {eswars}. Pokud jde o ostatní dny v týdnu, smějí je mistři najímat, kde se jim uzdá.
+- typ: odstavec
+  de: |-
+    16. Item, que tous ouvriers d'icelluy mestier venans de dehors ne porront besongnier dudit mestier en icelle ville, qu'ilz ne aient esté aprentis et fait leurs apprentissages en ville de loy et de ce fait apparoir, meismes qu'ilz ne aient paié pour leur bien-venue ii solz au cierge dudit mestier et x solz aux eswars et compaignons d'icelluy mestier, aprez qu'ilz auront ouvré xv jours.
+  cs: |-
+    16. Item, všichni řemeslníci {ouvriers} tohoto řemesla přicházející zvenčí nesmějí v tomto městě v řemesle pracovat, dokud nebyli učni {aprentis} a nevyučili se {apprentissages} ve městě s vlastním právem {ville de loy} a dokud to neprokážou, a také dokud nezaplatí jako uvítací poplatek {bien-venue} 2 sou na svíci řemesla a 10 sou ohledačům a tovaryšům {compaignons} tohoto řemesla, a to poté, co budou pracovat 15 dní.
+- typ: odstavec
+  de: |-
+    17. Item, et s'il advient qu'il y ait aucunes nopces ou corps de trespassez de ceulx dudit mestier, chacun maistre d'icelluy mestier seront tenus de aller aux honneurs l'un de l'autre, sur paine de xiii deniers d'amende, à applicquier audit cierge.
+  cs: |-
+    17. Item, bude-li některá svatba nebo pohřeb {corps de trespassez} někoho z řemesla, je každý mistr tohoto řemesla povinen jít jeden druhému k poctám {honneurs}, pod pokutou 13 denárů {deniers}, která připadne na svíci.
+- typ: odstavec
+  de: |-
+    18. Item, que nulz ourdisseurs de draps en ladicte ville d'Amiens ne porront ourdir aucuns draps, qu'ilz ne soient du compte, est assavoir : les gris de quinze cens sans porter lisière fendue portans xiii quartiers de large le laine ou rot.
+  cs: |-
+    18. Item, žádní snovači {ourdisseurs} sukna ve městě Amiens nesmějí snovat {ourdir} žádná sukna {draps}, která by neměla [předepsaný] počet [nití] {compte}, totiž: šedá [sukna] o patnácti stech [nití] bez rozštěpeného okraje {lisière fendue}, široká v paprsku {laine ou rot}[^1] 13 čtvrtek {quartiers}.
+- typ: odstavec
+  de: |-
+    19. Item, pareillement ne porront iceulx ourdisseurs ourdir drapz labourez hors de ladicte ville, qu'ilz ne soient oudit nombre de xvᶜ à lisière fendue du drap mesmes, se faire se poeut, ou de ung fillet pers parmy l'estain dudit drap de treize quartiers de laine.
+  cs: |-
+    19. Item, stejně tak nesmějí tito snovači snovat sukna zpracovávaná {labourez} mimo město, nemají-li uvedený počet 1500 [nití] s rozštěpeným okrajem z téhož sukna, lze-li to udělat, nebo s jednou modrošedou {pers} nitkou {fillet} uprostřed osnovy {estain} tohoto sukna, [a šíři] třinácti čtvrtek v paprsku {laine}.
+- typ: odstavec
+  de: |-
+    20. Item, ne porront lesdicts tisserans tiltre aucuns draps blanchetz fais de aignelins, surtontures ou pignons, qu'ilz ne soient oudict compte de xvᶜ et qu'ilz ne ayent une lisière fendue et deux filletz de cotton ou millieu d'icelle lisière et portant le laine de xiii quartiers de largeur et non plus.
+  cs: |-
+    20. Item, tkalci {tisserans} nesmějí tkát {tiltre} žádná bílá sukna {draps blanchetz} z jehněčí vlny {aignelins}, postřižků {surtontures} nebo vyčesků {pignons}, nemají-li uvedený počet 1500 [nití], rozštěpený okraj a dvě bavlněné nitky {filletz de cotton} uprostřed tohoto okraje a nejsou-li v paprsku široká 13 čtvrtek, a ne více.
+- typ: odstavec
+  de: |-
+    21. Item, ancoires ne porront lesdicts tisserans pareillement tiltre aucuns draps wachetz, qu'ilz ne soient en compte de xviiiᶜ portans xiii quartiers et demy de large.
+  cs: |-
+    21. Item, dále nesmějí tkalci stejně tak tkát žádná sukna wachet {draps wachetz}[^2], nemají-li počet 1800 [nití] a šíři 13 a půl čtvrtky.
+- typ: odstavec
+  de: |-
+    22. Item, oultre ne porront iceulx tisserans faire autres draps de mère laine blanchetz, qu'ilz ne soient en compte de xvi, xvii, xviii ou xx écus, est assavoir : ceulx fais en xvi et xvii écus de xiii quartiers le laine ou rot, ceulx de xviiiᶜ de treize quartiers et demy et ceulx de xxᶜ en quatorze quartiers le laine ou rot.
+  cs: |-
+    22. Item, kromě toho nesmějí tito tkalci vyrábět jiná bílá sukna z pravé vlny {mère laine}, nemají-li počet 16, 17, 18 nebo 20 „écus“[^3], totiž: sukna o 16 a 17 [stech nití] [šíře] 13 čtvrtek v paprsku, sukna o 1800 [nitích] třináct a půl čtvrtky a sukna o 2000 [nitích] čtrnáct čtvrtek v paprsku.
+poznamky:
+- n: 1
+  text: |-
+    „Le laine ou rot“ – paprsek (tkalcovský hřeben, pikardsky rot, ros); „laine“ je tu nejspíš chybné čtení slova
+    „lame“ (srov. čl. 8 na [[477|s. 477]]). Šíře sukna se udávala na paprsku, tj. před valchováním.
+- n: 2
+  text: |-
+    Draps wachetz – nejspíš sukna světle modré barvy (srov. angl. watchet, ze stfr. wachet, ‚bledě modrá látka‘);
+    výklad nejistý.
+- n: 3
+  text: |-
+    Tisk má „écus“; podle souvislosti (dále „xviiiᶜ“, „xxᶜ“) jde o počet set nití osnovy, nejspíš chybné čtení
+    zkratky pro „cens“ (sta).

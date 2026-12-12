@@ -1,0 +1,31 @@
+id: '026'
+list: '026'
+strana: verso
+sken: 110
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    XIII. ORDONNANCES DE L'ÉCHEVINAGE D'AMIENS, RELATIVES AUX MÉTIERS DES MAÇONS, DES TISSERANDS ET DES SAVETIERS.
+  cs: |-
+    XIII. Nařízení amienského konšelstva o řemeslech zedníků, tkalců a látačů bot
+- typ: odstavec
+  de: |-
+    L'objet principal des trois ordonnances suivantes est de pourvoir aux dépenses des corporations des maçons, des tisserands et des savetiers, en tant que confréries religieuses, ou associations sous le patronage d'un saint. Aucun article relatif à cet ordre de dépenses ne se rencontre avant le xvᵉ siècle dans les statuts des corps d'arts et métiers de la ville d'Amiens.
+  cs: |-
+    Hlavním účelem tří následujících nařízení {ordonnances} je zajistit výdaje cechů {corporations} zedníků {maçons}, tkalců {tisserands} a látačů bot {savetiers}[^1] jakožto náboženských bratrstev {confréries}, tj. sdružení pod ochranou světce. Před 15. stoletím se ve stanovách {statuts} uměleckých a řemeslnických sborů města Amiens nevyskytuje žádný článek {article} o výdajích tohoto druhu.
+- typ: odstavec
+  de: |-
+    La confrérie des maçons¹ possède un cierge qu'elle porte dans les processions de la Fête-Dieu et de la fête patronale. D'après l'ordonnance suivante, en date du 15 juin 1407, tous les maçons résidant à Amiens sont tenus d'estre dudit cierge, c'est-à-dire de faire partie de la confrérie. Il est enjoint aux maîtres d'assister aux mariages des confrères, à leurs funérailles et aux baptêmes de leurs enfants, sous peine d'une amende de douze deniers (art. 1). Les apprentis admis au métier et les forains qui viennent s'établir à Amiens doivent une livre de cire pour l'entretien du cierge (art. 3 et 4). Les maçons qui refuseraient d'entrer dans la confrérie, de se conformer aux prescriptions de l'ordonnance et de payer leur cote-part des redevances et des amendes, pourront y être contraints par le sergent ou clerc du cierge. Ce sergent,
+  cs: |-
+    Bratrstvo zedníků¹ má svíci {cierge}, kterou nosí v procesích o Božím těle a o svátku svého patrona. Podle následujícího nařízení z 15. června 1407 jsou všichni zedníci sídlící v Amiens povinni „být při uvedené svíci“ {estre dudit cierge}, tj. být členy bratrstva. Mistrům {maîtres} se ukládá, aby se pod pokutou {amende} dvanácti denárů {deniers} účastnili svateb spolubratrů {confrères}, jejich pohřbů a křtů jejich dětí (čl. 1). Učni {apprentis} přijatí k řemeslu {métier} a přespolní {forains}, kteří se přicházejí usadit do Amiens, odvádějí na údržbu svíce libru vosku (čl. 3 a 4). Zedníky, kteří by odmítli vstoupit do bratrstva, řídit se předpisy nařízení a platit svůj podíl z poplatků a pokut, může k tomu donutit soudní sluha {sergent} neboli písař svíce {clerc du cierge}. Tento soudní sluha,
+- typ: odstavec
+  de: ¹ On a vu, t. Iᵉʳ, p. 541, que les maçons avaient des mayeurs de bannières, au xivᵉ siècle.
+  cs: ¹ Viděli jsme (sv. I, s. 541), že zedníci měli ve 14. století starosty korouhví {mayeurs de bannières}.
+poznamky:
+- n: 1
+  text: |-
+    *Savetier* – řemeslník, který opravoval a látal obnošenou obuv (na rozdíl od ševce *cordouanier*, který šil
+    obuv novou); v překladu „látač bot“.

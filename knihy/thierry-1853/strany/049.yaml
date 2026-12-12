@@ -1,0 +1,29 @@
+id: 049
+list: 049
+strana: recto
+sken: 133
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: XX. STATUTS DES PARMENTIERS D'AMIENS.
+  cs: XX. Stanovy krejčích v Amiens[^1]
+- typ: odstavec
+  de: |-
+    Au mois de mai 1407, les parmentiers (tailleurs d'habits)¹ de la ville d'Amiens obtinrent de l'échevinage, en faveur des fils de maîtres de leur métier, la consécration d'un article réglementaire dont voici la teneur: « Quant à l'aumentacion des briefs des parmentiers, pour le fil de maître né à Amiens, ou cas qu'il sera trouvé souffisant, porra lever son mestier, sans rien paier, il leur est accordé². » Ce texte prouve qu'antérieurement à l'année 1407 les parmentiers avaient des statuts écrits; mais ces statuts nous sont inconnus, et nous ne pouvons donner que ceux du 23 avril 1408, qui en reproduisent sans doute les dispositions, et qui présentent dans leur ensemble une organisation complète du métier. Les conditions qu'il faut remplir pour être admis à la maîtrise sont l'examen et le serment. Les maîtres sont obligés de payer un droit de bienvenue ou d'entrée dans la corporation, et d'assister aux mariages et aux enterrements de leurs confrères (art. 3 et 8). Deux eswards surveillent la confection des ouvrages (art. 9), et l'échevinage leur permet de se faire assister, en cas de résistance, par
+  cs: |-
+    V květnu 1407 získali krejčí {parmentiers} (krejčí oděvů {tailleurs d'habits})¹ města Amiens od konšelstva {échevinage} ve prospěch mistrovských synů svého řemesla {métier} potvrzení článku {article} řádu, který zní takto: „Pokud jde o doplnění řádů {briefs} krejčích, povoluje se jim, že syn mistra narozený v Amiens si bude moci, bude-li shledán způsobilým {souffisant}, zřídit své řemeslo, aniž by cokoli platil².“ Tento text dokazuje, že krejčí měli psané stanovy {statuts} už před rokem 1407; tyto stanovy však neznáme a můžeme otisknout jen stanovy z 23. dubna 1408, které nepochybně opakují jejich ustanovení a jako celek představují úplné uspořádání řemesla. Podmínkou přijetí k mistrovskému právu {maîtrise} je zkouška a přísaha. Mistři {maîtres} musí zaplatit uvítací {bienvenue} neboli vstupní poplatek do cechu {corporation} a účastnit se svateb a pohřbů svých spolubratrů {confrères} (čl. 3 a 8). Na zhotovování výrobků dohlížejí dva ohledači {eswards} (čl. 9) a konšelstvo jim dovoluje, aby si v případě odporu přibrali na pomoc
+- typ: odstavec
+  de: |-
+    ¹ On lit dans une ordonnance de l'échevinage, en date du 12 déc. 1474, cette définition du métier des parmentiers, donnée par les parmentiers eux-mêmes: Les parmentiers ne s'entremettoient fors seulement de queudre et tailler draps à autrui sans rien vendre. (Arch. de l'hôtel de ville d'Amiens, reg. aux brefs coté N, fol. 175 vº et 176 rº.)
+  cs: |-
+    ¹ V nařízení {ordonnance} konšelstva z 12. prosince 1474 čteme tuto definici krejčovského řemesla, kterou podali krejčí sami: „Krejčí se nezabývali ničím jiným než šitím a stříháním sukna {draps} pro jiné, aniž by cokoli prodávali.“ (Arch. de l'hôtel de ville d'Amiens, reg. aux brefs coté N, fol. 175 vº et 176 rº.)
+- typ: odstavec
+  de: ² Reg. aux délibérat. de l'échevinage d'Amiens, t. I, fol. 33 rº, § 4.
+  cs: ² Reg. aux délibérat. de l'échevinage d'Amiens, t. I, fol. 33 rº, § 4.
+poznamky:
+- n: 1
+  text: |-
+    Na začátku strany je konec předchozího kusu XIX (závěrečná formule a seznam konšelů z 23. března 1407/1408),
+    který do edice nepatří a není přepsán.

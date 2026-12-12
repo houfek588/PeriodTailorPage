@@ -1,0 +1,20 @@
+id: '512'
+list: '512'
+strana: verso
+sken: 527
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    halle en cette ville un potteau de la haulteur de neuf pieds, et que les pièces de marchandises qui auroient été confisquées ou coupées par morceaux, à cause de leur deffectuosité, y fussent attachées pendant deux fois vingt quatre heures avec un écriteau contenant le nom de l'ouvrier ou du marchand sur qui les dites pièces auroient esté confisquées; nous, ayant esgard à la dicte remonstrance, avons ordonné qu'à la diligence du dit procureur fiscal il sera planté un poteau de neuf pieds de haulteur en la halle de cette ville et que les pièces de marchandises qui seront trouvées deffectueuses en longueur, largeur et teinture, et qui auront esté confisquées ou couppées par nos jugemens, y seront attachées pendant deux fois vingt-quatre heures, avec un écriteau contenant le nom de l'ouvrier ou du marchand sur quy les dictes pièces auront esté saisies ou confisquées.
+  cs: |-
+    tržnice {halle} v tomto městě vztyčen kůl devět stop {pieds} vysoký a aby na něj byly kusy zboží, které by pro svou vadnost byly zabaveny nebo rozřezány na kusy, připevněny na dvakrát dvacet čtyři hodiny s cedulí se jménem řemeslníka {ouvrier} nebo kupce {marchand}, jemuž by řečené kusy byly zabaveny, jsme my s ohledem na řečené podání {remonstrance} nařídili, aby péčí řečeného fiskálního prokurátora {procureur fiscal} byl v tržnici tohoto města zaražen kůl devět stop vysoký a aby na něj kusy zboží, které budou shledány vadnými v délce, šíři a barvení a které budou našimi rozsudky zabaveny {confisquées} nebo rozřezány, byly připevněny na dvakrát dvacet čtyři hodiny s cedulí se jménem řemeslníka nebo kupce, jemuž budou řečené kusy obstaveny nebo zabaveny.
+- typ: odstavec
+  de: Faict en la chambre du Conseil de l'Hostel de Ville d'Abbeville le 12ᵉ jour de novembre 1670.
+  cs: Učiněno v radní síni abbevillské radnice {Hostel de Ville} 12. dne listopadu 1670.
+- typ: odstavec
+  de: Registre aux délibérations de la ville d'Abbeville, de 1670 à 1672. (Ce registre n'est pas folioté.)
+  cs: Registre aux délibérations de la ville d'Abbeville, de 1670 à 1672. (Rejstřík není foliován.)
+poznamky: []

@@ -1,0 +1,44 @@
+id: '457'
+list: '457'
+strana: recto
+sken: 541
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    corrompues par faulses cordes, faulx las, par fourtirures et pour fourlachures, iceulx maistres et les ouvriers qui les feront seront tenus paier x solz d'amende, à applicquer moictié à ladite confrairie et l'autre moictié ausdis eswars.
+  cs: |-
+    poškozeny vadnými nitěmi {faulses cordes}, chybnými vazbami {faulx las}, přetaženými {fourtirures} a povolenými [nitěmi] {fourlachures}[^1], budou tito mistři {maistres} a řemeslníci {ouvriers}, kteří je zhotoví, povinni zaplatit pokutu {amende} 10 sou {solz}, jež připadne z poloviny bratrstvu {confrairie} a z druhé poloviny ohledačům {eswars}.
+- typ: odstavec
+  de: |-
+    5. Item, que les maistres et ouvriers dudit mestier ne porront ouvrer ne besongner d'icellui, que ilz ne mectent et apposent au bout de chacune pièce d'œuvre qu'ilz feront leur merque ou ensaigne, sans ce que nulz d'iceulx maistres et ouvriers mectent et apposent autre ensaigne ne merque esdites pièces d'œuvre que leursdites merques ou ensaigne, sur l'amende de x solz, à applicquer comme dessus.
+  cs: |-
+    5. Item, mistři a řemeslníci tohoto řemesla {mestier} nesmějí v něm pracovat jinak, než že na konec každého kusu díla, který zhotoví, umístí a připojí svou značku {merque} nebo znamení {ensaigne}, aniž by kdo z těchto mistrů a řemeslníků umísťoval a připojoval na své kusy díla jiné znamení nebo značku než svou vlastní, pod pokutou 10 sou, jež připadne jako výše.
+- typ: odstavec
+  de: |-
+    6. Item, que nulz d'iceulx maistres ne porront getter en vente aucunes pièces d'ouvrage par eulx faictes, qu'ilz ne le portent seller aux eswars dudit mestier qui aront les seaulx, affin que aucune fraulde ne soit trouvée esdites pièces d'œuvre, sur l'amende de xx solz, à applicquer moictié à ladite ville et l'autre ausdis eswars, lesquelz eswars aront pour leur paine et sallaire, ensemble pour le plonc, ii deniers de chacune pièce qu'ilz scelleront.
+  cs: |-
+    6. Item, nikdo z těchto mistrů nesmí dát na prodej žádné kusy díla, které zhotovil, aniž by je donesl k zapečetění {seller} ohledačům řemesla, kteří budou mít pečeti {seaulx}, aby se v těchto kusech díla nenašel žádný podvod; pod pokutou 20 sou, jež připadne z poloviny městu a z druhé poloviny ohledačům. Tito ohledači dostanou jako odměnu za svou námahu i za olověnou plombu {plonc} 2 denáry {deniers} z každého kusu, který zapečetí.
+- typ: odstavec
+  de: |-
+    7. Item, que, quant il viendra en ladite ville aucuns ouvriers dudit mestier pour en besongner qui soient ouvriers souffissans et lesquelz aront fait leurs apprentissages en ville de loy, iceulx ouvriers seront tenus paier pour leur bienvenue, aux maistres et compagnons dudit mestier, lx solz, et ceulx qui besongneront devant aultruy comme ouvriers et qui ne aroient point puissance de eslever ledit mestier, x solz aussy pour leur bienvenue.
+  cs: |-
+    7. Item, přijdou-li do města nějací řemeslníci tohoto řemesla, aby v něm pracovali, kteří jsou způsobilí {souffissans} a vyučili se {apprentissages} ve městě s vlastním právem {ville de loy}, budou tito řemeslníci povinni zaplatit mistrům a tovaryšům {compagnons} řemesla jako uvítací poplatek {bienvenue} 60 sou; a ti, kdo budou pracovat u jiných jako řemeslníci a nebudou mít možnost začít toto řemeslo samostatně provozovat {eslever}, rovněž 10 sou jako uvítací poplatek.
+- typ: odstavec
+  de: |-
+    8. Item, que nulz tappissiers et couvretoiriers de ladite ville, ausquelz iceulx supplians ont accordé à besongner dudit mestier en ce quy regarde le fait et ouvrage des baucquers, ne porront avoir regard sur l'ouvrage que feront iceulx maistres et ouvriers de haute lisse, mais seullement appartiendra la congnoissance ausdis eswars, et aussy que iceulx couvretoriers ne porront faire faire lesdis baucquers par aultres personnes que ceulx de leur mestier, parce que souventeffois ilz les font faire, aprez ce qu'ilz ont mis les pièces d'ouvrage sur le mestier, par tisserans de toille et autres gens qui ne sont point dudit mestier, et ce sur paine de xx solz d'amende, à applicquer, c'est assavoir : x solz à ladite ville, v solz à ladite confrairie et v solz ausdis eswars.
+  cs: |-
+    8. Item, žádní tapiséři {tappissiers} a výrobci přikrývek {couvretoiriers} města, jimž tito prosebníci povolili pracovat v tomto řemesle, pokud jde o výrobu lavicových pokrývek {baucquers}, nesmějí mít dohled nad dílem, které zhotoví tito mistři a řemeslníci vysokého stavu {haute lisse}, nýbrž posuzování bude náležet jen ohledačům; a dále tito výrobci přikrývek nesmějí dávat lavicové pokrývky zhotovovat jiným osobám než příslušníkům svého řemesla, protože je často, když už kusy díla nasadili na stav {mestier}, dávají dělat tkalcům plátna {tisserans de toille} a jiným lidem, kteří k tomuto řemeslu nepatří; a to pod pokutou 20 sou, jež připadne takto: 10 sou městu, 5 sou bratrstvu a 5 sou ohledačům.
+- typ: odstavec
+  de: |-
+    Tous lesquels pointz et articles dessus déclariez nous avons ordonné et ordonnons estre gardez et entretenus sans enffraindre, sur les paines et amendes que dessus, jusques à nostre volenté et rappel. En tesmoing, etc. Du iiᵉ jour d'octobre mil ccccᶜ iiiiˣˣ xii.
+  cs: |-
+    Všechny tyto výše uvedené body a články {articles} jsme nařídili a nařizujeme zachovávat a dodržovat a neporušovat pod výše uvedenými tresty a pokutami, dokud se nám bude líbit a dokud to neodvoláme. Na svědectví toho atd. Dáno 2. října roku 1492.
+- typ: odstavec
+  de: Id., ibid., fol. 202 v° et 203 r° et v°, 2ᵉ cote.
+  cs: Id., ibid., fol. 202 v° et 203 r° et v°, 2ᵉ cote.
+poznamky:
+- n: 1
+  text: 'Vady tkaniny: faulses cordes – vadné (nepravé) nitě či šňůry osnovy; faulx las – chybné vazby (las, lacs = vázání nití, u vzorovaných látek i šňůry vzorovacího zařízení); fourtirures a fourlachures – nejspíš přetažené (příliš napjaté) a povolené (příliš volné) nitě. Výklad posledních dvou slov je nejistý.'

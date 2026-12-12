@@ -1,0 +1,84 @@
+id: '525'
+list: '525'
+strana: recto
+sken: 540
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  pokracovani: true
+  de:
+  - - Deux livres et demie de viande à cinq sous
+    - 12 sous 6 deniers.
+  - - Légumes
+    - 4 sous.
+  - - Trois quarts de beurre salé à douze sous la livre
+    - 9 sous.
+  - - Douceurs de la vie, œufs, fromage, fruits, un sou six deniers par jour; pour six jours, le septième étant réservé pour la viande
+    - 9 sous.
+  - - Une livre une once de sel
+    - 15 sous 9 deniers.
+  - - Total
+    - 2 livres 10 sous 3 deniers.
+  cs:
+  - - Dvě a půl libry masa po pěti sou {sous}
+    - 12 sou 6 denárů {deniers}.
+  - - Zelenina
+    - 4 sou.
+  - - Tři čtvrtě [libry] soleného másla po dvanácti sou za libru
+    - 9 sou.
+  - - Pochoutky {douceurs de la vie} – vejce, sýr, ovoce – sou a šest denárů denně, na šest dní, neboť sedmý den je vyhrazen masu
+    - 9 sou.
+  - - Libra a unce {once} soli[^1]
+    - 15 sou 9 denárů.
+  - - Celkem
+    - 2 libry {livres} 10 sou 3 denáry.
+- typ: tabulka
+  de:
+  - - Loyer, par an, trente livres; par semaine, environ douze sous
+    - 12 sous.
+  - - Chauffage, une pile et demie de tourbes à vingt-quatre livres la pile, par an, trente-six livres; par semaine
+    - 14 sous.
+  - - Une demi-pinte d'huile à brûler
+    - 2 sous 6 deniers.
+  - - ''
+    - 1 livre 8 sous 6 deniers.
+  cs:
+  - - Nájemné ročně třicet liber, týdně asi dvanáct sou
+    - 12 sou.
+  - - Topení – hromada {pile} a půl rašeliny {tourbes} po dvaceti čtyřech librách za hromadu, ročně třicet šest liber, týdně
+    - 14 sou.
+  - - Půl pinty {pinte} oleje na svícení
+    - 2 sou 6 denárů.
+  - - ''
+    - 1 libra 8 sou 6 denárů.
+- typ: tabulka
+  de:
+  - - Total des dépenses
+    - 6 livres 1 sou 3 deniers.
+  - - Balance de la recette
+    - 1 livre 8 sous 9 deniers.
+  - - ''
+    - 7 livres 10 sous.
+  cs:
+  - - Výdaje celkem
+    - 6 liber 1 sou 3 denáry.
+  - - Zůstatek příjmu
+    - 1 libra 8 sou 9 denárů.
+  - - ''
+    - 7 liber 10 sou.
+- typ: odstavec
+  de: |-
+    Restait de la recette pour l'entretien de quatre individus par semaine une livre huit sous neuf deniers.
+  cs: |-
+    Na zaopatření {entretien} čtyř osob zbývala z příjmu týdně jedna libra, osm sou a devět denárů.[^2]
+- typ: odstavec
+  de: Abbeville. Bibliothèque de M. Émile Hecquet d'Orval.
+  cs: Abbeville. Bibliothèque de M. Émile Hecquet d'Orval.
+poznamky:
+- n: 1
+  text: |-
+    Vysoká cena soli (téměř 15 sou za libru) odpovídá solné dani (gabelle): Pikardie patřila k oblasti tzv. velké gabely. Unce = 1/16 libry (asi 30 g).
+- n: 2
+  text: |-
+    Součty výkazu souhlasí: potraviny 2 l. 10 s. 3 d., nájem, topení a svícení 1 l. 8 s. 6 d., spolu s chlebem (2 l. 2 s. 6 d., s. [[524|524]]) celkem 6 l. 1 s. 3 d.; zůstatek do týdenního příjmu 7 l. 10 s. činí 1 l. 8 s. 9 d. Zůstatek měl stačit na ostatní potřeby rodiny (oděv, obuv, nářadí aj.). *Pile de tourbes* – hromada (sáh) rašeliny, objemová míra paliva.

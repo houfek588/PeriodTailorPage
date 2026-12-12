@@ -1,0 +1,50 @@
+id: '508'
+list: '508'
+strana: verso
+sken: 523
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    pourront faire ny faire faire pourpoint ne autre accoustrement, à quelque usage que ce soit, pour vendre publicquement, qu'ils n'ayent apprins leur mestier en ville de loy et passé maistres en ceste ville.
+  cs: |-
+    nesmějí zhotovovat ani dávat zhotovovat kabátec {pourpoint} ani jiný oděv {accoustrement}, k jakékoli potřebě, k veřejnému prodeji, pokud se svému řemeslu {mestier} nevyučily ve městě s vlastním právem {ville de loy} a nestaly se mistry {maistres} v tomto městě.
+- typ: odstavec
+  de: |-
+    13. Item, que nulz ne seront receus maistres du dit mestier qu'ilz n'ayent fait leur apprentissage en ville de loy.
+  cs: |-
+    13. Item, nikdo nebude přijat za mistra řečeného řemesla, pokud neprošel učením {apprentissage} ve městě s vlastním právem.
+- typ: odstavec
+  de: |-
+    14. Item, en faisant par les dits maieurs de bannières et esgardz leur course, s'ilz trouvent quelques ouvrages deffendues aux dits frippiers et viésiers, pourront iceux faire saisir et enslever, en faisant leur rapport par devant nous, pour après avoir la façon des dits ouvrages, soit qu'elles soient achevées ou non, et eux condamnés en amende.
+  cs: |-
+    14. Item, naleznou-li řečení starostové korouhve {maieurs de bannières} a ohledači {esgardz} při své obchůzce {course} nějaké výrobky, které jsou řečeným vetešníkům {frippiers} a starinářům {viésiers} zakázány, smějí je dát zabavit {saisir} a odnést a podají o tom zprávu před námi, aby jim pak připadla práce na řečených výrobcích {la façon des dits ouvrages},[^1] ať jsou dokončené, nebo ne, a provinilci byli odsouzeni k pokutě {amende}.
+- typ: odstavec
+  de: |-
+    15. Item, que les serviteurs de dehors ne pourront travailler en maisons des maistres du dit mestier, qu'ilz n'ayent paié la somme de cincq solz, desquelz les maistres chez lesquelz ils travailleront seront responsables, pour iceux cincq solz estre emploiés au prouffit des ditz maieurs de bannières et esgardz, et survenir aux affaires de leur mestier.
+  cs: |-
+    15. Item, služebníci {serviteurs} zvenčí nesmějí pracovat v domech mistrů řečeného řemesla, dokud nezaplatí pět sou {solz}, za něž budou ručit mistři, u nichž budou pracovat; těchto pět sou se použije ve prospěch řečených starostů korouhve a ohledačů a na potřeby jejich řemesla.
+- typ: odstavec
+  de: |-
+    16. Item, que nulz du dit mestier, pour quelque assemblée qu'il se fasse, ne pourront prendre sur la bourse de la dite confrérie aucune despence, sy ce n'est à la rédition du compte du dit mestier; auquel jour sera pris pour la despence du disner tant seullement trente solz sur la dite bourse, pour assembler les anciens maistres bastonniers du dit mestier; ausquelz comptes sera appellé le procureur du Roi de la ville ou, en son absence, son substitut, pour l'un d'iceux se trouver, sy bon luy semble, pour entendre les dits maistres, et faire que les droitz ordinaires et statutz d'icelluy mestier soient tousjours gardez, observez et maintenus, à l'honneur de la dite ville. Lesquelz comptes se renderont par dedans le jour de la feste de la Transfiguration de Nostre Seigneur, à peine de trente solz d'amende, à paier par le receveur, quy sera en demeure de présenter et rendre ses dits comptes dans le dit jour. Et sera tenu le dit maistre bastonnier pour la dite année de le faire sçavoir, par le sergent ordinaire du dit mestier, au dit procureur du Roy ou son substitut et aux anciens maistres bastonniers, le jour prochain procédant à la rédition d'iceux comptes, à peine d'amende à appliquer à la dicte ville.
+  cs: |-
+    16. Item, nikdo z řečeného řemesla nesmí při jakémkoli shromáždění brát z pokladny {bourse} řečeného bratrstva {confrérie} na žádnou útratu, leda při skládání účtů řečeného řemesla; toho dne se z řečené pokladny vezme na útratu za oběd jen třicet sou, aby se mohli shromáždit bývalí mistři bâtonnieři {anciens maistres bastonniers} řečeného řemesla; k těmto účtům bude přizván královský prokurátor {procureur du Roi} města, nebo v jeho nepřítomnosti jeho zástupce {substitut}, aby se jeden z nich, uzná-li to za dobré, dostavil, vyslechl řečené mistry a postaral se, aby obvyklá práva a stanovy {statutz} tohoto řemesla byly vždy zachovávány, dodržovány a udržovány ke cti řečeného města. Tyto účty se budou skládat nejpozději v den svátku Proměnění Páně, pod pokutou třiceti sou, kterou zaplatí pokladník {receveur}, jenž by své řečené účty v řečený den nepředložil a nesložil. A řečený mistr bâtonnier na ten rok bude povinen dát to prostřednictvím řádného soudního sluhy {sergent ordinaire} řečeného řemesla oznámit řečenému královskému prokurátorovi nebo jeho zástupci a bývalým mistrům bâtonnierům, a to den před složením těchto účtů, pod pokutou, která připadne řečenému městu.
+- typ: odstavec
+  de: |-
+    17. Item, que tous les maistres du dit mestier seront tenus et obligez de paier chacun an au dit bastonnier de la dite confrérie faisant sa cœulle, trois solz pour chaque mesnage, dont icelluy bastonnier demeurera responsable au prouffit d'icelle confrérie pour l'entreténement du service divin; et pour les enffans des ditz maistres non mariez, estans receus maistres du dit mestier, paieront seullement douze deniers chacun an, pour estre emploiez à l'effect cy dessus.
+  cs: |-
+    17. Item, všichni mistři řečeného řemesla budou povinni a zavázáni platit každý rok řečenému bâtonnierovi řečeného bratrstva, když koná svou sbírku {cœulle},[^2] tři sou za každou domácnost, za něž bude tento bâtonnier odpovídat ve prospěch tohoto bratrstva na udržování bohoslužby; a svobodní synové řečených mistrů, kteří byli přijati za mistry řečeného řemesla, budou platit jen dvanáct denárů {deniers} ročně, které se použijí k výše uvedenému účelu.
+- typ: odstavec
+  de: |-
+    18. Item, seront tenus les dits maistres du dit mestier paier aux maieurs de
+  cs: |-
+    18. Item, řečení mistři řečeného řemesla budou povinni platit starostům
+poznamky:
+- n: 1
+  text: |-
+    *Pour après avoir la façon des dits ouvrages* – nejasné místo. Snad tak, že zabavené výrobky (nebo mzda za jejich zhotovení, *façon*) připadnou starostům korouhve a ohledačům; možný je i výklad „aby se pak posoudilo zpracování řečených výrobků“. Překlad volí první výklad.
+- n: 2
+  text: |-
+    *Cœulle* – pikardský tvar slova *cueillette*, sbírka (výběr příspěvků od členů). Srov. úvodní komentář editorů: „une collecte est faite tous les ans par le bâtonnier“.

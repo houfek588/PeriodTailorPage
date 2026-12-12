@@ -1,0 +1,58 @@
+id: '491'
+list: '491'
+strana: recto
+sken: 575
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Damas, mais seullement faire toilles à ouvrage de panche de vacque, est ordonné que nul ne porra ouvrer desdictes toilles, qu'il n'ayt fait chief-d'œuvre, qui sera d'une laine à trois marches, merquier, lichier, entraire et ourdir une pièce d'ouvrage appartenant à ladicte laine et en tiltre une aune de long, lequel ouvrage sera visitée par lesdicts maistres et eswars, dont, aprez le rapport par eulx fait il paiera pareil droit que dessus.
+  cs: |-
+    damascénský způsob, nýbrž jen plátna {toilles} se vzorem zvaným „kravský bachor“ {panche de vacque},[^1] nařizuje se, že nikdo nebude smět taková plátna tkát, dokud nezhotoví mistrovský kus {chief-d'œuvre}: ten bude spočívat v jedné „laine“ {laine} se třemi šlapadly {marches}, v jejím označení {merquier}, navlečení do nitěnek {lichier} a navedení {entraire} a v nasnování {ourdir} kusu práce náležejícího k uvedené „laine“, z něhož utká jeden loket {aune} na délku. Tuto práci prohlédnou uvedení mistři {maistres} a ohledači {eswars} a po jejich zprávě zaplatí [uchazeč] stejný poplatek {droit} jako výše.
+- typ: odstavec
+  de: |-
+    4. Et s'il y a aucun qui se voulte entremectre de mulquinerie qui est dudict cierge, ilz seront tenu faire une laine appartenant à icelle mulquinerie et faire le harnas pour faire et ourdir une pièce d'ouvrage pareillement visitée par les eswars viez et nouveaulx, dont celluy qui le fera sera tenu paier semblable droit que dessus.
+  cs: |-
+    4. A bude-li někdo chtít provozovat mulquinerii {mulquinerie},[^2] která patří k uvedené svíci {cierge}, budou [takoví] povinni zhotovit „laine“ příslušnou k této mulquinerii a zhotovit postroj {harnas}, na němž se udělá a nasnuje kus práce, který rovněž prohlédnou staří i noví ohledači; ten, kdo jej zhotoví, bude povinen zaplatit stejný poplatek jako výše.
+- typ: odstavec
+  de: |-
+    5. Item, et s'il advenoit qu'il y eust aucun qui sceut ouvrer d'iceulx trois mestiers, c'est assavoir napperie, toille et mulquinerie, et que telz fussent trouvez par lesdicts eswars en faisant leur chief-d'œuvre et qu'ilz y fussent receux, en ce cas il ne paieroit non plus que les autres.
+  cs: |-
+    5. Item, a kdyby se stalo, že by někdo uměl pracovat ve všech třech těchto řemeslech {mestiers}, totiž ve výrobě stolního prádla {napperie}, plátna {toille} a mulquinerie, a ohledači by jej jako takového shledali při zhotovování mistrovského kusu a byl by v nich přijat, v tom případě nezaplatí o nic více než ostatní.
+- typ: odstavec
+  de: |-
+    6. Item, s'il advient que doresnavant le filz de l'un des maistres de ladicte ville voeulte faire son chief-d'œuvre, il sera tenu quicte en paiant le moictié que les autres paieront, moiennant qu'il fera chief-d'œuvre comme les autres font chacun jour et ont fait par cy-devant.
+  cs: |-
+    6. Item, bude-li od nynějška chtít syn některého z mistrů uvedeného města zhotovit svůj mistrovský kus, bude [svých povinností] zproštěn zaplacením poloviny toho, co platí ostatní, pod podmínkou, že zhotoví mistrovský kus tak, jak to ostatní dělají každý den a dělali až dosud.
+- typ: odstavec
+  de: |-
+    7. Et s'il advenoit qu'il y eust aucun qui voeulsist tenir ledict mestier, sans avoir fait chiefz-d'œuvre comme les autres, il escherra en admende de vingt solz parisis, à applicquier: c'est assavoir viii solz parisis à la ville, autres viii solz parisis audit cierge et iiii solz ausdicts eswars.
+  cs: |-
+    7. A kdyby se stalo, že by někdo chtěl provozovat uvedené řemeslo, aniž zhotovil mistrovský kus jako ostatní, propadne pokutě {admende} dvaceti pařížských sou {solz parisis}, jež připadne takto: 8 pařížských sou městu, dalších 8 pařížských sou uvedené svíci a 4 sou uvedeným ohledačům.
+- typ: odstavec
+  de: |-
+    8. Item, sera tenu chacun apprentis filz de maistres, aprez qu'il aura besongnié huit jours dudit mestier, de paier au prouffit dudit cierge une livre de chire de iiii solz, avec à chacun desdicts eswars, pour leur paine et sallaire, xii deniers tournois, et les autres qui ne sont point filz de maistre paieront deux livres de chire, chacun de iiii solz la livre, et xii deniers pour chacun eswart.
+  cs: |-
+    8. Item, každý učeň {apprentis}, který je synem mistra, bude povinen, až odpracuje v uvedeném řemesle osm dní, zaplatit ve prospěch uvedené svíce jednu libru vosku za 4 sou a k tomu každému z uvedených ohledačů za jeho námahu a odměnu 12 tourských denárů {deniers tournois}; ostatní, kteří nejsou syny mistrů, zaplatí dvě libry vosku, každou po 4 sou za libru, a 12 denárů každému ohledači.
+- typ: odstavec
+  de: |-
+    9. Item, chacun varlet gaignant argent qui ne aura jamais besongnié en ladicte ville, sera tenu paier à la seconde pièce d'ouvrage ii solz tournois au prouffit dudit cierge, dont les maistres soubz qui ils besongneront seront responsables et les autres qui ont besongnié en icelle ville ne paieront que xii deniers pour chacun an, et seront tenus les maistres paier lesdicts xii deniers de seconde pièce, dont aussy ilz seront responsables.
+  cs: |-
+    9. Item, každý pacholek {varlet}, který vydělává peníze {gaignant argent} a v uvedeném městě dosud nikdy nepracoval, bude povinen zaplatit při druhém kusu práce 2 tourská sou ve prospěch uvedené svíce, za což budou ručit mistři, u nichž bude pracovat; ostatní, kteří už v tomto městě pracovali, zaplatí jen 12 denárů ročně, a mistři budou povinni zaplatit uvedených 12 denárů z druhého kusu, za což rovněž budou ručit.
+- typ: odstavec
+  de: |-
+    10. Item, seront tenus tous les maistres et maistresses tenans ouvroir à paier tous les ans chacun deux solz au prouffit dudit cierge, et sy ne porront lesdicts telliers ouvrer tous les samedy de l'an, veille de Dieu, Toussains, Noël, Pasques et les veilles de Nostre-Dame, à la chandeille, sur paine de x solz parisis
+  cs: |-
+    10. Item, všichni mistři a mistryně {maistresses}, kteří mají dílnu {ouvroir}, budou povinni platit každý rok každý dvě sou ve prospěch uvedené svíce; a uvedení tkalci plátna {telliers} nebudou smět pracovat při svíčce {à la chandeille} o žádné sobotě v roce, v předvečer Božího těla {veille de Dieu},[^3] Všech svatých, Vánoc a Velikonoc a v předvečer mariánských svátků, pod trestem 10 pařížských sou
+poznamky:
+- n: 1
+  text: |-
+    „Panche de vacque“ (pikardsky = panse de vache, „kravský bachor“) je patrně lidový název jednoduchého vzorovaného plátna tkaného na stavu se třemi šlapadly (srov. „laine à trois marches“), snad drobně vroubkovaného kepru připomínajícího povrch bachoru; přesný druh vazby se nepodařilo doložit.
+- n: 2
+  text: |-
+    Mulquinerie – podle výkladu editora v úvodu ([[489|s. 489]]) vzorované prádlo (linge ouvré). Jinak se tak v Pikardii, Artois a Henegavsku nazývala výroba jemného lněného plátna; mulquinier = tkadlec jemného plátna.
+- n: 3
+  text: |-
+    „Le jour de Dieu“ se v Pikardii nazýval svátek Těla a Krve Páně (Fête-Dieu); „veille de Dieu“ je jeho předvečer.

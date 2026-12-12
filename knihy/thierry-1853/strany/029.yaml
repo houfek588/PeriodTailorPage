@@ -1,0 +1,77 @@
+id: 029
+list: 029
+strana: recto
+sken: 113
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    commun, en augmentant certains briefs jà piéça faiz et bailliez ausdits tisserans sur le fait et gouvernement de leur mestier, ce qui s'ensieut:
+  cs: |-
+    a obecný prospěch, jako doplněk k jistým řádům {briefs}, které byly uvedeným tkalcům {tisserans} vydány a dány již dávno o věcech a správě jejich řemesla {mestier}, to, co následuje:
+- typ: odstavec
+  de: |-
+    1. Primes, que aucun maistre, varlet ne aultre quelconque dudit mestier ne soit si hardi de seoir ne de ouvrer dudit mestier, sinon seullement depuis le clocque au jour jusques à le deraine cloque au beffroy, sur et à paine de x solz parisis d'amende envers ladicte ville, et de xii deniers parisis au drap et au cierge dudit mestier.
+  cs: |-
+    1. Předně, aby se žádný mistr {maistre}, pacholek {varlet} ani kdokoli jiný z uvedeného řemesla neopovážil sedět [u stavu] ani pracovat v uvedeném řemesle jindy než od ranního zvonu {clocque au jour} do posledního zvonu na zvonici {beffroy}[^1], a to pod pokutou {amende} 10 pařížských sou {solz parisis} pro uvedené město a 12 pařížských denárů {deniers parisis} na sukno {drap} a na svíci {cierge} uvedeného řemesla.
+- typ: odstavec
+  de: |-
+    2. Item, que chacun maistre et maistresse tenant ouvroir dudit mestier et les varlez d'iceulx seront tenus de paier chacun an, c'est assavoir chacun desditz maistres ii solz et chacun varlet xii deniers, pour convertir en le réparacion de leur drap, en l'ouvrage de leurdit cierge, et à paier le varlet dudit mestier; et seront tenus lesditz varlés de paier chacun les xii deniers dessusditz à le seconde pièce à lequelle en chacun an ilz seront mis en œuvre.
+  cs: |-
+    2. Item, aby každý mistr a mistryně {maistresse}, kteří mají dílnu {ouvroir} v uvedeném řemesle, a jejich pacholci byli povinni platit každý rok, totiž každý z uvedených mistrů 2 sou a každý pacholek 12 denárů; to se použije na opravu jejich sukna, na zhotovení jejich uvedené svíce a na mzdu sluhy uvedeného řemesla[^2]. Uvedení pacholci budou povinni zaplatit každý výše uvedených 12 denárů při druhém kusu [látky], na který budou v daném roce postaveni k práci.
+- typ: odstavec
+  de: |-
+    3. Item, sera tenu chacun aprentis audit mestier, sitost qu'il montera sur le mestier pour y ouvrer, de paier une livre de chire, pour convertir en le fachon et retenue dudit cierge.
+  cs: |-
+    3. Item, každý učeň {aprentis} v uvedeném řemesle bude povinen, jakmile poprvé usedne ke stavu {mestier}, aby na něm pracoval, zaplatit libru vosku, která se použije na zhotovení a údržbu uvedené svíce.
+- typ: odstavec
+  de: |-
+    4. Item, seront tenus lesditz maistres et maistresses, tenans ouvroir dudit mestier, d'aler aux honneurs des corps et des nopces de ceulx dudit mestier, sur et à paine de xii deniers parisis, en quoy chacun desditz maistres et maistresses qui y deffaura sera enqueux, ou cas qu'il n'aroit excusation souffissant, lequelle ils seront tenus de dire et déclairier au sergent ou varlet dudit mestier, quant il les yra adjourner pour celle cause.
+  cs: |-
+    4. Item, uvedení mistři a mistryně, kteří mají dílnu v uvedeném řemesle, budou povinni chodit na pohřební a svatební pocty {honneurs des corps et des nopces} příslušníků uvedeného řemesla pod pokutou 12 pařížských denárů, které propadne každý z uvedených mistrů a mistryň, kdo se nedostaví, nebude-li mít dostatečnou omluvu; tu budou povinni sdělit a oznámit soudnímu sluhovi {sergent} neboli sluhovi uvedeného řemesla, až je k tomu půjde obeslat.
+- typ: odstavec
+  de: |-
+    5. Item, seront tenus lesditz maistres, maistresses et varlez dudit mestier d'aler chacun an, au jour du Saint-Sacrement, tout autour de le procession avec le cierge dudit mestier, sur et à paine de xii deniers parisis pour tout, à tourner et convertir ès retenues de leurdit drap et en augmentacion de leurdit cierge.
+  cs: |-
+    5. Item, uvedení mistři, mistryně a pacholci uvedeného řemesla budou povinni každý rok v den Nejsvětější svátosti jít se svící uvedeného řemesla po celé trase procesí, a to pod pokutou celkem 12 pařížských denárů, která se obrátí a použije na údržbu jejich uvedeného sukna a na rozmnožení jejich uvedené svíce.
+- typ: odstavec
+  de: |-
+    6. Item, est ordonné et deffendu que aucun dudit mestier ne puist vendre ne faire vendre toillez ne filé, à paine de x solz parisis, à appliquier, viii solz à ledicte ville, et ii solz aux eswars dudit mestier.
+  cs: |-
+    6. Item, nařizuje se a zakazuje, aby nikdo z uvedeného řemesla nesměl prodávat ani dávat prodávat plátna {toillez} ani přízi {filé}[^3], pod pokutou 10 pařížských sou, z nichž 8 sou připadne uvedenému městu a 2 sou ohledačům {eswars} uvedeného řemesla.
+- typ: odstavec
+  de: |-
+    7. Item, que chacun dudit mestier, quant il lièvera icellui mestier pour estre maistre, sera tenu de paier au prouffit dudit cierge deux livres de chire.
+  cs: |-
+    7. Item, aby každý z uvedeného řemesla, když se v tomto řemesle usadí jako mistr, byl povinen zaplatit ve prospěch uvedené svíce dvě libry vosku.
+- typ: odstavec
+  de: |-
+    8. Item, que aucun dudit mestier ne soit si hardi de peser aucun filez, sinon à bons pois de coivre ou de plonc, et qu'ilz soient signez et merquiez de le merque de ledicte ville, à paine de x solz parisis, à applicquier moictié à le ville et l'autre moictié aux eswars dudit mestier.
+  cs: |-
+    8. Item, aby se nikdo z uvedeného řemesla neopovážil vážit jakoukoli přízi {filez} jinak než dobrými závažími z mědi nebo z olova, a ta aby byla označena a opatřena značkou {merque} uvedeného města, pod pokutou 10 pařížských sou, z nichž polovina připadne městu a druhá polovina ohledačům uvedeného řemesla.
+- typ: odstavec
+  de: |-
+    9. Item, que chacun dudit mestier porra faire en icellui toilles, nappes, doubliers, toailles et autrez choses, de telle largueur qu'il sera requis.
+  cs: |-
+    9. Item, aby každý z uvedeného řemesla mohl v tomto řemesle zhotovovat plátna, ubrusy {nappes}, ubrousky {doubliers}, ručníky {toailles} a jiné věci v takové šíři, jaká bude žádána.
+- typ: odstavec
+  de: |-
+    Lesquelles ordonnances ont esté faictes en le voulenté et ou rappel desditz
+  cs: |-
+    Tato nařízení {ordonnances} byla učiněna podle vůle a s výhradou odvolání uvedených
+poznamky:
+- n: 1
+  text: |-
+    Pracovní doba se řídila zvoněním z městské zvonice (*beffroi*): ranní zvon ohlašoval začátek práce, poslední
+    večerní zvon její konec.
+- n: 2
+  text: |-
+    „Le varlet dudit mestier“ zde není pacholek-tovaryš, ale placený sluha řemesla (bratrstva), týž, kdo se v čl. 4
+    nazývá „sergent ou varlet dudit mestier“ a v nařízení pro zedníky „sergent ou clerc du cierge“ – obesílá členy
+    na pohřby a svatby a vybírá poplatky.
+- n: 3
+  text: |-
+    Zákaz se zřejmě týká prodeje plátna a příze, které tkalci zpracovávali na zakázku z materiálu zákazníků; tkalci
+    plátna měli tkát, ne obchodovat.

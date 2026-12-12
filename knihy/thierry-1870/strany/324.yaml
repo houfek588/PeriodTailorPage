@@ -1,0 +1,57 @@
+id: '324'
+list: '324'
+strana: verso
+sken: 339
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    3. Item, que nulz maistre d'icellui mestier ne porra mestre en œuvre aucuns apprentis qui ait demouré avec aultre maistre, jusques ad ce qu'il ait servi son dit maistre l'espace de deux ans contisnuellement.
+  cs: |-
+    3. Item, že žádný mistr {maistre} tohoto řemesla {mestier} nesmí zaměstnávat {mestre en œuvre} učně {apprentis}, který pobýval u jiného mistra, dokud [ten učeň] nesloužil svému řečenému mistrovi po dobu dvou let nepřetržitě.
+- typ: odstavec
+  de: |-
+    4. Item, que les apprentis du dit mestier ne porront estre en la maison de leur maistre plus longue espace que de quinze jours, qu'ilz ne paient premièrement ou facent paier par leurs dits maistres la somme de diz solz au pourffit de la confrairie du dit mestier.
+  cs: |-
+    4. Item, že učni řečeného řemesla nesmějí být v domě svého mistra déle než patnáct dní, aniž by nejprve sami zaplatili nebo prostřednictvím svých řečených mistrů nechali zaplatit částku 10 sou {solz} ve prospěch bratrstva {confrairie} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    5. Item, que nul ne sera receu à passer maistre du dit mestier, qu'il n'ait fait ses apprentissages, ainsy que dessus est dit, passé son chief d'œuvre en la présence des anchiens et nouveaulx maieurs de banière, ausquelz cellui qui voudra estre receu à maistre sera tenu de donner vingt solz ce jour pour leur visitacion, et ce fait les maieurs de banière pour l'année lui assigneront jour de paier son pas qui est et sera de donner soixante solz à tous les maistres du dit mestier, avec la somme de vingt solz qu'i sera tenu de paier pour entretenir la dite confrairie.
+  cs: |-
+    5. Item, že nikdo nebude připuštěn k tomu, aby se stal mistrem {passer maistre} řečeného řemesla, nevyučil-li se {apprentissages}, jak bylo řečeno výše, a neobstál-li se svým mistrovským kusem {chief d'œuvre} za přítomnosti starých i nových starostů korouhve {maieurs de banière}; těm je ten, kdo bude chtít být přijat za mistra, povinen dát ten den 20 sou za jejich prohlídku {visitacion}; a když se tak stane, starostové korouhve pro ten rok mu určí den, kdy má zaplatit svůj přijímací poplatek {pas}[^1], který činí a bude činit 60 sou pro všechny mistry řečeného řemesla, spolu s částkou 20 sou, kterou bude povinen zaplatit na udržování řečeného bratrstva.
+- typ: odstavec
+  de: |-
+    6. Item, quant les filz de maistre vouldront passer pour lever le dit mestier, ilz seront tenus de paier seize solz aux maistres et huit solz à la dite confrairie.
+  cs: |-
+    6. Item, když budou synové mistrů chtít projít [zkouškou] {passer}, aby si zřídili {lever} řečené řemeslo, jsou povinni zaplatit 16 sou mistrům a 8 sou řečenému bratrstvu.
+- typ: odstavec
+  de: |-
+    7. Item, que nulz de ceste ville ou de dehors ne pourront eulx ne leurs femmes fourrer ne lever le dit mestier de fourage, soit en cambre ou ailleurs, que premièrement ilz ne aient passé maistre par devant les dits maieurs de banière, pour scavoir s'ilz sont maistres souffissans pour le dit fourage faire et qu'ilz n'ayent payé les drois de la dite maistrise telz que dessus, sur et à peine de vingt solz d'amende.
+  cs: |-
+    7. Item, že nikdo z tohoto města ani zvenčí nesmí, ani sám, ani jeho manželka, podšívat kožešinou {fourrer} ani si zřídit řečené kožešnické řemeslo {mestier de fourage}, ať v [soukromé] komoře {cambre}, nebo jinde, nestal-li se nejprve mistrem před řečenými starosty korouhve, aby se zjistilo, zda je mistrem způsobilým {souffissans} k řečenému kožešnictví, a nezaplatil-li poplatky {drois} za řečené mistrovské právo {maistrise} ve výši uvedené výše, a to pod pokutou {amende} 20 sou.
+- typ: odstavec
+  de: |-
+    8. Item, que nulz wantiers, soit homme ou femme ou aultre de quelque estat qu'il soit, ne porront achetter ens la dite ville et banlieue quelques peaulx que ce soit pour les revendre, soient de aigneaulx, de sauvechine crues touchant au dit mestier de vayrier, sur peine et amende de vingt solz, à applicquier à la dite ville.
+  cs: |-
+    8. Item, že žádní rukavičkáři {wantiers}, ať muž, či žena, ani nikdo jiný jakéhokoli stavu {estat} nesmějí v řečeném městě a předměstském okrsku {banlieue} kupovat jakékoli kůže {peaulx} k dalšímu prodeji, ať jehněčí {aigneaulx}, nebo surové kůže drobné divoké zvěře {sauvechine crues}[^2], které náležejí k řečenému kožešnickému řemeslu {mestier de vayrier}, pod trestem a pokutou 20 sou, jež připadne řečenému městu.
+- typ: odstavec
+  de: |-
+    9. Item, que nul marchant de dehors ne porra deslier pour vendre en la ditte ville et banlieue d'Abbeville péleterie faite, sans ad ce appeler les eswars du dit mestier et en la présence de eulx ou de deux d'iceulx, lesquelz visiteront les dites marchandises le jour que les dits marchans leur auront fait sçavoir, et se les dits marchans font le contraire, ilz escherront en amende de trente solz, à applicquier les deux pars à la dite ville et le tierch aus dits eswars.
+  cs: |-
+    9. Item, že žádný přespolní kupec {marchant de dehors} nesmí v řečeném městě a předměstském okrsku Abbeville rozbalovat {deslier} k prodeji hotové kožešnické zboží {péleterie faite}, aniž by k tomu přivolal ohledače {eswars} řečeného řemesla, a jinak než v jejich přítomnosti nebo v přítomnosti dvou z nich; ti řečené zboží prohlédnou {visiteront} v den, který jim řečení kupci oznámí; a budou-li řečení kupci jednat opačně, propadnou pokutě 30 sou, z níž dvě třetiny připadnou řečenému městu a třetina {tierch} řečeným ohledačům.
+- typ: odstavec
+  de: |-
+    10. Item, que nul marchant ou vairier de la dite ville et banlieue ne porront deslier fardel, balle ou pacquet où il ait péleterie, cuir et ouvré pour exposer en vente, sans appeler les wardes du dit mestier pour les visiter, sur et à peine de lx solz d'amende, à applicquier comme dessus.
+  cs: |-
+    10. Item, že žádný kupec ani kožešník {vairier} z řečeného města a předměstského okrsku nesmí rozbalit uzel {fardel}, žok ani balík, v němž je kožešnické zboží {péleterie}, kůže a výrobky[^3], aby je vystavil na prodej, aniž by přivolal strážce {wardes} řečeného řemesla, aby je prohlédli, pod pokutou 60 sou, jež se rozdělí jako výše.
+poznamky:
+- n: 1
+  text: |-
+    Pas – doslova „krok, průchod“; zde poplatek spojený s „passer maistre“ (projít, stát se mistrem). Podle editorova komentáře ([[323|s. 323]]) šlo o 60 sou na hostinu mistrů.
+- n: 2
+  text: |-
+    Wantiers je pikardská podoba slova gantiers (rukavičkáři), jak ji vykládá i editor v komentáři. Sauvechine (sauvagine) – kůže a kožešiny drobné divoké zvěře (lišek, kun, tchořů, zajíců ap.); crues = surové, dosud nevydělané. Výčet „de aigneaulx, de sauvechine“ je v tisku bez spojky.
+- n: 3
+  text: |-
+    V tisku „péleterie, cuir et ouvré“ (kožešiny, kůže a zpracované [zboží]); snad zkomolené z „cuir cru et ouvré“ (surová i zpracovaná kůže). Překládáme podle smyslu.

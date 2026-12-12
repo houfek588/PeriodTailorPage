@@ -1,0 +1,39 @@
+id: '053'
+list: '053'
+strana: recto
+sken: 68
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    La même peine est édictée contre les fileurs ou fileuses qui useraient de cet instrument. L'autorité municipale avait-elle pour but de propager l'emploi de quelque procédé mécanique récemment découvert, ou voulait-elle assurer aux matières premières une qualité supérieure par l'usage du fuseau à main? C'est ce qu'il est impossible de décider, d'après la teneur, trop peu explicite, de l'acte; cependant on s'explique difficilement comment, en s'en tenant au fuseau à main, on aurait pu suffire aux besoins de la fabrique d'Abbeville, très-considérable au xiiiᵉ siècle.
+  cs: |-
+    Stejný trest se stanoví pro přadláky a přadleny {fileurs ou fileuses}, kteří by tento nástroj používali. Chtěla městská vrchnost rozšířit užívání nějakého nedávno vynalezeného mechanického postupu, nebo chtěla používáním ručního vřetena {fuseau à main} zajistit surovinám lepší jakost? To nelze z příliš málo výmluvného znění listiny rozhodnout; těžko si však vysvětlit, jak by při setrvání u ručního vřetena bylo možné stačit potřebám abbevillské výroby {fabrique}, která byla ve 13. století velmi značná.
+- typ: odstavec
+  de: '1288.'
+  cs: '1288.'
+- typ: odstavec
+  de: |-
+    En l'an de grace m cc quatre vins et wit... il fut accordé par eskevins viés et nouviax ke li telier ne poiront d'ore en avant tistre fils qui soit filés à rouet, et que nus drapiers ne drapière ne faichent filer à rouet, et que nus ne nule ne filent d'ore en avant à rouet; et se li teliers estoit atains qui tesist fil qui fust filés à rouet, li teliers seroit à x sous sans riens pardouner, li drapiers qui aroit le fil délivré au telier seroit à x sous, et le femme qui aroit le fil filé seroit aussi à x sous et sans riens pardouner.
+  cs: |-
+    Léta Páně 1288 … usnesli se staří a noví konšelé {eskevins viés et nouviax}, že tkalci {telier}[^1] napříště nesmějí tkát přízi {fils}, která by byla předena na kolovratu {rouet}, že žádný soukeník ani soukenice {drapiers ne drapière} nesmějí dávat příst na kolovratu a že napříště nikdo, muž ani žena, nesmí na kolovratu příst. A kdyby byl tkadlec přistižen {atains}, že tká přízi předenou na kolovratu, zaplatí tkadlec 10 sou bez jakéhokoli prominutí, soukeník, který tkadlci přízi vydal, 10 sou a žena, která přízi upředla, rovněž 10 sou, a to bez jakéhokoli prominutí.
+- typ: odstavec
+  de: |-
+    Bibl. imp. collect. de Dom Grenier, vol. 91 (viiiᵉ paq. nº 5), fol. 144 vº.
+  cs: |-
+    Bibl. imp. collect. de Dom Grenier, vol. 91 (viiiᵉ paq. nº 5), fol. 144 vº.[^2]
+poznamky:
+- n: 1
+  text: |-
+    *Telier* (pikardsky, = tisserand) – editor v komentáři na [[052|s. 52]] vykládá jako „tisserands de toile“
+    (tkalci plátna). Z textu (soukeník vydává tkadlci přízi) však plyne, že jde o tkalce vůbec, včetně tkalců sukna;
+    v listině proto překládám neutrálně „tkadlec“ (stejně v listinách z let 1300 a 1302–1303, kde *telier* tká sukno).
+    Glosářové *tellier* = tkadlec plátna se týká amienských „telliers de toilles“ 15. století. Částka „x sous“ je
+    pokuta (*seroit à x sous* = propadne 10 sou).
+    Tři tečky za „wit“ jsou v tisku (vynechávka editora).
+- n: 2
+  text: |-
+    Od nadpisu kusu XXIX (Fragment d'un procès-verbal de torture, 1289) níže strana obsahuje jiný kus, který se
+    nepřepisuje.

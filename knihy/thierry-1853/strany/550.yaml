@@ -1,0 +1,45 @@
+id: '550'
+list: '550'
+strana: verso
+sken: 634
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    enjoinct que doresenavant les quatre eswars dudict mestier yront visiter les ouvroirs, maisons et marchandise d'icelluy mestier, et empescher les faultes trouvées, lesquelles ne autrement ilz ne porront despescher, sans appeller les maistres et gardes dudict mestier ou l'un d'eulx, et de ce eulx retirer par devers nous et pour au surplus, parties ouies, corriger lesdictes faultes et abus et les condempner et absouldre selon l'exigence des cas, en enssuivant le contenu desdictes ordonnances.
+  cs: |-
+    ukládá, aby napříště čtyři ohledači {eswars} uvedeného řemesla {mestier} chodili prohlížet dílny {ouvroirs}, domy a zboží {marchandise} tohoto řemesla a zadržovali zjištěné vady {faultes}, které však ani jinak nesmějí vyřizovat bez přizvání mistrů {maistres} a strážců {gardes} uvedeného řemesla nebo jednoho z nich; a s tím se mají obrátit na nás, abychom pak, po vyslechnutí stran, uvedené vady a zlořády napravili a [provinilce] odsoudili nebo osvobodili podle toho, jak budou případy vyžadovat, v souladu s obsahem uvedených nařízení {ordonnances}.
+- typ: odstavec
+  de: |-
+    33. Item, et oultre pour donner ordre que les ouvriers soient souffissamment visitez par lesdicts eswars, en quoy il convient dilligentement entendre, pour la grande multitude des maistres qu'il y a en ladicte ville, est ordonné que lesdits eswars iront trois fois la sepmaine férer par lesdicts ouvroirs, sans ce qu'ilz soient tenus ne constrains arrester esdicts ouvroirs, sinon autant qu'ilz mecteroient à férer, à visiter, et que, en faulte de les contenter de leurs droix à ceste cause deubz, ilz s'en puissent aller parfaire leur tour, ouquel cas ceulx qui ainsy les feroient attendre seront constrainctz actendre jusques à ung aultre jour, sans pour ce mectre sus leurs satins, estadines ou saies, sur paine de vingt solz parisis, à applicquer comme dessus.
+  cs: |-
+    33. Item, a dále, aby se zjednal pořádek v tom, aby řemeslníci {ouvriers} byli uvedenými ohledači dostatečně prohlíženi {visitez}, čemuž je třeba pro velký počet mistrů, kteří v uvedeném městě jsou, pilně dbát, nařizuje se, že uvedení ohledači budou třikrát týdně obcházet uvedené dílny a pečetit {férer}[^1], aniž by byli povinni nebo nuceni se v uvedených dílnách zdržovat déle, než kolik jim zabere pečetění a prohlídka; a nebudou-li uspokojeni poplatky {droix}, které jim za to náležejí, smějí odejít a dokončit svou obchůzku {tour}. V takovém případě budou ti, kdo je takto nechali čekat, nuceni počkat až do jiného dne, a nesmějí proto mezitím své atlasy {satins}, estadiny {estadines} nebo saie {saies} uvádět do prodeje {mectre sus}[^2]; pod pokutou {amende} 20 pařížských sou {solz parisis}, jež se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    Lesquelz poins et articles cy-dessus déclarés nous ausdicts supplians avons ordonné tenir et entretenir et iceulx estre mis et joincts avec lesdicts briefz dudict mestier de saieteur, et ce du tout en nostre volenté et rappel. En tesmoing de ce, nous avons mis nostre seel aux causes à ces lectres, données à Amiens, en nostredict eschevinage, le xixᵉ jour de janvier l'an mil cinq cens et dix.
+  cs: |-
+    Tyto výše uvedené body a články {articles} jsme uvedeným prosebníkům {supplians} nařídili zachovávat a dodržovat a nařídili jsme, aby byly připojeny a přičleněny k uvedeným řádům {briefz} uvedeného sajetářského řemesla {mestier de saieteur}, a to vše podle naší vůle a s výhradou odvolání. Na svědectví toho jsme k této listině {lectres} připojili naši soudní pečeť {seel aux causes}. Dáno v Amiens, v našem uvedeném konšelstvu {eschevinage}, 19. dne měsíce ledna léta 1510[^3].
+- typ: odstavec
+  de: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts des corporations coté N, fol. 228 v° à 236 v°.
+  cs: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts des corporations coté N, fol. 228 v° à 236 v°.[^4]
+poznamky:
+- n: 1
+  text: |-
+    *Férer* – označovat železným razidlem (*fer*), tj. pečetit zboží na stavu či v dílně; za to ohledačům náležel
+    poplatek (*droix*).
+- n: 2
+  text: |-
+    *Mectre sus* – doslova „dát nahoru, vystavit“; patrně „uvést do prodeje“ (nebo „vystavit k ohledání“). Výklad
+    není zcela jistý; smysl je, že kdo ohledače nezaplatil, musí s neopečetěným zbožím čekat na další obchůzku.
+- n: 3
+  text: |-
+    Rok 1510 je počítán podle tehdejšího zvyku od Velikonoc; podle dnešního počítání jde o 19. leden 1511, jak datum
+    uvádí editor (viz [[542|s. 542]]).
+- n: 4
+  text: |-
+    Písmeno, jímž je registr označen, je v tisku malá kapitálka, na skenu špatně čitelná; čteno „N“ ve shodě
+    s ostatními odkazy na registr *aux brefs et statuts* v této edici.

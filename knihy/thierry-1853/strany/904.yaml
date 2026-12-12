@@ -1,0 +1,46 @@
+id: '904'
+list: '904'
+strana: verso
+sken: 988
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et ils s'adressèrent à cet effet aux magistrats municipaux. Ceux-ci rendirent, le 13 mars 1578, l'ordonnance qu'on va lire.
+  cs: |-
+    a obrátili se proto na městské úřady. Ty vydaly 13. března 1578 nařízení {ordonnance}, které následuje.
+- typ: odstavec
+  de: |-
+    Entre autres dispositions, cette ordonnance porte que les sayéteurs présenteront aux membres de l'échevinage une liste de quarante maîtres, d'une habileté et d'une probité reconnues, et qui ne seront ni marchands, ni courtiers, ni facteurs, ni associés des marchands. L'échevinage en choisira vingt, qui, sous le nom de vingtaine, auront la police du métier et visiteront les ateliers de tissage, le marché au fil, les moulins et maisons des foulons, teinturiers, calendreurs, etc., et seront rééligibles chaque année. — Les six eswards ferreurs, précédemment pourvus à titre d'office, sont supprimés, et leurs fonctions attribuées à ceux de la vingtaine, qui devront, au nombre de neuf au moins, se rendre chaque jour à la halle, et y examiner et y sceller les marchandises prêtes à être mises en vente. — Les eswards de la vingtaine, reconnus coupables de malversation, ou qui marqueront comme bonnes et loyales des marchandises défectueuses, seront punis, la première fois, d'une amende de deux écus; la seconde fois, d'une amende de dix écus et d'une suspension de trois mois dans l'exercice de leur charge; la troisième fois, d'une amende de trente écus, avec privation complète de leur office.
+  cs: |-
+    Toto nařízení mimo jiné stanoví, že sajetáři {sayéteurs} předloží členům konšelstva {échevinage} seznam čtyřiceti mistrů {maîtres} uznávané zručnosti a poctivosti, kteří nebudou kupci, dohodci {courtiers}, faktory {facteurs} ani společníky kupců. Konšelstvo z nich vybere dvacet, kteří pod jménem „dvacítka“ {vingtaine} budou mít dozor nad řemeslem {métier}, budou prohlížet tkalcovské dílny, trh s přízí {marché au fil}, mlýny a domy valchářů {foulons}, barvířů {teinturiers}, kalandrářů {calendreurs} atd. a budou moci být každý rok znovu zvoleni. – Šest ohledačů-plombovačů {eswards ferreurs}, kteří byli dosud ustanovováni jako držitelé úřadu {office}, se ruší a jejich povinnosti přecházejí na členy dvacítky; ti se musejí v počtu nejméně devíti dostavit každý den do tržnice {halle} a tam prohlédnout a zapečetit zboží připravené k prodeji. – Ohledači {eswards} z dvacítky, kteří budou uznáni vinnými z nepoctivosti nebo kteří označí vadné zboží za dobré a řádné, budou potrestáni poprvé pokutou {amende} dvou écu {écus}, podruhé pokutou deseti écu a pozastavením výkonu úřadu na tři měsíce, potřetí pokutou třiceti écu a úplnou ztrátou úřadu.[^1]
+- typ: odstavec
+  de: |-
+    1578. 13 mars.
+  cs: |-
+    1578, 13. března.
+- typ: odstavec
+  de: |-
+    De par les maieur, prévost et eschevins de la ville et cité d'Amyens.
+  cs: |-
+    Jménem starosty {maieur}, prévôta {prévost} a konšelů {eschevins} města a obce Amiens.
+- typ: odstavec
+  de: |-
+    Veues en nostre eschevinaige les remonstrances à nous faictes en nostre hostel commun par plusieurs maistres saieteurs de laditte ville, à ce qu'il nous pleust, comme ayans soubz le roy le gouvernement et superintendance de la police d'icelle ville, pourveoir au reiglement dudit estat en plusieurs poinctz et articles au long desduictz esdites remonstrances, l'advis donné sur icelles par les marchans de la saieterye d'icelle ville, les responces des esgardz ferreurs en blanc sur l'estille, esgardz sur le foullaige, esgardz sur le guelde, et par les esgardz sur les halles en noir desdites pièces de saieterye, celles des maistres tisserans, foullons, pareurs de draps et saieteurs drapans, ensemble le réquisitoire et conclusions dudit procureur fiscal, ausquelz de nostre ordonnance le tout a esté convenue [?]; veue aussi la requeste à nous présentée par lesdits esgardz en blanc et en noir de ladite saieterye le xiiᵉ jour de décembre dernier, et les responces données à icelles par lesdits marchans et maîtres saieteurs, avec la conclusion dudit procureur fiscal, lequel en a eu communicacion;
+  cs: |-
+    Když jsme v našem konšelstvu {eschevinaige} vzali na vědomí podání {remonstrances}, která nám v naší radnici {hostel commun} učinilo několik mistrů {maistres} sajetářů {saieteurs} řečeného města, abychom ráčili jakožto ti, kdo pod králem mají správu a vrchní dozor nad pořádkem {police} tohoto města, upravit řád {reiglement} řečeného řemesla {estat} v mnoha bodech a článcích {articles} obšírně vyložených v řečených podáních; dále dobrozdání, které k nim podali kupci se sajetářským zbožím {saieterye} tohoto města; odpovědi ohledačů-plombovačů na bílo při stavu {esgardz ferreurs en blanc sur l'estille}, ohledačů valchování {foullaige}, ohledačů borytu {guelde} a ohledačů na černo v tržnicích {esgardz sur les halles en noir}[^2] u řečených kusů sajetářského zboží; odpovědi mistrů tkalců {tisserans}, valchářů {foullons}, úpravců sukna {pareurs de draps} a soukenických sajetářů {saieteurs drapans}[^3]; spolu s návrhem a závěry řečeného fiskálního prokurátora {procureur fiscal}[^4], jemuž bylo z našeho nařízení vše předloženo [?]; když jsme dále vzali na vědomí žádost, kterou nám řečení ohledači na bílo a na černo řečeného sajetářského zboží předložili 12. dne loňského prosince, a odpovědi, které na ni dali řečení kupci a mistři sajetáři, se závěrem řečeného fiskálního prokurátora, jemuž byla [věc] sdělena;
+poznamky:
+- n: 1
+  text: |-
+    Editor ve shrnutí uvádí za třetí provinění pokutu třiceti écu, text nařízení (s. 907) však stanoví „vingt escus d'amande“, tj. dvacet écu.
+- n: 2
+  text: |-
+    *En blanc* („na bílo“) se týká surového, dosud nebarveného zboží, které se ohledávalo a plombovalo přímo na tkalcovském stavu (*estille*) a při měření; *en noir* („na černo“) zboží již obarveného (na černo či jinou barvu) a upraveného, které procházelo poslední prohlídkou v tržnici před prodejem. *Ferreur* (od *ferrer*, opatřit železem, tj. plombou vyraženou pečetidlem) je ohledač, který zboží plomboval. *Guelde* (*guède*, *waide*) je boryt, rostlinné modré barvivo, ohledači borytu dohlíželi na barvení.
+- n: 3
+  text: |-
+    *Saieteurs drapans* – sajetáři, kteří vyráběli i suknu podobné (valchované) látky; jejich stanovy z roku 1570 jsou v této edici jako kus CCLXXV.
+- n: 4
+  text: |-
+    *Procureur fiscal* – prokurátor zastupující u městského soudu zájmy obce (města jako vrchnosti). Tisk uvádí „dudit procureur fiscal“, ačkoli předtím zmíněn není – nařízení je otištěno patrně jen ve výňatku. Otazník v hranaté závorce („convenue [?]“) je editorův: čtení i smysl slova jsou nejisté, nejspíš má jít o *communiqué* (sděleno, předloženo).

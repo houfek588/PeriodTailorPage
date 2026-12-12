@@ -24,6 +24,11 @@ hesla:
   - \banaskot\w*
   pozn: |-
     Anascote – lehká keprová vlněná tkanina (z Hondschoote ve Flandrech), na řeholní oděvy.
+- id: apreter
+  cs: apretér
+  kategorie: remeslo
+  pozn: |-
+    Conreur (conroieur, conreteur) – řemeslník, který surové látky (saie) upravoval: praní, barvení v borytové vodě, napínání a lisování.
 - id: aragonie
   cs: Aragonie
   kategorie: mista
@@ -80,6 +85,10 @@ hesla:
   cs: bâtonnier
   kategorie: remeslo
   pozn: Bâtonnier – nositel hole bratrstva (baston), obvykle jeho představený.
+- id: bavlna
+  cs: bavlna
+  kategorie: latky
+  pozn: Coton – bavlna, zde hlavně jako vycpávka kabátců.
 - id: bazin
   cs: bazin
   kategorie: latky
@@ -113,6 +122,11 @@ hesla:
   cs: boky
   kategorie: dily
   pozn: Cadera – boky; u sukní „ancho de cadera“ = šíře v bocích.
+- id: boryt
+  cs: boryt (guède)
+  kategorie: latky
+  pozn: |-
+    Guède (waide, guelde) – boryt barvířský, rostlina dávající modré barvivo; v Amiens významný obchod.
 - id: boucassin
   cs: boucassin (druh bukramu)
   kategorie: latky
@@ -127,6 +141,10 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Confrérie – náboženské bratrstvo řemesla s patronem, kaplí a pokladnou.
+- id: brunet
+  cs: brunet (tmavé sukno)
+  kategorie: latky
+  pozn: Brunette, burnette – jemné tmavé (hnědé až černé) sukno.
 - id: brusic-nuzek
   cs: brusič postřihačských nůžek
   kategorie: remeslo
@@ -177,6 +195,20 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Bonnetier – výrobce pletených a valchovaných čepic, později i punčoch a pleteného zboží.
+- id: cepicarstvi
+  cs: čepičářství
+  kategorie: remeslo
+  pozn: |-
+    Bonneterie – čepičářské řemeslo a zboží (čepice, kukly, punčošky, palčáky).
+- id: cepice
+  cs: čepice
+  kategorie: odevy
+  pozn: Bonnet – (pletená, valchovaná) čepice; coiffe = čepec.
+- id: cervec
+  cs: červec (graine)
+  kategorie: latky
+  pozn: |-
+    Graine – červec (kermes), drahé červené barvivo ze sušených samiček červce; drap de pure graine = sukno barvené jen červcem, demi-graine = barvené zčásti červcem; taková sukna dostávala zvláštní pečeť.
 - id: cesac
   cs: česač (sukna)
   kategorie: remeslo
@@ -196,6 +228,11 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Carde – deska s koženým potahem a drátěnými zuby k česání (mykání) vlny; carderie = výroba česel (Rouen 1397).
+- id: chomac
+  cs: chomáč (česané vlny)
+  kategorie: latky
+  pozn: |-
+    Houppe – chomáč vyčesané dlouhé vlny připravený k předení sajetové příze.
 - id: cipy
   cs: cípy
   kategorie: dily
@@ -225,6 +262,10 @@ hesla:
   cs: čtvrt (vary)
   kategorie: miry
   pozn: 'Quarta – čtvrtina vary = dlaň (12 prstů); pozor: quarto = díl oděvu.'
+- id: ctvrtka-lokte
+  cs: čtvrtka (lokte)
+  kategorie: miry
+  pozn: Quartier – čtvrtina lokte, míra šíře látky.
 - id: cupanina
   cs: cupanina (vycpávková srst)
   kategorie: latky
@@ -288,6 +329,11 @@ hesla:
   kategorie: dily
   pozn: |-
     Recaudos – drobné díly (podšívkové kousky, poutka, lemy) vycházející ze zbytků látky.
+- id: dvacitka
+  cs: dvacítka
+  kategorie: osoby
+  pozn: |-
+    Vingtaine – sbor dvaceti mistrů sajetářského řemesla v Amiens (od 1576), volený k správě řemesla.
 - id: dvanactina
   cs: dvanáctina
   kategorie: miry
@@ -300,6 +346,10 @@ hesla:
 - id: edikt
   cs: edikt
   kategorie: remeslo
+- id: estadina
+  cs: estadina
+  kategorie: latky
+  pozn: Estadine (estade) – lehká sajetářská látka.
 - id: etamin
   cs: etamín
   kategorie: latky
@@ -309,6 +359,11 @@ hesla:
 - id: filozel
   cs: filozel (floretové hedvábí)
   kategorie: latky
+- id: fiskalni-prokurator
+  cs: fiskální prokurátor
+  kategorie: osoby
+  pozn: |-
+    Procureur fiscal – městský (vrchnostenský) žalobce, který hájil zájmy města a dohlížel na dodržování nařízení.
 - id: floret
   cs: floret (hedvábný odpad)
   kategorie: latky
@@ -402,6 +457,10 @@ hesla:
 - id: hrube-sukno
   cs: hrubé sukno (sayal)
   kategorie: latky
+- id: iluminator
+  cs: iluminátor
+  kategorie: remeslo
+  pozn: Enlumineur – malíř miniatur a výzdoby rukopisů.
 - id: jaka
   cs: jaka
   kategorie: odevy
@@ -449,11 +508,26 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Gipponnier – výrobce jupek (gipon, jupon), krátkých přiléhavých vycpávaných kabátců 14. stol.; v Troyes 1400 spolu se šiči a kabátcáři.
+- id: jurade
+  cs: jurade
+  kategorie: remeslo
+  pozn: |-
+    Jurade (jurada) – městská rada Bordeaux (podstarosta, prévôt a jurátové); „tenir jurada“ = zasedat jako rada.
+- id: jurat
+  cs: jurát (Bordeaux)
+  kategorie: osoby
+  pozn: |-
+    Jurat (juratz) – člen jurade, městské rady Bordeaux a dalších gaskonských měst.
 - id: justaucorps
   cs: justaucorps
   kategorie: odevy
   pozn: |-
     Justaucorps – přiléhavý mužský kabát po kolena se šosy, kapsami s patkami a manžetami; hlavní díl úplného obleku (habit complet) 17.–18. stol. V češtině ponecháno (skloňuje se: justaucorpsu).
+- id: kabatcarstvi
+  cs: kabátcářství
+  kategorie: remeslo
+  pozn: |-
+    Pourpointerie, prepointerie – řemeslo kabátcářů, šijících vycpávané kabátce (pourpoints).
 - id: kabatec
   cs: kabátec
   kategorie: odevy
@@ -477,6 +551,10 @@ hesla:
   cs: kabátek (sayuelo)
   kategorie: odevy
   pozn: Sayuelo – ženský (dívčí) kabátek k šatům.
+- id: kalandrar
+  cs: kalandrář
+  kategorie: remeslo
+  pozn: Calendreur – řemeslník, který látky lisoval a hladil na kalandru.
 - id: kalandrovany
   cs: kalandrovaný (hlazený)
   kategorie: latky
@@ -599,6 +677,10 @@ hesla:
   cs: podpažní klínek
   kategorie: dily
   pozn: Gousset – klínek v podpaží (u kalhot i kapsička na hodinky).
+- id: klobouk
+  cs: klobouk
+  kategorie: odevy
+  pozn: Chapeau – klobouk (plstěný nebo z látky).
 - id: klobucnik
   cs: kloboučník
   kategorie: remeslo
@@ -631,6 +713,11 @@ hesla:
   cs: konšel
   kategorie: remeslo
   pozn: Eschevin – člen městské rady; v bratrstvech i jeho správce.
+- id: konselstvo
+  cs: konšelstvo (échevinage)
+  kategorie: remeslo
+  pozn: |-
+    Échevinage – sbor starosty a konšelů, městská rada, která v Amiens vydávala nařízení a řády řemeslům a soudila jejich přestupky.
 - id: kontrapecet
   cs: kontrapečeť
   kategorie: remeslo
@@ -692,6 +779,10 @@ hesla:
 - id: krame
   cs: kramářské zboží
   kategorie: remeslo
+- id: kratka-jaka
+  cs: krátká jaka (jaquette)
+  kategorie: odevy
+  pozn: Jaquette – kratší vycpávaná jaka, svrchní mužský kabátec.
 - id: kratka-vesta
   cs: krátká vesta (veston)
   kategorie: odevy
@@ -719,12 +810,22 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Carreau – těžká železná krejčovská žehlička, na jednom konci hranatá, na druhém do špičky.
+- id: krejcovstvi
+  cs: krejčovství
+  kategorie: remeslo
+  pozn: |-
+    Taillenderie (tailleurerie) – krejčovské řemeslo, v Poitiers a La Rochelle 15. stol. spojené s kabátcářstvím.
 - id: krizovy-steh
   cs: křížový steh
   kategorie: strih
 - id: kukla
   cs: kukla
   kategorie: odevy
+- id: kuklar
+  cs: kuklář (aumussier)
+  kategorie: remeslo
+  pozn: |-
+    Aumussier, aumuchier – výrobce kukel (aumusses), v Abbeville v jednom řemesle s čepičáři.
 - id: kus-odevu
   cs: kus oděvu
   kategorie: odevy
@@ -776,6 +877,11 @@ hesla:
   kategorie: mista
   hledat:
   - \bmadrid\w*
+- id: malir
+  cs: malíř
+  kategorie: remeslo
+  pozn: |-
+    Peintre – malíř (obrazů, polychromie soch, korouhví); v Abbeville v jednom cechu s řezbáři obrazů, sklenáři, vyšívači, tapiséry a iluminátory.
 - id: manteo
   cs: plášť (manteo)
   kategorie: odevy
@@ -809,9 +915,31 @@ hesla:
 - id: matrace
   cs: matrace
   kategorie: dily
+- id: mereni-loktem
+  cs: měření loktem
+  kategorie: miry
+  pozn: Aulnaige – úřední měření látek loktem a poplatek za ně.
+- id: meric
+  cs: měřič (loktem)
+  kategorie: remeslo
+  pozn: Aulneur – přísežný městský měřič látek.
+- id: merka
+  cs: měrka (šíře)
+  kategorie: miry
+  pozn: Jaulge – úřední měrka (šablona) šíře látky.
 - id: mesec
   cs: měšec
   kategorie: dily
+- id: mestan
+  cs: měšťan
+  kategorie: osoby
+  pozn: |-
+    Bourgeois (borgues) – měšťan, obyvatel města s měšťanským právem; borguesia = měšťanské právo.
+- id: mesto-s-vlastnim-pravem
+  cs: město s vlastním právem
+  kategorie: mista
+  pozn: |-
+    Ville de loi – město se samosprávou a vlastním soudem (loi), jehož řemeslníci se uznávali za řádně vyučené.
 - id: mincovni-dvur
   cs: mincovní dvůr (soud)
   kategorie: remeslo
@@ -967,6 +1095,11 @@ hesla:
 - id: obsivka
   cs: obšívka (zdobení)
   kategorie: dily
+- id: ocejchovat
+  cs: ocejchovat (flatrir)
+  kategorie: remeslo
+  pozn: |-
+    Flatrir – vypálit nebo vyrazit na vadné zboží značku (cejch) jako trest.
 - id: ocko
   cs: očko
   kategorie: dily
@@ -985,6 +1118,11 @@ hesla:
   - \bodstřiž\w*
   pozn: |-
     Despuntadura – odstřižený roh či konec látky, z něhož ještě vychází menší díl (často límec).
+- id: odvetvi
+  cs: odvětví (stil)
+  kategorie: remeslo
+  pozn: |-
+    Stil (stille) – odvětví v rámci společného cechu (např. malíři, vyšívači, tapiséři v Abbeville).
 - id: ohledac
   cs: ohledač (cechovní)
   kategorie: remeslo
@@ -1032,6 +1170,11 @@ hesla:
   kategorie: dily
   pozn: |-
     Culotte à pont – kalhoty s přední padací klapkou (most) místo rozparku.
+- id: palcak
+  cs: palčák
+  kategorie: odevy
+  pozn: |-
+    Mitaine – palčák, rukavice bez oddělených prstů (pletená nebo šitá z látky).
 - id: palcakar
   cs: palčákář
   kategorie: remeslo
@@ -1066,6 +1209,16 @@ hesla:
   kategorie: dily
   pozn: |-
     Patte – patka (klopna) zakrývající otvor kapsy; u kalhot i zapínací lišta (culotte à patte).
+- id: pecet
+  cs: pečeť
+  kategorie: remeslo
+  pozn: |-
+    Sceau (seel, seau) – pečeť, zde zejména olověná pečeť přitištěná na zkontrolované sukno či saie.
+- id: pecetidlo
+  cs: pečetidlo
+  kategorie: remeslo
+  pozn: |-
+    Fer – železné pečetidlo (razidlo), jímž ohledači nebo přísežní tiskli pečeť na olověnou plombu; v Amiens fer des jurés a fer des eswards, s písmenem ročníku.
 - id: peleriinka
   cs: pelerínka
   kategorie: dily
@@ -1085,6 +1238,11 @@ hesla:
 - id: pisar
   cs: písař
   kategorie: osoby
+- id: pitne
+  cs: pitné (vinaige)
+  kategorie: remeslo
+  pozn: |-
+    Vinaige, boissons – výdaj na víno a pitku, kterou nový mistr nebo řemeslník platil při přijetí; v Rouenu 1460 přeměněn na příspěvek bratrstvu.
 - id: plast
   cs: plášť
   kategorie: odevy
@@ -1098,11 +1256,20 @@ hesla:
   kategorie: odevy
   hledat:
   - \bpláštík\w*
+- id: platenec
+  cs: plátenec (linger)
+  kategorie: osoby
+  pozn: Linger – obchodník s plátnem a prádlem.
 - id: platno
   cs: plátno
   kategorie: latky
   hledat:
   - \bplátn\w*
+- id: plomba
+  cs: olověná plomba
+  kategorie: remeslo
+  pozn: |-
+    Plomb (plonc, plont) – olověná plomba připevněná na kus látky, do níž se razila pečeť.
 - id: pluvial
   cs: pluviál
   kategorie: odevy
@@ -1141,6 +1308,21 @@ hesla:
   cs: podšívka
   kategorie: dily
   pozn: Doublure – podšívka; látky na podšívky Garsault vypočítává v kap. III.
+- id: podstarosta
+  cs: podstarosta
+  kategorie: osoby
+  pozn: |-
+    Sous-maire (sotz-mayer) – zástupce starosty, v Bordeaux v době, kdy starostu jmenoval král.
+- id: pohrebni-sukno
+  cs: pohřební sukno
+  kategorie: latky
+  pozn: |-
+    Drap mortuaire (drap des corps) – sukno, jímž bratrstvo řemesla pokrývalo rakev zemřelého člena.
+- id: pokladnicka
+  cs: pokladnička (cechovní)
+  kategorie: remeslo
+  pozn: |-
+    Boîte, boiste – cechovní pokladnička (podpůrná pokladna) pro chudé a staré mistry a tovaryše.
 - id: pokryvka-krku
   cs: pokrývka krku (čabraku)
   kategorie: dily
@@ -1158,6 +1340,16 @@ hesla:
   kategorie: odevy
   hledat:
   - \bpolotalár\w*
+- id: polovicni-mistrovsky-kus
+  cs: poloviční mistrovský kus
+  kategorie: remeslo
+  pozn: |-
+    Demi-chef-d'œuvre – zjednodušený mistrovský kus pro syny mistrů a ty, kdo se přiženili do rodiny mistra.
+- id: polozlato
+  cs: polozlato (or party)
+  kategorie: latky
+  pozn: |-
+    Or party (or parti) – plátkové zlato podložené stříbrem, levnější náhrada ryzího zlata (fin or); stanovy malířů zakazovaly vydávat je za ryzí zlato.
 - id: ponozky
   cs: ponožky (chaussons)
   kategorie: odevy
@@ -1192,6 +1384,11 @@ hesla:
 - id: pracovni-stul
   cs: pracovní stůl (ponk)
   kategorie: remeslo
+- id: pradlak-sukna
+  cs: pradlák (sukna)
+  kategorie: remeslo
+  pozn: |-
+    Laveur – dělník, který při úpravě sukna pere (odmašťuje) tkaninu; v Rouenu jmenován vedle valchářů a postřihačů.
 - id: pradlena
   cs: přadlena, přadlák
   kategorie: osoby
@@ -1204,6 +1401,11 @@ hesla:
 - id: pravo-remesla
   cs: právo řemesla (franchise)
   kategorie: remeslo
+- id: predkladatel
+  cs: předkladatel (žádosti)
+  kategorie: osoby
+  pozn: |-
+    Exposant (exposans) – ten, kdo králi předkládá žádost (vedle supplians = prosebníci); v listinách „lesdits exposans“.
 - id: predmesti
   cs: předměstí
   kategorie: mista
@@ -1287,6 +1489,10 @@ hesla:
 - id: prohlidka
   cs: prohlídka
   kategorie: remeslo
+- id: prosebnik
+  cs: prosebník
+  kategorie: osoby
+  pozn: Supplians – předkladatelé žádosti (supliky) konšelstvu nebo králi.
 - id: prosivac-prikryvek
   cs: prošívač přikrývek
   kategorie: remeslo
@@ -1322,12 +1528,22 @@ hesla:
   kategorie: strih
   hledat:
   - \bprým\w*
+- id: pulsukno
+  cs: půlsukno
+  kategorie: latky
+  pozn: |-
+    Demi-drap – sukno poloviční délky (a s polovičním množstvím útku) proti velkému suknu (grand drap); v Montivilliers stanovy určovaly pro oba druhy libry vlny na útek a počet nití osnovy.
 - id: punchochar
   cs: punčochář (na stávku)
   kategorie: remeslo
 - id: puncochy
   cs: punčochy
   kategorie: odevy
+- id: puncosky
+  cs: punčošky (cauchettes)
+  kategorie: odevy
+  pozn: |-
+    Cauchettes, chaussettes – krátké pletené nebo šité punčochy, výrobek čepičářů.
 - id: rad
   cs: řád (předpis)
   kategorie: remeslo
@@ -1335,6 +1551,10 @@ hesla:
   cs: radní (veinticuatro)
   kategorie: remeslo
   pozn: Veinticuatro – radní městské rady v Andalusii (Sevilla, Córdoba…).
+- id: radnice
+  cs: radnice
+  kategorie: mista
+  pozn: Hostel commun (hôtel de ville) – radnice.
 - id: ramenni-dilek
   cs: ramenní dílek
   kategorie: dily
@@ -1376,6 +1596,10 @@ hesla:
   - \brazidl\w*
   pozn: |-
     Poinçon – razidlo mistra nebo cechu, kterým se značilo zboží; také otisk (punc).
+- id: real
+  cs: reál (mince)
+  kategorie: miry
+  pozn: Réal (royal) – zlatá francouzská mince 14.–15. století.
 - id: redingot
   cs: redingot
   kategorie: odevy
@@ -1401,6 +1625,11 @@ hesla:
 - id: retizkar
   cs: řetízkář
   kategorie: remeslo
+- id: rezbar-obrazu
+  cs: řezbář obrazů (tailleur d'images)
+  kategorie: remeslo
+  pozn: |-
+    Tailleur d'images – sochař a řezbář soch (ve dřevě i kameni), ne krejčí.
 - id: rimsky-sat
   cs: římský šat
   kategorie: odevy
@@ -1448,10 +1677,35 @@ hesla:
 - id: rysovatko
   cs: rýsovátko
   kategorie: remeslo
+- id: saie
+  cs: saie (látka)
+  kategorie: latky
+  pozn: |-
+    Saie (saye) – lehká, řídce tkaná vlněná látka z česané (sajetové) příze, typické zboží sajetářů v Arrasu a Amiens; v překladu nesklonně, ženského rodu.
 - id: sajeta
   cs: sajeta
   kategorie: latky
   pozn: Sayette – lehká vlněná (česaná) tkanina či příze.
+- id: sajetar
+  cs: sajetář
+  kategorie: remeslo
+  pozn: |-
+    Sayeteur (saieteur) – tkadlec saií a dalších lehkých vlněných látek ze sajetové příze; v Amiens od r. 1480, kdy sem přesídlili sajetáři z Arrasu.
+- id: sajetar-soukenicky
+  cs: soukenický sajetář
+  kategorie: remeslo
+  pozn: |-
+    Sayeteur drapant – sajetář, který vyráběl i látky soukenického typu (valchované); v Amiens samostatné stanovy 1570.
+- id: sajetarstvi
+  cs: sajetářství
+  kategorie: remeslo
+  pozn: |-
+    Sayeterie – sajetářské řemeslo a jeho zboží (saie, serže, estadiny, atlasy a další lehké vlněné látky).
+- id: sajetova-prize
+  cs: sajetová příze
+  kategorie: latky
+  pozn: |-
+    Fil (fillé) de saiette – jemná příze z česané vlny pro sajetářství; prodávala se na zvláštním trhu (marché au fillé).
 - id: samet
   cs: samet
   kategorie: latky
@@ -1480,9 +1734,18 @@ hesla:
   cs: kabát (sayo)
   kategorie: odevy
   pozn: Sayo – starší volný kabát se šosy, přes jubón.
+- id: sazebnik
+  cs: sazebník (feur)
+  kategorie: remeslo
+  pozn: Feur, fuer – úředně stanovená cena (sazba) zboží.
 - id: sedlar
   cs: sedlář
   kategorie: remeslo
+- id: senesal
+  cs: senešal
+  kategorie: osoby
+  pozn: |-
+    Sénéchal (seneschal) – královský správní a soudní úředník senešalství na jihu a západě Francie (obdoba bailliho na severu).
 - id: serz
   cs: serž
   kategorie: latky
@@ -1518,6 +1781,11 @@ hesla:
   kategorie: odevy
   hledat:
   - \bškapulíř\w*
+- id: sklenar
+  cs: sklenář
+  kategorie: remeslo
+  pozn: |-
+    Verrier – sklenář (malované okenní sklo); plombier verrier = olovář-sklenář, který sklo zasazoval do olova.
 - id: skryty-steh
   cs: skrytý steh
   kategorie: strih
@@ -1528,6 +1796,11 @@ hesla:
 - id: slevac
   cs: slévač
   kategorie: remeslo
+- id: sluha-remesla
+  cs: sluha řemesla
+  kategorie: osoby
+  pozn: |-
+    Varlet du mestier (dudit mestier, de le bonière) – placený sluha řemesla nebo korouhve v Amiens, který obsluhoval bratrstvo, svolával mistry a vybíral poplatky; ne pacholek ve smyslu tovaryše.
 - id: sluzebnik
   cs: služebník (čeledín)
   kategorie: remeslo
@@ -1619,6 +1892,10 @@ hesla:
 - id: spodni-sukne
   cs: spodní sukně
   kategorie: odevy
+- id: spodnicka
+  cs: spodnička (cotillon)
+  kategorie: odevy
+  pozn: Cotillon – ženská spodní sukně, u prostých žen i svrchní sukně.
 - id: spolubratr
   cs: spolubratr
   kategorie: remeslo
@@ -1636,10 +1913,20 @@ hesla:
 - id: stanovy
   cs: stanovy
   kategorie: remeslo
+- id: starinar
+  cs: starinář (viésier)
+  kategorie: osoby
+  pozn: |-
+    Viésier (viesier) – obchodník se starým (obnošeným) oděvem a zbožím, v pikardských stanovách uváděný vedle vetešníka (frepier, flépier); mohl prodávat jen přešité staré věci.
 - id: starosta
   cs: starosta
   kategorie: remeslo
   pozn: Maire – starosta městské obce (commune).
+- id: starosta-korouhve
+  cs: starosta korouhve
+  kategorie: osoby
+  pozn: |-
+    Maieur (maïeur) de bannière – v Abbeville a Amiens volený představený korouhve, tj. sdružení jednoho nebo více řemesel pod společným praporem; s ohledači dohlížel na řemeslo.
 - id: starsi-mistri
   cs: starší (mistři)
   kategorie: remeslo
@@ -1695,6 +1982,11 @@ hesla:
   hledat:
   - \bsukn(o|a|u|em|ech|y)\b
   pozn: Paño – valchované vlněné sukno.
+- id: surove-sukno
+  cs: surové sukno
+  kategorie: latky
+  pozn: |-
+    Drap escru – sukno neupravené (nevalchované, nepostřižené, nebarvené), jak vyšlo ze stavu.
 - id: sutana
   cs: sutana
   kategorie: odevy
@@ -1713,6 +2005,11 @@ hesla:
 - id: svadlena-pradla
   cs: švadlena prádla (plátenice)
   kategorie: remeslo
+- id: svice
+  cs: svíce (cechovní)
+  kategorie: remeslo
+  pozn: |-
+    Cierge (chierge) – cechovní svíce udržovaná řemeslem v kostele; v Amiens zároveň označení bratrstva řemesla a jeho pokladny (maître du cierge = mistr svíce, clerc du cierge = písař svíce).
 - id: svrchni-kabatec
   cs: svrchní kabátec
   kategorie: odevy
@@ -1786,6 +2083,11 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Tapissier sarrasinois – tkadlec vlasových koberců „sarazénského“ (orientálního) typu.
+- id: tkadlec-sukna
+  cs: tkadlec sukna
+  kategorie: remeslo
+  pozn: |-
+    Tisserand de draps – tkadlec soukenných látek, v Amiens samostatné řemeslo vedle tkalců plátna.
 - id: tkadlec-vysokeho-stavu
   cs: tkadlec vysokého stavu
   kategorie: remeslo
@@ -1796,6 +2098,10 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Ouvrier en draps d'or, d'argent et de soie – tkadlec zlatohlavu, stříbrohlavu a hedvábných látek (později velká hedvábnická obec).
+- id: tkalcovsky-stav
+  cs: tkalcovský stav
+  kategorie: strih
+  pozn: Estille (estil) – v Amiens tkalcovský stav sajetářů.
 - id: tkanicar
   cs: tkaničkář (okovávač tkanic)
   kategorie: remeslo
@@ -1847,6 +2153,11 @@ hesla:
 - id: uchazec
   cs: uchazeč (o mistrovství)
   kategorie: remeslo
+- id: uhersky-kabat
+  cs: uherský kabát (hongroise)
+  kategorie: odevy
+  pozn: |-
+    Hongroise – svrchní kabát „po uhersku“ s šňůrováním, módní v 17. století.
 - id: uplny-oblek
   cs: úplný oblek
   kategorie: odevy
@@ -1857,6 +2168,14 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Pareur – úpravce sukna po utkání (praní, valchování, česání); Secousse ho ztotožňuje s valchářem.
+- id: upravene-sukno
+  cs: upravené sukno
+  kategorie: latky
+  pozn: Drap paré – sukno po úpravě (počesání, postřih, lisování).
+- id: upravovat-sukno
+  cs: upravovat (sukno)
+  kategorie: strih
+  pozn: Parer – upravovat sukno po valše (počesat, postřihnout, napnout).
 - id: urad
   cs: úřad (prodejný)
   kategorie: remeslo
@@ -1874,9 +2193,18 @@ hesla:
   kategorie: odevy
   pozn: |-
     Garnacha – dlouhý svrchní šat s volnými rukávy, úřední oděv soudců a právníků (letrados).
+- id: uredni-prokurator
+  cs: úřední prokurátor
+  kategorie: osoby
+  pozn: |-
+    Procureur pour office – městský žalobce, který z úřední povinnosti stíhal přestupky proti nařízením.
 - id: usti-rukavu
   cs: ústí rukávu
   kategorie: dily
+- id: utek
+  cs: útek
+  kategorie: strih
+  pozn: Traime (trame) – příčné nitě tkaniny, protkávané osnovou.
 - id: uvitaci-poplatek
   cs: uvítací poplatek (bienvenue)
   kategorie: remeslo
@@ -1897,6 +2225,10 @@ hesla:
 - id: valchar
   cs: valchář
   kategorie: remeslo
+- id: valchovat
+  cs: valchovat
+  kategorie: strih
+  pozn: Fouler – valchovat (zplstnatit a zhustit sukno ve valše nebo nohama).
 - id: valencie
   cs: Valencie
   kategorie: mista
@@ -1929,11 +2261,26 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Fripier – obchodník s obnošenými šaty a movitostmi; od roku 1784 spojen s krejčími (tailleurs-fripiers).
+- id: vetkana-znacka
+  cs: vetkaná značka (entrebatte)
+  kategorie: remeslo
+  pozn: |-
+    Entrebatte (entrebacte, entrebade) – pruh se znamením mistra, vetkaný na začátku a na konci kusu saie nebo sajety; jeho odstranění bylo trestem vedle odepření pečeti.
 - id: vikomt
   cs: vikomt
   kategorie: remeslo
   pozn: |-
     Vicomte – v Normandii královský úředník pro soudnictví a finance (Rouen).
+- id: vlna
+  cs: vlna
+  kategorie: latky
+  pozn: |-
+    Laine – vlna; v amienských řádech tkalců někdy chybně „laine“ za „lame“ (paprsek), viz poznámky.
+- id: vlneny-odpad
+  cs: vlněný odpad (bourre)
+  kategorie: latky
+  pozn: |-
+    Bourre (boure) u vlny – krátká odpadní vlna a chlupy z postřihu a česání, zakázaná jako výplň a přimíšenina do dobrého zboží; bourre de soie = hedvábný odpad.
 - id: volant
   cs: volant
   kategorie: odevy
@@ -1956,6 +2303,11 @@ hesla:
   kategorie: dily
   pozn: |-
     Loudier – hrubě vycpaná prošívaná přikrývka nebo podložka na lůžko, předchůdce matrace.
+- id: vycpavka
+  cs: vycpávka
+  kategorie: remeslo
+  pozn: |-
+    Emplage (emplir, empliz) – výplň, vycpávka kabátců a jak (bavlna, vlněný odpad, hedvábný odpad).
 - id: vykroj
   cs: výkroj
   kategorie: strih
@@ -1965,6 +2317,11 @@ hesla:
 - id: vyroba-cesel
   cs: výroba česel
   kategorie: remeslo
+- id: vyrobce-chomacu
+  cs: výrobce chomáčů
+  kategorie: remeslo
+  pozn: |-
+    Houppier – výrobce chomáčů (houppes) česané vlny, z nichž se předla sajetová příze; v Amiens stanovy 1496.
 - id: vyrobce-opasku
   cs: výrobce opasků
   kategorie: remeslo
@@ -1972,6 +2329,10 @@ hesla:
   cs: výrobce sypkovin
   kategorie: remeslo
   pozn: Coutier – tkadlec sypkovin (coutil) na peřiny a matrace.
+- id: vysada
+  cs: výsada
+  kategorie: remeslo
+  pozn: Privilège – výsada, privilegium udělené řemeslu nebo městu.
 - id: vysivac
   cs: vyšívač
   kategorie: remeslo
@@ -2016,10 +2377,19 @@ hesla:
   cs: žalud (střapec)
   kategorie: dily
   pozn: Gland – střapec ve tvaru žaludu (prýmkařská ozdoba).
+- id: zapestek
+  cs: zápěstek
+  kategorie: dily
+  pozn: Puignet (poignet) – manžeta, zápěstí rukávu kabátce.
 - id: zapinaci-vsadka
   cs: zapínací vsadka
   kategorie: dily
   pozn: Compère – dva přední dílky šatů zapínané na knoflíky přes živůtek.
+- id: zaplombovat
+  cs: zaplombovat (ferrer)
+  kategorie: remeslo
+  pozn: |-
+    Ferrer (férer) – opatřit kus látky olověnou plombou s pečetí; ferreur = ohledač-plombovač.
 - id: zaposivaci-steh
   cs: zapošívací steh
   kategorie: strih
@@ -2101,6 +2471,15 @@ hesla:
   cs: způsobilý (souffisant)
   kategorie: remeslo
   pozn: Souffisant – schopný, způsobilý (k mistrovství), i dostatečný.
+- id: zvon-remeslniku
+  cs: zvon řemeslníků
+  kategorie: remeslo
+  pozn: |-
+    Cloche aux ouvriers – městský zvon, který ráno a večer ohlašoval začátek a konec pracovní doby.
+- id: zvonice
+  cs: zvonice
+  kategorie: mista
+  pozn: Beffroi – městská věž se zvony; v Amiens u ní trh s přízí.
 - id: zvonovy-zaves
   cs: zvonový závěs
   kategorie: dily

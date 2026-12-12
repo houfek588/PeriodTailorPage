@@ -1,0 +1,46 @@
+id: '788'
+list: '788'
+strana: verso
+sken: 872
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    avant les recevoir, seront tenus voir si elles portent le plomb de l'estille et de les aulner pour congnoistre si elles contiendront l'aulnage susdit, sur peine et amende de quarante solz parisis.
+  cs: |-
+    budou povinni, dříve než je převezmou, zkontrolovat, zda mají plombu {plomb} ze stavu {estille}, a přeměřit je loktem {aulner}, aby zjistili, zda mají výše uvedenou délku {aulnage}, pod trestem a pokutou {amende} čtyřiceti pařížských sou {solz parisis}.
+- typ: odstavec
+  de: |-
+    Sy on présente ausdits pareurs une pièce d'euvre qui soit plus courte que dessus, leur est enjoinct la retenir et nous l'apporter promptement en nostre hostel de ville pour en faire la pugnition, et sera le maistre qui aura ce faict pour la première fois condampné en soixante solz parisis et sa pièce coppée en quatre, et pour la seconde fois en dix livres parisis, sa pièce coppée comme dessus et le mestier à luy interdict ung an entier.
+  cs: |-
+    Předloží-li někdo řečeným úpravcům {pareurs} kus zboží, který je kratší, než je výše uvedeno, přikazuje se jim, aby ho zadrželi a neprodleně nám ho přinesli na naši radnici {hostel de ville}, aby za to byl uložen trest; a mistr {maistre}, který se toho dopustil, bude poprvé odsouzen k šedesáti pařížským sou a jeho kus bude rozstřižen na čtyři díly, podruhé k deseti pařížským librám {livres parisis}, přičemž jeho kus bude rozstřižen jako výše a řemeslo {mestier} mu bude na celý rok zakázáno.
+- typ: odstavec
+  de: |-
+    Sy la pièce qu'on leur présentera n'a le plomb de l'estille, ilz nous en feront pareille advertance pour y pourveoir, et sera l'ouvrier condampné en pareille amende que dessus.
+  cs: |-
+    Nebude-li mít kus, který jim předloží, plombu ze stavu, uvědomí nás o tom stejně, abychom učinili opatření, a řemeslník {ouvrier} bude odsouzen ke stejné pokutě jako výše.
+- typ: odstavec
+  de: |-
+    Et s'ilz trouvent ladite pièce garnie du plomb de l'estille en la longueur dessusdicte, il sera tenu l'acoustrer, fouller et parer partout bien et suffisamment, aussy bien par le milieu que par les lisières, et tant faire qu'ilz la rendent en sa longueur et largeur comme dessus.
+  cs: |-
+    A shledají-li, že řečený kus má plombu ze stavu a výše uvedenou délku, bude [úpravce] povinen ho všude dobře a dostatečně dokončit {acoustrer}, zvalchovat {fouller} a upravit {parer}, stejně tak uprostřed jako na okrajích {lisières}, a postarat se, aby ho vrátili v jeho délce a šířce, jak je výše uvedeno.
+- typ: odstavec
+  de: |-
+    Estant ladicte pièce ainsy foullée et acoustrée, l'ouvrier ne la poulra retirer des mains du pareur ny le pareur la luy rendre, en peine de soixante solz parisis d'amende contre chascun d'eux, que premièrement ledict pareur n'ayt icelle porté ou envoyé aux halles que nous establirons pour ce regard, pour y estre veue, visitée et tirée à la perche par lesdits esgardz, lesquelz pour ce faire seront tenus eulx trouver esdictes halles les jours de mardy, jeudy et samedy de chascune sepmaine, depuis deux heures jusques à quatre heures de relevée, en peine d'amende arbitraire; et s'ilz trouvent ladicte pièce bonne et léalle et des longueur et largeur susdictes, ilz apposeront ung nouveau plomb, portant d'un costé les armoiries de la ville et de l'autre costé ung grand A romain qui signifiera Amyens, pour lequel plomb et visitation ilz porront pareillement prendre deux deniers et non plus, pour chascune pièce, que le pareur sera tenu paier.
+  cs: |-
+    Když je řečený kus takto zvalchován a upraven, nesmí si ho řemeslník vzít z rukou úpravce ani mu ho úpravce vydat, pod pokutou šedesáti pařížských sou pro každého z nich, dokud ho řečený úpravce nejprve neodnese nebo nepošle do tržnice {halles}, kterou k tomu účelu zřídíme, aby ho tam řečení ohledači {esgardz} prohlédli, ohledali a natáhli na tyči {perche};[^1] ti budou povinni k tomu účelu se v řečené tržnici dostavovat každý týden v úterý, ve čtvrtek a v sobotu od dvou do čtyř hodin odpoledne, pod pokutou podle uvážení {amende arbitraire}; a shledají-li řečený kus dobrým a poctivým a odpovídajícím výše uvedené délce a šířce, připojí k němu novou plombu, která bude mít na jedné straně znak města a na druhé straně velké latinské A, jež bude znamenat Amiens; za tuto plombu a prohlídku {visitation} smějí rovněž vzít dva denáry {deniers} za každý kus a nic víc, které je povinen zaplatit úpravce.
+- typ: odstavec
+  de: |-
+    Sy la pièce se trouve par lesdits esgardz plus courte que de vingt aulnes et plus estroicte que d'une aulne pour les baies et sarges façon de Beauvais, et pour celles de la façon d'Orléans plus courte que de vingt aulnes et plus estroictes que de demie-aulne demy-quart, et de la demie-sarge façon de Beauvais à l'équipollent, elles seront couppées en quatre et le pareur condampné en quarante solz parisis d'amende et en l'intérest du maistre à qui appartiendra ladicte pièce qui luy aura icelle baillée en sa longueur de vingt et une aulne et demie pour la plaine pièce et la demie à l'équipollent.
+  cs: |-
+    Shledají-li řečení ohledači, že kus je u bajet {baies} a serží {sarges} beauvaiského typu kratší než dvacet loktů {aulnes} a užší než jeden loket, u serží orléanského typu kratší než dvacet loktů a užší než půl lokte a půl čtvrtky a u beauvaiské půlserže v poměrné míře, budou rozstřiženy na čtyři díly a úpravce odsouzen k pokutě čtyřiceti pařížských sou a k náhradě škody mistrovi, jemuž řečený kus patří a který mu ho předal v délce dvaceti jedna a půl lokte u celého kusu a u půlkusu v poměrné míře.
+- typ: odstavec
+  de: |-
+    Et s'ilz trouvent que ladicte pièce ne soit bonne et léalle et faicte de fillés
+  cs: |-
+    A shledají-li, že řečený kus není dobrý a poctivý a zhotovený ze
+poznamky:
+- n: 1
+  text: Tirée à la perche – sukno se při ohledání přetahovalo přes vodorovnou tyč, aby se v protisvětle ukázaly vady tkaní a úpravy.

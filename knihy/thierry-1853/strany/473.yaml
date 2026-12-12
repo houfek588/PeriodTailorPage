@@ -1,0 +1,44 @@
+id: '473'
+list: '473'
+strana: recto
+sken: 557
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    confrérie, qui en tiendra registre, afin que l'on puisse au besoin vérifier la date de leur entrée en apprentissage (art. 4). Avant les six mois révolus, les apprentis ne pourront quitter leurs maîtres sans le consentement de ceux-ci, à peine de vingt sous d'amende, dont dix seront à la charge des nouveaux maîtres qui les auront reçus (art. 5). Tous les ans, les maîtres du métier éliront trois eswards, chargés de veiller à l'exécution des statuts des fabricants de houppes de laine.
+  cs: |-
+    bratrstvu {confrérie}, které o tom povede rejstřík {registre}, aby bylo možné v případě potřeby ověřit datum jejich nástupu do učení {apprentissage} (čl. 4). Před uplynutím šesti měsíců nesmějí učni {apprentis} opustit své mistry {maîtres} bez jejich souhlasu, pod pokutou {amende} dvaceti sou, z níž deset zaplatí noví mistři, kteří je přijali (čl. 5). Mistři řemesla {métier} budou každý rok volit tři ohledače {eswards}, kteří mají dbát na dodržování stanov {statuts} výrobců vlněných chomáčů {houppes}.
+- typ: odstavec
+  de: 1496. 16 août.
+  cs: 1496, 16. srpna.[^2]
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces présentes lettres verront, les maire et eschevins de la ville et cité d'Amiens, salut. Savoir faisons que, sur ce que les eswars et maistres du mestier et compaingnons ouvriers de layne nommé houppe à faire sayette, en ceste ville d'Amiens, nous avoient naguères fait présenter certaine requeste et articles en nostre eschevinage, contenant que puis aucun temps le nombre d'iceulx ouvriers estoit creu et augmenté en ladite ville et, à ceste cause et que sur le fait et estat dudit mestier ne avions fait, mis, né donné briefz, ordonnances et statuz, chacun en oeuvre à sa plaisance et volenté, parquoy plusieurs frauldes et décepcions y porroient estre commises par ceulx qui venderoient et apporteroient vendre ladite houppe, ou préjudice des achetteurs et de la chose publicque, qui ne faisoit à tollérer ne permectre en ville de loy, requérans, ce considéré, actendu que avons le regard sur le fait et police d'icelle ville et adfin de eschever ausdis abus, frauldes et décepcions, qu'il nous pleust, sur le fait dudit mestier de layne nommé houppe, leur faire briefz, status, ordonnances, pour icelles ordonnances estre entretenues sur telles peines et amendes que verrions estre à faire; veue laquelle requeste et sur ce eu conseil et advis à meure délibéracion, nous ausdis supplians, par manière de briefz et ordonnances, avons ordonné et ordonnons ce qui s'enssieut :
+  cs: |-
+    Všem, kdo uvidí tuto listinu {lettres}, starosta {maire} a konšelé {eschevins} města a obce Amiens, pozdrav. Oznamujeme, že ohledači {eswars} a mistři {maistres} řemesla {mestier} a tovaryši {compaingnons} zpracovávající vlnu {layne} zvanou chomáč na sajetu {houppe à faire sayette} v tomto městě Amiens nám nedávno dali v našem konšelstvu {eschevinage} předložit jistou žádost a články {articles}, v nichž uváděli, že počet těchto řemeslníků {ouvriers} v tomto městě od jisté doby vzrostl a rozmnožil se, a že proto, a také protože jsme pro záležitosti a stav {estat} tohoto řemesla nevydali, nestanovili ani neudělili řády {briefz}, nařízení {ordonnances} a stanovy {statuz}, pracuje každý podle své libosti a vůle, takže by se při tom mohly dít mnohé podvody a klamy ze strany těch, kdo by chomáč prodávali a přinášeli na prodej, ke škodě kupců a obecného dobra, což nelze trpět ani dovolit ve městě s vlastním právem {ville de loy}[^1]. Prosili proto, abychom – vzhledem k tomu a protože nám přísluší dohled nad záležitostmi a pořádkem {police} tohoto města – ráčili k zamezení těchto zlořádů, podvodů a klamů vydat jim pro řemeslo vlny zvané chomáč řády, stanovy a nařízení, aby tato nařízení byla dodržována pod takovými tresty a pokutami {amendes}, jaké uznáme za vhodné. Po zhlédnutí této žádosti a po poradě a uvážení se zralou rozvahou jsme uvedeným prosebníkům {supplians} způsobem řádů a nařízení nařídili a nařizujeme, co následuje:
+- typ: odstavec
+  de: |-
+    1. Primes, que doresnavant, paravant que aucun soit receu à maistre dudit mestier, il conviendra qu'il ayt esté apprentis en ladite ville d'Amiens ou autre ville de loy, par l'espace de demy-an du moins, soubz ung maistre dudit mestier, dont il sera tenu faire apparoir souffissamment.
+  cs: |-
+    1. Předně, odnynějška, dříve než bude kdokoli přijat za mistra tohoto řemesla, musí být učněm {apprentis} v Amiens nebo v jiném městě s vlastním právem po dobu nejméně půl roku u mistra tohoto řemesla, což je povinen dostatečně prokázat.
+- typ: odstavec
+  de: |-
+    2. Item, et quant aucun aura fait apprentissaige comme dit est et vouldra passer maistre en ladite ville, il sera tenu paier vingt-quatre solz, c'est assavoir : vingt solz aux eswars et maistres dudit mestier et quatre solz à la confrairie qu'ilz ont intencion de nouvel mectre sus.
+  cs: |-
+    2. Item, když se někdo vyučí {apprentissaige}, jak bylo řečeno, a bude se chtít v tomto městě stát mistrem {passer maistre}, je povinen zaplatit dvacet čtyři sou {solz}, totiž dvacet sou ohledačům a mistrům řemesla a čtyři sou bratrstvu {confrairie}, které hodlají nově založit.
+- typ: odstavec
+  de: |-
+    3. Item, que chacun maistre ouvrant et non aultre en ladicte ville porra avoir, se bon luy samble, ung seul serviteur apprentis et qui le servira, en faisant ses apprentissaiges, demy-an, auquel apprentis ledit maistre monstrera ledit
+  cs: |-
+    3. Item, každý mistr, který v tomto městě pracuje, a nikdo jiný, smí mít, uzná-li to za dobré, jediného služebníka-učně {serviteur apprentis}, který mu bude během svého učení sloužit půl roku; tohoto učně má mistr naučit tomuto
+poznamky:
+- n: 1
+  text: |-
+    Ville de loy – město s vlastním právem, tj. se samosprávou (konšelstvem) a vlastním soudem, jehož cechovní
+    předpisy a vyučení se uznávaly; srov. čl. 1. Tisk má v téže větě „ne avions fait, mis, né donné“ – „né“ je zřejmě tisková chyba
+    za „ne“ (ani).
+- n: 2
+  text: 'Datum na okraji tisku (16 août) se neshoduje s datem v závěru listiny (xxiiiᵉ jour d’aoust, s. 475) ani s úvodem editora (23 août 1496); přepsáno podle tisku.'

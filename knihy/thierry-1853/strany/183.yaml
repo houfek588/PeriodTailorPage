@@ -1,0 +1,38 @@
+id: '183'
+list: '183'
+strana: recto
+sken: 267
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    desdis eswars, celui sur qui le faulx ouvrage sera trouvé paiera xxx solz d'amende, c'est assavoir xx solz à ladicte ville et x solz aux accuseurs, et sera le faulx ouvrage ars.
+  cs: |-
+    uvedení ohledači {eswars}[^1], zaplatí ten, u koho bude falešné dílo nalezeno, pokutu {amende} 30 sou {solz}, totiž 20 sou uvedenému městu a 10 sou udavačům, a falešné dílo bude spáleno.
+- typ: odstavec
+  de: |-
+    22. Item, quiconques sera trouvé faisant aucunes mesprentures, oultre les poins et articles dessus déclarez, il sera tenu de rendre et restituer ausdis eswars, oultre et pardessus lesdites amendes, tous les frais, despens et journées qu'ils feront et soustenront, en pourchassant les amendes et drois dudit mestier contre ceulx qui y mesprenront.
+  cs: |-
+    22. Item, kdokoli bude přistižen, že se dopouští nějakých přestupků {mesprentures} proti výše vyloženým bodům a článkům {articles}, bude povinen nad uvedené pokuty a mimo ně nahradit a vrátit uvedeným ohledačům veškeré výlohy, náklady a promeškané dny {journées}, které vynaloží a vydrží při vymáhání pokut a poplatků {drois} uvedeného řemesla {mestier} proti těm, kdo se v něm proviní.
+- typ: odstavec
+  de: |-
+    Lesquelz briefz, ordonnances et estatus nous avons fait et par ces présentes faisons et ordonnons par la manière et ainsy que dessus est dit et devisé, en nostre voulenté et rappel, comme dit est. En tesmoing de ce, nous avons mis nostre scel aux causes à ces lettres, faictes et données en nostredit eschevinage, le lundy xxiᵉ jour du mois de novembre, l'an mil iiiiᶜ et quarante-six, par Jehan l'Orfévre, maieur, sire Jehan de Conty, sire Pierre de May, Simon d'Ippre, Ernoul Frérot, Pierre du Gard, Jean Lecarpentier, Jehan du Cange, Jehan de Cocquerel, Thibault du Gard, Thomas de Hénau, Jehan Leprévost l'aisné, Philippe de Morviller, Jacque Clabault, Jehan de Wailly et Jehan Leclerc dit Murgale, eschevins de ladite ville d'Amiens.
+  cs: |-
+    Tyto řády {briefz}, nařízení {ordonnances} a stanovy {estatus} jsme učinili a touto listinou činíme a nařizujeme způsobem a tak, jak je výše řečeno a stanoveno, podle naší vůle a s výhradou odvolání {rappel}, jak bylo řečeno. Na svědectví toho jsme k této listině {lettres} připojili naši soudní pečeť {scel aux causes}. Listina byla učiněna a dána v našem řečeném konšelstvu {eschevinage} v pondělí 21. dne měsíce listopadu léta 1446, a to: Jehan l'Orfévre, starosta {maieur}, pan Jehan de Conty, pan Pierre de May, Simon d'Ippre, Ernoul Frérot[^2], Pierre du Gard, Jean Lecarpentier, Jehan du Cange, Jehan de Cocquerel, Thibault du Gard, Thomas de Hénau, Jehan Leprévost starší, Philippe de Morviller, Jacque Clabault, Jehan de Wailly a Jehan Leclerc řečený Murgale, konšelé {eschevins} uvedeného města Amiens.
+- typ: odstavec
+  de: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 194 vº, 195 et 196 rº et vº.
+  cs: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 194 vº, 195 et 196 rº et vº.
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „sont trouvées ès maisons desdis eswars“ – doslova „v domech uvedených ohledačů“, což nedává smysl; „desdis
+    eswars“ je tu nejspíš původce děje (starofrancouzské „de“ = „par“): zboží v domech [řemeslníků] naleznou uvedení
+    ohledači.
+- n: 2
+  text: |-
+    Křestní jméno je ve skenu zčásti zakryto skvrnou („Erno…“); doplněno podle listiny z 22. dubna 1448
+    ([[195|s. 195]]), kde je týž konšel uveden jako „Ernoul Frérot“.

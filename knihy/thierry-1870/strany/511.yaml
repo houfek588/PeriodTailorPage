@@ -1,0 +1,47 @@
+id: '511'
+list: '511'
+strana: recto
+sken: 526
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    localité qui nous occupe, un fait qui intéresse l'histoire générale de l'industrie française.
+  cs: |-
+    místo, jímž se zabýváme, skutečnost, která se týká obecných dějin francouzského průmyslu.
+- typ: odstavec
+  de: |-
+    La manufacture de draps de Van Robais a travaillé à la fabrication de cette marchandise jusqu'à 1864; elle est occupée aujourd'hui par une fabrique de tapis.
+  cs: |-
+    Soukenická manufaktura Van Robais vyráběla toto zboží až do roku 1864; dnes v ní sídlí továrna na koberce {tapis}.
+- typ: odstavec
+  de: |-
+    Savary, Dictionnaire du commerce, t. II, p. 123 et 1220. — F. C. Louandre, Histoire d'Abbeville, t. II, p. 372 et 373. — Archives d'Abbeville. Liasses de pièces relatives à la manufacture de draps de Van Robais. — Archives départementales de la Somme. Registre destiné à l'enregistrement des édits, déclarations, lettres patentes, arrêts et autres règlements généraux et particuliers donnés par le conseil du Roy sur le fait des manufactures du royaume.
+  cs: |-
+    Savary, Dictionnaire du commerce, t. II, p. 123 et 1220. — F. C. Louandre, Histoire d'Abbeville, t. II, p. 372 et 373. — Archives d'Abbeville. Liasses de pièces relatives à la manufacture de draps de Van Robais. — Archives départementales de la Somme. Registre destiné à l'enregistrement des édits, déclarations, lettres patentes, arrêts et autres règlements généraux et particuliers donnés par le conseil du Roy sur le fait des manufactures du royaume.
+- typ: nadpis
+  uroven: 1
+  de: VII. DÉLIBÉRATION DE L'ÉCHEVINAGE RELATIVE AUX ORDONNANCES DE LOUIS XIV SUR LES MANUFACTURES D'ÉTOFFES.
+  cs: VII. Usnesení konšelstva o nařízeních Ludvíka XIV. o manufakturách na látky.
+- typ: odstavec
+  de: |-
+    La délibération suivante mérite d'être remarquée, en ce qu'elle fait revivre dans la législation industrielle des usages qui remontent au XIIIᵉ siècle, c'est-à-dire l'application aux marchandises des peines afflictives et infamantes. La confiscation et l'amende ne suffisant point à prévenir les infractions aux ordonnances royales sur le fait des manufactures, l'échevinage décide que les pièces d'étoffes reconnues défectueuses seront suspendues pendant quarante-huit heures, après avoir été lacérées, à un poteau de neuf pieds de hauteur, élevé au milieu des halles d'Abbeville.
+  cs: |-
+    Následující usnesení si zaslouží pozornost, protože v průmyslovém zákonodárství oživuje zvyklosti sahající až do 13. století, totiž uplatňování tělesných a zneuctivých trestů {peines afflictives et infamantes} na zboží.[^1] Protože zabavení {confiscation} a pokuta {amende} nestačily předejít porušování královských nařízení {ordonnances} o manufakturách, rozhodlo konšelstvo {échevinage}, že kusy látek {pièces d'étoffes} uznané za vadné budou po rozřezání na čtyřicet osm hodin pověšeny na kůl devět stop {pieds} vysoký, vztyčený uprostřed abbevillské tržnice {halles}.
+- typ: odstavec
+  de: 1670. 12 Novembre.
+  cs: 12. listopadu 1670.
+- typ: odstavec
+  de: De par messieurs mayeur et eschevins de la ville d'Abbeville.
+  cs: Jménem pánů starosty {mayeur} a konšelů {eschevins} města Abbeville.
+- typ: odstavec
+  de: |-
+    Sur ce qui nous a esté représenté par maistre Noel, commis par Monsᵍʳ Colbert pour le fait des manufactures de cette province et le procureur fiscal de la ville, que nonobstant les jugemens de confiscation et condamnations d'amendes, dont nous avons jusques à présent puni les contrevenans aux nouveaux réglemens de Sa Majesté sur le faict de ses manufactures, il s'en trouve encore quy ne les exécutent pas ponctuellement, soit en la largeur, soit en la longueur ou teinture des estoffes, pour à quoy remédier il seroit nécessaire, outre les punitions pécuniaires, de notter les dits contrevenans de quelque sorte de honte et marque d'infamie, pour quoy ils requéroient qu'il fut dressé au milieu de la
+  cs: |-
+    Na základě toho, co nám předložili mistr Noel, pověřenec {commis} Jeho Milosti pana Colberta pro záležitosti manufaktur této provincie, a fiskální prokurátor {procureur fiscal} města, že totiž navzdory rozsudkům o zabavení a odsouzením k pokutám, jimiž jsme dosud trestali ty, kdo porušují nové řády {réglemens} Jeho Veličenstva o jeho manufakturách, se stále najdou takoví, kdo je přesně neprovádějí, ať pokud jde o šíři, nebo o délku či barvení látek {estoffes}, a že k nápravě by bylo zapotřebí kromě peněžitých trestů poznamenat řečené přestupníky nějakým druhem hanby a znamením potupy, pročež žádali, aby byl uprostřed
+poznamky:
+- n: 1
+  text: |-
+    *Peines afflictives et infamantes* – termín francouzského trestního práva pro tresty postihující tělo a čest (pranýř, mrskání, cejch); editoři tím míní veřejné potupení vadného zboží, jako bylo středověké pálení nebo stříhání vadného sukna na veřejnosti. „Nové řády Jeho Veličenstva“ v textu usnesení jsou Colbertovy obecné řády pro manufaktury z let 1669–1670, které předepisovaly mimo jiné šíři, délku a barvení látek.

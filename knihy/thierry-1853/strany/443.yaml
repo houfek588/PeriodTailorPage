@@ -1,0 +1,55 @@
+id: '443'
+list: '443'
+strana: recto
+sken: 527
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    pour obvier aux frauldes et déceptions que l'en porroit commettre, pour le bien dudit mestier et de la chose publicque, avons ausdis supplians ordonné et ordonnons, en nostre vollenté et rappel, les poins et articles cy-aprez déclarez :
+  cs: |-
+    abychom předešli podvodům a klamům, jichž by se kdo mohl dopustit, a pro dobro uvedeného řemesla {mestier} i obecného blaha, jsme uvedeným prosebníkům podle naší vůle a do našeho odvolání nařídili a nařizujeme body a články {articles} níže uvedené:
+- typ: odstavec
+  de: |-
+    1. Primes, que doresenavant nulz desdis maistres et compaignons cappelliers ne porront prendre ne avoir aucun apprentis audit mestier, que ledit apprentis ne paie pour une fois quatre solz pour son entrée, au pourffit dudit cierge, et ausdis maistres et compaignons, pour sa bien-venue, iiii solz, comme ilz avoient acoustumé de paier par cy-devant.
+  cs: |-
+    1. Předně, že od nynějška nikdo z uvedených mistrů {maistres} a tovaryšů {compaignons} kloboučníků {cappelliers} nesmí přijmout ani mít v uvedeném řemesle žádného učně {apprentis}, leda by tento učeň zaplatil jednou provždy za svůj vstup čtyři sou {solz} ve prospěch uvedené svíce {cierge} a uvedeným mistrům a tovaryšům 4 sou jako uvítací poplatek {bien-venue}, jak bývalo zvykem platit dosud.
+- typ: odstavec
+  de: |-
+    2. Item, que tous varletz dudit mestier gaignans loyer seront tenus paier chacun an, pour l'entreténement dudit cierge, messe et drap, xii deniers seullement, dont leurs maistres seront respondans.
+  cs: |-
+    2. Item, že všichni pacholci {varletz} uvedeného řemesla, kteří pracují za mzdu {loyer}, budou povinni platit každý rok na udržování uvedené svíce, mše a [pohřebního] sukna {drap}[^1] pouze 12 denárů {deniers}, za což budou ručit jejich mistři.
+- typ: odstavec
+  de: |-
+    3. Item, seront tenus tous lesdis apprentis servir leursdis maistres par deux ans entiers et continuelz, pour leursdits apprentisages, sans pooir demourer sur autres maistres d'icellui mestier, ne gaignier argent, qu'ilz ne ayent fait leurs apprentisages et agréé leurs maistres de leur service; et sy ne porront nulz desdis maistres avoir ne tenir en leurs maisons que ung apprentis.
+  cs: |-
+    3. Item, všichni uvedení učni budou povinni sloužit svým mistrům po dva celé a nepřetržité roky, jež jsou jejich učením {apprentisages}, a nesmějí přejít k jiným mistrům tohoto řemesla ani si vydělávat peníze, dokud nedokončí učení a jejich mistři nebudou s jejich službou spokojeni; a nikdo z uvedených mistrů nesmí mít ani držet ve svém domě více než jednoho učně.
+- typ: odstavec
+  de: |-
+    4. Item, nulz desdis varletz qui aront esté apprentis en ladite ville ne porront lever ledit mestier, que premièrement ilz ne aient paié la somme de trente solz, est assavoir : moittié audit chierge et l'autre moittié ausdis maistres et compaignons, et fait et passé le chief-d'œuvre bien et souffisament.
+  cs: |-
+    4. Item, nikdo z uvedených pacholků, kteří se vyučili v uvedeném městě, nesmí začít samostatně provozovat {lever} uvedené řemeslo, dokud nejprve nezaplatí částku třiceti sou, totiž polovinu na uvedenou svíci {chierge} a druhou polovinu uvedeným mistrům a tovaryšům, a dokud dobře a náležitě nezhotoví a neobhájí mistrovský kus {chief-d'œuvre}.
+- typ: odstavec
+  de: |-
+    5. Item, que tous estrangiers qui vorront venir demourer en icelle ville, s'ilz voeullent lever et tenir ledit mestier de cappellier, seront tenus, avant qu'ilz puissent tenir ne lever icellui mestier, faire apparoir souffisamment comment ilz aront fait leurs aprentisages par deux ans dudit mestier, en ville de loy, et au surplus de faire ung chief-d'œuvre dudit mestier et paier lx solz, moittié pour ledit cierge et drap et l'autre moittié ausdis maistres et compaignons pour boire ensamble, comme ilz ont tousjours accoustumé prendre et avoir en la banière desdis merchiers.
+  cs: |-
+    5. Item, všichni cizinci, kteří se budou chtít usadit v tomto městě, budou povinni, chtějí-li si v uvedeném řemesle kloboučnickém zřídit dílnu a provozovat je, dříve než tak smějí učinit, dostatečně prokázat, že se v uvedeném řemesle vyučili po dva roky v městě s vlastním právem {ville de loy}[^2]; a mimoto zhotovit mistrovský kus uvedeného řemesla a zaplatit 60 sou, polovinu na uvedenou svíci a sukno a druhou polovinu uvedeným mistrům a tovaryšům, aby společně propili, jak to vždy bývali zvyklí brát a dostávat v korouhvi {banière} uvedených kramářů {merchiers}.
+- typ: odstavec
+  de: |-
+    6. Item, seront tenus ceulx qui doresenavant volront passer maistrise en ladicte ville faire pour chief-d'œuvre ung chappeau à court poil tondu, ung chappeau à demy-poil de fine layne, telle qu'il lui sera baillié par les eswars dudit mestier, et ung foeultre razis d'une livre d'aignelins; le tout estoffé bien et souffissamment à la sorte qui court à présent, et digne de passer par devant les maistres eswars dudit mestier, pour en faire rapport par devant nous.
+  cs: |-
+    6. Item, ti, kdo se budou od nynějška chtít stát v uvedeném městě mistry {passer maistrise}, budou povinni zhotovit jako mistrovský kus klobouk {chappeau} s krátkým střiženým vlasem {à court poil tondu}, klobouk s polovičním vlasem {à demy-poil} z jemné vlny {layne}, jakou mu dají ohledači {eswars} uvedeného řemesla, a hladkou plsť {foeultre razis}[^3] z jedné libry jehněčí vlny {aignelins}; to vše dobře a náležitě zpracované tak, jak se nyní nosí, a takové, aby obstálo před mistry ohledači uvedeného řemesla, kteří o tom podají zprávu před námi.
+- typ: odstavec
+  de: |-
+    7. Item, que toute ouvrage foraine dudit mestier qui sera amené en ladite ville, avant ce que aucun le puist getter en vente, deffardeler ne mettre en sa maison, il sera tenu premièrement faire visiter et eswarder, et paier, pour chacun xiiᵉ de chappeaux, iii deniers ausdis eswars pour leur droit d'eswart. Et
+  cs: |-
+    7. Item, veškeré cizí zboží {ouvrage foraine} uvedeného řemesla, které bude dovezeno do uvedeného města, je třeba dříve, než je kdo smí dát na prodej, vybalit {deffardeler} nebo uložit ve svém domě, nejprve dát prohlédnout a ohledat {eswarder} a zaplatit z každého tuctu klobouků tři denáry uvedeným ohledačům jako jejich poplatek za ohledání {droit d'eswart}. A
+poznamky:
+- n: 1
+  text: 'Drap – zde pohřební sukno (pall) bratrstva, kterým se přikrývala rakev zemřelého spolubratra; společně se svící a mší patřilo k nákladům, na něž přispívali členové řemesla (srov. čl. 12 a 14).'
+- n: 2
+  text: 'Ville de loy – město s vlastním právem a samosprávou (loi = městské zřízení a pravomoc konšelů), kde se řemeslo řídilo stanovami a učení bylo řádně doložitelné.'
+- n: 3
+  text: 'Foeultre (feutre) razis – plsť, polotovar klobouku, s oholeným (hladkým) povrchem; aignelins = jehněčí vlna. Klobouk „à court poil tondu“ měl krátce zastřižený vlas, „à demy-poil“ vlas poloviční délky.'

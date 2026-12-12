@@ -1,0 +1,28 @@
+id: '197'
+list: '197'
+strana: recto
+sken: 281
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    qu'ilz euvrent comme maistres en leurs maisons ou comme varlés devant aultruy, et qu'ilz se tiennent auquel qu'il leur plaira.
+  cs: |-
+    aby pracovali buď jako mistři {maistres} ve svých domech, nebo jako pacholci {varlés} u jiných, a aby se drželi toho, co se jim z obojího zlíbí.
+- typ: odstavec
+  de: |-
+    Finablement nous leur avons ordonné et appoinctié que, tant que les maistres dudit mestier aront à ouvrer, c'est assavoir parer, fouler et laner en leurs maisons, ilz ne pourront aler ouvrer dehors de leursdites maisons, et sy ne ouveront point seulz c'est assavoir de fouler et laner, et meismement ne ouveront point par nuit, mais quant ilz ne aront que ouvrer véritable en leurs maisons, ilz porront bien, se bon leur semble, aler ouvrer devant aultruy et gaigner leur vie.
+  cs: |-
+    Nakonec jsme jim nařídili a rozhodli {appoinctié}, že dokud budou mistři uvedeného řemesla {mestier} mít práci, totiž upravovat {parer}, valchovat {fouler} a česat {laner}[^1] ve svých domech, nesmějí chodit pracovat mimo své domy; a nesmějí pracovat sami, totiž valchovat a česat, a rovněž nesmějí pracovat v noci; když však ve svých domech opravdu nebudou mít co dělat, mohou, uznají-li za dobré, chodit pracovat k jiným {devant aultruy} a vydělávat si na živobytí.
+- typ: odstavec
+  de: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux délibérations de l'échevinage, t. VI, fol. 95 rº.
+  cs: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux délibérations de l'échevinage, t. VI, fol. 95 rº.
+poznamky:
+- n: 1
+  text: |-
+    Parer – upravovat (dokončovat) sukno, souhrnné označení úpravnických prací; fouler – valchovat; laner – česat vlas
+    sukna štětkami (soukenickými bodláky), aby se vytáhl k postřihování (srov. glosář: česač sukna – laneur).

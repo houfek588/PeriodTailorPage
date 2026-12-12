@@ -1,0 +1,76 @@
+id: '404'
+list: '404'
+strana: verso
+sken: 489
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    leur terme et temps promis à leursdits maistres, et chascune besongne par eulx commencée, sur peine de soixante solz d'amende, à appliquer, moitié à laditte ville, et moitié à laditte confrerie, et cinq solz ausdiz jurez, et en oultre, sur peine de interdiction de non ouvrer dudit mestier en laditte ville et faulxbourg, tant qu'ilz ayent repparé les faultes dessusdittes: de quoy lesdiz maistres seront tenuz de avertir lesdiz varletz, et des autres ordonnances dudit mestier, quand ilz viendront en leur service.
+  cs: |-
+    lhůtu a dobu, kterou svým mistrům {maistres} slíbili, a každou práci, kterou započali, pod pokutou {amende} 60 sou {solz}, z níž připadne polovina uvedenému městu a polovina uvedenému bratrstvu {confrerie}, a 5 sou uvedeným přísežným {jurez}; a kromě toho pod trestem zákazu provozovat uvedené řemeslo {mestier} v uvedeném městě a na předměstí, dokud výše uvedené chyby nenapraví. Na to i na ostatní nařízení {ordonnances} tohoto řemesla jsou uvedení mistři povinni pacholky {varletz} upozornit, když k nim nastoupí do služby.
+- typ: odstavec
+  de: |-
+    (5) Item. Que aucun ouvrier dudit mestier ne puisse ne doyve fortraire (a) ne mectre en œuvre en laditte ville et faulxbourg les varletz et apprentiz d'aucun maistre, sans son congié et licence, jusques à ce qu'il ait achevé son service et besongne par lui commencés, sur peine de cent solz d'amende, à appliquer, moitié à laditte ville, et moitié à laditte confrerie.
+  cs: |-
+    (5) Item. Žádný řemeslník {ouvrier} tohoto řemesla nesmí ani nemá v uvedeném městě a na předměstí odlákat (a) ani zaměstnat pacholky a učně {apprentiz} kteréhokoli mistra bez jeho svolení a dovolení, dokud [pacholek] nedokončí svou službu a práci, kterou započal, pod pokutou 100 sou, z níž připadne polovina uvedenému městu a polovina uvedenému bratrstvu.
+- typ: odstavec
+  de: |-
+    (6) Item. Que se aucun taillendier de robbes ou autres garnimens en laditte ville ou faulxbourg, mestaille (b) aucune robbe ou garniment pour mal ordonner le drap ou par l'ignorance de sa taille, il repparera le domaige à celuy à qui appartiendra laditte robbe ou garniment, et en payera deux solz six deniers d'amende à laditte ville, et deux solz six deniers à laditte confrerie, et deux solz six deniers ausditz maistres jurez pour leur visitation.
+  cs: |-
+    (6) Item. Jestliže některý krejčí {taillendier} šatů {robbes} nebo jiných oděvů {garnimens} v uvedeném městě nebo na předměstí špatně ustřihne (b) nějaký šat nebo oděv, ať špatným rozvržením sukna {drap}, nebo z neznalosti stříhání, nahradí škodu tomu, komu ten šat nebo oděv patří, a zaplatí za to uvedenému městu pokutu 2 sou 6 denárů {deniers}, 2 sou 6 denárů uvedenému bratrstvu a 2 sou 6 denárů uvedeným přísežným mistrům {maistres jurez} za jejich prohlídku {visitation}.
+- typ: odstavec
+  de: |-
+    (7) Item. Que nul ne mecte layne ou estoupes en pourpoint et doublet qu'il face pour vendre: et qui fera le contraire, le pourpoint ou doublet sera ars; et payera deux solz six deniers à laditte ville, deux solz six deniers à laditte confrerie, et douze deniers ausditz maistres jurez.
+  cs: |-
+    (7) Item. Nikdo nesmí dávat vlnu {layne} ani koudel {estoupes} do kabátce {pourpoint} ani do kabátce {doublet}[^1], který dělá na prodej. Kdo se proti tomu prohřeší, tomu bude takový kabátec spálen a zaplatí 2 sou 6 denárů uvedenému městu, 2 sou 6 denárů uvedenému bratrstvu a 12 denárů uvedeným přísežným mistrům.
+- typ: odstavec
+  de: |-
+    (8) Item. Que chascun desditz maistres et ouvriers puisse tailler et faire pourpoint ou doublet pour vendre à ceulx qui vouldront et les en requerront, de telles estoffes comme ilz vouldront.
+  cs: |-
+    (8) Item. Každý z uvedených mistrů a řemeslníků smí stříhat a dělat na prodej kabátce obojího druhu těm, kdo je budou chtít a budou o ně žádat, z takových látek {estoffes}, jaké budou chtít.
+- typ: odstavec
+  de: |-
+    (9) Item. Que aucun maistre ou ouvrier dudit mestier ne puisse mectre hors de sa main les garnimens ou ouvraiges qui lui seront baillez, pour empruncter argent dessus, ne autrement les engaiger, sur peine de dix solz d'amende à applicquer comme.
+  cs: |-
+    (9) Item. Žádný mistr ani řemeslník tohoto řemesla nesmí dát z ruky oděvy nebo výrobky {ouvraiges}, které mu budou svěřeny, aby si na ně vypůjčil peníze, ani je jinak zastavit, pod pokutou 10 sou, jež připadne jako [výše][^2].
+- typ: odstavec
+  de: |-
+    (10) Item. Quand aucun ouvrier dudit mestier sera trouvé habile et souffisant pour estre maistre et il le requerra estre, lesditz maistres jurez seront tenuz de le mener et presenter à nousditz maire ou nosditz successeurs ou commis à ce, pour d'icelluy recevoir le serment de tenir, entretenir et accomplir sans enfraindre les ordonnances et statutz dudit mestier; ou autrement il ne sera pas repputé maistre.
+  cs: |-
+    (10) Item. Bude-li některý řemeslník tohoto řemesla shledán schopným a způsobilým {souffisant} stát se mistrem a bude-li o to žádat, jsou uvedení přísežní mistři povinni ho přivést a představit nám, řečenému starostovi {maire}, nebo našim řečeným nástupcům či k tomu pověřencům {commis}, abychom od něho přijali přísahu, že bude bez porušení zachovávat, dodržovat a plnit nařízení a stanovy {statutz} tohoto řemesla; jinak nebude považován za mistra.
+- typ: odstavec
+  de: |-
+    (11) Item. Et quand aucuns des maistres dudit mestier yront de vie à trespassement, tous les autres maistres d'icelluy seront tenuz aler à leur enterrement, en leur faisant sçavoir, sur peine d'une livre de cire à appliquer à ladite confrerie.
+  cs: |-
+    (11) Item. A když někteří z mistrů tohoto řemesla zemřou, jsou všichni ostatní mistři povinni jít na jejich pohřeb, bude-li jim to oznámeno, pod pokutou libry {livre} vosku, která připadne uvedenému bratrstvu.
+- typ: odstavec
+  de: |-
+    Si donnons en mandement aux maistres jurez dudit mestier par nous pour ce ordonnez, et à chascun d'eulx si comme à luy appartiendra, que lesdiz ordonnances ainsi par-dessus divisées, conservent et facent desdits maistres dudit mestier qui les ont promis garder sans enfreindre, et les avons fait publier, affin que aucun ne pretende cause d'ignorance; et à icelles avons fait mectre et apposer nostre scel.
+  cs: |-
+    Přikazujeme proto přísežným mistrům tohoto řemesla, které jsme k tomu ustanovili, a každému z nich, jak mu bude příslušet, aby tato nařízení, výše takto rozčleněná [do článků], zachovávali a [dbali, aby je zachovávali] mistři tohoto řemesla, kteří slíbili, že je budou bez porušení dodržovat[^3]. Dali jsme je vyhlásit, aby se nikdo nemohl vymlouvat na neznalost, a dali jsme k nim připojit a přitisknout svou pečeť {scel}.
+- typ: odstavec
+  de: Donné et fait en la court ordinaire de l'eschevinage de Poictiers, tenue audit lieu, le xxix.ᵉ jour de Juing, l'an mil CCCC cinquante et huict.
+  cs: Dáno a učiněno na řádném soudu konšelstva {eschevinage} v Poitiers, zasedajícím na témže místě, 29. dne června léta 1458.
+- typ: odstavec
+  de: 'Ainsi signé: M. ARTIMBERT HERBERT, procureur, et JEHAN TOUCHANT, pour registre.'
+  cs: 'Takto podepsáno: M. ARTIMBERT HERBERT, prokurátor, a JEHAN TOUCHANT, pro registr.'
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: (a) Faire sortir de chez son maître.
+  cs: (a) Odvést od jeho mistra [fortraire].
+- typ: odstavec
+  de: (b) Taille mal.
+  cs: (b) Špatně ustřihne [mestaille].
+poznamky:
+- n: 1
+  text: 'Pourpoint i doublet označují kabátec – přiléhavý mužský oděv na horní část těla, vycpávaný a prošívaný; glosář pro oba názvy užívá „kabátec“, proto je uveden původní termín. Stanovy zakazují vycpávat kabátce na prodej vlnou nebo koudelí, tedy levnou výplní, kterou kupující zvenčí nepozná. Obdobný zákaz mají pařížské stanovy kabátcářů (doubletiers): kabátec na prodej má být vyplněn hedvábím nebo nití a novým materiálem, ne vlnou ani koudelí.'
+- n: 2
+  text: 'Věta je v tisku neúplná („à applicquer comme“); zřejmě má následovat „dessus“ – pokuta se tedy dělí jako výše, napůl městu a napůl bratrstvu.'
+- n: 3
+  text: 'Věta je v tisku porušená („conservent et facent desdits maistres … qui les ont promis garder“); za „facent“ zřejmě vypadlo „garder“ (ať dají zachovávat mistry). Překlad doplňuje smysl v hranatých závorkách.'

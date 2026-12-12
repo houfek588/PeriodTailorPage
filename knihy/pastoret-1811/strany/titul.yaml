@@ -1,0 +1,42 @@
+id: titul
+list: titul
+strana: recto
+sken: 3
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: ORDONNANCES DES ROIS DE FRANCE DE LA TROISIÈME RACE,
+  cs: NAŘÍZENÍ FRANCOUZSKÝCH KRÁLŮ TŘETÍHO RODU,
+- typ: odstavec
+  de: RECUEILLIES PAR ORDRE CHRONOLOGIQUE.
+  cs: SEBRANÁ V ČASOVÉM POŘADÍ.[^1]
+- typ: odstavec
+  de: QUINZIÈME VOLUME,
+  cs: SVAZEK PATNÁCTÝ,
+- typ: odstavec
+  de: |-
+    Contenant les Ordonnances rendues depuis le commencement du règne de Louis XI, jusqu'au mois de Juin 1463.
+  cs: |-
+    obsahující nařízení vydaná od počátku vlády Ludvíka XI. do měsíce června 1463.
+- typ: odstavec
+  de: |-
+    Par M. le Comte DE PASTORET, Sénateur, Membre de l'Institut impérial, &c.
+  cs: |-
+    Vydal pan hrabě DE PASTORET, senátor, člen Císařského institutu atd.[^2]
+- typ: odstavec
+  de: A PARIS, DE L'IMPRIMERIE IMPÉRIALE. M. DCCC. XI.
+  cs: V PAŘÍŽI, V CÍSAŘSKÉ TISKÁRNĚ. 1811.
+poznamky:
+- n: 1
+  text: |-
+    „Třetí rod“ (*troisième race*) jsou Kapetovci – po Merovejcích a Karlovcích třetí dynastie francouzských králů.
+    Pod jménem vydavatele je dřevoryt se znakem Francouzského císařství (štít s orlem, obtočený řetězem Čestné legie,
+    pod císařskou korunou v hermelínovém plášti, za ním zkřížené žezlo a ruka spravedlnosti); na listu jsou razítko
+    knihovny a razítko daru (DON).
+- n: 2
+  text: |-
+    Claude-Emmanuel-Joseph-Pierre de Pastoret (1755–1840), od roku 1809 senátor a hrabě Císařství, člen Institut de
+    France (za Napoleona „Institut impérial“). Svazkem XV obnovil vydávání sbírky, přerušené revolucí po svazku XIV
+    (1790).

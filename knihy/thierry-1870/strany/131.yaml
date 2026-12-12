@@ -1,0 +1,48 @@
+id: '131'
+list: '131'
+strana: recto
+sken: 146
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    draperie, est tirée du Registre aux statuts des corporations¹, et c'est la plus ancienne de toutes celles que renferme ce précieux registre. Dans l'acte de 1342, les maire et échevins fixent le poids et l'aunage de chaque pièce de drap et prescrivent les mesures les plus propres à assurer la bonne qualité des étoffes. Les pièces jugées mauvaises seront, suivant la gravité de leurs défauts, partagées en plusieurs coupons, raccourcies aux deux extrémités, privées de leur lisière, et, dans tous les cas, marquées, au nom de la ville, avec un fer qui servira à les distinguer. Les délinquants seront punis d'une amende de soixante sols, et, dans certaines circonstances, exclus du métier pour un an et un jour. Défense est faite d'employer, dans la teinture du brou de noix, des feuilles ou des racines de noyer, ou de l'écorce d'aunoi.
+  cs: |-
+    soukenického řemesla {métier de la draperie}, je naproti tomu převzato z Rejstříku stanov cechů {Registre aux statuts des corporations}¹ a je nejstarší ze všech, které tento vzácný rejstřík obsahuje. V listině z roku 1342 stanoví starosta {maire} a konšelé {échevins} váhu a délku v loktech {aunage} každého kusu sukna {drap} a předepisují opatření, která mají nejlépe zajistit dobrou jakost látek {étoffes}. Kusy uznané za špatné budou podle závažnosti vad rozděleny na několik ústřižků {coupons}, na obou koncích zkráceny, zbaveny okraje {lisière} a v každém případě označeny jménem města pečetidlem {fer}, podle něhož je bude možné rozeznat. Provinilci budou potrestáni pokutou {amende} šedesáti sou {sols} a za určitých okolností vyloučeni z řemesla na rok a den. Zakazuje se při barvení ořechovými slupkami {brou de noix} používat listí nebo kořeny ořešáku anebo olšovou kůru {écorce d'aunoi}.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CHY COMMENCHE L'ORDENANCHE DE LA DRAPPERIE.
+  cs: |-
+    Zde začíná nařízení o soukenictví
+- typ: nadpis
+  uroven: 3
+  de: |-
+    ET PRIMES, DES DRAPS PARÉS.
+  cs: |-
+    A předně o upravených suknech
+- typ: odstavec
+  de: |-
+    1342.
+  cs: |-
+    1342.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui cest présent escript verront ou aurront, les maire et eschevins
+  cs: |-
+    Všem, kdo tento přítomný zápis {escript} uvidí nebo uslyší, starosta {maire} a konšelé {eschevins}
+- typ: odstavec
+  de: |-
+    ¹ Voici le préambule par lequel s'ouvre ce registre : « Ch'est le registre ou quel sont les eswars, status, commandemens, deffences et ordenances faites et publiées cascun an en le vile et banlieue d'Abbeville, et nottorement par les maire et eschevins de le dicte vile, au son de leurs cloques, et yceulx noteffiés au peuple commun et habitans de le dicte ville, adfin que aux ne aulcun d'aux ne aultres personnes ou marchans estrangiers venans en ladite vile n'i puissent prétendre ignorance; et lesqueulx esvars, status, commandemans et publications sont et ont esté fais tant sur toutes derrées et marchandises vendues et acatées ou distribuées en la dicte ville, soient vins, draps, chars, poissons, cuirs et aultres marchandises, queles qu'elles soient, et sur tous les hostes et hostelliers, marchans et aultres tenans hosteux en la dicte ville et entremettans de quelques derrées vendues, admenées ou distribuées en le dicte ville et en le loy et juridition des dis maire et eschevins; et tous lesquelx eswars, édis, status et publications sont et ont esté fais pour le bien et pourfit commun de le chose publique et policie de la dicte ville d'Abbeville, adfin que tous les subgiés et habitans d'icelle et les marchans y repairans et leurs marchandises soient souffisamment gardés, receux et gouvernés, et que boines derrées et marchandises soient vendues, receues, distribuées et gardées souffisamment en la dicte ville, et ycelles merqués souffisamment des merques et ferz ordenés en le dicte ville par lesdis maire et eschevins, et adfin que cascun ait son droit; et lesquelx eswars, status et édis sont et ont esté enjoins et commandez à tenir sans les enfraindre, aux paines contenues et déclariées en cascun article ou capitle qui chy aprez est déclarié selonc le qualité de le derrée du mestier ou ordenance sur ce faite. »
+  cs: |-
+    ¹ Tímto úvodem začíná tento rejstřík: „Toto je rejstřík, v němž jsou výnosy[^1], stanovy {status}, příkazy, zákazy a nařízení {ordenances}, každý rok vydávané a vyhlašované ve městě Abbeville a jeho předměstském okrsku {banlieue}, a to veřejně starostou a konšely řečeného města za zvuku jejich zvonů, a oznámené obecnému lidu a obyvatelům řečeného města, aby se ani oni, ani nikdo z nich, ani jiné osoby či cizí kupci přicházející do řečeného města nemohli vymlouvat na neznalost. Tyto výnosy, stanovy, příkazy a vyhlášky jsou a byly vydány jak o veškerém zboží {derrées} a kupeckém zboží prodávaném, kupovaném nebo rozdělovaném v řečeném městě, ať jsou to vína, sukna, maso, ryby, kůže nebo jiné zboží jakéhokoli druhu, tak o všech hostitelích a hostinských {hostelliers}, kupcích a jiných, kdo v řečeném městě drží hostince a zabývají se jakýmkoli zbožím prodávaným, přiváženým nebo rozdělovaným v řečeném městě a v obvodu práva {loy} a soudní pravomoci {juridition} řečeného starosty a konšelů. A všechny tyto výnosy, edikty {édis}, stanovy a vyhlášky jsou a byly vydány pro obecné dobro a prospěch obce a pořádek {policie} řečeného města Abbeville, aby všichni jeho poddaní a obyvatelé i kupci, kteří sem zajíždějí, a jejich zboží byli náležitě chráněni, přijímáni a spravováni a aby se v řečeném městě prodávalo, přijímalo, rozdělovalo a uchovávalo dobré zboží a kupecké zboží, náležitě označené značkami {merques} a pečetidly {ferz}, které v řečeném městě stanovili řečený starosta a konšelé, a aby se každému dostalo jeho práva. A tyto výnosy, stanovy a edikty jsou a byly uloženy a přikázány k zachovávání bez porušení pod tresty obsaženými a vyhlášenými v každém článku {article} nebo kapitole, jež dále následují, podle povahy zboží daného řemesla nebo nařízení o tom vydaného.“
+poznamky:
+- n: 1
+  text: |-
+    *Eswars* (*esvars*) zde neznamená ohledače (jako jinde v edici), ale jejich rozhodnutí a předpisy – „to, co bylo
+    ohledáno a stanoveno“ (srov. *esgart*, *eswart* = ohledání, rozhodnutí); proto „výnosy“. Výčet *eswars, status,
+    commandemens, deffences et ordenances* a dále *eswars, édis, status* jsou druhy městských předpisů, které se
+    „vydávají“, „vyhlašují“ a „zachovávají“ – výklad „ohledači“ (osoby) souvislost vylučuje. Proto bez odkazu
+    na heslo glosáře *ohledač*.

@@ -1,0 +1,22 @@
+id: '440'
+list: '440'
+strana: verso
+sken: 524
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: CLXIII. STATUTS DES CHAPELIERS D'AMIENS.
+  cs: CLXIII. Stanovy kloboučníků v Amiens.
+- typ: odstavec
+  de: |-
+    D'après le préambule de l'ordonnance qu'on va lire, les chapeliers d'Amiens auraient fait partie, jusqu'en l'année 1490, de la bannière, cierge et confrérie des merciers, et, à raison de leur petit nombre, les règles auxquelles ils étaient soumis auraient été comprises dans les statuts des merciers. En effet, il est question des chapeliers dans un règlement donné par l'échevinage d'Amiens aux merciers, le 2 mars 1461¹. Mais
+  cs: |-
+    Podle úvodu nařízení {ordonnance}, které následuje, patřili kloboučníci {chapeliers} v Amiens až do roku 1490 ke korouhvi, svíci a bratrstvu {bannière, cierge et confrérie}[^1] kramářů {merciers} a pro svůj malý počet podléhali pravidlům obsaženým ve stanovách {statuts} kramářů. O kloboučnících se skutečně mluví v řádu {règlement}, který konšelstvo {échevinage} města Amiens vydalo kramářům 2. března 1461¹. Zdá se však,
+- typ: odstavec
+  de: ¹ Voy. ci-dessus, p. 240.
+  cs: ¹ Viz výše, s. 240.
+poznamky:
+- n: 1
+  text: 'Bannière, cierge et confrérie – v Amiens tři provázané podoby sdružení řemesel: korouhev (skupina řemesel, která volila starostu korouhve a společně vystupovala ve městě), svíce, kterou řemeslo neslo v procesí o Božím Těle, a náboženské bratrstvo. Mít „vlastní svíci“ znamenalo vystupovat jako samostatné řemeslo.'

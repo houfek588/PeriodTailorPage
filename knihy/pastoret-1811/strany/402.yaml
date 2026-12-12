@@ -1,0 +1,37 @@
+id: '402'
+list: '402'
+strana: verso
+sken: 487
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Statuts et Ordonnances pour l'exercice de la profession de Tailleur à Poitiers, et pour la police intérieure de leur corporation.
+  cs: (a) Stanovy a nařízení o provozování krejčovského řemesla v Poitiers a o vnitřním pořádku jejich cechu.
+- typ: odstavec
+  de: Louis XI, à Bordeaux, Mars 1461.
+  cs: Ludvík XI., v Bordeaux, březen 1461.[^1]
+- typ: odstavec
+  de: |-
+    LOYS, par la grace de Dieu, Roy de France; sçavoir faisons à tous presens et avenir, nous avoir receu l'umble supplication des maistres jurez du mestier de taillenderie, pourpointerie et autres garnimens et habitz, en nostre ville et cité de Poictiers, contenant que puis certain temps en çà, à l'occasion de plusieurs plaintes qui venoient des faultes et abuz qui se faisoient audit mestier, par ceulx qui s'en entremectoient et leurs varletz et serviteurs, et aussi pour les debatz qui chascun jour survenoient entre les maistres d'icelluy mestier, pour ce qu'ilz prenoient les varletz et apprentis les uns des autres, sans avoir regard s'ilz avoient parachevé leur service, furent faits et advisés pour le bien de la chose publique de laditte ville, par les maire, bourgoys et eschevins d'icelle, certains statutz et ordonnances dont lesdits supplians ont jusques à present usé et usent, desquelz statutz et ordonnances la teneur s'ensuit:
+  cs: |-
+    Ludvík, z Boží milosti král Francie. Oznamujeme všem přítomným i budoucím, že jsme přijali pokornou prosbu přísežných mistrů {maistres jurez} řemesla {mestier} krejčovství {taillenderie}, kabátcářství {pourpointerie} a [výroby] jiných oděvů {garnimens} a šatů {habitz} v našem městě a obci Poitiers. Praví se v ní, že před nějakým časem, kvůli mnoha stížnostem, které přicházely na chyby a nepořádky páchané v uvedeném řemesle těmi, kdo se jím zabývali, i jejich pacholky {varletz} a služebníky {serviteurs}, a také kvůli sporům, které den co den vznikaly mezi mistry {maistres} tohoto řemesla, protože si navzájem přetahovali pacholky a učně {apprentis} bez ohledu na to, zda dokončili svou službu, vydali a stanovili starosta {maire}, měšťané {bourgoys} a konšelé {eschevins} uvedeného města pro obecné blaho tohoto města jisté stanovy {statutz} a nařízení {ordonnances}, jichž uvedení prosebníci {supplians} až dosud užívali a užívají a jejichž znění následuje:
+- typ: odstavec
+  de: |-
+    LES maire, bourgoys et eschevins de la ville de Poictiers, à tous ceulx qui ces presentes lectres verront et orront, salut. Comme plusieurs plaintes et clameurs nous ayent pieça esté faites, et encores nous viennent de jour en jour, des faultes et abus qui se sont faiz et commis, font et commectent de jour en jour en l'office et mestier de taillenderie, pourpointerie et autres garnimens et habiz en laditte ville de Poictiers, par ceulx qui exercent ledit office et mestier, tant par faulte et coulpe de varletz et autres non expers oudit mestier, qui, soubz ombre des maistres d'icelluy, besongnent et ouvrent audit mestier; et aussi que plusieurs debatz ont esté et sont souvent entre les maistres dudit mestier, pour ce qu'ilz prennent les varletz et apprentis les uns des autres, sans avoir regard si lesdits apprentis ont fait et parachevé le temps par eulx promis à leursdits maistres: sçavoir faisons que nous, pour ces causes et autres touchans le bien publicque, voulans pourveoir aux choses dessusdittes, ainsi que à nous appartient, affin que ou temps avenir aucunes clameurs, plaintes, pertes et domaiges ne s'en puissent ensuivre en la chose publique de laditte ville, par l'advis et deliberation de Perrin Apostelle, Mathurin Regnault, Jehan Garzonyn, Jehan Ragneau, Jehan Taupinet, Guillaume Georget, Guillaume Nan, et plusieurs autres, François Frapera, Macé Renouart et Machan Jalite, maistres dudit mestier, par nous sur ce appellez, et après ce que par serment et aultrement les avons deuement interrogez sur le fait et gouvernement dudit mestier, et comment icelluy mestier ou temps avenir pourra prouffitablement et deuement estre gouverné au bien et prouffit de la chose publique de laditte ville, après ce qu'ilz ont donné leur consentement, avons fait et ordonné oudit mestier les statuz et ordonnances qui s'ensuivent:
+  cs: |-
+    Starosta, měšťané a konšelé města Poitiers všem, kdo tuto listinu {lectres} uvidí a uslyší, pozdrav. Již dávno k nám přicházely a dosud den co den přicházejí mnohé stížnosti a nářky na chyby a nepořádky, které se v úřadu a řemesle krejčovství, kabátcářství a [výroby] jiných oděvů a šatů v uvedeném městě Poitiers staly a byly spáchány a den co den se dějí a páchají těmi, kdo tento úřad a řemeslo vykonávají, a to vinou a zaviněním pacholků a jiných, kdo v tomto řemesle nejsou zběhlí a pod rouškou jeho mistrů v něm pracují a dělají; a mezi mistry tohoto řemesla také bývalo a často bývá mnoho sporů, protože si navzájem přetahují pacholky a učně bez ohledu na to, zda tito učni odsloužili a dokončili dobu, kterou svým mistrům slíbili. Oznamujeme proto, že my, z těchto důvodů a z jiných, jež se týkají obecného blaha, chtějíce výše uvedené věci opatřit, jak nám přísluší, aby z toho v budoucnu nemohly pro obec uvedeného města vzejít žádné nářky, stížnosti, ztráty ani škody, jsme po radě a poradě s mistry uvedeného řemesla, které jsme si k tomu předvolali – Perrin Apostelle, Mathurin Regnault, Jehan Garzonyn, Jehan Ragneau, Jehan Taupinet, Guillaume Georget, Guillaume Nan a mnoho dalších, François Frapera, Macé Renouart a Machan Jalite –, a poté, co jsme je pod přísahou i jinak náležitě vyslechli o výkonu a správě tohoto řemesla a o tom, jak by mohlo být v budoucnu prospěšně a náležitě spravováno k dobru a prospěchu obecného blaha uvedeného města, a poté, co k tomu dali svůj souhlas, vydali a nařídili pro toto řemeslo stanovy {statuz} a nařízení, která následují:
+- typ: odstavec
+  de: Et premierement, qu'à l'égard et visitation dudit mestier, seront esleuz,
+  cs: A předně, k dohledu {égard} na uvedené řemeslo a k jeho prohlídkám {visitation} budou zvoleni,
+- typ: nadpis
+  uroven: 2
+  de: NOTE.
+  cs: POZNÁMKA.
+- typ: odstavec
+  de: (a) Trésor des chartes, registre 198, pièce 290.
+  cs: (a) Trésor des chartes, registre 198, pièce 290.
+poznamky:
+- n: 1
+  text: 'Datum je uvedeno podle tehdejšího počítání roku od Velikonoc: březen „1461“ předcházel Velikonocům roku 1462 (18. dubna), podle dnešního počítání jde tedy o březen 1462. Ludvík XI. tehdy pobýval v Bordeaux. Do královské listiny je vložena listina městské rady v Poitiers z 29. června 1458 se stanovami (s. 402–404).'

@@ -1,0 +1,16 @@
+id: '320'
+list: '320'
+strana: verso
+sken: 335
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: LV. STATUTS DES CHAPELIERS.
+  cs: LV. Stanovy kloboučníků
+- typ: odstavec
+  de: |-
+    Pour les chapeliers, la durée de l'apprentissage est fixée à deux ans, et, pendant ces deux ans, les apprentis sont tenus de rester chez le même maître (2). Ils doivent, à leur entrée dans le métier, dix sols de bienvenue, dont cinq sols au profit de la confrérie et cinq sols aux maîtres (3). Les droits de maîtrise sont fixés à cinquante sols pour les ouvriers étrangers à la corporation (4), et réduits à douze
+  cs: |-
+    U kloboučníků {chapeliers} je učení {apprentissage} stanoveno na dva roky a po tyto dva roky jsou učni {apprentis} povinni zůstat u téhož mistra {maître} (2). Při vstupu do řemesla {métier} platí deset sou {sols} uvítacího poplatku {bienvenue}, z toho pět sou ve prospěch bratrstva {confrérie} a pět sou mistrům (3). Poplatky za mistrovské právo {droits de maîtrise} jsou stanoveny na padesát sou pro řemeslníky {ouvriers}, kteří k cechu {corporation} nepatří (4), a snižují se na dvanáct

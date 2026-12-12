@@ -1,0 +1,66 @@
+id: 028
+list: 028
+strana: verso
+sken: 112
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    n'aront excusacion souffissant, laquelle il seront tenus de faire sçavoir au sergent ou clerc du cierge dudit mestier, et s'aucun en est défaillant, il sera enqueux pour chacune fois en amende de xii deniers, à applicquer au prouffit dudit cierge.
+  cs: |-
+    nebudou mít dostatečnou omluvu, kterou budou povinni oznámit soudnímu sluhovi {sergent} neboli písaři svíce {clerc du cierge} uvedeného řemesla {mestier}. A kdo to zanedbá, propadne pokaždé pokutě {amende} 12 denárů {deniers}, jež se použije ve prospěch uvedené svíce.
+- typ: odstavec
+  de: |-
+    2. Item, est ordonné que tout ce qui sera donné pour boire à ceulx dudit mestier au retour de l'onneur du service de corps d'aucun d'icellui mestier, soit petit ou grant, que le moictié dudit don soit mis et converti au prouffit dudit cierge et l'autre moictié à boire entre eulx, comme bon leur samblera.
+  cs: |-
+    2. Item, nařizuje se, že ze všeho, co bude dáno na pití příslušníkům uvedeného řemesla, když se vracejí z pohřebních poct {l'onneur du service de corps} za někoho z tohoto řemesla, ať je to málo, nebo mnoho, polovina daru bude dána a použita ve prospěch uvedené svíce a druhá polovina se propije mezi nimi, jak uznají za dobré.
+- typ: odstavec
+  de: |-
+    3. Item, que quant aucun aprentiz sera mis de nouvel audit mestier, il sera tenu de paier une livre de cire, quant il commenchera à gaigner argent audit mestier, à convertir tout ce au prouffit dudit cierge.
+  cs: |-
+    3. Item, když bude k uvedenému řemeslu nově přijat nějaký učeň {aprentiz}, bude povinen zaplatit libru vosku, jakmile začne v uvedeném řemesle vydělávat peníze; to vše se použije ve prospěch uvedené svíce.
+- typ: odstavec
+  de: |-
+    4. Item, se aucun dudit mestier vient de nouvel ouvrer en ladicte ville d'Amiens, sitost qu'il y ara ouvré par xv jours, il sera tenu de paier au prouffit dudit cierge une livre de cire, et parmi ce sera demourra quitte de le paier désormais pour une fois tant seullement.
+  cs: |-
+    4. Item, přijde-li někdo z uvedeného řemesla nově pracovat do uvedeného města Amiens, bude povinen, jakmile tam bude pracovat 15 dní, zaplatit ve prospěch uvedené svíce libru vosku; tím bude napříště zproštěn dalšího placení[^1], [neboť to platí] jen jednou.
+- typ: odstavec
+  de: |-
+    5. Item, est ordonné que tous ceulx dudit mestier qui à icellui gaignent argent, demourans en ledicte ville d'Amiens, seront tenus de estre dudit cierge, de entrer en icellui, et seront contrains à paier, entériner et acomplir les coses dessusdites et chacune d'icelles; lequelle contraincte se fera par le sergent ou clerc dudit cierge, lequel aussy contraindera chacun dudit mestier qui à icellui gaignent argent à paier sa part et porcion dudit cierge, et pour ce faire ara de gaiges par an xii solz parisis, ung capperon de le livrée de ceulx dudit mestier et ii sols pour chacun corps ou nopces qu'il semonra, à prendre iceulx ii solz sur cellui ou ceulx qui le meteront en œuvre.
+  cs: |-
+    5. Item, nařizuje se, že všichni z uvedeného řemesla, kteří jím vydělávají peníze a bydlí v uvedeném městě Amiens, budou povinni být při uvedené svíci a vstoupit do ní[^2] a budou donuceni platit, plnit a vykonávat výše uvedené věci a každou z nich. Toto donucení provede soudní sluha neboli písař uvedené svíce, který také donutí každého z uvedeného řemesla, kdo jím vydělává peníze, aby platil svůj díl a podíl na uvedenou svíci. Za to bude mít ročně mzdu {gaiges} 12 pařížských sou {solz parisis}, kápi {capperon} v barvách {livrée} příslušníků uvedeného řemesla a 2 sou za každý pohřeb nebo svatbu, na které bude svolávat; tato 2 sou se vyberou od toho nebo těch, kdo ho k tomu najmou.
+- typ: odstavec
+  de: |-
+    Les ordonnances dessusdictes furent faictes, ordonnées et establies en l'eschevinage d'Amiens, en le voulenté et ou rappel desdis maire et eschevins, par sire Fremin Piédeleu, maieur d'Amiens, Jacque Clabaut, Jehan Plantehaie, Jacque du Gard, Pierre Waignet, Jehan Liesse, Thumas de Hénault, Jehan Lecoincte, Jacque de Cocquerel et Thumas de Courchelles, eschevins, le xvᵉ jour de juing l'an mil cccc et sept.
+  cs: |-
+    Výše uvedená nařízení {ordonnances} byla učiněna, nařízena a ustanovena v amienském konšelstvu {eschevinage}, podle vůle a s výhradou odvolání[^3] uvedených starosty a konšelů, a to [těmito osobami]: pan Fremin Piédeleu, starosta {maieur} Amiens, Jacque Clabaut, Jehan Plantehaie, Jacque du Gard, Pierre Waignet, Jehan Liesse, Thumas de Hénault, Jehan Lecoincte, Jacque de Cocquerel a Thumas de Courchelles, konšelé {eschevins}, 15. dne června léta 1407.
+- typ: odstavec
+  de: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 167 rº et vº.
+  cs: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 167 rº et vº.[^4]
+- typ: odstavec
+  de: 1407. 11 juillet.
+  cs: 11. července 1407.
+- typ: odstavec
+  de: |-
+    Sachent tout chil qui cest escript verront ou orront que, par les maire et eschevins de le cité d'Amiens, à la requeste des gens du mestier des tisserans de linge en le ville d'Amiens, et de leur consentement et accord, pour ce assamblez jusques au nombre de cincquante ou environ, tant maistre comme varlez, pardevant lesdits maieur et eschevins ou leurs commis et depputez quant à ce, a esté et est ordonné par lesditz maieur et eschevins, pour le bien et prouffiz
+  cs: |-
+    Vězte všichni, kdo tento zápis uvidí nebo uslyší, že starosta {maire} a konšelé města Amiens na žádost lidí z řemesla tkalců plátna {tisserans de linge} ve městě Amiens a s jejich souhlasem a svolením – shromáždilo se jich za tím účelem na padesát nebo kolem toho, jak mistrů {maistre}, tak pacholků {varlez}, před uvedeným starostou a konšely nebo jejich pověřenci a zmocněnci {commis et depputez} k tomu určenými – nařídili a nařizují uvedení starosta a konšelé pro dobro
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „et parmi ce sera demourra quitte“ – zdvojené sloveso (*sera* i *demourra*), patrně chyba opisu nebo
+    sazby; ve skenu je mezi „ce“ a „sera“ navíc tiskařská skvrna. Překládám podle smyslu: „tím bude … zproštěn“.
+- n: 2
+  text: |-
+    „Estre dudit cierge, entrer en icellui“ – být při svíci, vstoupit do ní, tj. stát se členem bratrstva, které svíci
+    vydržuje (srov. komentář editora na [[026|s. 26]]).
+- n: 3
+  text: |-
+    „En le voulenté et ou rappel“ – ustálená formule amienských nařízení: konšelstvo si vyhrazuje nařízení podle své
+    vůle změnit nebo odvolat.
+- n: 4
+  text: |-
+    Písmeno, jímž je registr označen (malá kapitálka), je ve skenu rozmazané; čtu „N“ podle zřetelného „coté N“
+    u téhož registru na [[030|s. 30]] (fol. 169–170). Číslo listu 167 má poškozenou sedmičku.

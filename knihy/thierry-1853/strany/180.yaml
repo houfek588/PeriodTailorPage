@@ -1,0 +1,63 @@
+id: '180'
+list: '180'
+strana: verso
+sken: 264
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et de cardons, et fouler sur selle ou sur establie et tondre, pour tenir ouvroir, sur peine de xxx solz d'amende, à applicquier les xiiii solz au prouffit de ladicte ville et les vi solz aux eswards dudit mestiers.
+  cs: |-
+    a štětkami {cardons}, valchovat na sedle {selle} nebo na ponku {establie} a postřihovat, aby mohl mít dílnu {ouvroir}[^1]; to pod pokutou {amende} 30 sou {solz}[^2], z nichž 14 sou připadne ve prospěch uvedeného města a 6 sou ohledačům {eswards} uvedeného řemesla {mestiers}.
+- typ: odstavec
+  de: |-
+    2. Item, que chacun dudit mestier sera tenu de ouvrer de toutes bonnes laines de saison filées au rouet, est assavoir de menre laines ou pelis de saison, les pelures faictes depuis le mi-aoust jusques en tondoison, et s'ilz ouvroient d'autre laine comme de gratifz, boures ou d'autres faulses et mauvaises estoffes, le filé qui en sera fait sera ars et paiera celui qui l'aura fait amende de xx solz, à applicquier comme dessus.
+  cs: |-
+    2. Item, že každý z uvedeného řemesla bude povinen pracovat ze samé dobré sezónní vlny {laines de saison} spředené na kolovratu {rouet}, totiž z vlny „menre“ {menre laines}[^3] nebo ze sezónní vlny z kůží {pelis}, stažené z kůží od poloviny srpna do doby stříže {tondoison}; a kdyby pracovali z jiné vlny, například z odpadu po počesávání {gratifz}, z vlněného odpadu {boures} nebo z jiných falešných a špatných materiálů {estoffes}, příze {filé}, která se z nich udělá, bude spálena a ten, kdo ji udělal, zaplatí pokutu 20 sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    3. Item, que nul ne porra rentraire aumuches ne bonnetz, que ce ne soit de fil de laine ou de soye bonnes et convenables, de la couleur de l'aumuche ou bonnet, à paine de vii solz d'amende, v à ladite ville, et ii solz ausdis eswars.
+  cs: |-
+    3. Item, že nikdo nesmí zašívat {rentraire} kukly {aumuches} ani čepice {bonnetz} jinak než dobrou a vhodnou vlněnou nebo hedvábnou nití {fil de laine ou de soye} v barvě kukly nebo čepice, pod pokutou 7 sou, z toho 5 sou uvedenému městu a 2 sou uvedeným ohledačům.
+- typ: odstavec
+  de: |-
+    4. Item, que lesdis ouvriers dudit mestier ne porront avoir ne tenir en leurs maisons que deux apprentis qui serviront quatre ans, pour ce que, se plus en avoient, ilz ne porroient diligemment ne souffisamment monstrer ne introduire lesdis mestiers ausdis aprentis oultre ledit nombre de deux, et sy ne porront les maistres dudit mestier prendre aprentis, sans apeler lesdis eswars et que ilz soient souffissans à tenir aprentis. Et qui fera le contraire, il paiera xx solz d'amende, les xiiii à la ville, et les vi ausdis eswars; et paiera chacun aprentis, quant il sera receu audit mestier, v solz pour leur cierge ou aux eswars, et ne pourront les maistres qui prenderont lesdis aprentis les mettre en œuvre jusques à ce qu'ilz aront paié lesdis drois, à paine de xx solz à ladite ville.
+  cs: |-
+    4. Item, že uvedení řemeslníci {ouvriers} tohoto řemesla nesmějí mít ani držet ve svých domech víc než dva učně {apprentis}, kteří budou sloužit čtyři roky, protože kdyby jich měli víc, nemohli by uvedeným učňům nad uvedený počet dvou řemeslo pečlivě a dostatečně ukázat ani je do něho uvést; a mistři {maistres} uvedeného řemesla nesmějí přijmout učně, aniž přivolají uvedené ohledače [a ti uznají], že jsou k držení učňů způsobilí {souffissans}. Kdo učiní opak, zaplatí pokutu 20 sou, z toho 14 městu a 6 uvedeným ohledačům; a každý učeň zaplatí, až bude do řemesla přijat, 5 sou na jejich svíci {cierge}[^4] neboli ohledačům; a mistři, kteří uvedené učně přijmou, je nesmějí zaměstnávat, dokud nezaplatí uvedené poplatky {drois}, pod pokutou 20 sou uvedenému městu.
+- typ: odstavec
+  de: |-
+    5. Item, quant ung aprentis vora lever son mestier, il sera tenu de faire son chief-d'oeuvre de tous poins, est assavoir tondre, fouler et apareillier, et feront serement les aprentis pardevant nous, en la présence desdis eswars, quant ilz lèveront leur mestier, qu'ilz feront bon et loyal ouvrage, et venderont bonnes denrées, loialles et marchandes.
+  cs: |-
+    5. Item, když bude chtít učeň založit své řemeslo, bude povinen zhotovit svůj mistrovský kus {chief-d'oeuvre} ve všech bodech, totiž postřihovat {tondre}, valchovat {fouler} a upravit {apareillier}; a učni, když budou své řemeslo zakládat, složí před námi v přítomnosti uvedených ohledačů přísahu, že budou dělat dobrou a poctivou práci a prodávat dobré, poctivé a obchodovatelné zboží {denrées}.
+- typ: odstavec
+  de: |-
+    6. Item, que nulz ouvriers de ladicte ville ne d'ailleurs ne porront ouvrer ne lever ouvroir, jusques à ce qu'ilz aront esté examinez par lesdis eswars, et qu'ilz seront souffissans, et en paiant xx solz, les x solz au prouffit de la ville et les autres x solz ausdis eswars.
+  cs: |-
+    6. Item, že žádní řemeslníci z uvedeného města ani odjinud nesmějí pracovat ani si otevřít dílnu, dokud je uvedení ohledači nevyzkoušejí a dokud nebudou [uznáni za] způsobilé, a to se zaplacením 20 sou, z nichž 10 sou ve prospěch města a druhých 10 sou uvedeným ohledačům.
+- typ: odstavec
+  de: |-
+    7. Item, que nulz ouvriers dudit mestier venans de dehors ne pourront ouvrer ne faire ouvrer, s'ilz n'ont esté examinez premièrement par lesdis eswars, et qu'ilz soient trouvez souffisans. Et ne porront lever leur mestier jusqu'à ce qu'ilz aront fait ung chief-d'oeuvre souffissant, et en paiant les drois de la ville et des eswars, à paine de xx solz d'amende, à prendre sur le maistre qui telz
+  cs: |-
+    7. Item, že žádní řemeslníci tohoto řemesla přicházející odjinud nesmějí pracovat ani dávat pracovat, pokud je nejprve nevyzkoušeli uvedení ohledači a pokud nebyli shledáni způsobilými. A nesmějí si založit řemeslo, dokud nezhotoví dostatečný mistrovský kus a nezaplatí poplatky městu a ohledačům; to pod pokutou 20 sou, kterou zaplatí mistr, jenž by takové
+poznamky:
+- n: 1
+  text: |-
+    Výčet popisuje dokončovací práce čepičáře na pletené čepici či kukle: počesání soukenickými štětkami (cardons,
+    plody štětky soukenické) k vytažení vlasu, postřižení vlasu nůžkami a valchování rukama „na sedle nebo na ponku“
+    (selle – lavice či podložka, na níž se výrobek hnětl, establie – pracovní stůl).
+- n: 2
+  text: |-
+    Tisk má „xxx solz“, ale dělení pokuty (14 + 6 sou) dává 20 sou jako u ostatních článků; „xxx“ je patrně chyba
+    opisu nebo sazby za „xx“. V textu ponechávám číslo tisku.
+- n: 3
+  text: |-
+    „Menre laines“ – nejisté. Snad pikardská podoba slova „mère laine“ (nejlepší vlna z hřbetu ovce, vlna z rouna),
+    k níž je protikladem „pelis“ (pelades, vlna stažená z kůží poražených ovcí); méně pravděpodobně „menre“ = „moindre“
+    (drobnější, kratší vlna). Gratifz (gratuis) – vlna vyčesaná při počesávání látky, odpad; boures (bourre) – vlněný odpad,
+    chlupy a krátká odpadní vlna.
+- n: 4
+  text: |-
+    Svíce (cierge) – svíce bratrstva řemesla nošená v procesích; její pokladna sloužila jako společná pokladna řemesla
+    (srov. čl. 7: polovina pokuty „au cierge dudit mestier“).

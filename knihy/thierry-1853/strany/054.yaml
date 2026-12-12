@@ -1,0 +1,33 @@
+id: '054'
+list: '054'
+strana: verso
+sken: 138
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    cet état de choses à l'importation des draps étrangers et aux habitudes paresseuses des ouvriers, rendit, pour remédier au mal, le 5 juin 1409, une ordonnance qui fut confirmée par Charles VI, le 17 du même mois. Elle est publiée dans le grand Recueil des ordonnances des rois de France.
+  cs: |-
+    tento stav dovozu cizích suken {draps} a lenivým zvykům řemeslníků {ouvriers}, vydalo 5. června 1409 k nápravě tohoto zla nařízení {ordonnance}, které 17. téhož měsíce potvrdil Karel VI. Je otištěno ve velké sbírce nařízení francouzských králů (Recueil des ordonnances des rois de France)[^1].
+- typ: odstavec
+  de: |-
+    L'acte de 1409 porte que les anciens statuts seront maintenus dans toute leur force, et ajoute plusieurs dispositions nouvelles. Les draps forains devront, pour être vendus à Amiens, valoir au moins douze sous l'aune (à l'aune d'Amiens), porter le sceau d'une ville de loi, et avoir été visités par les eswards de la draperie (art. 1 et 3). Il est enjoint aux ouvriers de se rendre exactement au travail le matin et après dîner au son de la cloche (art. 4). Aucuns draps fabriqués à Amiens ou au dehors, dit l'article 5, ne pourront être mis en vente qu'autant qu'ils auront été tondus et retrais suffisamment. L'article 6 oblige les chaussetiers, parmentiers et tondeurs à sèche table, à exercer exclusivement leur métier, sans empiéter d'aucune façon les uns sur les autres. Enfin, une amende de quarante sous et l'emprisonnement sont les peines portées contre ceux qui auront enfreint l'ordonnance.
+  cs: |-
+    Listina z roku 1409 stanoví, že staré stanovy {statuts} zůstávají v plné platnosti, a přidává několik nových ustanovení. Přespolní sukna {draps forains} musí mít, mají-li se prodávat v Amiens, hodnotu nejméně dvanáct sou {sous} za loket {aune} (podle amienského lokte), nést pečeť {sceau} některého města s vlastním právem {ville de loi}[^2] a být prohlédnuta ohledači {eswards} soukenictví {draperie} (čl. 1 a 3). Řemeslníkům se ukládá, aby se ráno a po obědě dostavovali přesně k práci na znamení zvonu (čl. 4). Podle článku 5 nesmějí být žádná sukna vyrobená v Amiens nebo jinde dána do prodeje, dokud nebudou „dostatečně postřižena a upravena“ {tondus et retrais suffisamment}. Článek 6 ukládá nohavičkářům {chaussetiers}, krejčím {parmentiers} a postřihačům na suchém stole {tondeurs à sèche table}, aby provozovali výhradně své vlastní řemeslo {métier} a nijak si navzájem nezasahovali do práce. Konečně tresty stanovené pro ty, kdo nařízení poruší, jsou pokuta {amende} čtyřiceti sou a vězení.
+- typ: odstavec
+  de: |-
+    Rec. des ordonn. des rois de France, t. IX, p. 437. – Arch. de l'hôtel de ville d'Amiens, reg. aux chartes coté M, fol. 15 rº, et 26 rº et vº.
+  cs: |-
+    Rec. des ordonn. des rois de France, t. IX, p. 437. – Arch. de l'hôtel de ville d'Amiens, reg. aux chartes coté M, fol. 15 rº, et 26 rº et vº.
+poznamky:
+- n: 1
+  text: |-
+    Text nařízení editor neotiskuje, odkazuje na Secoussovu sbírku *Ordonnances des rois de France*, sv. IX, s. 437 –
+    tato listina (potvrzení Karla VI. z 17. června 1409) je v naší edici přeložena v knize Secousse 1755, s. 437–439.
+    Na konci strany začíná kus XXIII (usnesení konšelstva o městských volbách), který do edice nepatří.
+- n: 2
+  text: |-
+    *Ville de loi* – město s vlastním soudem a správou (*loi* = městský magistrát), jehož pečeť na suknu zaručovala
+    úřední kontrolu jakosti.

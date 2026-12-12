@@ -1,0 +1,43 @@
+id: '548'
+list: '548'
+strana: verso
+sken: 632
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    troux et une rompture, ne porront porter sceaulx, sur peine de rendre l'intérest par ycelluy à qui sera la faulte; mais, pour ung trou et une rompture ou pour deux troux seullement, il ne laira point à porter le seau de ladicte ville et sans amende.
+  cs: |-
+    díry a jedna trhlina, nesmějí nést pečeti {sceaulx}, pod trestem, že ten, kdo chybu zavinil, nahradí škodu {intérest}; ale pro jednu díru a jednu trhlinu nebo jen pro dvě díry [atlas] nepřestane nést pečeť uvedeného města, a to bez pokuty {amende}.
+- typ: odstavec
+  de: |-
+    20. Item, que nul ne nulle ne porra faire ne faire faire aucun satin ne aultre ouvraige de saieterie, s'il n'est maistre ou maistresse dudict mestier aians fais leurs apprentissages en ladicte ville, et qu'il soit demourant en la clôture d'icelle ville, sur peine de confisquer son ouvraige et de quarante solz parisis d'amende, à applicquer comme dessus, et pour chacune fois, saouf lesdicts habitans pour leur user seullement.
+  cs: |-
+    20. Item, nikdo, muž ani žena, nesmí zhotovovat ani dávat zhotovovat žádný atlas {satin} ani jiné sajetářské zboží {ouvraige de saieterie}, není-li mistrem {maistre} nebo mistryní {maistresse} uvedeného řemesla {mestier}, kteří se vyučili {apprentissages} v uvedeném městě, a nebydlí-li v hradbách {clôture} tohoto města, pod trestem zabavení svého zboží a pokuty 40 pařížských sou {solz parisis}, jež se rozdělí jako výše, a to pokaždé; s výjimkou uvedených obyvatel, [dávají-li si zboží zhotovit] jen pro vlastní potřebu.
+- typ: odstavec
+  de: |-
+    21. Item, que nul ne nulle non maistre ou maistresse dudit mestier ne porront faire faire aucun ouvraige de saieterie, comme saies, satins, estadines ou aultre ouvraige en saieterie, se ce n'est pour leur user, et que ceulx et celles qui feront faire telz ouvraiges seront tenus faire serment pardevant nous que l'ouvraige qu'ilz font ainsy faire est à eulx et pour leur user, comme dit est, sur peine de soixante solz parisis d'amende, à applicquer comme dessus, en tant que, se aultrement il se faisoit, ilz seroient prévillegiez comme les aultres maistres qui ont acquis le previllége et qui doivent vivre dudict mestier.
+  cs: |-
+    21. Item, nikdo, muž ani žena, kdo není mistrem nebo mistryní uvedeného řemesla, nesmí dávat zhotovovat žádné sajetářské zboží, jako saie {saies}, atlasy, estadiny {estadines} nebo jiné sajetářské zboží, leda pro vlastní potřebu; a ti, kdo si takové zboží dají zhotovit, budou povinni před námi přísahat, že zboží, které si tak dávají zhotovit, je jejich a pro jejich vlastní potřebu, jak bylo řečeno, pod pokutou 60 pařížských sou, jež se rozdělí jako výše; neboť kdyby se to dělo jinak, požívali by týchž výsad {prévillegiez} jako ostatní mistři, kteří výsadu {previllége} nabyli a mají se uvedeným řemeslem živit.
+- typ: odstavec
+  de: |-
+    22. Item, que nul maistre ne maistresse dudict mestier de saieterie ne puist avoir apprentis ou apprentisse, s'il ne besongne à luy et en sa maison, et que en son ouvrage nul ne nulle n'y ait part ne porcion, sur l'amende de lx solz parisis pour chacune fois, à applicquer comme dessus.
+  cs: |-
+    22. Item, žádný mistr ani mistryně uvedeného sajetářského řemesla nesmí mít učně {apprentis} ani učednici {apprentisse}, leda by pracoval sám na sebe a ve svém domě a nikdo, muž ani žena, neměl na jeho díle podíl či účast, pod pokutou 60 pařížských sou pokaždé, jež se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    23. Item, que doresenavant une femme lyée de mary ne puist estre apprentisse dudict mestier soubz qui que ce soit; aultrement ledict mestier se feroit à chacun commun, qui tourneroit au détriment de la chose publicque, parce que chacun ne poeult en icelle ville user que d'un mestier seullement pour l'entreténement de la communauté et ainsy que en tel cas on use par toutes villes de loy.
+  cs: |-
+    23. Item, napříště nesmí být vdaná žena {femme lyée de mary} učednicí uvedeného řemesla u kohokoli; jinak by se uvedené řemeslo stalo obecným pro každého, což by bylo na škodu obecného dobra {chose publicque}, protože v tomto městě smí každý provozovat jen jedno řemeslo pro udržení společné domácnosti {communauté}[^1], jak se to v takovém případě zachovává ve všech městech s vlastním právem {villes de loy}.
+- typ: odstavec
+  de: |-
+    24. Item, que doresnavant que nul apprentis ou apprentisse ne porront passer leur temps de apprentissages, s'ilz ne besongnent continuellement en la maison de leurs maistres et maistresses, et là où il y aura faulte trouvée par les maistres eswars dudict mestier, oultre et par dessus six sepmaines, sans le consentement desdicts maistres, pour le discontinuement dudit mestier, tant aux apprentis ou apprentisses comme à leursdicts maistres ou maistresses, lesdicts maistres et eswars dudict mestier le porront faire évocquer pour les faire tracher dudict registre, s'il est trouvé que faire se doit, pour ce que, le temps passé, pluisieurs ont esté passez maistres dudict mestier sans y riens congnoistre ne savoir.
+  cs: |-
+    24. Item, napříště žádní učni ani učednice nesmějí dokončit svou učební dobu {temps de apprentissages}, nepracují-li nepřetržitě v domě svých mistrů a mistryň; a kde mistři ohledači {eswars} uvedeného řemesla zjistí přestupek – přerušení uvedeného řemesla na víc než šest týdnů bez souhlasu uvedených mistrů, ať ze strany učňů nebo učednic, či jejich uvedených mistrů nebo mistryň –, budou je uvedení mistři a ohledači uvedeného řemesla moci dát předvolat a dát je vyškrtnout {tracher} z uvedeného rejstříku {registre}, uzná-li se, že je to třeba; neboť v minulosti se mnozí stali mistry uvedeného řemesla, aniž by se v něm v čemkoli vyznali nebo cokoli uměli.
+poznamky:
+- n: 1
+  text: |-
+    *Communauté* zde podle výkladu editora v úvodním komentáři ([[541|s. 541]]) znamená „domácnost“ (*ménage*):
+    manžel a manželka nesmějí provozovat dvě různá řemesla.

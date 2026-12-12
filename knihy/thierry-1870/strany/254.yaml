@@ -1,0 +1,23 @@
+id: '254'
+list: '254'
+strana: verso
+sken: 269
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    appert ou en couvert, aucuns traym et filais à aultruy, se n'est en jour de joeudy ou de samedi en l'eschevinage de le dite ville, sur paine de lx solz d'amende à applicquier à la dicte ville et pugnition de prison.
+  cs: |-
+    veřejně či skrytě, nějaký cizí útek {traym} a přízi {filais}[^1], leda ve čtvrtek nebo v sobotu v konšelském domě {eschevinage} uvedeného města, pod pokutou {amende} 60 sou {solz}, která připadne uvedenému městu, a pod trestem vězení.[^2]
+- typ: odstavec
+  de: Archives d'Abbeville, Registre des statuts des corporations d'arts et métiers, p. 213.
+  cs: Archives d'Abbeville, Registre des statuts des corporations d'arts et métiers, p. 213.
+poznamky:
+- n: 1
+  text: |-
+    Traym (traime) = útková příze, filais (filé) = příze; „à aultruy“ – patřící jiným. Zákaz má zřejmě bránit výkupu příze, kterou přadleny dostaly ke zpracování od jiných a zpronevěřily ji; prodej byl dovolen jen veřejně, o trzích ve čtvrtek a v sobotu na radnici.
+- n: 2
+  text: |-
+    Od poloviny strany následuje kus XVII (usnesení konšelstva o přijetí malomocného do města, 1448–1449) a začátek kusu XVIII (stanovy truhlářů), které do edice nepatří a nejsou přepsány.

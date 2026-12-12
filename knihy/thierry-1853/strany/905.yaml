@@ -1,0 +1,40 @@
+id: '905'
+list: '905'
+strana: recto
+sken: 989
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sçavoir faisons que, le tout meurement veu et considéré en plusieurs assemblées d'eschevinaige et tous pour l'augmentacion dudit estat de saieterye, honneur et réputation de ladite ville et du bien public, avons, par manière de provision et tant que autrement y sera pourveu, dict, ordonné et statué, disons, statuons et ordonnons ce qui s'ensuit..... Et pour le désir que nous avons de veoir meilleur ordre, police et esgardize audit estat que le passé, ordonnons que lesdits saieteurs nous présenteront les noms et surnoms de quarante maîtres saieteurs des plus expers et congnoissans, bien famez et renommez, nez en loyal mariaige, n'estant marchans de la saieterye, courtier, facteurs ny associez des marchans, pour en choisir par nous les vingt, lesquelz auront povoir pour ung an seulement et aller et se départir cinq en chacun quartier de la ville, avec le jaulge de la largeur des pièces d'ouvraige dudict estat, toutes les fois que bon leur plaira, et du moins seront chargez y aller les jours de lundy et jœudy, pour veoir et visiter toutes les pièces qui seront sur l'estille, congnoistre si le tout sera en largeur et en compte, si les rocz seront bons, flatriz, de jaulge, en compte et rempliz de fil, et sy les saieteurs observent en tous poinctz les brefz et ordonnances dudit mestier, afin de dénoncer les contrevenans par devers nous pour en faire la correction et punicion, sans que ladite vingtaine ayt aucuns sallères pour lesdites visitations, sinon leur part aux amendes, qu'ils dénonceront suivant les brefz lorsqu'elles seront par nous adjugées et non au précédent, et sans en pouvoir accorder, sur peine de concution.
+  cs: |-
+    oznamujeme, že poté, co jsme vše zrale uvážili a zvážili na několika shromážděních konšelstva {eschevinaige}, a to vše ke zvelebení řečeného sajetářského řemesla {estat de saieterye}, ke cti a dobré pověsti řečeného města a k obecnému blahu, jsme prozatímně {par manière de provision} a dokud nebude jinak opatřeno, řekli, nařídili a ustanovili, a říkáme, ustanovujeme a nařizujeme, co následuje….. A poněvadž si přejeme vidět v řečeném řemesle lepší pořádek, dozor {police} a ohledání {esgardize} než dosud, nařizujeme, aby nám řečení sajetáři {saieteurs} předložili jména a příjmení čtyřiceti mistrů {maîtres} sajetářů z nejzkušenějších a nejznalejších, dobré pověsti a vážnosti, zrozených v řádném manželství, kteří nejsou kupci se sajetářským zbožím {saieterye}, dohodci {courtier}, faktory {facteurs} ani společníky kupců, abychom z nich sami vybrali dvacet; ti budou mít pravomoc pouze na jeden rok a budou chodit a rozdělí se po pěti do každé čtvrti {quartier} města s měrkou {jaulge} šíře kusů zboží {pièces d'ouvraige} řečeného řemesla, kdykoli se jim zlíbí, nejméně však budou povinni tam chodit v pondělí a ve čtvrtek, aby prohlédli a prozkoumali {visiter} všechny kusy, které budou na stavu {estille}, a zjistili, zda vše bude mít správnou šíři a počet [nití] {en compte}, zda paprsky {rocz} budou dobré, ocejchované {flatriz}, předepsané míry, se správným počtem [zubů] a plně obsazené nití {fil}, a zda sajetáři ve všech bodech dodržují řády {brefz} a nařízení {ordonnances} řečeného řemesla {mestier}, aby nám přestupníky oznámili k nápravě a potrestání. Řečená dvacítka {vingtaine} za tyto prohlídky nebude mít žádnou odměnu {sallères} kromě svého podílu z pokut {amendes}, které oznámí podle řádů, a to až když je přiřkneme my, nikoli dříve, a nesmí se o ně [s provinilými] dohadovat pod trestem za vydírání {concution}.[^1]
+- typ: odstavec
+  de: |-
+    Et à ces fins seront tenuz les ferreurs en blanc sur l'estille de ladite saieterye mectre ès mains de ladite vingtaine la jaulge de la largeur desdites pièces d'ouvraige quy leur a cy-devant esté mis ès mains, et ce en dedens vingt-quatre heures après que ladite vingtaine sera instituée et qu'elle aura faict et prestée le serment solemnel par devers nous de garder et faire garder les ordonnances dudit mestier, et à quoy lesdits ferreurs seront contrainctz par corps.
+  cs: |-
+    A za tím účelem budou plombovači na bílo při stavu {ferreurs en blanc sur l'estille} řečeného sajetářství povinni odevzdat do rukou řečené dvacítky měrku šíře řečených kusů zboží, která jim byla dříve svěřena, a to do dvaceti čtyř hodin poté, co bude řečená dvacítka ustanovena a co před námi vykoná a složí slavnostní přísahu, že bude zachovávat a dávat zachovávat nařízení řečeného řemesla; a k tomu budou řečení plombovači donuceni osobní vazbou {contrainctz par corps}.
+- typ: odstavec
+  de: |-
+    Entendons touteffois que lesdits féreurs sur l'estille puissent continuer l'exercice de leurs estatz et offices, et chacun jour aller en personnes aux tours et départemens où ilz sont establiz, pour ferrer sur l'estille les pièces d'ouvraige qu'ilz y trouveront, en quelque poinct que la pièce soit commencée, d'aultant que leur plomb ne testiffiera plus autre chose sinon que la pièce sera ouvraige de ceste ville d'Amyens; ce que leurs enjoingnons faire, sans povoir ferrer lesdites pièces d'ouvraige jus de l'estille, à peine de deux escuz d'amende.
+  cs: |-
+    Chceme však, aby řečení plombovači na stavu mohli i nadále vykonávat své služby a úřady {offices} a každý den osobně obcházet okrsky {tours} a obvody {départemens}, v nichž jsou ustanoveni, a plombovat {ferrer} na stavu kusy zboží, které tam najdou, ať je kus rozpracován v jakémkoli stadiu, neboť jejich plomba {plomb} nebude již dosvědčovat nic jiného, než že kus je výrobkem tohoto města Amiens. To jim ukládáme činit, aniž by směli plombovat řečené kusy zboží sňaté ze stavu, pod pokutou {amende} dvou écu {escuz}.[^2]
+- typ: odstavec
+  de: |-
+    Auront aussi iceulx ferreurs en blanc sur l'estille leurs droictz ordinères pour l'entier enregistrement des aprentis dudit mestier, et les présenteront par devers nous comme de coustume.
+  cs: |-
+    Tito plombovači na bílo při stavu budou mít také své obvyklé poplatky {droictz} za úplný zápis učňů {aprentis} řečeného řemesla a budou nám je předvádět jako obvykle.
+- typ: odstavec
+  de: |-
+    En ce qu'il touche les chefs-d'œuvres dudit estat, ilz seront faictz par les
+  cs: |-
+    Pokud jde o mistrovské kusy {chefs-d'œuvres} řečeného řemesla, budou je zhotovovat
+poznamky:
+- n: 1
+  text: |-
+    Pět teček za „ce qui s'ensuit“ je v tisku a značí, že editor zde část nařízení vynechal. *Jaulge* (jauge) je měrka, cejchované měřidlo šíře tkaniny; *rocz* (ros) jsou tkalcovské paprsky, jejichž šíře a počet zubů určovaly šíři a dostavu látky; *flatriz* (od *flatrir*, vypálit či vyrazit značku) = opatřené úřední značkou. *En compte* („v počtu“) se týká předepsaného počtu nití v osnově, resp. zubů paprsku. *Brefz* (brefs) jsou cechovní řády, tj. psané předpisy řemesla, podle nichž se ukládaly pokuty. *Sallères* = salaires, odměna. *Concution* = concussion, zneužití úřadu k vymáhání peněz; ohledači tedy nesměli pokuty sami „vyjednávat“ či odpouštět.
+- n: 2
+  text: |-
+    Plombovači na bílo (*ferreurs en blanc sur l'estille*) dosud svou plombou na stavu zřejmě osvědčovali i jakost kusu; nově má jejich plomba dokládat jen to, že kus byl utkán v Amiens, a ohledání jakosti přechází na dvacítku. *Jus de l'estille* = dolů ze stavu, tj. již sňaté kusy.

@@ -1,0 +1,33 @@
+id: '624'
+list: '624'
+strana: verso
+sken: 639
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: II. DOCUMENT RELATIF A UNE CAISSE DE SECOURS ÉTABLIE PAR LES DRAPIERS DE DOULLENS¹.
+  cs: II. Dokument o podpůrné pokladně zřízené soukeníky v Doullens¹.
+- typ: odstavec
+  de: |-
+    Les drapiers de Doullens, dont l'industrie avait, au moyen âge, une certaine importance, avaient décidé que, pour assurer des ressources à ceux d'entre eux auxquels le travail viendrait à manquer, on prélèverait sur le prix de main-d'œuvre de chaque pièce de drap une somme de quatre deniers, qui serait mise en réserve et distribuée au fur et à mesure des besoins. Cette somme fut effectivement prélevée pendant l'espace de six ans, mais les drapiers n'en firent jamais la répartition. Le maire et les échevins de Doullens, voulant faire cesser cet état de choses, s'adressèrent à l'échevinage d'Abbeville pour demander quelles mesures il fallait prendre contre ceux des drapiers qui pouvaient avoir détourné les fonds à leur profit; l'échevinage d'Abbeville, n'ayant jamais eu à juger une affaire de ce genre, demanda conseil aux magistrats municipaux d'Amiens, et ceux-ci répondirent que, si pareille chose était arrivée à Amiens, l'échevinage aurait banni à perpétuité le maïeur et l'échevin de la bannière qui n'auraient point distribué l'argent affecté à la caisse de secours, et qu'en outre il aurait mis en prison et puni d'une forte amende les autres membres de la corporation.
+  cs: |-
+    Soukeníci {drapiers} v Doullens, jejichž řemeslo mělo ve středověku jistý význam, se usnesli, že aby zajistili prostředky těm z nich, jimž by se nedostávalo práce, bude se ze mzdy za utkání každého kusu sukna {pièce de drap} srážet částka čtyř denárů {deniers}, která se bude ukládat a rozdělovat podle potřeby. Tato částka se skutečně vybírala po dobu šesti let, ale soukeníci ji nikdy nerozdělili. Starosta {maire} a konšelé {échevins} z Doullens, kteří chtěli tento stav ukončit, se obrátili na abbevillské konšelstvo {échevinage} s dotazem, jaká opatření je třeba učinit proti těm soukeníkům, kteří snad zpronevěřili peníze ve svůj prospěch; abbevillské konšelstvo, které nikdy podobnou věc nesoudilo, požádalo o radu městské úředníky v Amiens a ti odpověděli, že kdyby se něco takového stalo v Amiens, konšelstvo by navždy vypovědělo starostu {maïeur} a konšela korouhve {bannière}, kteří nerozdělili peníze určené pro podpůrnou pokladnu {caisse de secours}, a ostatní členy cechu {corporation} by navíc uvěznilo a potrestalo vysokou pokutou {amende}.
+- typ: odstavec
+  de: Entre 1301 et 1314.
+  cs: Mezi lety 1301 a 1314.
+- typ: odstavec
+  de: |-
+    Avint à Doullens que uns maires et uns eskevins de le banière des tisserans et aucuns autre tout de chele meisme banière firent un acors et parfianche, que nus tisteroit dras pour mains d'un chertain nombre d'argent que il y mirent; et que de chascun dras que il tisteroient, il meteroient quatre deniers en une boiste, et l'argent de chele boiste departiroient à chiaus qui aroient deffaute de vaagne; et
+  cs: |-
+    Stalo se v Doullens, že jeden starosta {maires} a jeden konšel {eskevins} korouhve {banière} tkalců {tisserans} a někteří další, všichni z téže korouhve, uzavřeli dohodu a přísežný slib {acors et parfianche}, že nikdo nebude tkát sukno {dras} za méně než za jistou částku peněz, kterou si stanovili; a že z každého sukna, které utkají, vloží čtyři denáry do pokladničky {boiste} a peníze z této pokladničky rozdělí těm, kdo budou mít nedostatek výdělku {deffaute de vaagne};[^1] a
+- typ: odstavec
+  de: |-
+    ¹ Cette pièce doit être placée entre 1301 et 1314, attendu que, dans le Livre rouge d'Abbeville, auquel nous l'avons empruntée, elle est datée de la mairie de Hue Broquete, et que cet officier fut appelé quatre fois à remplir les fonctions de maire durant la période que nous venons d'indiquer.
+  cs: |-
+    ¹ Tento kus je třeba klást mezi léta 1301 a 1314, neboť v abbevillské Livre rouge (Červené knize), z níž jsme jej převzali, je datován obdobím, kdy byl starostou Hue Broquete, a tento úředník byl během uvedeného období čtyřikrát povolán do úřadu starosty.
+poznamky:
+- n: 1
+  text: |-
+    Pikardské tvary: *uns maires, uns eskevins* = un maire, un échevin (1. pád j. č.); *le banière* = la bannière; *chele* = celle; *nus tisteroit* = nul ne tisserait; *mains* = moins; *chiaus* = ceux; *vaagne* = gaagne, gain (výdělek, práce). *Parfianche* – přísežný slib, závazek na víru. Komentář editorů mluví o soukenících (drapiers), listina o korouhvi tkalců (tisserans); dohoda přitom kromě pokladny stanovila i nejnižší cenu za tkaní sukna.

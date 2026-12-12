@@ -1,0 +1,54 @@
+id: '789'
+list: '789'
+strana: recto
+sken: 873
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    suivables bien assortiz, le bon sera couppé d'un costé et le mauvais de l'autre et les pièces rendues à l'ouvrier, lequel pour ladicte défection sera condampné en quarante solz parisis d'amende pour la première fois, et pour la deuxiesme et troiziesme fois en double et tripple amende.
+  cs: |-
+    stejnoměrné a dobře sladěné příze {fillés suivables}, dobré [části] se odstřihnou na jednu stranu a špatné na druhou a díly se vrátí řemeslníkovi {ouvrier}, který bude za řečenou vadu poprvé odsouzen k pokutě {amende} čtyřiceti pařížských sou {solz parisis}, podruhé a potřetí k dvojnásobné a trojnásobné pokutě.
+- typ: odstavec
+  de: |-
+    Les plombz dont lesditz esgardz useront, tant sur l'estille que sur lesdites halles, seront de quarante à la livre en poisanteur, et s'ilz les font plus légers, ils escherront en xx solz parisis d'amende.
+  cs: |-
+    Olověné plomby {plombz}, které budou řečení ohledači {esgardz} používat jak na stavu {estille}, tak v řečené tržnici {halles}, budou mít takovou váhu, aby jich šlo čtyřicet na libru {livre}; udělají-li je lehčí, propadnou pokutě 20 pařížských sou.
+- typ: odstavec
+  de: |-
+    Tous lesdicts maistres ne poulront besongner dudict mestier à la chandelle ou aultre lumière, en quelque temps que ce soit, ni ailleurs que ès chambres et ouvoirs respondans sur rue jusques et comprins le troiziesme estage, ce que nous leur défendons, en peine de vingt solz parisis d'amende.
+  cs: |-
+    Žádný z řečených mistrů {maistres} nesmí v kteroukoli roční dobu pracovat v řečeném řemesle {mestier} při svíčce ani při jiném světle ani jinde než v místnostech a dílnách {ouvoirs} obrácených do ulice až do třetího patra včetně; to jim zakazujeme pod pokutou dvaceti pařížských sou.
+- typ: odstavec
+  de: |-
+    Et pour ce que par les briefs, statutz et réglement du mestier de saieterie il est expressément ordonné que le fil de saiette, qui est le fil sec, se doibt vendre au marché et lieu acoustumé derrière le beffroy et non ailleurs en ladicte ville, et que nul n'en poulra achepter s'il n'est maistre saieteur ou maistresse saietière résidens et demourans en ladicte ville, nous, en réitérant ledict reiglement, désirans conserver lesdicts maistres saieteurs en icelluy, avons faict et faisons deffence aux maistres dudict nouveau mestier de saieteur drappant de achepter ou faire achepter par personnes interposées audict marché au fillé ny ailleurs en ladicte ville aulcun fil de saiette, pour emploier en leurs pièces d'ouvrages, en peine de soixante solz parisis d'amende; bien poulront iceulx aller ou envoier achepter aux champs hors de ladicte ville où bon leur semblera, et sy poulront pareillement pigner, laver, carder et filler la layne grasse en leurs maisons, pour l'emploier en leur ouvrage seullement, sans en pouvoir vendre à aultruy, ce que nous leur défendons, en peine de lx solz parisis et de confiscation.
+  cs: |-
+    A protože řády {briefs}, stanovy {statutz} a předpisy {réglement} sajetářského řemesla výslovně nařizují, že sajetová příze {fil de saiette}, to jest suchá příze, se má prodávat na trhu a na obvyklém místě za zvonicí {beffroy}[^1] a nikde jinde v řečeném městě a že ji nikdo nesmí kupovat, není-li mistrem sajetářem {saieteur} nebo mistryní sajetářkou {maistresse saietière} usedlými a bydlícími v řečeném městě, my, obnovujíce řečený předpis a přejíce si zachovat řečené mistry sajetáře v jeho požívání, jsme zakázali a zakazujeme mistrům řečeného nového řemesla soukenického sajetáře {saieteur drappant} kupovat nebo dávat kupovat prostřednictvím jiných osob na řečeném trhu s přízí {marché au fillé} nebo jinde v řečeném městě jakoukoli sajetovou přízi k použití do svých kusů zboží, pod pokutou šedesáti pařížských sou; smějí však sami chodit nebo posílat nakupovat na venkov mimo řečené město, kam uznají za dobré, a smějí rovněž ve svých domech česat {pigner}, prát, mykat {carder} a příst mastnou vlnu {layne grasse}, ale jen k použití pro svou vlastní práci, aniž by ji směli prodávat jiným, což jim zakazujeme pod pokutou 60 pařížských sou a zabavení {confiscation}.
+- typ: odstavec
+  de: |-
+    En toutes les amendes susdictes qui seront par nous adjugés, lesdicts esgardz ou aultres accusateurs aulront ung tiers.
+  cs: |-
+    Ze všech výše uvedených pokut, které uložíme, dostanou řečení ohledači nebo jiní oznamovatelé třetinu {tiers}.
+- typ: odstavec
+  de: |-
+    Le tout par provision et tant que aultrement par nous en sera ordonné, comme dict est, nonobstant et sans préjudice aux appellations interjectées, tant par les tisserandz de draps, par aulcuns maistres saieteurs, que aultres.
+  cs: |-
+    To vše prozatímně a dokud o tom jinak nenařídíme, jak bylo řečeno, bez ohledu na odvolání podaná tkalci sukna {tisserandz de draps}, některými mistry sajetáři i jinými, a bez újmy těmto odvoláním.
+- typ: odstavec
+  de: |-
+    Faict en nostre eschevinage, le jeudy dernier jour d'aoust mil cinq cens soixante-dix.
+  cs: |-
+    Učiněno v našem konšelstvu {eschevinage} ve čtvrtek, posledního dne srpna 1570.
+- typ: odstavec
+  de: |-
+    Publié à son de trompe et cry publicq par les carfours ordinaires acoustumez à faire criz et publications en icelle ville et au marché au fillé derrière le beffroy, icelluy séant le samedy second jour de septembre mil cinq cens soixante-dix.
+  cs: |-
+    Vyhlášeno za zvuku trubky a veřejným provoláním na obvyklých křižovatkách, kde se v tomto městě konají provolání a vyhlášky, a na trhu s přízí za zvonicí, když tento trh zasedal, v sobotu 2. září 1570.
+- typ: odstavec
+  de: Arch. de l'hôtel de ville d'Amiens, reg. Q 1, fol. 88 rº à 91 rº.
+  cs: Arch. de l'hôtel de ville d'Amiens, reg. Q 1, fol. 88 rº à 91 rº.
+poznamky:
+- n: 1
+  text: Beffroi – městská zvonice a strážní věž, symbol městské samosprávy; trh s přízí v Amiens se konal za ní.

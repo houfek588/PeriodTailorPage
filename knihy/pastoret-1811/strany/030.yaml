@@ -1,0 +1,52 @@
+id: '030'
+list: '030'
+strana: verso
+sken: 115
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Confirmation des Priviléges et Statuts des Marchands Drapiers de Montivilliers (b).
+  cs: (a) Potvrzení výsad a stanov kupců soukeníků v Montivilliers (b).
+- typ: odstavec
+  de: Louis XI, à Paris, le 23 Septemb. 1461.
+  cs: Ludvík XI., v Paříži, 23. září 1461.
+- typ: odstavec
+  de: |-
+    LOYS, par la grace de Dieu, Roy de France, à tous ceulx qui ces presentes lettres verront, salut. De la partie de nos bien-amez les bourgois marchans drapiers, commun et habitans de nostre ville et trois paroisses de Monstiervillier, nous a esté exposé que par feu nostre très-cher seigneur et pere, que Dieu absoille, leur fut confermée et octroyée certaine ordonnance sur le fait de la draperie de laditte ville, comme declaré est ès lettres d'icelluy seigneur, desquelles la teneur est telle:
+  cs: |-
+    Ludvík, z Boží milosti král Francie, všem, kdo tuto listinu {lettres} uvidí, pozdrav. Jménem našich milých měšťanů, kupců soukeníků {marchans drapiers}, obce {commun} a obyvatel našeho města a tří farností Montivilliers[^1] nám bylo předloženo, že jim náš zesnulý předrahý pán a otec, jemuž Bůh odpusť, potvrdil a udělil jisté nařízení {ordonnance} o soukenictví {draperie} v uvedeném městě, jak je vyloženo v listině téhož pána, jejíž znění je toto:
+- typ: odstavec
+  de: Charles VI, à Poitiers, le 12 Mars 1435.
+  cs: Karel VI. [správně VII.], v Poitiers, 12. března 1435.[^2]
+- typ: odstavec
+  de: |-
+    CHARLES, par la grace de Dieu, Roy de France, à tous ceux qui ces presentes lettres verront, salut. Receue avons l'umble supplicacion de noz bien-amez les bourgois marchans drapiers, commun et habitans de nostre ville et troys parroisses de Monstiervillier, contenant comme, sur le fait de la draperie de laditte ville, ilz aient accoustumé de garder et observer esdittes ville et troys parroisses les ordonnances et coustumes qui s'ensuivent:
+  cs: |-
+    Karel, z Boží milosti král Francie, všem, kdo tuto listinu uvidí, pozdrav. Přijali jsme pokornou prosbu našich milých měšťanů, kupců soukeníků, obce a obyvatel našeho města a tří farností Montivilliers, v níž [nám předkládají], že v soukenictví uvedeného města mají v tomto městě a třech farnostech ve zvyku zachovávat a dodržovat tato nařízení {ordonnances} a obyčeje:
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: (a) Transcrit sur la pièce XXXVII du volume CC du Trésor des chartes.
+  cs: (a) Opsáno podle Trésor des chartes, volume CC [200], pièce XXXVII.
+- typ: odstavec
+  de: |-
+    (b) Dans le pays de Caux, à deux lieues du Havre, A cette époque, on comptoit dix-sept villes de draperie dans le royaume, dont trois en Normandie; Montivilliers, Rouen et Saint-Lô. Voir, dans ce Recueil, les lettres de Charles VII, du 30 octobre 1458, et du 20 juin 1460, tome XIV, pages 472 et 493.
+  cs: |-
+    (b) V kraji Caux, dvě míle od Le Havru. V té době se v království počítalo sedmnáct soukenických měst {villes de draperie}, z toho tři v Normandii: Montivilliers, Rouen a Saint-Lô. Viz v této sbírce listiny Karla VII. z 30. října 1458 a z 20. června 1460, sv. XIV, s. 472 a 493.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Tisk píše jméno města v listinách dobovým tvarem *Monstiervillier* (Montivilliers, v Normandii severně od ústí
+    Seiny). „Tři farnosti“ jsou farnosti města, na něž se soukenické výsady vztahovaly.
+- n: 2
+  text: |-
+    Marginální záhlaví tiskne „Charles VI“ – tisková chyba: listinu vydal Karel VII. (Karel VI. zemřel 1422), otec
+    Ludvíka XI. („feu nostre très-cher seigneur et pere“ v úvodu listiny). Rok 1435 je patrně počítán podle tehdejšího
+    francouzského zvyku od Velikonoc; 12. březen 1435 by pak odpovídal 12. březnu 1436 podle nového stylu.
+- n: 3
+  text: |-
+    *Lieue* – francouzská míle, asi 4 km. Le Havre leží asi 10 km jihozápadně od Montivilliers.

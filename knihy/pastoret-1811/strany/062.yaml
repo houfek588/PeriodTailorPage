@@ -1,0 +1,68 @@
+id: '062'
+list: '062'
+strana: verso
+sken: 147
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    (2) Item. Que aucun maistre dudit mestier ne sera si hardy de actraire à soy les varlez de l'autre, à mesme peine de soixante sols ung denier;
+  cs: |-
+    (2) Item. Aby se žádný mistr {maistre} uvedeného řemesla {mestier} neopovážil přetahovat k sobě pacholky {varlez} jiného [mistra], pod touž pokutou šedesáti sou {sols} a jednoho denáru {denier};
+- typ: odstavec
+  de: |-
+    (3) Item. Que les maistres dudit mestier esliront chascun an quatre d'entr'eulx pour faire garder, entretenir les droiz et ordonnances dudit mestier, lesqueulx quatre esleux ils presenteront chascun an à chascun nouvel maire, pour faire le serment en sa main de tenir et garder toutes les ordonnances contenues en ces presentes, et de rapporter bien et loyaulment, devers la justice de ladite ville, toutes les amendes et forffaictures que ilz trouveront audit mestier, sans aucunes en receller; et ledit serment fait, lesdits quatre esleux pourront aler, touteffoiz que bon leur semblera, appeler avecques eulz ung des sergens de ladite ville ès hostels et ouvreurs desdits maistres dudit mestier, et ailleurs où ils sauront que aucuns exerceront ledit mestier, veoir et visiter l'ouvraige qu'ilz feront; et s'ilz y treuvent faulte, oy leur rapport et jouxte icellui, tous ceulx qu'ilz trouveront delinquans seront contrains, par justice de la ville, à l'amende de soixante solz ung denier pour chascune foiz qu'ilz seront trouvez en faulte;
+  cs: |-
+    (3) Item. Aby mistři uvedeného řemesla každý rok zvolili čtyři ze svého středu, kteří budou dbát na zachovávání a dodržování práv a nařízení {ordonnances} uvedeného řemesla. Tyto čtyři zvolené {esleux} představí každý rok každému novému starostovi {maire}, aby mu do rukou složili přísahu, že budou zachovávat a dodržovat všechna nařízení obsažená v této listině a že dobře a věrně oznámí soudu {justice} uvedeného města všechny pokuty {amendes} a propadnutí {forffaictures}, které v uvedeném řemesle zjistí, aniž by kterékoli zatajili. Po složení této přísahy mohou uvedení čtyři zvolení, kdykoli se jim uzdá, přibrat s sebou jednoho ze soudních sluhů {sergens} uvedeného města a jít do domů a dílen {ouvreurs} mistrů uvedeného řemesla i jinam, kde budou vědět, že někdo provozuje toto řemeslo, a prohlédnout a ohledat práci, kterou dělají. A najdou-li na ní vadu, budou po vyslechnutí jejich hlášení a podle něho všichni, které shledají provinilými, přinuceni soudem města zaplatit pokutu šedesáti sou a jednoho denáru za každý případ, kdy budou shledáni provinilými;
+- typ: odstavec
+  de: |-
+    (4) Item. Que se aucun maistre dudit mestier use de mauvaise, deshonneste ou dissolue vie, ou qu'il en seuffre user en sa maison, sitost qu'il en sera actainct, ledit mestier lui sera interdit et deffendu, et ne sera plus si hardy d'en ouvrer en ladite ville;
+  cs: |-
+    (4) Item. Povede-li některý mistr uvedeného řemesla špatný, nečestný nebo prostopášný život, nebo dopustí-li takový život ve svém domě, bude mu uvedené řemeslo zapovězeno a zakázáno, jakmile z toho bude usvědčen, a nesmí se už opovážit v něm v uvedeném městě pracovat;
+- typ: odstavec
+  de: |-
+    (5) Item. Que, les festes des apostres, lesditz maistres ne leurs gens et varletz ne seront si hardiz de ouvrer dudit mestier, pour quelque personne ou cause que ce soit; et aussi ne seront si hardiz de en ouvrer les samediz, les vigilles des quatre festes Nostre-Dame et des festes de Toussains, Noel, Pasques et Penthecoste, fors seulement jusques à ce que le gros sin de commune de ladite sonnera, si ce n'estoit toutesvoyes pour nopsailles, ou pour gens qui voulsissent aler en voyaige, ou porter estat de viduité, à la peine, c'est assavoir chascun maistre de cinq sols, et chascun varletz soit aloue ou autrement de deux six deniers, pour chascune fois que iceulx maistres et varletz feront le contraire;
+  cs: |-
+    (5) Item. Aby se uvedení mistři ani jejich lidé a pacholci {varletz} neopovážili o svátcích apoštolů pracovat v uvedeném řemesle pro kohokoli a z jakéhokoli důvodu; a také aby se neopovážili v něm pracovat v soboty a v předvečer čtyř mariánských svátků a svátků Všech svatých, Vánoc, Velikonoc a Letnic, leda jen do té doby, než zazvoní velký obecní zvon {gros sin de commune} uvedeného [města][^1] – ledaže by šlo o svatbu nebo o lidi, kteří se chystají na cestu nebo mají nosit vdovský smutek –, a to pod pokutou pěti sou pro každého mistra a dvou [sou a] šesti denárů[^2] pro každého pacholka, ať najatého {aloue}, nebo jinak, za každý případ, kdy tito mistři a pacholci budou jednat proti tomu;
+- typ: odstavec
+  de: |-
+    (6) Item. Que se en ladite ville a aucuns mesturiers tenans ouvreurs qui ne soient de commune, ne expers et suffisans pour exercer ledit mestier, ils seront examinés par les maistres dudit mestier; et se ilz ne sont trouvez suffisans, il leur sera deffendu et interdit de tenir ouvrouer en ladite ville, jusques à ce qu'ilz soient expers et souffisans pour exercer ledit mestier;
+  cs: |-
+    (6) Item. Jsou-li v uvedeném městě nějací řemeslníci {mesturiers}[^3] s dílnami, kteří nejsou členy obce {commune} ani nejsou zkušení a způsobilí k provozování uvedeného řemesla, budou vyzkoušeni mistry uvedeného řemesla; a nebudou-li shledáni způsobilými {suffisans}, bude jim zakázáno a zapovězeno mít v uvedeném městě dílnu {ouvrouer}, dokud nebudou zkušení a způsobilí provozovat uvedené řemeslo;
+- typ: odstavec
+  de: |-
+    (7) Item. Que tous ceulx qui vouldront tenir ouvrouer en ladite ville, qu'ilz seront trouvez souffisans et expers ad ce par les gardes dudit mestier, seront tenuz de faire chascun en droit soy ung disner aux maistres dudit mestier, et de payer en oultre ung réal, au prouffit de la confrerie de Saint-George, de ferme en l'église Saint-Sauveur de ladite ville;
+  cs: |-
+    (7) Item. Všichni, kdo budou chtít mít v uvedeném městě dílnu a budou strážci {gardes} uvedeného řemesla shledáni k tomu způsobilými a zkušenými, budou povinni vystrojit každý za sebe mistrům uvedeného řemesla oběd a navíc zaplatit jeden reál {réal}[^4] ve prospěch bratrstva {confrerie} svatého Jiří, zřízeného {de ferme} v kostele Saint-Sauveur v uvedeném městě;
+- typ: odstavec
+  de: |-
+    (8) Item. Que, pour ordonner et eslire lesdits quatre maistres nouveaulx jurez dudit mestier, les maistres exerçans ledit mestier en ladite ville seront tenus de eulz assembler chascun an le dimenche d'après Quasimodo, au lieu où les quatre maistres precedens leur manderont et feront sauoir; et au cas que aucuns desdits maistres mandez ne viendront à ladite assemblée, ilz encoureront chacun à la peine de deux livres de cire à applicquer au prouffit de ladite confrerie Saint-George, se ilz n'ont exoine ou excusation raisonnable; et non obstant leur absence, la plus grant et saine partie desdits maistres assemblez pourront eslire lesdits quatre nouveaulx maistres, pareillement que si tous y escheoient;
+  cs: |-
+    (8) Item. Aby mistři provozující uvedené řemeslo v uvedeném městě byli povinni kvůli ustanovení a volbě uvedených čtyř nových přísežných {jurez} mistrů uvedeného řemesla každý rok se shromáždit v neděli po neděli Quasimodo[^5] na místě, které jim čtyři předchozí mistři určí a oznámí; a kdyby někteří z obeslaných mistrů na uvedené shromáždění nepřišli, propadne každý z nich pokutě dvou liber vosku ve prospěch uvedeného bratrstva svatého Jiří, nemají-li zákonnou překážku {exoine} nebo rozumnou omluvu; a bez ohledu na jejich nepřítomnost může větší a rozumnější část shromážděných mistrů zvolit uvedené čtyři nové mistry, stejně jako kdyby tam byli všichni;
+- typ: odstavec
+  de: |-
+    (9) Item. Que toutes les amendes qui sur ce seront commises et trouvées,
+  cs: |-
+    (9) Item. Aby všechny pokuty, které v těchto věcech propadnou a budou zjištěny,
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „le gros sin de commune de ladite sonnera“ – za „ladite“ chybí slovo (nejspíš *ville*). *Sin* (*sing,
+    seing*) = zvon; velký obecní zvon ohlašoval konec práce.
+- n: 2
+  text: |-
+    Tisk má „de deux six deniers“; nejspíš vypadlo *solz* („deux solz six deniers“, tj. polovina mistrovské pokuty).
+- n: 3
+  text: |-
+    *Mesturiers* – tvar tisku; snad tisková nebo písařská chyba za *cousturiers* (šiči), méně pravděpodobně za
+    *mestiers* (řemeslníci).
+- n: 4
+  text: |-
+    *Réal* (*royal*) – zlatá mince francouzských králů (royal d'or, ražený mj. za Karla VII.).
+    Výraz „de ferme“ u bratrstva sv. Jiří je nejasný; chápu ho jako „pevně zřízené, usazené“ v kostele Saint-Sauveur
+    v La Rochelle.
+- n: 5
+  text: |-
+    *Quasimodo* – Bílá neděle (první neděle po Velikonocích, podle introitu „Quasi modo geniti“); volba se tedy konala
+    druhou neděli po Velikonocích.

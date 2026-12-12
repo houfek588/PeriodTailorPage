@@ -1,0 +1,51 @@
+id: titul
+list: titul
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: RECUEIL DES MONUMENTS INÉDITS DE L'HISTOIRE DU TIERS ÉTAT
+  cs: SBÍRKA NEVYDANÝCH PAMÁTEK K DĚJINÁM TŘETÍHO STAVU[^1]
+- typ: odstavec
+  de: PREMIÈRE SÉRIE
+  cs: PRVNÍ ŘADA
+- typ: odstavec
+  de: |-
+    CHARTES, COUTUMES, ACTES MUNICIPAUX, STATUTS DES CORPORATIONS D'ARTS ET MÉTIERS DES VILLES ET COMMUNES DE FRANCE
+  cs: |-
+    LISTINY, OBYČEJOVÁ PRÁVA, MĚSTSKÉ AKTY, STANOVY UMĚLECKÝCH A ŘEMESLNÝCH CECHŮ {CORPORATIONS D'ARTS ET MÉTIERS} FRANCOUZSKÝCH MĚST A OBCÍ[^2]
+- typ: odstavec
+  de: RÉGION DU NORD
+  cs: OBLAST SEVERU
+- typ: odstavec
+  de: TOME DEUXIÈME
+  cs: SVAZEK DRUHÝ
+- typ: odstavec
+  de: |-
+    CONTENANT LES PIÈCES RELATIVES A L'HISTOIRE DE LA VILLE D'AMIENS, DEPUIS LE XVᵉ SIÈCLE JUSQU'AU XVIIᵉ
+  cs: |-
+    OBSAHUJÍCÍ PÍSEMNOSTI K DĚJINÁM MĚSTA AMIENS OD 15. DO 17. STOLETÍ
+- typ: odstavec
+  de: PAR AUGUSTIN THIERRY, MEMBRE DE L'INSTITUT
+  cs: VYDAL AUGUSTIN THIERRY, ČLEN INSTITUTU[^3]
+- typ: odstavec
+  de: |-
+    PARIS, TYPOGRAPHIE DE FIRMIN DIDOT FRÈRES, IMPRIMEURS DE L'INSTITUT DE FRANCE, RUE JACOB, 56. 1853
+  cs: |-
+    PAŘÍŽ, TISKÁRNA BRATŘÍ FIRMIN-DIDOTŮ, TISKAŘŮ FRANCOUZSKÉHO INSTITUTU, RUE JACOB 56. 1853
+poznamky:
+- n: 1
+  text: |-
+    *Tiers état* – třetí stav, tj. měšťanstvo a obyvatelstvo vůbec vedle duchovenstva a šlechty. Sbírka vycházela
+    v řadě *Collection de documents inédits sur l'histoire de France*, kterou založil ministr François Guizot. Pod
+    nadpisem a nad nakladatelským údajem jsou jen ozdobné linky, titul nemá vyobrazení.
+- n: 2
+  text: |-
+    *Communes* – zde ve středověkém smyslu: města s privilegiem samosprávné obce (komuny), jakým bylo i Amiens.
+- n: 3
+  text: |-
+    *Institut de France* – sdružení francouzských akademií; Thierry byl od roku 1830 členem Académie des inscriptions
+    et belles-lettres. Na titulu stojí „par“ (od), Thierry je ovšem vydavatelem listin, ne jejich autorem.

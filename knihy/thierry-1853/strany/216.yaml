@@ -1,0 +1,47 @@
+id: '216'
+list: '216'
+strana: verso
+sken: 300
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    XCI. STATUTS ADDITIONNELS DES CHAUSSETIERS D'AMIENS.
+  cs: |-
+    XCI. Doplňkové stanovy nohavičkářů v Amiens.
+- typ: odstavec
+  de: |-
+    A la suite d'une discussion survenue à propos du droit que les chaussetiers prétendaient avoir de jouir et d'user du cierge et du drap mortuaire des parmentiers, l'échevinage avait décidé que les chaussetiers ne pourraient se servir de ce drap qu'à la condition de participer aux frais, et les avait en même temps autorisés à entretenir eux-mêmes un cierge particulier¹. Profitant de cette autorisation, les chaussetiers résolurent d'avoir un cierge; ils demandèrent aux magistrats municipaux, et obtinrent, le 2 mars 1456, une augmentation aux statuts qui les régissaient². Obligation d'accepter les fonctions de maître du cierge; autorisation aux maîtres du métier de lever chaque année une imposition sur les chaussetiers et sur ceux qui se servent de leurs draps; injonction aux mêmes de payer lors de leur réception deux sous au profit du cierge, et à tous les membres de la corporation d'assister aux processions, aux noces et aux enterrements des confrères; défense de recevoir des apprentis avant que ceux-ci aient payé la redevance à laquelle ils sont tenus: telles sont les principales dispositions du statut qu'on va lire. L'article 7 est remarquable; il autorise les eswards à requérir les sergents de l'échevinage pour contraindre et justicher tous ceux qui contreviendraient aux prescriptions de l'ordonnance.
+  cs: |-
+    Poté co vznikl spor o právo, které si nohavičkáři {chaussetiers} nárokovali, totiž užívat svíce {cierge} a pohřebního sukna {drap mortuaire} krejčích {parmentiers}, rozhodlo konšelstvo {échevinage}, že nohavičkáři smějí toto sukno používat jen pod podmínkou, že se budou podílet na nákladech, a zároveň jim povolilo, aby si sami udržovali vlastní svíci¹. Nohavičkáři tohoto povolení využili a rozhodli se mít svíci; požádali městské úředníky o doplnění stanov {statuts}, jimiž se řídili, a 2. března 1456 je obdrželi². Povinnost přijmout úřad mistra svíce {maître du cierge}; povolení mistrům {maîtres} řemesla {métier} vybírat každoročně daň {imposition} od nohavičkářů a od těch, kdo užívají jejich sukna; příkaz týmž zaplatit při přijetí dvě sou {sous} ve prospěch svíce a všem členům cechu {corporation} účastnit se procesí, svateb a pohřbů spolubratrů {confrères}; zákaz přijímat učně {apprentis} dříve, než zaplatí poplatek, k němuž jsou povinni – to jsou hlavní ustanovení stanov, které následují. Pozoruhodný je článek {article} 7: zmocňuje ohledače {eswards}, aby si vyžádali soudní sluhy {sergents} konšelstva a s jejich pomocí donutili {contraindre} a potrestali {justicher} všechny, kdo by jednali proti předpisům nařízení {ordonnance}.
+- typ: odstavec
+  de: |-
+    1456. 2 mars.
+  cs: |-
+    2. března 1456.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces présentes lectres verront, les maire et eschevins de le ville et cité d'Amiens, salut: Comme les maistres et eswars du mestier des cauchetiers de ladicte ville nous aient aujourd'hui présenté et baillié leur supplicacion et requeste, en nostre eschevinage, contenans que naguères leur avons accordé d'avoir ung cierge pour décorer chacun et le porter à la procession autour de ladite ville le jour du Saint-Sacrement, pour l'entreténement duquel cierge leur estoit besoing et nécessité, en augmentacion de leurs briefz par nous piéçà à eulx accordez, leur accorder certaine ordonnance et estatut, pour
+  cs: |-
+    Všem, kdo uvidí tuto listinu {lectres}, starosta a konšelé {maire et eschevins} města a obce Amiens, pozdrav. Jelikož nám mistři a ohledači řemesla nohavičkářů uvedeného města dnes v našem konšelstvu předložili a podali svou prosbu a žádost, v níž uvádějí, že jsme jim nedávno povolili mít svíci, kterou by [každý rok][^1] zdobili a nosili v procesí kolem uvedeného města v den Božího těla {Saint-Sacrement}, a že k údržbě této svíce je pro ně potřebné a nezbytné, abychom jim na doplnění jejich řádů {briefz}[^2], které jsme jim již dříve udělili, udělili jisté nařízení a stanovu, aby
+- typ: odstavec
+  de: |-
+    ¹ Reg. aux brefs et statuts cote N, fol. 110 r° à 111 v°.
+  cs: |-
+    ¹ Reg. aux brefs et statuts cote N, fol. 110 r° à 111 v°.
+- typ: odstavec
+  de: |-
+    ² Voy. plus haut, p. 193 des statuts datés du 22 avril 1448.
+  cs: |-
+    ² Viz výše [[193|s. 193]], stanovy z 22. dubna 1448.
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „pour décorer chacun et le porter à la procession“ (aby ji každý … zdobili a nosili v procesí); za
+    slovem *chacun* zřejmě vypadlo *an* (každý rok). Překlad to doplňuje v hranatých závorkách.
+- n: 2
+  text: |-
+    *Brief* (bref) – v Amiens písemný řád, který konšelstvo udělilo řemeslu (odtud „registre aux brefs et statuts“,
+    rejstřík řádů a stanov). V edici se jednotně překládá „řád“.

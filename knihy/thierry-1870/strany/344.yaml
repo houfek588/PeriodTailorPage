@@ -1,0 +1,62 @@
+id: '344'
+list: '344'
+strana: verso
+sken: 359
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    l'aultre de long; mais les dites machonneries de taille se pourroient bien mettre l'un sur l'aultre.
+  cs: |-
+    na délku; řečené kamenické části {machonneries de taille} by však bylo možné dobře klást jednu na druhou.
+- typ: odstavec
+  de: |-
+    9. Item, que nul du dit mestier de tailleur d'images ne pourra livrer ouvrage de pierre de la carrière de Pont-Remy pour pierre de Longue, ne pierre de Longue pour pierre de Braumetz, car entre les dites pierres il y a différence de bonté, l'une meilleure que l'autre; mais pourront ouvrer les dits tailleurs des dites pierres chacun à par soy, sur la dite amende.
+  cs: |-
+    9. Item, že nikdo z řečeného řemesla {mestier} řezbáře obrazů {tailleur d'images} nesmí dodávat dílo z kamene z lomu v Pont-Remy za kámen z Longue ani kámen z Longue za kámen z Braumetz[^1], neboť mezi řečenými kameny je rozdíl v jakosti, jeden je lepší než druhý; řečení řezbáři však smějí z řečených kamenů pracovat, z každého zvlášť; pod řečenou pokutou {amende}.
+- typ: odstavec
+  de: |-
+    10. Item, que les ouvrages des dits tailleurs d'images seront visités, si c'est ouvrage de bois, par le maistre charpentier de la ville; si c'est ouvrage de pierre, par le maistre machon d'icelle ville.
+  cs: |-
+    10. Item, že díla řečených řezbářů obrazů bude prohlížet {visités}, jde-li o dílo ze dřeva, městský tesařský mistr {maistre charpentier}, a jde-li o dílo z kamene, zednický mistr {maistre machon} téhož města.
+- typ: odstavec
+  de: |-
+    11. Item, que nuls brodeurs ne pourront faire tapis ne hautes lices, car aux tapissiers appartient, ne aussy ne debvront mettre en leur ouvrage or de Bachin pour or de Luc ou Masse, à cause que le dit or de Bachin est de moindre prix et valeur que le dit or de Luc ou Masse. Ne pourront les dits brodeurs mettre fil à fil ou autrement mesler ensemble le dit or de Bachin et or de Luc, pour ce que l'ouvrage serait décevable et frauduleux; mais pourront bien les dits brodeurs ouvrer de l'un et l'autre or chacun à par soy, et les dits brodeurs pourront faire, ouvrer et mesler tous austres fils de soye en leurs mestiers et ouvroirs, moyennant que les dits fils soient bons et loyaux, sans nulle fraude, et ce sur peine de la dite amende, à applicquer comme dessus.
+  cs: |-
+    11. Item, že žádní vyšívači {brodeurs} nesmějí zhotovovat koberce {tapis} ani tapiserie vysokého stavu {hautes lices}, neboť to přísluší tapisérům {tapissiers}; a také nemají do svého díla dávat bachinské zlato {or de Bachin} místo luckého nebo masského zlata {or de Luc ou Masse}[^2], protože řečené bachinské zlato má menší cenu a hodnotu než řečené lucké nebo masské zlato. Řečení vyšívači nesmějí klást nit vedle nitě {fil à fil} ani jinak míchat dohromady řečené bachinské a lucké zlato, protože by dílo bylo klamné a podvodné; řečení vyšívači však smějí pracovat s jedním i druhým zlatem, s každým zvlášť; a řečení vyšívači smějí ve svých řemeslech a dílnách {ouvroirs} zpracovávat, užívat a míchat všechny ostatní hedvábné nitě {fils de soye}, pokud budou řečené nitě dobré a poctivé, bez jakéhokoli podvodu; a to pod řečenou pokutou, která připadne jako výše.
+- typ: odstavec
+  de: |-
+    12. Item, que nuls, soit du mestier de brodeur ou autres marchans, ne debvront apporter vendre en cette ville d'Abbeville nuls ouvrages du dit mestier, c'est à sçavoir : cappes, casubles, tuniques, offrois et autres semblables ouvrages du dit mestier, sans estre esgardés par les maistres et esgards jurés dudit mestier d'icelle ville d'Abbeville, pour et à cause que certains ouvrages pourroient estre faits hors de la dite ville et en icelle apportés vendre, lesquels ouvrages pourroient estre frauduleux et meslés ensemble, comme or de Bachin mis fil à fil avec or de Luc, comme dit est, qui seroit chose décevable, tant pour les églises que pour aultres; au moins n'en pourroient faire vente sans premièrement estre esgardés par les esgards à ce ordonnés pour déclarer aux achepteurs de quelles estoffes sont faicts les dits ouvrages.
+  cs: |-
+    12. Item, že nikdo, ať z řemesla vyšívačského, nebo jiní kupci {marchans}, nesmí přinášet na prodej do tohoto města Abbeville žádná díla řečeného řemesla, totiž pluviály {cappes}, kasule {casubles}, tunicely {tuniques}, orfroje {offrois}[^3] a jiná podobná díla řečeného řemesla, aniž by je ohledali {esgardés} mistři {maistres} a přísežní ohledači {esgards jurés} řečeného řemesla v tomto městě Abbeville; a to proto, že některá díla by mohla být zhotovena mimo řečené město a přinesena do něho na prodej a tato díla by mohla být podvodná a smíšená, jako bachinské zlato kladené nit vedle nitě s luckým zlatem, jak bylo řečeno, což by byla věc klamná jak pro kostely, tak pro jiné; přinejmenším by je nesměli prodávat, aniž by je nejprve ohledali ohledači k tomu ustanovení, aby kupujícím oznámili, z jakých materiálů {estoffes} jsou řečená díla zhotovena.
+- typ: odstavec
+  de: |-
+    13. Item, nul ne pourra faire ne soy entremettre du mestier de brodeur, que ceux qui auront servis et appris le dit mestier, sur la dite amende.
+  cs: |-
+    13. Item, nikdo nesmí vykonávat řemeslo vyšívačské ani se jím zabývat kromě těch, kdo v řečeném řemesle sloužili a vyučili se mu; pod řečenou pokutou.
+- typ: odstavec
+  de: |-
+    14. Item, nuls du mestier et stil de plombier ne pourront ne debvront faire en leur dit mestier ouvrage d'estain tout pur, se n'est en estimure pour enrichir et donner coulleur à son plomb ou pour soudure; et aussy ne debvront faire les dits plombiers ouvrage en leur dit mestier que bon et bien soudé, ni les dits plombiers ne devront peindre, dorer ni estoffer de peinture les dits ouvrages, car
+  cs: |-
+    14. Item, žádní z řemesla a odvětví {stil} olovářského {plombier} nesmějí ani nemají ve svém řečeném řemesle zhotovovat dílo z čistého cínu, leda jako pocínování {estimure}[^4], aby své olovo zkrášlili a dodali mu barvu, nebo jako pájku {soudure}; a také nemají řečení olováři ve svém řečeném řemesle zhotovovat jiné dílo než dobré a dobře spájené; a řečení olováři nemají řečená díla malovat, zlatit ani polychromovat {estoffer de peinture}, neboť
+poznamky:
+- n: 1
+  text: |-
+    Pont-Remy je obec na Sommě jihovýchodně od Abbeville, Longue snad nedaleká obec Long na Sommě; Braumetz
+    nedovedu jistě určit (snad Beaumetz). Šlo o místní lomy na křídový vápenec; pořadí ve větě snad naznačuje,
+    že kámen z Braumetz byl nejlepší a z Pont-Remy nejhorší, text to však výslovně neříká.
+- n: 2
+  text: |-
+    Zlatá nit (zlacený stříbrný nebo měděný drátek ovinutý kolem hedvábné duše). *Or de Luc* = lucké zlato
+    (z Luccy), *Masse* snad Massa v Toskánsku, obojí jako dražší a lepší jakost. *Or de Bachin* je levnější
+    druh, jehož jméno editor nevysvětluje a který nedovedu určit.
+- n: 3
+  text: |-
+    Liturgická roucha: *cappe* = pluviál (chórový plášť), *casuble* = kasule, *tunique* = tunicela (dalmatika
+    podjáhna), *offrois* (orfrois) = orfroje, vyšívané pruhy zlatem, kterými se roucha zdobila.
+- n: 4
+  text: |-
+    *Estimure* – snad *estamure*, *étamure*, tj. pocínování, tenký povlak cínu na olovu. Olovo se natíralo cínem,
+    aby se lesklo; cín se užíval také jako pájka. Slovo *estain* tu znamená cín (nikoli česanou vlnu).

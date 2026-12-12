@@ -1,0 +1,36 @@
+id: '376'
+list: '376'
+strana: verso
+sken: 460
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: CXLIV. STATUTS DES SAYETEURS¹ D'AMIENS.
+  cs: CXLIV. Stanovy sajetářů¹ v Amiens.
+- typ: odstavec
+  de: |-
+    Aussitôt que la défaite et la mort de Charles le Téméraire à la bataille de Nancy furent connues, Louis XI s'occupa de faire rentrer dans le domaine de la couronne les villes qui formaient les États du duc de Bourgogne, et dont il avait précédemment prononcé la confiscation. Abbeville, Doulens, Ham, Saint-Quentin, Péronne, se soumirent d'abord. Arras, après avoir opposé quelque résistance, tomba également au pouvoir du roi, qui y fit son entrée le 4 mai 1477. Trois ans plus tard, sans doute par suite d'un mouvement de la population en faveur de la maison de Bourgogne, « le roi, dit un historien contemporain, fist deschasser dehors tous les manants et habitants de la ville et la repopuler de la nation de Normandie, estrangers et autres. » Le nom d'Arras fut remplacé par celui de Franchise.
+  cs: |-
+    Jakmile se rozneslo, že Karel Smělý byl poražen a padl v bitvě u Nancy, začal Ludvík XI. vracet do korunního panství města, která tvořila državy burgundského vévody a jejichž konfiskaci předtím vyhlásil. Abbeville, Doulens,[^1] Ham, Saint-Quentin a Péronne se podrobily hned. Arras po jistém odporu rovněž padl do moci krále, který do něj vstoupil 4. května 1477. O tři roky později, nepochybně v důsledku hnutí obyvatelstva ve prospěch burgundského rodu, „dal král,“ jak píše jeden současný dějepisec, „vyhnat všechny usedlíky a obyvatele města a město znovu zalidnit lidmi z Normandie, cizinci a jinými.“ Jméno Arras bylo nahrazeno jménem Franchise.[^2]
+- typ: odstavec
+  de: |-
+    Forcés de s'expatrier, des ouvriers sayeteurs d'Arras demandèrent à s'établir à Amiens pour y exercer leur industrie². Le sieur de Baudricourt, lieutenant du roi, ayant écrit aux maire et échevins pour les engager à ne point recevoir les émigrés d'Arras sans en avoir obtenu
+  cs: |-
+    Sajetářští řemeslníci {ouvriers sayeteurs} z Arrasu, donucení opustit vlast, požádali, aby se mohli usadit v Amiens a provozovat tu své řemeslo². Když pan de Baudricourt, královský místodržitel,[^3] napsal starostovi {maire} a konšelům {échevins} a vyzval je, aby emigranty z Arrasu nepřijímali, dokud k tomu nezískají
+- typ: odstavec
+  de: ¹ Fabricants de sayes ou sayettes, tissus de laine pure ou mélangés d'autres fils.
+  cs: ¹ Výrobci saie {sayes} neboli sajet {sayettes}, tkanin z čisté vlny nebo z vlny smíšené s jinou přízí.
+- typ: odstavec
+  de: ² Arch. de l'hôtel de ville d'Amiens, reg. aux délibér. de l'échev. coté T, nº 13.
+  cs: ² Arch. de l'hôtel de ville d'Amiens, reg. aux délibér. de l'échev. coté T, nº 13.
+poznamky:
+- n: 1
+  text: Doulens – dnešní Doullens (dep. Somme), na cestě z Amiens do Arrasu.
+- n: 2
+  text: |-
+    *Franchise* (franc. „svoboda, výsada“) – jméno, které podle editora dostal Arras po vyhnání původních obyvatel (tři roky po královském vjezdu roku 1477). Proto stanovy ([[379|s. 379]] a [[380|380]]) mluví o „městě Franchise“, kde sajetáři dříve žili. Pozdější obnovení jména Arras tisk na tomto místě nezmiňuje.
+- n: 3
+  text: |-
+    *Le sieur de Baudricourt, lieutenant du roi* – tisk neuvádí křestní jméno ani obvod jeho úřadu (obvykle se ztotožňuje s Jeanem de Baudricourt; údaj mimo tisk, neověřeno). *Lieutenant du roi* se v edici překládá „královský místodržitel“ (králův zmocněnec), ne „zástupce“ jako u soudních úředníků.

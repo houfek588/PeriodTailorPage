@@ -1,0 +1,58 @@
+id: '507'
+list: '507'
+strana: recto
+sken: 522
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    6. Item, que nulz des dits maistres ne pourront tenir deux apprentis, soit filz ou filles, que l'un d'iceux n'ait demeuré ung an entier en la maison des dits maistres, à peine de soixante solz d'amende.
+  cs: |-
+    6. Item, žádný z řečených mistrů {maistres} nesmí držet dva učně {apprentis}, ať syny, nebo dcery, dokud jeden z nich nezůstal v domě řečeného mistra celý rok, pod pokutou {amende} šedesáti sou {solz}.
+- typ: odstavec
+  de: |-
+    7. Item, que nulz des dits maistres du dit mestier ne pourront travailler ny ouvrer le jour de la Transfiguration de Nostre Seigneur, auquel jour feront la solempnité de la confrérie de la Sainte-Trinité, sur peine de vingt solz d'amende, applicable à la dite confrérie; et est enjoint au bastonnier et esgardz de faire, le dit jour, recherche chez les dits maistres, pour recognoistre s'ilz ne travailleront point, sur pareille amende applicable comme dessus.
+  cs: |-
+    7. Item, žádný z řečených mistrů řečeného řemesla {mestier} nesmí pracovat ani dělat o svátku Proměnění Páně, kdy budou slavit slavnost bratrstva {confrérie} Nejsvětější Trojice, pod pokutou dvaceti sou, která připadne řečenému bratrstvu; a bâtonnierovi {bastonnier} a ohledačům {esgardz} se ukládá, aby onoho dne vykonali u řečených mistrů pátrání, zda nepracují, pod stejnou pokutou, která připadne jako výše.
+- typ: odstavec
+  de: |-
+    8. Item, qu'aucun du dit mestier ou autre, s'il n'est passé maistre en la dite ville, ne pourra faire ny faire faire, pour vendre en la dite ville ne porter hors pour vendre, aucuns pourpoints, casacques, manteaux, hongroises ou autres habitz, soit pour homme ou femme, ne apporter du dehors en icelle ville, s'il n'est maistre, qu'ilz ne soient de bonnes et suffisantes estoffes neufves, garnies de bon caneval, et doublez de bonne thoille futenne ou fuzée neufve, sans y emploier aucunes vieilles estoffes, sur peine d'amende arbitraire, et les pourpoints bruslés; et que les vendeurs soyent tenus de déclarer aux achepteurs de quelles estoffes ils sont garnis.
+  cs: |-
+    8. Item, nikdo z řečeného řemesla ani nikdo jiný, kdo se v řečeném městě nestal mistrem, nesmí zhotovovat ani dávat zhotovovat na prodej v řečeném městě ani k vývozu na prodej jinam žádné kabátce {pourpoints}, kazajky {casacques}, pláště {manteaux}, uherské kabáty {hongroises}[^1] ani jiné oděvy {habitz}, ať mužské, nebo ženské, ani je přivážet zvenčí do tohoto města, není-li mistrem; a [tyto oděvy] musí být z dobrých a řádných nových látek {estoffes}, vyztužené dobrou kanavou {caneval} a podšité dobrým novým barchetovým plátnem {thoille futenne} nebo plátnem „fuzée“ {fuzée},[^2] bez použití jakýchkoli starých látek, pod pokutou podle uvážení {amende arbitraire} a spálením kabátců; a prodávající jsou povinni oznámit kupujícím, jakými látkami jsou oděvy opatřeny.
+- typ: odstavec
+  de: |-
+    9. Item, sy aucun des dits maistres d'icelluy mestier voeullent vendre en icelle ville aucun pourpoint ou autre accoustremens, soit à usage d'homme ou de femme, pour neufve ouvrage, que iceulx pourpoint soient de futenne et toille neufve, et emplie d'estoffe suffisante tout d'une sorte chacune à part soy, soit cotton, laine ou bourre, sur peine d'amende arbitraire, et que les dits pourpoints soient bruslés en la maison du vendeur; mais sy aucuns particulliers voulloient faire faire aucuns pourpointz ou autres accoustremens pour leur usage, faire le pourront et les faire emplir de telle matière que bon leur semblera.
+  cs: |-
+    9. Item, chce-li některý z řečených mistrů tohoto řemesla prodávat v tomto městě nějaký kabátec nebo jiný oděv {accoustremens}, ať mužský, nebo ženský, jako novou práci, musí být tyto kabátce z nového barchetu {futenne} a plátna {toille} a vycpané dostatečnou výplní jen jednoho druhu, každý druh zvlášť, ať bavlnou {cotton}, vlnou {laine}, nebo chlupy {bourre},[^3] pod pokutou podle uvážení a spálením řečených kabátců v domě prodávajícího; jestliže by však někteří soukromníci {particulliers} chtěli dát zhotovit nějaké kabátce nebo jiné oděvy pro vlastní potřebu, smějí tak učinit a dát je vycpat takovým materiálem {matière}, jaký uznají za vhodný.
+- typ: odstavec
+  de: |-
+    10. Item, que nulz lingers, frippiers ou viésiers de la dite ville, ne vendront et ne pourront faire vendre aucun pourpoint de toille empesée ny parée, sy les thoilles ne sont neufves, dont on pourroit faire les dits pourpointz, desquelz les dits marchans achepteurs se pourroient estre descheus et trompez, sur peine et amende arbitraire.
+  cs: |-
+    10. Item, žádní plátenci {lingers}, vetešníci {frippiers} ani starináři {viésiers}[^4] řečeného města nebudou prodávat ani nesmějí dávat prodávat žádný kabátec z naškrobeného {empesée} nebo upraveného {parée} plátna, nejsou-li plátna, z nichž by se řečené kabátce mohly dělat, nová, neboť kupující by tím mohli být oklamáni a podvedeni, pod trestem a pokutou podle uvážení.
+- typ: odstavec
+  de: |-
+    11. Item, que nulz des dits frippiers, viésiers, lingers de ceste ville ne pourront faire aucun ouvrage portant mesure, soit de vielle ou neufve estoffe, à usage d'homme ou de femme, ne faire aucun corps de robbes, corset ou cotillon, pour y mettre et employer plus de deux aulnes de drap de laine, à l'aulne de ceste ville, et du drap de soie revesche ou sarge à l'équipolent, à peine de confiscation et d'amende arbitraire.
+  cs: |-
+    11. Item, žádný z řečených vetešníků, starinářů a plátenců tohoto města nesmí zhotovovat žádnou práci na míru {ouvrage portant mesure}, ať ze staré, nebo nové látky, mužskou, nebo ženskou, ani žádný živůtek {corps de robbes}, korzet {corset} nebo spodničku {cotillon},[^5] na něž by dal a spotřeboval víc než dva lokte {aulnes} vlněného sukna {drap de laine}, měřeno loktem tohoto města, a hedvábné látky {drap de soie}, revêche {revesche} nebo serže {sarge} v odpovídajícím množství, pod trestem zabavení {confiscation} a pokuty podle uvážení.
+- typ: odstavec
+  de: |-
+    12. Item, que nulles personnes, de quelque art et mestier qu'ilz soient, ne
+  cs: |-
+    12. Item, žádné osoby, ať jsou jakéhokoli umění a řemesla,
+poznamky:
+- n: 1
+  text: |-
+    *Hongroise* (hongreline) – svrchní kabát „uherského“ střihu, v první polovině 17. století módní u mužů i žen: přiléhavý kabátec s dlouhými šosy, často se šňůrováním. *Casaque* (kazajka) – volný svrchní kabát s rukávy, často jezdecký nebo vojenský.
+- n: 2
+  text: |-
+    *Thoille futenne ou fuzée* – „futenne“ je barchet (futaine), lněno-bavlněná tkanina. Výraz *fuzée* se nepodařilo spolehlivě vyložit (výklad nejistý, k ověření v Godefroyově slovníku a pikardských glosářích): snad plátno z příze předené na vřetenu (*fusée* = vřeteno navinuté přízí), nebo jiný, místně nazvaný druh podšívkového plátna. V překladu proto ponecháno v původní podobě. *Caneval* – kanava, hrubé tuhé plátno užívané jako výztuž (vložka) kabátců.
+- n: 3
+  text: |-
+    *Bourre* – vlněný odpad, chlupy (srst) a krátká vlákna, jimiž se vycpávaly kabátce; srov. glosář „vlněný odpad“. Článek žádá, aby výplň nebyla smíšená, ale jen z jednoho materiálu.
+- n: 4
+  text: |-
+    *Linger* – plátenec, obchodník s plátnem a prádlem; *frippier* a *viésier* – obchodníci se starými šaty (glosář má pro oba „vetešník“; pro rozlišení je tu viésier přeložen „starinář“). Článek 10 zakazuje prodávat kabátce ze starého plátna zakrytého škrobem a úpravou (*parée* – upravené, apretované), aby vypadalo jako nové.
+- n: 5
+  text: |-
+    *Ouvrage portant mesure* – práce zhotovovaná podle míry zákazníka, tedy vlastní krejčovská práce, vyhrazená mistrům. *Corps de robbe* – živůtek, tj. horní díl ženských šatů; *corset* – v 16.–17. století lehčí přiléhavý živůtek nebo kabátek, často bez rukávů, nošený přes košili (ne pozdější šněrovačka s kosticemi); *cotillon* – spodnička, spodní sukně. *Revesche* (revêche) – hrubá vlněná látka s dlouhým česaným vlasem. Spojení „drap de soie revesche ou sarge“ chápeme jako výčet tří látek (hedvábná látka, revêche, serž), pro něž platí odpovídající omezení.

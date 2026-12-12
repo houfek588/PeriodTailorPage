@@ -1,0 +1,28 @@
+id: '445'
+list: '445'
+strana: recto
+sken: 529
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    14. Item, porront toutes femmes vefves d'aucuns qui aront esté maistres d'icellui mestier et du cierge et banière desdis supplians en ladite ville, exercer et entretenir ledit mestier, durant ce qu'elles se tenront à remarier, en paiant demie assiette dudit cierge, des messes et du drap chacun an. Et, ou cas qu'elles se remariroient à homme qui soit dudit mestier, il sera tenu faire chief-d'œuvre, passer maistre et paier les drois dudit mestier, auparavant qu'il puist tenir ledit mestier, s'il n'estoit paravant passé maistre d'icellui mestier.
+  cs: |-
+    14. Item, všechny vdovy po těch, kdo byli mistry {maistres} tohoto řemesla {mestier} a příslušeli ke svíci {cierge} a korouhvi {banière} uvedených prosebníků v uvedeném městě, smějí uvedené řemeslo vykonávat a udržovat, dokud se znovu neprovdají, budou-li každoročně platit polovinu příspěvku {demie assiette}[^1] na uvedenou svíci, mše a [pohřební] sukno {drap}. A pokud by se znovu provdaly za muže, který je z uvedeného řemesla, bude tento povinen zhotovit mistrovský kus {chief-d'œuvre}, stát se mistrem a zaplatit poplatky {drois} uvedeného řemesla dříve, než smí uvedené řemeslo provozovat, ledaže by se byl mistrem tohoto řemesla stal už předtím.
+- typ: odstavec
+  de: |-
+    15. Item, avons ordonné ausdis supplians que doresenavant, ès jours du Sacrement, ilz porteront leurdit cierge à la procession devant cellui desdis merchiers.
+  cs: |-
+    15. Item, nařídili jsme uvedeným prosebníkům, že od nynějška budou o Božím Těle nést svou svíci v procesí před svící uvedených kramářů {merchiers}.
+- typ: odstavec
+  de: |-
+    Tous lesquelz poins et articles dessus déclarez nous avons ordonné et ordonnons en nostre volenté et rappel estre gardez et entretenus par lesdis supplians, sur les paines et amendes que dessus. Du xxviiiᵉ jour d'avril, l'an mil cccc quatre-vingtz et unze, en l'eschevinage.
+  cs: |-
+    Všechny tyto výše uvedené body a články {articles} jsme nařídili a nařizujeme podle naší vůle a do našeho odvolání, aby je uvedení prosebníci zachovávali a dodržovali pod výše uvedenými tresty a pokutami {amendes}. Dne 28. dubna roku 1491, v konšelstvu {eschevinage}.
+- typ: odstavec
+  de: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 219 v°, 220 et 221 r°.
+  cs: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 219 v°, 220 et 221 r°.
+poznamky:
+- n: 1
+  text: 'Assiette – podíl na společné dávce rozvržené mezi členy řemesla (zde roční příspěvek na svíci, mše a pohřební sukno bratrstva); vdova platila polovinu.'

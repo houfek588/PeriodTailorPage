@@ -1,0 +1,52 @@
+id: '462'
+list: '462'
+strana: verso
+sken: 546
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sonnée au beffroy, sur peine de escheoir pour chacune fois en amende de quatre solz, à applicquer moictié au chierge et l'autre moictié aux eswars dudit mestier.
+  cs: |-
+    na zvonici {beffroy} odbije zvon, pod pokutou {amende} čtyř sou {solz} za každý případ, z níž polovina připadne na svíci {chierge} a druhá polovina ohledačům {eswars} tohoto řemesla {mestier}.
+- typ: odstavec
+  de: |-
+    11. Item, et s'il advenoit que, après ladicte cloche sonnée, le maistre soubz lequel ledit vallet estoit besongnant fust reffussant de le prendre pour le jour pour ouvrer dudit mestier comme il avoit acoustumé, nous avons ordonné que nulz des aultres [maistres] dudit mestier, après ledit reffus, ne puist soy servir ne reprendre ledit vallet pour ouvrer en cedit jour dudit mestier, sur peine de escheoir en samblable amende de quatre solz, à applicquier comme dessus.
+  cs: |-
+    11. Item, kdyby se stalo, že by po odbití zvonu mistr {maistre}, u něhož pacholek {vallet} pracoval, odmítl vzít ho na ten den do práce v řemesle, jak bylo jeho zvykem, nařídili jsme, že po tomto odmítnutí nesmí žádný z ostatních [mistrů] řemesla tohoto pacholka využít ani ho přijmout, aby ten den v řemesle pracoval, pod stejnou pokutou čtyř sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    12. Item, ordonné à ung chascun desdicts maistres de obéir aux commandemens desdicts eswars, toutes les fois qu'ilz seront évocquiez ou ordonnez par le varlet dudit mestier pour les affaires d'iceluy, mesmement d'estre et comparoître à toutes les honneurs qu'il conviendra faire pour les maistres et vallez dudit mestier, quant ilz se mariront ou qu'ilz yront de vie à trespas, sur peine de escheoir chacun et pour chacune fois en amende de treize deniers, au pourffit d'iceulx qui auront esté ausdicts honneurs.
+  cs: |-
+    12. Item, nařizuje se každému z mistrů, aby poslouchal příkazy ohledačů, kdykoli bude sluhou řemesla {varlet dudit mestier} svolán nebo obeslán k záležitostem řemesla, a zvláště aby byl přítomen a dostavil se ke všem poctám {honneurs}, které bude třeba prokázat mistrům a pacholkům tohoto řemesla, když se budou ženit nebo když odejdou z tohoto života, pod pokutou třinácti denárů {deniers}, kterou zaplatí každý za každý případ ve prospěch těch, kdo se těchto poct zúčastnili.
+- typ: odstavec
+  de: |-
+    13. Item, plus ordonné que aux maistres et vallez dudit mestier leur sera baillié, quant ilz se marieront ou qu'ilz yront de vie à trespas, par le varlet dudit mestier, le drap et les torsses d'icelluy mestier.
+  cs: |-
+    13. Item, dále se nařizuje, že mistrům a pacholkům řemesla vydá sluha řemesla, když se budou ženit nebo když odejdou z tohoto života, sukno {drap}[^1] a pochodně {torsses} tohoto řemesla.
+- typ: odstavec
+  de: |-
+    14. Item, en oultre que toutes les femmes vesves des maistres dudit mestier, après le trespas de leurs maris et tant qu'elles seront en viduité, porront tenir ouvroir et ouvrer d'icelluy mestier comme les autres maistres, en aiant toutesvoies ouvriers souffisans dudit et en paiant tant seullement les drois d'icelluy mestier et le chierge.
+  cs: |-
+    14. Item, dále [se nařizuje], že všechny vdovy po mistrech tohoto řemesla smějí po smrti svých manželů, dokud zůstanou vdovami, vést dílnu {ouvroir} a pracovat v tomto řemesle jako ostatní mistři, mají-li ovšem způsobilé {souffisans} řemeslníky {ouvriers} z uvedeného [řemesla] a platí-li pouze poplatky {drois} tohoto řemesla a [poplatek na] svíci.
+- typ: odstavec
+  de: |-
+    15. Item, aincoires avons ordonné, oultre et avec les poins dessus déclairiés, que doresenavant nulz desdis maistres pareurs de ladicte ville ne pourront recevoir aucuns draps des tisserans d'icelle ville, que lesdis draps ne soient en compte compectent, mercquiez des mercques des tisserans qui les auront baillié, affin que lesdicts pareurs puissent revendre les draps bons, fors, loyaulx et bien parez et portans deux aunes de blans et tains, sur peine pour chacune fois de soixante solz parisis d'amende, à applicquier, c'est assavoir : quarante solz parisis d'amende à ladicte ville, dix solz parisis au sierge et dix solz parisis aux eswars dudit mestier.
+  cs: |-
+    15. Item, mimo výše vyložené body a spolu s nimi jsme dále nařídili, že odnynějška nesmí žádný z mistrů úpravců {pareurs} tohoto města přijímat od tkalců {tisserans} tohoto města žádná sukna {draps}, nemají-li tato sukna náležitý počet [nití] {compte compectent}[^2] a nejsou-li označena značkami {mercques} tkalců, kteří je odevzdali, aby úpravci mohli sukna dále prodávat dobrá, pevná, poctivá, dobře upravená a široká dva lokte {aunes}, ať bílá, nebo barvená, pod pokutou šedesáti pařížských sou {solz parisis} za každý případ, rozdělenou takto: čtyřicet pařížských sou pokuty městu, deset pařížských sou na svíci {sierge} a deset pařížských sou ohledačům řemesla.
+- typ: odstavec
+  de: |-
+    16. Item, aincoires a esté ordonné comme aultreffois, en ensievant ung certain article contenu entre aultres en certaine ordonnance faicte en l'eschevinage tenu le xxviiᵉ jour de juillet l'an mil iiiiᶜ iiiiˣˣ et dix, pour le bien de la drapperie, que tous draps qui seront faiz en icelle ville seront tenus de avoir et porter lisières de quatre filz pers et ung blancq dehors et non aultre, sans ce
+  cs: |-
+    16. Item, dále bylo nařízeno jako již dříve, v souladu s jistým článkem {article} obsaženým mimo jiné v jistém nařízení {ordonnance} vydaném na zasedání konšelstva {eschevinage} 27. dne července léta 1490 pro dobro soukenictví {drapperie}, že všechna sukna, která budou vyrobena v tomto městě, musejí mít okraje {lisières} ze čtyř modrošedých {pers} nití {filz} a jedné bílé vně, a ne jiné, aniž
+poznamky:
+- n: 1
+  text: |-
+    Drap – cechovní (pohřební) sukno, slavnostní pokrývka, jíž se při pohřbu přikrývaly máry a při svatbě se zřejmě
+    užívalo k ozdobě; spolu s pochodněmi (torsses) patřilo k majetku řemesla.
+- n: 2
+  text: |-
+    Compte – počet nití v osnově (udávaný ve stech), podle něhož se rozlišovaly druhy sukna; srov. nařízení
+    z roku 1498, čl. 8 a 18–22 ([[477|s. 477]] a [[479|s. 479]]).

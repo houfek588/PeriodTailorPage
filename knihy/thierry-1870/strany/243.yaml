@@ -1,0 +1,34 @@
+id: '243'
+list: '243'
+strana: recto
+sken: 258
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    IX. ORDONNANCE DE L'ÉCHEVINAGE D'ABBEVILLE SUR LE MÉTIER DES CHAUSSETIERS.
+  cs: |-
+    IX. Nařízení abbevillského konšelstva o řemesle nohavičkářů[^1]
+- typ: odstavec
+  de: |-
+    D. Grenier n'a point fait entrer dans les précieux manuscrits qu'il nous a laissés le texte de cette ordonnance, qui date du 3 septembre 1430. Il nous apprend seulement qu'elle prescrit l'application des statuts des chaussetiers de la ville de Paris aux chaussetiers de la ville d'Abbeville.
+  cs: |-
+    Dom Grenier[^2] do vzácných rukopisů, které nám zanechal, text tohoto nařízení {ordonnance} z 3. září 1430 nezařadil. Sděluje nám pouze, že toto nařízení předepisuje uplatňovat na nohavičkáře {chaussetiers} města Abbeville stanovy {statuts} nohavičkářů města Paříže.
+- typ: odstavec
+  de: |-
+    Bib. imp. Collect. de D. Grenier, vol. 91 (xivᵉ paq. nº 3), fol. 161 rº.
+  cs: |-
+    Bib. imp. Collect. de D. Grenier, vol. 91 (xivᵉ paq. nº 3), fol. 161 rº.
+poznamky:
+- n: 1
+  text: |-
+    Horní část strany zaujímá konec kusu VIII (svolení, aby starostové korouhví jmenovali čtyři soudní sluhy, 16. srpna
+    1430; pramen Bibl. imp. Collect. de D. Grenier, vol. 91, fol. 160 vº) a pod kusem IX začíná kus X (přísaha
+    radního přísedícího – conseiller-siéger); oba do edice nepatří a nejsou přepsány. Kus IX je v edici jen krátkou
+    zprávou editora, text nařízení otištěn není.
+- n: 2
+  text: |-
+    Dom Pierre-Nicolas Grenier (1725–1789), benediktin kongregace sv. Maura, shromáždil rozsáhlé materiály k dějinám
+    Pikardie (dnes Bibliothèque nationale, Collection de Picardie); zkratka „D.“ = Dom.

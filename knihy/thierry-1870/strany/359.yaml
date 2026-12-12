@@ -1,0 +1,28 @@
+id: '359'
+list: '359'
+strana: recto
+sken: 374
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: VII. STATUTS DES SAYÉTEURS.
+  cs: VII. Stanovy sajetářů.
+- typ: odstavec
+  de: |-
+    L'échevinage, par acte du 18 février 1518¹, avait offert, pour frais de déplacement, une somme de deux cents livres à quatre maîtres sayéteurs d'Amiens, à condition qu'ils résideraient à Abbeville pendant six ans et qu'ils y monteraient vingt-quatre métiers. Cette offre fut acceptée, et les sayéteurs Amiénois proposèrent à l'approbation de l'échevinage d'Abbeville un projet de statut pour leur métier. Les magistrats municipaux examinèrent ce projet, y firent des changements et le promulguèrent en vingt-six articles.
+  cs: |-
+    Konšelstvo {échevinage} nabídlo listinou z 18. února 1518¹ čtyřem mistrům sajetářům {maîtres sayéteurs} z Amiens dvě stě liber {livres} jako náhradu nákladů na přesídlení, pod podmínkou, že budou šest let bydlet v Abbeville a postaví tu dvacet čtyři tkalcovské stavy {métiers}. Nabídka byla přijata a amienští sajetáři předložili abbevillskému konšelstvu ke schválení návrh stanov {statut} svého řemesla. Městští představitelé {magistrats municipaux} návrh prozkoumali, provedli v něm změny a vyhlásili jej ve dvaceti šesti článcích {articles}.
+- typ: odstavec
+  de: |-
+    L'article 1ᵉʳ fixe à deux ans la durée de l'apprentissage, et à trente sols les droits de bienvenue pour la maîtrise. L'article 2 impose aux apprentis l'obligation de prêter serment devant le maire ou les échevins, de se conduire loyalement à l'égard de leurs maîtres, et de se conformer aux prescriptions du statut. Ceux de ces apprentis qui quitteront leur maître avant le temps fixé, et qui s'absenteront pendant six semaines consécutives, seront rayés du registre de la corporation; s'ils retournent chez le maître avant l'expiration des six semaines, celui ci sera tenu de les recevoir, et, s'il est prouvé qu'il ait eu des torts à leur égard, ils pourront finir leur temps dans un autre atelier, sans qu'il soit permis au maître qu'ils auront quitté de reprendre un nouvel apprenti le dit temps durant (5). Les articles 6, 8 et suivants concernent la fabrication, le foulage, la teinture et l'apprêt des étoffes de sayéterie. L'article 10 porte que, lorsque des marchandises auront été jugées défectueuses par les gardes, les sayéteurs qui les auront fabriquées pourront les faire examiner de nouveau par cinq maîtres du métier. Si ces maîtres sont d'un avis contraire à celui des gardes, et qu'ils trouvent les étoffes soumises à leur examen d'une qualité suffisante, ils peuvent en autoriser la vente, en les marquant d'un fer
+  cs: |-
+    Článek 1 stanoví učební dobu {apprentissage} na dva roky a uvítací poplatek {droits de bienvenue} za mistrovské právo {maîtrise} na třicet sou {sols}. Článek 2 ukládá učňům {apprentis} povinnost složit přísahu před starostou {maire} nebo konšely {échevins}, chovat se ke svým mistrům {maîtres} poctivě a řídit se předpisy stanov. Ti z učňů, kteří od svého mistra odejdou před stanovenou dobou a budou nepřítomni šest týdnů po sobě, budou vymazáni z rejstříku {registre} cechu {corporation}; vrátí-li se k mistrovi před uplynutím šesti týdnů, je mistr povinen je přijmout, a prokáže-li se, že se vůči nim provinil, mohou dokončit svou dobu v jiné dílně, aniž by mistr, kterého opustili, směl „po řečenou dobu“ přijmout nového učně (5). Články 6, 8 a následující se týkají výroby, valchování {foulage}, barvení a apretury {apprêt} sajetářských látek {étoffes de sayéterie}. Článek 10 stanoví, že uznají-li strážci {gardes}[^1] zboží za vadné, mohou je sajetáři, kteří je vyrobili, dát znovu posoudit pěti mistry řemesla {métier}. Jsou-li tito mistři jiného názoru než strážci a shledají-li látky, které jim byly předloženy, dostatečně jakostními, mohou povolit jejich prodej, přičemž je označí
+- typ: odstavec
+  de: ¹ Archiv. d'Abbeville, liasse cotée Actes relatifs au commerce, etc. de 1198 à 1794.
+  cs: ¹ Archiv. d'Abbeville, liasse cotée Actes relatifs au commerce, etc. de 1198 à 1794.
+poznamky:
+- n: 1
+  text: |-
+    Editor v komentáři nazývá „gardes“ (strážci) ty, kdo se v listině jmenují „esgardz“ / „eswardz“ (ohledači); jde o tytéž cechovní dozorce. Čísla v závorkách – (5), (11), (13), (21), (22) – odkazují na články listiny.

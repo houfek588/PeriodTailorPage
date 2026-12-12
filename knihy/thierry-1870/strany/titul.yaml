@@ -1,0 +1,56 @@
+id: titul
+list: titul
+strana: recto
+sken: 6
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: RECUEIL DES MONUMENTS INÉDITS DE L'HISTOIRE DU TIERS ÉTAT
+  cs: SBÍRKA NEVYDANÝCH PAMÁTEK K DĚJINÁM TŘETÍHO STAVU[^1]
+- typ: odstavec
+  de: PREMIÈRE SÉRIE
+  cs: PRVNÍ ŘADA
+- typ: odstavec
+  de: |-
+    CHARTES, COUTUMES, ACTES MUNICIPAUX, STATUTS DES CORPORATIONS D'ARTS ET MÉTIERS DES VILLES ET COMMUNES DE FRANCE
+  cs: |-
+    LISTINY, OBYČEJOVÁ PRÁVA, MĚSTSKÉ AKTY, STANOVY UMĚLECKÝCH A ŘEMESLNÝCH CECHŮ {CORPORATIONS D'ARTS ET MÉTIERS} FRANCOUZSKÝCH MĚST A OBCÍ[^2]
+- typ: odstavec
+  de: RÉGION DU NORD
+  cs: OBLAST SEVERU
+- typ: odstavec
+  de: TOME QUATRIÈME
+  cs: SVAZEK ČTVRTÝ
+- typ: odstavec
+  de: |-
+    CONTENANT LES PIÈCES RELATIVES À L'HISTOIRE MUNICIPALE D'ABBEVILLE ET À CELLE DES VILLES, BOURGS ET VILLAGES DE LA BASSE PICARDIE
+  cs: |-
+    OBSAHUJÍCÍ PÍSEMNOSTI K DĚJINÁM MĚSTSKÉ SPRÁVY ABBEVILLE A K DĚJINÁM MĚST, MĚSTEČEK A VSÍ DOLNÍ PIKARDIE
+- typ: odstavec
+  de: PAR AUGUSTIN THIERRY, MEMBRE DE L'INSTITUT
+  cs: VYDAL AUGUSTIN THIERRY, ČLEN INSTITUTU[^3]
+- typ: odstavec
+  de: PARIS, IMPRIMERIE IMPÉRIALE. M DCCC LXX
+  cs: PAŘÍŽ, CÍSAŘSKÁ TISKÁRNA. 1870[^4]
+poznamky:
+- n: 1
+  text: |-
+    *Tiers état* – třetí stav, tj. měšťanstvo a obyvatelstvo vůbec vedle duchovenstva a šlechty. Sbírka vycházela
+    v řadě *Collection de documents inédits sur l'histoire de France*, kterou založil ministr François Guizot.
+    Čtvrtý svazek vyšel až po Thierryho smrti (1856); k tisku ho připravili Félix Bourquelot a Charles Louandre,
+    titul však uvádí jen Thierryho jméno.
+- n: 2
+  text: |-
+    *Communes* – zde ve středověkém smyslu: města s privilegiem samosprávné obce (komuny), jakým bylo i Abbeville.
+- n: 3
+  text: |-
+    *Institut de France* – sdružení francouzských akademií; Thierry byl od roku 1830 členem Académie des inscriptions
+    et belles-lettres. Na titulu stojí „par“ (od), Thierry je ovšem vydavatelem listin, ne jejich autorem. Vpravo od
+    viněty je na skenu otisk knihovního razítka (nečitelný), který k tisku nepatří.
+- n: 4
+  text: |-
+    Nad nakladatelským údajem je viněta Imprimerie impériale – znak Druhého císařství: korunovaný oválný štít
+    s orlem, obtočený řetězem řádu Čestné legie s visícím křížem, po stranách dva okřídlení putti, ve spodní části
+    písmeno N (Napoleon III.). Výřez viněty jako blok obrázku zatím chybí (soubor může doplnit správce projektu).

@@ -1,0 +1,84 @@
+id: '132'
+list: '132'
+strana: verso
+sken: 147
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de le ville d'Abbeville en Pontieu, salut. Sacent tous que nous, pour le pourfit commun tant de le dicte ville d'Abbeville, bourgois et habitans d'icelle, comme pour le pourfit des marchans d'Espaigne, de Portuigal et de pluiseurs autres païs fréquentans et habitans en le dicte ville d'Abbeville, pour le cause de le drapperie, avons fait et ordené aucunes certaines ordenancez sur le drapperie à faire en le dicte ville d'Abbeville, en la manière qui ensieut :
+  cs: |-
+    města Abbeville v Ponthieu [posílají] pozdrav. Vězte všichni, že jsme pro obecný prospěch jak řečeného města Abbeville, jeho měšťanů a obyvatel, tak kupců ze Španělska, z Portugalska a z mnoha jiných zemí, kteří do řečeného města Abbeville zajíždějí a pobývají v něm kvůli soukenictví {drapperie}, vydali a nařídili jistá nařízení {ordenancez} o soukenictví, které se má v řečeném městě Abbeville provozovat, a to takto:
+- typ: odstavec
+  de: |-
+    Premièrement, que li drap soient pesant de xxvii livres et soient tout net de sain et d'ordure, et que il aient xxxii aunes d'orture et d'escru et xxvii aunes de paré, seur lx solz d'amende, et sera aportés au poix en l'esquevinage et pesés parmi le laneuvres;
+  cs: |-
+    Předně, aby sukna {drap} vážila 27 liber a byla zcela čistá od tuku {sain} a nečistoty a aby měla 32 loktů {aunes} na osnově {orture} a v surovém stavu {escru} a 27 loktů upravená {paré}, pod pokutou {amende} 60 sou {solz}; a [sukno] bude doneseno k váze v konšelském domě {esquevinage} a zváženo za účasti česačů {laneuvres}[^1];
+- typ: odstavec
+  de: |-
+    2. Item, que li draps qui seront rompu en le poulie demourront en deux pièches, et que cascune pièce soit merquié de le merque de le ville, et se en plus de piècez ront, on merquera cascune pièce, et les porront les drappiers vendre la ù il vaulront les pièces merquiés.
+  cs: |-
+    2. Item, aby sukna, která se roztrhnou na napínacím rámu {poulie}[^2], zůstala ve dvou kusech a aby byl každý kus označen značkou {merque} města; a roztrhnou-li se na více kusů, označí se každý kus a soukeníci {drappiers} budou moci označené kusy prodávat, kde budou chtít.
+- typ: odstavec
+  de: |-
+    3. Item, que tout li drap soient bien taint, par quoy il tiengnent leur couleur, et que nulz ne taigne à saine de broust de noys, de feulle et rachine de gangnier ne d'escorche d'auniaux, et sur le mestier perdre an et jour aveques l'amende et qu'ilz soient onny par tout ensievant aussi el desrain quief comme en le monstre.
+  cs: |-
+    3. Item, aby všechna sukna byla dobře obarvena, tak aby držela barvu, a aby nikdo při barvení ořechovými slupkami {broust de noys} nebarvil listím a kořenem ořešáku {gangnier} ani olšovou kůrou {escorche d'auniaux}[^3], pod ztrátou řemesla {mestier} na rok a den spolu s pokutou; a aby [sukna] byla stejnoměrná po celé délce, na posledním konci {desrain quief} stejně jako na ukázce {monstre}.
+- typ: odstavec
+  de: |-
+    4. Item, pour regarder ces draps, nous mettrons personnes jurées et dignes de foy, convenables ad ce faire. Et se li draps qui sera trouvés ors ou ensaynnés, soit restaurés et depuis rapportés as wardes, ou qui ne soit bien tains partout, se il est trouvés en aucunes de ces teches en toutes ou en pluiseurs, soit coppés en troix piéches, et cascune pièce sera merquée de le merque de le ville, et sera en amende, et sur l'amende, nulz ne soit en le sale où on rewarde les draps, fors les wardes seulement.
+  cs: |-
+    4. Item, k prohlížení těchto sukén ustanovíme přísežné a důvěryhodné osoby, k tomu způsobilé. A sukno, které bude shledáno špinavé nebo zamaštěné {ors ou ensaynnés}, ať je napraveno a potom znovu doneseno strážcům {wardes}; a [sukno], které není všude dobře obarveno – bude-li shledáno s některou z těchto vad, se všemi nebo s více z nich, ať je rozřezáno na tři kusy a každý kus bude označen značkou města a [majitel] propadne pokutě[^4]; a pod pokutou ať nikdo kromě samotných strážců nevstupuje do síně, kde se sukna prohlížejí.
+- typ: odstavec
+  de: |-
+    5. Item, volons que l'ordenance faite par nous de ce que li drap sont eslaisié chinc paux tiengne.
+  cs: |-
+    5. Item, chceme, aby platilo nařízení, které jsme vydali o tom, že sukna se rozšiřují {eslaisié} o pět dlaní {chinc paux}[^5].
+- typ: odstavec
+  de: |-
+    6. Item, que le drap qui n'ara sen droit poix, ou qui n'ara se longueur, ou qui n'ara sen lé tel comme il doit estre, comment qu'il soit accomplis des aultres coses, se il y faut en aucunes de cestes ou à toutes ensemble, sera coppés du premier bout chincq aunes, et les deux pièces seront merquiés du fer de le ville, ou on li ostera le lisière de l'un bout jusques à l'autre.
+  cs: |-
+    6. Item, sukno, které nebude mít správnou váhu nebo nebude mít svou délku nebo nebude mít takovou šíři {lé}, jaká má být, ať je v ostatních věcech jakkoli bezvadné – bude-li v něm vada v některé z těchto věcí nebo ve všech zároveň, odřízne se od prvního konce pět loktů a oba kusy budou označeny městským pečetidlem {fer}, anebo se mu odstraní okraj {lisière} od jednoho konce ke druhému.
+- typ: odstavec
+  de: |-
+    7. Item, que on ne faice nul drap en cone, et se on le fait, les wardes le copperont et merqueront à cascun bout qui sera onny.
+  cs: |-
+    7. Item, ať se nedělá žádné sukno do klínu {en cone}[^6]; a udělá-li to někdo, strážci ho rozřežou a označí na každém konci, který bude stejnoměrný {onny}.
+- typ: odstavec
+  de: |-
+    8. Item, que tout li drap que on mettera pardevant le marcant pour acater soient marquié du fer de le ville, et que sceel de plonc soit en cascun drap, et jureront li courretier que il ne seront où drap soit vendu qui n'ait les deux merques avant toute œuvre.
+  cs: |-
+    8. Item, aby všechna sukna, která se předloží kupci ke koupi, byla označena městským pečetidlem a aby na každém suknu byla olověná pečeť {sceel de plonc}; a dohodci {courretier} odpřisáhnou, že nebudou přítomni tam, kde by se prodávalo sukno, které by nemělo obě značky, a to před vším ostatním.
+poznamky:
+- n: 1
+  text: |-
+    *Parmi le laneuvres* – nejasné místo. Čtu *laneuvres* jako tvar od *laneur* (česač sukna, glosář) a *parmi* jako
+    „za účasti, prostřednictvím“: vážení by tedy prováděli nebo při něm byli česači. Možné je i čtení „i s vlnou /
+    s česáním“ (*laine*, *laner*). Podobně *d'orture* v témže článku čtu jako „na osnově“ (*ourdir* = snovat; míra
+    sukna utkaného, ještě surového), na rozdíl od míry sukna upraveného (*paré*); 32 loktů surového sukna se úpravou
+    (valcháním) srazí na 27.
+- n: 2
+  text: |-
+    *Poulie* (pikardsky) – napínací rám (franc. *rame*, *tente*), na němž se sukno po valchování napínalo a sušilo; při
+    přílišném napínání se sukno mohlo roztrhnout nebo se nepoctivě natahovalo do délky. Srov. čl. 10–11 (předepsaná
+    délka rámů).
+- n: 3
+  text: |-
+    Editor v úvodním komentáři vykládá tento článek jako zákaz používat „při barvení ořechovými slupkami listí nebo
+    kořeny ořešáku nebo olšovou kůru“; *gangnier* tedy chápe jako ořešák, *auniaux* jako olše. Slova *à saine* nejsou
+    jasná (snad „v lázni“ nebo zkomolené *assaine*); překlad se drží editorova výkladu.
+- n: 4
+  text: |-
+    Souvětí je v originálu nepřehledné: *soit restaurés et depuis rapportés as wardes* lze chápat buď jako příkaz
+    (špinavé sukno se má vyčistit a znovu předložit), nebo jako součást podmínky („i kdyby bylo napraveno a znovu
+    předloženo“). Trest rozřezání na tři kusy se podle znění vztahuje na sukno shledané s kteroukoli z uvedených vad.
+- n: 5
+  text: |-
+    *Eslaisié* = *élargi*, rozšířený; *paux* nejspíš „dlaně“ (pikardsky *paume*), snad o kolik se sukno smí roztáhnout
+    na šíři. Nařízení, na které se článek odvolává, není v edici otištěno; výklad je nejistý.
+- n: 6
+  text: |-
+    *En cone* – nejspíš „do klínu, do kužele“, tj. sukno, které se k jednomu konci zužuje (nestejná šíře). Strážci
+    takové sukno rozřežou a označí jen konce, které mají stejnoměrnou šíři (*onny* = *uni*, rovný).

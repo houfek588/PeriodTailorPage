@@ -1,0 +1,45 @@
+id: '323'
+list: '323'
+strana: recto
+sken: 338
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: LVI. STATUTS DES VAYRIERS-FOURREURS.
+  cs: LVI. Stanovy kožešníků
+- typ: odstavec
+  de: |-
+    Les trois premiers articles des statuts des vayriers-fourreurs reproduisent, en ce qui touche l'apprentissage, les dispositions de la plupart des règlements qui précèdent. On voit, par l'article 5, que les conditions pour obtenir la maîtrise sont, outre un apprentissage de deux ans, l'exécution d'un chef-d'œuvre en présence des anciens et des nouveaux maïeurs de bannière, et le payement de vingt sols pour droit de visite aux maïeurs, de soixante sols pour le dîner des maîtres, et de vingt sols à la confrérie, ce qui porte les droits de maîtrise à une somme totale de cent sols. Défense est faite par l'article 8 aux gantiers et à tous autres gens de métier, d'acheter, pour les revendre dans la ville et la banlieue d'Abbeville, les peaux servant aux vayriers-fourreurs.
+  cs: |-
+    První tři články {articles} stanov {statuts} kožešníků {vayriers-fourreurs}[^1] opakují, pokud jde o učení {apprentissage}, ustanovení většiny předchozích řádů {règlements}. Z článku 5 je vidět, že podmínkou získání mistrovského práva {maîtrise} je kromě dvouletého učení zhotovení mistrovského kusu {chef-d'œuvre} za přítomnosti starých i nových starostů korouhve {maïeurs de bannière}[^2] a zaplacení dvaceti sou {sols} starostům za prohlídku {visite}, šedesáti sou na hostinu mistrů {maîtres} a dvaceti sou bratrstvu {confrérie}, takže poplatky za mistrovské právo dosahují celkem sta sou. Článek 8 zakazuje rukavičkářům {gantiers} a všem ostatním řemeslníkům kupovat kůže, jichž kožešníci užívají, a dále je prodávat ve městě a předměstském okrsku {banlieue} Abbeville.
+- typ: odstavec
+  de: 1489. 21 Août.
+  cs: 21. srpna 1489.
+- typ: odstavec
+  de: |-
+    Savoir faisons que, sur la requeste à nous faite par les maistres et compaignons du mestier de vayrier et foureur de ceste ville d'Abbeville, ad ce que pour eschever aux frauldes et décepcions que l'en povoit commettre de jour en jour en icellui mestier, il nous pleust, pour le bien et entreténement d'icellui et de la chose publicque, faire et octroyer eddis, ordonnances et estatuts sur le fait du dit mestier, telz qu'il nous plairoit, et eu sur ce conseil et advis à meure délibéracion, nous avons ordonné et estatué, ordonnons et estatuons sur le dit mestier de vayriers et foureurs les poingtz et articles cy après déclariez.
+  cs: |-
+    Oznamujeme, že na žádost, kterou nám předložili mistři {maistres} a tovaryši {compaignons} kožešnického řemesla {mestier de vayrier et foureur} tohoto města Abbeville, abychom – aby se předešlo podvodům a klamům, jichž se v tomto řemesle mohl kdo den co den dopouštět – ráčili pro dobro a udržení tohoto řemesla i obecné věci vydat a povolit o záležitostech řečeného řemesla výnosy {eddis}, nařízení {ordonnances} a stanovy {estatuts}, jaké by se nám zlíbily, jsme si o tom vyžádali radu a dobrozdání a po zralém uvážení jsme nařídili a ustanovili, a nařizujeme a ustanovujeme pro řečené kožešnické řemeslo body a články níže vyložené.
+- typ: odstavec
+  de: |-
+    1. Et premièrement, que nul ne porra lever le dit mestier de vayrier et foureur en icelle ville comme maistre ou marchant, s'il n'est filz de maistre ou qu'il ait servy l'espace de deux ans continuellement du dit mestier, avec et en la maison de ung maistre d'icellui mestier, à son pain et à son pot, ou qu'il ait passé maistre du dit mestier en ville de loy, dont premièrement il sera tenu faire apparoir aux maieurs de banière d'icellui mestier par certificacion autenticque ou aultrement deubment.
+  cs: |-
+    1. A předně, že nikdo si nesmí v tomto městě zřídit {lever} řečené kožešnické řemeslo jako mistr nebo obchodník {marchant}, není-li synem mistra nebo nesloužil-li v řečeném řemesle nepřetržitě po dobu dvou let u některého mistra tohoto řemesla a v jeho domě, o jeho chlebu a hrnci [tj. na jeho stravě], anebo nestal-li se mistrem {passé maistre} řečeného řemesla v městě s vlastním právem {ville de loy}; to je povinen nejprve prokázat starostům korouhve tohoto řemesla ověřeným osvědčením {certificacion autenticque} nebo jinak náležitě.
+- typ: odstavec
+  de: |-
+    2. Item, que nul maistre du dit mestier ne porra avoir que deux apprentys avec ses enffans, lesquelz apprentys seront tenus servir leur maistre deux ans continuellement, anchoix qu'ils soient receux à passer maistres d'icellui mestier,
+  cs: |-
+    2. Item, že žádný mistr řečeného řemesla nesmí mít kromě svých dětí více než dva učně {apprentys}; tito učni jsou povinni sloužit svému mistrovi nepřetržitě dva roky, než budou připuštěni k tomu, aby se stali mistry tohoto řemesla.
+poznamky:
+- n: 1
+  text: |-
+    Vayrier (vairier) byl kožešník, který zpracovával veverčí kožešinu (vair, menu vair – šedé hřbety a bílá bříška veverek, vzácná kožešina k podšívání a lemování oděvů); fourreur (od fourrer, podšít kožešinou) kožešník, který kožešinami podšíval a lemoval oděvy. V Abbeville tvořili jedno řemeslo, proto obojí překládáme jako kožešník a kožešnické řemeslo.
+- n: 2
+  text: |-
+    Maïeur (maieur) de bannière – starosta korouhve. Řemesla v Abbeville byla sdružena do korouhví (bannière,
+    v listinách také enseigne), skupin jednoho nebo několika příbuzných řemesel; v čele každé stáli každoročně
+    volení starostové korouhve, kteří dohlíželi na řemeslo, byli přítomni zkoušce mistrů a vybírali poplatky.
+    „Staří a noví“ starostové jsou zřejmě ti z minulého a z běžného roku (čl. 5 na [[324|s. 324]] mluví
+    o starostech korouhve „pro ten rok“).

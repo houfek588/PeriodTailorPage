@@ -1,0 +1,50 @@
+id: '321'
+list: '321'
+strana: recto
+sken: 336
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sols en faveur des fils de maîtres (5). Les veuves des maîtres pourront continuer leur métier aussi longtemps qu'elles resteront en état de veuvage; mais, si elles se remarient avec un homme qui ne soit point du métier, celui-ci sera tenu de faire un apprentissage d'un an, et, s'il n'est point fils de maître, de payer cinquante sols pour les droits de maîtrise (6).
+  cs: |-
+    sou {sols} ve prospěch synů mistrů {maîtres} (5). Vdovy po mistrech mohou pokračovat ve svém řemesle {métier}, dokud zůstanou ve vdovském stavu; provdají-li se však za muže, který k řemeslu nepatří, je tento povinen projít ročním učením {apprentissage}, a není-li synem mistra, zaplatit padesát sou za mistrovské právo {droits de maîtrise} (6).
+- typ: odstavec
+  de: 1488. 18 Juin.
+  cs: 18. června 1488.
+- typ: odstavec
+  de: |-
+    Savoir faisons que, sur la requeste à nous faitte par les maistres et compaignons du mestier des cappelliers de la dite ville ad ce que, pour eschever aux frauldes et décepcions que l'on y pooit commettre de jour en jour en icellui mestier, il nous pleust, pour le bien et entreténnement d'icellui et de la chose publicque, faire et octroier eddis, ordonnances et estatuts sur le fait du dit mestier telz qu'il nous plairoit, et eu sur ce conseil et advis à meure délibéracion, nous avons ordonné et estatué, ordonnons et estatuons sur le dit mestier de cappellier les pointz et articles cy après déclariez.
+  cs: |-
+    Oznamujeme, že na žádost, kterou nám předložili mistři {maistres} a tovaryši {compaignons} kloboučnického řemesla {mestier des cappelliers} řečeného města, abychom – aby se předešlo podvodům a klamům, jichž se v tomto řemesle mohl kdo den co den dopouštět – ráčili pro dobro a udržení tohoto řemesla i obecné věci vydat a povolit o záležitostech řečeného řemesla výnosy {eddis}, nařízení {ordonnances} a stanovy {estatuts}, jaké by se nám zlíbily, jsme si o tom vyžádali radu a dobrozdání a po zralém uvážení jsme nařídili a ustanovili, a nařizujeme a ustanovujeme pro řečené kloboučnické řemeslo body a články {articles} níže vyložené.
+- typ: odstavec
+  de: |-
+    1. Et premièrement, que d'ores en avant et sur l'amende de vingt solz, à applicquier, c'est assavoir cincq solz à le confrairie Nostre-Dame des merchiers, cincq solz aux maistres, eswars et compaignons du dit mestier, et dix solz à la dite ville, nulz cappeliers d'icelle ville présens et advenir ne puissent faire aucuns cappeaulx, s'ilz ne sont bons, léaulx et marchans, estoffez de bonne estoffe telz qu'ils puissent passer à l'eswart du dit mestier.
+  cs: |-
+    1. A předně, že odnynějška, pod pokutou {amende} 20 sou {solz}, jež se rozdělí takto: 5 sou bratrstvu {confrairie} Panny Marie kramářů {merchiers}[^1], 5 sou mistrům, ohledačům {eswars} a tovaryšům řečeného řemesla a 10 sou řečenému městu, nesmějí žádní kloboučníci {cappeliers} tohoto města, nynější ani budoucí, dělat žádné klobouky {cappeaulx}, nejsou-li dobré, poctivé a prodejné {marchans}, zhotovené z dobrého materiálu {estoffe}, takové, aby mohly projít ohledáním {eswart} řečeného řemesla.
+- typ: odstavec
+  de: |-
+    2. Item, que tous les apprentis d'icellui mestier seront tenus de servir deux ans léalment leurs maistres, sans qu'ils puissent aller ailleurs ne que les aultres maistres du dit mestier les puissent prendre ne recepvoir que les dits deux ans ne soient passez et expirez, se n'est par notre auttorité.
+  cs: |-
+    2. Item, že všichni učni {apprentis} tohoto řemesla jsou povinni poctivě sloužit svým mistrům dva roky, aniž by směli odejít jinam a aniž by je ostatní mistři řečeného řemesla směli vzít nebo přijmout, dokud řečené dva roky neuplynou a nevyprší, leda s naším svolením {auttorité}.
+- typ: odstavec
+  de: |-
+    3. Item, que nulz des dits cappelliers ne porront prendre ne avoir aucuns apprentis que à son entrée icellui apprentis ne paie pour une fois au prouffit de la dite confrairie cincq solz et cincq solz au dit maistre.
+  cs: |-
+    3. Item, že nikdo z řečených kloboučníků nesmí přijmout ani mít žádného učně, aniž by tento učeň při svém nástupu zaplatil jednorázově 5 sou ve prospěch řečeného bratrstva a 5 sou řečenému mistrovi.
+- typ: odstavec
+  de: |-
+    4. Item, que nul ne porra lever le dit mestier de cappellier en icelle ville, qu'il n'y ait fait ses apprentissages ou en aultre ville de loy et son chief-d'œuvre souffissant pardevant les maistres ou eswars d'icellui mestier en la dite ville d'Abbeville, et paié, pour les droix de leur ditte maistrise et lever ledit mestier en icelle ditte ville, la somme de cinquante solz, c'est assavoir dix solz à la dite confrairie et quarante solz aus dits maistres, eswars et compaignons du dit mestier.
+  cs: |-
+    4. Item, že nikdo si nesmí v tomto městě zřídit {lever} řečené kloboučnické řemeslo, nevyučil-li se {apprentissages} zde nebo v jiném městě s vlastním právem {ville de loy}, nezhotovil-li náležitý mistrovský kus {chief-d'œuvre} před mistry nebo ohledači tohoto řemesla v řečeném městě Abbeville a nezaplatil-li jako poplatky {droix} za jejich řečené mistrovské právo {maistrise} a za zřízení řečeného řemesla v tomto řečeném městě částku 50 sou, totiž 10 sou řečenému bratrstvu a 40 sou řečeným mistrům, ohledačům a tovaryšům řečeného řemesla.
+- typ: odstavec
+  de: |-
+    5. Item, se ung filz d'icellui mestier en icelle ville vœult lever icellui mestier en icelle ville, faire le porra, s'il est ad ce souffissant, en paiant pour sa bienvenue
+  cs: |-
+    5. Item, chce-li si syn [mistra] tohoto řemesla v tomto městě zřídit toto řemeslo v tomto městě, smí tak učinit, je-li k tomu způsobilý {souffissant}, zaplatí-li jako uvítací poplatek {bienvenue}
+poznamky:
+- n: 1
+  text: |-
+    Kloboučníci zřejmě neměli vlastní bratrstvo a pokuty i poplatky odváděli bratrstvu Panny Marie (Notre-Dame) při abbevillském řemesle kramářů (merchiers = merciers); stejnému bratrstvu připadá i pokuta v čl. 9 ([[322|s. 322]]). Šlo patrně o sdružení několika řemesel pod jednou korouhví, text to však výslovně neuvádí.

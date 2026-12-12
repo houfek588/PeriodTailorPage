@@ -1,0 +1,43 @@
+id: '346'
+list: '346'
+strana: verso
+sken: 361
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    maistre ne soit content d'iceux, et si le dit maistre est ainsy content des dits ou du dit apprenti, le temps que le dit apprenti aura servi ledit premier maistre sera compté pour valable pour le dit apprentissage, et se pourra le dit apprenti relouer à un aultre maistre de nouveau pour faire son temps d'apprentissage.
+  cs: |-
+    mistr {maistre} s nimi nebude spokojen; a bude-li řečený mistr takto spokojen s řečenými učni nebo s řečeným učněm {apprenti}, doba, kterou řečený učeň u řečeného prvního mistra odsloužil, se mu započte jako platná do řečeného učení {apprentissage} a řečený učeň se bude moci znovu najmout {relouer} u jiného mistra, aby dokončil svou učební dobu.
+- typ: odstavec
+  de: |-
+    22. Item, nuls des dits maistres ne pourront avoir ni tenir deux apprentis ensemble, qu'un chacun apprenti n'ait faict et accompli toutes les iii années d'apprentissage.
+  cs: |-
+    22. Item, žádní z řečených mistrů nesmějí mít ani držet dva učně zároveň, dokud každý učeň neodbyl a nedokončil celé tři roky učení.
+- typ: odstavec
+  de: |-
+    23. Item, tous compagnons des dits stils et mestiers venant de dehors pour ouvrer en la dite ville d'Abbeville, moyennant qu'ils montrent par lettres ou vray tesmoignage qu'ils soient de bonne apprinse de ville de loy, ils seront tenus payer pour leur bienvenue la somme de trente deniers tournois; et tous compagnons qui seront de dehors et apprinse de village sans ville de loy payeront, pour leur bienvenue, chacun la somme de sept solz six deniers tournois, la moitié aux compagnons du dit mestier et l'autre moitié à la confrérie saint Luc.
+  cs: |-
+    23. Item, všichni tovaryši {compagnons} řečených odvětví {stils} a řemesel {mestiers}, kteří přijdou zvenčí pracovat do řečeného města Abbeville, budou povinni, prokážou-li listinou {lettres} nebo věrohodným svědectvím, že se řádně vyučili {de bonne apprinse} v městě s vlastním právem {ville de loy}, zaplatit za svůj uvítací poplatek {bienvenue} částku třiceti tourských denárů {deniers tournois}; a všichni tovaryši, kteří budou zvenčí a vyučili se na vsi, nikoli v městě s vlastním právem, zaplatí za svůj uvítací poplatek každý částku sedmi sou {solz} a šesti tourských denárů, polovinu tovaryšům řečeného řemesla a druhou polovinu bratrstvu {confrérie} svatého Lukáše.
+- typ: odstavec
+  de: |-
+    24. Item, un compagnon des dits stils et mestiers de l'apprentissage de cette ville d'Abbeville, s'il advenoit qu'il print à mariage une fille de maistre des dits mestiers de la dite ville, icelluy compagnon pourra passer et estre maistre du mestier dont icelluy compagnon se entremettra, moyennant qu'il fasse chef d'œuvre; mais pour toutes autres choses ne payera que la somme de trente sols tournois, pour mettre et employer la moitié de la dite somme en cire pour la chapelle et confrérie de saint Luc, et l'autre moitié de la dite somme à la volonté des dits maistres.
+  cs: |-
+    24. Item, tovaryš řečených odvětví a řemesel, který se vyučil v tomto městě Abbeville {de l'apprentissage de cette ville}, smí, pokud by se stalo, že by si vzal za manželku dceru mistra řečených řemesel řečeného města, projít [zkouškou] {passer} a stát se mistrem toho řemesla, jímž se bude tento tovaryš zabývat, pokud zhotoví mistrovský kus {chef d'œuvre}; ale za všechno ostatní zaplatí jen částku třiceti tourských sou {sols tournois}, přičemž polovina řečené částky se dá a použije na vosk {cire} pro kapli a bratrstvo svatého Lukáše a druhá polovina řečené částky podle uvážení řečených mistrů.
+- typ: odstavec
+  de: |-
+    25. Item, nuls compagnons de dehors, comme dit est, ne pourront besongner à gages en la dite ville sur aucun ou aucuns desdits maistres huict jours, sans payer la susdite bienvenue ou leur maistre en sera responsable; et s'il advenoit que les dits compagnons venans de dehors besognassent plus d'un mois sur les dits maistres, les dits compagnons seront tenus payer la somme de douze deniers chacun mois, pour estre et participer aux mestiers et faire continuer la confrérie de monsieur saint Luc.
+  cs: |-
+    25. Item, žádní tovaryši zvenčí, jak bylo řečeno, nesmějí v řečeném městě pracovat za mzdu {à gages} u některého nebo některých z řečených mistrů osm dní, aniž by zaplatili výše řečený uvítací poplatek[^1], jinak za to bude odpovídat jejich mistr; a kdyby se stalo, že by řečení tovaryši přicházející zvenčí pracovali u řečených mistrů déle než měsíc, budou řečení tovaryši povinni platit částku dvanácti denárů každý měsíc, aby mohli být členy řemesel a mít na nich podíl a aby se udržovalo bratrstvo pana svatého Lukáše.
+- typ: odstavec
+  de: |-
+    26. Item, que ceux qui auront faict leur apprentissage en cette ville d'Abbeville, comme dit est, ne pourront lever leur mestier ne estre maistre en la dite ville, que préalablement et ainchois ne leur soit baillé par les maistres et esgards pièce des dits stils et mestiers à faire et chef d'œuvre chacun en son estat et stil, un peintre ouvrage de peinture, un tailleur ouvrage de taille en image, et ainsy des aultres, d'une pièce d'ouvrage telle que luy sera baillée par les dits maistres et esgards; lequel compagnon sera tenu de faire et achever le dit chef d'œuvre sur et en la maison d'un des maistres esgards des dits stils, à sçavoir : un peintre fera son chef d'œuvre en la maison d'un maistre tailleur esgard, et un tailleur
+  cs: |-
+    26. Item, že ti, kdo se vyučili v tomto městě Abbeville, jak bylo řečeno, si nesmějí založit řemeslo {lever leur mestier} ani být mistry v řečeném městě, dokud jim mistři a ohledači {esgards} předem a nejprve nezadají ke zhotovení kus [práce] z řečených odvětví a řemesel a mistrovský kus, každému v jeho stavu {estat} a odvětví: malíři {peintre} malířské dílo, řezbáři {tailleur} řezbářské dílo v podobě sochy {ouvrage de taille en image}, a tak i ostatním, a to kus díla takový, jaký mu řečení mistři a ohledači zadají; a tento tovaryš bude povinen zhotovit a dokončit řečený mistrovský kus v domě jednoho z mistrů ohledačů řečených odvětví, totiž: malíř zhotoví svůj mistrovský kus v domě mistra řezbáře, který je ohledačem, a řezbář
+poznamky:
+- n: 1
+  text: |-
+    Doslova „nesmějí pracovat … osm dní, aniž by zaplatili“; editor v komentáři ([[341|s. 341]]) to vykládá tak,
+    že tovaryši zvenčí smějí osm dní pracovat bez uvítacího poplatku a teprve pak ho musí zaplatit.

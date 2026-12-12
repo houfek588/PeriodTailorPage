@@ -1,0 +1,76 @@
+id: '524'
+list: '524'
+strana: verso
+sken: 539
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: V. BUDGET D'UN OUVRIER TISSEUR D'ABBEVILLE EN 1764.
+  cs: V. Rozpočet abbevillského tkalce v roce 1764[^1]
+- typ: odstavec
+  de: |-
+    Nous donnons ici, d'après un document conservé à Abbeville, la note des recettes et dépenses d'un ouvrier tisseur, marié et père de deux enfants de huit à dix ans. Cette note, rédigée par M. Hecquet d'Orval, propriétaire de l'ancienne fabrique de tapis d'Abbeville, est d'une exactitude rigoureuse, et elle peut servir utilement de point de comparaison aux personnes qui étudient la question des salaires.
+  cs: |-
+    Podle dokumentu uchovávaného v Abbeville zde otiskujeme výkaz příjmů a výdajů tkalcovského dělníka {ouvrier tisseur}, ženatého a otce dvou dětí ve věku osmi až deseti let. Tento výkaz, sestavený panem Hecquetem d'Orval, majitelem staré abbevillské továrny na koberce {fabrique de tapis}, je naprosto přesný a může dobře posloužit jako srovnávací měřítko těm, kdo studují otázku mezd.
+- typ: odstavec
+  de: |-
+    D'après ce qui se passe aujourd'hui à Abbeville dans les ménages d'ouvriers, la consommation de la viande est augmentée d'un tiers.
+  cs: |-
+    Podle toho, jak to dnes chodí v abbevillských dělnických domácnostech, je spotřeba masa [proti tomuto výkazu] o třetinu vyšší.
+- typ: odstavec
+  de: '1764.'
+  cs: '1764.'
+- typ: nadpis
+  uroven: 2
+  de: RECETTE PAR SEMAINE.
+  cs: Příjem za týden
+- typ: tabulka
+  de:
+  - - Le mari
+    - 6 livres.
+  - - La femme
+    - 1 livre 10 sous.
+  - - Total
+    - 7 livres 10 sous¹.
+  cs:
+  - - Muž
+    - 6 liber {livres}.
+  - - Žena
+    - 1 libra 10 sou {sous}.
+  - - Celkem
+    - 7 liber 10 sou¹.
+- typ: nadpis
+  uroven: 2
+  de: DÉPENSE PAR SEMAINE.
+  cs: Výdaje za týden
+- typ: tabulka
+  de:
+  - - Pour le mari, deux pains de huit livres, à huit sous six deniers
+    - 17 sous.
+  - - Pour la femme, un pain
+    - 8 sous 6 deniers.
+  - - Pour les enfants, deux pains
+    - 17 sous.
+  - - Total
+    - 2 livres 2 sous 6 deniers.
+  cs:
+  - - Pro muže dva osmiliberní bochníky chleba,[^2] po osmi sou a šesti denárech
+    - 17 sou.
+  - - Pro ženu jeden bochník
+    - 8 sou 6 denárů {deniers}.
+  - - Pro děti dva bochníky
+    - 17 sou.
+  - - Celkem
+    - 2 libry 2 sou 6 denárů.
+- typ: odstavec
+  de: ¹ L'ouvrier et sa femme ne gagnaient encore, en 1787, que 7 livres 10 sous par semaine.
+  cs: ¹ Ještě v roce 1787 vydělávali dělník a jeho žena jen 7 liber 10 sou týdně.
+poznamky:
+- n: 1
+  text: |-
+    Kus V. oddílu XVIIIᵉ siècle začíná až na této straně; horní část strany zaujímá konec předchozího kusu IV. (podpisy mistrů kramářského cechu z 24. října 1758 a údaj o prameni), který se nepřepisuje. Kus není listinou, ale výkazem otištěným editory; částky ve výkazu jsou správně sečteny (příjem 6 l. + 1 l. 10 s. = 7 l. 10 s.; chléb 17 s. + 8 s. 6 d. + 17 s. = 2 l. 2 s. 6 d.). Platí 1 libra = 20 sou, 1 sou = 12 denárů.
+- n: 2
+  text: |-
+    *Pains de huit livres* – „libra“ je zde váhová jednotka (livre poids, asi 0,49 kg), ne peněžní libra; osmiliberní bochník vážil tedy kolem 4 kg. Cena je uvedena za bochník (2 × 8 sou 6 denárů = 17 sou).

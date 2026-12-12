@@ -1,0 +1,27 @@
+id: 092
+list: 092
+strana: verso
+sken: 176
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    3. Item, que l'un des quiefz d'ostel, soit homme ou femme, sera tenu d'aler et estre aux honneurs de nopces et de corps des personnes dudit mestier, et se lesdis quiefz d'ostel, ou qu'il n'en y ait l'un, sont deffaillant d'estre et aler ausdis honneurs, ils seront enqueux pour ce et pour chacune fois en amende de iiii deniers parisis, à applicquier au prouffit desdis eswars, pourveu que pour estre ausdis honeurs ilz ayent esté deuement sommez, et qu'il leur ait esté fait sçavoir par le varlet dudit mestier.
+  cs: |-
+    3. Item, jedna z hlav domácnosti {quiefz d'ostel}, ať muž, nebo žena, je povinna jít a být přítomna na svatebních a pohřebních poctách {honneurs de nopces et de corps} osob z uvedeného řemesla {mestier}; a zanedbají-li uvedené hlavy domácnosti jít a být na uvedených poctách, takže tam nebude ani jedna z nich, propadnou za to pokaždé pokutě {amende} 4 pařížských denárů {deniers parisis}, jež připadne ve prospěch uvedených ohledačů {eswars}; to ovšem jen tehdy, byly-li k účasti na uvedených poctách řádně vyzvány a dal-li jim to vědět sluha {varlet} uvedeného řemesla[^1].
+- typ: odstavec
+  de: |-
+    Lesquelles ordonnances cy-dessus déclairiés ont esté et sont faictes par lesdis maire et eschevins, en leur voulenté et rappel, en l'eschevinage d'Amiens, par sire Pierre Clabault, maieur d'Amiens, présens: sire Mille de Berry, sire Jehan de Morviller, Nicolle Accar, Jehan l'Orfèvre, Jehan Devaux, Jacque Boitoire, Jacque de Hangard, Henri Cardon, Henri Lemaistre, Chrétien de Hanchies, Mahieu du Carrel, Ernoul Frérot, Pierre Lecat, maistre Jehan du Gard, Jehan de l'Abeye, Jehan du Cange, eschevins, le xixᵉ jour de février l'an mil cccc et xxii.
+  cs: |-
+    Tato výše vyložená nařízení {ordonnances} vydali a vydávají uvedený starosta {maire} a konšelé {eschevins}, podle své vůle a s výhradou odvolání, v amienském konšelstvu {eschevinage}, a to pan Pierre Clabault, starosta {maieur} Amiens; přítomni: pan Mille de Berry, pan Jehan de Morviller, Nicolle Accar, Jehan l'Orfèvre, Jehan Devaux, Jacque Boitoire, Jacque de Hangard, Henri Cardon, Henri Lemaistre, Chrétien de Hanchies, Mahieu du Carrel, Ernoul Frérot, Pierre Lecat, mistr Jehan du Gard, Jehan de l'Abeye a Jehan du Cange, konšelé, 19. dne měsíce února léta 1422[^2].
+- typ: odstavec
+  de: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts, coté N, fol. 170 rº et vº.
+  cs: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts, coté N, fol. 170 rº et vº.
+poznamky:
+- n: 1
+  text: |-
+    „Varlet dudit mestier“ – zde placený sluha řemesla (bratrstva), posel, který obcházel členy a obesílal je ke společným událostem, nikoli pacholek-tovaryš.
+- n: 2
+  text: |-
+    Datum je uvedeno podle starého stylu, kdy se rok počítal od Velikonoc; 19. únor 1422 podle tehdejšího počtu odpovídá 19. únoru 1423 podle dnešního, proto editor na okraji ([[091|s. 91]]) uvádí rok 1423.

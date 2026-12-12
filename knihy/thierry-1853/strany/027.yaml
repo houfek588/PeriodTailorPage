@@ -1,0 +1,45 @@
+id: '027'
+list: '027'
+strana: recto
+sken: 111
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    que nous trouvons ici mentionné pour la première fois, reçoit annuellement douze sous de gage et un chaperon à la livrée du métier (art. 5); en outre, chaque fois qu'il convoque à une noce ou à un enterrement, il a droit à deux sous, payables par ceux qui l'auront employé.
+  cs: |-
+    o němž se zde dočítáme poprvé, dostává ročně dvanáct sou {sous} mzdy {gage} a kápi {chaperon} v barvách řemesla {livrée du métier} (čl. 5); kromě toho má pokaždé, když svolává na svatbu nebo na pohřeb, nárok na dvě sou, která mu zaplatí ti, kdo ho k tomu najali.
+- typ: odstavec
+  de: |-
+    En 1354, ainsi qu'on l'a vu, les tisserands avaient fait homologuer leurs statuts par l'échevinage d'Amiens¹. Le 11 juillet 1407, ils obtinrent un règlement supplémentaire pour leur association en confrérie. L'article 1ᵉʳ détermine les heures de travail et fixe, en cas d'infraction, le taux des amendes à 10 s. au profit de la ville, et à 12 den. pour l'entretien du cierge et du drap mortuaire de la corporation. De plus, il sera levé tous les ans pour le cierge et le drap deux sous sur les maîtres et 12 deniers sur les valets (art. 2); enfin, chaque nouvel apprenti donnera une livre de cire, chaque nouveau maître en donnera deux (art. 3). Tous les gens du métier sont obligés d'assister aux enterrements et aux noces, sous peine d'amende (art. 4), et de suivre le cierge à la procession du Saint-Sacrement.
+  cs: |-
+    Tkalci {tisserands} si, jak jsme viděli, dali roku 1354 schválit své stanovy {statuts} amienským konšelstvem {échevinage}¹. Dne 11. července 1407 získali doplňkový řád {règlement} pro své sdružení v bratrstvu {confrérie}. Článek 1 stanoví pracovní dobu a pro případ přestupku určuje výši pokut {amendes}: 10 sou ve prospěch města a 12 denárů {den.} na údržbu svíce {cierge} a pohřebního sukna {drap mortuaire} cechu {corporation}. Dále se bude každoročně vybírat na svíci a sukno po dvou sou od mistrů {maîtres} a po 12 denárech od pacholků {valets} (čl. 2); konečně každý nový učeň {apprenti} odvede libru vosku a každý nový mistr dvě libry (čl. 3). Všichni příslušníci řemesla {métier} jsou povinni pod pokutou účastnit se pohřbů a svateb (čl. 4) a jít za svící v procesí Nejsvětější svátosti.
+- typ: odstavec
+  de: |-
+    Les savetiers d'Amiens¹ avaient cessé, faute d'argent, de porter aux processions le cierge de leur confrérie. En 1407, l'échevinage ordonna que, pour le remettre en état et pourvoir à son entretien, toute personne ouvrant boutique payerait quatre sous parisis; que les gens de la ville ou du dehors qui iraient par les rues d'Amiens en criant: Solerz vieux (c'était le cri du métier), seraient taxés à deux sous chaque année; enfin, que les maitres et les apprentis payeraient également chaque année, les premiers deux sous, et les seconds sept deniers, au profit dudit cierge.
+  cs: |-
+    Látači bot {savetiers} v Amiens¹[^1] přestali pro nedostatek peněz nosit v procesích svíci svého bratrstva. Roku 1407 konšelstvo nařídilo, aby každý, kdo otevírá krám {boutique}, zaplatil na její obnovu a údržbu čtyři pařížská sou {sous parisis}; aby lidé z města i odjinud, kteří chodí po amienských ulicích s voláním „Solerz vieux!“ („Staré boty!“ – to bylo provolávání tohoto řemesla), platili každý rok dvě sou; a konečně aby každoročně platili také mistři a učni {apprentis}, první dvě sou a druzí sedm denárů, „ve prospěch uvedené svíce“ {au profit dudit cierge}.
+- typ: odstavec
+  de: 1407. 15 juin.
+  cs: 15. června 1407.
+- typ: odstavec
+  de: |-
+    Sachent chil qui cest escript verront ou orront que, par les maire et eschevins de le cité d'Amiens, à le requeste des gens du mestier de machonnerie en ladite ville et de leur consentement et accord ou de la greigneur et plus saine partie d'iceulx, assamblez pardevant lesdis maire et eschevins ou leurs commis, a esté et est ordonné sur le fait dudit mestier, pour le bien et prouffit commun, ce qui s'ensieut:
+  cs: |-
+    Vězte všichni, kdo tento zápis {escript} uvidí nebo uslyší, že starosta {maire} a konšelé {eschevins} města Amiens na žádost lidí zednického řemesla {mestier de machonnerie} v uvedeném městě a s jejich souhlasem a svolením, popřípadě s [souhlasem] větší a rozumnější části z nich, shromážděných před uvedeným starostou a konšely nebo jejich pověřenci {commis}, nařídili a nařizují ohledně uvedeného řemesla pro obecné dobro a prospěch to, co následuje:
+- typ: odstavec
+  de: |-
+    1. Primes, est ordonné que les maistres dudit mestier sont et seront tenus d'estre aux honneurs tant de corps, comme de nopces de ceulx qui sont et seront d'icellui mestier, ou cas que lors ilz seront en ledicte ville d'Amiens et qu'il
+  cs: |-
+    1. Předně se nařizuje, že mistři {maistres} uvedeného řemesla jsou a budou povinni účastnit se poct {honneurs} jak pohřebních {de corps}, tak svatebních {de nopces} u těch, kdo jsou a budou z tohoto řemesla, pokud budou tehdy v uvedeném městě Amiens a pokud
+- typ: odstavec
+  de: ¹ Voy. t. Iᵉʳ, p. 517.
+  cs: ¹ Viz sv. I, s. 517.
+poznamky:
+- n: 1
+  text: |-
+    Tisk má odkaz ¹ dvakrát (u „l'échevinage d'Amiens“ i u „Les savetiers d'Amiens“), pod čarou je však jediná
+    poznámka „Voy. t. Iᵉʳ, p. 517“. Odkaz ponechávám podle tisku; patří zřejmě k oběma místům, nebo jde o tiskovou
+    chybu (chybějící druhá poznámka).

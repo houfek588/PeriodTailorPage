@@ -1,0 +1,99 @@
+id: thierry-1853
+nazev: Listiny města Amiens – stanovy soukeníků, sajetářů, krejčích a dalších textilních řemesel (1400–1578)
+nazev_orig: "Recueil des monuments inédits de l'histoire du Tiers État. Première série. Région du Nord. Tome II"
+podtitul: 'Výběr z 2. svazku Thierryho sbírky (Amiens, 15.–16. století): třicet listin pro soukeníky, sajetáře, tkalce, postřihače, úpravce sukna, krejčí, kabátcáře, nohavičkáře, čepičáře, kloboučníky a tkalce tapiserií.'
+autor: Augustin Thierry
+autor_razeni: 'Thierry, Augustin'
+autor_zivot: 'Augustin Thierry (1795–1856), francouzský historik, člen Académie des inscriptions; z pověření ministra Guizota vydával v Collection de documents inédits sur l''histoire de France sbírku listin k dějinám třetího stavu (městské výsady, obyčeje a stanovy cechů), v níž svazky I–IV oblasti Severu věnoval Amiens a Amiénois.'
+vydani: 'Paříž, Typographie de Firmin Didot frères, 1853 (Collection de documents inédits sur l''histoire de France, 1re série; Recueil des monuments inédits de l''histoire du Tiers État, 1re série, Région du Nord, t. II)'
+rok: 1853
+katalog: 'Bibliothèque nationale de France (digitalizace Gallica bpt6k2515d)'
+rozsah: 'CXX + 1103 s., kvart; v edici s. 26–30, 49–54, 58–59, 91–92, 110–112, 150–151, 178–183, 193–197, 216–218, 245–248, 278–282, 376–384, 440–445, 453–457, 459–463, 472–480, 488–493, 540–550, 559–561, 595–598, 708–711, 782–792, 804–806, 809–815, 903–908'
+jazyk: fr          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje FRANCOUZSKÝ text a tvary
+jazyk_orig: francouzština 19. století (úvodní komentáře a poznámky editora) a střední francouzština s pikardskými rysy 15.–16. století (listiny)
+popis: >-
+  Druhý svazek Thierryho sbírky pramenů k dějinám třetího stavu obsahuje v chronologickém pořadí listiny města Amiens
+  od počátku 15. do konce 16. století: usnesení a nařízení konšelstva (échevinage), královské listiny a stanovy cechů,
+  otištěné podle registrů amienské radnice. Amiens bylo jedním z hlavních soukenických měst severní Francie a od roku
+  1480, kdy sem přesídlili tkalci z Arrasu, střediskem výroby saií a sajet (lehkých vlněných látek). Edice vybírá
+  třicet listin pro textilní a oděvní řemesla: stanovy a nařízení pro soukeníky a soukenictví, sajetáře (sayeteurs),
+  výrobce chomáčů na sajetu, tkalce, postřihače a úpravce sukna, krejčí (parmentiers), kabátcáře, nohavičkáře,
+  čepičáře, kloboučníky, tkalce tapiserií (tapissiers a hautelisseurs) a nařízení Františka I. o obchodu se sajetářským
+  zbožím (1537). Ke každé listině editor připojil úvodní komentář (notice) a poznámky pod čarou.
+prekladatel: Překlad s pomocí LLM ze skenu Gallica, revize AI 2026
+strankovani: strany
+strany_poznamka: >-
+  Edice čísluje strany podle tisku. Zařazeny jsou jen strany s vybranými listinami; na krajních stranách je v tisku
+  i konec nebo začátek jiné listiny, který se nepřepisuje ani nepřekládá. Živé záhlaví (AMIENS / XVᵉ SIÈCLE.),
+  číslo strany a archová signatura (T. II.) se vynechávají.
+zdroj_textu: 'Francouzský text je přepsán ze skenu Gallica s pomocí textové vrstvy (OCR Gallica).'
+
+sken:
+  instituce: Bibliothèque nationale de France
+  kratce: BnF
+  portal: gallica.bnf.fr
+  paticka: 'Sken: Bibliothèque nationale de France (Gallica)'
+  signatura: 'Gallica bpt6k2515d'
+  id: bpt6k2515d
+  url_dilo: https://gallica.bnf.fr/ark:/12148/bpt6k2515d
+  # Gallica nemá 2 průvodní listy ze začátku PDF: snímek f = strana PDF − 2 (neověřeno); strana tisku N = strana PDF N + 84.
+  zaklad_id: -2
+  url_strana: https://gallica.bnf.fr/ark:/12148/bpt6k2515d/f{erara_id}.item
+  # Náhledy lokální, oříznuté na zrcadlo sazby, výška 1100 px, 4 odstíny šedi.
+  url_obrazek: obrazky/sken-{sken4}.png
+  licence: 'Volné dílo; digitalizace Gallica – nekomerční užití volné s uvedením zdroje „Source gallica.bnf.fr / Bibliothèque nationale de France“'
+  poznamka: 'Sken = strana PDF stažená z Gallica (1228 stran: 1–2 průvodní listy Gallica, 5 titul, strana tisku N = PDF N + 84). Náhledy skenů jsou zmenšené a oříznuté kopie uložené u edice (obrazky/sken-NNNN.png).'
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je FRANCOUZSKY, dvě vrstvy: (a) úvodní komentáře (notices) a poznámky editora Augustina
+  Thierryho (francouzština 1853, plynulá odborná próza), (b) listiny 15.–16. století – nařízení konšelstva, stanovy
+  cechů, královské listiny – ve střední francouzštině s pikardskými rysy (le ville, cose, cauchetier, eswars, saieteur,
+  mestier, solz parisis, chacun, icelluy). PDF má textovou vrstvu (OCR Gallica, kopie po stranách v zdroje/ocr/), ale
+  v ní bývají promíchané řádky, chybné akcenty a čísla – originál se PŘEPISUJE ZE SKENU, OCR je jen pomůcka. Pravopis
+  tisku zachovej (y, z, ct, chybějící akcenty v listinách, římské číslice „xx solz“ malými písmeny). Živé záhlaví
+  (AMIENS / XVᵉ SIÈCLE.), číslo strany a archovou signaturu (T. II., číslo archu) vynech.
+
+  STRUKTURA: úroveň 1 = číslo a nadpis kusu verzálkami: „CXLIV. STATUTS DES SAYETEURS D'AMIENS.“ / „CXLIV. Stanovy
+  sajetářů v Amiens.“ (v překladu běžnými písmeny). Následuje úvodní komentář editora (odstavce podle sazby). Před
+  textem listiny bývá kurzívou údaj o prameni a datu („Arch. de l'hôtel de ville d'Amiens, registre aux délibérations…“,
+  „4 juin 1480.“) – samostatný odstavec. Text listiny čleň podle sazby; každý článek („2. Item, que…“) je samostatný
+  odstavec, číslo ponech. Úvodní a závěrečné formule (A tous ceulx…, En tesmoing de ce…, Donné…, podpisy) jsou
+  samostatné odstavce. Mezititulky uvnitř kusu (např. „I.“, „II.“ u více listin pod jedním číslem, nebo nadpis
+  vložené listiny) jsou nadpisy úrovně 2. Pokračuje-li odstavec z předchozí strany, nastav `pokracovani: true`.
+  POZNÁMKY POD ČAROU: odkaz v textu je horní index číslem (¹ ² ³ …) – přepiš jako Unicode horní index; poznámky
+  dole na straně (sazba bývá ve dvou sloupcích: nejdřív levý, pak pravý) jsou samostatné odstavce za textem strany,
+  začínající horním indexem („¹ Fabricants de sayes ou sayettes, tissus de laine…“). Poznámka přecházející na další
+  stranu má tam `pokracovani: true`.
+  KRAJNÍ STRANY: na stranách, kde kus začíná nebo končí, přepisuj JEN vybraný kus (komentář, listinu, poznámky);
+  text a poznámky jiných kusů na téže straně vynech.
+
+  PŘEKLAD: komentáře editora plynulou současnou češtinou; listiny věrně a srozumitelně (bez archaizace, se zachováním
+  formulí: „Všem, kdo uvidí tuto listinu…“, „Na svědectví toho…“, „Dáno…“). Citace pramenů (Arch. de l'hôtel de ville
+  d'Amiens, reg. aux délibér. de l'échev., coté T, fº 13; Recueil des ordonnances des rois de France, t. XVIII,
+  p. 242; Du Cange) ponech nepřeložené. Osobní jména ve francouzské podobě, panovníky česky (Ludvík XI., Karel
+  Smělý, František I.). Letopočty a částky psané římsky v textu listiny převeď v překladu na arabské („xx solz
+  parisis“ → „20 pařížských sou“). Kde editor uvádí datum ve starém stylu (rok od Velikonoc), drž se tisku a případně
+  to vysvětli poznámkou.
+
+  TERMINOLOGIE (výchozí, viz glosář): mestier = řemeslo, maistre = mistr, varlet = pacholek, compagnon = tovaryš,
+  apprentis = učeň, ouvrier = řemeslník, ouvroir = dílna, chef-d'œuvre = mistrovský kus, confrarie = bratrstvo,
+  eswars / eswards / esgards = ohledači (cechovní dozorci jakosti, v Amiens volení každoročně), eswart = ohledání,
+  maire (mayeur) et eschevins = starosta a konšelé, échevinage / eschevinage = konšelstvo (městská rada), mayeur de
+  bannière = starosta korouhve, bannière = korouhev (sdružení řemesel v Amiens), bailli = bailli, prévôt = prévôt,
+  sergent = soudní sluha, amende = pokuta, forfaire = propadnout, ordonnance = nařízení, statuts = stanovy,
+  article = článek. Peníze: livre = libra, sol / solz = sou, denier = denár, parisis / tournois = pařížský / tourský.
+  Míry: aune = loket, quartier = čtvrtka. Pečeti: sceau = pečeť, fer (à sceller) = pečetidlo (železné razidlo),
+  plomb = olověná plomba.
+  Řemesla a látky: drapier = soukeník, draperie = soukenictví, drap = sukno, sayeteur / saieteur = sajetář, sayeterie
+  = sajetářství (výroba saií), saie / saye = saie (lehká vlněná látka, v překladu nesklonně „saie“), sayette = sajeta
+  (jemná česaná vlněná příze a látka z ní), houppes = chomáče (česané vlny), tisserand = tkadlec, foulon = valchář,
+  tondeur (de draps) = postřihač (sukna), pareur = úpravce (sukna), tainturier = barvíř, guède / waide = boryt,
+  parmentier = krejčí, couturier / cousturier = šič, pourpointier = kabátcář (pourpoint = kabátec), chaussetier /
+  cauchetier = nohavičkář (chausses = nohavice), bonnetier = čepičář, bonneterie = čepičářství, chapelier =
+  kloboučník, tapissier = tapisér (tkadlec tapiserií a koberců; podle kontextu), hautelisseur = tkadlec vysokého stavu
+  (haute lisse), fil = nit / příze, laine = vlna, estaim = česaná vlna, lisière = okraj (látky), ourdir = snovat,
+  estille / mestier (stav) = tkalcovský stav. Původní termín uváděj při prvním výskytu na straně ve složené závorce
+  v podobě z tisku: „sajetář {saieteur}“. Nejasná slova (vysvětluje-li je editor v poznámce, drž se jeho výkladu)
+  zapiš do zprávy.

@@ -1,0 +1,76 @@
+id: '477'
+list: '477'
+strana: recto
+sken: 561
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ne emprunter par eulx ne louer d'autruy aucuns mestiers servans à icelluy mestier de tisseran de draps par congié de eswarts, ne aussy prendre plus d'ouvrage qu'ilz en porront faire esdicts deux mestiers qu'ilz auront en leurs maisons; et pareillement ne porront aucuns varletz d'icelluy mestier, ne autre quel qu'il soit, sans estre maistre passé dudit mestier, marchander d'aucun ouvrage regardant le fait dudit mestier à aucune personne; le tout sur peine de xl solz parisis d'amende, à applicquier, est assavoir : xxx solz à ladicte ville et x solz ausdicts eswars et au cierge du mestier.
+  cs: |-
+    ani si sami půjčovat nebo od jiných najímat žádné stavy {mestiers} sloužící tomuto řemeslu tkalců sukna {mestier de tisseran de draps}, a to ani s povolením ohledačů {eswarts}[^1], ani brát více práce, než mohou zvládnout na uvedených dvou stavech, které budou mít ve svých domech; a stejně tak nesmí žádný pacholek {varletz} tohoto řemesla ani nikdo jiný, ať je kdokoli, pokud není přijatým mistrem {maistre passé} tohoto řemesla, s kýmkoli smlouvat o jakékoli práci týkající se řemesla; to vše pod pokutou {amende} 40 pařížských sou {solz parisis}, rozdělenou takto: 30 sou městu a 10 sou ohledačům a na svíci {cierge} řemesla.
+- typ: odstavec
+  de: |-
+    3. Item, pareillement ne porront nulz d'eulx mettre aucunes traimes estranges en œuvre, se ce n'est le traime mesmes du drap ausquelz ilz le voldront mettre en œuvre, que premièrement ilz ne ayent monstré ladicte traime estrange ausdicts eswars d'icelluy mestier, pour savoir se icelle traime seroit de sourtontures de pignons ou aignelins, afin de faire porter aux draps qui seroient fais desdictes traimes et sourtontures de pignons ou aignelins la lysière de coton comme raison est; et s'il advient qu'il conviengne faire queue au drap, lesdicts ouvriers seront en ce cas tenus y faire une botte du long de la largeur du drap, de coulleur de tainture autre que celle d'icelluy drap, sur semblable amende de xl solz et à applicquer comme dessus.
+  cs: |-
+    3. Item, stejně tak nesmí nikdo z nich zpracovávat žádný cizí útek {traimes estranges}, není-li to útek z téhož sukna {drap}, do něhož jej chtějí zpracovat, dokud tento cizí útek nejprve neukáže ohledačům řemesla, aby se zjistilo, zda tento útek není z postřižků {sourtontures}, vyčesků {pignons} nebo jehněčí vlny {aignelins}[^2]; [to proto,] aby sukna vyrobená z takového útku a z postřižků, vyčesků nebo jehněčí vlny nesla, jak je náležité, bavlněný okraj {lysière de coton}. A bude-li třeba udělat na sukně konec {queue}, jsou v tom případě řemeslníci {ouvriers} povinni udělat na něm napříč přes celou šíři sukna pruh {botte}[^3] jiné barvy, než má toto sukno, pod stejnou pokutou 40 sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    4. Item, ancoires nulz dudit mestier ne porra mettre remanans tant d'estains que de traimes en euvre, ne bobiner leurs estains, qu'ilz ne les ayent monstrez ausdicts eswars d'icelluy mestier de tisseran, sur xx solz parisis d'amende, à applicquier : xv solz à la ville et v solz ausdicts eswars et cierge.
+  cs: |-
+    4. Item, dále nikdo z tohoto řemesla nesmí zpracovávat zbytky {remanans} česané vlny {estains}[^4] ani útku {traimes}, ani navíjet svou česanou vlnu na cívky {bobiner}, dokud je neukáže ohledačům tohoto tkalcovského řemesla, pod pokutou 20 pařížských sou, rozdělenou takto: 15 sou městu a 5 sou ohledačům a na svíci.
+- typ: odstavec
+  de: |-
+    5. Item, et s'il advenoit que cy-aprez en ouvrant et faisant par iceulx maistres tisserans aucuns draps, qui par faulte de estre mal labourez, encressiez ou autrement, se royassent comme il advient aucune fois, iceulx ouvriers qui aront fait lesdicts draps ainsy royez, pour leur descharge, seront tenus monstrer lesdicts draps aux eswars d'icelluy mestier et à celluy ou ceulx à qui appartendront lesdicts draps, sur paine et amende de x solz parisis, à applicquier : moictié à la ville et l'autre ausdicts eswars et cierge.
+  cs: |-
+    5. Item, kdyby se napříště stalo, že by se některá sukna, která tito mistři tkalci {maistres tisserans} tkají a vyrábějí, vinou špatného zpracování {labourez}, mazání {encressiez} nebo jinak stala pruhovanými {royassent}[^5], jak se někdy přihází, jsou řemeslníci, kteří takto pruhovaná sukna vyrobili, povinni na své ospravedlnění ukázat tato sukna ohledačům tohoto řemesla a tomu nebo těm, jimž budou sukna patřit, pod trestem a pokutou 10 pařížských sou, rozdělenou takto: polovina městu a druhá ohledačům a na svíci.
+- typ: odstavec
+  de: |-
+    6. Item, que nulz d'icelluy mestier ne porront tître aucuns draps forains, qu'ilz n'y ayent lisière reffendue du fillé du corps du drap, sur xxx solz parisis d'amende et des pièces au seurremplage, à applicquier : xx solz à la ville et x solz ausdicts eswars et cierge;
+  cs: |-
+    6. Item, nikdo z tohoto řemesla nesmí tkát {tître} žádná přespolní sukna {draps forains}, nemají-li rozštěpený okraj {lisière reffendue} z příze {fillé} těla sukna, pod pokutou 30 pařížských sou a u [dalších] kusů úměrně {au seurremplage}[^6], rozdělenou takto: 20 sou městu a 10 sou ohledačům a na svíci;
+- typ: odstavec
+  de: |-
+    7. Item, aussy faire aucuns draps qu'ilz ne ayent et portent la lisière de quatre filletz à iiii deniers de waide, sur pareille amende que dessus.
+  cs: |-
+    7. Item, rovněž [nesmějí] vyrábět žádná sukna, která by neměla a nenesla okraj ze čtyř nitek {filletz} barvených borytem {waide} za 4 denáry {deniers}[^7], pod stejnou pokutou jako výše.
+- typ: odstavec
+  de: |-
+    8. Item, que nulz dudit mestier de tisseran ne porront avoir laines en leurs mestiers mendres de xv, xvi et xvii portans treize quartiers de large, celles de xviii de treize quartiers et demy et les autrez de xx de quatorze quartiers, sur
+  cs: |-
+    8. Item, nikdo z tohoto tkalcovského řemesla nesmí mít na svých stavech paprsky {laines}[^8] užší [než takto]: pro [sukna o] 15, 16 a 17 [stech nití] široké třináct čtvrtek {quartiers}, pro [sukna o] 18 [stech] třináct a půl čtvrtky a pro ostatní, o 20 [stech], čtrnáct čtvrtek, pod
+poznamky:
+- n: 1
+  text: |-
+    Smysl „par congié de eswarts“ není jistý: buď „ani s povolením ohledačů“ (zákaz bez výjimky, jak to chápe
+    i editor v úvodu na [[475|s. 475]]), nebo – vypadlo-li „sans“ – „bez povolení ohledačů“.
+- n: 2
+  text: |-
+    Sourtontures (surtontures) – zřejmě postřižky, krátká vlna odpadající při postřihování sukna (tonture);
+    pignons – krátká vlákna zbylá na česlech po česání vlny (vyčesky); aignelins – jehněčí vlna. Vesměs
+    méněcenné suroviny; sukna z nich musela mít na znamení bavlněný okraj (srov. čl. 20 na [[479|s. 479]]).
+- n: 3
+  text: |-
+    Výklad „faire queue au drap“ a „botte“ není jistý: snad jde o dotkání (prodloužení) kusu jiným útkem, které
+    se musí vyznačit napříč vetkaným pruhem jiné barvy.
+- n: 4
+  text: |-
+    Estain (estaim) – česaná vlna; v tkalcovství zejména osnovní příze z ní (proti útku, traime).
+- n: 5
+  text: |-
+    Encressier – mastit (vlna se před předením a tkaním mastila); royé – pruhovaný, s pruhy (vada sukna).
+- n: 6
+  text: |-
+    Slovo „seurremplage“ je nejasné; podle smyslu (srov. „à l'équipolent“ v čl. 10 na [[478|s. 478]]) snad
+    úměrně zvýšená pokuta za další kusy.
+- n: 7
+  text: |-
+    „À iiii deniers de waide“ – zřejmě stupeň barvení borytem (dávka barviva v hodnotě čtyř denárů), tj. určitý
+    odstín modři; srov. modrošedé (pers) nitě v okraji podle nařízení z roku 1490 ([[462|s. 462]]).
+- n: 8
+  text: |-
+    Tisk má „laines“ (vlny); podle souvislosti (čl. 18, 20 a 22: „le laine ou rot“) jde o paprsek (tkalcovský
+    hřeben, ros), nejspíš chybné čtení slova „lame“. Čísla xv–xx udávají počet set nití osnovy (srov. „xvᶜ“,
+    „xviiiᶜ“ v čl. 19–22).

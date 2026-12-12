@@ -1,0 +1,42 @@
+id: 059
+list: 059
+strana: recto
+sken: 143
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    2. Item, les laines esquelles seront fais et tissus les draps de vingt-deux cens, seront eslarguies demy-quartier, et ainsy contenront iceulx draps treize quartiers et demy; et pareillement les laines de vingt-quatre cens seront eslarguies d'un demy-quartier, et ainsy conterront les draps à p[rop]ortion, pourveu toutesvoyes que lesdits draps qui seront fais et tissus esdiz laines soient bien, deuement et souffissamment assouffiz de traime.
+  cs: |-
+    2. Item, vlněné osnovy {laines}, na nichž se budou dělat a tkát sukna {draps} o dvaadvaceti stech [nití], se rozšíří o půl čtvrtky {demy-quartier}, a tato sukna tak budou mít třináct a půl čtvrtky; a stejně tak se o půl čtvrtky rozšíří osnovy o čtyřiadvaceti stech, a sukna tak budou mít [šíři] v odpovídajícím poměru; ovšem s podmínkou, že sukna, která se budou dělat a tkát na těchto osnovách, budou dobře, řádně a dostatečně prohozena útkem {traime}.
+- typ: odstavec
+  de: |-
+    3. Item, que en le lizière d'un blancqué du compte de xviᶜ et de xviᶜ et demy l'en ne mette plus deux fillés de coton, ainsy que faire on soloit ou tamps passé, car par iceulx fillez le marchandise d'iceulx draps estoit moult reffusée et retardée.
+  cs: |-
+    3. Item, do okraje {lizière} bílého sukna {blancqué}[^1] počtu {compte} 1600 a 1650 [nití] se už nemají dávat dvě bavlněné nitě {fillés de coton}, jak se to dělávalo v minulosti, neboť kvůli těmto nitím kupci tato sukna velmi odmítali a jejich prodej vázl.
+- typ: odstavec
+  de: |-
+    4. Item, que une pièce de drap de brun vert de le faichon d'Amiens taint en drap, puis qu'il sera bien taint, puist porter le scel de ledicte ville.
+  cs: |-
+    4. Item, kus {pièce} tmavozeleného sukna amienského způsobu {faichon}, barveného v kuse {taint en drap}[^2], smí nést pečeť {scel} uvedeného města, jestliže bude dobře obarven.
+- typ: odstavec
+  de: |-
+    5. Item, que chacun tisseran de draps demourant en ledicte ville et banlieue d'Amiens sera tenus de avoir saing et mairque différente l'une de l'autre, et de mettre en chacune pièce de drap par lui tissue son saing et merque, par quoy l'en ait et puist avoir congnoissance du tisseran qui ara tissue le drap, et que, se par icellui tisseran y a faulte, qu'il en soit et puist estre pugny selon raison.
+  cs: |-
+    5. Item, každý tkadlec sukna {tisseran de draps} bydlící v uvedeném městě a v předměstském okrsku {banlieue} Amiens je povinen mít znamení {saing} a značku {mairque}, odlišnou od ostatních, a dávat na každý kus sukna, který utká, své znamení a značku, aby se dalo a mohlo poznat, který tkadlec sukno utkal, a aby ho bylo možné podle práva potrestat, dopustí-li se tento tkadlec chyby.
+- typ: odstavec
+  de: |-
+    Lesquelles ordonnances cy-dessus déclairies sont faictes par lesdis maire et eschevins en l'eschevinage d'Amiens et en leur voulenté et rappel, par sire Fremin Piédeleu, maieur d'Amiens; présens, sire Jehan Picquet, sire Jacque Clabault, Thomas de Hénault, Jehan de Wailly, Jehan Audeluie, Jehan Lecointe, Jehan Marlot, Pierre du Gard, Jacque Boitoire, Jehan de l'Abéye, Jacque du Gard, Jacque as Cousteaux et Jehan le Cat, eschevins, le xviiiᵉ jour d'octobre l'an mil iiiiᶜ et treize.
+  cs: |-
+    Tato výše vyložená nařízení {ordonnances} vydali uvedený starosta {maire} a konšelé {eschevins} v amienském konšelstvu {eschevinage}, podle své vůle a s výhradou odvolání, a to pan Fremin Piédeleu, starosta {maieur} Amiens; přítomni: pan Jehan Picquet, pan Jacque Clabault, Thomas de Hénault, Jehan de Wailly, Jehan Audeluie, Jehan Lecointe, Jehan Marlot, Pierre du Gard, Jacque Boitoire, Jehan de l'Abéye, Jacque du Gard, Jacque as Cousteaux a Jehan le Cat, konšelé, 18. dne měsíce října léta 1413.
+- typ: odstavec
+  de: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts, fol. 40 vº, et 41 rº.
+  cs: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts, fol. 40 vº, et 41 rº.
+poznamky:
+- n: 1
+  text: |-
+    Blancqué (blanquet) – bílé, nebarvené sukno. Počet (compte) udává počet nití osnovy ve stovkách (viz čl. 1 na [[058|s. 58]]). Bavlněné nitě v okraji (lizière) zřejmě sloužily jako rozlišovací znamení; podle nařízení z roku 1442 ([[150|s. 150]]) se okrajem s bavlnou naopak povinně označovalo sukno z postřižků.
+- n: 2
+  text: |-
+    „Taint en drap“ – barvené až jako utkané sukno (v kuse), nikoli ve vlně před předením.

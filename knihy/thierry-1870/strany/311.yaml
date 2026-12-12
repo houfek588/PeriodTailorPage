@@ -1,0 +1,20 @@
+id: '311'
+list: '311'
+strana: recto
+sken: 326
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: L. STATUTS DES PAREMENTIERS, POURPOINTIERS ET TAILLEURS.
+  cs: L. Stanovy krejčích, kabátcářů a šičů[^1]
+- typ: odstavec
+  de: |-
+    Le statut qu'on va lire, homologué par l'échevinage d'Abbeville à la demande des parmentiers, pourpointiers et couturiers, n'est point daté, mais, par la place qu'il occupe dans le registre dont il est extrait, on peut le rapporter à l'année 1480 environ. Le préambule nous apprend qu'à une époque antérieure non spécifiée, l'échevinage avait déjà donné aux parmentiers et pourpointiers des statuts dont les prescriptions étaient souvent éludées. On voit, en outre, que les gens
+  cs: |-
+    Stanovy {statut}, které následují, schválilo abbevillské konšelstvo {échevinage} na žádost krejčích {parmentiers}, kabátcářů {pourpointiers} a šičů {couturiers}; nejsou datovány, ale podle místa, které zaujímají v rejstříku {registre}, z něhož jsou vyňaty, je lze klást přibližně do roku 1480. Z úvodu se dozvídáme, že konšelstvo už dříve, v blíže neurčené době, dalo krejčím a kabátcářům stanovy, jejichž předpisy se však často obcházely. Vidíme také, že lidé
+poznamky:
+- n: 1
+  text: |-
+    Nadpis editora zní „parementiers, pourpointiers et tailleurs“ a užívá tedy pro krejčího dvě různá slova („parementiers“, v textu „parmentiers“, a „tailleurs“). V jeho komentáři i v listině je však třetím řemeslem „couturiers / cousturiers“, tedy šiči; „tailleurs“ v nadpisu je novější označení, jímž editor nahradil šiče listiny – proto překlad „šičů“. – Na horní polovině strany je konec předchozího kusu (rozšíření stanov zámečníků, „Ampliation du dit mestier des serruriers“, 15. července 1686), který do edice nepatří a není přepsán.

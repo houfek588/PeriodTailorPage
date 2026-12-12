@@ -1,0 +1,28 @@
+id: '366'
+list: '366'
+strana: verso
+sken: 381
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et banllieue, pour lesquelz contremercquer les dits esgardz auront pour leur sallaire ung denier seullement, le tout sans desroguer ne préjudicier aux aultres edictz et ordonnances par nous faictz et édictéz sur le faict du dit mestier de sayetteur non desrogantes à ceste présente, que nous entendons demourer en leur forche, robeur et vertu.
+  cs: |-
+    a předměstském okrsku {banllieue}; za toto označení kontrolní značkou {contremercquer} budou mít řečení ohledači {esgardz} jako svou odměnu {sallaire} jen 1 denár {denier}; to vše bez újmy a bez úhony ostatním ediktům {edictz} a nařízením {ordonnances}, která jsme vydali a vyhlásili o řečeném sajetářském řemesle {mestier de sayetteur} a která tomuto [nařízení] neodporují; ta chceme ponechat v jejich síle, platnosti {robeur}[^1] a moci.
+- typ: odstavec
+  de: |-
+    Publié au petit eschevinage, sur le marché d'icelle ville, aprez le son de la trompe le vingt troizièsme jour de fiebvier, l'an mil cincq cens et vingt six.
+  cs: |-
+    Vyhlášeno v malém konšelstvu {petit eschevinage} na tržišti tohoto města po zaznění trubky, dvacátého třetího dne února roku 1526.[^2]
+- typ: odstavec
+  de: Archiv. d'Abbeville, Reg. des statuts des corporations, p. 234.
+  cs: Archiv. d'Abbeville, Reg. des statuts des corporations, p. 234.
+poznamky:
+- n: 1
+  text: |-
+    Robeur – zkomolené nebo dobové „roboreur“ (latinsky robur), síla, platnost; ustálená formule „en leur force, vigueur et vertu“.
+- n: 2
+  text: |-
+    Únor 1526 při počítání roku od Velikonoc odpovídá patrně únoru 1527 podle dnešního kalendáře; editor v komentáři ([[360|s. 360]]) uvádí rok 1526 podle listiny. Na této straně dále začíná kus VIII (nařízení konšelstva o výkonu různých povolání a o cenách potravin), který se nepřepisuje.

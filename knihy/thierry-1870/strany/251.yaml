@@ -1,0 +1,56 @@
+id: '251'
+list: '251'
+strana: recto
+sken: 266
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ouvrer du dit mestier à quelque personne, se il n'est du mestier ou maistre du dit mestier ou enffant de maistre ou à femme vefve de maistre, ou qu'il soit souffisant et sache ouvrer de chiziaux et de cardons et fouler sur selle ou sur establye et tondre, pour tenir ouvroir, sur paine de vint solz d'amende à applicquier les xiiii solz au pourfit de la ville et les vi aux eswards dudit mestier.
+  cs: |-
+    pracovat v uvedeném řemesle {mestier} pro nikoho, kdo není z řemesla nebo mistrem {maistre} uvedeného řemesla, dítětem mistra nebo vdovou po mistrovi, ledaže by [ten člověk] byl způsobilý {souffisant} a uměl pracovat nůžkami {chiziaux} a česly {cardons}[^1], valchovat {fouler} na stolici {selle} nebo na pracovním stole {establye} a postřihovat {tondre}, aby mohl mít dílnu {ouvroir}; a to pod pokutou {amende} 20 sou {solz}, z nichž 14 sou připadne ve prospěch města a 6 ohledačům {eswards} uvedeného řemesla.
+- typ: odstavec
+  de: |-
+    3. Item, que chacun du dit mestier sera tenu de ouvrer de toutes bonnes laynes de saison fillées au rouet, c'est assavoir de meure layne ou pelis de saison, les pelures faictes depuis le my-aoust jusques ès tondisons, et se ils ouvroient d'autre layne comme graus et boure ou d'autres malvayes et fausses estoffes, le fillé qui en sera fait sera ars et pairra amende de vint solz parisis, à applicquier comme dessus.
+  cs: |-
+    3. Item, každý z uvedeného řemesla je povinen pracovat jen s dobrou sezonní vlnou {laynes de saison} předenou na kolovratu {rouet}, totiž se zralou vlnou {meure layne} nebo se sezonními kožkami {pelis de saison}, přičemž kožky mají být staženy od poloviny srpna do doby stříže {tondisons}[^2]; a kdyby pracovali s jinou vlnou, jako jsou „graus“ {graus}[^3] a vlněný odpad {boure}, nebo s jinými špatnými a falešnými materiály {estoffes}, bude příze {fillé}, která se z nich udělá, spálena a [provinilec] zaplatí pokutu 20 pařížských sou {solz parisis}, jež se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    4. Item, que nul ne porra rentraire aumuches ne bonnettes que ce ne soit de fil de layne ou de soyes bonnes et convenables de la couleur de l'aumuche ou bonnet, à paine de cincq solz d'amende, trois solz à le dicte ville et deux sols aus dits eswars.
+  cs: |-
+    4. Item, nikdo nesmí zapošívat {rentraire} kukly {aumuches} ani čepičky {bonnettes} jinak než dobrou a vhodnou vlněnou nití {fil de layne} nebo hedvábím {soyes} v barvě kukly nebo čepice {bonnet}, pod pokutou 5 sou, z nichž 3 sou připadnou uvedenému městu a 2 sou uvedeným ohledačům {eswars}.
+- typ: odstavec
+  de: |-
+    5. Item, que les dits ouvriers du dit mestier ne porront avoir et tenir en leurs maisons que deux apprentichs qui serviront trois ans, pour [ce] que, se plus en avoient, ilz ne porroient diligamment ne souffissamment monstrer ne introduire le dit mestier aus dits apprentichs oultre le dit nombre de deux; et sy ne porront les maistres du dit mestier prendre apprentichs, se ilz ne sont souffissants à tenir apprentis; et qui fera le contraire, il paiera vint solz d'amende, les xiv à la ville et les vi aus dits eswars, et paiera chascun apprentis, quand il sera receu au dit mestier, v solz pour le chierge ou aux eswars, et ne porront les maistres qui prenderont les dits apprentis les mettre en œuvre jusquez à ce qu'ils aront paié les dis drois, à paine de xx solz à le dite ville.
+  cs: |-
+    5. Item, uvedení řemeslníci {ouvriers} uvedeného řemesla smějí mít a držet ve svých domech jen dva učně {apprentichs}, kteří budou sloužit tři roky, protože kdyby jich měli víc, nemohli by uvedené učně nad uvedený počet dvou pilně ani náležitě v uvedeném řemesle vyučit ani do něj uvést; a mistři uvedeného řemesla nesmějí přijímat učně, nejsou-li způsobilí učně držet; kdo by jednal opačně, zaplatí pokutu 20 sou, z nichž 14 připadne městu a 6 uvedeným ohledačům; a každý učeň {apprentis} zaplatí, když bude do uvedeného řemesla přijat, 5 sou na svíci {chierge} nebo ohledačům[^4]; a mistři, kteří uvedené učně přijmou, je nesmějí zaměstnat při práci, dokud nezaplatí uvedené poplatky {drois}, pod pokutou 20 sou ve prospěch uvedeného města.
+- typ: odstavec
+  de: |-
+    6. Item, quand ung apprentis vorra lever son mestier, il sera tenu de faire son chief d'œuvre de tous poins, c'est assavoir tondre, fouler et appareillier, et feront serment les aprentis par devant nous en le présence des dis eswars, quant ilz lèveront leur dit mestier, qu'ilz feront bon et léal ouvrage et venderont bonnes denrées, loyell et marchandes.
+  cs: |-
+    6. Item, když bude chtít učeň zřídit si vlastní řemeslo {lever son mestier}, je povinen udělat svůj mistrovský kus {chief d'œuvre} ve všech bodech, totiž postřihovat, valchovat a upravovat {appareillier}; a učni {aprentis} mají při zřízení svého řemesla přísahat před námi v přítomnosti uvedených ohledačů, že budou dělat dobrou a poctivou práci {ouvrage} a prodávat dobré zboží {denrées}, poctivé a obchodovatelné.
+- typ: odstavec
+  de: |-
+    7. Item, que nulz ouvriers de la dite ville ne d'ailleurs ne porront ouvrer ne lever leur mestier jusques à ce qu'ils aront esté examinés par les dits eswars et qu'ilz seront trouvés souffissans, et en paiant xx solz, les x solz au pourfit de la ville et les aultres x solz au pourfit des eswars.
+  cs: |-
+    7. Item, žádný řemeslník z uvedeného města ani odjinud nesmí pracovat ani si zřídit své řemeslo, dokud nebude uvedenými ohledači vyzkoušen a shledán způsobilým {souffissans} a dokud nezaplatí 20 sou, z nichž 10 sou připadne ve prospěch města a ostatních 10 sou ve prospěch ohledačů.
+- typ: odstavec
+  de: |-
+    8. Item, que nulz ouvriers du dit mestier venans de dehors ne porront ouvrer ne faire ouvrer, se ilz n'ont esté examinés premièrement par les dits eswars et qu'ils soient trouvés souffissans, et ne porront lever leur mestier jusques à ce qu'ilz aront fait ung chief d'œuvre souffissant, en paiant les drois de la ville et
+  cs: |-
+    8. Item, žádní řemeslníci uvedeného řemesla, kteří přicházejí zvenčí, nesmějí pracovat ani dávat pracovat, nebudou-li nejprve uvedenými ohledači vyzkoušeni a shledáni způsobilými; a nesmějí si zřídit své řemeslo, dokud neudělají náležitý mistrovský kus a nezaplatí poplatky městu a
+poznamky:
+- n: 1
+  text: |-
+    Cardons (chardons) jsou doslova bodláky, tj. soukenické štětky, jimiž se česal vlas sukna; editor v úvodu ([[249|s. 249]]) mluví o mykání (cardage) vlny, proto překládáme obecně „česla“. Chiziaux (ciseaux) jsou nůžky na postřihování vlasu.
+- n: 2
+  text: |-
+    Pelis, pelures – vlna z kůží poražených ovcí (kožní vlna), na rozdíl od vlny ostříhané z živých ovcí (tondisons = stříž, doba stříhání ovcí, zpravidla v květnu a červnu). Povolena je jen vlna z kůží stažených v době, kdy rouno už dorostlo.
+- n: 3
+  text: |-
+    Graus – nejasné slovo; podle souvislosti druh podřadné vlny nebo vlněného odpadu (snad mastná, neprané vlna, fr. gras, nebo odpad z česání). Ponecháno v původní podobě.
+- n: 4
+  text: |-
+    „pour le chierge ou aux eswars“ – doslova „na svíci nebo ohledačům“; snad jde o poplatek ve prospěch svíce bratrstva, který vybírají ohledači. Editor v úvodu mluví jen o poplatku „au profit du cierge“.

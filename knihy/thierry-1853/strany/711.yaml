@@ -1,0 +1,22 @@
+id: '711'
+list: '711'
+strana: recto
+sken: 795
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ordonnons avoir et entretenir lesdictz seaulx, pour survenir aux inconvéniens de feu quy adviennent aucunes fois en ceste ville. Donné audict Amiens, en nostredict eschevinage, le xixᵉ jour de mars mil vᶜ soixante et ung.
+  cs: |-
+    nařizujeme řečená vědra {seaulx} mít a udržovat, aby se mohlo zakročit proti požárům {inconvéniens de feu}, které se v tomto městě občas přiházejí. Dáno v řečeném Amiens na zasedání našeho konšelstva {eschevinage} 19. dne března 1561.[^1]
+- typ: odstavec
+  de: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts des corporations, coté N, fol. 113 vº à 114 vº.
+  cs: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts des corporations, coté N, fol. 113 vº à 114 vº.
+poznamky:
+- n: 1
+  text: |-
+    Rok počítán od Velikonoc: 19. březen 1561 starého stylu odpovídá 19. březnu 1562 (Velikonoce 1562 připadly na 29. března); editor proto uvádí na okraji listiny rok 1562 (viz s. 709). Zbytek strany od nadpisu CCLIV (Actes relatifs aux luttes des partis religieux dans Amiens…) patří k dalšímu kusu a nepřepisuje se.

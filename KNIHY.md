@@ -50,6 +50,34 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   34–35, 90–92, 167–174, 210–214, 269–275, 300–301, 303–309, 353, 437–439, 442–443, 536–537, 603–605. Id stran =
   strana tisku, `titul`; `sken` = strana PDF (= strana tisku + 35), v Gallice snímek f = strana PDF − 2 (neověřeno).
   Postup a formát jako u `secousse-1750` (přepis ze skenu, pomocné OCR Tesseract). Import: `nastroje/archiv/import_secousse9.py`.
+- `thierry-1853` (Augustin Thierry, Recueil des monuments inédits de l'histoire du Tiers État, 1re série, Région du
+  Nord, t. II, Paříž 1853 – **francouzsky**, `jazyk: fr`; listiny města Amiens 1400–1578 s úvodními komentáři editora).
+  30 kusů pro textilní a oděvní řemesla (soukeníci, sajetáři, tkalci, postřihači, úpravci, krejčí, kabátcáři,
+  nohavičkáři, čepičáři, kloboučníci, tapiséři a tkalci vysokého stavu) na s. 26–30, 49–54, 58–59, 91–92, 110–112,
+  150–151, 178–183, 193–197, 216–218, 245–248, 278–282, 376–384, 440–445, 453–457, 459–463, 472–480, 488–493, 540–550,
+  559–561, 595–598, 708–711, 782–792, 804–806, 809–815, 903–908; na krajních stranách se text jiných kusů vynechává.
+  Id stran = strana tisku, `titul`; `sken` = strana PDF (= strana tisku + 84), v Gallice snímek f = strana PDF − 2
+  (neověřeno). Originál přepsán ze skenu s pomocí textové vrstvy Gallica (`zdroje/ocr/`, často promíchané řádky);
+  poznámky pod čarou jako odstavce s horním indexem. Náhledy oříznuté na zrcadlo sazby (1100 px, 4 odstíny šedi).
+  Import: `nastroje/archiv/import_thierry2.py`.
+- `thierry-1870` (Augustin Thierry, ed. F. Bourquelot a Ch. Louandre, Recueil des monuments inédits de l'histoire du
+  Tiers État, 1re série, Région du Nord, t. IV, Paříž 1870 – **francouzsky**, `jazyk: fr`; Abbeville a Dolní Pikardie,
+  pokračování `thierry-1853`). Listiny pro textilní a oděvní řemesla 13.–18. století (soukenictví, kolovrat, barvíři,
+  nohavičkáři, čepičáři, krejčí a kabátcáři kolem 1480, kloboučníci, kožešníci, soukeníci-nohavičkáři, vyšívači
+  a tapiséři, sajetáři 1518, krejčí oděvů 1644, manufaktura Van Robais, rozpočet tkalce 1764, soukeníci v Doullens
+  a Rue) na s. 29, 52–53, 66–67, 69–72, 130–133, 233–237, 243, 249–254, 311–314, 320–325, 332–334, 341–347, 359–366,
+  504–512, 524–525, 624–625, 668; na krajních stranách se text jiných kusů vynechává. Id stran = strana tisku, `titul`;
+  `sken` = strana PDF (= strana tisku + 15), v Gallice snímek f = strana PDF − 2 (neověřeno). PDF nemá textovou
+  vrstvu: originál přepsán ze skenu, pomocné OCR Tesseract (bez diakritiky) v `zdroje/ocr/`. Náhledy oříznuté na
+  zrcadlo sazby (1100 px, 4 odstíny šedi). Import: `nastroje/archiv/import_thierry4.py`.
+- `pastoret-1811` (Ordonnances des rois de France de la troisième race, sv. XV, vyd. C.-E. de Pastoret, Paříž 1811 –
+  **francouzsky**, `jazyk: fr`, stanovy z Bordeaux gaskonsky; listiny Ludvíka XI. 1461–1463, navazuje na
+  `secousse-1750` a `secousse-1755`). Pět listin pro krejčí a soukeníky: soukeníci v Montivilliers (1461), krejčí
+  a kabátcáři v La Rochelle (1461) a Poitiers (1462), šiči (cordureys) v Bordeaux (1462) a články o bratrstvu
+  rouenských soukeníků (1462) na s. 30–33, 60–64, 402–405, 474–478, 544–547. Id stran = strana tisku, `titul`; `sken` =
+  strana PDF (= strana tisku + 85), v Gallice snímek f = strana PDF − 2 (neověřeno). PDF nemá textovou vrstvu:
+  originál přepsán ze skenu, pomocné OCR Tesseract (bez diakritiky) v `zdroje/ocr/`. Náhledy oříznuté na zrcadlo
+  sazby. Import: `nastroje/archiv/import_pastoret.py`.
 
 ## Zdroje
 
@@ -62,3 +90,6 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
 | lespinasse-1892 | Bibliothèque historique de la Ville de Paris (Gallica) | [ark:/12148/bpt6k55440899](https://gallica.bnf.fr/ark:/12148/bpt6k55440899) (f = strana PDF − 2) | nekomerční užití s uvedením „Source gallica.bnf.fr / Ville de Paris / Bibliothèque historique“ |
 | secousse-1750 | Bibliothèque nationale de France (Gallica) | [ark:/12148/bpt6k1189716](https://gallica.bnf.fr/ark:/12148/bpt6k1189716) (f = strana PDF − 2) | nekomerční užití s uvedením „Source gallica.bnf.fr / BnF“ |
 | secousse-1755 | Bibliothèque nationale de France (Gallica) | [ark:/12148/bpt6k1189763](https://gallica.bnf.fr/ark:/12148/bpt6k1189763) (f = strana PDF − 2) | nekomerční užití s uvedením „Source gallica.bnf.fr / BnF“ |
+| thierry-1853 | Bibliothèque nationale de France (Gallica) | [ark:/12148/bpt6k2515d](https://gallica.bnf.fr/ark:/12148/bpt6k2515d) (f = strana PDF − 2) | nekomerční užití s uvedením „Source gallica.bnf.fr / BnF“ |
+| thierry-1870 | Bibliothèque nationale de France (Gallica) | [ark:/12148/bpt6k315784](https://gallica.bnf.fr/ark:/12148/bpt6k315784) (f = strana PDF − 2) | nekomerční užití s uvedením „Source gallica.bnf.fr / BnF“ |
+| pastoret-1811 | Bibliothèque nationale de France (Gallica) | [ark:/12148/bpt6k1086868](https://gallica.bnf.fr/ark:/12148/bpt6k1086868) (f = strana PDF − 2) | nekomerční užití s uvedením „Source gallica.bnf.fr / BnF“ |

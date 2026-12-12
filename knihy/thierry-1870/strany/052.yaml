@@ -1,0 +1,26 @@
+id: '052'
+list: '052'
+strana: verso
+sken: 67
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: XXVIII. ORDONNANCE DE L'ÉCHEVINAGE D'ABBEVILLE RELATIVE À LA FILATURE AU ROUET.
+  cs: XXVIII. Nařízení abbevillského konšelstva o předení na kolovratu[^1]
+- typ: odstavec
+  de: |-
+    Par l'ordonnance suivante, les anciens et les nouveaux échevins² défendent, soit aux tisserands de toile, soit aux drapiers, d'employer des matières premières filées au rouet, sous peine de dix sous d'amende.
+  cs: |-
+    Následujícím nařízením {ordonnance} zakazují staří a noví konšelé {échevins}² tkalcům plátna {tisserands de toile} i soukeníkům {drapiers} používat suroviny předené na kolovratu {rouet}, pod pokutou {amende} deseti sou.
+- typ: odstavec
+  de: |-
+    ² Voyez, pour cette mention des vieux et des nouveaux échevins, la pièce XXIII, insérée plus haut, p. 47.
+  cs: |-
+    ² K této zmínce o starých a nových konšelech viz výše kus XXIII, otištěný na s. 47.
+poznamky:
+- n: 1
+  text: |-
+    Horní část strany zaujímá konec kusu XXVII (listina Eduarda I. o abbevillské tržnici, 1285) a poznámka ¹
+    k němu; obojí se nepřepisuje. Komentář ke kusu XXVIII pokračuje na [[053|s. 53]].

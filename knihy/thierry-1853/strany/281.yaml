@@ -1,0 +1,60 @@
+id: '281'
+list: '281'
+strana: recto
+sken: 365
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    l'ostel et soubz l'un des maistres et compagnons dudit mestier, sera tenus de paier pour une fois dix solz, c'est assavoir v solz aux eswars et v solz aux maistres et compagnons d'icellui mestier.
+  cs: |-
+    domu {ostel} a pod [vedení] některého z mistrů {maistres} a tovaryšů {compagnons} uvedeného řemesla {mestier}, byl povinen zaplatit jednou provždy deset sou {solz}, totiž 5 sou ohledačům {eswars} a 5 sou mistrům a tovaryšům tohoto řemesla.
+- typ: odstavec
+  de: |-
+    8. Item, et sy convient que lesdis apprentis ayent fait et acompli leurs apprentissages par ladicte espace de deux ans, iceulx pour leur bien-venue seront tenus paier dix solz aux maistres et compagnons, varletz dudit mestier, en la place et ainsy qu'ilz ont de tout tamps acoustumé.
+  cs: |-
+    8. Item, a když uvedení učni {apprentis} vykonají a dokončí své učení {apprentissages} po uvedenou dobu dvou let, budou povinni zaplatit jako uvítací poplatek {bien-venue} deset sou mistrům a tovaryšům, pacholkům {varletz} uvedeného řemesla, na místě a tak, jak to mají odedávna ve zvyku.
+- typ: odstavec
+  de: |-
+    9. Item, que doresenavant seront par nous en chacun an commis et ordonné sur le fait et gouvernement dudit mestier deux hommes ouvriers d'icellui ydonnez et souffissans pour eswarder tous les draps qui sont tondus et retrais en icelle ville. Cellui ou ceulx par qui coulpe ce sera, sera escheu en xl sols d'amende; c'est assavoir: pour ung drap en xl solz, pour ung demi-drap en vingt solz, et du plus ou mains à quantité, à applicquier moictié à ladite ville et l'autre moictié aux eswars, maistres et compagnons dudit mestier.
+  cs: |-
+    9. Item, aby napříště byli námi každoročně jmenováni a ustanoveni k dohledu a správě uvedeného řemesla dva způsobilí a schopní muži, řemeslníci {ouvriers} tohoto řemesla, aby ohledávali {eswarder} všechna sukna {draps}, která jsou v tomto městě postřižena a sražena {retrais}[^1]. Ten nebo ti, jejichž vinou [bude sukno shledáno vadným], propadnou pokutě {amende} 40 sou, totiž za celé sukno 40 sou, za polovičné sukno {demi-drap} dvacet sou a za větší či menší [množství] poměrně; pokuta připadne z poloviny uvedenému městu a z druhé poloviny ohledačům, mistrům a tovaryšům uvedeného řemesla.
+- typ: odstavec
+  de: |-
+    10. Item, que nulz foulons, pareurs de drapz, ne se porront merler ne entremettre en ladite ville de bloissier ne tondre queconques draps, mais seulement tondre les envers, sur et à peine de quarante solz, à applicquier comme dessus.
+  cs: |-
+    10. Item, aby se žádní valcháři {foulons} ani úpravci sukna {pareurs de drapz} nesměli v uvedeném městě míchat do toho ani se zabývat tím, aby jakákoli sukna „bloissier“[^2] nebo postřihovali; smějí postřihovat jen rub {envers}, pod pokutou čtyřiceti sou, která připadne, jak je výše uvedeno.
+- typ: odstavec
+  de: |-
+    11. Item, que ancores aucuns desdis maistres et compagnons ne porront avec leurs apprentis ouvrer d'icellui mestier, que depuis le clocque au jour sonnée au beffroy jusques à l'eure de le clocque aux ouvriers; et quant aux varletz ouvrans à journées dudit mestier, ils ne porront ouvrer que depuis le clocque aux ouvriers du matin jusques à le clocque aux ouvriers du vespre et non plus, sur xl solz d'amende, à applicquier comme dessus.
+  cs: |-
+    11. Item, aby dále žádní z uvedených mistrů a tovaryšů nesměli se svými učni pracovat v tomto řemesle jinak než od denního zvonu {clocque au jour} zvoněného na zvonici {beffroy} do hodiny zvonu řemeslníků {clocque aux ouvriers}; a pokud jde o pacholky pracující v uvedeném řemesle za denní mzdu {à journées}, ti smějí pracovat jen od ranního zvonu řemeslníků do večerního zvonu řemeslníků, a ne déle, pod pokutou 40 sou, která připadne, jak je výše uvedeno.
+- typ: odstavec
+  de: |-
+    12. Item, que tous lesdis maistres et compagnons tondeurs seront tenus de merquier tous les draps qu'ilz tonderont en ladicte ville, sur peine de xl solz pour drap, pour demi-drap xx solz, et du plus ou mains à quantité, affin que l'en ne puist nier ne mescongnoistre l'ouvrage qui par eulx ara esté fait, et que lesdis eswars en puissent mieulx avoir congnoissance, à applicquier comme dessus.
+  cs: |-
+    12. Item, aby všichni uvedení mistři a tovaryši postřihači {tondeurs} byli povinni označit {merquier} všechna sukna, která v uvedeném městě postřihnou, pod pokutou 40 sou za sukno, 20 sou za polovičné sukno a za větší či menší [množství] poměrně, aby nebylo možné zapírat ani neuznávat práci, kterou udělali, a aby se o ní uvedení ohledači mohli lépe dozvědět; [pokuta] připadne, jak je výše uvedeno.
+- typ: odstavec
+  de: |-
+    13. Item, que se aucun qui aura esté maistre dudit mestier oeuvre et va ouvrer d'icellui comme varlet, il sera tenu paier v sols aux compagnons, varletz dudit mestier, et s'il délaisse icellui mestier pour ouvrer d'un autre, et depuis il reprende ledit mestier de tondeur, il sera tenu de paier pour son radot ou bien-venue v solz aux maistres et compagnons dudit mestier.
+  cs: |-
+    13. Item, bude-li někdo, kdo byl mistrem uvedeného řemesla, pracovat a chodit pracovat v tomto řemesle jako pacholek {varlet}, bude povinen zaplatit 5 sou {sols} tovaryšům, pacholkům uvedeného řemesla; a opustí-li toto řemeslo, aby pracoval v jiném, a potom se znovu ujme uvedeného řemesla postřihače, bude povinen zaplatit za svůj návrat {radot}[^3] čili uvítací poplatek 5 sou mistrům a tovaryšům uvedeného řemesla.
+- typ: odstavec
+  de: |-
+    14. Item, que deux maistres dudit mestier de tondeur ne porront ouvrer en ung ouvroir ensemble, et que nulz desdis maistres tondeurs ne porra tenir varlet en sa maison comme son famillier domestique, se ce n'est comme
+  cs: |-
+    14. Item, aby dva mistři uvedeného řemesla postřihače nesměli pracovat společně v jedné dílně {ouvroir} a aby žádný z uvedených mistrů postřihačů nesměl mít ve svém domě pacholka jako svého domácího čeledína {famillier domestique}, leda jako
+poznamky:
+- n: 1
+  text: |-
+    *Retrais* – sukno sražené (srovnané a zkrácené) při konečné úpravě; výklad viz poznámku na [[280|s. 280]].
+- n: 2
+  text: |-
+    *Bloissier* – úkon úpravy sukna, který editor nevysvětluje a který se jinde v edici nevyskytuje; podle
+    souvislosti patrně některý úkon postřihače (snad hrubý předběžný postřih nebo vyčesání vlasu), který se
+    valchářům a úpravcům zakazuje stejně jako postřih líce. Ponechávám v původní podobě.
+- n: 3
+  text: |-
+    *Radot* – poplatek za opětovné přijetí do řemesla; text ho sám vykládá jako *bien-venue* (uvítací poplatek).

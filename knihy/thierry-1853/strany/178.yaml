@@ -1,0 +1,41 @@
+id: '178'
+list: '178'
+strana: verso
+sken: 262
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    LXXIII. ORDONNANCE DE L'ÉCHEVINAGE SUR LE MÉTIER DE BONNETERIE.
+  cs: |-
+    LXXIII. Nařízení konšelstva o čepičářském řemesle.
+- typ: odstavec
+  de: |-
+    Les bonnetiers, aumussiers et fabricants de chausses de laine à Amiens ayant fait extraire différents articles des règlements auxquels étaient soumis à Paris les gens de leur métier, présentèrent une requête à l'échevinage pour qu'il leur accordât des statuts semblables. Après avoir examiné les brefs donnés aux bonnetiers parisiens, les magistrats municipaux rendirent, le 21 novembre 1446, une ordonnance en 22 articles, dont voici les principales dispositions :
+  cs: |-
+    Čepičáři {bonnetiers}, kuklaři {aumussiers}[^1] a výrobci vlněných nohavic {chausses de laine} v Amiens si dali vypsat různé články {articles} z řádů {règlements}, jimž v Paříži podléhali lidé jejich řemesla {métier}, a podali konšelstvu {échevinage} žádost, aby jim udělilo podobné stanovy {statuts}. Městští úředníci prozkoumali řády {brefs}[^2] vydané pařížským čepičářům a 21. listopadu 1446 vydali nařízení {ordonnance} o 22 článcích, jehož hlavní ustanovení jsou tato:
+- typ: odstavec
+  de: |-
+    Le nombre des apprentis est fixé à deux, et la durée de l'apprentissage à quatre ans. Aucun maître ne pourra prendre d'apprentis sans l'approbation des eswards. Les ouvriers forains, pour être admis à travailler à Amiens, doivent avoir subi l'examen des eswards, et, s'ils veulent lever le métier, ils sont astreints à la condition du chef-d'œuvre (art. 7). Nul ne pourra employer les apprentis sans le consentement de leurs maîtres, les valets sans la permission de ceux qui les ont loués (art. 8). Pour prévenir les vols que pourraient commettre les ouvriers travaillant au compte des maîtres bonnetiers et aumussiers, il est ordonné aux foulons de ne recevoir pour le foulage des bonnets ou des aumusses que des personnes tenant ouvroir et ayant levé le métier (art. 9). Les veuves de bonnetiers, mariées en secondes noces à des individus étrangers à la corporation, sont autorisées à continuer leur industrie et à prendre un valet, mais avec cette réserve qu'elles n'auront point d'apprentis et que leur nouveau mari ne prendra point part au travail du métier, le tout à peine de xx sous d'amende (art. 13). Les marchandises venant du dehors ne pourront être mises en vente qu'après avoir été examinées par les eswards; en cas de contravention, les forains et les acheteurs seront punis chacun d'une amende de xx sous, partagée entre la commune, les eswards et les dénonciateurs (art. 15 et 20). Les articles 16, 17, 18 et 19 sont relatifs à la nomination des eswards du métier par les magistrats municipaux, aux visites que doivent faire ces officiers pour s'assurer de la qualité des
+  cs: |-
+    Počet učňů {apprentis} se stanoví na dva a délka učení {apprentissage} na čtyři roky. Žádný mistr {maître} nesmí přijmout učně bez souhlasu ohledačů {eswards}. Přespolní {forains} řemeslníci {ouvriers} musejí, mají-li být připuštěni k práci v Amiens, podstoupit zkoušku před ohledači, a chtějí-li si řemeslo založit[^3], vztahuje se na ně podmínka mistrovského kusu {chef-d'œuvre} (čl. 7). Nikdo nesmí zaměstnávat učně bez svolení jejich mistrů ani pacholky {valets} bez dovolení těch, kdo si je najali (čl. 8). Aby se předešlo krádežím, jichž by se mohli dopouštět řemeslníci pracující na účet mistrů čepičářů a kuklařů, nařizuje se valchářům {foulons}, aby k valchování přijímali čepice {bonnets}[^4] a kukly {aumusses} jen od osob, které mají dílnu {ouvroir} a řemeslo si založily (čl. 9). Vdovy po čepičářích, které se podruhé provdají za muže nepatřící do cechu {corporation}, smějí ve své živnosti pokračovat a vzít si pacholka, avšak s výhradou, že nebudou mít učně a že se jejich nový manžel nebude účastnit práce v řemesle, to vše pod pokutou {amende} 20 sou {sous} (čl. 13). Zboží přivezené odjinud se smí dát do prodeje teprve poté, co je prohlédnou ohledači; při přestupku budou přespolní i kupující potrestáni každý pokutou 20 sou, která se rozdělí mezi obec, ohledače a udavače (čl. 15 a 20). Články 16, 17, 18 a 19 se týkají jmenování ohledačů řemesla městskými úředníky, prohlídek {visites}, které mají tito činovníci konat, aby se přesvědčili o jakosti
+poznamky:
+- n: 1
+  text: |-
+    Aumusse (pikardsky aumuche, v listině aumuches) – kukla, teplá pokrývka hlavy a šíje z vlny nebo kožešiny; čepičáři
+    ji vyráběli pletenou a valchovanou jako čepice. Z téhož slova je i název kanovnické kožešinové almuce. Aumussier,
+    aumucherie = výrobce kukel, výroba kukel.
+- n: 2
+  text: |-
+    Bref (v listině briefz) – v Amiens krátký písemný řád řemesla, sepsaný zápis jeho stanov; odtud „registre aux brefs et
+    statuts“, rejstřík, do něhož konšelstvo zapisovalo stanovy cechů.
+- n: 3
+  text: |-
+    „Lever le métier“ (v listině „lever son mestier“) – doslova „zvednout řemeslo“, tj. stát se mistrem a začít je
+    provozovat samostatně, na vlastní účet a ve vlastní dílně.
+- n: 4
+  text: |-
+    Bonnet – pletená a valchovaná vlněná čepice (mužská i ženská), hlavní výrobek čepičářů (bonnetiers); překládám
+    „čepice“, aby se odlišila od čepce (coiffe), který listina uvádí zvlášť (čl. 19, „coiffes à affuler de nuit“).

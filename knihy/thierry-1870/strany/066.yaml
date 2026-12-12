@@ -1,0 +1,64 @@
+id: '066'
+list: '066'
+strana: verso
+sken: 81
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: II. ORDONNANCE DE L'ÉCHEVINAGE D'ABBEVILLE RELATIVE AUX DRAPS FABRIQUÉS DANS CETTE VILLE.
+  cs: II. Nařízení abbevillského konšelstva o suknech vyráběných v tomto městě
+- typ: odstavec
+  de: |-
+    Le document suivant, comme les actes concernant le métier de draperie que nous avons publiés plus haut (p. 29, 52 et 54), semble montrer que, jusqu'au xivᵉ siècle, les drapiers d'Abbeville n'étaient point organisés en corporation, ou du moins qu'ils n'intervenaient point dans les règlements d'administration relatifs à leur industrie. En effet, l'ordonnance du 4 décembre 1300 ne mentionne d'autre autorité pour ce qui regarde les intérêts de la draperie que celle des magistrats municipaux, et les gardes nommés par l'échevinage y figurent seuls comme chargés de la police du métier. Les articles 1, 3 et 4 fixent à 30 aunes la longueur de chaque pièce de draps écrus, et son poids à 42 livres; la moindre différence sur ce poids, ne fût-elle que d'un quart, est punie d'une amende de dix sous¹.
+  cs: |-
+    Následující dokument, stejně jako listiny o soukenickém řemesle {métier de draperie}, které jsme otiskli výše (s. [[029|29]], [[052|52]] a 54)[^1], jako by ukazoval, že abbevillští soukeníci {drapiers} nebyli až do 14. století organizováni v cech {corporation}, nebo se přinejmenším nepodíleli na správních řádech {règlements d'administration} týkajících se jejich živnosti. Nařízení {ordonnance} ze 4. prosince 1300 totiž ve věcech soukenictví {draperie} neuvádí jinou autoritu než městské úředníky {magistrats municipaux} a jako jediní pověření dozorem nad řemeslem v něm vystupují strážci {gardes} jmenovaní konšelstvem {échevinage}. Články 1, 3 a 4 stanoví délku každého kusu surového sukna {draps écrus} na 30 loket {aunes} a jeho váhu na 42 liber; i sebemenší odchylka od této váhy, byť jen o čtvrtku [libry], se trestá pokutou {amende} deseti sou¹.
+- typ: odstavec
+  de: 1300. 4 Décembre.
+  cs: 4. prosince 1300.
+- typ: odstavec
+  de: |-
+    1. Li dras escrus doit avoir trente aulnes de long et doit estre le laine en xxᶜ, et doit peser li dras escrus quarante deux livres, et doivent estre tout li drap tissu en laine de xxᶜ et nient de mains.
+  cs: |-
+    1. Surové sukno {dras escrus} má mít na délku třicet loket {aulnes} a osnova {laine} má mít dva tisíce [nití] {xxᶜ}[^2]; surové sukno má vážit čtyřicet dvě libry a všechna sukna mají být tkána na osnově o dvou tisících [nití], a ne méně.
+- typ: odstavec
+  de: |-
+    2. Et si tost que li dras est tissus, le telier le doit aporter à l'aune en l'eskevinage, anchois que il puist metre autre drap seur sen mestier pour tistre.
+  cs: |-
+    2. A jakmile je sukno utkáno, má je tkadlec {telier} přinést k měření loktem {à l'aune} do konšelského domu {eskevinage}[^3], dříve než smí napnout na svůj stav {mestier} k tkaní jiné sukno.
+- typ: odstavec
+  de: |-
+    3. Et, se li dras estoit trop court trouvés de nos wardes, ou mauvaisement tissus, ou qu'il eust dens, ou que il fust trouvés fronchiés, mouilliés, rudes ne empourrés, ne que il n'eust sen pois, si comme il est dit, on prenderoit de chascun meffait xˢ de parisis.
+  cs: |-
+    3. A kdyby naši strážci {wardes} shledali, že je sukno příliš krátké nebo špatně utkané nebo že má „zuby“ {dens}, anebo kdyby bylo shledáno zvrásněné {fronchiés}, navlhčené {mouilliés}, drsné {rudes} či poprášené {empourrés}, nebo kdyby nemělo svou váhu, jak je řečeno, vybere se za každý přestupek {meffait} 10 pařížských sou {xˢ de parisis}.[^4]
+- typ: odstavec
+  de: |-
+    4. Et doit estre li dras escrus veus par deseure une perche, pour miex veir le meffait, et puis tantost il doit estre mis en le balanche, et, se li dras pesoit mains de quarante deux liv. fust une livre ou demi livre ou un quarteron, on
+  cs: |-
+    4. Surové sukno se má prohlížet přehozené přes tyč {perche}, aby byla vada lépe vidět, a hned nato se má položit na váhu {balanche}; a kdyby sukno vážilo méně než čtyřicet dvě libry, ať o libru, o půl libry nebo o čtvrtlibru {quarteron},
+- typ: odstavec
+  de: |-
+    ¹ La précision des prescriptions relatives au poids, exactement combiné avec une longueur fixe, est d'une sévérité qui a droit de nous paraître excessive. On pourrait défier aujourd'hui les plus habiles fabricants d'arriver juste, et les drapiers du moyen âge se trouvaient ainsi placés entre une amende inévitable et une fabrication impossible.
+  cs: |-
+    ¹ Předpisy o váze, přesně svázané s pevně danou délkou, jsou tak přísné, že se nám právem mohou zdát přehnané. I nejzručnějším dnešním výrobcům by se sotva podařilo trefit se přesně, a středověcí soukeníci se tak ocitali mezi nevyhnutelnou pokutou a nemožnou výrobou.
+poznamky:
+- n: 1
+  text: |-
+    Na s. 29 je kus XII (ceník sukna, 1254), na s. 52–53 kus XXVIII (zákaz předení na kolovratu, 1288). Odkaz
+    „54“ je zřejmě nepřesný (text nařízení z roku 1288 stojí na s. 53), nebo míří na jinou listinu na s. 54, která
+    v této edici není.
+- n: 2
+  text: |-
+    „Laine en xxᶜ“, „laine de xxᶜ“ – doslova „vlna ve dvaceti stech“. Sukna se rozlišovala podle počtu nití osnovy
+    ve stovkách (srov. „draps de xviiiᶜ et demy“ v Amiens 1413, thierry-1853 s. 58); *laine* tu tedy značí osnovu
+    na stavu. Výklad je pravděpodobný, ne jistý.
+- n: 3
+  text: |-
+    *Eskevinage* (échevinage) – zde místo, tj. konšelský dům (radnice), kde se sukno měřilo loktem (*à l'aune*).
+- n: 4
+  text: |-
+    *Dens* (dents, „zuby“) – vady tkaniny, nejspíš pruhy nebo mezery po poškozených zubech paprsku (brda).
+    *Fronchiés* (froncés) – zvrásněné, zkrabatělé; *mouilliés* – navlhčené (vlhké sukno váží víc); *empourrés* –
+    poprášené, tj. zatížené prachem či jinou příměsí, aby více vážilo (srov. *enpourroit* v čl. 5 na
+    [[067|s. 67]]). Výklad *dens* a *empourrés* je nejistý.

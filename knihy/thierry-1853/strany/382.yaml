@@ -1,0 +1,55 @@
+id: '382'
+list: '382'
+strana: verso
+sken: 466
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    le marchié se commenchera esdis jours à huit heures du matin et durera jusques à xii heures ensieuvans, et que, durant ledit marchié, nulz de quelque estat et condicion qu'il soit, ne porra achetter fillez, s'il n'est maistre du mestier de le saieterie et demourant en ladite ville, ne widier ledit marchié pour aller au-devant de ceulx qui auroient fillés à vendre, et sur paine de perdre lesdis fillés et amende de lx solz parisis au vendeur et achetteur, à applicquier comme dessus.
+  cs: |-
+    trh {marchié} bude v řečené dny začínat v osm hodin ráno a potrvá až do následujících dvanácti hodin; a že během řečeného trhu nesmí nikdo, ať je jakéhokoli stavu {estat} a postavení, kupovat přízi {fillez}, není-li mistrem {maistre} sajetářského řemesla {mestier de le saieterie} a nebydlí-li v řečeném městě, ani opouštět řečený trh, aby vycházel naproti těm, kdo by měli přízi na prodej, a to pod trestem ztráty řečené příze a pokuty {amende} 60 pařížských sou {solz parisis} pro prodávajícího i kupujícího, jež připadne jako výše.
+- typ: odstavec
+  de: |-
+    21. Item, aussy ne porra nulz achetter en maisons ne hors ledit marchié, ne aller au devant des fillés dehors les portes, tant comme le banlieue et eschevinage dure, sur pareille peine et amende que dessus au vendeur et à l'acheteur.
+  cs: |-
+    21. Item, také nikdo nesmí kupovat [přízi] po domech ani mimo řečený trh, ani vycházet naproti přízi za brány, kam až sahá předměstský okrsek {banlieue} a pravomoc konšelstva {eschevinage}, pod stejným trestem a pokutou jako výše pro prodávajícího i kupujícího.
+- typ: odstavec
+  de: |-
+    22. Item, ne porra nulz maistres dudit mestier faire ne faire faire saies, que ilz ne aient premièrement mis et apporté leurs merques au pappier de ladite ville d'Amiens, affin que, se fraulde estoit trouvée en aucunes saies vendues ou autrement, que les achetteurs puissent avoir leur recouvrer sur celluy dont la saie portera le mercque.
+  cs: |-
+    22. Item, žádní mistři řečeného řemesla nesmějí dělat ani dát dělat saie {saies}, dokud předtím nepředloží a nedají zapsat své značky {merques} do knihy {pappier} řečeného města Amiens, aby se kupující, bude-li na některých saie, prodaných či jinak, shledán podvod, mohli hojit na tom, jehož značku saie ponese.
+- typ: odstavec
+  de: |-
+    23. Item, que nulles saies de quelque coulleur qu'elles soient, où il y aura trois troux ou routures à travers, avec deux troux, ne porront jamais porter nulz seaux quelques bonnes qu'elles soient, et se question cy-aprez en sourvient de marchand [a] achetteur pour ravoir ses dépers, et en ce cas lesdis eswars seront mandez avec les ouvriers foullons et tainturiers pour sçavoir dont la faulte procède, pour incontinent le faire [a]mender par le deffaillant.
+  cs: |-
+    23. Item, žádné saie jakékoli barvy, na nichž budou tři díry nebo trhliny napříč {routures à travers} se dvěma dírami, nesmějí nikdy nést žádné pečeti {seaux}, ať jsou jinak sebelepší; a vznikne-li z toho později spor mezi obchodníkem a kupujícím o náhradu jeho škody {dépers},[^1] budou v takovém případě předvoláni řečení ohledači {eswars} spolu s řemeslníky, valcháři {foullons} a barvíři {tainturiers}, aby se zjistilo, odkud vada pochází, a aby ji viník neprodleně nahradil.
+- typ: odstavec
+  de: |-
+    24. Item, s'il advient qu'il y ait en ladite saie deux troux seullement sans routure, elle ne laira point pourtant à porter le sceau, ne pareillement pour le routure à travers et ung trou seullement, et ne y cherra point d'amende se [n'est] au marchant achetteur.
+  cs: |-
+    24. Item, stane-li se, že budou na řečené saie jen dvě díry bez trhliny {routure}, nepřestane proto nést pečeť {sceau}, a stejně tak ani při trhlině napříč a jen jedné díře; a nepřipadne za to žádná pokuta, leda [náhrada] kupci, který [saie] koupil.[^2]
+- typ: odstavec
+  de: |-
+    25. Item, que nulz dudit mestier ne pourra avoir que ung apprentis ou apprentiche durant trois ans continuelz, lesquelz seront tenus faire enregistrer le nom dudit apprentis ou apprentiche, qui seront receulx et enregistrées en l'ostel de ladite ville, en paiant xv solz pour une fois, les x solz au prouffit d'icelle ville et les v solz ausdis eswars; et se ung aprentis se départoit sans le consentement de son maistre et avoir fait apprentissages lesdis iii ans, en ce cas nulz ouvriers ne luy porra bailler à besongner en ladite ville.
+  cs: |-
+    25. Item, nikdo z řečeného řemesla nesmí mít víc než jednoho učně nebo učnici {apprentis ou apprentiche} po tři nepřetržité roky; [mistři] budou povinni dát jméno řečeného učně nebo učnice zapsat a [učni] budou přijati a zapsáni na radnici řečeného města za jednorázový poplatek 15 sou, z toho 10 sou ve prospěch města a 5 sou řečeným ohledačům; a kdyby učeň odešel bez souhlasu svého mistra a aniž by dokončil učení {apprentissages} v řečených třech letech, v takovém případě mu žádný řemeslník {ouvriers} v řečeném městě nesmí dát práci.
+- typ: odstavec
+  de: |-
+    26. Item, porront les maistres dudit mestier aprendre leurs enffans, en les faisant enregistrer, sans ce qu'ilz soient tenus de paier droix pour lesdis enffans, et sy poront avoir ung autre aprentis estranger avec leursdis enffans.
+  cs: |-
+    26. Item, mistři řečeného řemesla smějí učit své děti, dají-li je zapsat, aniž by byli povinni za řečené děti platit poplatky {droix}, a vedle svých dětí smějí mít ještě jednoho cizího učně {aprentis estranger}.
+- typ: odstavec
+  de: |-
+    27. Item, que nulz ne nulles ne porroient faire saies en ceste dicte ville, se ilz n'ont esté aprentis comme dessus, fait tous leurs aprentissages et qu'ilz soient
+  cs: |-
+    27. Item, žádný muž ani žena {nulz ne nulles} nesmí v tomto řečeném městě dělat saie, nebyli-li učni, jak je výše řečeno, nevykonali-li celé své učení a nejsou-li
+poznamky:
+- n: 1
+  text: |-
+    „De marchand [a] achetteur“ – hranatá závorka je editorova (doplněné písmeno); smysl je „mezi kupcem a kupujícím“, tj. mezi obchodníkem, který saie prodal, a tím, kdo ji koupil. Dépers (dépertes) = ztráty, škoda. Také „[a]mender“ na konci článku doplnil editor.
+- n: 2
+  text: |-
+    „Se [n'est] au marchant achetteur“ – doplněk v hranaté závorce je editorův. Smysl: menší vady podle tohoto článku nebrání zapečetění a nepodléhají pokutě městu; kupec, který saie koupil, má nanejvýš nárok na odškodnění.

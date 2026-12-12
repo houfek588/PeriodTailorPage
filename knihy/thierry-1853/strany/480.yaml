@@ -1,0 +1,37 @@
+id: '480'
+list: '480'
+strana: verso
+sken: 564
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    23. Item, et se faulte est trouvée et aucuns desdicts ourdisseurs avoir fait le contraire que ce que dessus est déclairié, ilz escherront pour chacune fois en amende de lx solz, à applicquier : xl solz à ladicte ville et xx solz ausdicts eswars et cierge.
+  cs: |-
+    23. Item, shledá-li se chyba a že někteří ze snovačů {ourdisseurs} jednali proti tomu, co je výše vyloženo, propadnou za každý případ pokutě {amende} 60 sou {solz}, rozdělené takto: 40 sou městu a 20 sou ohledačům {eswars} a na svíci {cierge}.
+- typ: odstavec
+  de: |-
+    24. Item, et semblablement, se faulte est trouvée en aucuns desdicts tisserans, ilz seront escheux en pareille amende de xx solz parisis, à applicquier comme dessus.
+  cs: |-
+    24. Item, a podobně, shledá-li se chyba u některých z tkalců {tisserans}, propadnou stejné pokutě 20 pařížských sou {solz parisis}, rozdělené jako výše.
+- typ: odstavec
+  de: |-
+    Tous lesquelz poins et articles dessus déclairiez nous avons ordonné et ordonnons estre gardez et entretenus jusques à nostre volenté et rappel, sur les paines et amendes que dessus.
+  cs: |-
+    Všechny tyto výše vyložené body a články {articles} jsme nařídili a nařizujeme zachovávat a dodržovat, dokud se nám bude líbit a dokud to neodvoláme, pod výše uvedenými tresty a pokutami.
+- typ: odstavec
+  de: |-
+    Du viiᵉ de février mil iiiiᶜ iiiiˣˣ et dix-sept, en l'eschevinage.
+  cs: |-
+    Dne 7. února 1497[^1], v konšelstvu {eschevinage}.
+- typ: odstavec
+  de: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 53 r° à 55 v°.
+  cs: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 53 r° à 55 v°.
+poznamky:
+- n: 1
+  text: |-
+    Rok se tehdy v Amiens počítal od Velikonoc (starý styl); 7. únor 1497 odpovídá podle dnešního počítání
+    7. únoru 1498, k němuž listinu řadí i přehled edice.

@@ -1,0 +1,54 @@
+id: '029'
+list: '029'
+strana: recto
+sken: 44
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: XII. ORDONNANCE DE L'ÉCHEVINAGE D'ABBEVILLE RELATIVE AU PRIX DES DRAPS.
+  cs: XII. Nařízení abbevillského konšelstva o ceně sukna
+- typ: odstavec
+  de: |-
+    La variété des espèces de draps mentionnés dans le document qu'on va lire prouve qu'au xiiiᵉ siècle la fabrication et la teinturerie des étoffes de laine avaient, à Abbeville, une assez grande importance. On remarquera que le tarif des droits est fixé par les échevins, et qu'il n'est point parlé des gardes du métier de draperie, ce qui donne lieu de croire qu'alors ce métier n'était point encore régulièrement organisé et qu'il se trouvait placé sous la surveillance immédiate des magistrats municipaux.
+  cs: |-
+    Rozmanitost druhů sukna {draps} uvedených v dokumentu, který následuje, dokazuje, že výroba a barvení {teinturerie} vlněných látek měly v Abbeville ve 13. století dosti velký význam. Povšimněme si, že sazebník {tarif des droits} stanoví konšelé {échevins} a že se vůbec nemluví o strážcích {gardes} soukenického řemesla {métier de draperie}. To dává důvod se domnívat, že toto řemeslo tehdy ještě nebylo řádně zorganizováno a že podléhalo přímému dozoru městských úředníků {magistrats municipaux}.
+- typ: odstavec
+  de: 1254. Janvier.
+  cs: Leden 1254.
+- typ: odstavec
+  de: |-
+    Ch'est li feurs des dras ki fu atirés par l'assentement des viés eskevins et des nouviaus et par chiaus des prés, en l'an de l'incarnation Nostre Seigneur m cc liii, el mois de janvier, en le secunde mairie Gillon de Senarpont:
+  cs: |-
+    Toto je sazebník {feurs} suken {dras}, který byl stanoven {atirés} se souhlasem starých i nových konšelů {viés eskevins et des nouviaus} a těmi „z luk“ {chiaus des prés}[^1] roku od vtělení Pána našeho 1253[^2], v měsíci lednu, za druhého starostování {mairie} Gillona de Senarpont:
+- typ: odstavec
+  de: |-
+    Li noire burnette et li clere burnette, 100ˢ; — li pers, 115ˢ; — li perses et les fleurs de pesche, 4ˡ 5ˢ; — li vert et li valeveirs.....; — li grisgores, 4ˡ 10ˢ: li burnettes, li mabrés, li pimpelorés, 4ˡ 15ˢ; — li bleus et li rousses et li vermel et li plunkié, 4ˡ.
+  cs: |-
+    Černý brunet {noire burnette} a světlý brunet {clere burnette}, 100 sou; – modrošedé {pers}, 115 sou; – „perses“ {perses} a [sukna barvy] broskvového květu {fleurs de pesche}, 4 libry 5 sou; – zelená {vert} a „valeveirs“ …; – „grisgores“, 4 libry 10 sou; brunety {burnettes}, mramorovaná {mabrés} a skvrnitá {pimpelorés}, 4 libry 15 sou; – modrá {bleus}, rezavá {rousses}, červená {vermel} a olověně šedá {plunkié}, 4 libry.[^3]
+- typ: odstavec
+  de: |-
+    Bibl. imp. Dom Grenier, vol. 91 (xivᵉ paq. nº 3), p. 144; vol. 59 (ixᵉ paq. nº 5), p. 124.
+  cs: |-
+    Bibl. imp. Dom Grenier, vol. 91 (xivᵉ paq. nº 3), p. 144; vol. 59 (ixᵉ paq. nº 5), p. 124.
+poznamky:
+- n: 1
+  text: |-
+    „Chiaus des prés“ (pikardsky = ceux des prés) – nejasné. Doslova „ti z luk“; snad obyvatelé nebo zástupci
+    některé čtvrti či předměstí (Les Prés), případně přísedící „poblíž“ (*près*). Editor místo nevykládá; překlad
+    je nejistý.
+- n: 2
+  text: |-
+    Rok se počítal od vtělení (25. března) nebo od Velikonoc, proto leden „1253“ odpovídá podle dnešního počítání
+    lednu 1254 – tak uvádí i datum na okraji tisku. *Secunde mairie* = druhé funkční období Gillona (Gilles) de
+    Senarpont ve funkci starosty.
+- n: 3
+  text: |-
+    Ceny platí zřejmě za kus sukna. Názvy jsou dílem barvy, dílem druhy sukna: *burnette* (brunet) bylo jemné tmavé
+    sukno, černé až hnědé; *pers* modrošedé až tmavomodré sukno (vedle něj *perses* – snad jiný druh téže barvy);
+    *fleurs de pesche* sukno barvy broskvového květu (růžové); *mabrés* (marbrés) mramorované, tj. tkané z různobarevné
+    příze; *pimpelorés* snad tečkované, skvrnité; *rousses* rezavě červené; *vermel* červené (vermeil); *plunkié*
+    olověně šedé nebo šedomodré (srov. angl. *plunket*). *Valeveirs* a *grisgores* nedokážu jistě vyložit
+    (*grisgores* snad šedý druh sukna). U „li vert et li valeveirs“ tisk cenu vynechává (tečky v tisku, v předloze
+    zřejmě chybí); za „4ˡ 10ˢ“ stojí v tisku dvojtečka místo středníku s pomlčkou.

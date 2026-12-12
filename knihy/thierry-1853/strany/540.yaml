@@ -1,0 +1,36 @@
+id: '540'
+list: '540'
+strana: verso
+sken: 624
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: CLXXXIX. NOUVEAUX STATUTS DES SAYÉTEURS D'AMIENS.
+  cs: CLXXXIX. Nové stanovy sajetářů v Amiens.
+- typ: odstavec
+  de: |-
+    Établi à Amiens en 1488, ainsi qu'on l'a vu plus haut, le métier de sayéterie, avait pris en peu de temps de notables développements, et ses produits étaient recherchés par les marchands de Paris, de Lyon et de plusieurs autres villes commerçantes. Des perfectionnements introduits dans les procédés de fabrication avaient fait naître, à côté de la principale industrie du tissage des saies, plusieurs industries spéciales, teinture, calendrage, etc., dont il devint nécessaire au commencement du xviᵉ siècle de régler les droits et les devoirs. Diverses demandes à cet égard, et plusieurs projets de statuts ayant été présentés à l'échevinage, les magistrats municipaux convoquèrent à l'hôtel des Cloquiers, pour avoir leurs avis, les eswards, les maîtres et les anciens maîtres des sayéteurs, et avec eux deux personnages qu'on trouve désignés par ces mots dans le préambule de l'acte qu'on va lire : Principaux gardes par nous commis et ordonnés sur le fait, estat et marchandise du mestier. L'assemblée ayant discuté les dispositions présentées de part et d'autre, adopta une série d'articles que l'échevinage sanctionna et rendit exécutoires le 19 janvier 1511.
+  cs: |-
+    Sajetářské řemeslo {métier de sayéterie}, zavedené v Amiens, jak jsme viděli výše, roku 1488[^1], se za krátkou dobu významně rozvinulo a jeho výrobky vyhledávali kupci z Paříže, Lyonu a několika dalších obchodních měst. Zdokonalení výrobních postupů dalo vedle hlavního odvětví, tkaní saie {saies}, vzniknout několika zvláštním odvětvím – barvení, kalandrování {calendrage}[^2] atd. –, jejichž práva a povinnosti bylo na počátku 16. století nutné upravit. Když bylo konšelstvu {échevinage} předloženo několik žádostí v tomto smyslu a několik návrhů stanov {statuts}, svolali městští úředníci do radnice (hôtel des Cloquiers), aby vyslechli jejich mínění, ohledače {eswards}, mistry {maîtres} a starší mistry sajetářů {sayéteurs} a s nimi dvě osoby, které jsou v úvodu listiny, jež následuje, označeny těmito slovy: „hlavní strážci {gardes}, námi ustanovení a určení nad provozem, stavem a obchodem řemesla“. Shromáždění projednalo ustanovení předložená oběma stranami a přijalo řadu článků {articles}, které konšelstvo schválilo a 19. ledna 1511 prohlásilo za vykonatelné.
+- typ: odstavec
+  de: |-
+    Ces articles sont au nombre de trente-trois. Les métiers qu'on y voit figurer comme se rattachant à la sayéterie proprement dite, sont surtout les foulons de saies et satins, les conreurs, qui préparaient les étoffes écrues pour la teinture, en les passant à l'eau de guède, les teinturiers et les calendreurs.
+  cs: |-
+    Článků je třicet tři. Z řemesel, která v nich vystupují jako přidružená k vlastnímu sajetářství, jsou to především valcháři {foulons} saie a atlasů {satins}, apretéři {conreurs}, kteří připravovali surové látky {étoffes écrues} k barvení tím, že je proháněli borytovou vodou {eau de guède}, dále barvíři {teinturiers} a kalandráři {calendreurs}.
+- typ: odstavec
+  de: |-
+    Les articles 1 et 2 sont relatifs au nombre des fils qui devront
+  cs: |-
+    Články 1 a 2 se týkají počtu nití {fils}, které mají
+poznamky:
+- n: 1
+  text: |-
+    Tisk zřetelně uvádí *1488*. Sajetářské řemeslo však bylo v Amiens zavedeno roku 1480, kdy sem přesídlili tkalci
+    z Arrasu, a jeho první stanovy jsou kus CXLIV této sbírky ([[376|s. 376–384]], 4. června 1480); jde patrně
+    o tiskovou chybu za *1480*.
+- n: 2
+  text: |-
+    *Calendrage* – kalandrování, hlazení a lesknutí hotové látky lisováním mezi válci nebo deskami (kalandrem);
+    *calendreur* = kalandrář, řemeslník, který tuto úpravu prováděl.

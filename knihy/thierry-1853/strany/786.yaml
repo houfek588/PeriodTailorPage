@@ -1,0 +1,48 @@
+id: '786'
+list: '786'
+strana: verso
+sken: 870
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    diminuer le nombre desditz esgardz par cy-après ou à les ériger en tittre d'offices, selon que ledit mestier augmentera ou diminuera, et que verrons en estre besoing pour le bien d'icellui et l'honneur de la ville.
+  cs: |-
+    snížit počet řečených ohledačů {esgardz} v budoucnu nebo je zřídit jako úřady {offices}, podle toho, jak bude řečené řemeslo {mestier} růst nebo upadat a jak uznáme za potřebné pro jeho dobro a ke cti města.
+- typ: odstavec
+  de: |-
+    Et sy aulcuns, après lesdicts trois mois, veullent parvenir à estre maistres dudit mestier, ilz seront tenus estre apprentis deux ans soubz l'un des maistres d'icelluy, et leur temps d'apprentissage passé, dont ilz seront tenus faire apparoir par actes de noz régies, seront tenus faire chef-d'euvre suffisant, ourdir, mectre sus, entraire, acouppler et faire de toutz poinctz une sarge ou demie-sarge drappée comme dict est et paier les droictz telz que dessus, tant à la ville que aux esgardz.
+  cs: |-
+    A budou-li někteří po uplynutí řečených tří měsíců chtít stát se mistry {maistres} tohoto řemesla, budou povinni být dva roky učni {apprentis} u některého z jeho mistrů; a po uplynutí své učňovské doby {apprentissage}, kterou budou povinni prokázat zápisy z našich rejstříků {régies},[^1] budou povinni zhotovit dostačující mistrovský kus {chef-d'euvre}, totiž nasnovat {ourdir}, navést na stav, navléknout, svázat a ve všech ohledech zhotovit soukennou serž nebo půlserž {sarge ou demie-sarge drappée}, jak bylo řečeno, a zaplatit poplatky {droictz} jako výše, jak městu, tak ohledačům.
+- typ: odstavec
+  de: |-
+    Faisans deffence ausditz esgardz de boire ensemble pour la réception desditz maistres et de prendre et exiger d'eulx aultres choses que les droitz susditz, en peine de dix livres parisis d'amende et de privation desdictz estatz.
+  cs: |-
+    Zakazujeme řečeným ohledačům, aby při přijímání řečených mistrů spolu popíjeli a aby od nich brali a vymáhali něco jiného než výše uvedené poplatky, pod pokutou {amende} deseti pařížských liber {livres parisis} a ztráty svého úřadu {estatz}.
+- typ: odstavec
+  de: |-
+    Comme en semblable défendons ausdictz prétendans ladicte maistrize leur donner à boire ni pour eulx paier aulcuns despens ny aultre chose que leurs dictz droictz, sur ladite amende de dix livres parisis et d'estre déclairez incapables d'estre à jamais maistre d'icellui mestier.
+  cs: |-
+    Stejně tak zakazujeme řečeným uchazečům o mistrovské právo {maistrize}, aby jim dávali pít nebo za ně platili jakékoli útraty či cokoli jiného než jejich řečené poplatky, pod řečenou pokutou deseti pařížských liber a pod trestem, že budou prohlášeni za navždy nezpůsobilé stát se mistrem tohoto řemesla.
+- typ: odstavec
+  de: |-
+    Toutz les enfans de maistres dudict mestier ne seront subjectz au temps dudit apprentissage. Toutefois, quand ilz vouldront estre receuz maistres, ilz seront tenus faire pareil chef-d'œuvre, les esgardz présents. Et sy leur chef-d'œuvre est trouvé suffisant, ils seront receus maistres sans paier aulcun droictz à la ville ni aux esgardz.
+  cs: |-
+    Žádné z dětí mistrů tohoto řemesla nebude podléhat řečené učňovské době. Když však budou chtít být přijaty za mistry, budou povinny zhotovit stejný mistrovský kus {chef-d'œuvre} v přítomnosti ohledačů. A bude-li jejich mistrovský kus shledán dostačujícím, budou přijaty za mistry, aniž by platily jakékoli poplatky městu nebo ohledačům.
+- typ: odstavec
+  de: |-
+    Chascun maistre ne porra avoir plus d'un apprentis et ne le porra tenir en sa maison plus de huict jours, sans en advertir les esgardz et l'amener en nostre hostel commun, pour estre registré aprentis et paier dix solz au droict de la ville et quatre solz ausdicts esgardz, en peine de soixante solz parisis d'amende et des dommages et intérestz dudit aprentis qu'il tiendroit en sa maison plus de huict jours sans le enregistrer, d'aultant que ses deux ans d'aprentissage commenceront à courir seullement du jour qu'il sera enregistré.
+  cs: |-
+    Žádný mistr nesmí mít víc než jednoho učně {apprentis} a nesmí ho mít ve svém domě déle než osm dní, aniž by o tom uvědomil ohledače a přivedl ho do naší radnice {hostel commun}, aby byl zapsán jako učeň a zaplatil deset sou {solz} jako poplatek městu a čtyři sou řečeným ohledačům, pod pokutou šedesáti pařížských sou {solz parisis} a pod povinností nahradit škodu řečenému učni, kterého by ve svém domě držel déle než osm dní bez zápisu, neboť jeho dva roky učení {aprentissage} začnou běžet teprve ode dne, kdy bude zapsán.
+- typ: odstavec
+  de: |-
+    Tous les maistres dudit mestier, après le jour de leur réception, seront tenus icelluy entretenir par six mois pour le moings, sans le pouvoir quicter paravant lesditz six mois, en peine d'estre privez à tousjours de le pouvoir reprendre, et lesdictz six mois passés, se pourront abstenir se bon leur semble dudict nouveau mestier et reprendre leur premier estat, en le venant premièrement déclairer pardevant nous en nostre hostel commun, pour en estre faict notte sur noz registres en la présence des esgardz de l'un et l'autre desdictz mestiers, ad ce qu'ilz en puissent avoir congnoissance pour faire les visitations, requestes ès maisons des maistres, lesquelz demeureront en leur entier de pouvoir par
+  cs: |-
+    Všichni mistři řečeného řemesla budou po dni svého přijetí povinni je provozovat nejméně šest měsíců a nesmějí je opustit před uplynutím řečených šesti měsíců, pod trestem, že navždy ztratí možnost se k němu vrátit; po uplynutí řečených šesti měsíců se mohou, uznají-li za dobré, řečeného nového řemesla vzdát a vrátit se ke svému dřívějšímu stavu {estat}, pokud to nejprve přijdou ohlásit před nás do naší radnice, aby to bylo poznamenáno v našich rejstřících {registres} v přítomnosti ohledačů jednoho i druhého z řečených řemesel, aby o tom věděli při konání prohlídek {visitations} a pátrání {requestes}[^2] v domech mistrů; tito mistři si zachovají plné právo
+poznamky:
+- n: 1
+  text: V tisku „par actes de noz régies“; „régies“ je patrně chyba přepisu nebo tisku za „registres“ (srov. dále „registré aprentis“, „noz registres“). Překlad podle tohoto předpokladu.
+- n: 2
+  text: Requeste – zde ve starém významu „hledání, pátrání, šetření“ (nikoli „žádost“).

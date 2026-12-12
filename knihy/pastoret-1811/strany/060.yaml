@@ -1,0 +1,48 @@
+id: '060'
+list: '060'
+strana: verso
+sken: 145
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: (a) Lettres de Louis XI portant confirmation des Priviléges des Tailleurs et Pourpointiers de la Rochelle (b).
+  cs: (a) Listina Ludvíka XI., kterou potvrzuje výsady krejčích a kabátcářů v La Rochelle (b).
+- typ: odstavec
+  de: Louis XI, à Paris, Septembre 1461.
+  cs: Ludvík XI., v Paříži, září 1461.
+- typ: odstavec
+  de: |-
+    LOYS, par la grace de Dieu, Roy de France; sauoir faisons à tous presens et auenir, de la partie de noz bien amez les maistres du mestier de taillenderie et pourpointerie et autres garnemens et habitz concernans à ycellui mestier en nostre ville de la Rochelle, nous avoir esté exposé comme par nostre très-cher seigneur et pere, que Dieu absoille, et autres nos predecesseurs leur aient pieçà esté donnez certains priuileges declairez ès lettres et chartres scellées en laz de soye et cire vert, à eulz octroyez par nostredict feu seigneur et pere, dont la teneur est telle:
+  cs: |-
+    Ludvík, z Boží milosti král Francie. Oznamujeme všem přítomným i budoucím, že nám jménem našich milých mistrů {maistres} řemesla {mestier} krejčovství {taillenderie} a kabátcářství {pourpointerie} a jiných oděvů {garnemens} a šatů {habitz}, které k tomuto řemeslu patří, v našem městě La Rochelle bylo předloženo, že jim náš předrahý pán a otec, jemuž Bůh odpusť, a jiní naši předchůdci již dávno udělili jisté výsady {priuileges}, vyložené v listinách a privilegiích {chartres} zpečetěných zeleným voskem na hedvábných šňůrách {en laz de soye et cire vert}[^1], které jim udělil náš řečený zesnulý pán a otec a jejichž znění je toto:
+- typ: odstavec
+  de: |-
+    CHARLES, par la grace de Dieu, Roy de France; sauoir faisons à tous presens et avenir, nous avoir receue l'umble supplication des maistres du mestier de taillenderie et prepointerie et autres garnemens et habits concernans icellui mestier en nostre ville de la Rochelle, contenant comme, pour le bien de la chose publique et dudict mestier, et pour loyaulle garde en icellui, ont esté pieçà faitz, ordonnez et establiz par leurs predecesseurs maistres dudit mestier en icelle ville, certains statuz,
+  cs: |-
+    Karel, z Boží milosti král Francie. Oznamujeme všem přítomným i budoucím, že jsme přijali pokornou prosbu mistrů řemesla krejčovství a kabátcářství {prepointerie} a jiných oděvů a šatů, které k tomuto řemeslu patří, v našem městě La Rochelle, v níž [nám předkládají], že pro obecné dobro {chose publique} a dobro uvedeného řemesla a pro jeho poctivý dohled {loyaulle garde} vydali, nařídili a ustanovili jejich předchůdci, mistři uvedeného řemesla v tomto městě, již dávno jisté stanovy {statuz},
+- typ: nadpis
+  uroven: 2
+  de: NOTES.
+  cs: POZNÁMKY.
+- typ: odstavec
+  de: (a) Registre du Trésor des chartres, IXˣˣ XVIII [198], pièce xvij.
+  cs: (a) Registre du Trésor des chartres, IXˣˣ XVIII [198], pièce xvij.
+- typ: odstavec
+  de: |-
+    (b) Choppin, Coutume de Paris, liv. III, titre 2, §. 24, parle de lettres de Louis XI données au mois de septembre 1461, et confirmatives des priviléges de la Rochelle. M. Camus pensoit que ce pouvoient être les mêmes: je ne partage pas cette opinion. Ce qu'en rapporte Choppin ne regarde pas seulement ces corps d'ouvriers, mais tous les habitans de la ville. C'est à eux tous que le prince accorde, pour me servir des expressions de Choppin, ne extra suæ urbis mœnia litigaturi trahantur in vim privilegii scholarium, alteriusve, exceptis officialibus commensalibus regiis. Il n'y a rien et ne pouvoit rien y avoir de semblable dans les lettres que nous allons transcrire. L'erreur est venue, je crois, de ce que Choppin donne une fausse date: ce n'est pas du mois de septembre, mais du mois de novembre, que sont les lettres qui confirment les priviléges des habitans de la Rochelle; on les trouvera ci-après. Ces priviléges furent, dans la suite, confirmés de nouveau par Louis XII au mois de mars 1498.
+  cs: |-
+    (b) Choppin, Coutume de Paris, liv. III, titre 2, §. 24, mluví o listině Ludvíka XI. vydané v měsíci září 1461, která potvrzuje výsady La Rochelle. Pan Camus se domníval, že by mohlo jít o tutéž listinu; tento názor nesdílím. To, co o ní Choppin uvádí, se netýká jen těchto řemeslnických sborů {corps d'ouvriers}, nýbrž všech obyvatel města. Právě jim všem panovník uděluje – abych užil Choppinových slov –, ne extra suæ urbis mœnia litigaturi trahantur in vim privilegii scholarium, alteriusve, exceptis officialibus commensalibus regiis [aby ti, kdo se mají soudit, nebyli na základě výsady studentů nebo jiné poháněni mimo hradby svého města, s výjimkou královských dvorních úředníků]. V listině, kterou otiskujeme níže, nic takového není a ani být nemohlo. Omyl podle mého soudu vznikl tím, že Choppin uvádí chybné datum: listina, která potvrzuje výsady obyvatel La Rochelle, není ze září, nýbrž z listopadu; najde se dále v tomto svazku. Tyto výsady pak znovu potvrdil Ludvík XII. v měsíci březnu 1498.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Pečeť ze zeleného vosku zavěšená na hedvábných šňůrách (*lacs de soie*) se ve francouzské královské kanceláři
+    užívala u listin s trvalou platností („à tous présens et avenir“), například u udělení a potvrzení výsad.
+- n: 2
+  text: |-
+    René Choppin (1537–1606), pařížský právník, autor komentáře k pařížskému obyčejovému právu (*Coutume de Paris*).
+    Armand-Gaston Camus (1740–1804) připojil poznámky k prvním listinám tohoto svazku; „já“ poznámky je vydavatel
+    Pastoret. Výsada se týkala tzv. *committimus*: studenti a privilegovaní (např. královští dvorní úředníci,
+    *commensaux du roi*) mohli své spory přenášet před zvláštní soudy mimo místo bydliště protistrany. Rok 1498 je
+    zřejmě počítán podle velikonočního stylu (= březen 1499 n. st.).

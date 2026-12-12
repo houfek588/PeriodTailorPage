@@ -1,0 +1,77 @@
+id: '133'
+list: '133'
+strana: recto
+sken: 148
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    9. Item, que nulz ne voist savoir à ses draps puis que ilz seront mis pardevant le marcant, et que, si tost que il seront acaté, que li marcans les puist sceller de son seel, et que li courratiers qui ira avecquez le marcant li puise auner en l'eure par quoy li marquans puist avoir le muyson de son drap.
+  cs: |-
+    9. Item, ať nikdo nechodí ke svým suknům {voist savoir à ses draps}, jakmile budou předložena kupci[^1]; a jakmile budou koupena, ať je kupec může zapečetit svou pečetí {seel} a dohodce {courratiers}, který půjde s kupcem, ať mu je může hned změřit loktem {auner}, aby kupec znal míru {muyson} svého sukna {drap}.
+- typ: odstavec
+  de: |-
+    10. Item, que les poulies aient xxx aunes à grans draps, et as petit draps xxviii, et nient plus de long, et celles qui seront plus longuez soient mises en cel estat.
+  cs: |-
+    10. Item, ať napínací rámy {poulies} mají pro velká sukna 30 loktů {aunes} a pro malá sukna 28, a ne více na délku; a ty, které budou delší, ať se uvedou do tohoto stavu.
+- typ: odstavec
+  de: |-
+    11. Item, les poulies adiquedunes demourront en leur estat dessus déclarié. Et se on y pent petis draps, que il aient une merque du long des autres, et qui le dicte merque passera, il sera en amende, et à ce metterons certaines personnes jurées que on y pende nulz draps fors pardevant aulx.
+  cs: |-
+    11. Item, napínací rámy adiquedunes[^2] zůstanou ve stavu výše uvedeném. A napínají-li se na ně malá sukna, ať mají [rámy] značku {merque} v délce ostatních [rámů]; kdo řečenou značku přesáhne, propadne pokutě {amende}; a k tomu ustanovíme jisté přísežné osoby, aby se na ně žádná sukna nenapínala jinak než před nimi.
+- typ: odstavec
+  de: |-
+    12. Item, que quiconques ara derrées et les veulle [changer?] à drap, faire le porra, ou quiconquez vaulra emprunter draps pour porter hors sans fraude et sans le tour empeschier, faire le puist à quelquez personnes que ilz vaulront.
+  cs: |-
+    12. Item, kdo má zboží {derrées} a chce je [vyměnit?] za sukno, smí tak učinit; a kdo bude chtít vypůjčit si sukna, aby je odnesl ven, bez podvodu a bez narušení pořadí {tour}, smí tak učinit u kterýchkoli osob, u nichž bude chtít.
+- typ: odstavec
+  de: |-
+    13. Item, que les marcans puissent aler deux ou trois ou tant comme il leur plaira aveuc le courretier, et puissent seeller de leurs seaulx s'il leur plaist.
+  cs: |-
+    13. Item, ať kupci smějí chodit s dohodcem po dvou, po třech nebo kolik se jim zlíbí a ať smějí pečetit svými pečetěmi, bude-li se jim chtít.
+- typ: odstavec
+  de: |-
+    14. Item, que nulz drappiers qui ara vendu ses draps, ne aultres pour luy, tiengne le main à nul de les draps quant il les aunera.
+  cs: |-
+    14. Item, ať žádný soukeník {drappiers}, který prodal svá sukna, ani nikdo jiný za něho nedrží ruku na žádném z těch sukén, když je [dohodce] bude měřit loktem.
+- typ: odstavec
+  de: |-
+    15. Item, que tout li drap où il ara grosse laine, si comme de cuisse et de gard, ne soit point taint, enchois [restera] en kaigne, et que il ne puist passer.
+  cs: |-
+    15. Item, ať se žádné sukno, v němž bude hrubá vlna {laine}, jako [vlna] ze stehen {cuisse} a pesíky {gard}, vůbec nebarví, nýbrž [zůstane] nebarvené {en kaigne}[^3], a ať nesmí projít [ohledáním].
+- typ: odstavec
+  de: |-
+    16. Item, que nulz drappiers ne soit courretiers.
+  cs: |-
+    16. Item, ať žádný soukeník není dohodcem.
+- typ: odstavec
+  de: |-
+    17. Item, que nulz courretiers ny aultres pour luy demande au marcant nulle courtoisie ne bonté, et qui le requerra il l'amendera.
+  cs: |-
+    17. Item, ať žádný dohodce ani nikdo jiný za něho nežádá po kupci žádnou odměnu {courtoisie} ani dar {bonté}; kdo o to požádá, zaplatí pokutu.
+- typ: odstavec
+  de: |-
+    En tesmoing de ce, etc. Et lesquelles lettres furrent bailliés, soubz le seel aux causes d'Abbeville, aux marchans d'Espaigne et de Portuigal, en datte l'an mil trois centz quarante deux.
+  cs: |-
+    Na svědectví toho atd. A tato listina {lettres} byla vydána pod abbevillskou soudní pečetí {seel aux causes} kupcům ze Španělska a z Portugalska s datem roku 1342.
+- typ: odstavec
+  de: |-
+    Archives d'Abbeville, Registre des statuts des corporations d'arts et métiers de la ville d'Abbeville, p. 63.
+  cs: |-
+    Archives d'Abbeville, Registre des statuts des corporations d'arts et métiers de la ville d'Abbeville, p. 63.
+poznamky:
+- n: 1
+  text: |-
+    *Voist savoir à ses draps* – doslova „aby nikdo nešel zjišťovat ke svým suknům“: prodávající soukeník nemá po
+    předložení sukna kupci k němu přistupovat a manipulovat s ním (srov. čl. 14). *Muyson* (*moison*) = míra, rozměr.
+- n: 2
+  text: |-
+    *Adiquedunes* – nejasné slovo, v tisku vysázené dohromady; snad místní označení určitého druhu rámů nebo místa,
+    kde stály (*à Diquedunes*?). Ponechávám bez překladu.
+- n: 3
+  text: |-
+    *Grosse laine, si comme de cuisse et de gard* – hrubá vlna ze stehen ovce a *gard* (franc. *jarre*), tj. tuhé,
+    neplstnatějící chlupy v rounu (česky pesíky). *En kaigne* – význam nejistý; z protikladu k „nebarví se“ vyplývá
+    „v přirozené barvě, nebarvené“ (snad pikardské *kaigne* ve významu režné, surové sukno). Hranaté závorky
+    *[restera]* a *[changer?]* v čl. 12 jsou doplňky editora.

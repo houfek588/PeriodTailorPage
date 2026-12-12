@@ -1,0 +1,63 @@
+id: '364'
+list: '364'
+strana: verso
+sken: 379
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    il y en seroit trouvé, il escherroit en amende de quarante solz, à applicquer moictié à la dite ville et l'autre moictié aus dits eswardz et confrairie, lesquelz eswardz pour leur visitation auront de chacun pacquet deux solz.
+  cs: |-
+    by se nějaké našlo, propadne [kalandrář] pokutě {amende} 40 sou {solz}, jež připadne z poloviny řečenému městu a z druhé poloviny řečeným ohledačům {eswardz} a bratrstvu {confrairie}; a tito ohledači budou mít za svou prohlídku {visitation} z každého balíku {pacquet} 2 sou.
+- typ: odstavec
+  de: |-
+    17. Item, doresenavant nulz marchans ne sayetteurs ne porront transporter leurs marchandises faictz en ceste ville pour les faire taindre, conroyer ne callandrer, deppuis la tainture et callandre faictes et parachevée en ceste ville, pour les mener hors de la ville, à peine de quarante solz à applicquier comme dessus.
+  cs: |-
+    17. Item, odnynějška žádní kupci {marchans} ani sajetáři {sayetteurs} nesmějí své zboží vyrobené v tomto městě odvážet z města, aby je dali [jinde] barvit, apretovat {conroyer} nebo kalandrovat {callandrer}, když se barvení i kalandrování {callandre} dělá a dokončuje v tomto městě, pod pokutou 40 sou, jež připadne jako výše.
+- typ: odstavec
+  de: |-
+    18. Item, que nulz des maistres ne porront faire pieche de saye ou de satin que au commenchement et en la fin il n'y ait ung filz de ling ou de canvre, à peine d'amende de cincq solz, à applicquier moictié aux esgardz et l'autre à la confrairie.
+  cs: |-
+    18. Item, žádný z mistrů {maistres} nesmí dělat kus saie {saye} nebo atlasu {satin}, aniž by na začátku a na konci byla lněná nebo konopná nit {filz de ling ou de canvre},[^1] pod pokutou 5 sou, jež připadne z poloviny ohledačům {esgardz} a z druhé poloviny bratrstvu.
+- typ: odstavec
+  de: |-
+    19. Item, ne porront les dits maistres faire pièche de saye ou sattin que leur mercque ou enseigne ne y soit tissue de fil de ling, canvre ou autre que sayette, à la dite peine.
+  cs: |-
+    19. Item, řečení mistři nesmějí dělat kus saie nebo atlasu, aniž by do něj byla vetkána jejich značka {mercque} neboli znamení, a to lněnou, konopnou nebo jinou nití než sajetovou {sayette}, pod řečeným trestem.
+- typ: odstavec
+  de: |-
+    20. Item, s'il estoit trouvé aucune merque ou enseigne contrefaicte, celluy qui ce feroit seroit privé du mestier et pugny corporellement, à la vollunté de nous, mayeurs et eschevins.
+  cs: |-
+    20. Item, kdyby se našla nějaká padělaná značka nebo znamení, ten, kdo by to udělal, bude zbaven řemesla {mestier} a potrestán na těle podle vůle nás, starostů {mayeurs} a konšelů {eschevins}.
+- typ: odstavec
+  de: |-
+    21. Item, que nulz maistres ne porront besongner du dict mestier se n'est en ouvroir, chambre ou grenier sur rue, tellement que l'on puist veoir ou oir leurs estilles ouvrans, à peine de vingt solz, à applicquier moictié à la ville et l'autre aux esgardz et compaignons.
+  cs: |-
+    21. Item, žádní mistři nesmějí v řečeném řemesle pracovat jinde než v dílně {ouvroir}, světnici nebo na půdě do ulice, tak aby bylo možné vidět nebo slyšet jejich tkalcovské stavy {estilles} v chodu, pod pokutou 20 sou, jež připadne z poloviny městu a z druhé poloviny ohledačům a tovaryšům {compaignons}.
+- typ: odstavec
+  de: |-
+    22. Item, que nulz ouvriers du dit mestier ne seront receuz par autre maistre que celluy où il besongnait, et ne le porra mectre en œuvre qu'il n'ait contenté son premier maistre, soit d'argent presté ou autre debte; et se le second ne obeist incontinent aux deffences quy luy en seroient faictes par le sergent du mestier, il escherra en amende de x solz, et nonobstant ce sera tenu faire partir ou paier pour son dit ouvrier.
+  cs: |-
+    22. Item, žádného řemeslníka {ouvriers} řečeného řemesla nesmí přijmout jiný mistr než ten, u něhož pracoval, a [nový mistr] ho nesmí zaměstnat, dokud [řemeslník] neuspokojí svého prvního mistra, ať jde o půjčené peníze, nebo o jiný dluh; a neuposlechne-li druhý [mistr] neprodleně zákazu, který by mu v té věci dal soudní sluha {sergent} řemesla, propadne pokutě 10 sou a kromě toho bude povinen [řemeslníka] propustit, nebo za svého řečeného řemeslníka zaplatit.
+- typ: odstavec
+  de: |-
+    23. Item, ne porront nulz des maistres tenir ne avoir aprentilz quy soit participant au gaignage de son mestier, à peine de quarante solz d'amende, à applicquer moictié à la ville et l'autre aux esgardz et confrairie, et d'estre exemt ung an durant de tenir apprentichz.
+  cs: |-
+    23. Item, žádný z mistrů nesmí držet ani mít učně {aprentilz}, který by měl podíl na výdělku {gaignage} z jeho řemesla,[^2] pod pokutou 40 sou, jež připadne z poloviny městu a z druhé poloviny ohledačům a bratrstvu, a pod [trestem], že po jeden rok bude vyloučen {exemt} z práva mít učně.
+- typ: odstavec
+  de: |-
+    24. Item, ne porront les dits maistres sayettiers faire pièche d'œuvre ne saye ou sattin de moindre compte ou plus grand longueur et largeur que ceste ordonnance porte, quelque requeste qu'ilz en ayent de ceulx quy leur vouldroient faire faire ne à quelque usaige que on le voeulle applicquier, se ce n'est par notre congié, et appellez les esgardz pour en ordonner à nostre plaisir, à peine de quarante solz d'amende à applicquer comme dessus. Néantmoins ung bourgois pour son user, sans le vendre, et en advertissant l'un des esgardz paravant le
+  cs: |-
+    24. Item, řečení mistři sajetáři {maistres sayettiers} nesmějí dělat kus {pièche d'œuvre}, ať saie, nebo atlas, s menším počtem [nití] {compte} nebo větší délky a šíře, než stanoví toto nařízení {ordonnance},[^3] ať je o to žádají jakkoli ti, kdo by jim ho chtěli dát udělat, a ať se má užít k jakémukoli účelu, leda s naším svolením a po přivolání ohledačů, abychom o tom rozhodli podle svého uvážení, pod pokutou 40 sou, jež připadne jako výše. Avšak měšťan {bourgois} si smí pro vlastní potřebu, nikoli na prodej, oznámí-li to předem některému z ohledačů a
+poznamky:
+- n: 1
+  text: |-
+    Lněná nebo konopná nit vetkaná na začátku a na konci kusu ohraničovala vlněnou tkaninu (srov. čl. 19, kde se touto nití vetkává značka mistra); podle ní se patrně poznalo, že kus nebyl dodatečně zkrácen.
+- n: 2
+  text: |-
+    „Aprentilz quy soit participant au gaignage de son mestier“ – smysl je nejistý: patrně učeň, který by se podílel na výdělku (dostával mzdu nebo podíl jako tovaryš), takže by šlo o skrytého řemeslníka mimo řád učení. „Exemt“ – vyloučen, zbaven [práva].
+- n: 3
+  text: |-
+    „Plus grand longueur et largeur“ – tisk má „větší“; podle čl. 3 ([[361|s. 361]]) by se dalo čekat spíš zákaz menší délky a šíře. Ponecháno podle tisku.

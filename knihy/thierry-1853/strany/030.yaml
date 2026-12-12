@@ -1,0 +1,54 @@
+id: '030'
+list: '030'
+strana: verso
+sken: 114
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    maire et eschevins, par sire Fremin Piédeleu, maieur d'Amiens, Jacque Clabault, Pierre de Thalemas, Climent le Normant, Jehan du Cange, Pierre du Gard, Thumas de Hénault, Jehan de Wailly et Jehan Lecointe, eschevins, le xiᵉ jour de juillet, l'an mil cccc et sept.
+  cs: |-
+    starosty {maire} a konšelů {eschevins}, a to [těmito osobami]: pan Fremin Piédeleu, starosta {maieur} Amiens, Jacque Clabault, Pierre de Thalemas, Climent le Normant, Jehan du Cange, Pierre du Gard, Thumas de Hénault, Jehan de Wailly a Jehan Lecointe, konšelé, 11. dne července léta 1407.
+- typ: odstavec
+  de: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 169 vº et 170 rº.
+  cs: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 169 vº et 170 rº.
+- typ: odstavec
+  de: 1408. 28 mai.
+  cs: 28. května 1408.
+- typ: odstavec
+  de: |-
+    Sachent tout chil qui cest escript verront ou orront, que, par les maire et eschevins d'Amiens, à le requeste des gens du mestier de chaveterie en ladicte ville d'Amiens, et affin que le chierge qu'ilz ont accoustumé de porter chacun an à procession, au jour du Saint-Sacrement, soit par eulx désormais entretenu, et liquel, par deffaulte de mises, ils avoient délaissié à porter par aucunes années passées, a esté et est ordonné en la voulenté et ou rappel desdiz maire et eschevins ce qui s'ensuit:
+  cs: |-
+    Vězte všichni, kdo tento zápis {escript} uvidí nebo uslyší, že starosta a konšelé Amiens na žádost lidí z řemesla látačů bot {mestier de chaveterie} v uvedeném městě Amiens, a aby svíci {chierge}, kterou mají ve zvyku nosit každý rok v procesí v den Nejsvětější svátosti a kterou pro nedostatek prostředků {deffaulte de mises} po několik uplynulých let přestali nosit, napříště udržovali, nařídili a nařizují podle vůle a s výhradou odvolání uvedených starosty a konšelů to, co následuje:
+- typ: odstavec
+  de: |-
+    1. Primes, que chacun qui vora lever en ladicte ville ledit mestier sera tenu de paier aux gens d'icellui mestier, quant il lèvera, iiii solz parisis, pour convertir audit chierge.
+  cs: |-
+    1. Předně, aby každý, kdo si bude chtít v uvedeném městě zřídit uvedené řemeslo {mestier}, byl povinen zaplatit lidem tohoto řemesla, když si je zřídí, 4 pařížská sou {solz parisis}, která se použijí na uvedenou svíci.
+- typ: odstavec
+  de: |-
+    2. Item, que chacun dudit mestier, soit demourant en ladicte ville ou au dehors, qui parmy icelle ville portera le sacq en criant ledit mestier: Solers viez, sera tenu de paier chacun an, au prouffit dudit chierge, deux solz parisis.
+  cs: |-
+    2. Item, aby každý z uvedeného řemesla, ať bydlí v uvedeném městě, nebo venku, kdo bude po tomto městě nosit pytel {sacq} a vyvolávat uvedené řemeslo slovy „Solers viez!“ („Staré boty!“), byl povinen platit každý rok ve prospěch uvedené svíce dvě pařížská sou.
+- typ: odstavec
+  de: |-
+    3. Item, que ung chacun dudit mestier, soit maistre ou varlet, reseus apprentis, sera tenu de paier chacun an, au prouffit dudit cierge, est assavoir, les maistres ii solz, et les varlés vii deniers, et que à ces choses faire et paier chacun des dessusdiz sera constrainct comme raison donra.
+  cs: |-
+    3. Item, aby každý z uvedeného řemesla, ať mistr {maistre}, nebo pacholek {varlet}, [a] přijatí učni {apprentis}[^1], byl povinen platit každý rok ve prospěch uvedené svíce, totiž mistři 2 sou a pacholci 7 denárů {deniers}; a k vykonání a placení těchto věcí bude každý z výše uvedených donucen, jak bude spravedlivé.
+- typ: odstavec
+  de: |-
+    Lesquelles ordonnances dessusdictes furent faictes en l'eschevinage d'Amiens, en le voulenté et ou rappel desdiz maire et eschevins, par sire Climent le Normant, maieur, présens sire Jehan Picquet, sire Jehan de Hangard, Jehan Plantehaie, Jacque Clabault, Jehan de May, Jacque du Gart, Jehan Lecoincte et Jehan de Wailly, eschevins d'Amiens, le xxviiiᵉ jour de may l'an mil cccc et huit.
+  cs: |-
+    Výše uvedená nařízení {ordonnances} byla učiněna v amienském konšelstvu {eschevinage} podle vůle a s výhradou odvolání uvedených starosty a konšelů, a to panem Climentem le Normant, starostou; přítomni: pan Jehan Picquet, pan Jehan de Hangard, Jehan Plantehaie, Jacque Clabault, Jehan de May, Jacque du Gart, Jehan Lecoincte a Jehan de Wailly, konšelé Amiens; 28. dne května léta 1408.
+- typ: odstavec
+  de: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 31 vº et 32 rº.
+  cs: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 31 vº et 32 rº.
+poznamky:
+- n: 1
+  text: |-
+    „Soit maistre ou varlet, reseus apprentis“ – vazba je nejasná (snad vypadlé „ou“: „nebo přijatí učni“). Editor
+    v úvodním komentáři ([[027|s. 27]]) shrnuje článek tak, že platí „mistři a učni“ (2 sou a 7 denárů), text sám
+    však v rozpisu jmenuje „les varlés“ (pacholky). Na konci strany začíná kus XIV (stanovy koželuhů, řemenářů,
+    ševců a látačů bot), který do edice nepatří.

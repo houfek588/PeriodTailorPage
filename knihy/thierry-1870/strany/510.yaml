@@ -1,0 +1,38 @@
+id: '510'
+list: '510'
+strana: verso
+sken: 525
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    mil six cent quarante-quatre, pardevant Philippe Pappin, sieur de Machy et autres lieux, conseiller et advocat du Roy en la sénéchaussée et siége présidial de Ponthieu, maieur de la dite ville; présens les sieurs Lebel, Le Blond de Doullens, Griffon, Boullon, sauf à augmenter ou diminuer les dits statutz et réglemens, s'il est trouvé cy après que faire se doibve.
+  cs: |-
+    roku 1644, před Philippem Pappinem, pánem z Machy a jiných míst, radou a královským advokátem při senešalském a prezidiálním soudu {sénéchaussée et siége présidial} v Ponthieu, starostou {maieur} řečeného města; za přítomnosti pánů Lebela, Le Blonda de Doullens, Griffona a Boullona,[^1] s výhradou, že řečené stanovy {statutz} a řády {réglemens} lze rozšířit nebo omezit, shledá-li se později, že je to třeba.
+- typ: odstavec
+  de: Archives d'Abbeville, Registre des statuts de corporations, fol. 360.
+  cs: Archives d'Abbeville, Registre des statuts de corporations, fol. 360.
+- typ: nadpis
+  uroven: 1
+  de: VI. NOTE RELATIVE A L'ÉTABLISSEMENT, PAR COLBERT, DE LA MANUFACTURE ROYALE DE DRAPS FINS D'ABBEVILLE, DITE DE VAN ROBAIS.
+  cs: VI. Poznámka o tom, jak Colbert zřídil abbevillskou královskou manufakturu na jemná sukna, zvanou manufaktura Van Robais.
+- typ: odstavec
+  de: '1663.'
+  cs: '1663.'
+- typ: odstavec
+  de: |-
+    Au mois d'octobre 1663, Josse Van Robais, manufacturier de Middelbourg, vint s'établir à Abbeville avec cinquante ouvriers drapiers, en vertu d'un traité conclu par l'entremise de Colbert. D'importants et nombreux priviléges lui furent accordés par Louis XIV. Défense fut faite d'imiter ses draps, d'établir aucune fabrique semblable dans la ville et les campagnes à dix lieues de distance, et de filer pour d'autres que pour lui des laines au grand rouet. Grâce à ces priviléges et à la belle qualité des produits, la manufacture de Van Robais atteignit un grand degré de prospérité. A la fin du XVIIᵉ siècle, elle occupait mille deux cents ouvriers. Mais les avantages exceptionnels que lui avait assurés Colbert, et qui faisaient sa fortune, causèrent la ruine de toutes les industries locales qui s'occupaient du tissage. La fabrique de bouracans, de serges, de droguets, de chausses-drapées, qui avaient été, au moyen âge, l'objet d'un commerce très-actif à Abbeville, subit une rapide décadence. Les ouvriers fileurs et tisseurs émigrèrent en grand nombre, et les magistrats municipaux protestèrent, à diverses reprises, avec une grande vigueur, contre les priviléges de la manufacture royale. Les historiens ont loué avec juste raison Colbert d'avoir importé en France des industries étrangères, mais ils n'ont point tenu compte des dommages causés aux anciennes industries indigènes par l'établissement des manufactures privilégiées, et nous avons pensé qu'il était utile de constater, pour la
+  cs: |-
+    V říjnu 1663 se Josse Van Robais, manufakturník z Middelburgu,[^2] usadil v Abbeville s padesáti soukenickými řemeslníky {ouvriers drapiers} na základě smlouvy uzavřené Colbertovým prostřednictvím. Ludvík XIV. mu udělil četné a významné výsady {priviléges}. Bylo zakázáno napodobovat jeho sukna {draps}, zřizovat jakoukoli podobnou výrobnu ve městě a na venkově do vzdálenosti deseti mil a příst vlnu {laines} na velkém kolovratu {grand rouet} pro kohokoli jiného než pro něj. Díky těmto výsadám a vynikající jakosti výrobků dosáhla manufaktura Van Robais velkého rozkvětu. Koncem 17. století zaměstnávala tisíc dvě stě dělníků. Avšak mimořádné výhody, které jí zajistil Colbert a na nichž stálo její bohatství, přivodily zkázu všech místních odvětví, která se zabývala tkaním. Výroba barakánů {bouracans}, serží {serges}, drogetů {droguets} a soukenných nohavic {chausses-drapées},[^3] které byly ve středověku předmětem velmi čilého obchodu v Abbeville, rychle upadla. Přadláci {fileurs} a tkalci {tisseurs} se ve velkém počtu vystěhovali a městští úředníci opakovaně a velmi rázně protestovali proti výsadám královské manufaktury. Dějepisci Colberta právem chválili za to, že do Francie uvedl cizí průmyslová odvětví, nevzali však v úvahu škody, které zřízení privilegovaných manufaktur způsobilo starým domácím odvětvím, a my jsme pokládali za užitečné doložit pro
+poznamky:
+- n: 1
+  text: |-
+    Jména podle tisku. V závěrečné formuli předchozího kusu IV. (s. 504, 6. dubna 1644) jsou jako konšelé uvedeni „Le Bel, Le Blond, Grout, Griffon de Dourlens et Raule“ a Boullon jako *siéger* (radní přísedící); „Le Blond de Doullens“ zde tedy může být zkomolený výčet dvou osob (Le Blond a Griffon de Doullens). Senešalský a prezidiální soud v Ponthieu měl sídlo v Abbeville.
+- n: 2
+  text: |-
+    Middelburg v nizozemské provincii Zeeland (tisk: Middelbourg). Literatura obvykle klade privilegia pro Josse (Joosta) van Robais do října 1665; rok 1663 je údaj editorů (neověřeno).
+- n: 3
+  text: |-
+    *Bouracan* (barakán) – hrubá hustá vlněná nebo kozí látka, odolná proti vodě; *droguet* (droget) – levná lehká vlněná nebo polovlněná látka; *chausses-drapées* – soukenné (valchované) nohavice, výrobek soukeníků-nohavičkářů (srov. stanovy drapiers-chaussetiers v této edici).

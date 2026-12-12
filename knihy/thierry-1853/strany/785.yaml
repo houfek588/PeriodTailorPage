@@ -1,0 +1,48 @@
+id: '785'
+list: '785'
+strana: recto
+sken: 869
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    long, le tout à l'aulne de roy, néantmoings s'ilz les veullent faire en plus hault compte et plus longue, faire le poulront.
+  cs: |-
+    vše podle královského lokte {aulne de roy}; chtějí-li je však dělat s vyšším počtem nití a delší, smějí tak učinit.
+- typ: odstavec
+  de: |-
+    La demye pièce aura pareille largeur et comte de filz que dessus et la moictié seullement en la longueur, et la queue n'aura que demy quartier à chacun bout.
+  cs: |-
+    Půlkus bude mít stejnou šířku a stejný počet nití {filz} jako výše a jen poloviční délku a nevytkaný konec {queue} bude mít na každém konci jen půl čtvrtky {quartier}.
+- typ: odstavec
+  de: |-
+    La sarge, façon d'Orléans, aura pareille longueur que dessus, en nombre de onze cens filz en la largeur sur le tissu, et hors de l'estille de deux tiers d'aulne, pour revenir foullées et acoustrées à demy-aulnes demy-quart de large.
+  cs: |-
+    Serž {sarge} orléanského typu bude mít stejnou délku jako výše, s počtem jedenácti set nití na šířku v surové tkanině {sur le tissu} a po sejmutí ze stavu {estille} šířku dvě třetiny lokte {aulne}, aby po valchování {foullées} a úpravě {acoustrées} měla šířku půl lokte a půl čtvrtky.
+- typ: odstavec
+  de: |-
+    La baye sera aussi faicte de fillés suivable et bien assorty, et aura pareille longueur et largeur sur le tissu que la pièce de sarge façon de Beauvais, en compte de douze cens filz pour le moings, pour revenir jus de l'estille à vingt et une aulnes et demie de long et une aulne demye-quart de large et toutes foullées et acoustrées à une aulne de large et vingt aulnes de long.
+  cs: |-
+    Bajeta {baye} se bude rovněž dělat ze stejnoměrné a dobře sladěné příze {fillés} a bude mít v surové tkanině stejnou délku a šířku jako kus serže beauvaiského typu, s počtem nejméně dvanácti set nití, aby po sejmutí ze stavu měla délku dvacet jedna a půl lokte a šířku jeden loket a půl čtvrtky a po úplném valchování a úpravě šířku jeden loket a délku dvacet loktů.
+- typ: odstavec
+  de: |-
+    Les quatre plus anciens maistres receuz maistres saieteurs, de ceulx quy ont poursuivy l'érection dudit nouveau mestier, que nous nommerons et eslirons pour leur chef-d'œuvre, seront tenus ourdir, mectre sus, entraire, acouppler et faire de toutz poinctz une sarge ou demie-sarge de ladite façon de Beauvais, laquelle estant foullée et accoustrée, sera veue et visitée par deux drappiers, deux marchans de satins et trois aultres que nous y commecterons, saieteurs ou tisserandz. Et sy elle est, à leur rapport qu'ilz feront par serment pardevant nous en apportant la pièce en nostre hostel commun, trouvée bonne et suffisante pour chef-d'œuvre, et des longueur, largeur et compte de filz susdits, ilz seront par nous receus maistres dudit nouveau mestier de saieteurs drappant, en paiant chascun xx solz tournoiz pour les droiz de la ville, ainsi que les maistres saieteurs, et prestant le serment en tel cas requis, et sy seront lesdits quatre premiers maistres par nous ordonnez et establiz pour esgardz d'icellui mestier pour trois mois seullement, et à ceste fin presteront le serment par devant nous.
+  cs: |-
+    Čtyři nejstarší přijatí mistři {maistres} sajetáři {saieteurs} z těch, kdo usilovali o zřízení řečeného nového řemesla {mestier}, a to ti, které jmenujeme a vybereme, budou povinni jako svůj mistrovský kus {chef-d'œuvre} nasnovat {ourdir}, navést na stav {mectre sus}, navléknout {entraire}, svázat {acouppler}[^1] a ve všech ohledech zhotovit serž nebo půlserž řečeného beauvaiského typu; ta bude po valchování a úpravě prohlédnuta a ohledána dvěma soukeníky {drappiers}, dvěma obchodníky s atlasem {satins} a třemi dalšími, které k tomu určíme, sajetáři nebo tkalci {tisserandz}. A bude-li podle jejich zprávy, kterou pod přísahou podají před námi, až kus přinesou do naší radnice {hostel commun}, shledána dobrou a dostačující jako mistrovský kus a odpovídající výše uvedené délce, šířce a počtu nití, přijmeme je za mistry řečeného nového řemesla soukenických sajetářů {saieteurs drappant}; každý z nich zaplatí jako poplatek {droiz} městu 20 tourských sou {solz tournoiz} stejně jako mistři sajetáři a složí přísahu v takovém případě předepsanou; a řečené čtyři první mistry ustanovíme a dosadíme za ohledače {esgardz} tohoto řemesla jen na tři měsíce a k tomu účelu před námi složí přísahu.
+- typ: odstavec
+  de: |-
+    Tous saieteurs, tisserandz et aultres qui vouldront parvenir à la maistrise dudit nouveau mestier sans faire aprentissage, seront tenus, en dedens lesdits trois mois, eulx présenter ausditz esgardz et faire de toutz poinctz, selon que dessus est dict, une sarge ou demie-sarge drappées en maison non suspecte, en la présence desditz esgardz, laquelle sera par eulx en aprez visitée et apportée en nostre hostel commun foullée et acoustrée, et si elle est trouvée bonne, léalle et bien assortie des longueur et largeur susdictes, seront receuz maistres d'icellui mestier, en paiant pareillz droictz à ladite ville, avec cinq solz à chascun desdits esgardz pour leur droict de visitation et vaccations.
+  cs: |-
+    Všichni sajetáři, tkalci a jiní, kdo budou chtít dosáhnout mistrovského práva {maistrise} v řečeném novém řemesle bez vyučení {aprentissage}, budou povinni během řečených tří měsíců se přihlásit u řečených ohledačů a ve všech ohledech, jak bylo výše řečeno, zhotovit soukennou serž nebo půlserž {sarge ou demie-sarge drappées} v domě, který není podezřelý,[^2] v přítomnosti řečených ohledačů; ti ji pak prohlédnou a přinesou valchovanou a upravenou do naší radnice, a bude-li shledána dobrou, poctivou a dobře sladěnou co do výše uvedené délky a šířky, budou přijati za mistry tohoto řemesla a zaplatí řečenému městu stejné poplatky a každému z řečených ohledačů pět sou {solz} jako poplatek za prohlídku {visitation} a odměnu za úkon {vaccations}.
+- typ: odstavec
+  de: |-
+    Lesditz trois mois passez, lesditz esgardz seront par nous renouvellez d'an en an, ainsy qu'il se faict des aultres mestiers d'icelle ville, saulf à accroistre ou
+  cs: |-
+    Po uplynutí řečených tří měsíců budeme řečené ohledače obnovovat rok co rok, jak se to děje u ostatních řemesel tohoto města, s výhradou, že můžeme zvýšit nebo
+poznamky:
+- n: 1
+  text: Jednotlivé úkony přípravy stavu – nasnovat osnovu (ourdir), navést ji na stav (mectre sus), navléknout nitě do nitěnek a paprsku (entraire, snad k entrer/enter) a svázat (acouppler, patrně navázání listů na podnože) – jsou přeloženy podle pravděpodobného smyslu; přesný technický význam „entraire“ a „acouppler“ není jistý.
+- n: 2
+  text: Maison non suspecte – dílna, u níž nehrozí podezření, že by uchazeči s prací pomáhal někdo jiný.

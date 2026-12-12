@@ -1,0 +1,75 @@
+id: '815'
+list: '815'
+strana: recto
+sken: 899
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ny ailleurs pellures ne laine de Rinch ou de moutons gras durant le temps qu'ilz seront audict estat de houppier, sur peine de privation dudict estat.
+  cs: |-
+    ani jinde pelure {pellures} ani vlnu z Rinch nebo z tučných skopců po dobu, kdy budou provozovat řečené řemeslo {estat} výrobců chomáčů {houppier}, pod trestem ztráty řečeného řemesla.
+- typ: odstavec
+  de: |-
+    23. Ne pourront encore iceulx maistres houppiers pigner pour qui que se soit icelles laynes de Rinch, de gras moutons ou pellures, en peine de soixante solz parisis d'amende.
+  cs: |-
+    23. Tito mistři výrobci chomáčů dále nesmějí pro kohokoli česat {pigner} tyto vlny z Rinch, z tučných skopců ani pelure, pod pokutou {amende} šedesáti pařížských sou {solz parisis}.
+- typ: odstavec
+  de: |-
+    24. Deffendons aussy à toutes personnes de mettre en vente aulcune botte de fil de saiette plus grande que de trois poix, sur peine de six solz parisis d'amende, la moitié à l'accusateur.
+  cs: |-
+    24. Zakazujeme také všem osobám vystavovat na prodej jakýkoli svazek {botte} sajetové příze {fil de saiette} větší než tři „poix“ {poix}[^1], pod pokutou šesti pařížských sou, z níž polovina připadne žalobci {accusateur}.
+- typ: odstavec
+  de: |-
+    25. Sy leurs deffendons d'exposer en vente aulcun fillé qu'il ne soit suivable et raisonnablement assorty et non meslé de divers sortes et grosseurs de fillé, sur peine d'estre couppez et mis en pièce et de dix solz parisis d'amende, la moictyé à l'accusateur.
+  cs: |-
+    25. Dále jim zakazujeme vystavovat na prodej jakoukoli přízi {fillé}, která by nebyla stejnoměrná, přiměřeně sladěná a nesmíšená z různých druhů a tlouštěk příze, pod trestem rozstříhání na kusy a pokutou deseti pařížských sou, z níž polovina připadne žalobci.
+- typ: odstavec
+  de: |-
+    26. Les pieulles et liens desdictes bottes de fillez seront de pareil fil que celluy de la botte, à peine de dix solz parisis d'amende vers l'accusateur.
+  cs: |-
+    26. Úvazky {pieulles}[^2] a vazy řečených svazků příze budou ze stejné příze jako příze svazku, pod pokutou deseti pařížských sou pro žalobce.
+- typ: odstavec
+  de: |-
+    27. Et sy aulcun fillé est trouvé fraiz et moicte pour fraulder le poix, il sera bruslé en plain marchié, et le vendeur condempnez en six solz parisis, moictié à l'accusateur.
+  cs: |-
+    27. A najde-li se nějaká příze čerstvá {fraiz} a vlhká, aby se ošidila váha, bude spálena veřejně na trhu a prodávající odsouzen k [pokutě] šesti pařížských sou, z níž polovina připadne žalobci.
+- typ: odstavec
+  de: |-
+    28. Un maistre saieteur pourra apprendre son mestier à ses enfans, en faisant mettre et anregistrer leurs noms aux registres de nostre hostel commun, pour dès lors entrer en l'estat d'apprentiz, sans pour ce payer aulcun droict à la ville ny aux esgardz, et néantmoingtz avecq sesdictz enfans pourra encores avoir un apprentiz estranger.
+  cs: |-
+    28. Mistr sajetář {maistre saieteur} smí učit své řemeslo {mestier} své děti, dá-li jejich jména zanést a zapsat do rejstříků {registres} naší radnice {hostel commun}, aby tím okamžikem vstoupily do stavu učňů {apprentiz}, aniž by za to platil jakýkoli poplatek {droict} městu nebo ohledačům {esgardz}; a vedle svých řečených dětí smí mít ještě jednoho cizího učně.
+- typ: odstavec
+  de: |-
+    29. Faisons aussy deffence à tous les maistres saieteurs d'icelle ville de tenir et avoir en leurs maisons et ouvroirs plus d'une estille pour y faire sarge, en peine de soixante solz parisis d'amende, ung tiers à l'accusateur.
+  cs: |-
+    29. Zakazujeme také všem mistrům sajetářům tohoto města držet a mít ve svých domech a dílnách {ouvroirs} více než jeden tkalcovský stav {estille} na výrobu serže {sarge}, pod pokutou šedesáti pařížských sou, z níž třetina připadne žalobci.
+- typ: odstavec
+  de: |-
+    Et sur pareille peine leurs deffendons de bailler les ungs aux autres à faire lesdictes sarges en maison les ungs des aultres.
+  cs: |-
+    A pod stejným trestem jim zakazujeme, aby si navzájem zadávali výrobu řečených serží jeden v domě druhého.
+- typ: odstavec
+  de: |-
+    Et pour obvier aux fraudes qui se poeuvent commettre en ce regard, nous ordonnons que les saieteurs qui ont estilles ouvrans desdictes sarges seront tenuz achepter le fillé qu'ils mettront en œuvre et faire la vente desdictes sarges ès maisons des marchands eulx-mesmes en personne ou y envoier leurs femmes et non aultres, en peine de quarante solz parisis d'amende.
+  cs: |-
+    A abychom zamezili podvodům, které se v tom mohou páchat, nařizujeme, že sajetáři {saieteurs}, kteří mají stavy pracující na řečených seržích, jsou povinni sami kupovat přízi, kterou zpracují, a prodávat řečené serže v domech obchodníků sami osobně, nebo tam posílat své manželky, a nikoho jiného, pod pokutou čtyřiceti pařížských sou.
+- typ: odstavec
+  de: |-
+    Publié à son de trompe, cry publicq, par les carfours et lieux accoustumez à faire criz et proclamations en ladicte ville d'Amyens et au marchié au fillé d'icelle ville, icelluy séant, le vendredy diseptiesme jour d'apvril mil vᶜ soixante et treize.
+  cs: |-
+    Vyhlášeno za zvuku trubky a veřejným provoláním na křižovatkách a místech obvyklých pro vyvolávání a vyhlášky v řečeném městě Amiens a na trhu s přízí {marchié au fillé} tohoto města v době jeho konání, v pátek 17. dne měsíce dubna 1573.
+- typ: odstavec
+  de: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux chartes coté Q 1, fol. 123 rº à 125 vº.
+  cs: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux chartes coté Q 1, fol. 123 rº à 125 vº.
+poznamky:
+- n: 1
+  text: |-
+    Poix (poids) – váhová jednotka, podle níž se prodávala sajetová příze na amienském trhu; její hodnotu edice neuvádí.
+- n: 2
+  text: |-
+    Pieulles – nejasné slovo; patrně poutka nebo přívazky, jimiž se svazek příze (botte) svazoval, vedle vazů (liens). Nařízení žádá, aby byly ze stejné příze jako svazek, aby se jimi neošizovala váha.

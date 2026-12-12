@@ -1,0 +1,117 @@
+# Knižní výjimky glosáře – Ordonnances des rois de France, sv. XV (Pastoret 1811), listiny Ludvíka XI. 1461–1462.
+# Přepisy sdílených hesel platí jen pro tuto knihu (viz nastroje/glosar_io.py, vrstva 3).
+hesla:
+- id: kabatecnik
+  cs: kabátcář
+  hledat:
+  - \bkabátcář\w*
+  pozn: |-
+    Pourpointier – řemeslník šijící kabátce (pourpoints); v Troyes 1400 v jednom cechu se šiči a jupkaři.
+- id: prisezni
+  tvary:
+  - juré
+  - jurez
+  - jurés
+  - maistres jurez
+  - maistre juré
+  - jurez et gardes
+  nahradit_tvary: true
+- id: strazce
+  tvary:
+  - garde
+  - gardes
+  - gardes du mestier
+- id: lieutenant
+  vynechat: true
+- id: zastupce
+  tvary:
+  - lieutenant
+  - lieutenans
+  - lieuxtenans
+  - lieuxtenant
+  - lieutenant général
+- id: prevot-pariz
+  tvary:
+  - prévost de Paris
+  - prevost de Paris
+  - prévôt de Paris
+  nahradit_tvary: true
+- id: prevot
+  tvary:
+  - prévost
+  - prevost
+  - prévôt
+- id: oblek
+  vynechat: true
+- id: odev
+  tvary:
+  - habit
+  - habits
+  - habitz
+  - vestemens
+- id: sukne
+  vynechat: true
+- id: delnik
+  cs: řemeslník
+  hledat:
+  - \břemeslní\w*
+- id: galanternik
+  cs: kramář
+  hledat:
+  - \bkramář\w*
+  tvary:
+  - mercier
+  - merciers
+  - marchans merciers
+  - marchands merciers
+  - marchant mercier
+  - Merciers
+  nahradit_tvary: true
+  pozn: |-
+    Mercier – pařížský kramář, obchodník s hedvábím, suknem, prýmky a drobným zbožím (viz lespinasse-1892).
+- id: kramarstvi
+  tvary:
+  - mercerie
+  - marchandise de mercerie
+- id: pacholek
+  tvary:
+  - garçon
+  - garçons
+  - gargon
+  - gargons
+- id: pairove
+  cs: pairové (městská rada)
+  kategorie: osoby
+  tvary:
+  - pers
+  pozn: |-
+    Pers – pairové, členové městské rady v La Rochelle (vedle starosty, konšelů a radních), podle vzoru Établissements de Rouen.
+- id: bratrstvo
+  tvary:
+  - charité
+  - charité du Saint-Sacrement
+- id: pruh-vada
+  cs: pruh (vada tkaní)
+  kategorie: remeslo
+  tvary:
+  - barre
+  - barres
+  - demi-barre
+  - demy-barre
+  pozn: |-
+    Barre – příčný pruh v sukně vzniklý nestejným přiražením útku nebo jinou přízí; v Montivilliers trestán pokutou.
+- id: jupka
+  tvary:
+  - gippon
+  - gipon
+  - jupon
+  - jupons
+  - jupo
+  nahradit_tvary: true
+- id: koudel
+  tvary:
+  - borre
+- id: kus-odevu
+  cs: oděvy (garnemens)
+  hledat:
+  - \boděv\w*

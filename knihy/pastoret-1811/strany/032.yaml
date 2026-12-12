@@ -1,0 +1,56 @@
+id: '032'
+list: '032'
+strana: verso
+sken: 117
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    chacune foiz dix livres tournois d'amende à nous, et si perdra le mestier ung an et ung jour.
+  cs: |-
+    každý případ nám pokutu {amende} deset tourských liber {livres tournois} a navíc přijde na rok a den o řemeslo {mestier}.
+- typ: odstavec
+  de: |-
+    (10) Item. Par-dessus toutes ces choses dessus declarées, sont et seront certaines personnes jurées sur la garde des mestiers de tisserans, foulons, tainturiers et drapiers qui doivent aler par les ouvreurs tant de nostreditte ville et troys parroisses, comme de tout nostre viconté et ressort de Monstiervillier, pour veoir et visiter les draps et ouvrages qui y seront faiz et appareillez; et se faultes y sont trouvées tant en mauvaises taintures que autrement, les draps doivent estre arrestez tant que la defaulte soit reparée, et l'amende à nous faite arbitrairement.
+  cs: |-
+    (10) Item. Nad všechny tyto výše vyložené věci jsou a budou ustanoveny jisté přísežné osoby {personnes jurées} k dohledu nad řemesly tkalců {tisserans}, valchářů {foulons}, barvířů {tainturiers} a soukeníků {drapiers}; ty mají obcházet dílny {ouvreurs}[^1] jak v našem uvedeném městě a třech farnostech, tak v celém našem vikomtství {viconté} a soudním obvodu {ressort} Montivilliers, aby prohlížely a ohledávaly sukna {draps} a výrobky, které se tam budou zhotovovat a upravovat {appareillez}. A najdou-li se na nich vady, ať ve špatném barvení {taintures}, nebo jinak, mají být sukna zadržena, dokud vada nebude napravena, a pokuta nám bude uložena podle uvážení {arbitrairement}.
+- typ: odstavec
+  de: |-
+    (11) Item. A esté accoustumé aux ouvriers et manuvriers des mestiers de laditte draperie entrer et yssir en euvre pour besongner à certaines heures cortes et raisonnables, sans ce que nuls de leur auctorité puissent ou doivent transgresser la maniere et usance accoustumée.
+  cs: |-
+    (11) Item. Bývá zvykem, že řemeslníci {ouvriers} a nádeníci {manuvriers} řemesel uvedeného soukenictví {draperie} nastupují do práce a odcházejí z ní v jisté, pevně stanovené[^2] a rozumné hodiny, aniž by kdokoli z nich mohl nebo směl o své vůli porušovat obvyklý způsob a zvyklost.
+- typ: odstavec
+  de: |-
+    Et sur toutes les choses dessusdites et declairées, et en toutes les deppendances de laditte draperie, ont lesdits bourgois, marchans drapiers, commun et habitans, accoustumé estre gardez et gouvernez, et les defaillans corrigez et puniz par nostredit viconte de Monstiervillier ou son lieutenant, par le rapport des jurez ainsi ordonnez, desquelles ilz ont tousjours joy et usé paisiblement, de tel et si long temps qu'il peut et doit souffire pour bonne saisine et possession acquerir; en nous humblement requerant que, actendu que tous les habitans en nostreditte ville ont eu le temps passé et ont encores à present lesdites ordonnances agreables, et que icelles sont bonnes, louables, raisonnables et profitables, et aussi que de ce ont joy comme dit est, nous leur vueillons icelles ordonnances et coustumes octroyer et confermer: savoir faisons que nous, eue sur ce consideracion, et que lesdites coustumes sont au bien et profit publicque de la draperie dudit lieu de Monstiervillier, dont il est renommée par tout nostre royaume et en divers pays, et aussi de toute la chose publicque, icelles coustumes et ordonnances avons ausdits suppliants confermées, approuvées et octroyées, confermons, approuvons et octroyons de grace especial par ces presentes, et les voulons et ordonnons estre tenues et gardées sans enfraindre, pourveu que lesdits suppliants ou la plus grant saine partie d'iceulx se consente à ce, et aussi à ce que par eulx en ait esté d'ancienneté joy et usé le temps passé, ainsi que dit est. Si donnons en mandement à nos amez et féaulx les bailliz de Caux et viconte dudit lieu de Monstiervillier, et à tous noz autres justiciers et officiers qu'il appartendra ou à leurs lieuxtenans presens et advenir, et à chacun d'eulx comme à luy appartendra, que de nostre presente confirmacion, approbacion et octroy facent lesdits supplians joyr et user plainement et paisiblement, en contraignant à ce tous ceulx qu'il appartendra par toutes voies deues. En tesmoing de ce, nous avons fait mectre nostre seel à cesdittes presentes.
+  cs: |-
+    Ve všech výše uvedených a vyložených věcech a ve všem, co k uvedenému soukenictví náleží, byli řečení měšťané, kupci soukeníci {marchans drapiers}, obec {commun} a obyvatelé zvyklí být chráněni a spravováni a provinilci napravováni a trestáni naším řečeným vikomtem {viconte} v Montivilliers nebo jeho zástupcem {lieutenant} na základě hlášení takto ustanovených přísežných {jurez}; těchto [nařízení] vždy pokojně požívali a užívali, a to po tak dlouhou dobu, že to může a má stačit k nabytí řádné držby a vlastnictví {saisine et possession}. Pokorně nás žádali, abychom jim tato nařízení {ordonnances} a obyčeje ráčili udělit a potvrdit, vzhledem k tomu, že je všichni obyvatelé našeho uvedeného města v minulosti měli a dosud mají za milá, že jsou dobrá, chvályhodná, rozumná a prospěšná a že jich, jak bylo řečeno, užívali. Oznamujeme tedy, že jsme po uvážení té věci, a protože tyto obyčeje slouží obecnému blahu a prospěchu soukenictví v řečeném Montivilliers, jímž je [to místo] proslulé po celém našem království i v různých zemích, a také celému obecnému dobru {chose publicque}, tyto obyčeje a nařízení řečeným prosebníkům {suppliants} potvrdili, schválili a udělili a touto listinou ze zvláštní milosti potvrzujeme, schvalujeme a udělujeme a chceme a nařizujeme, aby byly drženy a zachovávány bez porušení – za předpokladu, že s tím řečení prosebníci nebo jejich větší a rozumnější část souhlasí a že jich, jak bylo řečeno, od starodávna užívali. Přikazujeme proto našim milým a věrným baillimu {bailliz} v Caux a vikomtovi řečeného Montivilliers a všem našim ostatním soudním {justiciers} i jiným úředníkům {officiers}, jichž se to týká, nebo jejich zástupcům {lieuxtenans}, nynějším i budoucím, a každému z nich, jak mu přísluší, aby řečeným prosebníkům dali plně a pokojně požívat a užívat tohoto našeho potvrzení, schválení a udělení a aby k tomu všemi náležitými prostředky přidržovali každého, koho se to týká. Na svědectví toho jsme dali k této listině připojit svou pečeť {seel}.
+- typ: odstavec
+  de: |-
+    Donné à Poitiers, le XII.ᵉ jour de Mars, l'an de grace mil IIII.ᶜ trente-cinq, et de nostre regne le XIIII.ᵉ
+  cs: |-
+    Dáno v Poitiers 12. dne března léta Páně 1435, našeho kralování 14.[^3]
+- typ: odstavec
+  de: 'Ainsi signé: Par le Roy en son conseil, BUDÉ.'
+  cs: 'Takto podepsáno: Z rozkazu krále, v jeho radě, BUDÉ.'
+- typ: nadpis
+  uroven: 3
+  de: Suite des Lettres de Louis XI.
+  cs: Pokračování listiny Ludvíka XI.
+- typ: odstavec
+  de: |-
+    Lesquelz exposans nous aient humblement fait supplier et requerir que, pour la continuation et entretenement de laditte draperie qui est de grant renommée, nous leur vueillons icelles ordonnances confermer et approuver; pourquoy nous voulans entretenir les faiz de noz predecesseurs, et eschever aux fraudes qui en icelle draperie pourroient estre commises ou prejudice de la chose publique, avons icelles ordonnances dessus transcriptes approuvées,
+  cs: |-
+    Tito předkladatelé {exposans} nás dali pokorně prosit a žádat, abychom jim pro zachování a udržení uvedeného soukenictví, které má velký věhlas, ráčili tato nařízení potvrdit a schválit. Proto jsme my, chtějíce zachovávat činy svých předchůdců a předejít podvodům, které by se v tomto soukenictví mohly páchat na újmu obecného dobra, tato výše opsaná nařízení schválili,
+poznamky:
+- n: 1
+  text: |-
+    *Ouvreurs* – tvar tisku pro *ouvrouers* (dílny).
+- n: 2
+  text: |-
+    Tisk má „heures cortes“; nejspíš jde o *certes* (pevně stanovené, jisté), méně pravděpodobně o *courtes* (krátké).
+- n: 3
+  text: |-
+    Karel VII. kraloval od října 1422; jeho 14. rok vlády běžel od října 1435 do října 1436. Datum „12. března 1435“
+    je tedy počítáno podle velikonočního stylu a odpovídá 12. březnu 1436 n. st. (viz [[030|s. 30]]).

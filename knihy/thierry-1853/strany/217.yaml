@@ -1,0 +1,71 @@
+id: '217'
+list: '217'
+strana: recto
+sken: 301
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    selon iceulx eulz gouverner ainsy qu'il appartenroit par raison, requérans que ce voulsisions faire, et leur consentir et accorder ladicte ordonnance et statut, ainsy et par la fourme et manière que ilz le nous avoient baillié et présenté en nostredit eschevinage en ung foeullet de papier; savoir faisons que, eu sur ce advis et conseil à meure délibéracion en nostre eschevinage, nous aux dessus nommez cauchetiers avons accordé et accordons ceste présente ordonnance et statut, sur le fait dudit chierge, ainsy et par la manière que cy-dessus est déclairié, jusques en nostre voulenté et rappel.
+  cs: |-
+    se podle nich mohli řídit, jak by se slušelo a patřilo; a žádali, abychom tak učinili a svolili a udělili jim uvedené nařízení {ordonnance} a stanovu {statut} v té podobě a tím způsobem, jak nám je podali a předložili v našem uvedeném konšelstvu {eschevinage} na listu papíru. Oznamujeme, že jsme po poradě a zralé úvaze o tom v našem konšelstvu výše jmenovaným nohavičkářům {cauchetiers} udělili a udělujeme toto nařízení a stanovu o věci uvedené svíce {chierge}, tak a tím způsobem, jak je výše vyloženo, podle naší vůle a do našeho odvolání.
+- typ: odstavec
+  de: |-
+    1. Et primes que tous ceulx qui seront nommez maistres dudit cierge par lesdits eswars et la plus grant et saine partie desdits cauchetiers soient tenus d'estre maistre dudit cierge sans le povoir reffuser, lorsque l'en leur affulera le chappel, ainsy qu'il est acoustumé faire de tout temps, soit qu'ilz soient à le messe le journée que ce se fera, à leurs maisons ou ailleurs.
+  cs: |-
+    1. A předně, aby všichni, které uvedení ohledači {eswars} a větší a rozumnější část uvedených nohavičkářů jmenují mistry uvedené svíce {maistres dudit cierge}, byli povinni být mistrem této svíce a nesměli to odmítnout, jakmile jim bude nasazen věnec {chappel}[^1], jak je odedávna zvykem, ať už budou v den, kdy se to stane, na mši, ve svých domech, nebo jinde.
+- typ: odstavec
+  de: |-
+    2. Item, qu'ilz puissent et porront asseoir et coeuillir chacun an sur tous les cauchetiers et aultres, qui vouldront avoir et eulx aidier du drap desdis cauchetiers, tout ce que ledit cierge coustera à entretenir.
+  cs: |-
+    2. Item, aby mohli a směli každoročně rozvrhnout a vybrat od všech nohavičkářů a jiných, kdo budou chtít mít a užívat pohřební sukno {drap} uvedených nohavičkářů, vše, co bude stát údržba uvedené svíce.
+- typ: odstavec
+  de: |-
+    3. Item, que tous varlés gaignant argens, soit à douzaine ou autrement, qui seront trouvez cousans par le varlet dudit mestier ou maistres, le nuit du Saint-Sacrement, quant icellui varlet portera à chacun maistre une vergue pour le demain acompaignier ledit chierge à procession, seront tenu de paier chacun xiiᵈ, et ou cas qu'ilz seroient reffusans de ce faire, que leurs maistres où ilz ouvreroient les leur puissent déduire et rabatre sur ce qu'ilz leur bailleront à ouvrer en dedans demy-an en suivant ledit jour du Sacrement; et aussy lesdis varlés seront constrains à porter ledit chierge à pourcession autour de ladicte ville ledit jour du Sacrement.
+  cs: |-
+    3. Item, aby všichni pacholci {varlés}, kteří pracují za peníze, ať od tuctu {à douzaine}[^2], nebo jinak, a které sluha řemesla {varlet dudit mestier}[^3] nebo mistři {maistres} přistihnou při šití v předvečer Božího těla {Saint-Sacrement}, když tento sluha ponese každému mistrovi prut {vergue}[^4], aby nazítří doprovázel uvedenou svíci v procesí, byli povinni zaplatit každý 12 denárů; a kdyby to odmítli, aby jim to jejich mistři, u nichž pracují, mohli srazit a odečíst z toho, co jim dají za práci během půl roku po uvedeném dni Božího těla. A rovněž budou uvedení pacholci povinni nést uvedenou svíci v procesí kolem uvedeného města v uvedený den Božího těla.
+- typ: odstavec
+  de: |-
+    4. Item, que doresenavant nulz maistres dudit mestier ne [puist] recevoir nulz apprentis, que premièrement iceulx apprentis ne paient et soient tenus de paier pour l'entreténement dudit chierge deux solz, et s'ilz en estoient reffusans, lesdis maistres seront tenus de le paier en tant qu'ilz leur donront à ouvrer.
+  cs: |-
+    4. Item, aby napříště žádný mistr uvedeného řemesla {mestier} [nesměl][^5] přijmout žádného učně {apprentis}, dokud tito učni nejprve nezaplatí a nebudou povinni zaplatit na údržbu uvedené svíce dvě sou {solz}; a kdyby to odmítli, budou to povinni zaplatit uvedení mistři, pokud jim budou dávat práci.
+- typ: odstavec
+  de: |-
+    5. Item et avec ce, que tous ceulx qui passeront et seront receu à maistre d'icellui mestier seront tenus de paier deux solz au prouffit dudit chierge, pour l'entreténement d'icellui, avec les autres drois accoustumez ad ce.
+  cs: |-
+    5. Item a k tomu, aby všichni, kdo složí [zkoušku] a budou přijati za mistra tohoto řemesla, byli povinni zaplatit dvě sou ve prospěch uvedené svíce na její údržbu, spolu s ostatními poplatky {drois}, které jsou k tomu obvyklé.
+- typ: odstavec
+  de: |-
+    6. Item, que tous ceulx qui seront semons par le varlet dudit mestier, pour estre aux honneurs d'aucuns maistres ou varlés, ayant fait et paié les drois dessusditz, seront tenus eulx ou leurs femmes aler et estre jusques aprez l'offrande, à paine de iiiᵈ à applicquier au prouffit dudit cierge.
+  cs: |-
+    6. Item, aby všichni, které sluha řemesla obešle {semons}, aby byli přítomni poctám {honneurs}[^6] některého mistra nebo pacholka, který vykonal a zaplatil výše uvedené poplatky, byli povinni jít, oni sami nebo jejich ženy, a zůstat až po obětování {offrande}, pod pokutou 3 denárů, která připadne ve prospěch uvedené svíce.
+- typ: odstavec
+  de: |-
+    7. Item, que de toutes ces choses lesdiz eswars porront faire par l'un de noz
+  cs: |-
+    7. Item, aby ve všech těchto věcech mohli uvedení ohledači prostřednictvím některého z našich
+poznamky:
+- n: 1
+  text: |-
+    *Affuler le chappel* – nasadit věnec (*chapel*, věnec z květin nebo listí); takto se o slavnosti řemesla
+    vyhlašoval nový mistr svíce, tj. správce bratrské svíce na příští rok.
+- n: 2
+  text: |-
+    *À douzaine* – za úkolovou mzdu placenou od tuctu (kusů), na rozdíl od mzdy denní.
+- n: 3
+  text: |-
+    *Le varlet dudit mestier* – sluha řemesla, placený sluha (posel) bratrstva, který obsílal mistry a členy
+    k procesím, svatbám a pohřbům (viz čl. 6); odlišuje se od pacholků (tovaryšů) pracujících u mistrů.
+- n: 4
+  text: |-
+    *Vergue* (verge) – prut, hůlka; zřejmě znamení obeslání k procesí, s nímž mistr nazítří doprovázel svíci.
+    Přesný význam není jistý.
+- n: 5
+  text: |-
+    Slovo *puist* (smí) doplnil editor v hranatých závorkách; překlad je ponechává rovněž v závorkách.
+- n: 6
+  text: |-
+    *Honneurs* – čestná účast na slavnostech spolučlenů, tj. na svatbách a pohřbech (srov. komentář editora
+    na [[216|s. 216]] a čl. 15 stanov postřihačů na [[282|s. 282]]).

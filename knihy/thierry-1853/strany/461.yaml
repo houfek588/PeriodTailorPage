@@ -1,0 +1,56 @@
+id: '461'
+list: '461'
+strana: recto
+sken: 545
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    5. Item, et lequel chief-d'œuvre sera tel que de faire ung drap foullé au piet et de tous poins avec douze cardons noeufz, le tout bien et souffissamment fait, pour passer maistre, et que pour ce faire il aura toutes les extencilles servans et appartenans audit mestier.
+  cs: |-
+    5. Item, tento mistrovský kus {chief-d'œuvre} bude spočívat v tom, že [uchazeč] zhotoví sukno {drap} valchované nohama {foullé au piet} a ve všech bodech hotové, [vyčesané] dvanácti novými štětkami {cardons}[^1], vše dobře a dostatečně provedené, aby se mohl stát mistrem {maistre}; a k tomu bude mít veškeré náčiní {extencilles} potřebné a příslušející k tomuto řemeslu {mestier}.
+- typ: odstavec
+  de: |-
+    6. Item, que cellui qui aura fait ledit chief-d'œuvre sera tenu en faire la visitacion par les maistres eswars dudit mestier, de le apporter en leur halle et de faire évocquier par le varlet dudit mestier tous les eswars anciens et nouveaulx, ausquelz, pour ladicte visitacion et pour leurs paines et travaulx qu'ilz avoient peu avoir à cause dudit chief-d'œuvre en pluiseurs manières, leur sera tenu paier ung escu d'or ou trente-cincq solz pour ledit escu.
+  cs: |-
+    6. Item, ten, kdo mistrovský kus zhotoví, je povinen dát jej prohlédnout {visitacion} mistrům ohledačům {maistres eswars} řemesla, přinést jej do jejich tržnice {halle} a dát sluhou řemesla {varlet dudit mestier}[^2] svolat všechny staré i nové ohledače; těm je povinen za tuto prohlídku a za námahu a práci, kterou mohli mít s mistrovským kusem rozličným způsobem, zaplatit jeden zlatý écu {escu d'or} nebo třicet pět sou {solz} za uvedený écu.
+- typ: odstavec
+  de: |-
+    7. Item, et se par ladicte visitacion il est trouvé par lesdicts eswars ledit chief-d'œuvre estre souffissant et tel que pour devoir passer pour maistre, lesdis eswars seront tenus de le acompaignier en l'ostel de ladicte ville, pour illec faire rapport par iceulx eswars de ce qu'ilz auront trouvé dudit chief-d'œuvre, ausquels maistres eswars et à tous les autres maistres dudict mestier sera paié pour celluy qui sera receu et passé maistre, pour en ouvrer comme les aultres, la somme de cent solz, pour eulx récréer ensamble et pour toutes choses quelzconcques que on pourroit à ceste cause demander audit compaignon passant maistre; et au regard des filz des maistres qui voulront faire chief-d'œuvre en le manière que dessus, ilz ne seront tenus paier, pour les droix desdis eswars et pour passer comme les autres maistres, que ung escu d'or dudis pris de trente-cincq solz, avec le salaire du paraige du drap sur lequel il aura passé comme dit est.
+  cs: |-
+    7. Item, shledají-li ohledači při této prohlídce, že je mistrovský kus dostatečný a takový, aby [uchazeč] mohl být přijat za mistra, jsou povinni doprovodit ho na radnici {ostel de ladicte ville}, aby tam podali zprávu o tom, jak mistrovský kus shledali. Těmto mistrům ohledačům a všem ostatním mistrům řemesla zaplatí ten, kdo bude přijat a stane se mistrem, aby mohl v řemesle pracovat jako ostatní, částku sto sou, aby se společně pobavili, a za všechny jakékoli věci, které by se z toho důvodu mohly od tohoto tovaryše {compaignon}, jenž se stává mistrem, žádat. Pokud jde o syny mistrů, kteří budou chtít zhotovit mistrovský kus výše uvedeným způsobem, nejsou povinni platit za poplatky {droix} ohledačům a za přijetí jako ostatní mistři nic víc než jeden zlatý écu v uvedené ceně třiceti pěti sou, spolu se mzdou za úpravu {paraige} sukna, na němž byli přijati, jak bylo řečeno.
+- typ: odstavec
+  de: |-
+    8. Item, que nulz desdis maistres ne porra mectre quelque drap au molin, dont il aura marchandise aux marchans, de le fouller au piet, sans évocquier à ce faire ledit marchant et les maistres eswars dudit mestier, sur peine de escheoir en admende de quarante solz, à applicquier moictié à ladicte ville et l'autre ausdis eswars.
+  cs: |-
+    8. Item, nikdo z mistrů nesmí dát do mlýna {molin}[^3] žádné sukno, o němž se s kupci {marchans} dohodl, že je bude valchovat nohama, aniž k tomu přivolá onoho kupce a mistry ohledače řemesla, pod pokutou {admende} čtyřiceti sou, z níž polovina připadne městu a druhá ohledačům.
+- typ: odstavec
+  de: |-
+    9. Item, et pour ce que pluiseurs compaignons valletz dudit mestier aiant fait leurs apprentissages se efforchoient et pourroient efforchier mectre en leurs ouvroirs perces, fauldes et waissel, pour enseignier qu'ilz sont maistres, il sera et avons interdit auxdis compaignons et valletz qu'ilz ne se ingèrent plus de mectre lesdictes perches, faudes et wassel oudit ouvroir, sur peine de escheoir, par celluy qui fera le contraire, en amende chacun et pour chacune fois de vingtz solz, à applicquier moictié à ladicte ville et l'autre moictié ausdis eswars anciens et nouveaulx dudit mestier.
+  cs: |-
+    9. Item, protože se mnozí tovaryši-pacholci {compaignons valletz} tohoto řemesla, kteří se vyučili {apprentissages}, snažili a mohli by se snažit vystavovat ve svých dílnách {ouvroirs} tyče {perces}, skládací stoly {fauldes} a nádoby {waissel}[^4], aby dávali najevo, že jsou mistry, bude zakázáno a zakázali jsme těmto tovaryšům a pacholkům, aby se nadále odvažovali dávat takové tyče, stoly a nádoby do své dílny; kdo bude jednat proti tomu, propadne pokaždé pokutě {amende} dvaceti sou, z níž polovina připadne městu a druhá polovina starým i novým ohledačům řemesla.
+- typ: odstavec
+  de: |-
+    10. Item, pareillement avons prohibbé et deffendu à tous les maistres dudit mestier de prendre en leur maison ung varlet aiant maistre, après la cloche
+  cs: |-
+    10. Item, rovněž jsme zakázali a zapověděli všem mistrům tohoto řemesla brát do svého domu pacholka {varlet}, který má [jiného] mistra, poté co
+poznamky:
+- n: 1
+  text: |-
+    Cardons – soukenické štětky (suché plodenství štětky soukenické, Dipsacus sativus), jimiž úpravci vyčesávali na
+    sukně vlas před postřihováním; dvanáct nových štětek udává rozsah úpravy mistrovského kusu.
+- n: 2
+  text: |-
+    Varlet dudit mestier – sluha řemesla, placený sluha bratrstva (posel), který svolával ohledače a mistry
+    a obstarával pohřební sukno a pochodně při svatbách a pohřbech (srov. čl. 12 a 13 na [[462|s. 462]]).
+- n: 3
+  text: |-
+    Molin – valcha, mlýn s valchovními stoupami poháněnými vodou. Valchování nohama (au piet) bylo šetrnější
+    a dražší; zakazuje se tedy objednané sukno potají valchovat ve mlýně.
+- n: 4
+  text: |-
+    Perces (perches) – tyče, přes které úpravci přehazovali sukno při vyčesávání vlasu štětkami; fauldes (faudes)
+    – význam nejistý, snad stoly či lavice ke skládání sukna; waissel (wassel) – nádoby (kádě) k vlhčení sukna.
+    Šlo o náčiní, jehož vystavení v dílně dávalo najevo samostatnou mistrovskou živnost; editor v úvodu mluví
+    jen o „perches et d'autres objets“.

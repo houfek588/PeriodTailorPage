@@ -1,0 +1,46 @@
+id: '545'
+list: '545'
+strana: recto
+sken: 629
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    6. Item, et quant aux satins, saies et aultres marchandises, qui ne seront trouvez bons, d'estoffe sayable et raisonnable et de longueur et largeur compectente, seront justicié par lesdicts eswars en enssuivant leursdictes ordonnances en la manière acoustumée; et seront tenus tous lesdicts conreur, taincturiers et callendreurs de doresnavant ployer et mectre tous lesdis satins et aultre marchandise dudict mestier, qui ne poeuvent ne doivent porter sceau à cause de la faulte qui y est commise, à différence dudict bon ouvraige, de les ploier et mectre en la sorte et façon des bons, exepté que ausdicts satins et marchandises non léalle, justicié et qui ne poeut porter seaux, elle sera fandée à ployer, en telle façon qu'il y aura de douze à treize ploys pour le moins et deux ploys de rappeconnière et non plus, qui fera différence du ploye donné audict bon ouvraige, pour donner congnoissance aux marchans quy les achèteront de la faulte quy y poeult estre et quy les puissent visiter et veoir tout au long, se bon leur semble, pour les achetter à tel pris que bon leur semblera, sur pareille paine et amende, à applicquer comme dessus.
+  cs: |-
+    6. Item, pokud jde o atlasy {satins}, saie {saies} a jiné zboží {marchandises}, které nebudou shledány dobrými, z náležité {sayable}[^1] a přiměřené látky {estoffe} a náležité délky a šíře, budou uvedenými ohledači {eswars} potrestány {justicié} podle jejich uvedených nařízení {ordonnances} obvyklým způsobem; a všichni uvedení apretéři {conreur}, barvíři {taincturiers} a kalandráři {callendreurs} budou povinni napříště skládat a ukládat všechny uvedené atlasy a jiné zboží uvedeného řemesla {mestier}, které nemohou a nesmějí nést pečeť {sceau} pro chybu, jíž se na nich někdo dopustil, odlišně od uvedeného dobrého zboží {ouvraige}: [smějí] je skládat a ukládat stejně jako dobré, s tou výjimkou, že nepoctivé a potrestané atlasy a zboží, které nesmí nést pečeť, se budou skládat {fandée à ployer}[^2] tak, aby měly nejméně dvanáct až třináct skladů {ploys} a dva sklady rappeconnière {rappeconnière}[^3] a ne víc. Tím se budou lišit od skladu, který se dává uvedenému dobrému zboží, aby se kupci, kteří je budou kupovat, dozvěděli o chybě, která na nich může být, a mohli si je, uznají-li za dobré, prohlédnout a obhlédnout po celé délce a koupit je za takovou cenu, jakou uznají za dobrou; pod stejným trestem a pokutou {amende}, jež se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    7. Item, et au moien qu'il advient souvent que les calendreurs desdis satins et ouvraige de saieterie en les calendrant effacent souvent les armes de ladite ville que porte ledict sceau mis ausdicts ouvrages, par quoy la congnoissance du lieu où ilz ait esté faiz en est osté ausdis marchans qui les achettent, est ordonné que iceulx calendreurs gardent tellement lesdicts sceaulx en calendrant icelles pièces d'oeuvre que iceulx sceaulx demeurent entiers et l'impression des armes d'icelle ville congnue sans rompture, et qu'ilz ne puissent ploier lesdicts ouvraiges en ploy de marchant, comme dit est, qu'il ne ait et porte ledict sceau entier, affin de oster toutes suspicions et questions qui à ceste cause en porroient advenir, sur peine de deux solz parisis d'amende, à applicquer à la confrairie dudict mestier; et s'il advenoit que par meschief ledicts calendreurs ou leurs gens et serviteurs effacessent lesdicts sceaulx, ilz seront quictes de ladicte amende, en rapportant sur halles lesdicts satins en la main desdicts eswars, pour par eulx ledict seau estre resfait et de nouveau apposé ausdis satins, en paiant ledict sceau, qui monte à ung denier seullement.
+  cs: |-
+    7. Item, protože se často stává, že kalandráři {calendreurs} uvedených atlasů a sajetářského zboží {ouvraige de saieterie} při kalandrování často setřou znak {armes} uvedeného města, který nese uvedená pečeť přiložená k uvedenému zboží, takže kupci, kteří je kupují, nemohou poznat, kde bylo vyrobeno, nařizuje se, aby tito kalandráři při kalandrování těchto kusů díla dávali na uvedené pečeti {sceaulx} takový pozor, aby zůstaly celé a otisk znaku tohoto města zůstal poznatelný a neporušený, a aby nesměli skládat uvedené zboží kupeckým skladem {ploy de marchant}, jak bylo řečeno, pokud nemá a nenese uvedenou pečeť celou; to proto, aby se odstranila všechna podezření a spory, které by z toho mohly vzniknout, pod pokutou dvou pařížských sou {solz parisis}, jež připadne bratrstvu {confrairie} uvedeného řemesla. A kdyby se stalo, že uvedení kalandráři nebo jejich lidé a služebníci {serviteurs} uvedené pečeti nešťastnou náhodou setřou, budou té pokuty prosti, donesou-li uvedené atlasy zpět do tržnice {halles} do rukou uvedených ohledačů, aby jimi byla pečeť obnovena a znovu k uvedeným atlasům přiložena, a zaplatí-li za uvedenou pečeť, což činí jen jeden denár {denier}.
+- typ: odstavec
+  de: |-
+    8. Item, que nulz foullons de saies et satins ne porront fouller que trois saies ou six satins à une fois et pour ce faire éstre l'un deuxième (?), et mectre sur lesdites trois sayes ou six satins ung pot de gamel, qui est fleur d'avaine, sur peine de vingt solz parisis d'amende, à applicquer : moictié à ladicte ville, cincq solz à ladicte confrairie et les aultres cincq solz aux eswars des laynes foullées et fillez.
+  cs: |-
+    8. Item, žádní valcháři {foullons} saie a atlasů nesmějí valchovat {fouller} víc než tři saie nebo šest atlasů najednou, a aby to mohli dělat, má být „jeden druhý“ (?)[^4]; a na uvedené tři saie nebo šest atlasů mají dát jeden hrnec gamelu {gamel}, což je ovesná mouka, pod pokutou 20 pařížských sou, jež se rozdělí takto: polovina uvedenému městu, 5 sou uvedenému bratrstvu a dalších 5 sou ohledačům valchované a předené vlny {laynes foullées et fillez}.
+- typ: odstavec
+  de: |-
+    9. Item, que pour éviter aux faultes, abbus que les taincturiers, conrreurs et calendreurs poeuvent commectre ou fait desdictes tainctures, conrroys et
+  cs: |-
+    9. Item, abychom předešli chybám a zlořádům, jichž se barvíři, apretéři {conrreurs} a kalandráři mohou dopouštět při uvedeném barvení {tainctures}, apretuře {conrroys} a
+poznamky:
+- n: 1
+  text: |-
+    *Sayable* – nejasné slovo; podle souvislosti „náležitá, vhodná [pro saie]“ (snad od *saie*, nebo zkomolené *loyable*,
+    poctivý). Překlad je odhad.
+- n: 2
+  text: |-
+    *Fander* (*fandée à ployer*, v čl. 10 *ploiez et fandez*) – patrně pikardské slovo pro rozkládání kusu látky do
+    skladů (harmonikově), jímž se zároveň měřila jeho délka (v čl. 10 „každý sklad dlouhý jeden loket“). Význam
+    není doložen, překlad je odvozen ze souvislosti.
+- n: 3
+  text: |-
+    *Rappeconnière* – nejasný termín; patrně zvláštní druh skladu na konci kusu, kterým se vadné zboží odlišovalo
+    od dobrého (dobré se skládalo „kupeckým skladem“ do pěti skladů, viz čl. 5). Ponecháno nepřeloženo.
+- n: 4
+  text: |-
+    Otazník v závorce je editorův: místo je nejasné už v předloze. Doslova „a aby to udělali, být jeden druhý“;
+    snad: valchovat ve dvou, nebo „jeden [kus] po druhém“. V *éstre* je v tisku přes *e* čárka (patrně vada sazby
+    za *estre*).

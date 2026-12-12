@@ -1,0 +1,46 @@
+id: '444'
+list: '444'
+strana: verso
+sken: 528
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sy ne porront nulz desdis cappelliers ne autres de ladite ville recevoir ne achetter lesdis chappeaux, que premièrement ilz ne soient eswardez par lesdis eswars, sur paine de xl solz d'amende, à appliquier : moittié à ladite ville, x solz audit chierge et les autres x solz ausdis maistres et eswars.
+  cs: |-
+    nikdo z uvedených kloboučníků {cappelliers} ani nikdo jiný z uvedeného města nesmí uvedené klobouky {chappeaux} přijmout ani koupit, dokud je nejprve neohledají {eswardez} uvedení ohledači {eswars}, pod pokutou {amende} 40 sou {solz}, jež připadne z poloviny uvedenému městu, 10 sou uvedené svíci {chierge} a dalších 10 sou uvedeným mistrům {maistres} a ohledačům.
+- typ: odstavec
+  de: |-
+    8. Item, que nulz desdis maistres et compaignons ne porront vendre vielz chappeaux rabilliez pour noeufz chappeaux, ne les pendre ne mettre en leurs ouvroirs parmy les noeufz, pour le fraulde et décepcion que on y poeut commettre. Cellui sur qui lesdis vielz chapeaux seront trouvez escherront et seront tenu paier pour chacune fois xx solz d'amende, à appliquer comme dessus.
+  cs: |-
+    8. Item, nikdo z uvedených mistrů a tovaryšů {compaignons} nesmí prodávat staré opravené {rabilliez} klobouky za nové, ani je věšet či vystavovat ve svých dílnách {ouvroirs} mezi novými, kvůli podvodu a klamu, jehož se tím lze dopustit. Ten, u koho budou uvedené staré klobouky nalezeny, propadne pokutě a bude povinen zaplatit pokaždé 20 sou, jež připadnou jako výše.
+- typ: odstavec
+  de: |-
+    9. Item, que nulz desdis maistres et compaignons ne porront estaller, ouvrer ne faire ouvrer dudit mestier, ne mettre leurs denrées et marchandises hors de leurs maisons, ès festes de Noël, Pentecouste et le jour Sainte-Barbe, qui est la confrairie et banière desdis supplians, sur paine de v solz d'amende, à applicquer pour chacune fois au pourffit dudit chierge.
+  cs: |-
+    9. Item, nikdo z uvedených mistrů a tovaryšů nesmí o svátcích Vánoc a Letnic a v den svaté Barbory, kdy má svátek bratrstvo {confrairie} a korouhev {banière} uvedených prosebníků, vykládat zboží {estaller}, pracovat ani dávat pracovat v uvedeném řemesle {mestier} ani vystavovat své zboží a výrobky před domem, pod pokutou 5 sou, jež připadne pokaždé ve prospěch uvedené svíce.
+- typ: odstavec
+  de: |-
+    10. Item, seront tenus les filz des maistres dudit mestier de cappellier en ladicte ville d'Amiens qui passeront maistrise, faire chief-d'oeuvre comme les autrez bien et souffisamment, en paiant seullement xv solz ausdis maistres et compaignons.
+  cs: |-
+    10. Item, synové mistrů uvedeného kloboučnického řemesla v uvedeném městě Amiens, kteří se budou stávat mistry {passeront maistrise}, budou povinni zhotovit mistrovský kus {chief-d'oeuvre} dobře a náležitě jako ostatní, přičemž zaplatí uvedeným mistrům a tovaryšům pouze 15 sou.
+- typ: odstavec
+  de: |-
+    11. Item, seront lesdis supplians tenus le jour du Sacrement de acompaigner leur chierge à la procession et estre présens à la messe que l'en chantera cedit jour pour iceulx supplians, sur paine de xii deniers d'amende, à applicquer à ladite confrairie, et le lendemain à le messe des trespassés, le nuy de madame sainte Barbe aux vespres et le lendemain à la messe, sur paine de iiii deniers d'amende.
+  cs: |-
+    11. Item, uvedení prosebníci budou povinni o Božím Těle {jour du Sacrement} doprovázet svou svíci v procesí a být přítomni na mši, která se onoho dne bude za ně zpívat, pod pokutou 12 denárů {deniers}, jež připadne uvedenému bratrstvu; a nazítří na mši za zemřelé, v předvečer svátku paní svaté Barbory na nešporách a nazítří na mši, pod pokutou 4 denárů.
+- typ: odstavec
+  de: |-
+    12. Item, aussy seront lesdis supplians tenus d'estre aux honneurs l'un de l'autre, tant de nopces comme de corps mors, sur paine de viii deniers d'amende pour chacune fois que deffaulte y auroit, ou cas que sommez y seront de par lesdis eswars, s'ilz ne ont empeschement légitisme; mesme seront tenus de porter ou faire porter, aux despens de leur banière, lesdis corps en terre, sans les pooir refuser, en paiant toutesvoies, pour le portage et qui se prendera sur les biens du deffunct, cincq solz, ainsy qu'ilz ont tousjours acoustumé faire par cy-devant.
+  cs: |-
+    12. Item, uvedení prosebníci budou rovněž povinni prokazovat si navzájem čest {honneurs} účastí na svatbách i pohřbech, pod pokutou 8 denárů za každou nepřítomnost, pokud k tomu budou uvedenými ohledači vyzváni a nemají-li řádnou překážku[^1]. Rovněž budou povinni nést nebo dát nést na náklad své korouhve zesnulé do hrobu a nesmějí to odmítnout; za nošení se však zaplatí pět sou, které se vezmou z pozůstalosti zesnulého, jak to vždy bývali zvyklí činit dosud.
+- typ: odstavec
+  de: |-
+    13. Item, ne porront nulz maistres dudit mestier demourans en autre juridicion que celle de ladite ville tenir ouvroir dudit mestier en la juridicion d'icelle ville, s'ilz ne sont maistres passez en ladite ville d'Amiens, pour les frauldes qui se y porroient commettre, et ainsy que de toute anchiennetté l'en a usé en tous les autres mestiers d'icelle ville, sur paine pour chacune fois de xx solz parisis d'amende, à applicquer : moittié à ladite ville, cincq solz audit cierge et cincq solz ausdis maistres et eswars.
+  cs: |-
+    13. Item, žádní mistři uvedeného řemesla bydlící v jiném soudním obvodu {juridicion} než v obvodu uvedeného města nesmějí mít dílnu {ouvroir} tohoto řemesla v soudním obvodu tohoto města, nejsou-li mistry, kteří se mistry stali v uvedeném městě Amiens, a to kvůli podvodům, jichž by se tu mohli dopustit, a jak se odedávna zachovává ve všech ostatních řemeslech tohoto města; pod pokutou 20 pařížských sou {solz parisis} pokaždé, jež připadne z poloviny uvedenému městu, pět sou uvedené svíci {cierge} a pět sou uvedeným mistrům a ohledačům.
+poznamky:
+- n: 1
+  text: 'Tisk má „empeschement légitisme“ (za *légitime*, řádný), stejně jako na [[282|s. 282]].'

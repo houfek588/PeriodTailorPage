@@ -1,0 +1,38 @@
+id: '360'
+list: '360'
+strana: verso
+sken: 375
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    particulier, dit fer du conseil. Les coins et les fers servant à marquer les étoffes de sayéterie seront déposés à l'échevinage dans un coffre à cinq serrures. La clef d'une de ces serrures sera confiée au commis ou fermier chargé du recouvrement des droits perçus au profit de la ville sur les métiers; deux autres clefs seront remises à deux échevins et deux autres encore aux gardes (11). Nul ne pourra travailler à la lumière à peine de dix sols d'amende, dont cinq sols au profit des gardes et cinq sols au profit de la confrérie de la transfiguration (13). Les maîtres devront travailler dans des ateliers situés sur la rue, de manière à ce que l'on puisse voir leurs métiers ou les entendre battre (21). S'il arrive qu'un ouvrier, débiteur d'un maître, le quitte avant d'avoir payé sa dette pour se placer chez un maître nouveau, celui-ci sera tenu de renvoyer l'ouvrier et de payer pour lui la somme due à son ancien patron (22).
+  cs: |-
+    zvláštním pečetidlem {fer}, takzvaným pečetidlem rady {fer du conseil}. Razidla {coins} a pečetidla, jimiž se sajetářské látky {étoffes de sayéterie} označují, budou uložena v konšelstvu {échevinage} v truhle s pěti zámky. Klíč od jednoho z těchto zámků bude svěřen pověřenci {commis} neboli nájemci {fermier}, který vybírá poplatky {droits} z řemesel ve prospěch města; další dva klíče dostanou dva konšelé {échevins} a další dva strážci {gardes} (11). Nikdo nesmí pracovat při světle, pod pokutou {amende} deseti sou {sols}, z nichž pět sou připadne strážcům a pět sou bratrstvu {confrérie} Proměnění Páně (13). Mistři {maîtres} musejí pracovat v dílnách do ulice, aby bylo možné jejich tkalcovské stavy {métiers} vidět nebo slyšet, jak tlučou (21). Stane-li se, že řemeslník {ouvrier}, který je dlužníkem mistra, od něho odejde dříve, než splatí svůj dluh, a vstoupí k novému mistrovi, bude tento povinen řemeslníka propustit a zaplatit za něj jeho dřívějšímu mistrovi dlužnou částku (22).
+- typ: odstavec
+  de: |-
+    A la suite du statut de 1518 se trouve un statut additionnel relatif aux calendreurs et à la vente des articles de sayéterie fabriqués hors d'Abbeville. Cet acte est daté de 1526.
+  cs: |-
+    Za stanovami z roku 1518 následují doplňkové stanovy {statut additionnel} o kalandrářích {calendreurs} a o prodeji sajetářského zboží {articles de sayéterie} vyrobeného mimo Abbeville. Tato listina je datována rokem 1526.
+- typ: odstavec
+  de: 1518.
+  cs: 1518.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces présentes lettres verront ou orront, les maire et eschevins de la ville d'Abbeville, salut. Comme naguères plusieurs maistres du mestier de sagetteur furniz de xxiiij estilles, ustencillez du dit mestier, soyent venus demourer en ceste ville pour user et ouvrer du dit mestier où desjà ilz ont commenché ce faire, nous suplians, requérans leur vouloir baillier aucuns briefs, ordonnances et estatutz sur le faict d'icellui mestier, pour eschever aux fraudes et abuz qui se porroient commectre selon les articles à nous présentez, lesquelles nous avons veu, vissité et corrigé en nostre argenterie et eschevinaige, sçavoir faisons que nous, considérans la dite requeste estre juste et raisonnable pour le bien, prouffict et utillité de la chose publicque de la ville quy en porroit estre mieulx poeuplée et sur lequel mestier plusieurs poures gens porront gaignier leurs vies, avons fait sur le dit mestier de sagetteur les edditz, ordonnançez et estatutz qui enssuivent, lesquels néantmoins, en usant de notre auctorité, justice et previliége, les porrons corriger, augmenter ou dyminuer pour le bien de la dite ville et de la dite enseigne toutesfois que verrons estre affaire pour le mieulx, en leur ordonnant de tenir et entretenir les dites ordonnances et estatuz, sur les peines et amendes et en payant les droiz telz que cy après sera déclarié.
+  cs: |-
+    Všem, kdo uvidí nebo uslyší tuto listinu {lettres}, starosta {maire} a konšelé {eschevins} města Abbeville, pozdrav. Jelikož nedávno několik mistrů {maistres} sajetářského řemesla {mestier de sagetteur}, vybavených 24 tkalcovskými stavy {estilles}, nástroji řečeného řemesla, přišlo bydlet do tohoto města, aby tu řečené řemeslo provozovali a pracovali v něm, a už s tím začali, a jelikož nás prosili a žádali, abychom jim ráčili dát nějaké řády {briefs}, nařízení {ordonnances} a stanovy {estatutz} o provozu tohoto řemesla, aby se předešlo podvodům a zlořádům, jichž by se kdo mohl dopustit, [a to] podle článků {articles}, které nám předložili a které jsme prohlédli, přezkoumali a opravili v naší pokladně {argenterie}[^1] a konšelstvu {eschevinaige}: oznamujeme, že jsme – uvážívše, že řečená žádost je spravedlivá a rozumná pro dobro, prospěch a užitek obecného blaha města, které se tím bude moci lépe zalidnit, a protože se tímto řemeslem bude moci živit mnoho chudých lidí – vydali o řečeném sajetářském řemesle následující edikty {edditz}, nařízení a stanovy; ty však budeme moci, užívajíce své moci, soudní pravomoci {justice} a výsady {previliége}, opravovat, rozšiřovat nebo omezovat pro dobro řečeného města a řečené korouhve {enseigne},[^2] kdykoli uznáme, že je to k lepšímu; a nařizujeme jim, aby řečená nařízení a stanovy dodržovali a zachovávali pod tresty a pokutami {amendes} a s placením poplatků {droiz}, jak bude níže uvedeno.
+- typ: odstavec
+  de: |-
+    Premièrement, anchois que doresenavant aucun soit receu pour maistre et tenir
+  cs: |-
+    Předně: dříve než bude odnynějška kdokoli přijat za mistra a [smět] mít
+poznamky:
+- n: 1
+  text: |-
+    Argenterie – městská pokladna (úřad městského pokladníka, argentier); spojení „en nostre argenterie et eschevinaige“ označuje úřad a zasedání městské rady, kde byly předložené články projednány.
+- n: 2
+  text: |-
+    „De la dite enseigne“ – „enseigne“ zde patrně znamená korouhev, tj. sdružení řemesel pod jednou korouhví (v Abbeville „bannière“ nebo „enseigne“), k níž sajetáři náleželi; jinde v listině (čl. 4, 12, 19, 20) je „enseigne“ znamení (značka) mistra. Slovo „dite“ (řečená) tu na nic předchozího v listině neodkazuje.

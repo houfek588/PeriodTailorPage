@@ -1,0 +1,55 @@
+id: '787'
+list: '787'
+strana: recto
+sken: 871
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    après reprendre ledit nouveau mestier de saieteur drappant quand bon leur semblera, en le venant déclairer pardevant nous, présens lesdicts esgardz, et lors seront pareillement tenus icelluy entretenir par six mois pour le moings, sur la peine dessusdicte.
+  cs: |-
+    později se k řečenému novému řemeslu {mestier} soukenického sajetáře {saieteur drappant} vrátit, kdykoli uznají za dobré, pokud to přijdou ohlásit před nás v přítomnosti řečených ohledačů {esgardz}; a tehdy budou rovněž povinni je provozovat nejméně šest měsíců, pod výše uvedeným trestem.
+- typ: odstavec
+  de: |-
+    A tous lesdits maistres à leur réception sera baillée par les esgardz merque certaine, diférentes les unes des autres, qu'ilz feront engraver sur ung coing de fer autour duquel sera escript le nom et surnom du maistre, laquelle merque sera figurée en marge de noz registres, à l'endroit du lieu où sera escript sa réception, pour y avoir recours sy besoing est. Et sera tenu apposer et tiltre à toutes ses pièces d'œuvre qu'il fera semblable merque, en peine de lx solz parisis d'amende.
+  cs: |-
+    Všem řečeným mistrům {maistres} přidělí ohledači při jejich přijetí určitou značku {merque}, vzájemně odlišnou, kterou dají vyrýt do železného razidla {coing de fer}, kolem něhož bude napsáno jméno a příjmení mistra; tato značka bude zakreslena na okraji našich rejstříků {registres} u místa, kde bude zapsáno jeho přijetí, aby se k ní v případě potřeby dalo sáhnout. A [mistr] bude povinen připojit a vetkat {tiltre}[^1] stejnou značku do všech kusů zboží, které zhotoví, pod pokutou {amende} 60 pařížských sou {solz parisis}.
+- typ: odstavec
+  de: |-
+    Ne poulront lever de l'estille ou mestier aucune pièce d'œuvre, qu'elle ne soit premièrement visitée par lesditz esgardz ou l'un d'eulx, pour congnoistre sy elle sera de largeur suffisante, au compte du fil susdict, et sy le rocq sera emply par tout; et sy ainsy est, ledit esgard y apposera ung plomb qui portera d'un costé les armoiries de la ville et de l'autre costé le coing du mestre pareil à sa merque tissue sur la pièce.
+  cs: |-
+    Nesmějí sejmout z tkalcovského stavu {estille ou mestier} žádný kus zboží, dokud ho nejprve neprohlédnou řečení ohledači nebo jeden z nich, aby zjistili, zda má dostatečnou šířku při výše uvedeném počtu nití {fil} a zda je paprsek {rocq} všude zaplněn; a je-li tomu tak, připojí k němu řečený ohledač {esgard} olověnou plombu {plomb}, která bude mít na jedné straně znak města a na druhé straně razidlo mistra shodné s jeho značkou vetkanou do kusu.
+- typ: odstavec
+  de: |-
+    Si l'esgard trouve la pièce trop estroicte et en moindre compte que dessus, et que le rocq ne soit emply de fillé partout, il la contresignera et nous en fera promptement rapport pour en estre faicte pugnition, et sera telle pièce coppée en quatre et le maistre condampné en soixante solz parisis d'amende pour la première fois, et pour la seconde en dix livres parisis, sa pièce couppée comme dessus et le mestier à luy interdict ung an entier.
+  cs: |-
+    Shledá-li ohledač kus příliš úzkým a s nižším počtem nití, než je výše uvedeno, a že paprsek není všude zaplněn přízí {fillé}, označí ho svým znamením {contresignera} a neprodleně nám o tom podá zprávu, aby byl uložen trest; takový kus bude rozstřižen na čtyři díly a mistr odsouzen poprvé k pokutě šedesáti pařížských sou, podruhé k deseti pařížským librám {livres parisis}, přičemž jeho kus bude rozstřižen jako výše a řemeslo mu bude na celý rok zakázáno.
+- typ: odstavec
+  de: |-
+    Faisans deffence ausdicts esgardz de ferrer aulcune desdictes pièces en leurs maisons ny ailleurs après qu'elles seront levées de l'estille, en peine de dix livres parisis d'amende et d'estre privez à jamais dudict estat d'esgard.
+  cs: |-
+    Zakazujeme řečeným ohledačům zaplombovat {ferrer}[^2] kterýkoli z řečených kusů ve svých domech nebo kdekoli jinde poté, co byl sejmut ze stavu, pod pokutou deseti pařížských liber a navždejší ztráty řečeného úřadu ohledače.
+- typ: odstavec
+  de: |-
+    Pour faire lesquelles visitations et apposition de plomb sur l'estille, lesdicts quatre esgardz seront tenus eulx départir en quatre cartiers et par chascun jour aller et faire ung tour par toutes les maisons desdicts maistres, pour savoir s'il y aura quelques pièces prestes à ferrer sur l'estille, et pour leurs peines et vaccations, plomb et apposition d'icelui, auront lesdictz esgardz pour chacune pièce deux deniers et non plus.
+  cs: |-
+    Aby mohli konat tyto prohlídky {visitations} a připojovat plomby na stavu, budou řečení čtyři ohledači povinni rozdělit se do čtyř čtvrtí a každý den obejít všechny domy řečených mistrů, aby zjistili, zda tam nejsou nějaké kusy připravené k zaplombování na stavu; a za svou námahu a úkony {vaccations}, plombu a její připojení dostanou řečení ohledači za každý kus dva denáry {deniers} a nic víc.
+- typ: odstavec
+  de: |-
+    Toutz les rocqz desdicts maistres qui serviront à faire lesdictes pièces seront visitez et flatris par lesdictz esgardz, lesquelz pour se faire poulront prendre douze deniers de chacun rocq; et sy aulcuns sont trouvez besongnant avec rocqz non flatris, ilz escherront en vingt solz parisis d'amende.
+  cs: |-
+    Všechny paprsky {rocqz} řečených mistrů, které budou sloužit k výrobě řečených kusů, řečení ohledači prohlédnou a ocejchují {flatris},[^3] za což smějí vzít dvanáct denárů z každého paprsku; a budou-li někteří přistiženi, že pracují s neocejchovanými paprsky, propadnou pokutě dvaceti pařížských sou.
+- typ: odstavec
+  de: |-
+    Les maistres dudit mestier, avant que pouvoir vendre leurs pièces d'ouvrages, seront tenuz les faire fouller et parer par les pareurs de ladite ville, lesquelz,
+  cs: |-
+    Mistři řečeného řemesla budou povinni, dříve než smějí své kusy zboží prodat, dát je zvalchovat {fouller} a upravit {parer} úpravcům {pareurs} řečeného města; ti
+poznamky:
+- n: 1
+  text: V tisku „apposer et tiltre“; snad chyba za „tistre“ (tkát) – srov. níže „sa merque tissue sur la pièce“ (jeho značka vetkaná do kusu). Překlad podle tohoto výkladu.
+- n: 2
+  text: Ferrer – opatřit kus olověnou plombou (sevřenou železnými kleštěmi, fer), tj. zaplombovat.
+- n: 3
+  text: Flatrir – označit vypáleným nebo vyraženým cejchem; ocejchovaný paprsek zaručoval předepsanou šíři a počet nití.

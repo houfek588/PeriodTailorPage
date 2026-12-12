@@ -1,0 +1,58 @@
+id: '053'
+list: '053'
+strana: recto
+sken: 137
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    3. Item, que aucun dudit mestier ne poeut, ne porra lever icellui mestier, s'il n'est trouvé souffissant de faire un quief-d'œuvre dudit mestier, passé par les eswars d'icellui.
+  cs: |-
+    3. Item, aby nikdo z uvedeného řemesla {mestier} nesměl a nemohl toto řemeslo zřídit, nebude-li shledán způsobilým {souffissant} zhotovit mistrovský kus {quief-d'œuvre} uvedeného řemesla, schválený jeho ohledači {eswars}.
+- typ: odstavec
+  de: |-
+    4. Item, si aucun est trouvé ou malfaisant contre les articles dessusdis ou aucun d'iceulz, il sera enqueux pour chacune fois en l'amende de xl solz parisis, dont les eswars dudit mestier, pour leur paine et travail et affin qu'ilz soient tenus desur ces choses faire diligence, aront ung quint, et le sourplus appartenra à ladicte ville.
+  cs: |-
+    4. Item, bude-li někdo shledán, že jedná proti výše uvedeným článkům {articles} nebo proti některému z nich[^1], propadne pokaždé pokutě {amende} 40 pařížských sou {solz parisis}, z níž ohledači uvedeného řemesla dostanou za svou námahu a práci, a aby o tyto věci pečlivě dbali, pětinu {quint}, a zbytek bude náležet uvedenému městu.
+- typ: odstavec
+  de: |-
+    5. Item, que désormais en chacun an seront ordonnez par lesdis maieur et eschevins deux eswars sur ledit mestier, pour eswarder et adviser tous les dras qui seront tondus ou trouvé tondus et retrais en ladite ville d'Amiens. Et, se aucuns draps y sont trouvez mal tondus et retrais qui aient esté tondus et retrais en icelle ville, cellui ou ceulx par quel couppe ce sera, sera enqueux en amende, c'est assavoir: pour i drap, en xl solz parisis, pour ung demy-drap, en xx solz parisis, et du plus au mains à quantité, à convertir comme dessus. Et se aucuns draps faiz, tondus et retrais au dehors d'Amiens sont trouvez mal tondus et retrais, il seront confisquiez en le volenté desdis maire et eschevins.
+  cs: |-
+    5. Item, aby napříště uvedený starosta {maieur} a konšelé {eschevins} každý rok ustanovili nad uvedeným řemeslem dva ohledače, kteří budou ohledávat a posuzovat všechna sukna {dras}, jež budou v uvedeném městě Amiens postřižena {tondus} nebo shledána postřižená a upravená {retrais}[^2]. A budou-li tam shledána nějaká sukna špatně postřižená a upravená, která byla postřižena a upravena v tomto městě, propadne ten nebo ti, jejichž vinou se to stalo, pokutě, totiž za 1 sukno 40 pařížských sou, za půl sukna {demy-drap} 20 pařížských sou, a za více či méně poměrně podle množství; [pokuta] se rozdělí jako výše. A budou-li shledána špatně postřižená a upravená nějaká sukna zhotovená, postřižená a upravená mimo Amiens, budou zabavena {confisquiez} podle vůle uvedeného starosty {maire} a konšelů.
+- typ: odstavec
+  de: |-
+    Lesquelles ordonnances dessusdites furent faictes en l'eschevinage d'Amiens, par Jacque Clabault l'aisné, lieutenant de sire Jehan de Hangar, maieur d'Amiens, sire Fremin Piédeleu, sire Climent Lenormant, Jehan Plantehaie, Jacque de Cocquerel, Jehan Lecoincte, Jehan Audeluie, Jacque du Gard et Thomas de Hénault, eschevins, le xxvᵉ jour du mois de février l'an mil ccccᶜ et viii.
+  cs: |-
+    Výše uvedená nařízení {ordonnances} byla učiněna v amienském konšelstvu {eschevinage}, a to [těmito osobami]: Jacque Clabault starší, zástupce {lieutenant} pana Jehana de Hangar, starosty Amiens, pan Fremin Piédeleu, pan Climent Lenormant, Jehan Plantehaie, Jacque de Cocquerel, Jehan Lecoincte, Jehan Audeluie, Jacque du Gard a Thomas de Hénault, konšelé; 25. dne měsíce února léta 1408[^3].
+- typ: odstavec
+  de: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 50 rº.
+  cs: Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts coté N, fol. 50 rº.
+- typ: nadpis
+  uroven: 1
+  de: XXII. ORDONNANCE DE L'ÉCHEVINAGE RELATIVE AUX DRAPIERS D'AMIENS.
+  cs: XXII. Nařízení konšelstva o soukenících v Amiens
+- typ: odstavec
+  de: |-
+    De nombreux documents ont montré quelles furent, dans le cours du xivᵉ siècle, les institutions des drapiers d'Amiens. On a vu les statuts donnés par l'échevinage à cette corporation, le 30 mai 1308¹, renouvelés en 1346 et en 1368². Il paraît qu'au commencement du xvᵉ siècle, le commerce des draps diminuait à Amiens, et que beaucoup d'ouvriers se trouvaient alors sans moyens d'existence. L'échevinage, attribuant
+  cs: |-
+    Četné listiny ukázaly, jaké bylo ve 14. století zřízení soukeníků {drapiers} v Amiens. Viděli jsme stanovy {statuts}, které tomuto cechu {corporation} dalo konšelstvo 30. května 1308¹ a které byly obnoveny v letech 1346 a 1368². Zdá se, že na počátku 15. století obchod se suknem {draps} v Amiens upadal a že mnoho řemeslníků {ouvriers} tehdy zůstalo bez obživy. Konšelstvo, které přičítalo
+- typ: odstavec
+  de: ¹ Tom. Iᵉʳ, p. 340.
+  cs: ¹ Sv. I, s. 340.
+- typ: odstavec
+  de: ² Ibid., p. 519 et 631.
+  cs: ² Tamtéž, s. 519 a 631.
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „si aucun est trouvé ou malfaisant“ – „ou“ je zřejmě chyba opisu (snad za *ouvrant* nebo zbytečné slovo);
+    překládám podle smyslu „shledán, že jedná proti…“.
+- n: 2
+  text: |-
+    *Retrais* (od *retraire*) – nejisté; v souvislosti s postřihem patrně „upravený, dokončený“ (sukno po
+    postřihu stažené a srovnané), překládám „upravená“.
+- n: 3
+  text: |-
+    Listina je datována podle velikonočního stylu (rok začínal o Velikonocích): 25. února 1408 starého stylu odpovídá
+    25. únoru 1409 dnešního počítání, jak udává editor na okraji a v úvodním komentáři.

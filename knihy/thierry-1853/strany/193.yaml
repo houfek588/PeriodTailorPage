@@ -1,0 +1,48 @@
+id: '193'
+list: '193'
+strana: recto
+sken: 277
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    LXXX. SECONDE ORDONNANCE DE L'ÉCHEVINAGE D'AMIENS SUR LE MÉTIER DES CHAUSSETIERS.
+  cs: |-
+    LXXX. Druhé nařízení amienského konšelstva o řemesle nohavičkářů.
+- typ: odstavec
+  de: |-
+    L'ordonnance de l'échevinage, datée du 16 février 1369, que nous avons publiée dans le précédent volume¹, avait établi quelques règles au sujet des conditions que devaient remplir les chaussetiers d'Amiens pour obtenir la maîtrise. Néanmoins, plusieurs habitants, au mépris de cette ordonnance, exerçaient le métier sans avoir subi l'examen des eswards et sans avoir fait leur temps d'apprentissage; d'autres occupaient à la fois plusieurs apprentis, et les ouvrages étaient souvent défectueux. Les maîtres et eswards des chaussetiers adressèrent, le 2 avril 1448, une requête à l'échevinage, pour le prier de mettre un terme à ces abus², et les magistrats municipaux donnèrent, le 22 du même mois, l'ordonnance qu'on va lire. Elle dispose que :
+  cs: |-
+    Nařízení {ordonnance} konšelstva {échevinage} ze 16. února 1369, které jsme otiskli v předchozím svazku¹, stanovilo některá pravidla o podmínkách, jež museli amienští nohavičkáři {chaussetiers} splnit, aby získali mistrovské právo {maîtrise}. Přesto několik obyvatel v rozporu s tímto nařízením provozovalo řemeslo {métier}, aniž podstoupili zkoušku před ohledači {eswards} a aniž si odbyli dobu učení {apprentissage}; jiní zaměstnávali zároveň několik učňů {apprentis} a výrobky byly často vadné. Mistři {maîtres} a ohledači nohavičkářů podali 2. dubna 1448 konšelstvu žádost, aby těmto zlořádům učinilo přítrž², a městští úředníci vydali 22. téhož měsíce nařízení, které následuje. Stanoví, že:
+- typ: odstavec
+  de: |-
+    1° Un apprentissage de deux ans à Amiens ou dans une autre ville de loi et l'examen des eswards sont obligatoires pour toute personne qui voudra lever le métier à Amiens;
+  cs: |-
+    1° dvouleté učení v Amiens nebo v jiném městě s vlastním právem {ville de loi}[^1] a zkouška před ohledači jsou povinné pro každého, kdo si bude chtít v Amiens řemeslo založit;
+- typ: odstavec
+  de: |-
+    2° Les chaussetiers ne pourront avoir dans leurs maisons qu'un seul apprenti à la fois;
+  cs: |-
+    2° nohavičkáři smějí mít ve svých domech vždy jen jednoho učně najednou;
+- typ: odstavec
+  de: |-
+    3° Aucun membre de la corporation, lors même qu'il aurait fait un apprentissage de deux ans, ne pourra tailler de chausses, excepté pour son propre usage, avant d'avoir passé à l'examen des eswards;
+  cs: |-
+    3° žádný člen cechu {corporation}, i kdyby se dva roky učil, nesmí stříhat nohavice {chausses}, leda pro vlastní potřebu, dokud neprojde zkouškou před ohledači;
+- typ: odstavec
+  de: |-
+    ¹ Tom. Iᵉʳ, p. 639.
+  cs: |-
+    ¹ Sv. I, s. 639.
+- typ: odstavec
+  de: |-
+    ² Arch. de l'hôtel de ville d'Amiens, reg. aux délibérations de l'échevinage, t. VI, p. 92 vº.
+  cs: |-
+    ² Arch. de l'hôtel de ville d'Amiens, reg. aux délibérations de l'échevinage, t. VI, p. 92 vº.
+poznamky:
+- n: 1
+  text: |-
+    Ville de loi (v listině „ville de loy“) – město s vlastním právem a vlastní samosprávou (konšelstvem), jehož cechovní
+    řády a učební doba byly uznávány i jinde.

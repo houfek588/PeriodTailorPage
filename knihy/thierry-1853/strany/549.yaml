@@ -1,0 +1,61 @@
+id: '549'
+list: '549'
+strana: recto
+sken: 633
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    25. Item, que nul ne nulle ne puist avoir en une maison fors une enseigne et ung apprentis ou apprentisse tant seullement besongnant à luy comme dit est, sur l'amende de soixante solz parisis, à applicquer comme dessus.
+  cs: |-
+    25. Item, nikdo, muž ani žena, nesmí mít v jednom domě víc než jedno znamení {enseigne} a jen jednoho učně {apprentis} nebo učednici {apprentisse}, který pracuje pro něho, jak bylo řečeno, pod pokutou {amende} šedesáti pařížských sou {solz parisis}, jež se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    26. Item, que nulz ouvriers dudict mestier ne puist mectre jus de l'estille une pièce de saie, de satin, d'estadine ou aultre ouvraige de saieterie, que premier et avant que le petit seau y soit mis ilz n'y aient mis et tissu son enseigne et entrebatte, sur l'amende que dessus, et seront tenus chacun maistre ou maistresse avoir son enseigne à son estalle et à chacun d'icelles.
+  cs: |-
+    26. Item, žádný řemeslník {ouvriers} uvedeného řemesla {mestier} nesmí sejmout ze stavu {estille} kus saie {saie}, atlasu {satin}, estadiny {estadine} ani jiného sajetářského zboží {ouvraige de saieterie}, dokud do něj nejprve, ještě než na něj bude dána malá pečeť {petit seau}, nevloží a nevetká své znamení a vetkanou značku {entrebatte}[^1], pod pokutou jako výše; a každý mistr {maistre} nebo mistryně {maistresse} bude povinen mít své znamení u svého stavu {estalle}[^2] a u každého z nich.
+- typ: odstavec
+  de: |-
+    27. Item, et que nul maistre ne maistresse ne prengne ouvrier venant d'un aultre ouvroir de ceste dicte ville, pour besongner en sa maison, que premièrement il ne sache se son maistre premier est content de lui, sur l'amende de vingt solz, à applicquer comme dessus, à prendre sur le second maistre qui aura baillié à ouvrer audict ouvrier.
+  cs: |-
+    27. Item, žádný mistr ani mistryně nesmí přijmout řemeslníka {ouvrier}, který přichází z jiné dílny {ouvroir} tohoto města, aby pracoval v jeho domě, dokud se nejprve nedozví, zda je s ním jeho první mistr spokojen, pod pokutou 20 sou {solz}, jež se rozdělí jako výše a vybere se od druhého mistra, který uvedenému řemeslníkovi dal práci.
+- typ: odstavec
+  de: |-
+    28. Item, que nulz ouvriers étrangers ne puissent besongner en ladicte ville, que, en dedens le mois aprez leur venue, ilz ne facent apparoir par lectres autenticques soubz qui et où ilz ont apris leur mestier et fait leurs apprentissages, et s'ilz ne l'ont apris en ville de loy, qu'il leur soit deffendu l'ouvrer, et se aucun maistre aprez ladicte deffense leur baille à ouvrer sciemment, en ce cas ledict maistre escherra en amende de vingt solz parisis, à applicquer comme dessus pour chacune fois.
+  cs: |-
+    28. Item, žádní cizí řemeslníci {ouvriers étrangers} nesmějí v uvedeném městě pracovat, pokud do měsíce po svém příchodu neprokážou ověřenou listinou {lectres autenticques}, u koho a kde se svému řemeslu naučili a vyučili {apprentissages}; a pokud se mu nenaučili v některém městě s vlastním právem {ville de loy}, má jim být zakázáno v něm pracovat; a dá-li jim po uvedeném zákazu některý mistr vědomě práci, propadne v tom případě uvedený mistr pokaždé pokutě 20 pařížských sou, jež se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    29. Item, que nul maistre ne maistresse ne puist avoir apprentis, qu'il ne ait deux estilles du mains, l'une pour luy, l'autre pour sondict apprentis, sans ce que aucun y ait part ne porcion, et qu'il besongne à luy-mesmes, affin que ledict apprentis puist apprendre bien et loalement ledict mestier, sur peine d'amende arbitraire.
+  cs: |-
+    29. Item, žádný mistr ani mistryně nesmí mít učně, leda by měl nejméně dva stavy {estilles}, jeden pro sebe a druhý pro svého uvedeného učně, aniž by na nich měl kdokoli podíl či účast, a pracoval sám na sebe, aby se uvedený učeň mohl uvedenému řemeslu dobře a poctivě naučit, pod trestem pokuty podle uvážení {amende arbitraire}.
+- typ: odstavec
+  de: |-
+    30. Item, que nulz desdicts maistres ou maistresses dudict mestier de saieterie ne puissent doresenavant avoir aucuns apprentis, se ilz ne sont ouvriers souffisans pour monstrer et enseigner ausdicts apprentis ledict mestier, en telle manière qu'il en puist gaigner se vye, et que, en fin desdicts apprentissages, il se puist monstrer ouvrier souffissant pardevant les gardes et eswars dudict mestier et souffissamment faire et drescher de toutes choses à son prouffit sur pièce d'ouvrage dudict mestier, sans que pour ce faire il soit tenu aucune chose paier.
+  cs: |-
+    30. Item, žádní z uvedených mistrů nebo mistryň uvedeného sajetářského řemesla nesmějí napříště mít žádné učně, nejsou-li sami způsobilými {souffisans} řemeslníky, aby uvedené učně uvedenému řemeslu naučili a vyučili tak, aby se jím [učeň] mohl uživit a aby se na konci uvedeného učení mohl před strážci {gardes} a ohledači {eswars} uvedeného řemesla prokázat jako způsobilý řemeslník a dovedl na kusu díla uvedeného řemesla náležitě zhotovit a připravit {drescher}[^3] všechno sám, ve svůj prospěch, aniž by za to byl povinen cokoli platit.
+- typ: odstavec
+  de: |-
+    31. Item, que nul maistre ou maistresse dudict mestier de saieterie ne puisse faire ne soy mesler d'aultre mestier que dudict mestier de saieterie et marchandise d'icelluy, durant qu'il en usera, sur l'amende de vingt solz, à applicquer comme dessus.
+  cs: |-
+    31. Item, žádný mistr ani mistryně uvedeného sajetářského řemesla {mestier de saieterie} nesmí provozovat jiné řemeslo než uvedené sajetářské řemeslo a obchod s jeho zbožím, ani se do něj plést, dokud bude toto řemeslo provozovat, pod pokutou 20 sou, jež se rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    32. Item, que, pour corriger lesdictes faultes et abbus, est ordonné et
+  cs: |-
+    32. Item, k nápravě uvedených chyb a zlořádů se nařizuje a
+poznamky:
+- n: 1
+  text: |-
+    *Entrebatte* (*entrebat*) – značka (pruh nebo písmena) vetkaná do začátku či konce kusu, podle níž se poznal
+    tkadlec; spolu se znamením (*enseigne*) dílny umožňovala určit původce vadného zboží.
+- n: 2
+  text: |-
+    *Estalle* – nejisté; podle souvislosti (vetkané znamení) patrně tkalcovský stav (*estille*, srov. čl. 29: *deux
+    estilles*), možná však krám či prodejní pult (*estal*). Levý okraj skenu je na této straně mírně oříznutý,
+    text je však čitelný.
+- n: 3
+  text: |-
+    *Drescher* (*dresser*) – připravit, nastrojit (stav, osnovu); učeň měl na konci učení sám bez cizí pomoci
+    připravit a utkat kus díla.

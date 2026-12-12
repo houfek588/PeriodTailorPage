@@ -1,0 +1,37 @@
+id: '668'
+list: '668'
+strana: verso
+sken: 683
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: V. NOTE RELATIVE À LA DRAPERIE DE RUE.
+  cs: V. Poznámka o soukenictví v Rue[^1]
+- typ: odstavec
+  de: |-
+    L'article XXIX de la charte de commune de Rue constate l'existence dans cette ville d'une rue dite Vicus parariorum; ainsi que nous l'avons dit dans une note, ces mots signifient vraisemblablement la rue aux Pareurs. A défaut de documents originaux, cette interprétation est justifiée par quelques-uns des extraits qui nous ont été conservés par dom Grenier. On voit, en effet, par ces extraits, que Rue possédait, au XIVᵉ siècle, une fabrique de draps d'une certaine importance; que ces draps se vendaient dans la halle, et que les pareurs, en 1319, s'adressèrent à l'échevinage pour obtenir un règlement relatif à leur industrie.
+  cs: |-
+    Článek XXIX obecní charty {charte de commune} města Rue dokládá, že v tomto městě byla ulice zvaná Vicus parariorum; jak jsme uvedli v jedné poznámce, tato slova znamenají pravděpodobně „ulici úpravců“ {rue aux Pareurs}.[^2] Protože původní listiny chybějí, potvrzují tento výklad některé z výpisů, které nám zachoval dom Grenier. Z těchto výpisů je totiž patrné, že Rue mělo ve 14. století soukenickou výrobu {fabrique de draps} jistého významu, že se tato sukna prodávala v tržnici {halle} a že se úpravci roku 1319 obrátili na konšelstvo {échevinage}, aby získali řád {règlement} pro své řemeslo.
+- typ: odstavec
+  de: '1319.'
+  cs: '1319.'
+- typ: odstavec
+  de: |-
+    L'an de grâce 1319, Jean Bigot étans maieur, à la requestte des pareurs, il fu accordé que li drap qui aront les littres coupées par aucuns deffaulx seront vendus hors de la hale.
+  cs: |-
+    Léta Páně 1319, kdy byl starostou {maieur} Jean Bigot, bylo na žádost úpravců {pareurs} usneseno, že sukna {drap}, jimž budou pro nějaké vady odstřiženy okraje {littres},[^3] se budou prodávat mimo tržnici {hale}.
+- typ: odstavec
+  de: Dom Grenier, vol. 97 (XIVᵉ paq. nº 9), p. 273.
+  cs: Dom Grenier, vol. 97 (XIVᵉ paq. nº 9), p. 273.
+poznamky:
+- n: 1
+  text: |-
+    Kus V. oddílu o Rue začíná na začátku této strany; dolní část strany zaujímá další kus VI. (Décisions de l'échevinage de Rue en matière de droit civil), který se nepřepisuje.
+- n: 2
+  text: |-
+    *Vicus parariorum* (lat.) – „ulice úpravců“; *pareur* je úpravce sukna, který po valchování sukno počesával a upravoval. Poznámka editorů k článku XXIX charty města Rue, na kterou text odkazuje, není do této edice zařazena. Rue – městečko v Ponthieu u ústí Sommy (dep. Somme).
+- n: 3
+  text: |-
+    *Littres* (lîtres, listes) – okraje sukna (lisières), v nichž bývala vetkána značka výrobce nebo města; odstřižení okraje označovalo sukno za vadné, a takové sukno se proto nesmělo prodávat v městské tržnici mezi řádným zbožím.

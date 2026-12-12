@@ -1,0 +1,58 @@
+id: '195'
+list: '195'
+strana: recto
+sken: 279
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    en sa maison que ung apprentis pour une fois et non pas deux ne trois; lequel apprentis seroit tenus de demourer l'espace de deux ans du mains, car de présent pluiseurs dudit mestier baillent le plus grant partie de leur ouvrage à faire ausdis apprentis, parquoy aucuns autres compagnons, qui bien scevent ouvrer, ne ont que faire et ne gaignent comme riens en ladicte ville.
+  cs: |-
+    ve svém domě víc než jednoho učně {apprentis} najednou, a ne dva nebo tři; tento učeň bude povinen zůstat [u něho] nejméně dva roky. Nyní totiž mnozí z uvedeného řemesla {mestier} svěřují větší část své práce uvedeným učňům, takže někteří jiní tovaryši {compagnons}, kteří dobře umějí pracovat, nemají co dělat a v uvedeném městě skoro nic nevydělají.
+- typ: odstavec
+  de: |-
+    3. Item, que nulz dudit mestier de caucheterie, supposé qu'il voeulle dire et faire apparoir avoir esté et demouré comme apprentis par l'espace de deux ans completz avec maistre dudit mestier, ne se entremette de taillier drap à usage de cauches, sauf pour son usage seullement, s'il n'a esté paravant examinez par lesdit eswars et repputé souffissant à ce faire.
+  cs: |-
+    3. Item, že nikdo z uvedeného nohavičkářského řemesla {mestier de caucheterie}, i kdyby tvrdil a prokázal, že byl a zůstal jako učeň po dobu celých dvou let u mistra {maistre} uvedeného řemesla, se nesmí pouštět do stříhání sukna {drap} na nohavice {cauches}, leda jen pro vlastní potřebu, pokud ho předtím nevyzkoušeli uvedení ohledači {eswars} a neuznali za způsobilého {souffissant} to dělat.
+- typ: odstavec
+  de: |-
+    4. Item, que les eswars qui en chacune année seront créés ne puissent examiner ne passer nulz montres, sans appeller avec eulx aucuns autres des maistres dudit mestier, pour éviter aux frauldes, rigueur, menaches ou haines qui à cause de ce se porroient ensievir, et que de ce ilz [facent] apparoir à nous maire et eschevins.
+  cs: |-
+    4. Item, že ohledači, kteří budou každý rok voleni, nesmějí zkoušet ani schvalovat žádné zkušební kusy {montres}[^1], aniž k sobě přizvou několik dalších mistrů uvedeného řemesla, aby se předešlo podvodům, přílišné přísnosti, hrozbám nebo nenávisti, které by z toho mohly vzejít; a že to nám, starostovi {maire} a konšelům {eschevins}, [mají] prokázat.
+- typ: odstavec
+  de: |-
+    Lesquelles choses dessusdictes et chacune d'icelles nous avons ordonné et ordonnons et les enjoingnons à tenir, entretenir et accomplir jusques à nostredicte volenté et rappel, sur et à paine de vingt solz d'amende, en quoy escherront ceulz qui feront ou yront au contraire d'aucuns des poins dessusdicts, à applicquier quinze solz à ladite ville et cincq solz ausdis eswars.
+  cs: |-
+    Všechny tyto výše uvedené věci a každou z nich jsme nařídili a nařizujeme a ukládáme je zachovávat, dodržovat a plnit až do odvolání podle naší vůle {volenté et rappel}, a to pod pokutou {amende} dvaceti sou {solz}, do níž upadnou ti, kdo by jednali nebo šli proti některému z výše uvedených bodů; z ní připadne patnáct sou uvedenému městu a pět sou uvedeným ohledačům.
+- typ: odstavec
+  de: |-
+    En tesmoing de ce nous avons mis notre scel aux causes à ces lettres, données à Amiens en nostredit eschevinage le xxiiᵉ jour du mois d'avril l'an mil quatre cens et quarante-huit, par sire Pierre de May, maieur, sire Jehan l'Orfèvre, Thibaut du Gard, Ernoul Frérot, Pierre du Gard, Jehan de Cocquerel dit Butor, Jacques aux Cousteaux, Jehan Dubos, Jehan le Prévost l'aisné, Thomas de Hénault, Jehan Murgale et Jehan de Wailly, eschevins de ladicte ville d'Amiens.
+  cs: |-
+    Na svědectví toho jsme k této listině {lettres} připojili naši soudní pečeť {scel aux causes}. Dáno v Amiens v našem řečeném konšelstvu {eschevinage} 22. dne měsíce dubna léta 1448, a to: pan Pierre de May, starosta {maieur}, pan Jehan l'Orfèvre, Thibaut du Gard, Ernoul Frérot, Pierre du Gard, Jehan de Cocquerel řečený Butor, Jacques aux Cousteaux, Jehan Dubos, Jehan le Prévost starší, Thomas de Hénault, Jehan Murgale a Jehan de Wailly, konšelé uvedeného města Amiens.
+- typ: odstavec
+  de: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts, fol. 57 rº et vº.
+  cs: |-
+    Arch. de l'hôtel de ville d'Amiens, reg. aux brefs et statuts, fol. 57 rº et vº.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    LXXXI. ORDONNANCE DE L'ÉCHEVINAGE SUR LE MÉTIER DES PAREURS DE DRAPS¹.
+  cs: |-
+    LXXXI. Nařízení konšelstva o řemesle úpravců sukna¹.
+- typ: odstavec
+  de: |-
+    En 1448, plusieurs maîtres, eswards et valets du métier des pareurs de draps d'Amiens se plaignirent à l'échevinage de ce que certains
+  cs: |-
+    Roku 1448 si několik mistrů {maîtres}, ohledačů {eswards} a pacholků {valets} z řemesla úpravců sukna {pareurs de draps} v Amiens stěžovalo konšelstvu {échevinage}, že někteří
+- typ: odstavec
+  de: |-
+    ¹ Les pareurs, qui d'abord avaient été séparés des autres métiers adonnés à la fabrication des draps, formèrent, en 1345, une seule et même corporation avec les tisserands de draps (voy. t. Iᵉʳ, p. 514). Plus tard on les trouve tantôt réunis aux tisserands et aux teinturiers, tantôt isolés.
+  cs: |-
+    ¹ Úpravci {pareurs}, kteří byli zprvu oddělení od ostatních řemesel zabývajících se výrobou sukna, vytvořili roku 1345 s tkalci sukna {tisserands de draps} jediný společný cech {corporation} (viz sv. I, s. 514). Později je nacházíme hned spojené s tkalci a barvíři {teinturiers}, hned samostatné.
+poznamky:
+- n: 1
+  text: |-
+    Montre – „ukázka“, tj. zkušební kus, který uchazeč o mistrovství předváděl ohledačům (obdoba mistrovského kusu).

@@ -1,0 +1,48 @@
+id: '478'
+list: '478'
+strana: verso
+sken: 562
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    paine de c solz parisis d'amende, à applicquier, est assavoir : iiii livres au pourfit de la ville et xx solz, xv solz ausdicts eswars et v solz audit cierge.
+  cs: |-
+    pokutou {amende} 100 pařížských sou {solz parisis}, rozdělenou takto: 4 libry {livres} ve prospěch města a [zbylých] 20 sou – 15 sou ohledačům {eswars} a 5 sou na svíci {cierge}.
+- typ: odstavec
+  de: |-
+    9. Item, aussy que nulz desdicts tisserans ne autrez ne porront délivrer aucuns draps sans sel, excepté les draps forains, sur xl solz parisis d'amende, à applicquer comme dessus.
+  cs: |-
+    9. Item, také nikdo z tkalců {tisserans} ani jiní nesmějí vydávat žádná sukna {draps} bez pečeti {sel}, vyjma přespolních suken {draps forains}, pod pokutou 40 pařížských sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    10. Item, ne porront aussy délivrer aucuns draps forains, qu'ilz ne ayent esté montrez ausdicts eswars d'icelluy mestier et que iceulx draps ne soient souffisamment fais, sur semblable amende de xl solz parisis pour drap et des autrez à l'équipolent, à icelle amende applicquier comme dessus.
+  cs: |-
+    10. Item, nesmějí také vydávat žádná přespolní sukna, dokud nebyla ukázána ohledačům tohoto řemesla {mestier} a dokud tato sukna nejsou dostatečně zhotovena, pod stejnou pokutou 40 pařížských sou za [každé] sukno a u ostatních úměrně {à l'équipolent}, přičemž se tato pokuta rozdělí jako výše.
+- typ: odstavec
+  de: |-
+    11. Item, que chacun tisseran de draps demourans en ladicte ville et banlieue d'Amiens sera tenu de avoir enseigne et merque différente l'une de l'autre et de mettre en chacune pièce de drap par luy tissu sadicte merque et enseigne, afin que l'en ayt congnoissance de celluy qui airoit tissu ledict drap, sur paine de xx solz parisis d'amende, à applicquier comme dessus.
+  cs: |-
+    11. Item, každý tkadlec sukna {tisseran de draps} bydlící ve městě Amiens a jeho předměstském okrsku {banlieue} je povinen mít znamení {enseigne} a značku {merque} odlišnou od ostatních a dávat svou značku a znamení na každý kus sukna, který utká, aby se vědělo, kdo sukno utkal, pod pokutou 20 pařížských sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    12. Item, que tous faulx draps qui seront fais en la juridicion de ladicte ville et banlieue d'Amiens seront ars, ensemble tous faulx fillez fais de faulces laines, mesmes que tous ceulx qui porront de ce estre actainctz perderont leur mestier et le marchandise an et jour et se escherront en l'amende de xl solz envers ladicte ville.
+  cs: |-
+    12. Item, všechna falešná sukna, která budou vyrobena v obvodu pravomoci {juridicion} města Amiens a jeho předměstského okrsku, budou spálena {ars}, a spolu s nimi všechny falešné příze {fillez} z falešné vlny {laines}; a všichni, kdo z toho budou usvědčeni, ztratí své řemeslo a obchod na rok a den a propadnou pokutě 40 sou ve prospěch města.
+- typ: odstavec
+  de: |-
+    13. Item, que nulz d'icelluy mestier de tisseran, pareurs, cappelliers ne autrez gens quelz qu'ilz soient ne se porront entremettre de mettre laine en œuvre en icelle ville d'Amiens, ne achetter de quelque personne que ce soit aucunes laines en estain, en traime ou fillé qui soit gras, que premièrement ce ne ayt esté monstré par les vendeurs ou achetteurs aux eswars d'icelluy mestier de tisseran, afin de éviter que nulz de ceulx à qui on baille chacun jour avant ladicte ville d'Amiens lesdicts estain et traime à filler ne les puissent vendre, comme par cy-devant ilz ont aucune fois fait, au moien de quoy iceulx tisserans et autrez ont eu de grans dommages, sur paine xl solz parisis d'amende, à applicquier : xxx solz à la ville et x solz ausdicts eswars et cierge, et aussy que nulz d'iceulx eswars ne soient sy osez de achetter eulx-mesmes lesdicts estain, traime ou fillé, sur paine de privacion dudit mestier, jusques au rappel de mesdicts seigneurs, et de pareille amende à applicquier comme dessus.
+  cs: |-
+    13. Item, nikdo z tohoto tkalcovského řemesla, z úpravců {pareurs}, kloboučníků {cappelliers} ani jiní lidé, ať jsou kdokoli, se nesmějí v tomto městě Amiens zabývat zpracováním vlny ani od kohokoli kupovat žádnou vlnu jako česanou vlnu {estain}, útek {traime} nebo přízi {fillé}, která je mastná, dokud ji prodávající nebo kupující neukážou ohledačům tohoto tkalcovského řemesla; [to proto,] aby nikdo z těch, jimž se každý den po městě Amiens dává česaná vlna a útek ke spřádání, je nemohl prodávat, jak to dříve někdy činili, čímž tito tkalci a jiní utrpěli velké škody; pod pokutou 40 pařížských sou, rozdělenou takto: 30 sou městu a 10 sou ohledačům a na svíci. A také žádný z těchto ohledačů se nesmí opovážit sám kupovat takovou česanou vlnu, útek nebo přízi, pod trestem ztráty řemesla až do odvolání mých pánů[^1] a pod stejnou pokutou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    14. Item, semblablement que nulz maistres dudit mestier, aprez qu'ilz aroient délaissié ledict mestier par aucune espace de temps et vendu ou donné à autruy leurs oustilz à ce servans, ne porront revenir à besongnier dudit mestier en icelle ville d'Amiens, que préalablement ilz ne le ayent fait savoir aux eswars d'icelluy mestier et leur ayent paié la somme de v solz, ainsy que de tout temps ilz ont acoustumé faire, afin que iceulx eswars puissent congnoistre
+  cs: |-
+    14. Item, podobně žádní mistři {maistres} tohoto řemesla, kteří by na nějakou dobu řemeslo opustili a prodali nebo darovali jiným své nástroje {oustilz} k němu sloužící, se nesmějí vrátit k práci v řemesle v tomto městě Amiens, dokud to předem neoznámí ohledačům tohoto řemesla a nezaplatí jim částku 5 sou, jak bývali odjakživa zvyklí, aby tito ohledači mohli znát
+poznamky:
+- n: 1
+  text: |-
+    „Mesdicts seigneurs“ – starosta a konšelé; formulace prozrazuje městského písaře, který usnesení konšelstva
+    zapisoval do rejstříku.

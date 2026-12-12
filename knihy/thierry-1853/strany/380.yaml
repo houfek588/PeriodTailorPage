@@ -1,0 +1,60 @@
+id: '380'
+list: '380'
+strana: verso
+sken: 464
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    2. Item, et se faulte y est trouvée, tant en longueur comme en largeur, et que ce viengne à congnoissance de nous maire et eschevins, ou de noz commis et depputez, ladite saye ainsy trouvée sera desliscée d'une lisière, et l'ouvrier condempné en lx solz parisis d'amende, les xlv solz parisis au prouffit de ladite ville, et les xv solz parisis au prouffit des eswars dudit mestier. Et, se ladite saie poeult revenir en sa longueur et largeur par le rapoinctier et reconrer deux fois, ce qui est facile, en ce cas ladicte saie demourra bonne, et l'ouvrier non condempné en amende.
+  cs: |-
+    2. Item, bude-li na ní shledána vada {faulte}, ať v délce, nebo v šíři, a dojde-li to ke známosti nás, starosty {maire} a konšelů {eschevins}, nebo našich pověřenců a zmocněnců {commis et depputez}, bude takto shledané saie {saye} odstřižen jeden okraj {lisière}[^1] a řemeslník {ouvrier} bude odsouzen k pokutě {amende} 60 pařížských sou {solz parisis}, z toho 45 pařížských sou ve prospěch řečeného města a 15 pařížských sou ve prospěch ohledačů {eswars} řečeného řemesla {mestier}. Může-li však řečená saie nabýt [předepsané] délky a šíře tím, že se znovu napne {rapoinctier} a dvakrát znovu apretuje {reconrer},[^2] což je snadné, pak zůstane řečená saie dobrá a řemeslník nebude odsouzen k pokutě.
+- typ: odstavec
+  de: |-
+    3. Item, se aucuns sont trouvez qui aient ourdy leurs saies en peu de conte, auquelz aient racourchye lesdites saies bien ou du moins, telle saie ne sera point rapointie, mais sera l'ouvrier condempné en pareille amende que dessus.
+  cs: |-
+    3. Item, budou-li shledáni někteří, kdo by své saie snovali {ourdy} s malým počtem [nití] {conte}, a řečené saie tak více či méně zkrátili, taková saie se nebude znovu napínat {rapointie}, nýbrž řemeslník bude odsouzen k téže pokutě jako výše.
+- typ: odstavec
+  de: |-
+    4. Item, avons aussy ordonné que la longueur sera prinse des estendées desdites saies, telles qu'elles estoient en ladite ville de Franchise, ausquelles sera mis seigne de ladite longueur, affin que lesdis saieteurs en puissent reconnoître seurement; et se aucuns saieteurs ont estendées, elles seront visitées, assavoir se elles ont leurs longueurs, tellement qu'il ne y ait nulz abus esdites longueurs.
+  cs: |-
+    4. Item, nařídili jsme také, že délka se bude brát podle napínacích rámů {estendées}[^3] řečených saie, jaké byly v řečeném městě Franchise; na ty se dá znamení {seigne} řečené délky, aby se podle nich řečení sajetáři {saieteurs} mohli spolehlivě řídit; a mají-li někteří sajetáři [vlastní] rámy, budou prohlédnuty {visitées}, zda mají správnou délku, aby se s řečenými délkami nedály žádné zlořády.
+- typ: odstavec
+  de: |-
+    5. Item, nulz ouvriers de saies ne porra tistre à lumière, de vespre ne du matin, sur paine de xx solz parisis d'amende, moictié à applicquier à ladite ville, et l'autre ausdis eswars.
+  cs: |-
+    5. Item, žádný řemeslník, který dělá saie, nesmí tkát {tistre} při světle, večer ani ráno, pod pokutou 20 pařížských sou, z níž polovina připadne řečenému městu a druhá řečeným ohledačům.
+- typ: odstavec
+  de: |-
+    6. Item, pour ce que en ladite ville de Franchise estoit acoustumé que lesdis saieteurs avoient leurs ouvroirs sur rue ès premiers et seconds estaiges des maisons, tellement que on les povoit oïr ouvrer des rues, affin qu'ilz ne ouvrassent de vespre ne du matin à la chandelle, nous avons ordonné, à cause de ce que à présent ilz ne poeuvent ancoires, pour ce faire, trouver maisons propices en cesdite ville, qu'ilz ouvreront par congié ès lieux plus propices de leurs demoeurés, où ilz povoient mectre et asseoir leurs estilles, se ainsy n'est que les aucuns d'eulx aient leurs ouvroirs sur rue, ouquel cas, ceulx qui les ont, y seront tenus ouvrer sur pareille amende de xx solz parisis, à aplicquier comme dessus.
+  cs: |-
+    6. Item, poněvadž v řečeném městě Franchise bylo zvykem, že řečení sajetáři měli své dílny {ouvroirs} do ulice v prvním a druhém patře domů, takže bylo z ulice slyšet, jak pracují, aby nepracovali večer ani ráno při svíčce, nařídili jsme – protože si k tomu v tomto městě zatím nemohou najít vhodné domy –, že budou se svolením pracovat na nejvhodnějších místech svých obydlí, kde by mohli postavit a usadit své tkalcovské stavy {estilles}; leda by někteří z nich měli dílny do ulice: v tom případě budou ti, kdo je mají, povinni v nich pracovat pod stejnou pokutou 20 pařížských sou, jež připadne jako výše.
+- typ: odstavec
+  de: |-
+    7. Item, ne porra nulz mectre jus les saies du mestier, qu'elles ne soient signées du petit sceau à ce ordonné, armoié des armes de ladicte ville, en démonstrans qu'elles aront esté faictes en icelle ville; et se ilz en font aucunes aportées de dehors, elles ne porteront point ledit fer.
+  cs: |-
+    7. Item, nikdo nesmí sejmout {mectre jus} saie řemesla [ze stavu],[^4] dokud nejsou označeny malou pečetí {petit sceau} k tomu určenou, opatřenou znakem řečeného města, na důkaz, že byly vyrobeny v tomto městě; a dají-li si nějaké [saie] přinést zvenčí, ty řečené pečetidlo {fer} nést nebudou.
+- typ: odstavec
+  de: |-
+    8. Item, nulz marchans estrangiers ne porront achetter saies en ladicte ville, qu'elles ne soient tainttes et appoinctiés, scellées et merquiés du fer de ladite ville, affin qu'il ne y ait fraulde commise esdites saies, et aussy que icelle ville ne perde son droit de sceau et eswart.
+  cs: |-
+    8. Item, žádní cizí kupci {marchans estrangiers} nesmějí v řečeném městě kupovat saie, které nejsou obarvené a upravené {appoinctiés}, zapečetěné {scellées} a označené pečetidlem řečeného města, aby se s řečenými saie nepáchal podvod a také aby toto město nepřišlo o své právo pečeti a ohledání {eswart}.
+- typ: odstavec
+  de: |-
+    9. Item, ne porront nulz foullons, fouller que trois saies à une fois, et
+  cs: |-
+    9. Item, žádní valcháři {foullons} nesmějí valchovat najednou víc než tři saie a
+poznamky:
+- n: 1
+  text: |-
+    Desliscée d'une lisière – saie se odstřihl jeden okraj (lisière); kus tím byl viditelně označen jako vadný a nemohl se prodávat jako řádné zboží.
+- n: 2
+  text: |-
+    Rapoinctier (rapointier) – znovu napnout a srovnat na předepsanou míru; *reconrer* – znovu apretovat (conreer, srov. „conrée“ = apretura v čl. 1 na [[379|s. 379]] a „conreur“ = apretér v čl. 12–14). Tvar „reconrer“ je v tisku zřejmě zkomolený za „reconreer“; ponechán podle tisku.
+- n: 3
+  text: |-
+    Estendées – patrně napínací rámy (rámy, na nichž se saie po valchování napínala na předepsanou délku), případně měrná zařízení s vyznačenou délkou. Smysl článku: vzorové rámy se zhotoví podle arraských (z „Franchise“), označí se na nich úřední délka a rámy jednotlivých sajetářů se podle nich přezkoumají.
+- n: 4
+  text: |-
+    Mectre jus (doslova „dát dolů“) – nejspíš sejmout hotový kus ze stavu; malou pečeť se znakem města přikládali ohledači při obchůzce po domech sajetářů (čl. 30–31 na s. 383). Možný je i výklad „složit na prodej“.

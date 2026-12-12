@@ -1,0 +1,55 @@
+id: '474'
+list: '474'
+strana: verso
+sken: 558
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    mestier ; et se par dedens il se part, ledit maistre n'en porra avoir ung autre jusques au demy-an passé du jour que ledit apprentis sera entré en son service, sur paine et amende de xx solz, à applicquer : dix solz à ladicte ville, cincq solz aux eswars et à ladite confrairie.
+  cs: |-
+    řemeslu {mestier}; a odejde-li [učeň] během té doby, nesmí mistr {maistre} mít jiného, dokud neuplyne půl roku ode dne, kdy učeň {apprentis} vstoupil do jeho služby, pod trestem a pokutou {amende} 20 sou {solz}, rozdělenou takto: deset sou městu, pět sou ohledačům {eswars} a [pět] bratrstvu {confrairie}[^1].
+- typ: odstavec
+  de: |-
+    4. Item, et adfin que l'on puist savoir ledit jour, sera tenu chacun apprentis, soit homme ou femme, à l'entrer en sondit service, paier huit solz pour sa bien-venue, c'est assavoir : quatre solz ausdis maistres et eswars et autres quatre solz à ladite confrairie, qui de ce tenra conterolle et registre.
+  cs: |-
+    4. Item, aby bylo možné ten den zjistit, je každý učeň, ať muž, nebo žena, povinen při nástupu do služby zaplatit osm sou jako uvítací poplatek {bien-venue}, totiž čtyři sou mistrům a ohledačům a další čtyři sou bratrstvu, které o tom povede záznam {conterolle} a rejstřík {registre}.
+- typ: odstavec
+  de: |-
+    5. Item, que nulz desdis apprentis, par dedens ledit demy-an, ne se porront partir de son service pour aller parfaire ses apprentissaiges soubz autre maistre en ladite ville, se n'est du consentement de son premier maistre ou qu'il soit allé de vie à trespas, sur peine et amende de vingt solz, à applicquier comme dessus, en quoy escherront lesdis apprentis et son second maistre qu'il le prendra, chacun par moictié.
+  cs: |-
+    5. Item, žádný z učňů nesmí během tohoto půlroku odejít ze své služby, aby dokončil učení {apprentissaiges} u jiného mistra ve městě, leda se souhlasem svého prvního mistra nebo když tento zemře, pod trestem a pokutou dvaceti sou, rozdělenou jako výše; tu zaplatí učeň a jeho druhý mistr, který ho přijme, každý polovinou.
+- typ: odstavec
+  de: |-
+    6. Item, que, quant aucun, ayant fait ses apprentissaiges hors de ladite ville ledit temps et espasse, vouldra besongnier en ladite ville dudit mestier, il sera tenu paier pour sa bien-venue la somme de six solz, c'est assavoir : trois solz à ladite confrairie et ancoires trois ausdis eswars et maistres, dont le maistre qui le mectera en besongne sera responssable.
+  cs: |-
+    6. Item, když se někdo, kdo se vyučil mimo město po uvedenou dobu a lhůtu, bude chtít ve městě živit tímto řemeslem, je povinen zaplatit jako uvítací poplatek částku šest sou, totiž tři sou bratrstvu a další tři ohledačům a mistrům; za to ručí mistr, který mu dá práci.
+- typ: odstavec
+  de: |-
+    7. Item, que s'aucun besongnant dudit mestier est trouvé avoir pelures merlez avec mère layne, pour ce que l'ouvrage qui de ce seroit fait se mengeroit des vers ou autrement se gasteroit, ladite layne sera rompue et sy escherra le délinquant en amende de quarante solz, à applicquier : vingt solz à ladite ville, dix solz ausdis eswars et maistres et autres dix solz à ladite confrairie.
+  cs: |-
+    7. Item, shledá-li se, že někdo, kdo pracuje v tomto řemesle, má kožní vlnu {pelures} smíšenou s pravou vlnou {mère layne}[^2], bude tato vlna roztrhána {rompue}, protože práci z ní zhotovenou by sežrali červi nebo by se jinak kazila; a provinilec navíc propadne pokutě čtyřiceti sou, rozdělené takto: dvacet sou městu, deset sou ohledačům a mistrům a dalších deset sou bratrstvu.
+- typ: odstavec
+  de: |-
+    8. Item, que quant la laine sera trouvée grasse ou brûlée, mal ouvrée ou mal pingniée, icelluy ou celle par qui le fraulde procédera l'amendera de quarante solz, à applicquier comme dessus.
+  cs: |-
+    8. Item, shledá-li se vlna {laine} mastnou nebo spálenou, špatně zpracovanou nebo špatně vyčesanou {pingniée}, zaplatí ten nebo ta, od koho podvod pochází, pokutu čtyřiceti sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    9. Item, que nulz de ladite ville ou de dehors ayant houppe à vendre en icelle ville ne le puist vendre, soit pour mener hors de ladite ville, ou pour mectre en oeuvre en icelle, sans préalablement avoir esté par lesdis eswars visitée s'elle est bonne et léalle, et que iceulx eswars, pour leur peine, destourbier et sallaire, soient paiez par le vendeur de douze deniers pour chacun sacq du poix de quarante livres ou environ de ladite houppe, sur pareille amende de vingt solz, à applicquier comme dessus.
+  cs: |-
+    9. Item, nikdo z města ani zvenčí, kdo má v tomto městě na prodej chomáč {houppe}, jej nesmí prodat, ať k vývozu z města, nebo ke zpracování v něm, aniž jej předtím ohledači prohlédnou {visitée}, zda je dobrý a poctivý; a těmto ohledačům zaplatí prodávající za jejich námahu, zdržení {destourbier} a mzdu dvanáct denárů {deniers} za každý pytel chomáče o váze asi čtyřiceti liber {livres}, pod stejnou pokutou dvaceti sou, rozdělenou jako výše.
+- typ: odstavec
+  de: |-
+    10. Item, que chacun an seront esleux et nommez trois maistres dudit mestier, pour estre eswars d'icelluy, lesquelz eswars ainsy nommez et esleux par la pluspart d'iceulx maistres feront serment par devant nous de tenir lesdis briefz.
+  cs: |-
+    10. Item, každý rok budou zvoleni a jmenováni tři mistři tohoto řemesla za jeho ohledače; tito ohledači, takto jmenovaní a zvolení většinou těchto mistrů, složí před námi přísahu, že budou dodržovat tyto řády {briefz}.
+poznamky:
+- n: 1
+  text: 'Tisk: „cincq solz aux eswars et à ladite confrairie“ – aby součet dal 20 sou, rozumí se pět sou ohledačům a pět bratrstvu.'
+- n: 2
+  text: |-
+    Pelures – kožní vlna, tj. vlna získaná z kůží poražených ovcí (méněcenná, snadno ji napadají moli); mère layne
+    (mère-laine) – nejlepší vlna z hřbetu a boků ovce stříhané zaživa.

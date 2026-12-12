@@ -1,0 +1,140 @@
+# Knižní výjimky glosáře – Thierry, Recueil des monuments inédits du Tiers État, t. II (Amiens, 1853), listiny 1400–1578.
+# Přepisy sdílených hesel platí jen pro tuto knihu (viz nastroje/glosar_io.py, vrstva 3).
+hesla:
+- id: kabatecnik
+  cs: kabátcář
+  hledat:
+  - \bkabátcář\w*
+  pozn: |-
+    Pourpointier – řemeslník šijící kabátce (pourpoints); v Troyes 1400 v jednom cechu se šiči a jupkaři.
+- id: prisezni
+  tvary:
+  - juré
+  - jurez
+  - jurés
+  - maistres jurez
+  - maistre juré
+  - jurez et gardes
+  - maistrez jurez
+  - maistres jurés
+  nahradit_tvary: true
+- id: strazce
+  tvary:
+  - garde
+  - gardes
+  - gardes du mestier
+- id: lieutenant
+  vynechat: true
+- id: zastupce
+  tvary:
+  - lieutenant
+  - lieutenans
+  - lieuxtenans
+  - lieuxtenant
+  - lieutenant général
+- id: prevot-pariz
+  tvary:
+  - prévost de Paris
+  - prevost de Paris
+  - prévôt de Paris
+  nahradit_tvary: true
+- id: prevot
+  tvary:
+  - prévost
+  - prevost
+  - prévôt
+- id: oblek
+  vynechat: true
+- id: odev
+  tvary:
+  - habit
+  - habits
+- id: sukne
+  vynechat: true
+- id: jupka
+  tvary:
+  - gippon
+  - gipon
+  - jupon
+  nahradit_tvary: true
+- id: delnik
+  cs: řemeslník
+  hledat:
+  - \břemeslní\w*
+- id: galanternik
+  cs: kramář
+  hledat:
+  - \bkramář\w*
+  tvary:
+  - mercier
+  - merciers
+  - marchans merciers
+  - marchands merciers
+  - marchant mercier
+  - Merciers
+  - merchier
+  - merchiers
+  nahradit_tvary: true
+  pozn: |-
+    Mercier – pařížský kramář, obchodník s hedvábím, suknem, prýmky a drobným zbožím (viz lespinasse-1892).
+- id: kramarstvi
+  tvary:
+  - mercerie
+  - marchandise de mercerie
+- id: cepicar
+  tvary:
+  - bonnetier
+  - bonnetiers
+  - bonnettier
+- id: tapiser
+  cs: tapisér
+  kategorie: remeslo
+  hledat:
+  - \btapisér\w*
+  tvary:
+  - tapissier
+  - tapissiers
+  - tappissier
+  pozn: |-
+    Tapissier v Amiens 15. stol. – tkadlec tapiserií a koberců (ne čalouník jako v Paříži 18. stol.).
+- id: calounik
+  vynechat: true
+- id: cepec
+  tvary:
+  - coiffe
+  - coiffes
+  - coëffe
+  - coiffes de nuit
+  nahradit_tvary: true
+- id: cepice
+  tvary:
+  - bonnet
+  - bonnets
+  - bonnetz
+- id: hedvabny-odpad
+  tvary:
+  - bourre de soie
+  nahradit_tvary: true
+- id: vlneny-odpad
+  tvary:
+  - bourre
+  - boure
+  - bourre de laine
+- id: pecetidlo
+  tvary:
+  - fer
+  - fers
+  - fer des jurés
+  - fer des eswards
+  - petit fer
+- id: chomac
+  tvary:
+  - houppe
+  - houppes
+  - houppes à faire sayette
+- id: saie
+  tvary:
+  - saie
+  - saye
+  - saies
+  - sayes

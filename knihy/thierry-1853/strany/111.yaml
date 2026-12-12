@@ -1,0 +1,54 @@
+id: '111'
+list: '111'
+strana: recto
+sken: 195
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    pourpoins, jacques ou jacquettes soient de fustane et de toille noeufve et amplis d'estoffe souffissamment tout d'une sorte, c'est assavoir de coton ou de boure de soie. Quant ausdis pourpoins et quant ausdis jacques ou jacquettes, qu'ils soient amplis tout d'estoupes de boure de soye ou de coton, chacun amplage mis à par lui, comme dit est.
+  cs: |-
+    kabátce {pourpoins}, jaky {jacques} nebo krátké jaky {jacquettes} z barchetu {fustane} a nového plátna {toille} a ať jsou dostatečně vycpané {amplis} výplní {estoffe} jednoho druhu, totiž bavlnou {coton} nebo hedvábným odpadem {boure de soie}. Pokud jde o uvedené kabátce a o uvedené jaky nebo krátké jaky, ať jsou vycpané celé koudelí {estoupes} z hedvábného odpadu nebo z bavlny, každá vycpávka {amplage} zvlášť, jak bylo řečeno.
+- typ: odstavec
+  de: |-
+    4. Item, et s'il advenoit que aucun vousist emplir lesdis pourpoins, jacques ou jacquettes, tous d'estouppes, de boure, de drap, ou d'autres estoffes que de coton ou boure de soye, que lesdis pourpoins, jacques ou jacquettes, avant qu'ilz soient cousus, soient noirchis, affin que on en ait congnoissance dudit amplage, et que le peuple n'en soit décheu; et se aucun est trouvé faisant ou avoir fait le contraire d'aucunes des choses dessusdites, il sera enqueux pour chacune fois en amende de xx solz parisis, à appliquier moictié à ladicte ville, et v solz pour convertir en le réparacion du cierge dudit mestier, et v solz aux eswards qui seront ordonnez sur ledit mestier. Et aussy l'ouvrage qui sera trouvé ainsy mal fait sera ars par justice, au devant de le maison de cellui qui ainsy l'ara mal faict, ou de celui qui le volra vendre¹, affin que les autrez y prengnent exemple.
+  cs: |-
+    4. Item, a kdyby se stalo, že by někdo chtěl vycpat {emplir} uvedené kabátce, jaky nebo krátké jaky celé koudelí {estouppes}, chlupy {boure}[^1], suknem {drap} nebo jinými látkami než bavlnou nebo hedvábným odpadem, ať jsou uvedené kabátce, jaky nebo krátké jaky ještě před sešitím začerněny {noirchis}[^2], aby se o této vycpávce vědělo a lid nebyl klamán; a bude-li někdo přistižen, že dělá nebo udělal opak čehokoli z výše uvedeného, propadne pokaždé pokutě {amende} 20 pařížských sou {solz parisis}, z nichž polovina připadne uvedenému městu, 5 sou se použije na opravu svíce {cierge} uvedeného řemesla {mestier} a 5 sou připadne ohledačům {eswards}, kteří budou nad uvedeným řemeslem ustanoveni. A také výrobek {ouvrage}, který bude shledán takto špatně udělaným, bude soudně spálen {ars par justice} před domem toho, kdo ho takto špatně udělal, nebo toho, kdo ho bude chtít prodat¹, aby si z toho ostatní vzali příklad.
+- typ: odstavec
+  de: |-
+    5. Item, que nulz ne puist ouvrer, lever ne tenir ouvroir en chambre secrètement, ne ailleurs, dudit mestier de pourpointerie en ledicte ville, s'il n'est trouvé ouvrier souffissant par le dit des eswars dudit mestier et par eulx passé ouvrier, que, premièrement et anchois qu'il puist lever ne ouvrer dudit mestier, il paye aux maistres dudit mestier x s. p. à convertir moictié au prouffit dudit cierge et l'autre moictié à despendre entre les maistres, eswars et compagnons dudit mestier, et avec ce paier ii s. pour une fois au varlet de le bonière dudit mestier, pour sa paine de les assambler ensamble.
+  cs: |-
+    5. Item, nikdo nesmí v uvedeném městě pracovat v uvedeném kabátcářském řemesle {mestier de pourpointerie}, zřídit si v něm [živnost] ani mít dílnu {ouvroir}, tajně v komoře ani jinde, nebude-li výrokem ohledačů {eswars} uvedeného řemesla shledán způsobilým {souffissant} řemeslníkem {ouvrier} a jimi za řemeslníka uznán a nezaplatí-li nejprve, dříve než smí řemeslo zřídit nebo v něm pracovat, mistrům {maistres} uvedeného řemesla 10 pařížských sou, z nichž polovina se použije ve prospěch uvedené svíce a druhá polovina se utratí mezi mistry, ohledači a tovaryši {compagnons} uvedeného řemesla; a kromě toho zaplatí jednorázově 2 sou sluhovi korouhve {varlet de le bonière}[^3] uvedeného řemesla za jeho námahu se svoláváním [členů].
+- typ: odstavec
+  de: |-
+    6. Item, que aucuns dudit mestier, parmentiers, viésiers, flépiers de ledicte ville ne autres, ne puissent faire ne faire faire aucuns pourpoins, jacques ou jacquettes, pour vendre ou faire vendre en icelle ville, qui soient emplis de autres estoffes² ne fais par aultre manière que dessus est déclairé, sur et à paine de xx s. d'amende, à applicquier comme dessus est dit, et d'iceulz ouvrages estre ars, comme dit est, au devant de le maison du faiseur ou du vendeur; et aussy que lesdis viésiers ne puissent vendre aucuns pourpoins de fustane qu'ilz ne soient noirchis au devant qu'ilz les vendent, sur et à paine dessus dicte.
+  cs: |-
+    6. Item, nikdo z uvedeného řemesla, ani krejčí {parmentiers}, starinářové {viésiers} či vetešníci {flépiers}[^4] uvedeného města, ani nikdo jiný nesmí dělat ani dávat dělat žádné kabátce, jaky nebo krátké jaky aby je v tomto městě prodával nebo dával prodávat, které by byly vycpány jinými látkami² nebo udělány jiným způsobem, než je výše vyloženo, a to pod pokutou 20 sou, jež se rozdělí, jak bylo řečeno výše, a pod trestem spálení těchto výrobků, jak bylo řečeno, před domem výrobce nebo prodavače; a také uvedení starinářové nesmějí prodávat žádné barchetové kabátce, nebudou-li před prodejem začerněny, pod výše uvedeným trestem.
+- typ: odstavec
+  de: |-
+    7. Item, que les maistrez jurez dudit mestier ne autrez quelconquez ouvrant d'icelui mestier ne porra ou devera vendre draps à détail, sur l'amende de
+  cs: |-
+    7. Item, přísežní mistři {maistrez jurez} uvedeného řemesla ani kdokoli jiný, kdo v tomto řemesle pracuje, nesmějí ani nemají prodávat sukno {draps} v drobném, pod pokutou
+- typ: odstavec
+  de: ¹ C'était le bourreau qui faisait ces exécutions.
+  cs: ¹ Tyto exekuce vykonával kat.
+- typ: odstavec
+  de: |-
+    ² Une ordonnance du 7 janvier 1465 permit aux pourpointiers, attendu la cherté du coton, qui valait iiiiˢ viiiᵈ la livre, d'emplir « les corps des pourpoints de laine blanche, nette, lavée et gardée pendant un an. »
+  cs: |-
+    ² Nařízení ze 7. ledna 1465 dovolilo kabátcářům {pourpointiers} vzhledem k drahotě bavlny, jejíž libra stála 4 sou 8 denárů, vycpávat „trupy kabátců bílou vlnou {laine}, čistou, vypranou a rok uleženou“.
+poznamky:
+- n: 1
+  text: |-
+    Boure (bourre) bez dalšího určení – zvířecí chlupy a odpad z postřihování sukna, levná vycpávka; na rozdíl od „boure de soie“, hedvábného odpadu, který stanovy povolují.
+- n: 2
+  text: |-
+    Začernění (noirchir) mělo zřejmě viditelně označit kabátce s nedovolenou nebo horší vycpávkou, aby kupující nebyl oklamán; jak přesně se provádělo (obarvením plátna či podšívky), text neuvádí.
+- n: 3
+  text: |-
+    Varlet de le bonière (= bannière), sluha korouhve – placený sluha (posel) řemesla, které patřilo k jedné z amienských korouhví (bannières, sdružení řemesel), nikoli pacholek-tovaryš; obesílal členy ke shromážděním a společným událostem.
+- n: 4
+  text: |-
+    Viésier i flépier (pikardská podoba slova fripier) označují obchodníky se starými šaty a jiným použitým zbožím; v překladu je rozlišujeme jako starináře a vetešníky.

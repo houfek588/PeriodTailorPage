@@ -1,0 +1,53 @@
+id: '333'
+list: '333'
+strana: recto
+sken: 348
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    procédés que les draps, comme le prouvent ces mots de l'article vii : que nul maistre ne porra faire ouvrage en chausseterie que ce ne soit de bon drap de trayme et de caine. Les drapiers-chaussetiers formaient à Abbeville une confrérie sous l'invocation de Dieu et de saint Eustache, et chaque nouveau maître était tenu, à son entrée dans le métier, de payer dix sols à cette confrérie; il devait, de plus, deux sols chaque année pour ses vigilles.
+  cs: |-
+    postupy jako sukno {draps}, jak dokazují tato slova článku 7: „že žádný mistr nesmí dělat nohavičkářské zboží {ouvrage en chausseterie}, ledaže by bylo z dobrého sukna z útku {trayme} a osnovy {caine}“. Soukeníci-nohavičkáři {drapiers-chaussetiers} tvořili v Abbeville bratrstvo {confrérie} zasvěcené Bohu a svatému Eustachovi a každý nový mistr {maître} byl povinen zaplatit tomuto bratrstvu při vstupu do řemesla {métier} deset sou {sols}; kromě toho platil každoročně dvě sou „za své vigilie“ {vigilles}[^1].
+- typ: odstavec
+  de: 1497. 14 Août.
+  cs: 14. srpna 1497.
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces présentes lettres verront ou orront, les maire et eschevins de la ville d'Abbeville, salut. Savoir faisons que, sur la requeste à nous faite par les maistres et eswars, marchans drappiers et chaussetiers d'icelle ville, et en ampliant les eddis, ordonnances et estatus à eulx aultrefois par nous accordez sur l'estat de leur dite enseigne, nous avons ordonné, edditté, estatué les pointz et articles qui enssuivent.
+  cs: |-
+    Všem, kdo tuto listinu {lettres} uvidí nebo uslyší, starosta {maire} a konšelé {eschevins} města Abbeville, pozdrav. Oznamujeme, že na žádost, kterou nám předložili mistři {maistres} a ohledači {eswars}, obchodníci soukeníci a nohavičkáři {marchans drappiers et chaussetiers} tohoto města, a rozšiřujíce výnosy {eddis}, nařízení {ordonnances} a stanovy {estatus}, které jsme jim dříve udělili o poměrech jejich řečené korouhve {enseigne}[^2], jsme nařídili, výnosem vydali a ustanovili body a články {articles}, které následují.
+- typ: odstavec
+  de: |-
+    1. Et primes, que doresenavant nul compaignon ne sera receu à passer maistre de la dite enseigne pour faire son chief d'œuvre, s'il n'est habille et bon ouvrier et qu'il ait esté apprentich subject l'espace de deux ans soubz un maistre de la dite ensseigne en la dite ville ou en aultre ville de loy, et que de ce faice apparoir par certifficacion du lieu où il auroit fait ses apprentissages.
+  cs: |-
+    1. A předně, že odnynějška nebude žádný tovaryš {compaignon} připuštěn k tomu, aby se stal mistrem řečené korouhve a zhotovil k tomu svůj mistrovský kus {chief d'œuvre}, není-li zručný {habille} a dobrý řemeslník {ouvrier} a nebyl-li po dobu dvou let vázaným učněm {apprentich subject} u některého mistra řečené korouhve v řečeném městě nebo v jiném městě s vlastním právem {ville de loy} a neprokáže-li to osvědčením z místa, kde se vyučil {apprentissages}.
+- typ: odstavec
+  de: |-
+    2. Item, que nul ne sera receu à estre maistre de la ditte enseigne qu'il ne faiche serment de aidier à entretenir la confrairie de Dieu et de monsieur saint Eustace establye en la paroisse Saint-Georges, et paier au prouffit de la dite confrairie, pour son entrée, la somme de dix solz pour une fois, et pour ses vigilles chacun an, deux solz.
+  cs: |-
+    2. Item, že nikdo nebude přijat za mistra řečené korouhve, nesloží-li přísahu, že bude pomáhat udržovat bratrstvo {confrairie} Boha a pana svatého Eustacha, zřízené ve farnosti sv. Jiří, a nezaplatí-li ve prospěch řečeného bratrstva za svůj vstup jednorázově částku 10 sou {solz} a za své vigilie každý rok 2 sou.
+- typ: odstavec
+  de: |-
+    3. Item, que nul maistre de la ditte ensseigne ne porra tenir en sa maison que ung apprentich seullement durant l'espace de deux ans, et ne porra tenir le dit apprentich plus de quinze jours en sa maison, qu'il ne soit responsable de paier pour le dit apprentich la somme de douze solz, c'est assavoir quatre solz à la dite confrairie, et huit solz aux maistres de la dite ensseigne.
+  cs: |-
+    3. Item, že žádný mistr řečené korouhve nesmí mít ve svém domě po dobu dvou let více než jednoho učně {apprentich} a nesmí řečeného učně držet ve svém domě déle než patnáct dní, aniž by odpovídal za zaplacení částky 12 sou za řečeného učně, totiž 4 sou řečenému bratrstvu a 8 sou mistrům řečené korouhve.
+- typ: odstavec
+  de: |-
+    4. Item, que nul maistre de la ditte enseigne ne porra mettre en œuvre nul compaignon, se il ne a aprins son mestier en ceste ville ou en aultre ville de loy, et que de ce faice apparoir souffissamment, se ce n'est ung compaignon passant son chemin, auquel ilz porront baillier à ouvrer pour trois ou quatre jours se bon leur semble, et aussy que le maistre où le compaignon ou apprentich auroit demouré ne fut content de lui, et ce sur paine de vingt solz, à applicquier dix solz à la dite ville, cincq solz à la dite confrairie, et cincq aux maieurs et eswars de la dite ensseigne.
+  cs: |-
+    4. Item, že žádný mistr řečené korouhve nesmí zaměstnávat {mettre en œuvre} žádného tovaryše, nevyučil-li se svému řemeslu {mestier} v tomto městě nebo v jiném městě s vlastním právem a neprokáže-li to dostatečně, ledaže by šlo o tovaryše na cestě {passant son chemin}, jemuž smějí dát práci na tři nebo čtyři dny, uznají-li to za dobré; a také [nesmí ho zaměstnat], nebyl-li s ním spokojen mistr, u něhož tovaryš nebo učeň předtím pobýval[^3]; a to pod trestem 20 sou, z nichž 10 sou připadne řečenému městu, 5 sou řečenému bratrstvu a 5 starostům {maieurs} a ohledačům řečené korouhve.
+poznamky:
+- n: 1
+  text: |-
+    Vigilie (vigilles) – předvečerní a zádušní pobožnosti (modlitby a mše za zemřelé), které bratrstvo konalo za své zesnulé členy; roční příspěvek členů byl zřejmě určen na jejich konání.
+- n: 2
+  text: |-
+    Enseigne (doslova „znamení, korouhev“) zde neoznačuje značku zboží, ale korouhev, tj. sdružení jednoho nebo
+    několika řemesel v Abbeville, které mělo vlastní korouhev a v jejím čele starosty korouhve (maieurs de banière,
+    srov. [[323|s. 323]]). Překládáme proto korouhev.
+- n: 3
+  text: |-
+    Věta „et aussy que le maistre où le compaignon ou apprentich auroit demouré ne fut content de lui“ navazuje na podmínky uvozené „se il ne a aprins … et que … faice apparoir“ (nevyučil-li se … a neprokáže-li…); překládáme ji proto jako další důvod zákazu: tovaryše nelze zaměstnat, nebyl-li s ním jeho dřívější mistr spokojen (zákaz přetahování pracovníků). Výklad jako další výjimka (smí se zaměstnat tovaryš, s nímž dřívější mistr nebyl spokojen) dává menší smysl, není však vyloučen.

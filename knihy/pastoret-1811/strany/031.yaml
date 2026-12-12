@@ -1,0 +1,75 @@
+id: '031'
+list: '031'
+strana: recto
+sken: 116
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    (1) C'est assavoir que tous les habitans en laditte ville et troys parroisses, pourveu qu'ilz aient demouré ung an et ung jour sans interruption, pevent draper, et ce sont tenuz de bonne et loyale layne, sans fraude.
+  cs: |-
+    (1) Totiž že všichni obyvatelé uvedeného města a tří farností, pokud v nich bydlí nepřetržitě rok a den, smějí vyrábět sukno {draper}, a jsou povinni dělat je z dobré a poctivé vlny {layne}, bez podvodu.
+- typ: odstavec
+  de: |-
+    (2) Item. Qu'ilz doivent mectre en chacun demy-drap taint en gayde, quinze livres de trayme du moins; en chacun demy-drap meslé, seize livres de trayme du moins; en chacun demy-drap blanc, dix-sept livres de trayme du moins; et en chacun grand drap, le double du moins; et si doivent estre iceulx draps faiz et ourdiz chacun au nombre de xxij filz du moins; et qui plus y veut mectre de trayme et les faire en plus hault nombre au compte de filz, faire le peut sans prejudice.
+  cs: |-
+    (2) Item. Aby do každého půlsukna {demy-drap} barveného borytem {gayde} dávali nejméně patnáct liber {livres}[^1] útku {trayme}; do každého melírovaného {meslé} půlsukna nejméně šestnáct liber útku; do každého bílého půlsukna nejméně sedmnáct liber útku; a do každého velkého sukna {grand drap} nejméně dvojnásobek. A každé z těchto suken má být zhotoveno a snováno {ourdiz} nejméně na počet 22 nití {filz}[^2]; a kdo do nich chce dát více útku a dělat je na vyšší počet nití, smí tak učinit bez újmy.
+- typ: odstavec
+  de: |-
+    (3) Item. Quant les draps sont faiz et tissuz, par les tisserans doyvent estre apportez en l'ostel commun de nostreditte ville, pardevant certains jurez en ce cognoissans et qui à ce seront commis par nostre viconte du lieu ou son lieutenant, pour ce que lors peut mieulx apparoir male tissure ou coture de drap qu'elle pourroit faire quant ilz seroient foulez.
+  cs: |-
+    (3) Item. Když jsou sukna {draps} zhotovena a utkána, mají je tkalci {tisserans} přinést na radnici {ostel commun} našeho uvedeného města před jisté přísežné {jurez}, znalé té věci, které k tomu ustanoví náš tamní vikomt {viconte} nebo jeho zástupce {lieutenant}; neboť tehdy se špatné tkaní {tissure} nebo vazba {coture}[^3] sukna může ukázat lépe, než až by byla sukna valchována {foulez}.
+- typ: odstavec
+  de: |-
+    (4) Item. S'ilz sont trouvez bons et loyaulx au visiteur, seront scellez d'un seel de cire à ce ordonné, sans lequel seel nul foulon ne les peut ou doit appareiller.
+  cs: |-
+    (4) Item. Shledá-li je ohledač {visiteur} dobrými a poctivými, budou zapečetěna voskovou pečetí {seel de cire} k tomu určenou; bez této pečeti je žádný valchář {foulon} nesmí ani nemá upravovat {appareiller}.
+- typ: odstavec
+  de: |-
+    (5) Item. Et se aucun est trouvé faisant ou avoir fait le contraire, il nous payera pour chacune foiz cinquante solz tournois d'amende.
+  cs: |-
+    (5) Item. A shledá-li se, že někdo jedná nebo jednal opačně, zaplatí nám za každý případ pokutu {amende} padesát tourských sou {solz tournois}.
+- typ: odstavec
+  de: |-
+    (6) Item. Après lesdits draps foulez et appareillez par les foulons, doivent derechef estre apportez oudit hostel commun de nostreditte ville, de devant les gardes du seel de plomb à ce commis par nostredit viconte, lesquels visitent et lisent lesdits draps entre eulx et le jour, pour veoir et savoir s'ilz sont deuement faiz et appareillez; et s'il y a barres ou autre deffault, ilz seront refusez à seeller, et nous sera payé pour la premiere barre de chacun drap cinq solz tournois d'amende, et des autres barres ou deffaultes l'amende sera arbitraire.
+  cs: |-
+    (6) Item. Poté, co valcháři sukna vyvalchují a upraví, mají být znovu přinesena na řečenou radnici našeho uvedeného města před strážce {gardes} olověné pečeti {seel de plomb}, které k tomu ustanovil náš řečený vikomt; ti sukna prohlížejí {visitent} a „čtou“ {lisent} proti dennímu světlu[^4], aby viděli a zjistili, zda jsou náležitě zhotovena a upravena. Jsou-li na nich pruhy {barres} nebo jiná vada, bude jim zapečetění odepřeno a za první pruh na každém sukně nám bude zaplacena pokuta pět tourských sou; za další pruhy či vady bude pokuta podle uvážení {arbitraire}.
+- typ: odstavec
+  de: |-
+    (7) Item. Et s'ilz sont trouvez bons et loyaulx, seront seellez dudit seel de plomb; et en escarlates qui sont de pure graine est mis avec ledit seel ung autre seel different; et ès demy-graines, ung autre seel d'autre difference, afin que nul marchant ne soit deceu d'acheter demy-graine ou lieu de pure graine.
+  cs: |-
+    (7) Item. A shledají-li se dobrými a poctivými, budou zapečetěna řečenou olověnou pečetí. K šarlatům {escarlates} barveným čistým červcem {pure graine} se k řečené pečeti přidává jiná, odlišná pečeť a k suknům barveným napůl červcem {demy-graines} zase jiná, jinak odlišená pečeť, aby žádný kupec nebyl oklamán a nekoupil sukno barvené napůl červcem místo čistého červce.
+- typ: odstavec
+  de: |-
+    (8) Item. Est et doit estre mis èsdits draps faiz et drapez en nostreditte ville et ès trois parroisses seulement, tout au long de la lisiere, ou dehors d'icelle, deux filz retours de la propre laine et coture du drap; et sont lesdittes lisieres des couleurs accoustumées, sans ce que nulle autre ville ou pays puissent ne doyent draper au semblable marque et lisiere.
+  cs: |-
+    (8) Item. Do řečených suken zhotovených a vyrobených jedině v našem uvedeném městě a ve třech farnostech se vkládají a mají vkládat po celé délce okraje {lisiere}, na jeho vnější straně[^5], dvě skané nitě {filz retours} z vlastní vlny a vazby sukna; a tyto okraje mají obvyklé barvy, aniž by kterékoli jiné město nebo kraj mohly či směly vyrábět sukna s podobnou značkou {marque} a okrajem.
+- typ: odstavec
+  de: |-
+    (9) Item. S'aucuns tisserans, foulons, drapiers, ou autres habitans de nostreditte ville, sont trouvez faisans fraude ou abus ausdittes marque et lisiere, comme aux draps faiz en nostreditte ville et troys parroisses, pour chacune foiz il nous payera dix livres tournois d'amende, et si perdra le mestier ung an et ung jour; et s'aucuns autres de nostreditte ville et troys parroisses, de quelque ville et pays qu'ilz soient, contrefaisoient draps au semblable de ceulx qu'ilz sont et qui seront faiz en icelle nostre ville et troys parroisses, ilz perdront leurs draps ainsi contrefaiz, et seront forfaiz et confisquez à nous et à celui qui accuseront ou arresteront les draps ainsi contrefaiz, afin que laditte draperie soit mieulx gardée pour le temps avenir; et s'aucun tisseran, foulon ou autre de laditte ville de Monstiervillier, est actaint d'avoir fait ou consenty à aucun autre qui ne seroit pas d'icelle ville, contrefaire draps, ou abuser d'icelle draperie, il payera pour
+  cs: |-
+    (9) Item. Shledá-li se, že někteří tkalci, valcháři, soukeníci {drapiers} nebo jiní obyvatelé našeho uvedeného města páchají podvod nebo zneužití s řečenou značkou a okrajem, jaké mají sukna zhotovená v našem uvedeném městě a třech farnostech, zaplatí nám každý za každý případ pokutu deset tourských liber {livres tournois} a navíc přijde na rok a den o řemeslo {mestier}. A kdyby jiní [než obyvatelé] našeho uvedeného města a tří farností, ať jsou z kteréhokoli města či kraje, napodobovali sukna podobná těm, která se zhotovují a budou zhotovovat v tomto našem městě a třech farnostech, přijdou o takto napodobená sukna a ta propadnou {forfaiz} a budou zabavena {confisquez} ve prospěch náš a toho, kdo takto napodobená sukna udá nebo zadrží, aby uvedené soukenictví {draperie} bylo napříště lépe chráněno. A bude-li některý tkadlec, valchář nebo jiný [obyvatel] uvedeného města Montivilliers usvědčen, že napodoboval sukna nebo zneužíval tohoto soukenictví, anebo k tomu svolil někomu jinému, kdo by z tohoto města nebyl, zaplatí za
+poznamky:
+- n: 1
+  text: |-
+    *Livre* je zde libra jako jednotka váhy (útku), ne početní peněžní libra jako v čl. 9.
+- n: 2
+  text: |-
+    „Au nombre de xxij filz“ – tisk má jen číslo 22; jde nejspíš o zkrácený údaj o hustotě osnovy (v soukenických
+    řádech se osnova udávala ve stovkách nití, tj. snad 2 200 nití na šíři sukna). Překlad ponechává číslo, jak je
+    v tisku.
+- n: 3
+  text: |-
+    *Coture* (i v čl. 8 „laine et coture du drap“) – nejisté slovo, tisk je na obou místech zřetelný; snad *cousture*
+    ve smyslu „spojení, struktura“ tkaniny, tj. vazba či dostava. V čl. 8 by dobře zapadalo i čtení *couleur* (nitě
+    „z vlastní vlny a barvy sukna“), tedy písařská chyba registru; v čl. 3 („male tissure ou coture“) je však
+    pravděpodobnější vada vazby.
+- n: 4
+  text: |-
+    *Lire le drap* („číst sukno“) – soukenický výraz: sukno se pomalu převíjí a prohlíží proti světlu („mezi sebou
+    a dnem“), aby vynikly řídká místa, pruhy a jiné vady tkaní.
+- n: 5
+  text: |-
+    „Ou dehors d'icelle“ – *ou* je tu nejspíš stažený člen *au* (= *en le*), jako v čl. 7 „ou lieu de pure graine“
+    (místo čistého červce); proto „na jeho vnější straně“. Možné je i čtení „nebo vně něj“.

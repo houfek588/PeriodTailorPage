@@ -1,0 +1,43 @@
+id: '812'
+list: '812'
+strana: verso
+sken: 896
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    laquelle pour ceste occasion n'en prend poinct sy bien la taincture, en peine de soixante solz parisis d'amende pour la première fois, et pour la seconde fois d'amende arbitraire et privation du mestier, à quoy enjoignons aux esgards en blancq tenir la main et prendre garde en faisant leur tour et ferrant sur l'estille les pièces desdicts saieteurs.
+  cs: |-
+    takže pak nepřijímá tak dobře barvu; to pod pokutou {amende} šedesáti pařížských sou {solz parisis} poprvé a podruhé pod libovolnou pokutou {amende arbitraire} a ztrátou řemesla {mestier}. Ukládáme ohledačům na bílo {esgards en blancq}, aby na to dohlíželi a dávali pozor, když konají svou obchůzku a plombují {ferrant} kusy řečených sajetářů {saieteurs} na stavu {estille}.
+- typ: odstavec
+  de: |-
+    12. Et au moien que les maistres saieteurs ayans aulcuns apprentiz dudict estat ne les font besongner bien souvent que à faire petits camelotz, tellement que quant ilz ont faictz leur temps d'apprentissaige par trois ans et qu'ilz désirent parvenir à la maistrize et faire chef-d'œuvre, ilz ne sçavent faire bien satin commun ou ung large, ce qui est le fondz dudict estat et qui est nécessaire qu'ilz facent pour leur chef-d'oeuvre pour parvenir à ladicte maistrize, qui fait qu'il y a grand nombre de petits ouvriers dudict estat; pour à ce pouveoir, ordonnons que tous maistres saieteurs ayans apprentiz sont tenuz les faire besongner durant lesdictz trois ans du moingtz ung an à faire satins communs ou larges, à ce qu'ilz puissent mieux concevoir le fondz dudict mestier et estre meilleurs ouvriers d'icellui, en peine de cent solz parisis d'amende et des dommaiges et intérestz de leurs apprentiz.
+  cs: |-
+    12. A protože mistři sajetáři {maistres saieteurs}, kteří mají nějaké učně {apprentiz} řečeného řemesla {estat}, je velmi často nechávají pracovat jen na malých kamelotech {camelotz}, takže když si odbudou svou tříletou učební dobu {apprentissaige} a chtějí dosáhnout mistrovství {maistrize} a dělat mistrovský kus {chef-d'œuvre}, neumějí dobře udělat obyčejný ani široký atlas {satin}, což je základ řečeného řemesla a co musí udělat jako svůj mistrovský kus, aby dosáhli řečeného mistrovství – a proto je v tomto řemesle velký počet nevalných řemeslníků {ouvriers} –, nařizujeme k nápravě, že všichni mistři sajetáři, kteří mají učně, jsou povinni nechat je během řečených tří let nejméně jeden rok pracovat na obyčejných nebo širokých atlasech, aby mohli lépe pochopit základ řečeného řemesla a stát se v něm lepšími řemeslníky, pod pokutou sta pařížských sou a náhrady škod a újmy jejich učňům.
+- typ: odstavec
+  de: |-
+    13. Et à l'occasion que diverses fraudes et malversations ont esté commises aux chefs-d'oeuvre qui se sont faictz par le passé par les prétendans parvenir à ladicte maistrize, et que plusieurs leur ont aidé à les faire pour leur incapacité, ayans iceulx esté faictz en lieux suspectz et favorable contre lesdict reiglement; pour y obvier, nous faisons deffence aux esgardz de permettre à aulcuns de faire lesditz chefs-d'oeuvre, sans nous en venir advertir et demander le congié premièrement au bureau de la chambre du conseil par le prétendant assisté de l'un desdictz esgardz, affin de luy ordonner le lieu où il le pourra faire, et en faire faire registre par nostre greffier, en attendant que nous aurons faict establir ung lieu propre pour faire iceulx chef-d'oeuvres.
+  cs: |-
+    13. A protože se při mistrovských kusech {chefs-d'oeuvre}, které dříve dělali uchazeči o řečené mistrovství {prétendans}, dály různé podvody a nepravosti a mnozí jim je pro jejich neschopnost pomáhali dělat, neboť se zhotovovaly na podezřelých a nadržujících místech proti řečenému řádu {reiglement}, zakazujeme k nápravě ohledačům {esgardz}, aby komukoli dovolili dělat řečené mistrovské kusy, aniž by nás o tom uchazeč v doprovodu jednoho z řečených ohledačů nejprve přišel zpravit a požádat o svolení na úřadovně {bureau} radní komory {chambre du conseil}, abychom mu určili místo, kde jej bude moci dělat, a dali to zapsat naším písařem {greffier}, dokud nedáme zřídit vhodné místo pro zhotovování těchto mistrovských kusů.
+- typ: odstavec
+  de: |-
+    14. Ordonnons que, aprez le jour Sainct-Remy prochain passé, nul ne sera receu à ladicte maistrize qu'il n'ait atteint l'aage de vingt-deux ans du moingtz, qu'il n'ait moien de vivre et une estille et deux estoffes à luy appartenant, et qu'il ne soit armé suffisamment pour la deffence et garde de ladicte ville selon son pouvoir, capacité et facultez.
+  cs: |-
+    14. Nařizujeme, že po příštím svátku svatého Remigia[^1] nebude k řečenému mistrovství přijat nikdo, kdo nedosáhl věku nejméně dvaadvaceti let, kdo nemá z čeho žít a nemá vlastní tkalcovský stav {estille} a dvě estoffes {estoffes}[^2], a kdo není dostatečně ozbrojen k obraně a ostraze řečeného města podle svých sil, schopností a majetku.
+- typ: odstavec
+  de: |-
+    15. Sy le saieteur acheptant du fil de sayette au marchié d'icelle ville trouve aulcuns fillez fourrez, moictes et desloiaux, contre les briefz et reiglement dudict estat, luy permectons (en prenant avec luy ung ou deux maistres saieteurs) de saisir le fillé et de nous en faire faire promptement la dénonciacion et advertance affin de y pourveoir, en quoy faisant ilz auront ung tiers des amendes qui en proviendront; enjoignant néantmoingtz aux esgardz sur ledit
+  cs: |-
+    15. Jestliže sajetář, který kupuje sajetovou přízi {fil de sayette} na trhu tohoto města, najde nějakou přízi {fillez} přecpanou {fourrez}[^3], vlhkou a nepoctivou, v rozporu s řády {briefz} a pravidly {reiglement} řečeného řemesla, dovolujeme mu (vezme-li s sebou jednoho nebo dva mistry sajetáře), aby přízi zabavil {saisir} a neprodleně nám to dal oznámit a ohlásit, abychom mohli zjednat nápravu; za to dostanou třetinu {tiers} pokut, které z toho vzejdou. Ukládáme však ohledačům řečené
+poznamky:
+- n: 1
+  text: |-
+    Svátek sv. Remigia (Saint-Remi) připadá na 1. října; „prochain passé“ znamená po uplynutí nejbližšího takového svátku, tj. od října 1573.
+- n: 2
+  text: |-
+    Estoffes – nejasné; patrně dvě soupravy výstroje tkalcovského stavu (nitěnky a paprsky) nebo zásoba materiálu, ne „látky“ v obvyklém smyslu. Výklad je nejistý.
+- n: 3
+  text: |-
+    Fillé fourré – „přecpaná“ příze, tj. svazek, v němž je pod dobrou přízí na povrchu skryta příze horší; vlhká (moicte) příze zase váží víc (srov. čl. 27).

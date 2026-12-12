@@ -1,0 +1,30 @@
+id: '903'
+list: '903'
+strana: recto
+sken: 987
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    CCXCVI. ORDONNANCE DE L'ÉCHEVINAGE D'AMIENS RELATIVE AUX SAYÉTEURS.
+  cs: |-
+    CCXCVI. Nařízení amienského konšelstva o sajetářích.
+- typ: odstavec
+  de: |-
+    A l'époque à laquelle nous sommes parvenus, la prospérité du métier de sayéterie était singulièrement déchue à Amiens par suite des troubles politiques, et les ouvriers sayéteurs, dont le nombre s'élevait alors à cinq ou six mille, étaient réduits à vivre d'aumônes¹. Au milieu des embarras de cette crise, les maîtres sayéteurs comprirent qu'ils devaient, pour relever leur industrie, la soumettre à une police sévère,
+  cs: |-
+    V době, k níž jsme dospěli, prosperita sajetářského řemesla {métier de sayéterie} v Amiens následkem politických nepokojů mimořádně upadla a sajetářští řemeslníci {ouvriers sayéteurs}, jichž tehdy bylo pět až šest tisíc, byli odkázáni na almužny¹. Uprostřed tíživých poměrů této krize pochopili mistři sajetáři {maîtres sayéteurs}, že chtějí-li své řemeslo znovu pozvednout, musejí je podrobit přísnému dozoru,[^1]
+- typ: odstavec
+  de: |-
+    ¹ On lit dans un édit royal en date du 24 février 1576, que les habitants d'Amiens sont incapables de payer un impôt auquel ils ont été taxés, à cause de ces cinq ou six mille sayéteurs dont la plupart cesse de travailler, parce que la marchandise de sayéterie n'a point de cours, à cause des troubles qui sont en ce royaume.... Estant lesdits sayéteurs à l'aumosne nourris par les autres habitants aisés, lesquels contribuent pour ce faire chaque semaine.... (Arch. de l'hôtel de ville d'Amiens, reg. aux chartes coté P, fol. 45 rº à 46 vº.)
+  cs: |-
+    ¹ V královském ediktu {édit} z 24. února 1576 se píše, že obyvatelé Amiens nejsou schopni zaplatit daň, kterou jim vyměřili, kvůli oněm pěti či šesti tisícům sajetářů, z nichž většina přestává pracovat, protože sajetářské zboží nemá odbyt kvůli nepokojům, které jsou v tomto království…. Řečení sajetáři jsou živeni z almužny ostatními zámožnými obyvateli, kteří na to každý týden přispívají…. (Arch. de l'hôtel de ville d'Amiens, reg. aux chartes coté P, fol. 45 rº à 46 vº.)[^2]
+poznamky:
+- n: 1
+  text: |-
+    *Police* znamená v tehdejší francouzštině veřejný pořádek a dozor nad ním, zde správní a jakostní dozor nad řemeslem (nikoli policii v dnešním smyslu). Krize sajetářství souvisí s náboženskými válkami ve Francii (od 1562); obchod se saie a sajetami z Amiens závisel na vývozu, který válečné poměry přerušily.
+- n: 2
+  text: |-
+    Editor cituje edikt jen ve výňatcích (vynechávky jsou v tisku vyznačeny tečkami); věta „Estant lesdits sayéteurs…“ je podle pravopisu (*aumosne*, *Estant*) doslovná citace listiny z roku 1576.

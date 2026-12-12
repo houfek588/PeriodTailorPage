@@ -1,0 +1,29 @@
+id: '341'
+list: '341'
+strana: recto
+sken: 356
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    III. STATUTS DES PEINTRES, TAILLEURS D'IMAGES, PLOMBIERS VERRIERS, BRODEURS, TAPISSIERS ET ENLUMINEURS.
+  cs: |-
+    III. Stanovy malířů, řezbářů obrazů, olovářů-sklenářů, vyšívačů, tapisérů a iluminátorů.
+- typ: odstavec
+  de: |-
+    Les peintres, tailleurs d'images, plombiers, verriers, tapissiers, brodeurs et enlumineurs, formaient à Abbeville une seule corporation, et une confrérie sous l'invocation de saint Luc, sans que chacun de ces métiers cessât de former une branche distincte. Le statut interdit aux peintres d'employer les ouvriers ou les valets du métier de tailleurs d'images (1), et aux tailleurs d'images, de se servir des valets du métier des peintres (5). La durée de l'apprentissage, pour chacune des industries auxquelles s'applique le statut, est fixée à trois ans (21) Les compagnons et ouvriers forains qui voudront travailler à Abbeville payeront, pour leur bienvenue, trente deniers tournois, s'ils prouvent qu'ils ont fait leur apprentissage dans une ville de loi; si le lieu où ils ont travaillé comme apprentis n'est point une ville de loi, la bienvenue sera de sept sols six deniers (23). Les compagnons peintres, tailleurs d'images, etc., qui épouseront des filles de maîtres, seront tenus de faire un chef-d'œuvre, mais les droits, qui pour les autres sont de 50 sous tournois, seront réduits, en leur faveur, à trente sols (24). Les ouvriers venus du dehors pourront travailler pendant huit jours à Abbeville sans payer aucune bienvenue; s'ils travaillent plus longtemps, ils payeront douze deniers par mois au profit de la confrérie de saint Luc (25). L'article 26 est relatif à la confection et à l'examen du chef-d'œuvre; et l'article 29 à l'admission des fils de maître dans l'un des métiers de peintre, de tailleur d'images, de plombier, de verrier, de tapissier, d'enlumineur et de brodeur.
+  cs: |-
+    Malíři {peintres}, řezbáři obrazů {tailleurs d'images}[^1], olováři {plombiers}[^2], sklenáři {verriers}, tapiséři {tapissiers}, vyšívači {brodeurs} a iluminátoři {enlumineurs} tvořili v Abbeville jediný cech {corporation} a bratrstvo {confrérie} zasvěcené svatému Lukášovi, aniž by kterékoli z těchto řemesel {métiers} přestalo tvořit samostatnou větev. Stanovy {statut} zakazují malířům zaměstnávat řemeslníky {ouvriers} nebo pacholky {valets} řemesla řezbářů obrazů (1) a řezbářům obrazů využívat pacholků malířského řemesla (5). Délka učení {apprentissage} je pro každé z odvětví, na něž se stanovy vztahují, stanovena na tři roky (21). Přespolní {forains} tovaryši {compagnons} a řemeslníci, kteří budou chtít pracovat v Abbeville, zaplatí jako uvítací poplatek {bienvenue} třicet tourských denárů {deniers tournois}, prokážou-li, že se vyučili v městě s vlastním právem {ville de loi}; není-li místo, kde pracovali jako učni {apprentis}, městem s vlastním právem, činí uvítací poplatek sedm sou {sols} šest denárů (23). Tovaryši malíři, řezbáři obrazů atd., kteří se ožení s mistrovskými dcerami, budou povinni zhotovit mistrovský kus {chef-d'œuvre}, ale poplatky {droits}, které pro ostatní činí 50 tourských sou, se jim sníží na třicet sou (24). Řemeslníci přišlí zvenčí smějí v Abbeville pracovat osm dní, aniž by platili jakýkoli uvítací poplatek; budou-li pracovat déle, zaplatí dvanáct denárů měsíčně ve prospěch bratrstva svatého Lukáše (25). Článek {article} 26 se týká zhotovení a přezkoušení mistrovského kusu a článek 29 přijímání mistrovských synů do některého z řemesel malíře, řezbáře obrazů, olováře, sklenáře, tapiséra, iluminátora a vyšívače.
+poznamky:
+- n: 1
+  text: |-
+    *Tailleur d'images* – překládáme „řezbář obrazů“, ve smyslu sochař: *image* tu znamená sochu nebo plastiku,
+    nikoli malbu. Šlo o sochaře a řezbáře, kteří pracovali ve dřevě i v kameni (viz čl. 5–10 stanov,
+    [[343|s. 343]]–[[344|344]]); proto i samotné *images* v listině překládáme „sochy“.
+- n: 2
+  text: |-
+    *Plombier* – olovář, řemeslník zpracovávající olovo (střešní krytiny, okapy, potrubí, olověné pásky do oken).
+    V nadpisu kusu stojí „plombiers verriers“ bez čárky, komentář editora i čl. 21 stanov však obě řemesla
+    uvádějí odděleně.

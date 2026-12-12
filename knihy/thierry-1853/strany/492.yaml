@@ -1,0 +1,58 @@
+id: '492'
+list: '492'
+strana: verso
+sken: 576
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    d'amende, à applicquier, c'est assavoir: iiii solz parisis à ladicte ville, autres iiii solz parisis audit cierge et ii solz parisis ausdicts eswars.
+  cs: |-
+    pokuty {amende}, jež připadne takto: 4 pařížská sou {solz parisis} uvedenému městu, další 4 pařížská sou uvedené svíci {cierge} a 2 pařížská sou uvedeným ohledačům {eswars}.
+- typ: odstavec
+  de: |-
+    11. Item, ne aura le varlet dudit mestier, pour assembler les maistres à visiter les chiefz-d'œuvres, et pour paier lesdicts compaignons, quant mestier sera, au disner, que xii deniers, que paiera celluy qui fera ledict chief-d'œuvre.
+  cs: |-
+    11. Item, sluha řemesla {varlet dudit mestier}[^1] nedostane za to, že svolá mistry {maistres} k prohlídce mistrovských kusů {chiefz-d'œuvres}, a za placení uvedených tovaryšů {compaignons} při obědě, bude-li toho třeba, více než 12 denárů {deniers}, které zaplatí ten, kdo bude uvedený mistrovský kus zhotovovat.
+- typ: odstavec
+  de: |-
+    12. Et quant le cas escherra qu'il convinra visiter aucunes pièces de toille ou nappes dont il sera question et débat entre parties, lesdicts eswars et ceulx qu'ilz assembleront avec eulx auront pour leurs paynes et sallaires v solz parisis, que payera la partie qui sera trouvée en tort.
+  cs: |-
+    12. A když nastane případ, že bude třeba prohlédnout {visiter} nějaké kusy plátna {toille} nebo ubrusů {nappes}, o které se strany přou a vedou spor, dostanou uvedení ohledači a ti, které k sobě přizvou, za svou námahu a odměnu 5 pařížských sou, které zaplatí strana, jež bude shledána v neprávu.
+- typ: odstavec
+  de: |-
+    13. Item, se aucun maistre dudit mestier tist aucunes chaynes ourdies par autruy que par luy et il les rend sans le faire savoir ausdicts eswars, il escherra en admende de vi solz parisis, à applicquier: moictié audict cierge et l'autre moictié ausdis eswars.
+  cs: |-
+    13. Item, utká-li některý mistr uvedeného řemesla {mestier} osnovy {chaynes}, které nasnoval {ourdies} někdo jiný než on sám, a odevzdá je, aniž to oznámí uvedeným ohledačům, propadne pokutě 6 pařížských sou, z níž polovina připadne uvedené svíci a druhá polovina uvedeným ohledačům.
+- typ: odstavec
+  de: |-
+    14. Item, porront iceulx eswars visiter les aunes et poix desdicts maistres, assavoir se le tout sera juste, et seront icelles aunes et poix merquiés à la merque de ladicte ville; et se aucune faulte y est trouvée, ilz escherront en dix solz parisis d'amende, à applicquier: iii solz parisis à icelle ville, autres iiii solz parisis ausdicts eswars et ii sols parisis audict chierge.
+  cs: |-
+    14. Item, tito ohledači budou smět prohlížet lokte {aunes} a závaží {poix} uvedených mistrů, aby zjistili, zda je vše správné, a tyto lokte a závaží budou označeny značkou {merque} uvedeného města; a bude-li na nich shledána nějaká vada, propadnou [mistři] pokutě deseti pařížských sou, jež připadne takto: 3 pařížská sou tomuto městu, další 4 pařížská sou uvedeným ohledačům a 2 pařížská sou uvedené svíci.[^2]
+- typ: odstavec
+  de: |-
+    15. Item, et pour ce qu'il advient souvent que les telliers demourans en la terre et jurisdicions desdicts évesque et chappitre, qui néantmoins ne sont ouvriers et qui ne paient aucun droit du cierge et confrairie desdicts supplians, viennent chacun jour à tout leurs amis quérir les fillés des mesnagiers demourans sur la terre de ladicte ville, et aprez les toilles faictes, rapportent icelles toilles à tout leurs aunes sur ladicte terre, est ordonné que doresnavant nulz telliers demourans esdictes jurisdicions, s'ilz ne sont maistres passez et de la banyère desdicts supplians, ne porront venir quérir lesdicts fillés ne rapporter lesdictes toilles, sur paine de xx solz parisis d'amende et de confiscacion de leurs aunes et mesures, à applicquier: moictié à ladicte ville, c'est assavoir viii solz parisis audict chierge et banyère desdicts supplians et ii solz parisis ausdicts eswars.
+  cs: |-
+    15. Item, protože se často stává, že tkalci plátna {telliers} bydlící na území a v jurisdikcích uvedeného biskupa a kapituly, kteří přitom nejsou [uznanými] řemeslníky {ouvriers} a neplatí žádný poplatek {droit} svíci a bratrstvu {confrairie} uvedených prosebníků {supplians}, přicházejí každý den se svými přáteli pro přízi {fillés} domácností {mesnagiers} bydlících na území uvedeného města, a když jsou plátna utkána, přinášejí je i se svými lokty na uvedené území, nařizuje se, že od nynějška žádní tkalci plátna bydlící v uvedených jurisdikcích, nejsou-li řádně přijatými mistry {maistres passez} a nepatří-li ke korouhvi {banyère} uvedených prosebníků, nebudou smět přicházet pro uvedenou přízi ani přinášet uvedená plátna, pod trestem pokuty 20 pařížských sou a zabavení {confiscacion} svých loktů a měr; pokuta připadne z poloviny uvedenému městu a [ze zbytku] 8 pařížských sou uvedené svíci a korouhvi prosebníků a 2 pařížská sou uvedeným ohledačům.
+- typ: odstavec
+  de: |-
+    16. Item, seront tenus lesdicts maistres et maistresses tenans ouvroir dudict mestier de aller aux honneurs des corps et des nopces, sur paine de xii deniers parisis d'amende, en quoy lesdicts maistres et maistresses qui deffaurront ausdicts honneurs escherront, ou cas qu'ilz auront excusicion souffissante, laquelle ilz seront tenus dire au varlet dudit mestier, quant il les ara adjournés pour icelle cause.
+  cs: |-
+    16. Item, uvedení mistři a mistryně {maistresses}, kteří mají dílnu {ouvroir} v uvedeném řemesle, budou povinni chodit na pohřby {honneurs des corps} a svatby {nopces} pod trestem pokuty 12 pařížských denárů, které propadnou ti mistři a mistryně, kteří se těchto poct nezúčastní, [ledaže] budou mít dostatečnou omluvu {excusicion souffissante};[^3] tu budou povinni oznámit sluhovi řemesla, když je k tomu obešle.
+- typ: odstavec
+  de: |-
+    17. Item, que nulz des maistres dudit mestier ne porront baillier aucunes
+  cs: |-
+    17. Item, žádný z mistrů uvedeného řemesla nebude smět dávat
+poznamky:
+- n: 1
+  text: |-
+    „Varlet dudit mestier“ zde (i v čl. 16) neznamená pacholka-tovaryše jako v čl. 9, ale placeného sluhu řemesla (bratrstva), který svolával mistry a obesílal je (adjourner) k prohlídkám, pohřbům a svatbám.
+- n: 2
+  text: |-
+    Rozpis nesouhlasí s celkovou částkou: 3 + 4 + 2 = 9 sou, nikoli 10. Čtení „iii solz parisis à icelle ville“ je na skenu jasné; jde patrně o chybu registru nebo tisku (pravděpodobně má být iiii, srov. stejný rozpis 4 + 4 + 2 v čl. 10).
+- n: 3
+  text: |-
+    Tisk má „ou cas qu'ilz auront excusicion souffissante“ (v případě, že budou mít dostatečnou omluvu); smysl vyžaduje výjimku („sauf ou cas…“ nebo „ou cas qu'ilz n'auront“), proto doplněk [ledaže].

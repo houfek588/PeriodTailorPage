@@ -1,0 +1,39 @@
+id: '070'
+list: '070'
+strana: verso
+sken: 85
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    jamais ne requerront crois en autres dras que ches quatre, se par l'eswars et par l'assentement des eskevins n'estoit, et sauf les escarlates et les v...
+  cs: |-
+    nikdy nebudou žádat přídavek {crois} u jiných suken než u těchto čtyř, leda by to bylo po ohledání {eswars} a se souhlasem konšelů {eskevins}; s výjimkou šarlatů {escarlates} a v…[^1]
+- typ: odstavec
+  de: |-
+    On a crû as teliers xᵈ au drap tistre aveuques le fuer que il avoient devant, tant ke il plaira as eskevins, desquels xᵈ li valet aront la moitié, aveuques le fuer ke il avoient par devant, et li maistre l'autre. Che fu acordé le merkedi devant mi-quaresme en l'an 1302.
+  cs: |-
+    Tkalcům {teliers} se přidalo 10 denárů za utkané sukno k sazbě {fuer}, kterou měli dříve, a to dokud se bude líbit konšelům; z těchto 10 denárů dostanou pacholci {valet} polovinu, vedle mzdy, kterou měli dříve, a mistři {maistre} druhou. To bylo usneseno ve středu před Středopostím {mi-quaresme} léta 1302.[^2]
+- typ: odstavec
+  de: |-
+    Bibl. imp. collect. de Dom Grenier, vol. 54 (viiiᵉ paq. nº 5), fol. 213 rº.
+  cs: |-
+    Bibl. imp. collect. de Dom Grenier, vol. 54 (viiiᵉ paq. nº 5), fol. 213 rº.[^3]
+poznamky:
+- n: 1
+  text: |-
+    *Crois* (croît) – přírůstek, přídavek ke mzdě. *Par l'eswars* (se členem v jednotném čísle) tu nejspíš znamená
+    ohledání či výrok, ne ohledače; souvisí s následujícím „des eskevins“. Konec věty „et les v…“ je v tisku vytečkován (předloha neúplná);
+    snad *vermeils* (červená sukna) nebo *verts* (zelená). Šarlat (*escarlate*) byl nejdražší jemné sukno.
+- n: 2
+  text: |-
+    *Crû* (od *croître*) – přidalo se; tisk má nad *u* nezřetelné znaménko, čtu „crû“. Sazba (*fuer*, feur) –
+    dosavadní mzda za kus. Středopostí (*mi-carême*) připadá na čtvrtek 3. postního týdne; rok se počítal od
+    Velikonoc, proto „1302“ odpovídá podle dnešního počítání 13. březnu 1303 (datum na okraji na
+    [[069|s. 69]]: „1302-1303. 13 Mars“).
+- n: 3
+  text: |-
+    Pod pramenem začíná kus VI (Sentence … sur la violation d'un acte d'assurement, 1304) s komentářem a poznámkou
+    ¹; ten se nepřepisuje.

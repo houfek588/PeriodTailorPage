@@ -1,0 +1,52 @@
+id: '365'
+list: '365'
+strana: recto
+sken: 380
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    montrer, en porra faire faire pour son usaige en telle sorte et longueur que bon luy semblera.
+  cs: |-
+    ukáže [mu kus], dát udělat [kus] pro svou potřebu takového druhu a délky, jak uzná za dobré.
+- typ: odstavec
+  de: |-
+    25. Item, et sur la requeste à nous par eulx faictes de leur baillier pièce et place pour achetter leurs filletz deux fois la sepmaine, leur avons assigné lieu au-devant et à l'entour de la maison des Barbafust, assavoir le vendredy et le sabmedy deppuis la sainct Remy jusques aux Pasques, commenchant à nœuf heures du matin, et deppuis Pasques jusques à la sainct Remy à huit heures du matin; et ceulx quy achetteront auparavant les dites heures, ilz escherront pour chacune foys en x solz d'amende.
+  cs: |-
+    25. Item, na žádost, kterou nám předložili, abychom jim přidělili místo a prostranství, kde by dvakrát týdně kupovali svou přízi {filletz}, jsme jim vykázali místo před domem Barbafustů a kolem něho,[^1] a to v pátek a v sobotu, od svatého Remigia do Velikonoc počínaje devátou hodinou ráno a od Velikonoc do svatého Remigia osmou hodinou ráno;[^2] a ti, kdo budou kupovat před řečenými hodinami, propadnou za každý případ pokutě {amende} 10 sou {solz}.
+- typ: odstavec
+  de: |-
+    26. Item, ne porront les dits maistres recevoir aprentilz ne tenir valletz s'ilz ne sont natifz de ce quartier, subgetz du Roy et non d'autre prince, se ce n'est par notre congié, affin que ayons congnoissance de eulx, et ce sur et à peine de lx solz d'amende et de privacion du mestier à nostre volenté.
+  cs: |-
+    26. Item, řečení mistři {maistres} nesmějí přijímat učně {aprentilz} ani držet pacholky {valletz}, nejsou-li rodáky z tohoto kraje, poddanými krále, a ne jiného knížete, leda s naším svolením, abychom o nich měli povědomí; a to pod pokutou 60 sou a ztráty řemesla {mestier} podle naší vůle.
+- typ: odstavec
+  de: |-
+    En tesmoing de ce, par advis et déliberacion, avons mis nostre scel aux causes à ces présentes ordonnances et estatuz, qui furent faictes et accordées en la cincquiesme mairie de sire Nicolas de Nouvillers, le second jour de ..... l'an mil cincq cens et dix huit.
+  cs: |-
+    Na svědectví toho jsme po poradě a uvážení připojili naši soudní pečeť {scel aux causes} k těmto nařízením {ordonnances} a stanovám {estatuz}, které byly vydány a schváleny v pátém starostovském období {mairie} pana Nicolase de Nouvillers, druhého dne [měsíce] … roku 1518.[^3]
+- typ: nadpis
+  uroven: 2
+  de: POUR LES SAYETTEURS.
+  cs: Pro sajetáře
+- typ: odstavec
+  de: |-
+    A tous ceulx qui ces présentes lettres verront, les maire et eschevins de la ville d'Abbeville, salut. Savoir faisons que, pour obvier ad ce que doresenavant aulcunes saies ou satins ne soient vendus et distribuez en ceste ville et banllieue d'Abbeville qu'ils ne soient bons et loyaulx, et de la longueur et la largeur semblable à ceulx qui se font en ceste dite ville et banllieue ou en aultre ville de loy, ensemble aux abutz qui se poeuvent ou pourront commectre sur le faict des dits sayes ou satins, et veues les ordonnances faictes et edictées sur le mestier des sayetteurs en ceste dite ville, avons ordonné et ordonnons que nulz callendreurs ne porront callendrer aulcunes sayes ou satins que premièrement ilz n'ayent esté esgardéz par les esgardz ad ce commis au dit mestier, tant sur le faict de la tisserie que sur la tainture, et qu'elles n'ayent esté faictes et tissues en ceste dite ville et banllieue ou en aultre ville de loy, ou pour le mains qu'elles ne soient de la meismes longueur et largeur des dits saies ou satins faictz en ceste dicte ville et banllieue ou ès aultres villes de loy, sur peine de soixante solz d'amende que paiera le dit callendreur et confiscacion des dits saies ou satins.
+  cs: |-
+    Všem, kdo uvidí tuto listinu {lettres}, starosta {maire} a konšelé {eschevins} města Abbeville, pozdrav. Oznamujeme, že abychom zabránili tomu, aby se odnynějška v tomto městě a předměstském okrsku {banllieue} Abbeville prodávaly a rozprodávaly nějaké saie {saies} nebo atlasy {satins}, které by nebyly dobré a poctivé a stejné délky a šíře jako ty, které se vyrábějí v tomto řečeném městě a předměstském okrsku nebo v jiném městě s vlastním právem {ville de loy}, a spolu s tím i zlořádům, jichž se lze nebo bude možno dopustit při [výrobě a prodeji] řečených saie nebo atlasů, a po prohlédnutí nařízení vydaných a vyhlášených o řemesle sajetářů {sayetteurs} v tomto řečeném městě, nařídili jsme a nařizujeme, že žádní kalandráři {callendreurs} nesmějí kalandrovat {callendrer} žádné saie nebo atlasy, dokud nebyly nejprve ohledány {esgardéz} ohledači {esgardz} k tomu ustanovenými při řečeném řemesle {mestier}, a to jak co do tkaní {tisserie}, tak co do barvení {tainture}, a dokud [se neprokáže, že] byly vyrobeny a utkány v tomto řečeném městě a předměstském okrsku nebo v jiném městě s vlastním právem, anebo přinejmenším že mají tutéž délku a šíři jako řečené saie nebo atlasy vyrobené v tomto řečeném městě a předměstském okrsku nebo v jiných městech s vlastním právem; pod pokutou 60 sou, kterou zaplatí řečený kalandrář, a pod zabavením {confiscacion} řečených saie nebo atlasů.
+- typ: odstavec
+  de: |-
+    2. Item, avons ordonné et ordonnons que les dits saies ou satins quy ne seront faictz et tissus en ceste dite ville d'Abbeville et aultres villes de loy, comme dit est, pourveu qu'elles soient de longueur et largeur dessus dites seront ferrez et contremerqués d'aultre fer ou contremerque que ceulx faictz en ceste dite ville
+  cs: |-
+    2. Item, nařídili jsme a nařizujeme, že řečené saie nebo atlasy, které nebudou vyrobeny a utkány v tomto řečeném městě Abbeville a v jiných městech s vlastním právem, jak je řečeno, budou – mají-li výše řečenou délku a šíři – zaplombovány {ferrez} a označeny kontrolní značkou {contremerqués} jiným pečetidlem {fer} nebo jinou kontrolní značkou {contremerque} než ty, které jsou vyrobeny v tomto řečeném městě
+poznamky:
+- n: 1
+  text: |-
+    Maison des Barbafust – dům v Abbeville, nazvaný patrně podle abbevillské měšťanské rodiny Barbafustů; v překladu „dům Barbafustů“. Bližší určení místa tisk nepodává.
+- n: 2
+  text: |-
+    Svatý Remigius (saint Remy) – svátek 1. října; zimní období trhu s přízí trvalo od 1. října do Velikonoc, letní od Velikonoc do 1. října.
+- n: 3
+  text: |-
+    Měsíc je v tisku vynechán (tečky); v předloze patrně chyběl nebo byl nečitelný. Podle editorova komentáře ([[359|s. 359]]) byly stanovy vydány až po usnesení konšelstva z 18. února 1518, kterým byli sajetáři z Amiens pozváni. Rok se tehdy ve Francii obvykle počítal od Velikonoc, takže únor 1518 odpovídá podle dnešního počítání patrně únoru 1519 (přepočet není v tisku, neověřeno).

@@ -1,0 +1,25 @@
+id: '130'
+list: '130'
+strana: verso
+sken: 145
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    XXII. ORDONNANCE RENDUE PAR L'ÉGHEVINAGE D'ABBEVILLE POUR LE RÈGLEMENT DU MÉTIER DE DRAPERIE.
+  cs: |-
+    XXII. Nařízení vydané abbevillským konšelstvem k úpravě soukenického řemesla[^1]
+- typ: odstavec
+  de: |-
+    Le peu de documents relatifs à l'industrie de la ville d'Abbeville que nous avons publiés jusqu'à présent ont été extraits d'un recueil manuscrit qui porte le nom de Livre rouge, et où sont reproduits sans ordre des actes de toute nature, émanés de l'échevinage. L'ordonnance suivante, au contraire, donnée en 1342 pour régler le métier de la
+  cs: |-
+    Těch několik málo listin o řemeslné výrobě města Abbeville, které jsme dosud otiskli, pochází z rukopisného sborníku nazvaného Livre rouge (Červená kniha), do něhož jsou bez ladu zapsány nejrůznější akty vydané konšelstvem {échevinage}. Následující nařízení {ordonnance}, vydané roku 1342 k úpravě
+poznamky:
+- n: 1
+  text: |-
+    Horní část strany zaujímá konec předchozího kusu XXI (nařízení abbevillského konšelstva o městské správě z ledna
+    1328/1329, s údajem o prameni „Archives d'Abbeville, pièce originale, liasse intitulée Juridiction des officiers
+    municipaux“), který do edice nepatří a není přepsán. V nadpisu kusu je v tisku „L'ÉGHEVINAGE“ – tisková chyba za
+    „L'ÉCHEVINAGE“ (ověřeno na skenu), ponechaná v přepisu.

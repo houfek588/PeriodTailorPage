@@ -1,0 +1,62 @@
+id: '067'
+list: '067'
+strana: recto
+sken: 82
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    en paieroit xˢ, et se il pesoit livre et demi mains de quarante et deux liv. on en paieroit xxxˢ.
+  cs: |-
+    zaplatí se za to 10 sou; a kdyby vážilo o libru a půl méně než čtyřicet dvě libry, zaplatí se za to 30 sou.
+- typ: odstavec
+  de: |-
+    5. Et se aucuns enseymoit¹ trop se laine ou enpourroit ou mettoit ordure pour faire plus peser sen drap, et atains en estoit, il le doit amender comme de mauvaisement tissu.
+  cs: |-
+    5. A kdyby někdo příliš napouštěl tukem {enseymoit}¹ svou vlnu {laine} nebo ji poprašoval {enpourroit} či do ní dával nečistotu {ordure}, aby jeho sukno {drap} víc vážilo, a byl z toho usvědčen {atains}, má za to zaplatit pokutu jako za špatně utkané [sukno].
+- typ: odstavec
+  de: |-
+    6. Item, li dras parés doit avoir sept quarts de lé et vint quatre aunes et demi de lonch, et, se il avoit plus de vint cinq aunes de lonch, on doit kemander à chelui qui li dras est que il le remete en l'yaue, et, se li dras parés est prins de nos wardes pour mauvaise pareure, ou par courte ou par estroit ou par mauvaise tainture, on paieroit de chascun meffait xˢ. [Ajouté d'une écriture plus récente: Et que nus ne foulle drap, puis qu'il est bleuis, seur lxˢ.]
+  cs: |-
+    6. Item, upravené sukno {dras parés} má mít na šířku {lé} sedm čtvrtek [lokte] a na délku dvacet čtyři a půl lokte {aunes}; a kdyby bylo delší než dvacet pět loket, má se tomu, čí sukno je, nařídit, aby je znovu namočil do vody[^1]. A kdyby naši strážci {wardes} zadrželi upravené sukno pro špatnou úpravu {pareure}, pro krátkost, úzkost nebo špatné barvení {tainture}, zaplatí se za každý přestupek {meffait} 10 sou. [Připsáno mladší rukou: A ať nikdo nevalchuje {foulle} sukno poté, co bylo obarveno namodro {bleuis}, pod [pokutou] 60 sou.][^2]
+- typ: odstavec
+  de: |-
+    7. Item, il est accordé par vies eskevins et nouviaux, que on ne mete en un drap que trois los de seym², fors que es pers, encres³ es blancs et es meslés, et en ches dras on puet mettre trois los et demi tant seulement. Et chil qui fera contraire, il paiera lxˢ, sans riens pardonner. Et fu kemandé à le cloke le dyemanche devant le saint Nicholay, en yver, en l'an de grace mccc.
+  cs: |-
+    7. Item, staří a noví konšelé {vies eskevins et nouviaux} se usnesli, že do jednoho sukna se smějí dát jen tři „loty“ {los}[^3] tuku {seym}², kromě modrošedých {pers}, tmavozelených {encres}³[^4], bílých a melírovaných {meslés} suken; do těchto suken se smějí dát tři a půl „lotu“, a nic víc. A kdo by jednal proti tomu, zaplatí 60 sou bez jakéhokoli prominutí. A bylo to vyhlášeno za zvonění zvonu {cloke} v neděli před zimním svatým Mikulášem, léta Páně 1300.[^6]
+- typ: odstavec
+  de: |-
+    Bibl. imp. collect. de Dom Grenier, vol. 91 (xivᵉ paq. nº 3), fol. 144 vº; id. vol. 59 (ixᵉ paq. nº 5), p. 128.
+  cs: |-
+    Bibl. imp. collect. de Dom Grenier, vol. 91 (xivᵉ paq. nº 3), fol. 144 vº; id. vol. 59 (ixᵉ paq. nº 5), p. 128.
+- typ: odstavec
+  de: ¹ Mettait en graisse. — ² De graisse. — ³ Verts foncés.
+  cs: ¹ Napouštěl tukem. — ² Tuku. — ³ Tmavě zelených.[^5]
+poznamky:
+- n: 1
+  text: |-
+    Sukno se ve vodě srazí; příliš dlouhé (tj. nadměrně natažené) upravené sukno se tedy mělo znovu namočit, aby
+    se zkrátilo na předepsanou míru a kupující nebyl klamán. Sedm čtvrtek = 1¾ lokte šířky.
+- n: 2
+  text: |-
+    *Seur lxˢ* = sur [peine de] 60 sous, pod pokutou 60 sou. *Bleuis* – obarvený namodro (borytem); zákaz zřejmě
+    chrání barvu, kterou by dodatečné valchování poškodilo.
+- n: 3
+  text: |-
+    *Los* (lot) – dutá míra na tekutiny užívaná v Pikardii a ve Flandrech (místně různá, zhruba dvě pinty); jde
+    o tuk či olej, jímž se vlna před předením mastila. Objem abbevillského lotu se nepodařilo zjistit.
+- n: 4
+  text: |-
+    Editor vykládá *encres* poznámkou ³ jako „verts foncés“ (tmavě zelená sukna) a překlad se jeho výkladu drží.
+    Možné je i čtení *encres* = *encore(s)* („kromě modrošedých, a také u bílých a melírovaných“).
+- n: 5
+  text: |-
+    Poznámky ¹–³ dole na straně patří k tomuto kusu. Od nadpisu kusu III (Décision … sur le droit de bourgeoisie
+    des femmes, 1301) níže strana obsahuje jiný kus, který se nepřepisuje; archová signatura „9“ vynechána.
+- n: 6
+  text: |-
+    *Le saint Nicholay, en yver* – zimní svátek sv. Mikuláše (6. prosince), na rozdíl od letního (9. května, přenesení
+    ostatků). Roku 1300 připadl na úterý, neděle před ním byla 4. prosince – tak datuje listinu i okraj tisku na
+    [[066|s. 66]]. *À le cloke* – vyhlášení za zvonění městského zvonu.
