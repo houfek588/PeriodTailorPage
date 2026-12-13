@@ -1,0 +1,68 @@
+id: '459'
+list: '459'
+strana: recto
+sken: 466
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: ind vort an die ende, dair sich dat geburt, zo brengen; ind dat man dit verdrach mit in des amptz boich clierlichen sall schrijven.
+  cs: a odvádět ji dále tam, kam náleží; a že se toto usnesení má také zřetelně zapsat do knihy cechu.
+- typ: odstavec
+  de: Nur gestempelte und besehene Tücher zu scheren.
+  cs: Postřihovat se smí jen sukno opatřené plombou a ohledané.
+- typ: odstavec
+  de: |-
+    1. In dat irste, so en sall gein doichschorre nu vortan heselfs, sin wijf noch gesinde noch niemant van sinen weigen gein Coelsch doich vurleigen bereit zo scheren, id en sij dan irst geblijet up der hallen ind onsen herren ire recht gedain ind ouch van dengenen, die van des amptz wegen darzo gesat sijn, besien, dat man wissen moege, of id koufmansguet sij of niet. Ind wilch scherre herweder dede of geschien liesse, as vurs. steit, sall van iecklichem doich echtzien m. zo boissen gelden, wilche boisse die richtere ind blijer up ire eide vorderen ind niemande laissen soilen, half unsen herren bij denselven iren eiden up die gudestageskamer ind half dem richter ind blijer zo urber des amptz. Ind desselvengelijchs soilen die meistere ind broedere van dem wullenampt mit demeselven punt ouch in vurs. maissen beswiert sijn.
+  cs: |-
+    1. Předně nemá napříště žádný postřihač sukna {doichschorre} sám, jeho žena, čeleď ani nikdo jiný jeho jménem připravit k postřihování žádné kolínské sukno, pokud nebylo nejprve na hale opatřeno olověnou plombou {geblijet}, nebyl odveden poplatek našim pánům a pokud je také neohledali ti, kdo jsou k tomu za cech ustanoveni, aby se vědělo, zda je to řádné kupecké zboží {koufmansguet}, či nikoli. A který postřihač {scherre} by jednal proti tomu nebo by dopustil, aby se stalo něco proti výše řečenému, ten zaplatí z každého sukna osmnáct marek pokuty; tu pokutu mají soudci a plombovači {blijer} na svou přísahu vymáhat a nikomu ji neprominout, polovinu pro naše pány, při téže přísaze, do středeční komory {gudestageskamer}[^1] a polovinu soudci a plombovači k užitku cechu. A stejným bodem mají být výše řečeným způsobem zavázáni i mistři a bratři cechu tkalců vlny {wullenampt}.
+- typ: odstavec
+  de: Keinen Tuchhandel zu treiben.
+  cs: Neobchodovat se suknem.
+- typ: odstavec
+  de: |-
+    2. Vort en sall gein scherre he selfs noch nieman van sinen weigen geine doich gelden binnen Coelne, ganz noch gedeilt wederzoverkoufen. Ind wer herweder dede, der sall, asducke dat geschege, 18 m. zo boissen gelden.
+  cs: |-
+    2. Dále nemá žádný postřihač sám ani nikdo jiný jeho jménem kupovat v Kolíně sukno, aby je dále prodával, ať vcelku, nebo po částech. A kdo by jednal proti tomu, zaplatí, kolikrát by se to stalo, 18 marek pokuty.
+- typ: odstavec
+  de: Tuchscherern verboten, Tücher zu messen.
+  cs: Postřihačům se zakazuje měřit sukno.
+- typ: odstavec
+  de: |-
+    3. Ouch en sall gein man, he sij meister of broeder of scherreknecht, gein doich strijchen in iren huisen noch anders dan allein der gesworen strijcher in der hallen, updat man sien moige, of't koufmansguet sij of niet, ind onsen herren ind iederman dat sineᵃ werde. Ind wer herweder dede, de sall die vurs. boisse lijden.
+  cs: |-
+    3. Také nemá nikdo, ať mistr, bratr, nebo postřihačský tovaryš {scherreknecht}, měřit {strijchen} sukno ve svém domě ani jinde, nýbrž jen přísežný měřič {strijcher} na hale, aby se dalo vidět, zda je to řádné kupecké zboží, či nikoli, a aby se našim pánům i každému dostalo, co jim náležíᵃ. A kdo by jednal proti tomu, propadne výše řečené pokutě.
+- typ: odstavec
+  de: Bestrafung obiger Übertretungen.
+  cs: Trestání uvedených přestupků.
+- typ: odstavec
+  de: |-
+    4. Vort want mannich doich verluist ind versuimpt wirt omb bereidens wille, so ordinieren und setzen unse herren, dat die richtere ind blijer darup sien ind wardenᵇ soilen, wat doiche also vurs. maissen umb scherrens wille bruchlich weren, dar sall der scherre sin loin an verloiren hain ind darzo einen gl. zo boissen gelden.
+  cs: |-
+    4. Dále, protože mnoho sukna přichází nazmar a bývá pokaženo při úpravě {bereidens}, nařizují a ustanovují naši páni, že soudci a plombovači mají na to dohlížet a dbátᵇ: které sukno by bylo výše řečeným způsobem kvůli postřihování vadné, na tom má postřihač ztratit svou mzdu a k tomu zaplatit jeden zlatý {gl.} pokuty.
+- typ: odstavec
+  de: Concordatum anno et die quibus supra referentibus Everhardt de Schyderich et Iohanne Hardfuyst magistris memoriarum pro tempore.
+  cs: Usneseno roku a dne jako výše na zprávu Everharda de Schyderich a Johanna Hardfuysta, toho času mistrů pamětních knih.
+- typ: odstavec
+  de: Rmem. II ff. 1'—2. Abschrift Ende 15. Jahrh.
+  cs: Rmem. II ff. 1'—2. Opis z konce 15. stol.
+- typ: nadpis
+  uroven: 2
+  de: '706. 15. Jahrh. 2. Hälfte¹. Gegenschrift des Tuchschereramtes an den Rat auf eine Beschwerde des Jaspar von Spiegelberg: Das Amt habe es wegen seiner unehelichen Herkunft abgelehnt, ihn vorübergehend als Lehrling anzunehmen, dann aber habe sein Schwiegervater ihn eigenmächtig als Gesellen angestellt. Das Amt beruft sich für die Abweisung des Jaspar auf die Auslegung des Amtsbriefes im Amtsbuche.'
+  cs: '706. 2. polovina 15. stol.¹ Protispis cechu postřihačů sukna radě na stížnost Jaspara von Spiegelberg: Cech ho prý kvůli jeho nemanželskému původu odmítl přijmout dočasně za učně, potom ho však jeho tchán svévolně zaměstnal jako tovaryše. Cech se při odmítnutí Jaspara odvolává na výklad cechovní listiny v cechovní knize.'
+- typ: odstavec
+  de: G. l. herren! Up sulche schrift Jaspars van Spiegelberg
+  cs: Milostiví milí páni! Na písemné podání Jaspara van Spiegelberg,
+- typ: odstavec
+  de: 'a) Vorlage: sint.'
+  cs: 'a) Předloha: sint.'
+- typ: odstavec
+  de: 'b) Vorlage: werden.'
+  cs: 'b) Předloha: werden.'
+- typ: odstavec
+  de: ¹ Der Schrift und Sprache nach datiert.
+  cs: ¹ Datováno podle písma a jazyka.
+poznamky:
+- n: 1
+  text: 'Gudestageskamer (Mittwochskammer) – kolínský městský úřad, zasedající ve středu, který vybíral pokuty a vedl řízení o přestupcích proti nařízením rady; pokuty se odváděly do jeho pokladny.'

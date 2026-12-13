@@ -1,0 +1,122 @@
+id: '503'
+list: '503'
+strana: recto
+sken: 510
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Verbot, Wollflocken zu kaufen.
+  cs: Zákaz kupovat vlněné chlupy.
+- typ: odstavec
+  de: 3ᵃ. Vort wer plock gulde, asmennich clude as hei gilt, asmennichen gl. sall hei zu boissen gelden in die boissekiste.
+  cs: 3ᵃ. Dále kdo by koupil vlněné chlupy {plock}, kolik klubek {clude} koupí, tolik zlatých {gl.} pokuty zaplatí do pokladnice pokut {boissekiste}.
+- typ: odstavec
+  de: Erstes Hallenbuch Z 191 f. 10' unten.
+  cs: První kniha haly Z 191 f. 10' dole.
+- typ: nadpis
+  uroven: 2
+  de: 752. 1402 Juni 2—24¹. Dit is der eit, den die zeůwer ind voller gesworen haint ind vorbass sweren sullen. Ferner Namenliste der vereidigten Tuchbereiter und Walkerᵇ ².
+  cs: 752. 2.–24. června 1402¹. Toto je přísaha, kterou upravovači sukna a valcháři přísahali a napříště přísahat mají. Dále jmenný seznam přísežných upravovačů sukna a valchářůᵇ ².
+- typ: odstavec
+  de: 'Die gezouwere ind volre hernageschreven haint geswoiren:'
+  cs: 'Dále jmenovaní upravovači sukna {gezouwere} a valcháři {volre} přísahali:'
+- typ: odstavec
+  de: Allgemeiner Treueid.
+  cs: Obecná přísaha věrnosti.
+- typ: odstavec
+  de: 1. Dat sij unsen hern v. r. hoult, getruwe ind bijstendich sijn ind blijven sullen gelijcherwijs, as die verbuntbrief inneheldt.
+  cs: 1. Že budou a zůstanou našim pánům z rady oddaní, věrní a nápomocní, tak jak to obsahuje listina o spolku {verbuntbrief}[^1].
+- typ: odstavec
+  de: Keine eigne Bruderschaft, Gehorsam gegen das Wollenamt.
+  cs: Žádné vlastní bratrstvo, poslušnost vůči cechu tkalců vlny.
+- typ: odstavec
+  de: 2. Item dat sij gein sunderlich verbunt noch bruderschaf under in machen noch haven en sullen zo geinen zijden. Ind were saiche, dat in einicher sachen bruch were, der sachen sullen sij blijven bij den van dem wullenampte, den sij geboirsam sijn sullenᶜ, as sich dat van alders geheischtᵈ hait. Ind vůnde man namails einichen man, die hijinne missdedich vunden wurde, van dem sall man aine scheffenordel richten.
+  cs: 2. Item že mezi sebou nikdy nezaloží ani nebudou mít žádné zvláštní spolčení {verbunt} ani bratrstvo {bruderschaf}. A kdyby v nějaké věci došlo k přestupku, mají se v té věci podřídit [rozhodnutí] těch z cechu tkalců vlny {wullenampte}, jimž mají být poslušniᶜ, jak se to odedávna vyžadovaloᵈ. A kdyby se později našel někdo, kdo by se v tom provinil, nad tím se má soudit bez rozsudku šepmistrů {aine scheffenordel}[^2].
+- typ: odstavec
+  de: Verbot der Verbindungen der Gesellen.
+  cs: Zákaz spolčování tovaryšů.
+- typ: odstavec
+  de: 3. Were ouch saiche, dat einich knecht under in einich verbuntnisse machen wulde of ouch einiche saichen hantierde of bedreve, dat weder den rait were, dat sullen sij unsen hern v. r. kuntdoin of dengenen van dem wullenampte, die zo raide sitzent.
+  cs: 3. Kdyby také některý tovaryš {knecht} mezi nimi chtěl uzavřít nějaké spolčení nebo jednal či činil něco, co by bylo proti radě {rait}, mají to oznámit našim pánům z rady nebo těm z cechu tkalců vlny, kteří zasedají v radě.
+- typ: odstavec
+  de: Urfehde wegen der Gefängnishaft.
+  cs: Odpřisáhnutí msty za uvěznění.
+- typ: odstavec
+  de: 4. Ouch en sullen sij sulchen gevenknisse, as zo deser zijt an sij gekert is, hernamails an niemand wrechen mit worden noch mit werken overmitz sichselfe of anders iemant van iren wegen.
+  cs: 4. Také nebudou takové uvěznění, jaké je tentokrát postihlo, později na nikom mstít slovy ani skutky, sami ani skrze kohokoli jiného jejich jménem[^3].
+- typ: nadpis
+  uroven: 3
+  de: 'II Infrascripti iuraverunt:'
+  cs: 'II. Níže zapsaní přísahali:'
+- typ: seznam
+  de:
+  - 1. Dederich van Odendar,
+  - 2. Tiele Wulber,
+  - 3. Henniken Pappart,
+  - 4. Henken Wijdenheuer,
+  - 5. Johan Huser,
+  - 6. Tiele van Durmonde,
+  - 7. Heuken Thewus son,
+  - 8. Heinrich Boiss,
+  - 9. Herman Stolle,
+  - 10. Peter Hodurpel,
+  - 11. Johan van Nuysse,
+  - 12. Johan Momme,
+  - 13. Wilhem Stiergin,
+  - 14. Han Plutz,
+  - 15. Johan Mulart,
+  - 16. Luytgin der zeůwerᵉ,
+  - 17. Thewus van Gluwel,
+  - 18. Henrich van Duren,
+  - 19. Gobel van Důnzeken,
+  - 20. Johan van Soendorp,
+  cs:
+  - 1. Dederich van Odendar,
+  - 2. Tiele Wulber,
+  - 3. Henniken Pappart,
+  - 4. Henken Wijdenheuer,
+  - 5. Johan Huser,
+  - 6. Tiele van Durmonde,
+  - 7. Heuken, syn Thewusův,
+  - 8. Heinrich Boiss,
+  - 9. Herman Stolle,
+  - 10. Peter Hodurpel,
+  - 11. Johan van Nuysse,
+  - 12. Johan Momme,
+  - 13. Wilhem Stiergin,
+  - 14. Han Plutz,
+  - 15. Johan Mulart,
+  - 16. Luytgin, upravovač suknaᵉ,
+  - 17. Thewus van Gluwel,
+  - 18. Henrich van Duren,
+  - 19. Gobel van Důnzeken,
+  - 20. Johan van Soendorp,
+- typ: odstavec
+  de: a) Am Rande non. Ersetzt durch n. 766 V § 8.
+  cs: a) Na okraji non. Nahrazeno č. 766 V § 8.
+- typ: odstavec
+  de: b) Am Rande non (zu ergänzen lege).
+  cs: b) Na okraji non (doplň lege, tj. „nečti“).
+- typ: odstavec
+  de: 'c) Hinter sullen sind folgende Worte durchgestrichen: damit sij van in besaicht werden.'
+  cs: 'c) Za sullen jsou přeškrtnuta tato slova: damit sij van in besaicht werden (aby jimi byli obviněni).'
+- typ: odstavec
+  de: d) Hinter geheischt ist saich durchgestrichen.
+  cs: d) Za geheischt je přeškrtnuto saich.
+- typ: odstavec
+  de: 'e) Zusatz von anderer, gleichzeitiger Hand: Heken filius'
+  cs: 'e) Dodatek jinou, současnou rukou: Heken filius (syn Hekenův)'
+- typ: odstavec
+  de: ¹ Datiert nach dem Platze in der Vorlage.
+  cs: ¹ Datováno podle místa v předloze.
+- typ: odstavec
+  de: ² Betreffs der Zeuwer vgl. besonders S. 495 Anm. 2 und n. 746 § 1.
+  cs: ² O zeuwerech srov. zvláště [[495|s. 495]] pozn. 2 a č. 746 § 1.
+poznamky:
+- n: 1
+  text: 'Verbundbrief (listina o spolku) z 14. září 1396 – kolínská městská ústava, kterou se po svržení patricijské vlády moc ve městě přenesla na 22 gafflí (korporací řemeslníků a kupců); radní i řemeslníci na ni přísahali věrnost.'
+- n: 2
+  text: 'Aine (ane) scheffenordel richten = soudit (trestat) bez rozsudku šepmistrů, tj. přímo radou, bez řádného soudního řízení před šepmistrovským soudem.'
+- n: 3
+  text: 'Jde o tzv. Urfehde – přísahu propuštěného vězně, že se za své uvěznění nebude mstít; zde ji skládají upravovači a valcháři, kteří byli zřejmě předtím uvězněni.'

@@ -1,0 +1,103 @@
+id: loesch-1907
+nazev: Kolínské cechovní listiny – textilní a oděvní řemesla (1230–1500)
+nazev_orig: Die Kölner Zunfturkunden nebst anderen Kölner Gewerbeurkunden bis zum Jahre 1500. Zweiter Band
+podtitul: 'Výběr ze 2. svazku (zvláštní část): listiny kolínských krejčích, soukeníků a kupců se suknem, postřihačů, barvířů, tkalců plátna, barchetu, cíchovin, závojů a přikrývek, kožešníků, kloboučníků, vyšívačů erbů a ženských cechů přadlen a hedvábnic.'
+autor: Heinrich von Loesch
+autor_razeni: 'Loesch, Heinrich von'
+autor_zivot: 'Heinrich von Loesch (1873–1947), právní historik; promoval 1904 v Marburku prací o kolínské kupecké gildě 12. století, pro Gesellschaft für Rheinische Geschichtskunde vydal kolínské cechovní listiny do roku 1500 (2 sv., 1907), později se věnoval slezským právním a ústavním dějinám.'
+vydani: 'Bonn, P. Hanstein, 1907 (Publikationen der Gesellschaft für Rheinische Geschichtskunde XXII, sv. II – Spezieller Teil)'
+rok: 1907
+katalog: 'Internet Archive bub_gb_qXRKAAAAYAAJ (digitalizace Google Books)'
+rozsah: 'VI + 756 s.; v edici s. 98–102, 104–109, 152–210, 261–262, 288–293, 307–314, 322–332, 355–376, 385–394, 418–435, 456–471, 478–528, 572–573, 576–586'
+jazyk: de          # jazyk originálu: pole `de` ve stranách obsahuje NĚMECKÝ (kolínský středoněmecký, latinský) text
+jazyk_orig: kolínská (ripuárská) středohornoněmčina 13.–15. století a latina (listiny), němčina 1907 (záhlaví a poznámky editora)
+popis: >-
+  Druhý svazek Loeschovy edice kolínských cechovních listin („zvláštní část“) řadí abecedně podle řemesel listiny,
+  nařízení městské rady (Ratsverordnungen), přísahy, smlouvy a spory jednotlivých kolínských cechů (Ämter) a jejich
+  bratrstev z let 1230–1500; základní cechovní listiny (Amtsbriefe) z roku 1397 otiskuje svazek I. Edice vybírá oddíly
+  textilních a oděvních řemesel: krejčí (Schröder), kupce se suknem (Gewandschneider), tkalce vlny a soukeníky
+  (Wollenweber), postřihače, barvíře a obchodníky s borytem, tkalce plátna, barchetu, cíchovin, závojů a přikrývek,
+  kožešníky, kloboučníky a vyšívače erbů a kolínské ženské cechy přadlen příze, hedvábí a zlaté nitě a hedvábnic.
+  Editor ke každé listině připojil záhlaví s datem a obsahem, údaj o prameni a poznámky.
+prekladatel: Překlad s pomocí LLM ze skenu (Internet Archive / Google), revize AI 2026
+strankovani: strany
+strany_poznamka: >-
+  Edice čísluje strany podle tisku. Zařazeny jsou jen strany vybraných oddílů včetně dodatků (Nachträge, s. 572–585);
+  na krajních stranách oddílů je v tisku i konec nebo začátek jiného řemesla, který se nepřepisuje ani nepřekládá.
+  Rejstříky a glosář svazku (zpracoval J. Hashagen) do edice nepatří.
+zdroj_textu: 'Text je přepsán ze skenu Internet Archive (digitalizace Google) s oporou v textové vrstvě PDF (OCR Google).'
+
+sken:
+  instituce: Internet Archive (digitalizace Google Books)
+  kratce: IA
+  portal: archive.org
+  paticka: 'Sken: Internet Archive / Google Books'
+  signatura: 'archive.org bub_gb_qXRKAAAAYAAJ'
+  id: bub_gb_qXRKAAAAYAAJ
+  url_dilo: https://archive.org/details/bub_gb_qXRKAAAAYAAJ
+  # Prohlížeč IA čísluje snímky od 0: snímek n = strana PDF − 1 (ověřeno: n391 = s. 385); strana tisku N = strana PDF N + 7.
+  zaklad_id: -1
+  url_strana: https://archive.org/details/bub_gb_qXRKAAAAYAAJ/page/n{erara_id}/mode/1up
+  # Náhledy lokální, výška 1100 px, 4 odstíny šedi.
+  url_obrazek: obrazky/sken-{sken4}.png
+  licence: 'Volné dílo (editor H. von Loesch † 1947); digitalizace Google Books, zveřejněno Internet Archive'
+  poznamka: 'Sken = strana PDF z Internet Archive (767 stran: 5 titul, strana tisku N = PDF N + 7). Náhledy skenů jsou zmenšené kopie oříznuté na sazbu, uložené u edice (obrazky/sken-NNNN.png).'
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je NĚMECKY ve třech vrstvách: (a) záhlaví oddílů a listin, údaje o pramenech a poznámky
+  editora (němčina 1907), (b) listiny a nařízení v kolínské (ripuárské) středohornoněmčině 13.–15. stol. (ampt,
+  amptzmeister, broiderschaft, gaffel, schroeder, wullenwever, gewantsnijder, rait, burgermeister, sall, wilch,
+  so wat, ind = und, of = oder/ob, neit = nicht, schillinge, penninge, marck), (c) latinské zápisy (zejména starší
+  listiny a zápisy v knihách rady). Text se PŘEPISUJE ZE SKENU (`raw/skeny-loesch/`); textová vrstva PDF v
+  `zdroje/ocr/` (OCR Google) je jen opora – plete ü/ii/u, ö/o, rn/m, c/e, ſ ve kurzívě, čísla poznámek a indexy.
+  Pravopis tisku zachovej přesně (u/v, i/j/y, velká a malá písmena, interpunkce editora, kurzíva se nevyznačuje).
+  Živé záhlaví (řemeslo, letopočty, číslo strany), patu archu („Zunfturkunden. II.“ + číslo) a ČÍSLA ŘÁDKŮ na okraji
+  (5, 10, 15 …) vynech.
+
+  STRUKTURA: úroveň 1 = nadpis oddílu (řemesla) s odkazem na poznámku: „Schneider (Schröder)¹.“ / „Krejčí (Schröder)¹.“
+  Úroveň 2 = záhlaví listiny editora: „609. 1373 Aug. 31—Sept. 28². Der Rat verbietet Schneidern und Tuchglättern,
+  Waffen zu besitzen.“ / „609. 31. srpna – 28. září 1373². Rada zakazuje krejčím a hladičům sukna držet zbraně.“ Číslo
+  listiny ponech, datum v překladu česky. Text listiny po odstavcích podle sazby; články s § nebo čísly jsou samostatné
+  odstavce (číslo ponech). Mezititulky uvnitř listiny (např. „Van dem gare.“) = nadpis úrovně 3. Údaj o prameni pod
+  listinou (menší písmo: „Bürgeraufnahmebuch C 655 f. 23'. Ohne näheres Datum gedruckt Quellen I S. 172.“) je samostatný
+  odstavec: archivní signatury a citace (Quellen I S. 172, Stein II n. 31, Lau S. 139) ponech v `cs` beze změny,
+  vysvětlující slova editora přelož („Bez bližšího data otištěno Quellen I S. 172.“). Poznámky pod čarou jsou dvojí:
+  textové s písmeny („a) et slichteren ist von der Hand des Textes übergeschrieben.“) a věcné s horními čísly
+  („¹ Vgl. n. 23 § 2 …“); obě přepiš jako samostatné odstavce za text strany, nejdřív písmenné, pak číselné, s odkazem
+  v podobě z tisku (ᵃ / a) a ¹ ² ³). Odkazy v textu piš horními indexy Unicode (¹ ² ³, ᵃ ᵇ ᶜ). Nadpis „POZNÁMKY“ se
+  nepřidává. Pokračuje-li odstavec nebo poznámka z předchozí strany, nastav `pokracovani: true`; slovo rozdělené přes
+  hranici stran ponech celé na straně, kde začíná.
+  KRAJNÍ STRANY: na stranách, kde vybraný oddíl začíná nebo končí, přepisuj JEN vybrané řemeslo (listiny a jejich
+  poznámky); text i poznámky jiného řemesla vynech.
+
+  PŘEKLAD: listiny věrně a srozumitelně současnou češtinou, bez archaizace, se zachováním formulí („Ve jménu Páně,
+  amen!“, „Všem lidem, kteří tuto listinu uvidí nebo uslyší číst…“, „Na svědectví toho…“). Latinu překládej také.
+  Záhlaví a poznámky editora věcně a plynule; zkratky editora: R.-V. = nařízení rady (Ratsverordnung), Vgl. = srov.,
+  n./nn. = č. (listiny), S. = s., f. = fol. – citace pramenů (Quellen, Stein, Lau, Keussen, Ennen) ponech. Osobní jména
+  v podobě z tisku (Johan van Westerburg), panovníky a světce česky (sv. Petr). Kolínské instituce: Rat = rada,
+  enger/weiter Rat = užší/širší rada, Bürgermeister = purkmistr, Vierundvierziger = Čtyřicet čtyři (výbor), Schöffen =
+  šepmistři, Gaffel = gaffel (politická korporace řemesel), Domkapitel = dómská kapitula, Erzbischof = arcibiskup.
+  Data: „1373 Aug. 31“ → „31. srpna 1373“; svátky přelož („up sent Mertijns avent“ = v předvečer sv. Martina)
+  a datum podle editora uveď jen tam, kde ho editor sám uvádí.
+
+  TERMINOLOGIE (výchozí, viz glosář): ampt / Amt = cech (řemeslo jako korporace), amptzmeister / Amtsmeister =
+  cechmistr, meister = mistr, Amtsbrief = cechovní listina (stanovy), broiderschaft = bratrstvo, Bruderschaftsmeister =
+  představený bratrstva, knecht / geselle = tovaryš (pacholek), lerknecht / leirjunge = učeň, leirjaire = učební
+  léta, ampt winnen / kouffen = získat cech (koupit si členství), Busse / bruche / pene = pokuta, wroege = udání
+  (pokuta), werkstat = dílna, eyd = přísaha, rait = rada, overmeister / vurmunder = vrchní mistři / poručníci.
+  Řemesla: Schröder / schroeder = krejčí, Schneider = krejčí, Gewandschneider / gewantsnijder = kupec se suknem
+  (střihač sukna – prodává sukno na loket), Wollenweber / wullenwever = tkadlec vlny
+  (soukeník), Gewandmacher = soukeník, Tuchscherer / schorre = postřihač sukna, Tuchglätter / slichter = hladič sukna,
+  Färber / verwer = barvíř, Waidhändler / weidener = obchodník s borytem (Waid = boryt), Leineweber / lijnenwever =
+  tkadlec plátna, Sartuchweber / Barchentweber = tkadlec barchetu (sartuch = barchet), Ziechenweber = tkadlec cíchovin
+  (zieche = cícha, sypkovina), Schleierweber = tkadlec závojů (sleyer = závoj, šátek), Bettdeckenweber = tkadlec
+  přikrývek, Kürschner / Buntwörter / Pelzer = kožešník (buntwerk = pestrá kožešina, veh), Hutmacher = kloboučník,
+  Wappensticker = vyšívač erbů, Garnmacherin = výrobkyně příze (přadlena), Seidspinnerin = přadlena hedvábí,
+  Seidmacherin / Seidweberin = hedvábnice, Goldspinnerin = přadlena zlaté nitě, Tirteiweber = tkadlec tirety
+  (tirtei = polovlněná tkanina). Zboží: gewant / doich / tuch = sukno, laken = sukno (kus), wulle = vlna, gaern =
+  příze, zwirn = skaná nit, lijnwat = plátno, sijde = hedvábí, ramen = rám (napínací), loet / siegel = pečeť (plomba),
+  elle = loket. Peníze: mark = marka, schillinc = šilink, pennink = peník, gulden = zlatý, albus / wijspennink =
+  bílý peník, heller = haléř. Původní termín uváděj při prvním výskytu na straně ve složené závorce v podobě z tisku:
+  „krejčí {schroeder}“. Nejasná slova (vysvětluje-li je editor, drž se jeho výkladu) zapiš do zprávy.

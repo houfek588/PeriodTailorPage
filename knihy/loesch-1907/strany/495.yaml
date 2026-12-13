@@ -1,0 +1,83 @@
+id: '495'
+list: '495'
+strana: recto
+sken: 502
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: hain ind mach dat wederwinnen mit 12 m. ind eime vierdeil wijns¹.
+  cs: cech {ampt} a může jej získat zpět za 12 marek a čtvrtku {vierdeil} vína¹.
+- typ: odstavec
+  de: Anzeigepflicht bei Ankauf gestohlener Wolle oder Garns.
+  cs: Povinnost oznámit nákup kradené vlny nebo příze.
+- typ: odstavec
+  de: 29. Vort were sache, dat ieman verstoilen wolle of garn gulde ind des niet vort en breichte up die halle, der sall dieselve boisse lijden.
+  cs: 29. Dále kdyby někdo koupil kradenou vlnu nebo přízi {garn} a neoznámil to v hale {halle}, ten má utrpět tutéž pokutu.
+- typ: nadpis
+  uroven: 3
+  de: II. Dit is van den zeuwerenᵃ ².
+  cs: II. Toto je o upravovačích suknaᵃ ².
+- typ: odstavec
+  de: Tücher nicht ungestempelt zu färben oder von den Rahmen zu nehmen.
+  cs: Sukna se nesmějí neoplombovaná barvit ani snímat z rámů.
+- typ: odstavec
+  de: 1. Item sowilch zeuwer of roeder of verwer einich doich of stucke verwede of bereite of afdede van der ramen, dat ungeblijet were, die gilt 3 m. zo boissen, asducke as he darweder dede.
+  cs: 1. Item kterýkoli upravovač sukna {zeuwer}, barvíř mořenou {roeder} nebo barvíř {verwer}, který by obarvil, upravil nebo sňal z rámu {ramen} nějaké sukno nebo kus, jenž by nebyl oplombován, zaplatí 3 marky pokuty, kolikrát by proti tomu jednal.
+- typ: odstavec
+  de: Beschränkte Benutzung der Walkmühle.
+  cs: Omezené užívání valchy.
+- typ: odstavec
+  de: 2. Vort so en sall gein zeuwer geine doicher noch stucke up der moelen laissen machen; id en were dan sache, dat einich doich of stucke der moelen noit hedde, dat sall man up die halle brengen ind laissen'tᵇ besien, of id der moelen noit hedde, ind urloff niemen van dengenen, den dat bevoilen is. Ind sowe herweder dede, de gilt van ieklichme doiche 12 m. zo boissen, asducke as he darweder dede.
+  cs: 2. Dále žádný upravovač nesmí dávat zpracovávat sukna ani kusy na mlýně {moelen}[^1]; ledaže by nějaké sukno nebo kus mlýna potřebovalo – to se má přinést do haly a dát tamᵇ prohlédnout, zda mlýna potřebuje, a vzít si svolení od těch, jimž je to svěřeno. A kdo by proti tomu jednal, zaplatí za každé sukno 12 marek pokuty, kolikrát by proti tomu jednal.
+- typ: odstavec
+  de: Tücher vor dem Färben zu waschen.
+  cs: Sukna se mají před barvením vyprat.
+- typ: odstavec
+  de: 3. Vort sowilch zeuwer einich doiche sendt dem roederᶜ heim zo verwen, die roit, groen of fielvar werden soilenᵈ, die doiche en sin z'ierst gekliert inme Rijne, de sall gelden zo boissen van ieklichme doiche eine m., asducke as he darweder dede.
+  cs: 3. Dále kterýkoli upravovač, který pošle barvíři mořenouᶜ domů k obarvení nějaká sukna, jež mají být červená, zelená nebo fialováᵈ, aniž by ta sukna byla nejprve vyprána {gekliert} v Rýně, zaplatí za pokutu za každé sukno jednu marku, kolikrát by proti tomu jednal.
+- typ: odstavec
+  de: Keine ungestempelten Tücher zuzubereiten.
+  cs: Neoplombovaná sukna se nesmějí upravovat.
+- typ: odstavec
+  de: 4. Vortme wilch zeuwer einich stuck macht ungeblijet, der gilt 3 m. zo boissen; ind dat stucke sall verloiren sin ind mach dat mit gnaden weder loesen mit 3 m.
+  cs: 4. Dále který upravovač upraví nějaký kus neoplombovaný, zaplatí 3 marky pokuty; a ten kus propadne a [majitel] ho smí z milosti vyplatit zpět za 3 marky.
+- typ: odstavec
+  de: Verbot, Tücher für Nichtbrüder zuzubereiten.
+  cs: Zákaz upravovat sukna pro nečleny bratrstva.
+- typ: odstavec
+  de: 5. Vortme were sache, dat einich zeuwer were, derᵉ einich stuck of ganz doich machde ieman, de der broiderschaf niet en hedde, die sal 3 m. zo boissen gelden. Ind wa der zeuwer dat ganze doich up die rame reckde ind des blijes damit warden weulde, so sall he 8 m. zo boissen gelden, asducke as dat geschege.
+  cs: 5. Dále kdyby nějaký upravovačᵉ upravil kus nebo celé sukno někomu, kdo nemá bratrstvo {broiderschaf}, zaplatí 3 marky pokuty. A kdyby upravovač celé sukno napnul na rám a chtěl s ním vyčkat na olovo {blijes}, zaplatí 8 marek pokuty, kolikrát by se to stalo.
+- typ: odstavec
+  de: Belästigung der stempelnden Brüder.
+  cs: Obtěžování plombujících bratří.
+- typ: odstavec
+  de: 6. Vort wanne die gesellen geent blijen umb die ramen, so en sall gein zeuwer noch nieman van sinen weigen in navoilgen vur die ramen noch geine wort darweder haven. Sower sich darweder leichte mit worden of mit werken, de sall 6 s. zo boissen gelden, asducke dat geschege.
+  cs: 6. Dále když společníci {gesellen}[^2] obcházejí rámy a plombují, nesmí za nimi žádný upravovač ani nikdo jeho jménem chodit k rámům ani proti tomu nic namítat. Kdo by se proti tomu postavil slovy nebo skutky, zaplatí 6 šilinků pokuty, kolikrát by se to stalo.
+- typ: odstavec
+  de: a) Die Überschrift passt nicht vollständig (s. §§ 14—17).
+  cs: a) Nadpis zcela neodpovídá obsahu (viz §§ 14–17).
+- typ: odstavec
+  de: b) z'ierst v. anderer Hand übergeschrieben, entsprechend d. Texte v. n. 766 II § 5.
+  cs: b) Jinou rukou nadepsáno z'ierst (nejprve), v souladu s textem č. 766 II § 5.
+- typ: odstavec
+  de: c) Hier ist von anderer Hand heim übergeschrieben. So auch der Text von n. 766 II § 6.
+  cs: c) Zde je jinou rukou nadepsáno heim (domů). Tak má i text č. 766 II § 6.
+- typ: odstavec
+  de: 'd) Der Schreiber fuhr hier versehentlich fort: Ind sowilch zeuwer dem roeder heimsendt einche. Die Worte sind durchgestrichen, dafür von der Hand der vorigen Anmerk. geschrieben: die.'
+  cs: 'd) Písař zde omylem pokračoval: Ind sowilch zeuwer dem roeder heimsendt einche. Slova jsou přeškrtnuta a místo nich je rukou z předchozí poznámky napsáno: die.'
+- typ: odstavec
+  de: e) were, der ist durchgestrichen, fehlt in n. 766 II § 8.
+  cs: e) were, der je přeškrtnuto, v č. 766 II § 8 chybí.
+- typ: odstavec
+  de: '¹ n. 766 § 31 Zusatz: Darzo me sall man dieselve kembersche asdan, wa man die ankomen moechte, angrijfen ind up den kaex setzen ind darzo mit roiden zer stat uisslain ind drijven.'
+  cs: '¹ Č. 766 § 31, dodatek: Darzo me sall man dieselve kembersche asdan, wa man die ankomen moechte, angrijfen ind up den kaex setzen ind darzo mit roiden zer stat uisslain ind drijven (Kromě toho se má táž česačka, kdekoli ji lze zastihnout, zadržet a postavit na pranýř a k tomu pruty vyhnat a vypudit z města).'
+- typ: odstavec
+  de: ² Wie aus dieser Ordnung und weiteren Statuten hervorgeht, besorgen die Zeuwer das Waschen und Walken der Tücher und die Trocknung derselben auf den Rahmen. Gegen die Gleichsetzung der Zeuwer mit den Webern (Schmoller, Strassburger Tucher- und Weberzunft. S. 442) wendet sich mit Recht schon Bücher, Bevölkerung von Frankfurt a. M. S. 216 Anm. 1. Man wird das Wort aber schwerlich mit Bücher von zauwe, gezauwe (Webstuhl), sondern von zouwen (machen, bereiten) abzuleiten haben.
+  cs: ² Jak vyplývá z tohoto řádu a z dalších statut, obstarávali zeuweři praní a valchování suken a jejich sušení na rámech. Proti ztotožňování zeuwerů s tkalci (Schmoller, Strassburger Tucher- und Weberzunft. S. 442) se právem staví už Bücher, Bevölkerung von Frankfurt a. M. S. 216 pozn. 1. Slovo však sotva bude třeba odvozovat s Bücherem od zauwe, gezauwe (tkalcovský stav), nýbrž od zouwen (dělat, upravovat).
+poznamky:
+- n: 1
+  text: 'Mlýnem (moele) je míněna valcha (valchovní mlýn), jak ukazuje marginálie editora; valchování na mlýně mohlo sukno poškodit, a proto vyžadovalo svolení.'
+- n: 2
+  text: 'Gesellen zde podle marginálie editora nejsou tovaryši, ale cechovní bratři (společníci) pověření plombováním suken na rámech.'

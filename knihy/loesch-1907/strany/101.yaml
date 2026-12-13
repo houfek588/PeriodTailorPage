@@ -1,0 +1,98 @@
+id: '101'
+list: '101'
+strana: recto
+sken: 108
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Item dat zwa elen bret is, dat sal haven 450 ind 10 ret.
+  cs: Item ta, která je dva lokte {elen} široká, má mít 450 a 10 zubů paprsku {ret}.
+- typ: odstavec
+  de: Item dat drijer elen breit is, sal haven 700 ret 10 ret min.
+  cs: Item ta, která je tři lokte široká, má mít 700 zubů bez 10 zubů.
+- typ: odstavec
+  de: Item vier elen breit 900 ind 20 ret ind desgelijchs der halven elen, dem vierdel ind dem halven vierdel ieclich darna sijn gebur.
+  cs: Item [široká] čtyři lokte 900 a 20 zubů, a stejně tak půl lokte, čtvrt a půl čtvrti, každé svůj díl podle toho.
+- typ: odstavec
+  de: Item vunf elen breit, 1150 ret.
+  cs: Item [široká] pět loket 1150 zubů.
+- typ: odstavec
+  de: Item sess elen breit, 1400 ret 20 ret min.
+  cs: Item [široká] šest loket 1400 zubů bez 20 zubů.
+- typ: odstavec
+  de: Item sieven elen breit 1600 ind 10 ret.
+  cs: Item [široká] sedm loket 1600 a 10 zubů.
+- typ: odstavec
+  de: Item eicht elen breit, 1800 ind 40 ret; ind allet desgelichs der halver elen, dem veirdel ind dem halven vierdel ieclich darna sijn gebůr up ind af zů gaen.
+  cs: Item [široká] osm loket 1800 a 40 zubů; a vše stejně tak u půl lokte, čtvrti a půl čtvrti, každé svůj díl podle toho, ať nahoru, či dolů.
+- typ: odstavec
+  de: |-
+    Ind sowie herweder dede ind dit vurs. gesetze verkurte, asmainch ret as he min machde, asmainch 6 d. sal he zu boissen gelden ind die boisse geven demgieme, dem dat van onser herren weigen bevolen wirt.
+  cs: |-
+    A kdo by proti tomu jednal a výše řečené ustanovení zkrátil, ten má za každý zub, který by udělal méně, zaplatit 6 peníků {d.} pokuty {boissen} a pokutu odevzdat tomu, komu to bude jménem našich pánů svěřeno.
+- typ: odstavec
+  de: Gewicht der Wolldecken.
+  cs: Váha vlněných pokrývek.
+- typ: odstavec
+  de: 2. Item sal eine scharze van drin elen breit wigen geschoren ind alle bereit 5 ℔.
+  cs: 2. Item vlněná pokrývka {scharze} tři lokte široká má vážit ostříhaná a zcela upravená 5 liber {℔}.[^1]
+- typ: odstavec
+  de: Item eine vierdehalve elen breit sal wijgen alle bereit 7 ℔.
+  cs: Item [pokrývka] tři a půl lokte široká má vážit zcela upravená 7 liber.
+- typ: odstavec
+  de: Item eine viere elen breit sal wijgen alle bereit 9 ℔.
+  cs: Item [pokrývka] čtyři lokte široká má vážit zcela upravená 9 liber.
+- typ: odstavec
+  de: Item eine vunftehalve elen breit sal wijgen alle bereit 11½ ℔.
+  cs: Item [pokrývka] čtyři a půl lokte široká má vážit zcela upravená 11½ libry.
+- typ: odstavec
+  de: Item eine vunf elen breit sal wijgen alle bereit 14 ℔.
+  cs: Item [pokrývka] pět loket široká má vážit zcela upravená 14 liber.
+- typ: odstavec
+  de: Item eine sestehalve elen breit sal wijgen alle bereit 16 ℔.
+  cs: Item [pokrývka] pět a půl lokte široká má vážit zcela upravená 16 liber.
+- typ: odstavec
+  de: Item eine ses elen breit sall wijgen alle bereit 18 ℔.
+  cs: Item [pokrývka] šest loket široká má vážit zcela upravená 18 liber.
+- typ: odstavec
+  de: Item eine sievendehalve elen breit sal wijgen alle bereit 20½ ℔.
+  cs: Item [pokrývka] šest a půl lokte široká má vážit zcela upravená 20½ libry.
+- typ: odstavec
+  de: Item eine sieven elen breit 23 ℔ alle bereit.
+  cs: Item [pokrývka] sedm loket široká 23 liber zcela upravená.
+- typ: odstavec
+  de: Item eine eicht elen breit alle bereit sall wijgen 28 ℔.
+  cs: Item [pokrývka] osm loket široká má vážit zcela upravená 28 liber.
+- typ: odstavec
+  de: Ind dem vierdel ind dem halven vierdel alle sijn gebůr na der werpden ind ouch na dem garne.
+  cs: A čtvrti a půl čtvrti [lokte] vše, co jim náleží, podle osnovy {werpden} i podle příze.
+- typ: odstavec
+  de: |-
+    Ind sowie de diese scharzen lichter machde, dan vurs. steit: asmainch ℔, asmainch 6 s.; asmainch half ℔, asmainch 3 s. zu boissenᵃ; ind die zu geven, as vurs. steit.
+  cs: |-
+    A kdo by tyto pokrývky dělal lehčí, než je výše řečeno: za každou libru 6 šilinků {s.}, za každou půl libru 3 šilinky pokutyᵃ; a ty se mají odevzdat, jak je výše řečeno.
+- typ: odstavec
+  de: Einschreiten gegen Pfuscher.
+  cs: Zákrok proti fušerům.
+- typ: odstavec
+  de: |-
+    3¹. Vort lieve, genedige herren, also as ir uns vieren die gezauwen van u. g. gelient hait, ind niman me scharzen wirken en soilde dan wir, ind doch lude genoich wissen, die sij heimelichen wirkent, beide wevere, volre ind andere lude: darumb so bidden wir uch umb goitz willen, dat ir uns oirloiven wilt ind bestendich sijn, dat wir't un verbieden moigen van u. g. ind van
+  cs: |-
+    3¹. Dále, milí, milostiví páni, jelikož jste nám čtyřem, Vaše Milosti {u. g.}, propůjčili tkalcovské stavy {gezauwen} a nikdo jiný než my neměl vlněné pokrývky tkát, a přece víme o dost lidech, kteří je tajně tkají, jak tkalcích, tak valchířích {volre} i jiných lidech: proto vás pro Boha prosíme, abyste nám to dovolili a stáli při nás, abychom jim to směli zakázat jménem Vaší Milosti a jménem
+- typ: odstavec
+  de: 'a) Kanzleizusatz: ind dat vierdeil sijn gebůr.'
+  cs: 'a) Kancelářský dodatek: ind dat vierdeil sijn gebůr. [a čtvrti, co jí náleží.]'
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    dünnen, gespaltenen Rohrstäbchen bestehenden feinen Sprossen des Blattes (Rietblatt, Rietkamm), die sich in Menge daran befinden. Das Blatt dient zum „Auseinderhalten der Kettenfäden in gleichmässiger Breite sowie zum jedesmaligen Heranschieben des durchgezogenen Schussfadens gegen das fertige Gewebe“. Brockhaus Konvers.-Lex. unter „Weberei“ s. auch das. „Blattbinder“. Es ist also ersichtlich, dass, je dichter die Riete sitzen, auch die Kettenfäden sich mehr zusammendrängen, mithin das Gewebe dichter ist.
+  cs: |-
+    jemné příčky paprsku (Rietblatt, Rietkamm), zhotovené z tenkých štípaných rákosových tyčinek, kterých je na něm velké množství. Paprsek slouží k „udržování osnovních nití od sebe ve stejnoměrné šíři a k pokaždé přirážení protaženého útku k hotové tkanině“. Brockhaus Konvers.-Lex. pod heslem „Weberei“, viz také tamtéž „Blattbinder“. Je tedy zřejmé, že čím hustěji zuby paprsku sedí, tím více se k sobě tlačí i osnovní nitě, a tím hustší je tedy tkanina.
+- typ: odstavec
+  de: ¹ Der ganze § 3 ist durchgestrichen, anscheinend vom Rate verworfen.
+  cs: ¹ Celý § 3 je přeškrtnut, rada jej zřejmě zamítla.
+poznamky:
+- n: 1
+  text: |-
+    Značka ℔ = libra (kolínská libra, asi 467 g). „Geschoren ind alle bereit“ = ostříhaná (vlas pokrývky postřižen) a zcela upravená, tj. hotová k prodeji. Vierdehalve, vunftehalve, sestehalve, sievendehalve = „čtvrtá polovina“ atd., tj. 3½, 4½, 5½, 6½ (lokte).

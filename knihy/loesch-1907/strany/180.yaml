@@ -1,0 +1,51 @@
+id: '180'
+list: '180'
+strana: verso
+sken: 187
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    eyns ekelichen brůders gesinde, dye steynt under den gedemen, dat sij alle dye půnt vurg. melden solen inde stede halden. Inde sowe des neyt doin in wolde, den in sal egeyn brůder under den gedemen halden up synen eyt.
+  cs: |-
+    čeleď {gesinde} každého bratra {brůders}, která stojí pod kramy {gedemen}, že všechny výše řečené články bude oznamovat a stále dodržovat. A kdo by to nechtěl učinit, toho nemá žádný bratr pod kramy [ve službě] držet, při své přísaze.
+- typ: odstavec
+  de: |-
+    Ever so hait ekelich brůder verdeynt of unverdeynt gesichert mit gůden truwen, dat he alle dye snyde, die vůr inen koment, inde die he sijt, halden sal, of he kan inde maich, bys ayn die burgermeystere of ayn diegiene, die under den gedemen geschickit sijnt, as dye snyede ze vorderen.
+  cs: |-
+    Dále každý bratr, vysloužilý {verdeynt} i nevysloužilý, na dobrou víru zaručil, že každý prodej [sukna] na střih {snyde}, k němuž před ním dojde a který uvidí, zadrží, bude-li moci a dokáže-li, a předvede až k purkmistrům {burgermeystere} nebo k těm, kdo jsou pod kramy vysláni, aby takové prodeje stíhali.
+- typ: odstavec
+  de: Schickung zur Eintreibung der Gewandschnittaccise.
+  cs: Komise k vymáhání akcízy z prodeje sukna na střih.
+- typ: odstavec
+  de: |-
+    2. Ever so hayn wir overdragen inde geraympt, umbedat dye vurg. snyt debas behůyt werde van alremainliche inbůissen den gedemen, dat man mit den brůderen geme(i)nenclichen zome eirsten moynde dry van unsen brůderen uslossen sal, as zo bewaren den snyt ind oych ze vorderen den snyt inde vortzebrencgen up der bůrgher hůs vůr dye bůrgermeystere. Inde up wilche dry dat los z'eirst gevelit, dye solen navolgen up der bůrger hůs inde dye snyde alda zoynen inde vorderin zů allen ziden, as dat gebůrt, na irre maicht inde můgen up iren eyt, id in beneyme in lijffnoyt of herrennoyt. Inde sowilch van den dryn eirsten gelossen neyt na in volgede, as id gebůrde inde ime kůnt gedain wirt, dye sal sichselve melden inde vort mainlich den anderen up den eyt. Inde dainboven umber zerzijt, dye he versůmit, sal he gelden dry s. paymentz zo boissen inde vort dat gelt van der boissen sal he geven dengienen, den dat gelt under den gedemen bevolen is. Inde sowe syne boisse gijt, as't vurs. steit, de is syns eitz quijt.
+  cs: |-
+    2. Dále jsme se usnesli a uvážili, aby se výše řečený prodej na střih {snyt} mimo kramy u všech lidí tím lépe hlídal, že se společně s bratry nejprve na jeden měsíc vylosují tři z našich bratří, aby prodej na střih hlídali, a také jej stíhali a předváděli na radnici {bůrgher hůs} před purkmistry. A na které tři padne los nejprve, ti mají jít na radnici a tam prodeje na střih oznamovat a stíhat, kdykoli to přísluší, podle své moci a možnosti, při své přísaze, leda by jim v tom bránila nouze tělesná {lijffnoyt} nebo nouze panská {herrennoyt}[^1]. A kterýkoli z prvních tří vylosovaných by se nedostavil, když by to příslušelo a bylo by mu to oznámeno, ten má oznámit sám sebe a dále i každého z ostatních, při přísaze. A nad to zaplatí pokaždé, kdy to zanedbá, tři šilinky {s.} platidla pokuty {boissen} a peníze z pokuty má dále odevzdat těm, jimž jsou peníze pod kramy svěřeny. A kdo svou pokutu zaplatí, jak je výše řečeno, je své přísahy prost.
+- typ: odstavec
+  de: Monatliche Erneuerung dieser Schickung.
+  cs: Měsíční obměna této komise.
+- typ: odstavec
+  de: |-
+    3. Ever na deme eirsten mainde, as dye dry gelossen usgain solen, so sal man vort van graide ze graide umber ze maynde dry brůdere ůslossen, as den vurg. snyt zo bewaren inde zo vorderen in alle der wijs, sowe it vurs. steyt, alsodoch dat dye dry eirsten eynen van in mid deme losse by die andere dry, dye na in gevallent inde ingeint, schicken solin, by in ze syne die eirste verzienacht us. Inde vort umber dye drye, dye na graede gevallent, solen umber eynen van in by dye andere, dye darna ingient, schicken mit deme losse, zo bewaren den snyt inde zo vorderen in alle der wijs inde pinen, as't vurs. steyt.
+  cs: |-
+    3. Dále po prvním měsíci, kdy mají tři vylosovaní odstoupit, se mají napříště postupně vždy na měsíc vylosovat tři bratři, aby výše řečený prodej na střih hlídali a stíhali vším způsobem, jak je výše řečeno; avšak tak, že první tři mají losem vyslat jednoho z nich k dalším třem, na které po nich přijde řada a kteří nastoupí, aby s nimi byl po prvních čtrnáct nocí. A dále vždy ti tři, na které postupně přijde řada, mají losem vyslat jednoho z nich k dalším, kteří potom nastoupí, aby prodej na střih hlídali a stíhali vším způsobem a pod tresty, jak je výše řečeno.
+- typ: odstavec
+  de: Zeitweise Verstärkung der Schickung.
+  cs: Občasné posílení komise.
+- typ: odstavec
+  de: |-
+    4. Wir't oich sache, dat dye dry, dye dat gerijchte ůp der bůrger hůs bewaren solen of anderswa, da sij ze schaffen hedden as van des snyts wegin, eyns of me brůdere by in bedorten, dat dan dergien of dyegiene, dere sij bedůrfen, sowanne in dat kůnt gedain wirt inde geboden, darkomen solen, as in ze helpen vůr gerijchte of anderswa, da sij's bedůrfen. Inde sowe dar neyt in koympt, de gilt ze boissen 16 d., dere man neyt laissen in sal. Dye boisse sal he geven up den eyt des neisten satersdays, darna dat sij ervallen is, dengienen, den sij bevolen is under den gedemen. Inde sowe darkoympt, as man inen heischit of geboden wirt, deme sal man geven 8 d.
+  cs: |-
+    4. Kdyby také ti tři, kteří mají hlídat soudní jednání na radnici nebo jinde, kde by měli co činit kvůli prodeji na střih, potřebovali u sebe jednoho nebo více bratří, pak ten nebo ti, jež potřebují, mají přijít, jakmile jim to bude oznámeno a nařízeno, aby jim pomohli před soudem nebo jinde, kde je potřebují. A kdo nepřijde, zaplatí 16 peníků {d.} pokuty, která se nemá prominout. Pokutu má při přísaze odevzdat nejbližší sobotu poté, co propadla, těm, jimž je pod kramy svěřena. A kdo přijde, když je vyzván nebo předvolán, tomu se má dát 8 peníků.
+- typ: odstavec
+  de: Steuer vom Tuchverkauf unter Gademen.
+  cs: Daň z prodeje sukna pod kramy.
+- typ: odstavec
+  de: 5. Ever so hain wir geraympt inde ůverdragen, dat eyn ekelich
+  cs: 5. Dále jsme uvážili a usnesli se, že každý
+poznamky:
+- n: 1
+  text: Lijffnoyt (Leibesnot) a herrennoyt (Herrennot) – v dobovém právu uznávané omluvy z nedostavení se k povinnosti, tj. nemoc a služba vlastnímu pánu (např. vrchnosti či městu).

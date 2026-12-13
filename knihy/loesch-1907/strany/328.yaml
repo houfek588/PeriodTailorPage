@@ -1,0 +1,57 @@
+id: '328'
+list: '328'
+strana: verso
+sken: 335
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    linendoicheren zo weiven. Darumb wart verdragen, dat man uis sijn seulde, die wairheit dairvan zo vernemen ind niet allein alda, sonder ouch in anderen geistlichen steiden. Ind of man sulchs erfonde, seulde man in sagen, dat afzostellen. Referente Conrait van Berchem.
+  cs: |-
+    lněného sukna {linendoicheren}. Proto bylo usneseno, že se má vyjít a zjistit o tom pravdu, a to nejen tam, nýbrž i v jiných duchovních domech. A kdyby se něco takového zjistilo, má se jim říci, aby toho zanechaly. Podle zprávy Conraita van Berchem.
+- typ: odstavec
+  de: M. Prot. I f. 22.
+  cs: M. Prot. I f. 22.
+- typ: nadpis
+  uroven: 2
+  de: 558. 1470 Okt. 17. Lijnenampt. Schlichtung.
+  cs: 558. 17. října 1470. Plátenický cech. Smírčí jednání.
+- typ: odstavec
+  de: |-
+    Zo verhoeren die sache tuschen Heinrich van Slebusch ind den meisteren des sardoichs- ind lijnenampt ind zo versoechen, die partijen zo vereinigen, sijnt geschickt anno LXX 17 octobris dese herren: 4 Namen, ferner die 4 Klagemeister.
+  cs: |-
+    K vyslechnutí sporu mezi Heinrichem van Slebusch a mistry cechu barchetu a plátna {sardoichs- ind lijnenampt} a k pokusu strany smířit byli léta [14]70 17. října vysláni tito páni: 4 jména, dále 4 mistři pro stížnosti {Klagemeister}.[^1]
+- typ: odstavec
+  de: Schick. Verz. f. 31'.
+  cs: Schick. Verz. f. 31'.
+- typ: nadpis
+  uroven: 2
+  de: 559. 1471 Apr. Der Rat lässt den von der Ziechenwebergaffel zum Vierundvierziger gewählten Leineweber Odenthal nicht zu auf Grund einer Vorentscheidung von 1417.
+  cs: 559. Duben 1471. Rada na základě dřívějšího rozhodnutí z roku 1417 nepřipouští tkalce plátna Odenthala, kterého gaffel tkalců cíchovin zvolil do výboru Čtyřiceti čtyř.
+- typ: nadpis
+  uroven: 3
+  de: I. 1471 kurz vor April 1. Das Ziechen-, das Leinen- und das Sartuchamt bitten den Rat, es bei der Wahl des Leinewebers Odenthal in den Rat zu belassen¹.
+  cs: I. Krátce před 1. dubnem 1471. Cech tkalců cíchovin, plátenický cech a cech tkalců barchetu žádají radu, aby ponechala v platnosti volbu tkalce plátna Odenthala do rady¹.
+- typ: odstavec
+  de: |-
+    Eirsame, wijse, g. l. herren! Also wir ampten gemeinlichen na luide des verbuntbriefs, darup wir unsen eit gedaen haven, gekoren hain vur kirstmissen niestleden neimlich Herman Odendail zo eime vierindvierzich, den wir gemeinlichen darzo als einen eirberen man gekoren hain, verstain wir, g. l. herren, indeme die vierindvierzich geboidt waren, dat u. g. die eirsamen Wilhem van Lijskirchen ind Johan van Moelenheim zo demeselven Herman geschickt ind doin sagen haven in desergelijch reden: „Herman! Unse herren verstain, dat ir uch ernert mit deme lijnenampt; so en wissen unse herren niet van uch dan van eime eirberen burgere. Want id dan in mansgedechtenis niet geschiet were, dat iemantz van deme lijnenampt zo raide gegangen hette, so soelt ir up dese zijt gedoult haven; unse herren willen sich darup besprechen ind eine gude antwort geven.“
+  cs: |-
+    Ctihodní, moudří, milostiví milí páni! Když jsme my, cechy {ampten}, společně podle znění Listiny spolku {verbuntbriefs},[^2] na niž jsme složili svou přísahu, před minulými Vánoci zvolili do výboru Čtyřiceti čtyř {vierindvierzich} totiž Hermana Odendaila, jehož jsme k tomu společně zvolili jako počestného muže, dozvídáme se, milostiví milí páni, že když byli Čtyřicet čtyři obesláni, poslala Vaše Milost ctihodné Wilhema van Lijskirchen a Johana van Moelenheim k témuž Hermanovi a dala mu říci zhruba tato slova: „Hermane! Naši páni slyší, že se živíte plátenickým řemeslem; přitom o vás naši páni nevědí nic jiného, než že jste počestný měšťan. Protože se však za lidské paměti nestalo, že by někdo z plátenického cechu zasedl v radě, musíte se pro tentokrát strpět; naši páni se o tom chtějí poradit a dát dobrou odpověď.“
+- typ: odstavec
+  de: |-
+    Lieven herren! So en wissen wir niet die meinonge dairvan, uns dairinne zo halden. Dan diewijle wir nae luide des verbuntbriefs einen eirberen man ind burger bij unsen eiden ind kuer, van macht des verbuntbriefs gedainᵃ, hain, so bidden wir u. g. dienstlich ind demoetlich, uns bij der kuer, wir gedain haven, zo
+  cs: |-
+    Milí páni! Nevíme tedy, jak je to míněno a jak se v tom máme zachovat. Protože však podle znění Listiny spolku máme počestného muže a měšťana zvoleného při našich přísahách a volbou vykonanou z moci Listiny spolkuᵃ, prosíme Vaši Milost služebně a pokorně, abyste nás při volbě, kterou jsme vykonali,
+- typ: odstavec
+  de: a) Die Worte von einen bis gedain sind von gleicher Hand am Rande nachgetragen.
+  cs: a) Slova od einen po gedain jsou toutéž rukou doplněna na okraji.
+- typ: odstavec
+  de: '¹ Darüber steht: Inhalt der ampten schrift an unse herren, dairvan vurg. steit, volgt hernaegeschreven alsus.'
+  cs: '¹ Nad tím stojí: Inhalt der ampten schrift an unse herren, dairvan vurg. steit, volgt hernaegeschreven alsus (Obsah přípisu cechů našim pánům, o němž výše řečeno, následuje níže takto).'
+poznamky:
+- n: 1
+  text: Klagemeister – členové kolínské rady pověření vyřizováním stížností a sporů (doslova „mistři žalob“). Jména čtyř vyslaných pánů editor neotiskuje.
+- n: 2
+  text: Listina spolku (Verbundbrief) z 14. září 1396 – kolínská městská ústava, podle níž volilo 22 gafflů (politických korporací řemeslníků a kupců) členy rady a výboru Čtyřiceti čtyř (Vierundvierziger).

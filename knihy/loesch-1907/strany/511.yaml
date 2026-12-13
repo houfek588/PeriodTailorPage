@@ -1,0 +1,71 @@
+id: '511'
+list: '511'
+strana: recto
+sken: 518
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 761. (Vor 1423¹.) Rolle der Wollküche.
+  cs: 761. (Před rokem 1423¹.) Řád vlnařské kuchyně {Wollküche}[^1].
+- typ: odstavec
+  de: Gedruckt Stein II SS. 661—664 als n. 500 §§ 1—17.
+  cs: Otištěno Stein II SS. 661–664 jako n. 500 §§ 1–17.
+- typ: nadpis
+  uroven: 2
+  de: 762. 1423 Jan. 14—Juni 15². Van den slichteren ind schoerren, we man gein gewant anders dan up der hallen zeůnen sall.
+  cs: 762. 14. ledna – 15. června 1423². O hladičích a postřihačích, že se sukno nemá ukazovat [na prodej] jinde než v hale.
+- typ: odstavec
+  de: |-
+    Unse herren v. r. haint verdragen, dat ein ieklich slichter ind schoerre binnen Coelne zo den heilgen sweiren sall, dat he up geinen anderen enden doicher zeůnen en sall noch doin zeunen sallᵃ dan up der hallen, dar die doicher geboerent, sunder argelist; ind ouch na iren besten sinnen zoᵇ besorgen, dat der steide ire assise niet untfirnt en werde. Sijᶜ soilen ouch den luden ire doiche wale machen ind bereiden umb iren gewoenlichen loin ind mallich dat sijnt wederleveren.
+  cs: |-
+    Naši páni z rady se usnesli, že každý hladič {slichter} a postřihač {schoerre} v Kolíně má přísahat na svaté, že nebude sukna {doicher} ukazovat {zeůnen}[^2] ani je dávat ukazovatᵃ na žádném jiném místě než v hale {hallen}, kam sukna patří, a to bez zlé lsti; a také podle svého nejlepšího vědomí dbátᵇ, aby městu nebyla odcizena jeho akcíza {assise}. Majíᶜ také lidem jejich sukna dobře zhotovovat a upravovat za svou obvyklou mzdu a každému vrátit, co je jeho.
+- typ: odstavec
+  de: Rmem. I f. 88.
+  cs: Rmem. I f. 88.
+- typ: nadpis
+  uroven: 2
+  de: 763. 1423 und 1429. Verordnungen betr. schlechte Wollsorten.
+  cs: 763. 1423 a 1429. Nařízení o špatných druzích vlny.
+- typ: nadpis
+  uroven: 3
+  de: I. 1423. Da das Wollenamt durch genannte schlechte Wollsorten geschädigt worden ist, so verbietet der Rat, dieselben zu Wolltüchern zu verwenden. Diejenigen Tirteier, die zugleich das Wollenamt üben, sollen schwören, solche Wolle nur zu Tirteitüchern, nicht zu Wolltüchern zu verweben. Die Wieger und Makler sollen schwören, bei den hier verbotenen Käufen keine Dienste zu thun.
+  cs: I. 1423. Protože cech tkalců vlny utrpěl škodu jmenovanými špatnými druhy vlny, zakazuje rada používat je na vlněná sukna. Ti tkalci tirety, kteří zároveň provozují řemeslo tkalců vlny, mají přísahat, že takovou vlnu budou zatkávat jen do tiretových suken, ne do vlněných. Vážní a dohodci mají přísahat, že při zde zakázaných koupích nebudou poskytovat žádné služby.
+- typ: odstavec
+  de: Gedruckt Stein II S. 664 § 18 Absatz 1.
+  cs: Otištěno Stein II S. 664 § 18, odstavec 1.
+- typ: nadpis
+  uroven: 3
+  de: II. 1429 c. Dez. 25. Erneuerung des Verbotes in I und Festsetzung einer Busse.
+  cs: II. Kolem 25. prosince 1429. Obnovení zákazu z I a stanovení pokuty.
+- typ: odstavec
+  de: Gedruckt Stein II S. 664 § 18 Absatz 2.
+  cs: Otištěno Stein II S. 664 § 18, odstavec 2.
+- typ: nadpis
+  uroven: 2
+  de: 764. (1429—1489.) Zusätze zu der Ordnung der Wollküche.
+  cs: 764. (1429–1489.) Dodatky k řádu vlnařské kuchyně.
+- typ: odstavec
+  de: Gedruckt Stein II SS. 664—665 §§ 19—21.
+  cs: Otištěno Stein II SS. 664–665 §§ 19–21.
+- typ: odstavec
+  de: a) noch doin z. sall mit anderer Tinte nachgetragon.
+  cs: a) noch doin z. sall doplněno jiným inkoustem.
+- typ: odstavec
+  de: b) zo mit anderer Tinte nachgetragen.
+  cs: b) zo doplněno jiným inkoustem.
+- typ: odstavec
+  de: c) Der Schluss von Sij ab ist mit anderer Tinte v. d. Hand des Textes nachgetragen.
+  cs: c) Závěr od Sij je doplněn jiným inkoustem rukou, která psala text.
+- typ: odstavec
+  de: ¹ In der Vorlage, einem Papierhefte aus dem Ende des 15. Jahrh., folgen Ratsverordnungen von 1423 und 1429. (S. n. 763.)
+  cs: ¹ V předloze, papírovém sešitu z konce 15. stol., následují nařízení rady z let 1423 a 1429. (Viz č. 763.)
+- typ: odstavec
+  de: ² Nach der Stellung im Buche.
+  cs: ² Podle umístění v knize.
+poznamky:
+- n: 1
+  text: 'Wollküche (doslova „vlnařská kuchyně“) – kolínské místo obchodu s vlnou a její vážnice, kde působili soudci, vážní a dohodci (srov. č. 754); řád otiskl W. Stein, Akten zur Geschichte der Verfassung und Verwaltung der Stadt Köln II.'
+- n: 2
+  text: 'Zeunen / zeůnen – výklad nejistý; nejspíš kolínské „zoenen, zeunen“ = ukazovat, vystavovat (zboží k prodeji). Smyslem nařízení je, aby se sukno nabízelo jen v hale, kde se z něho vybírala městská akcíza.'

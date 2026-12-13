@@ -1,0 +1,82 @@
+id: '163'
+list: '163'
+strana: recto
+sken: 170
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Gewandschneider (Waitmenger).
+  cs: Kupci se suknem (Gewandschneider, Waitmenger).
+- typ: nadpis
+  uroven: 2
+  de: 390. (1261—1269), Sonntag nach Ostern¹. Die Meister der Bruderschaft unter den Gademen beschliessen zusammen mit 16 Kommissaren der Brüder und mit Zustimmung sämtlicher Bruderschaftsangehörigen, dass dem säumigen Schuldner eines Bruders kein anderer Bruder Tuch auf Kredit verkaufen soll.
+  cs: 390. (1261–1269), neděle po Velikonocích¹. Mistři bratrstva „pod kramy“ (unter den Gademen) se spolu s 16 zmocněnci bratří a se souhlasem všech členů bratrstva usnášejí, že liknavému dlužníkovi některého bratra nemá žádný jiný bratr prodat sukno na úvěr.
+- typ: odstavec
+  de: In godes namen amen!ᵃ
+  cs: Ve jménu Páně, amen!ᵃ
+- typ: odstavec
+  de: Wir Bertolf van Gluele, Johan Hircelin, die meistere sijn der | brůderscheffe² under den geddemen, mit rade ind verdrage
+  cs: 'My, Bertolf van Gluele a Johan Hircelin, mistři bratrstva {brůderscheffe}² pod kramy {geddemen}[^1], s radou a se souhlasem [těchto pánů]:'
+- typ: seznam
+  de:
+  - (1) heren Johannis van dem Bůcke,
+  - (2) heren Godeverdis Rodestocxs,
+  - (3) heren | Anselmis,
+  - (4) heren Diederichgis vanme Hirze,
+  - (5) heren Symons vanme Nuinmarte,
+  - (6) heren Heidenriches sines nefven,
+  - (7) heren Reineman|nis van der Bůssen,
+  - (8) heren Albrehtis in Schildergassen,
+  - (9) heren Ulriches vanme Koggin
+  - (10) ind heren Gerardis sines brůders,
+  - (11) heren Cunradis Ranken,
+  - (12) heren Johannis Schoneweddirs,
+  - (13) heren Hermannis van Gulegge,
+  - (14) heren Hermannis Kintz,
+  - (15) heren Domais van Sareien inde
+  - (16) heren Hermannis van der Kulen,
+  cs:
+  - (1) pana Johannese van dem Bůcke,
+  - (2) pana Godeverda Rodestocxse,
+  - (3) pana Anselma,
+  - (4) pana Diedericha vanme Hirze,
+  - (5) pana Symona vanme Nuinmarte,
+  - (6) pana Heidenricha, jeho synovce,
+  - (7) pana Reinemanna van der Bůssen,
+  - (8) pana Albrehta ze Schildergasse,
+  - (9) pana Ulricha vanme Koggin
+  - (10) a pana Gerarda, jeho bratra,
+  - (11) pana Cunrada Ranka,
+  - (12) pana Johannese Schoneweddira,
+  - (13) pana Hermanna van Gulegge,
+  - (14) pana Hermanna Kintze,
+  - (15) pana Domaise van Sareien a
+  - (16) pana Hermanna van der Kulen,
+- typ: odstavec
+  de: |-
+    die³ van gemeinre gewerschaffe der brůderscheffe ůnder den geddemen⁴ geschickit sijn ce sůelgin saggin⁵, alse hiena bescrieven steint, důen kůndich allen dengienen, die diesen brief anegesient inde horent, dat wir ůmbe kenlich verderfenisse, schůelden inde schaden, die ůnse brůdere beide arme ind richgen hievormalis haint gehat van dengienen, die ier gewant borgdin inde des in engeine gůlde daden, inde so datselve oug ůnsen brůderen, die nu sint ove herna kůmen můgen, geschien moihte, van gemeineme
+  cs: |-
+    kteří³ byli z pověření celého bratrstva pod kramy⁴ vysláni k takovým věcem⁵, jak je níže psáno, oznamujeme všem, kdo tuto listinu uvidí a uslyší, že kvůli zjevné zkáze, dluhům a škodám, které naši bratři, chudí i bohatí, dříve utrpěli od těch, kdo si od nich brali sukno {gewant} na úvěr a nic jim za ně nezaplatili, a protože by se totéž mohlo přihodit i našim bratřím, kteří nyní jsou nebo teprve přijdou, jsme se ze společné
+- typ: odstavec
+  de: a) Vorsteh. Worte sind mit grossen, roten Buchstaben geschrieben.
+  cs: a) Předchozí slova jsou psána velkými červenými písmeny.
+- typ: odstavec
+  de: ¹ Das Datum ist teilweise ausgerissen, siehe unten. Die äussersten Grenzen sind demnach 1261 Mai 1 und 1269 März 31.
+  cs: ¹ Datum je zčásti vytržené, viz níže. Listina tedy vznikla nejdříve 1. května 1261 a nejpozději 31. března 1269.
+- typ: odstavec
+  de: '² n. 397 schiebt ein: der waitmeyncger.'
+  cs: '² Č. 397 vkládá: der waitmeyncger.'
+- typ: odstavec
+  de: '³ Vor die hinter den Namen steht in n. 397: bůrgere zo Kolne.'
+  cs: '³ Před slovem die za jmény stojí v č. 397: bůrgere zo Kolne.'
+- typ: odstavec
+  de: '⁴ n. 397 schiebt ein: zů Kolne.'
+  cs: '⁴ Č. 397 vkládá: zů Kolne.'
+- typ: odstavec
+  de: '⁵ n. 397 schiebt ein: inde vůrworden.'
+  cs: '⁵ Č. 397 vkládá: inde vůrworden.'
+poznamky:
+- n: 1
+  text: Gadem (kolínsky geddeme) = krám, prodejní kotec. Bratrstvo „pod kramy“ (unter den Gademen) sdružovalo kupce se suknem, kteří prodávali sukno v kramech v centru Kolína mezi domem Verin-Ykinhůs a mincovnou (srov. č. 391, „sub cubiculis“). Svislá čára | v originálu je editorova značka (patrně konec řádku předlohy) a v překladu se nevyznačuje.

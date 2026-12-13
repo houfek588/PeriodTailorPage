@@ -1,0 +1,62 @@
+id: '159'
+list: '159'
+strana: recto
+sken: 166
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 383. 1447 Mai 31. R.-V. über den Garnverkauf im Kaufhause auf dem Altenmarkt.
+  cs: 383. 31. května 1447. Nařízení rady o prodeji příze v kupním domě na Starém trhu.
+- typ: odstavec
+  de: Gedruckt Stein II SS. 415—416 §§ 26—30.
+  cs: Otištěno Stein II SS. 415–416 §§ 26–30.
+- typ: nadpis
+  uroven: 2
+  de: 384. 1456 Mai 1. Garnampt. R.-V. Amtsmeister und Amtsmeisterinnen müssen einen Diensteid leistenᵃ.
+  cs: 384. 1. května 1456. Cech příze {Garnampt}. Nařízení rady. Cechmistři a cechmistrové musejí složit služební přísahuᵃ.
+- typ: odstavec
+  de: |-
+    Also as zweidracht ind gebreche eine wijle her untstanden sijnt an dem gemeinen garnampte umb die eide, die meister ind meistersen an dem vurs. ampteᵇ plagen zo doin; dat doch eine zijt her niet also gehalden is: so haint unse herren nu verdragen ind dem gemeinen ampte doin sagen oevermitz ire geschickde frunde mit namen Costen van Lijsekirchen, Johan van Mijle, Johan van Moelenheim ind Johan van Geien, dat die meistere ind die meistersen, die namails an dat ampte gekoiren werden, van stunt an, nadem sij gekoiren werden, i[re] eide doin soilen, dat ampte truwelichen [zo] oeversien ind regeren na iren besten [sin]nen na uiswijsongen irs briefs¹, den sij van unse herren haven, sonder argelist. Ind dit haint meistere, meistersen des vurs. amptz gemeinlichen gewilliget, angenoimen ind belieft, also zo halden.
+  cs: |-
+    Jelikož již nějakou dobu vznikaly v celém cechu příze nesváry a nedostatky kvůli přísahám, které mistři a mistrové {meistersen} ve výše řečeném cechuᵇ obvykle skládali, což se však už nějakou dobu tak nedodržuje: usnesli se nyní naši páni a dali celému cechu oznámit skrze své vyslané přátele, jmenovitě Costena van Lijsekirchen, Johana van Mijle, Johana van Moelenheim a Johana van Geien, že mistři a mistrové, kteří budou napříště do cechu zvoleni, mají ihned, jakmile budou zvoleni, složit své přísahy {eide}, že budou cech věrně spravovat a řídit podle svého nejlepšího vědomí a podle znění své listiny¹, kterou mají od našich pánů, bez úskoku. A mistři a mistrové výše řečeného cechu toto společně povolili, přijali a schválili, že to tak budou dodržovat.
+- typ: odstavec
+  de: Concordatum anno LVI prima maii.
+  cs: Usneseno roku [14]56 prvního května.
+- typ: odstavec
+  de: M. Prot. I f. 19. An einer Stelle ist die Schrift ganz verblasst.
+  cs: M. Prot. I f. 19. Na jednom místě je písmo zcela vybledlé.[^1]
+- typ: nadpis
+  uroven: 2
+  de: 385. 1466 Aug. 20. R.-V. Für das auswärts gekaufte Garn ist dieselbe Accise wie für das im Kaufhause gekaufte zu zahlen.
+  cs: 385. 20. srpna 1466. Nařízení rady. Z příze koupené jinde se má platit tatáž akcíza {Accise} jako z příze koupené v kupním domě.
+- typ: odstavec
+  de: Gedruckt Stein II S. 416 § 31.
+  cs: Otištěno Stein II S. 416 § 31.
+- typ: nadpis
+  uroven: 2
+  de: 386. 1478 Jan. 30. Van zwernraderen. Die Zahl der Garnzwirnräder bleibt auf 4 beschränkt.
+  cs: 386. 30. ledna 1478. O kolech na skaní {zwernraderen}. Počet kol na skaní příze zůstává omezen na 4.
+- typ: odstavec
+  de: As etliche burgere an den rentmeisteren gesonnen haint, in zwernradere zo gonnen, upmaisse anderen onsen burgeren gegont
+  cs: Jelikož někteří měšťané žádali rentmistry {rentmeisteren}, aby jim přenechali kola na skaní, tak jako byla přenechána jiným našim měšťanům
+- typ: odstavec
+  de: 'a) Am Rande: Non lege.'
+  cs: 'a) Na okraji: Non lege. [Nečti.]'
+- typ: odstavec
+  de: 'b) Vorl.: ampta.'
+  cs: 'b) Předloha: ampta.'
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    derselben Hand eine Verordnung von 1447 Mai 31 (§§ 26—30) und eine R.-V. von 1466 Aug. 20 § 31 beigefügt. Das Plakat dürfte eine Abschrift sein. In dem Original sind die beiden Verordnungen vermutlich spätere Nachträge. Der ursprüngliche Bestandteil (§§ 1—25) dürfte also, wie oben geschehen, zu datieren sein. Stein hat das letzte Datum 1466 Aug. 20 für das der ganzen Rolle angesehen. Die Zeit der Niederschrift des Plakats ist ebenfalls nicht genau bestimmbar. — Die Überschrift des Originals ist ungenau. Vgl. Lau S. 292.
+  cs: |-
+    připojeny stejnou rukou nařízení z 31. května 1447 (§§ 26–30) a nařízení rady z 20. srpna 1466 § 31. Plakát je patrně opis. V originále jsou obě nařízení nejspíš pozdějšími dodatky. Původní část (§§ 1–25) je tedy třeba datovat tak, jak se stalo výše. Stein považoval poslední datum, 20. srpna 1466, za datum celého řádu. Dobu zápisu plakátu rovněž nelze přesně určit. – Nadpis originálu je nepřesný. Srov. Lau S. 292.
+- typ: odstavec
+  de: ¹ n. 22.
+  cs: ¹ Č. 22.
+poznamky:
+- n: 1
+  text: |-
+    Hranaté závorky v přepisu (i[re], [zo], [sin]nen) jsou doplňky editora na vybledlých místech předlohy. Poznámky pod čarou mají na této straně dvakrát značku ¹: první odstavec s ¹ je pokračování poznámky ze s. 158 (k č. 382), druhá ¹ patří k č. 384.

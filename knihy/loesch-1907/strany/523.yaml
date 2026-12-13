@@ -1,0 +1,69 @@
+id: '523'
+list: '523'
+strana: recto
+sken: 530
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    773. (c. 1445.) Eid der Tuchmesser und Makler in den Tuchhallen¹. Sie sollen insbesondere keine Handelsgeschäfte treiben, ihre Taxe einhalten und nicht eigenmächtig Tücher ausserhalb der Halle messen.
+  cs: |-
+    773. (kolem 1445.) Přísaha měřičů sukna {Tuchmesser} a dohodců {Makler} v soukenických halách¹. Nemají zejména provozovat obchod, mají dodržovat svou sazbu a nemají svévolně měřit sukna mimo halu.
+- typ: odstavec
+  de: |-
+    Gedruckt Stein II S. 315.
+  cs: |-
+    Otištěno Stein II s. 315.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    774. 1447 Juni—1448 Juli. R.-V. betr. die Ausschliessung der St. Bösehaar aus dem Wollenamte.
+  cs: |-
+    774. červen 1447 – červenec 1448. Nařízení rady o vyloučení St. Bösehaar z cechu tkalců vlny {Wollenamte}.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    I. 1447 Juni 16. Dat wollenampte ind Stijne Boesehairsᵃ. Rückgabe beschlagnahmter Tücher.
+  cs: |-
+    I. 16. června 1447. Cech tkalců vlny a Stijne Boesehairsᵃ. Vrácení zabavených suken.
+- typ: odstavec
+  de: |-
+    Unse herren v. r. haint verdragen up sulchen gebreche, der sich dat wollenampte up Stijnen Boesehairs beclagt hait, ind sijnt des eindreichtlich oeverkomen, dat die meister des wollenamptz der vurs. Stijnen ire doiche, die sij vur dem verboede, ee ire ir ampte van den meisteren verboeden was, (gemacht hait), blijven (laissen) soelen ind geine me. Vorder denken ind willen unse herren dat ampte behalden bij irs amptz boiche ind verdragen. Concordatum feria sexta crastino Viti anno etc. XLVII ad relacionem Iohannis de Duyren et Iohannis Breyde.
+  cs: |-
+    Naši páni z rady se usnesli o sporu, v němž si cech tkalců vlny {wollenampte} stěžoval na Stijne Boesehairs, a jednomyslně se dohodli, že mistři {meister} cechu tkalců vlny mají výše řečené Stijne ponechat její sukna {doiche}, která (zhotovila) před zákazem, dříve než jí mistři zakázali řemeslo {ampte}, a žádná další. Dále naši páni zamýšlejí a chtějí cech zachovat při knize jeho cechu a jeho usneseních. Usneseno v pátek, nazítří po sv. Vítu, roku atd. [14]47, na zprávu Johanna de Duyren a Johanna Breyde.
+- typ: odstavec
+  de: |-
+    Nomina senatorum (C 5) f. 20.
+  cs: |-
+    Nomina senatorum (C 5) f. 20.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    II. 1448 Juli 25. Stine Boesehaersᵇ. Der Rat bestätigt ihre Ausschliessung aus dem Wollenamte von neuem.
+  cs: |-
+    II. 25. července 1448. Stine Boesehaersᵇ. Rada znovu potvrzuje její vyloučení z cechu tkalců vlny.
+- typ: odstavec
+  de: |-
+    Als Stijne Boishairs in vurzijden oevermitz ire bruche ind ungehoirsamheit des wullenamptz verwijst is, ire leven lank dat nummerme zo drijven noch sich daean zo generen, als dat in unser herren register clerlichen geschreven steit, so haint unse herren nu vernoimen, dat sij oever sulch vurverdrach ind gebot ire ampte heimlich weder annoimen ind doich 28 fedeim zo small gemacht hait ind ouch eime boiswortigen doiche ein stuck uisgesneden ind ein siegel van eime guden doiche mit garne listlich ind mit behendicheit in dat stuck geneit hait. So haint unse herren verdraigen, in ire register nu doin setzen anderwerf, dat Stijne Boishairs sich ire leven lank an dem wullenampte nummer generen sall. Ind wer't sache, dat sij sich des vurs. amptz mit einicher lijst of behendicheit me underwonde of anneme, so sall die vurs. Stijne Boishairs einen maent lank up eime der steide turne lijgen, geine bede vur sij zo geschien in geinicher wijs.
+  cs: |-
+    Jelikož Stijne Boishairs byla dříve pro své přestupky {bruche} a neposlušnost vykázána z cechu tkalců vlny, aby ho po celý svůj život již nikdy neprovozovala ani se jím neživila, jak je to zřetelně zapsáno v registru našich pánů, naši páni nyní zjistili, že se navzdory takovému dřívějšímu usnesení a příkazu tajně opět ujala svého řemesla a zhotovila sukno o 28 nití {fedeim} příliš úzké[^1], a také z pokuty hodného sukna {boiswortigen doiche} vyřízla kus a do toho kusu lstivě a obratně přišila přízí pečeť {siegel} z dobrého sukna. Proto se naši páni usnesli dát nyní podruhé zapsat do svého registru, že Stijne Boishairs se po celý svůj život nikdy nemá živit cechem tkalců vlny. A kdyby se výše řečeného cechu nějakou lstí nebo úskokem znovu ujala nebo ho převzala, má výše řečená Stijne Boishairs ležet jeden měsíc v jedné z městských věží a nikdo se za ni nesmí žádným způsobem přimlouvat.
+- typ: odstavec
+  de: |-
+    a) Unter dem Texte von derselben Hand: Vide infra secundo folio sequenti. S. II.
+  cs: |-
+    a) Pod textem toutéž rukou: „Vide infra secundo folio sequenti“ (Viz níže na druhém následujícím listu). Viz II.
+- typ: odstavec
+  de: |-
+    b) Die Jahreszahl nach der Stellung im Buche und den Namen der Referenten. Am Rande von der Hand des Textes: Vide 2 folio precedente. S. I.
+  cs: |-
+    b) Letopočet podle umístění v knize a podle jmen referentů. Na okraji rukou textu: „Vide 2 folio precedente“ (Viz 2. předcházející list). Viz I.
+- typ: odstavec
+  de: |-
+    ¹ Kölnische Halle und Halle für fremdes Tuch.
+  cs: |-
+    ¹ Kolínská hala a hala pro cizí sukno.
+poznamky:
+- n: 1
+  text: 'Šíře sukna se určovala počtem nití (fedeim, „Faden“) v osnově; sukno o 28 nití užší, než předepisoval cechovní řád, bylo nepoctivé zboží.'

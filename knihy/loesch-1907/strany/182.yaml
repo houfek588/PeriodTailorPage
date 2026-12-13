@@ -1,0 +1,70 @@
+id: '182'
+list: '182'
+strana: verso
+sken: 189
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: 'iren deinst doin enbinnen veirzeyn dagēn na s. Johants dage zů mitzsoemer, as hie geboiren wart, in alsulcher wijs:'
+  cs: 'prokázat svou službu do čtrnácti dnů po svátku sv. Jana o letním slunovratu, kdy se narodil, a to tímto způsobem:'
+- typ: odstavec
+  de: |-
+    Desᵃ morgens zů essenzijt solin sij geven dru gereichte van spijsen: Dat eirste sal sijn wilbroit, of man't haven mach. Is des niet, so solin sij geven lumbele in deme peffer. Dat ander gereichte sal sijn eyn gemoisse ind eyn goit internoisse. Dat dirde sal sijn hoynre. Ind as man gessen hait, so sal man eyn eycklichen verdienden broederen geven . . .ᵇ s., deme scrijver dirdenhalven s. ind den zwen boeden mallich ouch geven 2½ s.
+  cs: |-
+    Ránoᵃ v době jídla mají dát tři chody pokrmů: první má být zvěřina {wilbroit}, lze-li ji mít. Není-li, mají dát svíčkovou v pepřové omáčce {lumbele in deme peffer}[^1]. Druhý chod má být jedna kaše {gemoisse} a jeden dobrý mezichod {internoisse}. Třetí mají být slepice. A když se pojí, má se každému vysloužilému {verdienden} bratrovi dát . . .ᵇ šilinků {s.}, písaři dva a půl šilinku a každému z obou poslů také 2½ šilinku.
+- typ: odstavec
+  de: Ind weir't sachge, dat eynich broeder seich of uiszser Collin were up den dach, deme sal man senden 1 goit gereichte, 1 flessche wijnts ind 2 ho̊ifbroit.
+  cs: A kdyby některý bratr byl v ten den nemocen nebo mimo Kolín, má se mu poslat 1 dobrý chod, 1 láhev vína a 2 dvorské chleby {ho̊ifbroit}.
+- typ: odstavec
+  de: Bruderschaftsbuch Z 85 ff. 20'—21.
+  cs: Kniha bratrstva Z 85 fol. 20'–21.
+- typ: nadpis
+  uroven: 3
+  de: II. 1359 Juni 30. Bestätigung von I.
+  cs: II. 30. června 1359. Potvrzení kusu I.
+- typ: odstavec
+  de: |-
+    Alle deser vurs. půnte ind vurworden sint alle die verdeinde brůedere mit goidme willen eindrechtich worden, die vaste ind stede zo halden. Dit is gescheit in den jairen ůns herren, do man schreif důsent drůhůndert nůinin(d)vůnfzich jair des neisten dags na s. Peters in(d) Pauweltz dage.
+  cs: |-
+    Na všech těchto výše řečených článcích a úmluvách se všichni vysloužilí bratři {brůedere} dobrovolně jednomyslně shodli, že je budou pevně a stále dodržovat. Stalo se léta Páně, kdy se psalo tisíc tři sta padesát devět, nazítří po dni sv. Petra a Pavla.
+- typ: odstavec
+  de: Ebd. f. 21.
+  cs: Tamtéž f. 21.
+- typ: nadpis
+  uroven: 2
+  de: 402. 1351 Nov. 5. Beschluss der gesamten Bruderschaft der Gewandschneider (Waitmenger) über die Stellung der Schneider und Tuchscherer und über den Besuch der Versammlungen.
+  cs: 402. 5. listopadu 1351. Usnesení celého bratrstva kupců se suknem (Waitmenger) o postavení krejčích a postřihačů sukna a o účasti na shromážděních.
+- typ: odstavec
+  de: In goitz namen amen!
+  cs: Ve jménu Páně, amen!
+- typ: odstavec
+  de: |-
+    Id si kunt allen dengenen, die desen brief ainsien solen of hůeren leisen, dat wir brůedere gemeinlichen der waitmengere under den geidemen in Colne verdient ind unverdient, die nů zů gademe | steent ind gewant zů snede verkoufent umb gemein beste inde nůtz unser broiderschaf eindreichtlichen overdragen hain alle der punte, die herna gescrheven steent:
+  cs: |-
+    Budiž známo všem, kdo tuto listinu uvidí nebo uslyší číst, že jsme se my, všichni bratři kupců se suknem {waitmengere} v kramech {geidemen} v Kolíně, vysloužilí i nevysloužilí, kteří nyní stojíme v krámě a prodáváme sukno {gewant} na střih {zů snede}, pro společné dobro a užitek našeho bratrstva {broiderschaf} jednomyslně usnesli na všech článcích, které jsou níže psány:
+- typ: nadpis
+  uroven: 3
+  de: §§ 1—6. Schneider und Tuchscherer.
+  cs: §§ 1–6. Krejčí a postřihači sukna.
+- typ: odstavec
+  de: Maklergebühr d. Schneider und Tuchscherer.
+  cs: Dohodné krejčích a postřihačů sukna.
+- typ: odstavec
+  de: |-
+    1. In deme irsten, dat egein broider ver|dient of unverdient under den geidemen zů Colne, die unse broiderschaf hait inde noch winnen sal, egeime scrhoeder noch schoerre noch einger ander personen niet me van ieclicher eilen gewantz, so[watkůnne it] | si, die umb eicht s. coelz paimentz of daenbinnen vergoilden wirt, dan einen alden hl. geiven sal zů liefnisse of zů voringen.
+  cs: |-
+    1. Předně, že žádný bratr v kramech v Kolíně, vysloužilý nebo nevysloužilý, který má naše bratrstvo nebo je teprve získá, nemá žádnému krejčímu {scrhoeder} ani postřihači {schoerre} ani žádné jiné osobě dávat z každého lokte {eilen} sukna, [ať je jakéhokoli druhu], které se prodává za osm šilinků kolínského platidla nebo za méně, víc než jeden starý haléř {alden hl.} jako dar {liefnisse} nebo dohodné {voringen}.
+- typ: odstavec
+  de: Vort so en sal egein unser brůedere van ieclicher e[ilen gewantz]
+  cs: Dále nemá žádný z našich bratří z každého lo[kte sukna]
+- typ: odstavec
+  de: a) Dieser ganze Absatz ist durchgestrichen. Dies ist jedenfalls nach 1359 Juni 30 geschehen, da in II „alle“ diese Punkte bestätigt werden und sonst nur einer übrig bliebe.
+  cs: a) Celý tento odstavec je přeškrtnut. Stalo se tak v každém případě až po 30. červnu 1359, neboť v II jsou potvrzeny „všechny“ tyto články, a jinak by zbyl jen jeden.
+- typ: odstavec
+  de: b) Die ursprüngliche Zahl ist ausradiert und von anderer Hand anscheinend der von n. 401 II ist eychte an die Stelle geschrieben worden.
+  cs: b) Původní číslo je vyškrabáno a jinou rukou, zřejmě tou, která psala č. 401 II, je na jeho místo napsáno eychte.
+poznamky:
+- n: 1
+  text: Wilbroit (Wildbret) = zvěřina; lumbele (Lummel, Lende) = svíčková (bederní maso) v pepřové omáčce; gemoisse = kaše (viz č. 392 § 3 „gemoyse“); internoisse = mezichod; hoynre = slepice. Ho̊ifbroit = „dvorský chléb“, jemné bílé pečivo.

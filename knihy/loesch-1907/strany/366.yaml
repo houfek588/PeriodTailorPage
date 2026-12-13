@@ -1,0 +1,66 @@
+id: '366'
+list: '366'
+strana: verso
+sken: 373
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    IV. 1433 Aug. 22. Manschaf Johans van Baensburg sarrocksweiversᵃ.
+  cs: |-
+    IV. 22. srpna 1433. Manský slib {Manschaf} Johana van Baensburg, tkadlce barchetu {sarrocksweiver}ᵃ.
+- typ: odstavec
+  de: |-
+    Ich Johan van Baensburg sardoichsweiver doin kunt allen luden: Also as ich zo anderen zijden den eirsamen, wijsen minen lieven, gnedigen herren burgermeisteren ind raide der stat Coelne | brieve ind segele oever mich gegeven hain, do sij mich umb treflicher sachen wille, die ich weder irre steide vrijheit vur mich hadde understanden zo neimen, zo turne hatten | doin leigen; dieselve brieve mit alle den punten dainne begriffen ich geswoiren hain, vaste ind stede zo halden. Ind want ich darenboiven mir etzlige doerliche wort hadde | laissen untfaren, as dat mir van unser herren weigen v. r. der stat Coelne vurs. in der scheidongen, do ich van minen gebrechen mit in ind dem sarrocksampte gescheiden wart, zogesacht seulde sijn geweist, dat mir die koilmaisse, die mir die vurs. unse herren gelijch anderen iren koilenmudderen verlent haint, jairs seszich gl. renten seulde, ind wat des min were, dat ich dat namails an der vurs. steide vorderen weulde: wilch zosagen also niet geluidt en hatte, as ich des clerlichen underwijst worden bijn, anders dan die sleichte koilmaisse gelijch den anderen gesellen, da ich ouch vort bij blijven.
+  cs: |-
+    Já, Johan van Baensburg, tkadlec barchetu {sardoichsweiver}, oznamuji všem lidem: Jako jsem již dříve vydal ctihodným, moudrým, svým milým a milostivým pánům purkmistrům {burgermeisteren} a radě města Kolína listy a pečeti na sebe, když mě kvůli závažným věcem, které jsem se proti svobodám jejich města odvážil podniknout, dali uvrhnout do věže, a přísahal jsem tytéž listy se všemi články v nich obsaženými pevně a stále dodržovat; a protože jsem nad to nechal ujít několik pošetilých slov, totiž že mi jménem našich pánů z rady výše řečeného města Kolína při rozsouzení, kdy jsem byl se svými stížnostmi s nimi a s cechem tkalců barchetu {sarrocksampt} rozsouzen, mělo být přislíbeno, že mi úřad měřiče uhlí {koilmaisse}[^1], který mi výše řečení naši páni propůjčili stejně jako jiným svým měřičům uhlí {koilenmudder}, má ročně vynášet šedesát zlatých {gl.} důchodu, a co by toho bylo méně, že to pak smím požadovat po výše řečeném městě: kterýžto příslib, jak jsem byl jasně poučen, tak nezněl, nýbrž zněl jen na prosté měřičství uhlí stejně jako u ostatních druhů v úřadu, a při tom také nadále zůstanu.
+- typ: odstavec
+  de: |-
+    Vortme dat ich up die zijt, do dat sarrocksampt nuwe meistere gekoiren hadden, ir ampt zo regieren, der ein was Jacob van der Ganss, ich offenberlichen vur dem ampte sprache, der man were alsulchen man, dat he billich gein meister sijn en seulde; ind wer in gekoiren hedde, der en hedde sich in sijnre kur niet wale verwart; ind noch merre groiver wort, die an unse herren v. r. vurs. qwamen:
+  cs: |-
+    Dále že jsem v době, kdy cech tkalců barchetu zvolil nové mistry, aby řídili jejich cech {ampt}, a jedním z nich byl Jacob van der Ganss, veřejně před cechem prohlásil, že ten muž je takový člověk, že by po právu neměl být mistrem, a kdo ho zvolil, ten se při své volbě dobře nezachoval; a ještě další, hrubší slova, která došla k výše řečeným našim pánům z rady:
+- typ: odstavec
+  de: |-
+    Dafür ist er zu Turm gelegt, aber auf die Fürsprache des Grafen von Limburg, des Vogtes von Köln, und Anderer entlassen worden. Hierauf schwört er eine Urfehde des üblichen Inhalts, wird loslediger Mann der Stadt Köln, erklärt auch, für seine Schmähworte vor dem Amte um Verzeihung gebeten zu haben. 2 Kohlenmeister¹ sind Zeugen.
+  cs: |-
+    Za to byl uvržen do věže, ale na přímluvu hraběte z Limburgu, kolínského fojta, a dalších byl propuštěn. Nato odpřisáhne obvyklou přísahu o nemstě (Urfehde), stane se lenním manem (loslediger Mann)[^2] města Kolína a prohlašuje též, že za svá hanlivá slova před cechem prosil o odpuštění. Svědky jsou 2 mistři měřiči uhlí (Kohlenmeister)¹.
+- typ: odstavec
+  de: |-
+    Datum anno domini millesimo quadringentesimo tricesimo tercio sabbato in octava festi assumptionis b. Marie virginis gloriose.
+  cs: |-
+    Dáno léta Páně tisícího čtyřstého třicátého třetího, v sobotu v oktávě svátku Nanebevzetí blahoslavené slavné Panny Marie.
+- typ: odstavec
+  de: |-
+    H. U. A. n. 10955. Urschrift Pgm. Die angehängten 3 Siegel zeigen Haus- oder Geschäftsmarken.
+  cs: |-
+    H. U. A. č. 10955. Originál, pergamen. Tři přivěšené pečeti nesou domovní nebo obchodní značky.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    584. 1441 Juni 16. Der Rat schlichtet verschiedene Streitpunkte zwischen Sartuchwebern und Leinewebern. (Transfix zum Amtsbriefe v. 1420 Febr. 21. n. 54).
+  cs: |-
+    584. 16. června 1441. Rada urovnává různé sporné body mezi tkalci barchetu a tkalci plátna. (Transfix k cechovní listině z 21. února 1420, č. 54)[^3].
+- typ: odstavec
+  de: |-
+    Wir burgermeistere ind raed der stat Colne doin kont allen luden: Want ein zijt her zwijst ind unein|drechticheit untstanden
+  cs: |-
+    My, purkmistři a rada města Kolína, oznamujeme všem lidem: Protože před nějakou dobou vznikly spory a nesvornost
+- typ: odstavec
+  de: |-
+    a) Auf der Rückseite von der Hand des Textes.
+  cs: |-
+    a) Na rubu, rukou písaře textu.
+- typ: odstavec
+  de: |-
+    ¹ Davon ist der eine Schuhmacher.
+  cs: |-
+    ¹ Jeden z nich je obuvník.
+poznamky:
+- n: 1
+  text: „Koilmaisse“ (Kohlenmaß) – městský úřad přísežného měřiče uhlí, který rada Johanovi propůjčila; měřiči uhlí (koilenmudder, Kohlenmesser) za měření vybírali poplatky. Johan tvrdil, že mu byl zaručen výnos 60 zlatých ročně.
+- n: 2
+  text: „Losledig Mann“ (lat. homo ligius) – člověk vázaný bezvýhradnou lenní věrností; Johan se tak zavazuje městu jako jeho věrný man (odtud „Manschaf“ v rubrice listiny).
+- n: 3
+  text: Transfix – listina připojená k jiné, starší listině protažením pergamenového proužku nebo šňůry pečeti; mění nebo doplňuje její obsah, zde cechovní listinu tkalců barchetu a plátna z roku 1420.

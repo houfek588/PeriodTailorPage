@@ -1,0 +1,90 @@
+id: 099
+list: 099
+strana: recto
+sken: 106
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: von Schiderich. Es werden sowohl die Beziehungen zu den Verleihern als auch die der Bruderschaften untereinander festgestellt.
+  cs: ze Schiderichu. Stanoví se jak jejich vztahy k pronajímatelům, tak vztahy bratrstev mezi sebou.
+- typ: odstavec
+  de: |-
+    Notum sit, quod . . Theodericus et . . Gerardus fratres dicti de Schiderich domum ipsorum, que dicitur Lijnwaythůys, sitam prope domum . . Iconis versus Monetam, prout iacet ante et retro, subtus et superius cum sua area donaverunt et remiserunt tytulo locacionis hereditarie:
+  cs: |-
+    Budiž známo, že . . Theodericus a . . Gerardus, bratři zvaní ze Schiderichu, dali a postoupili svůj dům, který se nazývá Lijnwaythůys [Plátenný dům] a leží vedle domu . . Iconova směrem k Mincovně, tak jak leží vpředu i vzadu, dole i nahoře, i s jeho pozemkem, a to právem dědičného nájmu:[^1]
+- typ: odstavec
+  de: |-
+    (Es folgen sämtliche 9 in n. 95 A III genannten Leinwandhändler in der Reihenfolge: 1, 4, 5, 8, 9, 6, 2, 3 und 7¹) fratribus fraternitatis, qui dicuntur lijnwaytmenger nec non²:
+  cs: |-
+    (Následuje všech 9 obchodníků s plátnem jmenovaných v č. 95 A III, v pořadí 1, 4, 5, 8, 9, 6, 2, 3 a 7¹) bratřím bratrstva, kteří se nazývají obchodníci s plátnem {lijnwaytmenger}, a také²:
+- typ: seznam
+  de:
+  - (1) Tilmanno de Belle,
+  - (2) Winando de Iuliaco,
+  - (3) Hermanno de platea Stellarum,
+  - (4) Henrico supra Ripam,
+  - (5) Iohanni de Parisio,
+  - (6) Iohanni de Hockenburen,
+  - (7) Tilmanno de Errepe,
+  - (8) Iohanni dicto Lewenporze,
+  - (9) Petro dicto Hůlman,
+  - (10) Tilmanno dicto Pythaine,
+  - (11) Adolpho genero Winandi predicti,
+  - (12) Henrico de Krůmbach,
+  - (13) Iohanni de Krůmbach suo fratri,
+  - (14) Henrico de Paffendorp,
+  - (15) Gotschalco filio Wolteri,
+  - (16) Gobelino dicto Hůlman et
+  - (17) Petro Můling
+  cs:
+  - (1) Tilmannovi de Belle,
+  - (2) Winandovi z Jülichu (de Iuliaco),
+  - (3) Hermannovi z Hvězdné ulice (de platea Stellarum),
+  - (4) Henrichovi Na Břehu (supra Ripam),
+  - (5) Johannovi z Paříže (de Parisio),
+  - (6) Johannovi de Hockenburen,
+  - (7) Tilmannovi de Errepe,
+  - (8) Johannovi zvanému Lewenporze,
+  - (9) Petrovi zvanému Hůlman,
+  - (10) Tilmannovi zvanému Pythaine,
+  - (11) Adolfovi, zeti výše řečeného Winanda,
+  - (12) Henrichovi de Krůmbach,
+  - (13) Johannovi de Krůmbach, jeho bratrovi,
+  - (14) Henrichovi de Paffendorp,
+  - (15) Gotschalkovi, synu Wolterovu,
+  - (16) Gobelinovi zvanému Hůlman a
+  - (17) Petrovi Můlingovi
+- typ: odstavec
+  de: |-
+    fratribus fraternitatis, qui dicuntur deckelachmecher. Der Jahreszins beträgt 62 Mark kölnischer Pfennige³ unter den üblichen Bedingungen. Wird der Zins nicht pünktlich gezahlt, so fällt das Haus zurück und es wird eine Vertragsstrafe von 131 Mark desselben Geldes fällig, für welche die genannten Brüder jeder auf das Ganze haften. Diese Bruderschaften sollen künftig niemand aufnehmen, qui in dicta domo stare debeat aut possit sua mercimonia in ea vendendo aut exponendo, ohne dass er sich mit einer Flasche Wein bei den Brüdern von Schiderich einführt und sich auf diesen Vertrag verpflichtet.
+  cs: |-
+    bratřím bratrstva, kteří se nazývají tkalci přikrývek {deckelachmecher}. Roční úrok činí 62 marek kolínských peníků³ za obvyklých podmínek. Nebude-li úrok placen včas, připadne dům zpět a propadne smluvní pokuta 131 marek téže měny, za niž jmenovaní bratři ručí každý za celek. Tato bratrstva nemají napříště přijmout nikoho, kdo by měl nebo mohl v řečeném domě stát a prodávat či vystavovat v něm své zboží, aniž by se uvedl u bratří ze Schiderichu konvicí vína a nezavázal se k této smlouvě.
+- typ: odstavec
+  de: |-
+    Die Bruderschaften einigen sich dahin, dass die Leinwandhändler den vorderen, die Decklakenweber den hinteren Teil des Hauses einnehmen sollen et unam cistamᵃ plus observabunt. Den Zins trägt jede Bruderschaft zur Hälfte. Ersetzt die eine Bruderschaft der anderen nicht, was diese an Zins ausgelegt hat, so verliert sie ihren Anteil an dem Hause und die verletzte Bruderschaft tritt in ihre Rechte und Pflichten ein. Die Laube vor dem Hause benutzen die Bruderschaften gemeinsam und stellen einen Wächter für dieselbe an, qui non sit de officio factorum superlectilium, qui deckelachmecher dicuntur. Jede Bruderschaft soll die Laube der anderen überlassen, quandocunque fratres unius fraternitatis dicto lobio indiguerint et in eo esse contigerit. Keine Bruderschaft darf einen Bau ohne Zustimmung der andern vornehmen.
+  cs: |-
+    Bratrstva se dohodnou, že obchodníci s plátnem mají užívat přední a tkalci přikrývek zadní část domu a [tkalci přikrývek] budou mít navíc jednu truhluᵃ. Úrok nese každé bratrstvo napolovic. Nenahradí-li jedno bratrstvo druhému, co toto vyložilo na úroku, ztrácí svůj podíl na domě a poškozené bratrstvo vstupuje do jeho práv a povinností. Loubí {Laube} před domem užívají bratrstva společně a ustanoví pro ně strážného, který nemá být z řemesla výrobců přikrývek, jimž se říká deckelachmecher. Každé bratrstvo má loubí přenechat druhému, kdykoli by bratři jednoho bratrstva řečeného loubí potřebovali a stalo by se, že v něm mají být. Žádné bratrstvo nesmí bez souhlasu druhého podniknout stavbu.
+- typ: odstavec
+  de: Schreinsbuch 204 f. 130'.
+  cs: Schreinsbuch 204 f. 130'.
+- typ: odstavec
+  de: 'a) Vorl.: una cista. cista ist der Kasten, in dem sich die Laken befinden.'
+  cs: 'a) Předloha: una cista. Cista je truhla, v níž jsou uloženy kusy látky (Laken).'
+- typ: odstavec
+  de: ¹ Die Zahlen sind die der Namen in der zitierten Liste, s. daselbst.
+  cs: ¹ Čísla jsou pořadová čísla jmen v citovaném seznamu, viz tamtéž.
+- typ: odstavec
+  de: ² Vgl. die Listen nn. 88 u. 89.
+  cs: ² Srov. seznamy č. 88 a 89.
+- typ: odstavec
+  de: ³ Die Mark Pfennige galt i. J. 1352 8 Mark Pagament vgl. n. 738 § 9.
+  cs: ³ Marka peníků měla roku 1352 hodnotu 8 marek platidla {Pagament}, srov. č. 738 § 9.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Tečky „. .“ před jmény jsou v předloze (místo pro titul nebo první písmeno jména) a edice je ponechává. Moneta je kolínská mincovna (Münze), podle níž se určovala poloha domu.
+- n: 2
+  text: |-
+    Platidlo (Pagament, kolínsky paiment) byla běžná kolínská platební měna ze zhoršených drobných mincí; „marka peníků“ (Mark Pfennige) se počítala v hodnotnějších starých penících, proto se rovnala několika markám platidla.

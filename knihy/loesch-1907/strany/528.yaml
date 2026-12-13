@@ -1,0 +1,59 @@
+id: '528'
+list: '528'
+strana: verso
+sken: 535
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    787. 1493 Mai 22. R.-V. Zu den 2 Richtern in der Wollküche, die der Rat ernennt, soll das Wollenamt hinfort 2 Richter hinzuwählen, die dieselbe Stellung haben sollen.
+  cs: |-
+    787. 22. května 1493. Nařízení rady. K 2 soudcům {Richtern} ve vlnařské kuchyni {Wollküche}, které jmenuje rada, má cech tkalců vlny {Wollenamt} napříště přibrat volbou 2 soudce, kteří mají mít totéž postavení.
+- typ: odstavec
+  de: |-
+    Gedruckt Stein II S. 644. Ferner nach einer Abschrift gedruckt Stein II S. 666 § 23.
+  cs: |-
+    Otištěno Stein II s. 644. Dále podle opisu otištěno Stein II s. 666 § 23.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    788. 1500 April 2. Stat Franckfort. Köln an Frankfurt a. M.: bittet, das Kölner Wollenamt im Besitze eines in Frankfurt gemieteten Hauses zu beschützen.
+  cs: |-
+    788. 2. dubna 1500. Město Frankfurt. Kolín Frankfurtu nad Mohanem: prosí, aby ochránil kolínský cech tkalců vlny v držbě domu pronajatého ve Frankfurtu.
+- typ: odstavec
+  de: |-
+    Unsen fruntlichen gruss etc. Eirsame, wise, besundere, guede frunde! Uns haben die eirbere frunde van dem wullenampte unse burgere claigende zo kennen gegeven, das, wiewail recht und redelich ein huis adir gadom, gnant Knoebeloich¹, binnen uwer stat geleigen, weder Wicker Knobeloich eweren verwanten gemeit haben vur einen jeirlichen zins, wie die uisgesneten zedulen, darover gemacht, anzeigen und begriffen, sinᵃ si doch die neistvergangen misse uis demselben gadom gehalten worden, uber das si iren huiszins allzeitᵇ guetlichen bezailt und si ind ire furderen uber minschengedenken van vill jairen herwartz alle missen iren stant inme selben gadoim gehadt haben, ouch noch irer meidungen dri jair lank gebruchen sulden innehalt der gemelter cedulen etc. Und wanne das iemantz anders zu gefallen geschege, adir das die obgemelten unse burgere daruis verhoeget adir gegoulden sulden werden, beduchte uns nit billich, ind das in derhalben ungutlich gescheige. Und ist demenach unser fruntliche bette und begerde, den uweren zu vermoegen, das unseren burgeren ire meidunge gehalden werde, als irselfs ermessen moegt, sich ie billichen geburen sall, ufdas si gein forder verfolch darumb tun durfen, uch genanten frunde hirinne umb unserentwillen so gunstig ind guetwillig zo erzeigen, als wir des und alles gueden genzlich zobetruwen uweren eirsamheiden, die unser heregot etc.
+  cs: |-
+    Náš přátelský pozdrav atd. Ctihodní, moudří, zvláště milí, dobří přátelé! Ctihodní přátelé z cechu tkalců vlny {wullenampte}, naši měšťané, nám v žalobě dali na vědomí, že ačkoli si právem a řádně pronajali od Wickera Knobeloicha, vašeho spoluměšťana {verwanten}, dům neboli krám {gadom} zvaný Knoebeloich¹, ležící ve vašem městě, za roční nájem {zins}, jak ukazují a obsahují rozstřižené cedule {uisgesneten zedulen}[^1] o tom zhotovené, byli přece o posledním veletrhu {misse} z téhož krámu vyloučeni, přestože vždy po dobrém platili svůj nájem {huiszins} a oni i jejich předkové odnepaměti, už mnoho let, měli o všech veletrzích své stanoviště v témže krámu a ještě tři roky mají užívat svého nájmu {meidungen} podle obsahu zmíněné cedule atd. A kdyby se to stalo ve prospěch někoho jiného nebo kdyby z něho naši výše zmínění měšťané měli být vytlačeni zvýšením nájmu nebo přeplacením[^2], nezdálo by se nám to spravedlivé a stalo by se jim tím bezpráví. A proto je naše přátelská prosba a žádost, abyste svého [spoluměšťana] přiměli, aby byl našim měšťanům jejich nájem dodržen, jak se, jak sami můžete uvážit, po právu sluší, aby kvůli tomu nemuseli podnikat žádné další kroky, a abyste se v tom kvůli nám zmíněným přátelům prokázali tak příznivě a ochotně, jak to i všechno dobré od vás, vaše ctihodnosti, plně očekáváme; Pán Bůh [vás opatruj] atd.
+- typ: odstavec
+  de: |-
+    Datum feria quinta post letare anno XVᶜ.
+  cs: |-
+    Dáno ve čtvrtek po neděli Laetare léta 1500.
+- typ: odstavec
+  de: |-
+    Brb. XL ff. 228'—229.
+  cs: |-
+    Brb. XL ff. 228'–229.
+- typ: odstavec
+  de: |-
+    a) Vorl. vor sin schon einmal si.
+  cs: |-
+    a) Předloha má před „sin“ už jednou „si“.
+- typ: odstavec
+  de: |-
+    b) Vorl. alleit.
+  cs: |-
+    b) Předloha „alleit“.
+- typ: odstavec
+  de: |-
+    ¹ Vorl.: Koebeloich.
+  cs: |-
+    ¹ Předloha: „Koebeloich“.
+poznamky:
+- n: 1
+  text: 'Uisgesneten zedulen – rozstřižené (vystřižené) cedule, tzv. chirografy: smlouva se napsala dvakrát na jeden list, ten se rozstřihl klikatým řezem a každá strana dostala jednu polovinu; pravost se ověřovala přiložením obou částí.'
+- n: 2
+  text: 'Kolínsky „daruis verhoeget adir gegoulden“ – doslova „z toho zvýšeni nebo přeplaceni“: tj. vytlačeni z krámu tím, že by majitel zvýšil nájem nebo dal přednost jinému, kdo nabídne víc. Výklad podle souvislosti.'

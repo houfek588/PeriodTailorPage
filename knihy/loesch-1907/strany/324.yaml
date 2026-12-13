@@ -1,0 +1,62 @@
+id: '324'
+list: '324'
+strana: verso
+sken: 331
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 555. 1421—1452. Abmachungen und Streitigkeiten zwischen dem Leinen- und dem Sartuchamte einerseits und den Beginen auf St. Gereons Strasse (Schelenkonvent) andererseits.
+  cs: 555. 1421–1452. Dohody a spory mezi plátenickým cechem a cechem tkalců barchetu na jedné straně a bekyněmi v ulici sv. Gereona (Schelenský konvent) na straně druhé.[^1]
+- typ: nadpis
+  uroven: 3
+  de: I. 1421 Nov. 4. Urkunde des Sartuch- und Leinenamtes.
+  cs: I. 4. listopadu 1421. Listina cechu tkalců barchetu a plátenického cechu.
+- typ: odstavec
+  de: |-
+    4 genannte zerzijt meistere des sardoichs- ind linenamptz erklären, die Jungfrauen des Schelenkonventes hätten mit Erlaubnis des Amtes etliche Leinenwebstühle (gezauwen) eine Zeit her gehabt und hätten sich an sie gewandt, da sie ihres Rechtes nicht sicher gewesen wären. Sie bewilligen ihnen daher 6 Gezauwen. Nur auf diesen dürfen sie Leinen, nicht Sartuch weben. Die Übertretung wird mit 10 Gulden an das Amt und Verlust der Webstühle bestraft. Niemand ausserhalb des Konventes darf ihnen arbeiten helfen, auch dürfen sie niemand sonst zu wirken geben. Eine Jungfrau, die aus dem Konvente austritt, darf nur dann weiter wirken, wenn sie ihre Lehrjahre nach Gewohnheit bei einem Meister des Amtes ausdient. Alles Werk soll durch das Amt besichtigt werden. Hingegen sollen die Jungfrauen von allem weiteren Dienste und Beschwernis an das Amt frei sein.
+  cs: |-
+    4 jmenovaní tehdejší mistři cechu barchetu a plátna {zerzijt meistere des sardoichs- ind linenamptz} prohlašují, že panny ze Schelenského konventu měly s dovolením cechu po nějakou dobu několik stavů na plátno (gezauwen) a obrátily se na ně, protože si nebyly jisty svým právem. Povolují jim proto 6 stavů {Gezauwen}. Jen na nich smějí tkát plátno, nikoli barchet {Sartuch}. Přestupek se trestá 10 zlatými ve prospěch cechu a ztrátou stavů. Nikdo mimo konvent jim nesmí pomáhat při práci a ani ony nesmějí dávat tkát nikomu jinému. Panna, která z konventu vystoupí, smí dále tkát jen tehdy, když si podle zvyklosti odslouží učební léta u některého mistra cechu. Všechno dílo má cech ohledávat. Naproti tomu mají být panny osvobozeny od veškeré další služby a zátěže vůči cechu.
+- typ: odstavec
+  de: Düsseldorf Staatsarch. B 79ᵇ. Kopiar des Schelenkonventes ff. 27'—28.
+  cs: Düsseldorf, Staatsarch. B 79ᵇ. Kopiář Schelenského konventu ff. 27'–28.
+- typ: nadpis
+  uroven: 3
+  de: II. 1422 Febr. 16. 4 genannte Meister zur Zeit derselben Ämter erklären demselben Konvente, dass das Amt ihn im Besitz der 6 zugestandenen Webstühle schützen wird.
+  cs: II. 16. února 1422. 4 jmenovaní tehdejší mistři týchž cechů prohlašují vůči témuž konventu, že jej cech bude chránit v držení 6 povolených stavů.
+- typ: odstavec
+  de: Ebd. f. 28'.
+  cs: Tamtéž f. 28'.
+- typ: nadpis
+  uroven: 3
+  de: III. 1434 Nov. 29. Van dem sardoichsampte ind den sůsteren up s. Gereoin straissenᵃ. Der Rat setzt fest, was die Beginen auf den 6 vom Sartuchsamte ihnen zugestandenen und ihren 5 anderen Webstühlen weben dürfen.
+  cs: III. 29. listopadu 1434. O cechu tkalců barchetu a sestrách v ulici sv. Gereonaᵃ. Rada stanoví, co smějí bekyně tkát na 6 stavech, které jim povolil cech tkalců barchetu, a na svých 5 dalších stavech.
+- typ: odstavec
+  de: |-
+    Unse herren v. r. haint verdragen up sulchen sess gezauwen, as die meistere ind broedere van dem sardoichsampte den sůsteren up s. Gereoins straissen verlent ind gegunt haint, dat dieselve susteren der sesse gezauwen gebruichen soilen ind moigen, lijnendoich, ind wat in dat lijnenampt geburt, daůp zo wirken. Ind weulden sij einche boůmwollenranzen wirken, die soilen ind moigen sij wirken up den denselven sess gezaůwen.
+  cs: |-
+    Naši páni z rady se usnesli o těch šesti stavech {gezauwen}, které mistři a bratři {broedere} cechu tkalců barchetu {sardoichsampte} propůjčili a povolili sestrám v ulici sv. Gereona: tytéž sestry mají a smějí těch šest stavů užívat a tkát na nich lněné sukno {lijnendoich} a cokoli náleží k plátenickému cechu {lijnenampt}. A kdyby chtěly tkát nějaké bavlněné ranzeny {boůmwollenranzen},[^2] mají a smějí je tkát na týchž šesti stavech.
+- typ: odstavec
+  de: |-
+    Vort soilen ind moigen die vurs. sůsteren up den anderen vunf gezauwen, die sij vurder haint, wirken stolen¹, gernenroeckelen, wijlen² ind wat man van sijden ind ungesoidenen garne machet, gelijch sij dat bisher daup gewirkt haint, afgenoimen die
+  cs: |-
+    Dále mají a smějí výše řečené sestry na ostatních pěti stavech, které ještě mají, tkát štóly {stolen}¹, rokety z příze {gernenroeckelen},[^3] závoje {wijlen}² a cokoli se dělá z hedvábí a nevyvářené příze, tak jako na nich dosud tkaly, s výjimkou
+- typ: odstavec
+  de: |-
+    a) Am Rande: Item in libro novo memoriarum alia habetur ordinatio. Ferner darunter: Mutatum infra anno XXX septimo ipso die Cecilie virginis. S. IV u. V.
+  cs: |-
+    a) Na okraji: Item in libro novo memoriarum alia habetur ordinatio (Rovněž v nové pamětní knize je jiné nařízení). Dále pod tím: Mutatum infra anno XXX septimo ipso die Cecilie virginis (Změněno níže léta [14]37 přímo v den sv. Cecílie panny). Viz IV a V.
+- typ: odstavec
+  de: ¹ Messgewänder.
+  cs: ¹ Mešní roucha.
+- typ: odstavec
+  de: ² Nonnenschleier.
+  cs: ² Jeptišské závoje.
+poznamky:
+- n: 1
+  text: Schelenský konvent – komunita bekyň (zbožných laických žen žijících společně, často z textilní práce) v ulici sv. Gereona (St. Gereonstraße) v Kolíně. Ve spisech se jim říká Jungfrauen (panny) a sůsteren (sestry).
+- n: 2
+  text: „boůmwollenranzen“ – význam nejistý; patrně druh bavlněné (nebo polobavlněné) tkaniny či z ní tkaných kusů, případně vaků (Ranzen = vak, torba). Bavlnu zpracovával v Kolíně cech tkalců barchetu.
+- n: 3
+  text: „gernenroeckelen“ – doslova „přízové kabátky“ (Röckel, zdrobnělina od Rock); v sousedství štól a jeptišských závojů jde patrně o liturgické rokety (komže) z lněné příze. Výklad nejistý.

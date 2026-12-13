@@ -1,0 +1,57 @@
+id: '482'
+list: '482'
+strana: verso
+sken: 489
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    haint of gevent mit půnden, mid zwein, mid dryn, mid verin, mid clůwedin me of min zů bereyden zo nůtze inde ůrbure irs ampts, beckerin, brůwerin, Jůdin of eymanne anders zů pande ges[a]t wurde, of mit eyngerhande anderre behendicheyde of argelijst an sij braicht wůrde, dat die bůrgermeystere, die zerzijt sijnt, sowanne dat man's an sij gesint, solen dengenin, des die doych of de(i) wolle of dat garn were, sunder eingerhande gelt, an we(i)me dat sij't vindent, weder doin geven ain eingerhande wederrede eymantz; alrehande argelist an alle diesin půnten inde vůrwerden ůsgescheiden inde afgesat.
+  cs: |-
+    nebo vydávají po librách {půnden}, po dvou, po třech, po čtyřech, po klubkách {clůwedin}, víc nebo méně, k úpravě k užitku a prospěchu svého řemesla, někdo dal do zástavy pekařům, sládkům, Židům nebo komukoli jinému, nebo by se to k nim dostalo jakoukoli jinou chytrostí nebo lstí, mají purkmistři {bůrgermeystere}, kteří budou toho času v úřadě, kdykoli se toho na nich bude žádat, zařídit, aby je ten, u koho je najdou, vrátil tomu, komu sukno, vlna nebo příze patřily, bez jakýchkoli peněz a bez jakékoli námitky kohokoli; přičemž veškerá lest je ze všech těchto bodů a úmluv vyloučena a odstraněna.
+- typ: odstavec
+  de: |-
+    Inde dis zo eyme urkůnde so hain wir dat mintze ingesygel der steede van Colne doin hainegen an dysin brief, de gegevin is in't jair uns heirren důsent drůhundert in deme zweiindedrissichstime jare des dinstays na palmen.
+  cs: |-
+    A na svědectví toho jsme dali k tomuto listu přivěsit menší pečeť[^1] města Kolína; jenž byl dán léta našeho Pána tisíc tři sta, ve třicátém druhém roce, v úterý po Květné neděli.
+- typ: odstavec
+  de: H. U. A. n. 1362. Urschr. Pgm. Siegel abgefallen. Mehrere kleine Löcher im Texte.
+  cs: H. U. A. n. 1362. Originál, pergamen. Pečeť odpadla. V textu několik malých děr.
+- typ: nadpis
+  uroven: 2
+  de: 736. 1335 Aug. 16. Erzbischof Walram von Köln transsumiert die Urkunde v. 1230 März 18 (n. 731) betr. das Deutzer Wollenamt.
+  cs: 736. 16. srpna 1335. Kolínský arcibiskup Walram transumuje listinu z 18. března 1230 (č. 731) týkající se deutzského cechu tkalců vlny {Wollenamt}.
+- typ: odstavec
+  de: Gedruckt Brewers Vaterl. Chronik, Jahrg. 1825 S. 462.
+  cs: Otištěno Brewers Vaterl. Chronik, roč. 1825 S. 462.
+- typ: nadpis
+  uroven: 2
+  de: 737. 1339 Mai 7. Markgraf Wilhelm von Jülich verleiht den Webern vom Wollenamte zu Münstereifel das Recht der Weber zu Köln in Bezug auf Anfertigung, Stempelung und Verkauf ihrer Tücher. Ferner setzt er eine Meisterschaft der Weber ein¹ᵃ.
+  cs: 737. 7. května 1339. Markrabě Vilém z Jülichu uděluje tkalcům cechu tkalců vlny v Münstereifelu právo kolínských tkalců, pokud jde o výrobu, značení a prodej jejich suken. Dále zřizuje pro tkalce úřad mistrů {Meisterschaft}¹ᵃ.
+- typ: odstavec
+  de: |-
+    Wir Wilhelm² van godes gnaden markgreveᵇ van Gulich doin kunt inde bekennen allen dengenen, de desen offenen breif solen sein of hoiren leisen, dat wir umbe beste unser stede inde unser burgere zo Munster in der Eyffelen den weveren in dem ganzen wullenampte gegeven hain inde gunnen, dat si zo Munster ire ampt inde ire werk van wullengewanden weven (inde) wirken moigen mit rechter bescheidenheide; inde ire doich alda besegelen inde zeichenen mit deme zeichen; des wir in darup gegunt hain in alle deme reichte inde gewoindenᶜ, as der wevere reicht in Coelne
+  cs: |-
+    My, Vilém², z Boží milosti markraběᵇ z Jülichu, oznamujeme a vyznáváme všem, kdo tento otevřený list uvidí nebo uslyší číst, že jsme k dobru našeho města a našich měšťanů v Münsteru v Eifelu dali a přejeme tkalcům {weveren} v celém cechu tkalců vlny {wullenampte}, aby směli v Münsteru provozovat své řemeslo a tkát a zhotovovat svou práci z vlněného sukna {wullengewanden} s náležitou poctivostí; a své sukno tam pečetit a značit značkou, kterou jsme jim k tomu povolili, se vším právem a obyčeji, jako je právo tkalců v Kolíně
+- typ: odstavec
+  de: |-
+    a) Auf der Rückseite des Blattes steht: Privilegium uber außschnidungh deß wullengewandts in der statt Munster Eyffell sowoll den wullenweberen alß auch anderen burgeren aldae gegeven anno 1339.
+  cs: |-
+    a) Na rubu listu stojí: Privilegium uber außschnidungh deß wullengewandts in der statt Munster Eyffell sowoll den wullenweberen alß auch anderen burgeren aldae gegeven anno 1339 [Privilegium o prodeji vlněného sukna na střih ve městě Münster v Eifelu, udělené tamějším tkalcům vlny i jiným měšťanům roku 1339].
+- typ: odstavec
+  de: 'b) Vorlage: tidighgrave (das ti nur undeutlich zu lesen).'
+  cs: 'b) Předloha: tidighgrave (ti je čitelné jen nezřetelně).'
+- typ: odstavec
+  de: 'c) Vorlage: gewerden.'
+  cs: 'c) Předloha: gewerden.'
+- typ: odstavec
+  de: ¹ Herr Direktor Dr. Scheins in Münstereifel hat die Liebenswürdigkeit gehabt, diese Urkunde abzuschreiben. Ihm wie Herrn Oberlehrer Dr. Eschbach daselbst und Herrn Dr. Keussen in Köln danke ich bestens für ihre Bemühungen.
+  cs: ¹ Pan ředitel Dr. Scheins v Münstereifelu byl tak laskav a tuto listinu opsal. Jemu i panu gymnaziálnímu profesorovi Dr. Eschbachovi tamtéž a panu Dr. Keussenovi v Kolíně co nejlépe děkuji za jejich úsilí.
+- typ: odstavec
+  de: ² Graf Wilhelm V, seit 1336 Markgraf, seit 1356 Herzog.
+  cs: ² Hrabě Vilém V., od roku 1336 markrabě, od roku 1356 vévoda.
+poznamky:
+- n: 1
+  text: 'Mintze ingesygel – menší pečeť (sigillum minus) města Kolína, užívaná pro běžné listiny, na rozdíl od velké pečeti.'

@@ -1,0 +1,37 @@
+id: '227'
+list: '227'
+strana: recto
+sken: 253
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Entschädigung dafür, dass man überhaupt die fremden Schuhmacher auf dem einheimischen Markte zugelassen hat. Für den Empfang dieses Marktzolles entrichten sie nach dem Wortlaute der Zollrolle von 1104 allerdings nur das Essen an den Zöllner und die Schöffen bezw. später (1209) an Zöllner, Schultheiss und Schöffen. Aber auch die Zahlung der 5 Denare nach dem Essen zu Martini (also am Schlusse des Marktes) will doch ihre Erklärung lediglich in der just zuvor gehabten Zolleinnahme finden. Es geht also auch aus der Zahlung und dem Essen noch keineswegs eine Hörigkeit der Schuhmacher hervor. Gegen eine solche Annahme spricht sogar der Umstand, dass auch die Personen des öffentlichen Gerichts nach Beendigung des Marktes von ihnen bewirthet wurden und dass die Schöffen es waren, welche bei Unzulänglichkeit des Essens über weitere Ersatzleistungen der Schuhmacher zu befinden hatten. Wären die Schuhmacher Hörige (des Erzbischofs) gewesen, so würde es vor allem unerklärlich sein, dass sie unter dem Beamten des Stiftes S. Simeon standen. Sie würden vielmehr unter der Gewalt des erzbischöflichen Hofverwalters, des economus, wie er mehrfach bezeichnet wird, gestanden haben und die Schöffen des öffentlichen Gerichts würden ganz gewiss nicht diejenigen gewesen sein, welche über die Unzulänglichkeit hofrechtlicher Leistungen zu befinden gehabt hätten.
+  cs: |-
+    náhradu za to, že cizí ševci {Schuhmacher} byli vůbec připuštěni na domácí trh. Za příjem tohoto tržního cla odvádějí podle znění celní role z roku 1104 sice jen hostinu celníkovi {Zöllner} a šepmistrům {Schöffen}, později (1209) celníkovi, šultysovi {Schultheiss} a šepmistrům. Ale i placení 5 peníků {Denare} po hostině o sv. Martinu (tedy na konci trhu) lze vysvětlit jedině clem, které ševci právě předtím vybrali. Ani z této platby a z hostiny tedy ještě nijak nevyplývá, že by ševci byli nesvobodní. Proti takovému předpokladu dokonce svědčí okolnost, že ševci po skončení trhu hostili i osoby veřejného soudu a že to byli šepmistři, kdo rozhodoval o další náhradě ze strany ševců, nebyla-li hostina dostatečná. Kdyby byli ševci nesvobodnými poddanými {Hörige} (arcibiskupa), bylo by především nevysvětlitelné, že podléhali úředníkovi kapituly sv. Simeona. Spíše by stáli pod mocí arcibiskupského správce dvora, ekonoma {economus}, jak bývá několikrát nazýván, a o nedostatečnosti dávek podle dvorského práva by zcela jistě nerozhodovali šepmistři veřejného soudu.
+- typ: odstavec
+  de: |-
+    Uebrigens ist bemerkenswerth, dass sich das obige Essen der Schuhmacher noch sehr lange Zeit erhalten hat. Erzbischof Werner von Trier traf in den Jahren 1396 und 1398 genaue Bestimmungen über das Essen, welches die Schuhmacher, und über ein ebensolches Essen, welches die Metzger dem Amtmann und den Schöffen jährlich zu geben pflegten. Auch hier steht das Essen in deutlicher Beziehung zum Marktverkehr¹.
+  cs: |-
+    Ostatně je pozoruhodné, že se uvedená hostina ševců udržela ještě velmi dlouho. Trevírský arcibiskup Werner[^1] vydal v letech 1396 a 1398 podrobná ustanovení o hostině, kterou každoročně dávali ševci, a o stejné hostině, kterou dávali řezníci, amtmanovi {Amtmann} a šepmistrům. I zde má hostina zřetelnou souvislost s tržním obchodem¹.
+- typ: odstavec
+  de: |-
+    Aus dem Jahre 1405 sind Bestimmungen über Gewicht und Preis des Brodes überliefert und aus demselben Jahrhundert nähere Bestimmungen über Backen und Feilhalten von Brod. Die ersteren sind deshalb von grossem Werthe, weil aus derselben Zeit, 1416, sich Bestimmungen des Koblenzer Rathes erhalten haben über die Höhe von Handwerkerlöhnen. Hier würde es durch Umrechnung möglich sein, nicht nur die Lohnsätze nach Gramm reinen Silbers zu bestimmen, sondern auch in Beziehung zu dem Preise des wichtigsten Lebensmittels, des Brodes, zu bringen.
+  cs: |-
+    Z roku 1405 se dochovala ustanovení o váze a ceně chleba a z téhož století podrobnější ustanovení o pečení chleba a jeho prodeji. Ta první mají velkou cenu proto, že se ze stejné doby, z roku 1416, zachovala ustanovení koblenzské rady {Rathes} o výši řemeslnických mezd. Přepočtem by tu bylo možné nejen určit mzdové sazby v gramech čistého stříbra, ale také je vztáhnout k ceně nejdůležitější potraviny, chleba.
+- typ: odstavec
+  de: |-
+    Diesen Ueberlieferungen habe ich einige vereinzelte Zunftordnungen und verwandte Rathbestimmungen angeschlossen.
+  cs: |-
+    K těmto pramenům jsem připojil několik ojedinělých cechovních řádů a příbuzných nařízení rady.
+- typ: odstavec
+  de: |-
+    ¹ Vgl. oben Abschnitt VI, 3 Beilagen Nr. 7 u. 8. S. 176 ff.
+  cs: |-
+    ¹ Srov. výše oddíl VI, 3, přílohy č. 7 a 8, s. 176n.
+poznamky:
+- n: 1
+  text: |-
+    Werner z Falkensteinu (Werner von Falkenstein), trevírský arcibiskup a kurfiřt v letech 1388–1418.

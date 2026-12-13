@@ -1,0 +1,95 @@
+id: '169'
+list: '169'
+strana: recto
+sken: 176
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    deservitis ad quindenam ante festum nativitatis b. Iohannis baptiste. Et hoc nemo nostrum aut confratrum nostrorum poterit contradicere nec se aliquo modo excusare. Et quicumque hoc contradixerit, privatus erit sua fraternitate numquam eam rehabiturus nec intraturus.
+  cs: |-
+    a to čtrnáct dní před svátkem Narození sv. Jana Křtitele. A nikdo z nás ani z našich spolubratří tomu nebude moci odporovat ani se nijak vymlouvat. A kdokoli by tomu odporoval, bude zbaven svého bratrstva {fraternitate} a nikdy je znovu nezíská ani do něho nevstoupí.
+- typ: odstavec
+  de: Weinspende nach der Wahl.
+  cs: Dávka vína po volbě.
+- typ: odstavec
+  de: |-
+    2. Item ordinavimus et statuimus, quod illo primo die vel secundo, quo dicti magistri et requisitores fuerint electi et nominati, cuilibet nostrum et aliorum confratrum nostrorum deservitorum dabunt et ministrabunt unum sextarium boni vini vel tres solidos coloniensis pagamenti pro quolibet sextario vini assignabunt.
+  cs: |-
+    2. Rovněž jsme nařídili a ustanovili, že prvního nebo druhého dne poté, co budou řečení mistři {magistri} a vymahači {requisitores} zvoleni a jmenováni, dají a poskytnou každému z nás i z ostatních našich vysloužilých spolubratří jeden sextář {sextarium}[^1] dobrého vína, nebo za každý sextář vína vykážou tři šilinky {solidos} kolínského platidla.
+- typ: odstavec
+  de: Festmahl und Geldspende nach Johannis.
+  cs: Hostina a peněžitý dar po svátku sv. Jana.
+- typ: odstavec
+  de: |-
+    3. Item statuimus, quod magistri et requisitores eiusdem nostre fraternitatis pro tempore electi dabunt et ministrabunt nobis et nostris confratribus deservitis infra quindenam post festum nativitatis b. Iohannis baptiste predictum unum conredum eorum pecunia et expensis de tribus ferculis, de uno gemoyse et interferculo cum honore. Et cena facta iidem magistri cuilibet nostrum et confratrum nostrorum deservitorum dabunt et assignabunt tres solidos coloniensis pagamenti; quos nemo reddet sub fide sua data corporali.
+  cs: |-
+    3. Rovněž ustanovujeme, že mistři a vymahači tohoto našeho bratrstva, kteří budou tou dobou zvoleni, vystrojí nám a našim vysloužilým spolubratřím do čtrnácti dnů po řečeném svátku Narození sv. Jana Křtitele na své peníze a náklady jednu hostinu {conredum} o třech chodech, s jednou kaší {gemoyse}[^2] a mezichodem, a to se ctí. A po večeři dají a vykážou titíž mistři každému z nás i z našich vysloužilých spolubratří tři šilinky kolínského platidla; a nikdo je nevrátí, pod slibem své věry daným rukou.
+- typ: odstavec
+  de: Niemand zum Mahle mitzubringen.
+  cs: Nikoho nebrat s sebou na hostinu.
+- typ: odstavec
+  de: |-
+    4. Item statuimus, quod nemo nostrum et confratrum nostrorum deservitorum aliquem de pueris suis aut familia vel aliquem lusorem secum ducet ad comedendum. Et quicumque contrarium fecerit, solvet tres solidos pro emenda.
+  cs: |-
+    4. Rovněž ustanovujeme, že nikdo z nás ani z našich vysloužilých spolubratří nepřivede s sebou k jídlu žádné ze svých dětí nebo ze své čeledi ani žádného kejklíře {lusorem}. A kdo by jednal opačně, zaplatí jako pokutu {emenda} tři šilinky.
+- typ: odstavec
+  de: Wachsspende vor d. Martinstage (Nov. 11).
+  cs: Dávka vosku před svátkem sv. Martina (11. listopadu).
+- typ: odstavec
+  de: |-
+    5. Item dicti magistri electi dabunt cuilibet nostrum et confratrum nostrorum deservitorum ante festum b. Martini episcopi hiemalis duodecim talenta cere, que medewais appellatur.
+  cs: |-
+    5. Rovněž řečení zvolení mistři dají každému z nás i z našich vysloužilých spolubratří před zimním svátkem sv. Martina biskupa dvanáct liber {talenta} vosku, jemuž se říká medewais.
+- typ: odstavec
+  de: Kuchen- u. Weinspende vor Neujahr.
+  cs: Dar koláčů a vína před Novým rokem.
+- typ: odstavec
+  de: |-
+    6. Item ipsi magistri dabunt cuilibet nostrum et confratrum nostrorum deservitorum dominica die ante circumcisionem domini quatuor parvas tortas¹ et una magnam tortam iuxta illam formam, quam . . magister dominorum scabinorum dareᵃ solet, et unum sextarium boni vini vel tres solidos coloniensis pagamenti pro quolibet sextario vini.
+  cs: |-
+    6. Rovněž sami mistři dají každému z nás i z našich vysloužilých spolubratří v neděli před svátkem Obřezání Páně čtyři malé koláče {tortas}¹ a jeden velký koláč té podoby, jakou obvykle dáváᵃ . . mistr pánů šepmistrů {scabinorum}, a jeden sextář dobrého vína nebo za každý sextář vína tři šilinky kolínského platidla.
+- typ: odstavec
+  de: Zusendung von Speisen an Abwesende.
+  cs: Posílání jídla nepřítomným.
+- typ: odstavec
+  de: |-
+    7. Item statuimus, quicumque nostrum aut confratrum nostrorum deservitorum existens a Colonia in remotis, aut fuerit infirmitate circumdatus illo die, quo cunredus ministratur, quod illi mittetur in domum suam dimidium sextariumᵇ vini cum semella et una scutella de ferculo meliori.
+  cs: |-
+    7. Rovněž ustanovujeme, že kdokoli z nás nebo z našich vysloužilých spolubratří bude v den, kdy se hostina pořádá, vzdálen z Kolína nebo upoután nemocí, tomu se pošle domů půl sextářeᵇ vína s bílou žemlí {semella} a jedna mísa z lepšího chodu.
+- typ: odstavec
+  de: Wachsspende f. verstorbene Verdiente.
+  cs: Dávka vosku za zemřelé vysloužilé [bratry].
+- typ: odstavec
+  de: |-
+    8. Preterea dum aliquis nostrum aut confratrum nostrorum predictorum deservitorum viam universe carnis est ingressus, illi infra anniversarium suum dabuntur duodecim talenta cere supradicte.
+  cs: |-
+    8. Kromě toho, když se některý z nás nebo z našich řečených vysloužilých spolubratří vydá cestou všeho těla, dá se mu do jeho výročí dvanáct liber výše řečeného vosku.
+- typ: odstavec
+  de: §§ 9—12 entsprechen n. 391 §§ 4—7.
+  cs: §§ 9–12 odpovídají č. 391 §§ 4–7.
+- typ: odstavec
+  de: Bruderrecht zum Wollengewandschnitt erforderlich.
+  cs: Ke stříhání vlněného sukna je třeba bratrského práva.
+- typ: odstavec
+  de: 13. Item statuimus, quod nullus stans inter cubicula debet pannos laneos emere et vendere aut manu sua scindereᶜ, nisi
+  cs: 13. Rovněž ustanovujeme, že nikdo, kdo stojí pod kramy {cubicula}, nemá kupovat a prodávat vlněná sukna {pannos laneos} ani je vlastní rukou stříhatᶜ, leda by
+- typ: odstavec
+  de: a) Vorl. dari.
+  cs: 'a) Předloha: dari.'
+- typ: odstavec
+  de: b) Vorl. sextararium.
+  cs: 'b) Předloha: sextararium.'
+- typ: odstavec
+  de: c) Vorl. scidere.
+  cs: 'c) Předloha: scidere.'
+- typ: odstavec
+  de: ¹ Kuchen.
+  cs: ¹ Koláče.
+poznamky:
+- n: 1
+  text: Sextarius (něm. Sester) – dutá míra na víno, díl ámu (Ohm). Deserviti = bratři, kteří již úřad mistra nebo vymahače vykonali („vysloužilí“).
+- n: 2
+  text: Gemoyse (Gemüse) – v dobovém smyslu kašovitý pokrm ze zeleniny, luštěnin nebo obilí, podávaný jako samostatný chod.

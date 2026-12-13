@@ -1,0 +1,73 @@
+id: '576'
+list: '576'
+strana: verso
+sken: 583
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Seidfärber.
+  cs: |-
+    Barvíři hedvábí (Seidfärber) – dodatky.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    649 A. 1465 Mai 23. Kölner Kurfürst Robert an Stadt Köln¹.
+  cs: |-
+    649 A. 23. května 1465. Kolínský kurfiřt Robert městu Kolínu¹.
+- typ: odstavec
+  de: |-
+    Verwendet sich für seinen Untertan Johann van Lymbergh zu Bonn. Dieser habe von dem Kölner Bürger Rychart siedenverver noch verdienten Lohn zu fordern, könne ihn aber wegen Armut nicht gerichtlich einklagen. Der Rat möge Richard zur gutwilligen Befriedigung des seiner vielen Kinder wegen bedürftigen Klägers anhalten.
+  cs: |-
+    Přimlouvá se za svého poddaného Johanna van Lymbergh v Bonnu. Ten má prý od kolínského měšťana Rycharta, barvíře hedvábí {siedenverver}, ještě pohledávat zasloužený plat, nemůže ho však pro chudobu vymáhat soudně. Rada ať Richarda přiměje, aby žalobce, který je pro své mnohé děti v nouzi, po dobrém uspokojil.
+- typ: odstavec
+  de: |-
+    Dat. Briefe, Papier, Siegelreste.
+  cs: |-
+    Dat. Briefe, papír, zbytky pečeti.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Seidweberinnen (Seidmacherinnen).
+  cs: |-
+    Hedvábnice (Seidweberinnen, Seidmacherinnen) – dodatky.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    660 A. 1487 März 4.² Johann Westfelynck³ verteidigt sich gegen die Anklage des Seidamts, minderwertige Seide als Kölner Währung und Kaufmannsgut verkauft zu haben.
+  cs: |-
+    660 A. 4. března 1487.² Johann Westfelynck³ se hájí proti obžalobě cechu hedvábnic {Seidamt}, že prodával méněcenné hedvábí jako zboží kolínské jakosti {Kölner Währung}[^1] a kupecké zboží.
+- typ: odstavec
+  de: |-
+    Adresse an den Kölner Rat.
+  cs: |-
+    Adresa: kolínské radě.
+- typ: odstavec
+  de: |-
+    Eirsame, vursichtige, wijse, gn. l. herren! So die meistere ind meistersen des sideamptz u. gn. durch unwairaftich anbrengen Heynrichs Furstenbergs, Peter Lutzenkirchen ind Heynrichs van Wickroede irs amptz genoesen over mich geschreven haint, wie mich dieselven diesen lesten Berger mart zo Bergen mit hundert ind 60 ℔ unverpreichferdiger siden, die gein koufmansgoit geweist ind doch van mir vur coelsche werunge ind koufmansgoit verkouft sin seulde, gefunden seulden haven etc.; darup mich u. gn. geschickde frunde as mit namen die ersamen her Goedart vanme Wasserfass rentmeister, Tilman Overbach ind Pauwels Segener besant gehadt haint ind sulchen clageschrift vur doin liesen; darup ich in muntlich geantwort ind gesacht hain, wae sich sulche clageschrift wair befunde, seulden mich u. gn. asdan sunder gnaide an lijve ind gude straifen, ind ouch mit gesacht, ich hedde dat goit
+  cs: |-
+    Ctihodní, prozíraví, moudří, milostiví, milí páni! Mistři a mistrové {meistere ind meistersen} cechu hedvábnic {sideamptz} na nepravdivé udání Heynricha Furstenberga, Petera Lutzenkirchena a Heynricha van Wickroede, svých druhů z cechu, napsali Vašim Milostem o mně, že mě titíž na posledním bergenském trhu {Berger mart} v Bergenu[^2] přistihli se sto šedesáti librami {℔} hedvábí {siden} nezpůsobilého k prodeji {unverpreichferdiger}[^3], které prý nebylo kupeckým zbožím {koufmansgoit}, a přesto jsem je prý prodal jako kolínskou jakost {coelsche werunge} a kupecké zboží atd.; načež mě vyslaní přátelé Vašich Milostí, jmenovitě ctihodní pan Goedart vanme Wasserfass, rentmistr, Tilman Overbach a Pauwels Segener, předvolali a dali mi tu žalobu přečíst; načež jsem jim ústně odpověděl a řekl, že ukáže-li se ta žaloba pravdivou, ať mě Vaše Milosti potrestají bez milosti na hrdle i statku, a řekl jsem také, že jsem to zboží
+- typ: odstavec
+  de: |-
+    ¹ Von 1465 Aug. 25 liegt ein Schreiben des Herzogs und der Herzogin von Jülich und Berg an den Rat vor. Darnach beklagt sich der herzogliche Untertan Jacob Molner über seinen Bruder Richard Seidenfärber, der ihm sein Erbe im Lande Jülich abgekauft, aber nicht bezahlt habe.
+  cs: |-
+    ¹ Z 25. srpna 1465 se dochoval dopis vévody a vévodkyně z Jülichu a Bergu radě. Podle něho si vévodský poddaný Jacob Molner stěžuje na svého bratra Richarda, barvíře hedvábí, který od něho koupil jeho dědictví v zemi jülišské, ale nezaplatil ho.
+- typ: odstavec
+  de: |-
+    ² Vom 3. Febr. 1487 liegt schon ein kürzeres, im gleichen Sinne gehaltenes Schreiben des Johan Johans Westfelyncks son an den Rat vor. Der Sohn beteuert die Unschuld des Vaters, erbietet sich für ihn in den Turm zu gehen. Der Petent beruft sich darauf, dass er Untertan des Pfalzgrafen sei.
+  cs: |-
+    ² Z 3. února 1487 se dochoval již kratší dopis téhož smyslu, který radě poslal Johan, syn Johana Westfelyncka (Johan Johans Westfelyncks son). Syn ujišťuje o otcově nevině a nabízí se, že za něho půjde do věže. Žadatel se dovolává toho, že je poddaným falckraběte.
+- typ: odstavec
+  de: |-
+    ³ Kölner Hansekaufmann, auf der Gaffel Windeck als Nichtgesellschafter (Beigeschworener) vereidet.
+  cs: |-
+    ³ Kolínský hanzovní kupec, který složil přísahu u gaffelu Windeck jako nečlen společnosti (přísežný {Beigeschworener}).
+poznamky:
+- n: 1
+  text: 'Währung (kolínsky „werunge“) zde neznamená měnu, ale předepsanou jakost zboží: hedvábí „kolínské jakosti“ bylo zboží ohledané a schválené podle kolínských cechovních předpisů.'
+- n: 2
+  text: 'Patrně Bergen op Zoom v Brabantsku, jehož výroční trhy (veletrhy) kolínští kupci pravidelně navštěvovali.'
+- n: 3
+  text: 'Kolínské „unverpreichferdiger“ (doslova asi „nehotové k prodeji / k předvedení“) – význam odvozen z kontextu: hedvábí, které neodpovídalo předpisům pro kupecké zboží.'

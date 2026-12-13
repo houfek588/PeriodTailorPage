@@ -1,0 +1,77 @@
+id: '202'
+list: '202'
+strana: verso
+sken: 209
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Gegen Tuchhandel d. Hallmeister, Tuchmesser u. Makler.
+  cs: Proti obchodu se suknem ze strany správců haly, měřičů a dohodců.
+- typ: odstavec
+  de: |-
+    7¹. Vort so en sall der hallmeister up der hallen, strichere noch underkeufer, of wie si sint, die aldae geswoeren sint, up den hallen gein gewant gelden noch verkoufen noch niemant van iren wegen up iren eit, mere dan ire noittruft zo slissen an iren lif und zo irme gesinde. Ouch en sall der hallmeister noch stricherᵃ niemant draengen umb geinreleikunne gave of genoss, uisgenoemen underkouf. Ouch en suillen hallmeister, stricher noch underkeufer up der hallen gein wirde sin noch sich underwinden, iemantz vremders sine doiche zo verkoufen, sonder argelist.
+  cs: |-
+    7¹. Dále správce haly {hallmeister} na hale, měřiči {strichere} ani dohodci {underkeufer}, nebo kdokoli z těch, kdo jsou tam přísežní, nemají na svou přísahu v halách kupovat ani prodávat žádné sukno {gewant}, ani nikdo jiný jejich jménem, nad to, co sami potřebují k obnošení na vlastním těle a pro svou čeleď. Také správce haly ani měřičᵃ nemá nikoho nutit k žádnému daru ani prospěchu, kromě dohodného {underkouf}. Také správci haly, měřiči ani dohodci na hale nemají být hostinskými ani se podjímat prodeje sukna kohokoli cizího, a to bez lsti.[^1]
+- typ: odstavec
+  de: Handelsbeschränkung für Fremde.
+  cs: Omezení obchodu pro cizince.
+- typ: odstavec
+  de: |-
+    8. Vort wat gewantz ein gast binnen Coelne gilt, des en sall hei binnen Coelne niet weder verkoufen. Und wilch gast dairweder dede, der gilt ....ᵇ ein veirdel des gewantz verloeren hain. Und die boissen sullen vallen half der rentkameren ind half den richteren zerzit.
+  cs: |-
+    8. Dále, jaké sukno host {gast} v Kolíně koupí, to nemá v Kolíně znovu prodávat. A který host by proti tomu jednal, ten platí ….ᵇ [a] má propadnout čtvrtinu sukna. A pokuty mají připadnout napůl rentovní komoře {rentkameren} a napůl tehdejším rychtářům.
+- typ: odstavec
+  de: Verbot d. Tuchhandels für Tuchglätter und Tuchscherer.
+  cs: Zákaz obchodu se suknem pro hladiče a postřihače sukna.
+- typ: odstavec
+  de: |-
+    9². Vort en sall gein slichter noch doichscherer, die dat gewant pleint zo bereiden, koufman sin van gewande hei noch niemant van sinen weigen up den eit noch in sime huise geine koufmanschaft driven noch laissen driven van vremden gewande noch dairup geinen gotzpennink neimen noch laissen geven, dat up dat koufhuis gehoirt. Asducke hei dat deit, so gilt hei eichtzein m. zo boessen. Ouch en sall hei gein gewant in siure parschen halden, dat zo Coelne niet gemacht en ist, langer dan 14 daige. Asmanchen dach hei dat langer verhelt, so gilt hei vunf m. zo boessen.
+  cs: |-
+    9². Dále žádný hladič {slichter} ani postřihač sukna {doichscherer}, kteří sukno obvykle upravují, nemá být kupcem se suknem, ani on sám, ani nikdo jeho jménem, na přísahu, ani ve svém domě provozovat nebo dávat provozovat žádný obchod s cizím suknem, které patří do kupeckého domu {koufhuis}, ani na ně přijímat nebo nechat dávat boží peník {gotzpennink}. Kolikrát to udělá, zaplatí osmnáct marek {m.} pokuty. Také nemá ve svém lisu {parschen} držet sukno, které nebylo vyrobeno v Kolíně, déle než 14 dní. Za každý den, o který je zadrží déle, zaplatí pět marek pokuty.[^2]
+- typ: odstavec
+  de: Gegen Wiederverkauf in Köln.
+  cs: Proti dalšímu prodeji v Kolíně.
+- typ: odstavec
+  de: |-
+    10³. Item werᶜ gewant gilt binnen der stat Coelne up der hallen of anders, der en sall dat gewant durch sichselfs noch niemant anders van sinen wegen up der hallen noch nirgent binnen Coelne weder verkoufen heimlich noch offenbair, want dat meikoufᵈ ist; dat hei ouch also bi sime eide in des hallmeisters hant tasten, begrifen sall. Doch mach hei sulche doicher wael buissen Coelne zo marte woeren und verkoufen, sonder argelist. Wer dairweder dede und daemit befunden wurde, der gilt echtzein m. zo boessen, soducke dat geschege.
+  cs: |-
+    10³. Rovněž kdo koupí sukno ve městě Kolíně na hale nebo jinde, nemá to sukno sám ani nikdo jiný jeho jménem znovu prodávat na hale ani nikde v Kolíně, tajně ani veřejně, neboť to je podvodný obchod {meikouf}; to má také slíbit na svou přísahu podáním ruky do ruky správce haly. Smí však taková sukna bez lsti vozit na trh mimo Kolín a tam je prodávat. Kdo by proti tomu jednal a byl při tom přistižen, zaplatí pokaždé, když se to stane, osmnáct marek pokuty.
+- typ: odstavec
+  de: Gewandschneider dürfen nur in ihren Häusern oder Läden verkaufen.
+  cs: Kupci se suknem smějí prodávat jen ve svých domech nebo krámech.
+- typ: odstavec
+  de: |-
+    11. Item wer den gewantsnit hait, der sall sin doicher, die hei up der hallen of anderswae gegoulden hedde, niergent anders dan binnen Coelne dan in sime huise of gadom, dat hei bewoent, veil haeven noch verkoufen und die up der straissen durch sichselfs noch niemans anders van sinen wegen niet weil dragen noch laissen draegen in geinicher wise. Unde (wurde) van iemant dairwedergedain, it were der gewantsnider selfs of iemant anders, der gilt 18 m. zo boissen, soducke dat geschege.
+  cs: |-
+    11. Rovněž kdo má právo prodeje sukna na loket {gewantsnit}, nemá svá sukna, která by koupil na hale nebo jinde, v Kolíně nikde jinde vystavovat k prodeji ani prodávat než ve svém domě nebo krámě {gadom}, který obývá, a nemá je nijak nosit po ulici na prodej, ani sám, ani skrze někoho jiného jeho jménem. A kdyby někdo proti tomu jednal, ať by to byl sám kupec se suknem {gewantsnider}, nebo kdokoli jiný, zaplatí pokaždé, když se to stane, 18 marek pokuty.
+- typ: odstavec
+  de: a) Vorl. slichter, wohl für stricher verschrieben.
+  cs: a) Předloha má slichter, zřejmě chybně napsáno místo stricher.
+- typ: odstavec
+  de: |-
+    b) Hier liegt ein Versehen des Abschreibers vor. Es war ausserdem offenbar eine Busse festgesetzt.
+  cs: |-
+    b) Zde jde o přehlédnutí opisovače. Kromě toho byla zřejmě stanovena [peněžitá] pokuta.
+- typ: odstavec
+  de: c) Vorl. vort statt wer.
+  cs: c) Předloha má vort místo wer.
+- typ: odstavec
+  de: d) Nebenform für meinkouf betrügerischer Handel.
+  cs: d) Vedlejší tvar k meinkouf, podvodný obchod.
+- typ: odstavec
+  de: ¹ Vgl. Stein II n. 51 I § 10.
+  cs: ¹ Srov. Stein II č. 51 I § 10.
+- typ: odstavec
+  de: ² Vgl. Stein II n. 51 I § 3.
+  cs: ² Srov. Stein II č. 51 I § 3.
+- typ: odstavec
+  de: ³ Vgl. ebd. § 4.
+  cs: ³ Srov. tamtéž § 4.
+poznamky:
+- n: 1
+  text: |-
+    Dohodné (underkouf) je poplatek, který náležel přísežnému zprostředkovateli obchodu (dohodci, underkeufer, Unterkäufer) za uzavření koupě.
+- n: 2
+  text: |-
+    Boží peník (gotzpennink, Gottespfennig) byl drobný závdavek, jímž se stvrzovala uzavřená koupě (obvykle připadal na zbožné účely). Lis (parsche) je soukenický lis, v němž se hotové sukno lisovalo a uhlazovalo.

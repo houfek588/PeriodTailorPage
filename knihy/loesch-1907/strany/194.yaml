@@ -1,0 +1,73 @@
+id: '194'
+list: '194'
+strana: verso
+sken: 201
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: IX. 1430. Dit is, sowat man z'esse sal geifen, als man deintᵃ.
+  cs: IX. 1430. Toto je, co se má dávat k jídlu, když se slouží {deint}ᵃ.
+- typ: odstavec
+  de: |-
+    In dem jaire, doe man schref dusent IIIIᶜ ind drissich, doe wart verdragen oevermits die bruedere inme dienste, der zo Koevelshoven¹ geschach, dat man vurbass z'essen geven sal alsus:
+  cs: |-
+    Roku, kdy se psalo tisíc IIIIᶜ a třicet, se bratři {bruedere} při službě {dienste}, která se konala v Koevelshovenu¹, usnesli, že se napříště má dávat k jídlu takto:
+- typ: odstavec
+  de: Vorgerichte.
+  cs: Předkrmy.
+- typ: odstavec
+  de: |-
+    1. Zom eirsten eine guede schinke, zonge ind gesalsen fleisch up die anrichte.
+  cs: |-
+    1. Zaprvé dobrou šunku, jazyk a nasolené maso na kredenc {anrichte}.
+- typ: odstavec
+  de: Speisenfolge bei Tafel.
+  cs: Pořadí jídel u stolu.
+- typ: odstavec
+  de: |-
+    2. Vort ein moisse ind schinke darbi ind tuschen zweine einen gueden gesaeden capuin waile mit gueder . . . . . .ᵇ. Vort zom anderen gerichte mallichem sinen rijsbrij ind tuschen zweine ein gevolt ind ein ungevolt guede, schoine gebraeden hoenre mit ungis darbij ind zweine fladen darbi wale mit zuicker beschaeden, vort oiffez, dat zijdich is vur ind nae, ind ouch den besten wijn.
+  cs: |-
+    2. Dále kaši {moisse} a k ní šunku a vždy na dva dobrého vařeného kapouna, dobře s dobrou . . . . . .ᵇ. Dále jako druhý chod každému jeho rýžovou kaši a vždy na dva jednu nadívanou a jednu nenadívanou dobrou, pěkně upečenou slepici s omáčkou {ungis}[^1] a k tomu dvě placky {fladen} dobře posypané cukrem, dále ovoce {oiffez}, jaké je v sezóně, před jídlem i po něm, a také nejlepší víno.
+- typ: odstavec
+  de: Sendung von Speisen an Abwesende.
+  cs: Posílání jídel nepřítomným.
+- typ: odstavec
+  de: |-
+    3. Vort weir't sache, dat einich brueder van uns uslendich of as krank were, dat he zom essen, as man diende, niet koemen en kunde, so moegen desᶜ neisten aldae gesinnen zwei gebraeden hoenre ind darzoe eine flesche gueds wijns. Ind des en sal man sich asdan niet weigeren, in zo geven.
+  cs: |-
+    3. Dále kdyby se stalo, že by některý bratr z nás byl mimo zemi nebo tak nemocen, že by nemohl přijít k jídlu, když se slouží, mohou jehoᶜ nejbližší tam požádat o dvě pečené slepice a k tomu láhev dobrého vína. A pak se nemá odmítat jim to dát.
+- typ: odstavec
+  de: Ebd. f. 24'.
+  cs: Tamtéž f. 24'.
+- typ: nadpis
+  uroven: 3
+  de: X. 1443. We man einen nuwen broder sal keisenᵈ.
+  cs: X. 1443. Jak se má volit nový bratrᵈ.
+- typ: odstavec
+  de: |-
+    In deme jaire, do man schreif duissent vierhundert driindvierzich, do wart verdragen oevermitz die broedere inme dienste, der in huisse ind woningen Diederichs van Schijderich an der Guldenwaigen geschach:
+  cs: |-
+    Roku, kdy se psalo tisíc čtyři sta čtyřicet tři, se bratři při službě, která se konala v domě a obydlí Diedericha van Schijderich „an der Guldenwaigen“, usnesli:
+- typ: odstavec
+  de: |-
+    Sowanne einich van unsen verdienden broderen aflijvich worden is, ind man die broderschaf verkoͤfen sall, hait dan der dode broder einchen son, der unser broderschaf begert ind den broederen beqweme were, der sall sij haven vur vierzich rijnsche gl., vunf s. ind dri m. vur den gl., ja asverre hei irre gesint vur dem dienste of iemant van sinen wegen of vur in. Ind lies der dode broder einchen son, der unser broderschaft niet en weulde gelden, in maissen wie vurs. steit, hette der dode broder dan einchen broder, der unser broderschaf begerde vur vierzig rijnsche gl., dem sall man sij laissen, in maissen wie vurs. steit. Ind were der me dan ein des doden broder, die soilen darum lossen; weme sij dan also velt, der sall sij dan halden.
+  cs: |-
+    Kdykoli některý z našich vysloužilých bratří {verdienden broderen} zemře a bratrstvo {broderschaf} se má prodat, má-li zemřelý bratr syna, který o naše bratrstvo žádá a byl by bratřím vhod, ten je má mít za čtyřicet rýnských zlatých {rijnsche gl.}, počítaje tři marky a pět šilinků za zlatý, ovšem jen pokud o ně před službou požádá on sám nebo někdo jeho jménem či za něj. A zanechal-li zemřelý bratr syna, který by naše bratrstvo nechtěl koupit tak, jak je výše řečeno, a měl-li zemřelý bratr bratra, který by o naše bratrstvo žádal za čtyřicet rýnských zlatých, tomu se má ponechat, tak jak je výše řečeno. A bylo-li by bratrů zemřelého více než jeden, mají o ně losovat; komu pak takto připadne, ten si je má ponechat.
+- typ: odstavec
+  de: |-
+    Ind were sache, dat des doden broder ouch unser broderschaft niet en weulde, in maissen wie vurs. steit, gelden, were dan sache, dat dan einch ander verdient broder in dieser broderschaft
+  cs: |-
+    A kdyby se stalo, že by ani bratr zemřelého naše bratrstvo nechtěl koupit tak, jak je výše řečeno, a kdyby se pak stalo, že by nějaký jiný vysloužilý bratr v tomto bratrstvu
+- typ: odstavec
+  de: |-
+    a) Die Überschrift ist von derselben Hand wie die von Beschluss VIII. b) Hier sind etwa 4 Wörter ausradiert und mit anderer Tinte an die Stelle geschrieben: zuckereien waile bereit. c) Vorl.: der d) Die Ueberschrift ist von derselben Hand wie die von Beschluss V.
+  cs: |-
+    a) Nadpis je psán toutéž rukou jako nadpis usnesení VIII. b) Zde jsou vyškrábána asi 4 slova a jiným inkoustem je na jejich místo napsáno: zuckereien waile bereit [dobře připravenými cukrovinkami]. c) V předloze: der d) Nadpis je psán toutéž rukou jako nadpis usnesení V.
+- typ: odstavec
+  de: ¹ Haus in Köln.
+  cs: ¹ Dům v Kolíně.
+poznamky:
+- n: 1
+  text: 'Ungis – význam nejistý; patrně omáčka nebo přísada k pečené drůbeži. „Gevolt“ = nadívaný (gefüllt), „ungevolt“ = nenadívaný. Oiffez = ovoce (Obst), „dat zijdich is“ = které je právě v sezóně.'

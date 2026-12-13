@@ -1,0 +1,55 @@
+id: '393'
+list: '393'
+strana: recto
+sken: 400
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    hette, as sich dat gebuirt, hulpe neien, snijden of maichen of den meisteren of broideren niet gehoirsam en were, as sich dat nae luide des amptzbriefs gebuirde, daemit sal man't ouch halden as mit den kemerlingen, gelijche vurs. steit, sunder argelist.
+  cs: |-
+    jak se sluší, pomáhal šít {neien}, stříhat {snijden} nebo dělat [šaty], anebo by nebyl mistrům či bratrům poslušný, jak by se podle znění cechovní listiny slušelo, s tím se má naložit stejně jako s komorníky {kemerlingen}, jak je výše řečeno, bez lsti.
+- typ: odstavec
+  de: |-
+    Beheltnisse desem vurg. amptzbrief, dardurchᵃ dit transfix gestochen is, in allen stucken ind punten, daeinne begriffen, sijnre vollenkomenlicher moige ind macht ind uns ouch hernaemails der macht, alle vurg. punten zo lengen ind zo kurten, af- ind zozodoin, as uns dat dunkt redelich ind voiglich, sunder argelist. Oirkunde unser stede ingesegel ad causas, an desen brief gehangen in den jairen unss herren duisent vierhundert sessindvierzich des vrijdachs niest dages nae unser vrouwen daige nativitatis.
+  cs: |-
+    S výhradou, že výše řečená cechovní listina {amptzbrief}, jíž je tento transfix proťatᵃ, zůstává ve všech kusech a článcích v ní obsažených v plné moci a platnosti, a s výhradou i pro nás, že máme i nadále moc všechny výše řečené články rozšířit a zkrátit, ubrat a přidat, jak se nám bude zdát rozumné a vhodné, bez lsti. Na svědectví toho je k tomuto listu přivěšena pečeť našeho města pro soudní věci {ingesegel ad causas}, léta Páně tisícího čtyřstého čtyřicátého šestého, v pátek, nejbližší den po svátku Narození Panny Marie.
+- typ: odstavec
+  de: |-
+    Mit dem Amtsbrief v. 1443 Febr. 1 (n. 58) gerichtlich transsumiert 1587 Juni 14. H. U. A., noch nicht numeriert. Die alte Schreibweise ist möglichst wiederhergestellt worden.
+  cs: |-
+    Spolu s cechovní listinou z 1. února 1443 (č. 58) soudně transsumováno 14. června 1587. H. U. A., dosud nečíslováno. Starý pravopis byl podle možností obnoven.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    621. 1448 Mai 3. Echtzeugnis seitens des Rates für Peter Driess schroeder van der Alderkirchen, dass er echte, dudisk unde niemandes eigen und ehelich geboren sei und einen tadellosen Ruf geniesse. Ausgestellt für Bürgermeister und Rat zu Hamburg und das dortige Schröderamt.
+  cs: |-
+    621. 3. května 1448. Osvědčení rady o manželském původu pro Petera Driesse, krejčího {schroeder} z Alderkirchen, že je echte, dudisk unde niemandes eigen [manželského rodu, Němec a nikomu nepoddaný][^1] a z manželského lože zrozen a těší se bezúhonné pověsti. Vydáno pro purkmistra a radu v Hamburku a tamní cech krejčích {Schröderamt}.
+- typ: odstavec
+  de: |-
+    Brb. XIX f. 24.
+  cs: |-
+    Brb. XIX f. 24.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    622. 1465 März 17. Schroederampt. Der Rat vermittelt zwischen Verdienten und Unverdienten dahin, dass letztere durch eine Kommission bei der Rechnungslegung der Amtsmeister vertreten sind.
+  cs: |-
+    622. 17. března 1465. Cech krejčích {Schroederampt}. Rada zprostředkovává mezi „vysloužilými“ a „nevysloužilými“ tak, že ti druzí budou při skládání účtů cechmistrů zastoupeni komisí.
+- typ: odstavec
+  de: |-
+    As etliche zweidracht tuschen den meisteren ind den verdienden des schroederamptz an eine ind den unverdienden desselven amptz an die ander sijden, antreffende dat huisgelt, entstanden was, deshalven unse herren v. r., umb vreden ind eindracht tuschen dem ampt zo maichen ind die zweidracht voeglichen hienzoleigen, ire treffliche vrunde up die gaffel zo den meisteren ind broederen vurs. geschickt hadden: so haint dieselven geschickde vrunde tuschen in soverre gesprochen ind gedadingt mit beider partijen wist ind willen in deser voegen, dat, wanne die meistere des amptz zo allen halven jaren ire rechenschaft doent, as gewoenlich is, so soelen die unverdiende des amptz under sich dabij kiesen ind schicken sess eirbere manne zo allen halven jaren, wilche sess manne die meistere zo sich heischen ind in iren bijwesen die rechenschaft doin ind sliessen soelen.
+  cs: |-
+    Jelikož vznikl jakýsi svár mezi mistry a vysloužilými {verdienden}[^2] cechu krejčích na jedné straně a nevysloužilými {unverdienden} téhož cechu na straně druhé ohledně domovného {huisgelt}, a naši páni z rady proto, aby v cechu zjednali mír a svornost a svár vhodně urovnali, vyslali své vážené přátele na gaffel {gaffel} k výše řečeným mistrům a bratrům: ti vyslaní přátelé mezi nimi s vědomím a vůlí obou stran jednali a dohodli se takto: když mistři cechu každého půl roku skládají účty, jak je zvykem, mají nevysloužilí členové cechu ze svého středu každého půl roku zvolit a k tomu vyslat šest ctihodných mužů; těchto šest mužů si mistři mají přizvat a v jejich přítomnosti účty složit a uzavřít.
+- typ: odstavec
+  de: |-
+    a) Vorl. der durch.
+  cs: |-
+    a) Předloha: der durch.
+poznamky:
+- n: 1
+  text: Dolnoněmecká formule hanzovních měst „echt, dudesch unde nemandes eghen“ – z manželského lože, německého (nikoli slovanského, wendského) původu a osobně svobodný (nikomu nepoddaný); hamburský cech krejčích ji vyžadoval od nově přijímaných členů.
+- n: 2
+  text: „Verdiende“ (vysloužilí) – členové cechu, kteří už zastávali úřad cechmistra (úřad si „vysloužili“), na rozdíl od „unverdiende“ (nevysloužilých), kteří jím ještě nebyli; vysloužilí tvořili užší vedení cechu.

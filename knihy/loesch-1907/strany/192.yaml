@@ -1,0 +1,81 @@
+id: '192'
+list: '192'
+strana: verso
+sken: 199
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - §§ 1—6 entsprechen I §§ 1—6.
+  - §§ 7—14ᵃ entsprechen II §§ 1—8.
+  - §§ 15—17 entsprechen III §§ 1—3
+  cs:
+  - §§ 1–6 odpovídají I §§ 1–6.
+  - §§ 7–14ᵃ odpovídají II §§ 1–8.
+  - §§ 15–17 odpovídají III §§ 1–3
+- typ: odstavec
+  de: Ebd. ff. 23—24'.
+  cs: Tamtéž fol. 23–24'.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    V. (1404—1421¹.) Bruderschaftsbeschluss über die Kuchen, die die Meister zu liefern haben, und über den Lohn des Boten.
+  cs: |-
+    V. (1404–1421¹.) Usnesení bratrstva o koláčích, které mají dodávat mistři, a o mzdě posla.
+- typ: nadpis
+  uroven: 3
+  de: §§ 1—3 Wan den kochenᵇ.
+  cs: §§ 1–3 O koláčíchᵇ.
+- typ: odstavec
+  de: Zahl und Güte der Kuchen. Verdingung derselben.
+  cs: Počet a jakost koláčů. Zadání jejich pečení.
+- typ: odstavec
+  de: |-
+    1. Vort so hain wir verdragen, dat die zwene meister, die des jairs denent, backen moegen 300 koegen boven de koegen, de den broderen zo ieren rechten provenden gehorent, ind niet me bi eirme eide. Ind soelen ouch de koigen alle gelige goit backen us geligem, goidem kruide ind hoinge ind anderre gereitschaf ind soelen ouch de koegen niemanne verdingen zo backen. Ind were dan, dat unser broeder einich backen wolde, deme moichten de zwene vurg. meistere dingen, de koegen zo backen, sowe heiboeven geschreven steit.
+  cs: |-
+    1. Dále jsme se usnesli, že ti dva mistři {meister}, kteří v tom roce slouží, smějí dát napéci 300 koláčů {koegen} nad ty koláče, které náležejí bratřím {broderen} jako jejich řádný podíl {provenden}, a ne více, při své přísaze. A mají také všechny koláče péci stejně dobré ze stejně dobrého koření, medu a jiných přísad a nemají také pečení koláčů nikomu zadávat {verdingen}. Kdyby však některý z našich bratří chtěl péci, tomu mohou oba výše řečení mistři pečení koláčů zadat, jak je výše psáno.
+- typ: odstavec
+  de: Zeit des Backens. Probekuchen.
+  cs: Doba pečení. Koláče na ochutnání.
+- typ: odstavec
+  de: |-
+    2. Vort soelen de zwene meistere de koigen doin backen echt dage vur kirsnacht aif ee, asverre as si dat bestellen moegen mit deme, de in de kogen machen sal², ind solen ouch van der eirster beekden senden den zwen schrijnmeisteren zerzijt zwene korkoichen. Ind de schrijnmeistere solen des neisten dags umbe vesperzijt den broderen gemeinlich ein gebott mit eirme boeden doin geven in irre eins huis zo den korkoegen, dan man dan eder broder, de dan darkoimpt, ein stuck geven sal, de koegen zo proeven, we si in bevallen. Ind de schrinmeistere solen dan den broderen goiden win ind kese ind broit laissen hoelen, asvijl si des zidich dunkt, us deme schrijne.
+  cs: |-
+    2. Dále mají oba mistři dát koláče upéci osm dní před Štědrým večerem {kirsnacht} nebo dříve, pokud to mohou zařídit s tím, kdo jim má koláče dělat², a mají také z první várky {beekden} poslat oběma správcům pokladnice {schrijnmeisteren} včas dva koláče na ochutnání {korkoichen}. A správci pokladnice mají příštího dne kolem nešpor dát po svém poslovi {boeden} všechny bratry obeslat do domu jednoho z nich ke koláčům na ochutnání, kde se pak každému bratrovi, který přijde, má dát kousek, aby koláče ochutnal, jak mu chutnají. A správci pokladnice mají pak bratřím dát z pokladnice {schrijne} přinést dobré víno, sýr a chléb, kolik se jim bude zdát vhodné.
+- typ: odstavec
+  de: Besichtigung des Materials. Versendung der Kuchen.
+  cs: Prohlídka surovin. Rozesílání koláčů.
+- typ: odstavec
+  de: |-
+    3. Ouch soelen de schrijmeistere zerzijt mit darbi gain mit³ deme, der de koegen dan machen sal, it sij Rutger aif ein ander⁴, alle kruit ind hoinig ind meil zo den koegen gehorende zo besein, alsodat it allit gelige goit si, ind alle koegen us geligen, goiden deichen zo bevelen deme, der de kogen machen⁵ sal, up sinen eit⁶, gelige goit zo machen.
+  cs: |-
+    3. Také mají správci pokladnice {schrijmeistere} včas jít spolu s³ tím, kdo bude koláče dělat, ať je to Rutger nebo jiný⁴, prohlédnout všechno koření, med a mouku, co ke koláčům patří, aby to vše bylo stejně dobré, a tomu, kdo bude koláče dělat⁵, uložit při jeho přísaze⁶, aby všechny koláče udělal ze stejně dobrého těsta {deichen} a stejně dobré.
+- typ: odstavec
+  de: |-
+    a) Davon sind §§ 7—10 durchgestrichen, darunter steht: Dit gehurt nit in den eit, der deint. Hand 15. Jahrhd. b) Die Überschrift ist von einer anderen, etwas späteren Hand.
+  cs: |-
+    a) Z toho jsou §§ 7–10 přeškrtnuty, pod nimi stojí: Dit gehurt nit in den eit, der deint [To nepatří do přísahy toho, kdo slouží]. Ruka 15. století. b) Nadpis je psán jinou, o něco pozdější rukou.
+- typ: odstavec
+  de: ¹ Datiert nach der Stellung im Buche. V ist von anderer Hand als die vorausgehende Satzung IV.
+  cs: ¹ Datováno podle místa v knize. V je psáno jinou rukou než předcházející ustanovení IV.
+- typ: odstavec
+  de: |-
+    ² Der Anfang bis hierher lautet in XI: Vort sal man die koichen backen vur kirsmissen, sobalde man dat gadom maicht ind den geswoiren becker gehaven mach.
+  cs: |-
+    ² Začátek až sem zní v XI: Vort sal man die koichen backen vur kirsmissen, sobalde man dat gadom maicht ind den geswoiren becker gehaven mach [Dále se mají koláče péci před Vánocemi, jakmile se připraví krám a lze mít přísežného pekaře].
+- typ: odstavec
+  de: '³ Statt d. Worte d. g. m. steht in XI: dem, der dient, ind.'
+  cs: '³ Místo slov d. g. m. stojí v XI: dem, der dient, ind [s tím, kdo slouží, a].'
+- typ: odstavec
+  de: ⁴ In XI fehlen die Worte von it sij bis ander.
+  cs: ⁴ V XI chybějí slova od it sij po ander.
+- typ: odstavec
+  de: '⁵ XI schiebt ein: ind formieren.'
+  cs: '⁵ XI vkládá: ind formieren [a tvarovat].'
+- typ: odstavec
+  de: |-
+    ⁶ In XI fehlt der Schluss v. up sinen e. ab. Von anderer Hand des 15. Jahrhd. ist in XI hinzugefügt: deime de schrimister eine m. up den dach, as man de koichen maicht, geven soelen.
+  cs: |-
+    ⁶ V XI chybí závěr od up sinen e. Jinou rukou 15. století je v XI připsáno: deime de schrimister eine m. up den dach, as man de koichen maicht, geven soelen [jemuž mají správci pokladnice dát jednu marku v den, kdy se koláče dělají].
+poznamky: []

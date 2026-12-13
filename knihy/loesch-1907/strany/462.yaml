@@ -1,0 +1,46 @@
+id: '462'
+list: '462'
+strana: verso
+sken: 469
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: ain allen zwijvel u. g. rentkamer sere vurderlich sin sall. Ind bidden des eine gnedige troistantworde.
+  cs: i bez veškeré pochyby rentovní komoře {rentkamer} Vašich Milostí velmi prospěšné. A prosíme o milostivou útěšnou odpověď.
+- typ: odstavec
+  de: Der untere Rand, der jedenfalls die Unterschrift enthielt, ist weggeschnitten. Z. 183b Papierblatt.
+  cs: Dolní okraj, na němž byl nepochybně podpis, je odříznut. Z. 183b, papírový list.
+- typ: nadpis
+  uroven: 3
+  de: II. 1493 Aug. 14. Doichscherreampt noch zwene knechte boeven gewoinheit zo haven. Je 8 Wochen vor den 2 Frankfurter Messen darf jeder Tuchscherer 4 statt 2 Gesellen halten.
+  cs: II. 14. srpna 1493. Cech postřihačů sukna [smí] mít ještě dva tovaryše nad obvyklý počet. Vždy 8 týdnů před oběma frankfurtskými veletrhy smí každý postřihač sukna {Tuchscherer} držet 4 tovaryše místo 2.
+- typ: odstavec
+  de: |-
+    Wir burgermeister ind rait der steide Coelne doin kunt: Als wir den eirberen unsen lieven, getruwen mitburgeren meisteren ind broederen des doichscherreamptz binnen unser steide Coelne hiebevoir in irme amptzbrieve, den wir in zo hanthavongen irs gemeinen amptz ind zo nutz ind wailfart unser ganzer gemeinden verlent ind gegeven, under anderen gegunt ind zogelaissen hain, dat ein ieder meister irs amptz durch dat ganze jair niet me dan zwene meisterknechte ind daebi einen lerknecht ind darenboven geinen knecht nie halden mach, wie dan die clausel¹ desselven irs amptzbriefs sulchs vorder vermach:
+  cs: |-
+    My, purkmistři {burgermeister} a rada {rait} města Kolína, oznamujeme: Jakož jsme ctihodným, našim milým, věrným spoluměšťanům, mistrům a bratřím cechu postřihačů sukna {doichscherreamptz} v našem městě Kolíně, již dříve v jejich cechovní listině {amptzbrieve}, kterou jsme jim udělili a dali k ochraně jejich společného cechu a k užitku a blahu celé naší obce, mimo jiné přiznali a povolili, že každý mistr jejich cechu smí po celý rok držet nejvýše dva stárky {meisterknechte} a k tomu jednoho učně {lerknecht} a nad to nikdy žádného tovaryše, jak to blíže stanoví klauzule¹ téže jejich cechovní listiny:
+- typ: odstavec
+  de: |-
+    So hain wir zo furderem nutz ind wailfart desselven amptz, daebi datselve ampt an sinre narungen ind oevungen des de fruchtberlicher erwassen muge, ouch unser ganzer gemeinden zo guede denselven meisteren erlouft, gegunt ind zogelaissen, gunnen ind zolaissen, dat si ind ein ieder van in van nu vortan zo ewigen ziden vur iederre Franckforder missen nemlich herfst- ind vast-Franckforder missen acht wechen lank ind darachter niet lenger noch zwene meisterknechte, si karden² of schoeren, zo den vurg. iren meister- ind lerknechten halden ind bearbeiden mogen. Wilche acht wechen vur einer iederre herfstmissen vurs. angain sullent up unserlieverfrauwendach visitacionis ind uisgain up s. Johans dach decollacionis³; ind die andere acht wechen vur einer iederre vastmissen allezit acht wechen vur halffasten, dat is vur deme sondage letare Iherusalem, wederumb uisgain ind enden sullent. Ind somannichen dach ieder meister einichen knecht oder jungen darover hielte heimlich oder offenbair, des man kuntlich gewar wurde, in somanniche 10 m. boissen sall derselve meister ervallen sin, half unsen herren v. r. ind die andere helfte den amptzmeisteren unlieslich zo bezailen, allet ain geveirde ind argelist.
+  cs: |-
+    Tedy jsme k dalšímu užitku a blahu téhož cechu, aby tentýž cech ve své obživě a v provozu řemesla tím hojněji vzkvétal, a také k dobru celé naší obce týmž mistrům dovolili, přiznali a povolili, a přiznáváme a povolujeme, že oni a každý z nich smí odnynějška na věčné časy před každým frankfurtským veletrhem {missen}, totiž před podzimním a postním frankfurtským veletrhem, po osm týdnů a potom už ne déle držet a zaměstnávat ještě dva stárky, ať počesávají {karden}² nebo stříhají, navíc ke svým výše řečeným stárkům a učňům. Těchto osm týdnů před každým výše řečeným podzimním veletrhem má začínat na den Navštívení Panny Marie a končit na den Stětí sv. Jana³; a druhých osm týdnů před každým postním veletrhem, vždy osm týdnů před Středopostím, má opět uplynout a skončit před nedělí Laetare Jerusalem. A kolik dní by kterýkoli mistr nad to držel nějakého tovaryše nebo učně {jungen}, tajně nebo veřejně, a prokazatelně by se to zjistilo, tolikrát propadne tentýž mistr pokutě {boissen} 10 marek, splatné bez prominutí, polovinu našim pánům z rady a druhou polovinu cechmistrům {amptzmeisteren}, to vše bez lsti a úskoku.
+- typ: odstavec
+  de: Ind des zo urkunde der wairheit hain wir burgermeistere ind rait der steide Coelne vurs. unser steide siegel ad causas an diesen offenen brief doin hangen; der gegeven is inme jaire unss herren MIIIIᶜXCIII in vigilia assumptionis Marie.
+  cs: Na svědectví pravdy jsme my, výše řečení purkmistři a rada města Kolína, dali k tomuto otevřenému listu přivěsit pečeť našeho města ad causas[^1]; jenž byl dán roku Páně 1493 v předvečer Nanebevzetí Panny Marie.
+- typ: odstavec
+  de: Gleichzeit. Abschrift Brb. XXXVIII f. 85'.
+  cs: Současný opis Brb. XXXVIII f. 85'.
+- typ: odstavec
+  de: ¹ n. 75 § 14.
+  cs: ¹ Č. 75 § 14.
+- typ: odstavec
+  de: ² karden mit der Karde krämpeln (Lexer).
+  cs: ² karden = počesávat soukenickou štětkou {Karde} (Lexer).
+- typ: odstavec
+  de: ³ Sie dauern also vom 2. Juli bis 29. August.
+  cs: ³ Trvají tedy od 2. července do 29. srpna.
+poznamky:
+- n: 1
+  text: 'Sigillum ad causas – menší úřední pečeť města Kolína pro běžné správní a soudní listiny, na rozdíl od velké pečeti města.'

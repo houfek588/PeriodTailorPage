@@ -1,0 +1,56 @@
+id: '160'
+list: '160'
+strana: verso
+sken: 167
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: is etc., so haint unse herren verdragen, dat man niemant gein vorder zwirnrader gonnen en sall boiven die vier raider, die ein zijt her etlichen burgeren gegont sijnt, ind dat binnen zien jairen niestvolgende.
+  cs: atd., usnesli se naši páni, že se nikomu nemají přenechat žádná další kola na skaní {zwirnrader} nad ta čtyři kola, která byla před nějakou dobou přenechána některým měšťanům, a to během nejbližších deseti let.
+- typ: odstavec
+  de: Concordatum anno domini LXXVIII die veneris penultima mensis ianuarii referente Tilmanno Oeverbach magistro memoriarum.
+  cs: Usneseno léta Páně [14]78 v pátek předposledního dne měsíce ledna; referoval Tilmannus Oeverbach, mistr pamětních knih.
+- typ: odstavec
+  de: Rmem. III f. 87.
+  cs: Rmem. III f. 87.
+- typ: nadpis
+  uroven: 2
+  de: 387. (1478—1502.¹) R.-V. über die Thätigkeit der Herren zum Garnamt.
+  cs: 387. (1478–1502.¹) Nařízení rady o činnosti pánů nad cechem příze.
+- typ: odstavec
+  de: Besichtigung des Werkes.
+  cs: Prohlídka díla.
+- typ: odstavec
+  de: |-
+    1. Item vort updat dit vurs. verdrach² de vestlicher gehalden und dat werk des de bas gemacht worde, so haint unse herren verdraegen, dat die zwein herren, die zo halven jaren van unsen hern darzo gekoren werden, macht haeven sullen, wilch zit und wanne si des noit dunkt sin, die meistersen bi sich zo verboeden, mit den umbgain und dat werk besein. Und wes si asdan vunden, dat anders, dan sich gebuert, und boesvellich were, suellen si straifen nae noittorft und uswisonge dis verdraichs vurs.
+  cs: |-
+    1. Item dále, aby se toto výše řečené ustanovení {verdrach}² tím pevněji dodržovalo a dílo se tím lépe dělalo, usnesli se naši páni, že ti dva páni, kteří k tomu budou od našich pánů vždy na půl roku voleni, mají mít moc, kdykoli a kdy se jim to bude zdát potřebné, povolat k sobě mistrové {meistersen}, obcházet s nimi a prohlížet dílo. A co by pak shledali, že je jinak, než se sluší, a vadné {boesvellich}, to mají trestat podle potřeby a podle znění tohoto výše řečeného ustanovení.
+- typ: odstavec
+  de: Teilnahme am Gericht über schlechtes Werk.
+  cs: Účast na soudu nad špatným dílem.
+- typ: odstavec
+  de: |-
+    2. Ouch haint unse herren v. r. verdraegen, dat die meister ader meistersen des garnmecheramp(t)s gein werk, dat boisvellich were, bi sichselver richten sullen, dan sij sullen dat doin in biwesen und mit zodoin der zweier hern, dairzo van des raitz wegen geschickt und gekoren, und anders niet bi iren eiden, dairup gedaen.
+  cs: |-
+    2. Také se naši páni z rady usnesli, že mistři nebo mistrové cechu výrobkyň příze {garnmecheramp(t)s} nemají žádné dílo, které by bylo vadné, soudit sami, nýbrž to mají činit za přítomnosti a za součinnosti těch dvou pánů, kteří jsou k tomu jménem rady vysláni a zvoleni, a ne jinak, při svých přísahách, které na to složili.
+- typ: odstavec
+  de: Rolle der Herren zum Garnamt Z 80 ff. 7—7' als Nachtrag zu einer Abschrift des A.-Br. v. 1397 (fälschlich v. 1497 datiert) n. 22, abgeschrieben 1502 aus dem „Grünen Buche“ f. 107.
+  cs: Řád pánů nad cechem příze Z 80 ff. 7–7' jako dodatek k opisu cechovní listiny z roku 1397 (mylně datované rokem 1497) č. 22, opsáno 1502 ze „Zelené knihy“ f. 107.
+- typ: nadpis
+  uroven: 2
+  de: 388. 1486 Juli 7. Van Guetgin uxore Jacobs van Rommerskirchen garnmechersen. Trotz nicht vollendeter Lehrzeit soll sie zugelassen werden, weil die Amtsmeister selbst in der Sache nachlässig gewesen sind.
+  cs: 388. 7. července 1486. O Guetgin, manželce Jacoba van Rommerskirchen, výrobkyni příze {garnmechersen}. Ačkoli nedokončila učení, má být připuštěna, protože sami cechmistři byli v té věci nedbalí.
+- typ: odstavec
+  de: Unse herren v. r. haint gesprochen in der sache tuschen den meisteren van dem garnampte ind Guetgin eliger huisfrauwe Jacobs van Rommerskirchen, der die meistere des amptz niet vergunnen
+  cs: Naši páni z rady rozhodli ve věci mezi mistry cechu příze a Guetgin, manželkou Jacoba van Rommerskirchen, které mistři cechu nechtěli dovolit
+- typ: odstavec
+  de: |-
+    ¹ Seit 1478 Johanni erscheinen in der Liste Nomina senatorum (C 5) 2 Herren zu den Garnmacherinnen, deren halbjährlich 1 gewählt wird. Vgl. n. 125. Deren Rolle, bestehend aus dem A.-Br. von 1397 und vorl. R.-V. liegt in 3 Exemplaren aus dem Anfang des 16. Jahrhd. vor, von denen das hier zu grunde gelegte das älteste ist. Die Überschriften, die in den anderen Exemplaren fehlen, sind hier fortgelassen.
+  cs: |-
+    ¹ Od svátku sv. Jana Křtitele 1478 se v seznamu Nomina senatorum (C 5) objevují 2 páni nad výrobkyněmi příze, z nichž se každého půl roku volí 1. Srov. č. 125. Jejich řád, sestávající z cechovní listiny z roku 1397 a z tohoto nařízení rady, se dochoval ve 3 exemplářích ze začátku 16. století, z nichž ten, který je zde vzat za základ, je nejstarší. Nadpisy, které v ostatních exemplářích chybějí, jsou zde vynechány.
+- typ: odstavec
+  de: ² Nämlich der A.-Br. v. 1397 n. 22.
+  cs: ² Totiž cechovní listina z roku 1397, č. 22.
+poznamky: []

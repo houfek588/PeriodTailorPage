@@ -1,0 +1,29 @@
+id: 098
+list: 098
+strana: verso
+sken: 105
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Decklaken- und Scharzenweber.
+  cs: Tkalci přikrývek a tkalci vlněných pokrývek (Decklaken- und Scharzenweber).[^1]
+- typ: nadpis
+  uroven: 2
+  de: 304. 1345—1377. Schreinsnachrichten über das „Leinwandhaus“ der Leinwandhändler und Decklakenweber³.
+  cs: 304. 1345–1377. Záznamy ze šrajnových knih {Schreinsnachrichten} o „Plátenném domě“ obchodníků s plátnem a tkalců přikrývek³.[^2]
+- typ: nadpis
+  uroven: 3
+  de: I. 1345 Juni 2. Die Bruderschaften der Leinwandhändler und Decklakenweber nehmen das „Leinwandhaus“ in Erbleihe von den Brüdern
+  cs: I. 2. června 1345. Bratrstva obchodníků s plátnem a tkalců přikrývek berou „Plátenný dům“ do dědičného nájmu {Erbleihe} od bratří
+- typ: odstavec
+  de: ³ Vgl. n. 561 von 1247.
+  cs: ³ Srov. č. 561 z roku 1247.
+poznamky:
+- n: 1
+  text: |-
+    Horní část strany zaujímá konec oddílu pokrývačů (Dachdecker, č. 303 z roku 1486) včetně jeho poznámek a), ¹, ²; do edice nepatří. Decklaken (kolínsky deckelachen) je přikrývka, pokrývka na lůžko; tkalci přikrývek tvořili v Kolíně bratrstvo, k němuž patřili i tkalci „scharzen“ – podle marginálie editora u č. 305 („Dichtigkeit der Wolldecken“) šlo o vlněné pokrývky (houně).
+- n: 2
+  text: |-
+    Schreinsbücher („šrajnové knihy“) byly kolínské pozemkové knihy, vedené od 12. století farními obcemi a dalšími úřady; zapisovaly se do nich převody, nájmy a zástavy nemovitostí. Dědičný nájem (Erbleihe) je trvalé, dědičné užívání domu nebo pozemku za roční plat (dědičný úrok).

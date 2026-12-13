@@ -1,0 +1,73 @@
+id: '478'
+list: '478'
+strana: verso
+sken: 485
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Wollenweber (Gewandmacher).
+  cs: Tkalci vlny (Wollenweber, Gewandmacher).
+- typ: nadpis
+  uroven: 2
+  de: 731. 1230 März 18. Erzbischof Heinrich ordnet die Deutzer Wollenweber den Satzungen und der Aufsicht des Kölner Wollenamtes unter.
+  cs: 731. 18. března 1230. Arcibiskup Jindřich podřizuje deutzské tkalce vlny {Wollenweber} stanovám a dozoru kolínského cechu tkalců vlny.
+- typ: odstavec
+  de: |-
+    Henricus dei gracia Coloniensis archiepiscopus universis Christi fidelibus, ad quos hoc scriptum pervenerit imperpetuum notum | esse volumus, quod nos bona fide communem utilitatem tam civitatis Coloniensis quam provincie attendentes | laudabilem ordinationem, quam honesti viri cives nostri Colonienses exercentes offitium lanei operis diutius observaverunt circa dictum offitium suum, a nostris civibus Tuitiensibus eidem offitio insistentibus per articulos iam exprimendos inviolabiliter observari¹:
+  cs: |-
+    Jindřich, z Boží milosti arcibiskup kolínský, všem věřícím v Krista, k nimž tento list dojde, navěky. Chceme, aby bylo známo, že my, v dobré víře majíce na zřeteli obecný užitek jak města Kolína, tak země, [ustanovujeme,] aby chvályhodný řád, který naši počestní kolínští měšťané provozující řemeslo vlněné práce {offitium lanei operis} ve svém řečeném řemesle již dlouho zachovávali, byl našimi měšťany z Deutzu, kteří se týmž řemeslem zabývají, neporušitelně zachováván v článcích, jež budou nyní vyjmenovány¹:
+- typ: odstavec
+  de: Gleiche Masse, Reinheit und Gewicht des Tuches.
+  cs: Stejné míry, čistota a váha sukna.
+- typ: odstavec
+  de: |-
+    1. Scilicet pannos facient in longitudine, latitudine instrumento apparatoᵃ, quod theutonice appellatur gezo̊we, mundicia et pondere equales pannis contextis a memoratis civibus nostris Coloniensibus lanei operis.
+  cs: |-
+    1. Totiž budou dělat sukna {pannos} stejná co do délky, šířky [podle] připraveného nástrojeᵃ, který se německy nazývá gezo̊we {tkalcovský stav}[^1], čistoty a váhy jako sukna utkaná výše zmíněnými našimi kolínskými měšťany vlněného řemesla.
+- typ: odstavec
+  de: Gleichzeitiger Schluss und Beginn der Arbeit.
+  cs: Současné ukončení a zahájení práce.
+- typ: odstavec
+  de: |-
+    2.¹ Cessabunt etiam dicti cives nostri Tuicienses prefati operis ab exercitio lanei operis, quando Colonienses communiter duxerint opus laneum deponendum; et Tuitienses idem opus non resument, donec Colonienses id resumpserint.
+  cs: |-
+    2.¹ Také naši řečení měšťané z Deutzu, [kteří provozují] výše řečenou práci, ustanou v provozování vlněné práce, kdykoli se Kolínští společně usnesou vlněnou práci přerušit; a Deutzští tutéž práci neobnoví, dokud ji neobnoví Kolínští.
+- typ: odstavec
+  de: Beaufsichtigung der Deutzer Weber durch die Kölner. Busse für zu leichtes Tuch.
+  cs: Dozor Kolínských nad deutzskými tkalci. Pokuta za příliš lehké sukno.
+- typ: odstavec
+  de: |-
+    3. Et ut offitium laneum sub decenti et diligenti habeatur custodia, per Colonienses supradicti operis custodes ordinabuntur. Et quot persone ex parte Coloniensium ad visitandum offitium antedictum, quando voluerint, deputantur, Tuitienses eisdem visitatoribus medietatem de terminis suis adiungent, qui pariter cum visitatoribus Coloniensibus ex utraque parte opus texture fideliter, ne contra predictam formam aliquid sinistri attemptetur, visitabunt omnis prave subtilitatis scrupulo remoto. Quicumque autem nominatorum Tuitiensium hanc ordinationem infringere presumpserit, emendam 6 denariorum de libra sua prestabit. Quod si quem infra vel supra libram prelibatorum Tuitiensium peccare contigerit, secundum penam iam expressam maiorem et minorem proportionali estimatione servata satisfactionem prestabit.
+  cs: |-
+    3. A aby vlněné řemeslo bylo pod náležitým a pečlivým dozorem, ustanoví Kolínští strážce {custodes} výše řečené práce. A kolik osob bude ze strany Kolínských určeno, aby výše řečené řemeslo prohlížely, kdykoli budou chtít, k těmto ohledačům {visitatoribus} přidají Deutzští ze svého obvodu poloviční počet, a ti budou spolu s kolínskými ohledači na obou stranách věrně prohlížet tkalcovskou práci, aby se proti řečené podobě nepodnikalo nic zlého, a to bez jakékoli zlé lsti. Kdokoli z jmenovaných Deutzských by se však opovážil toto nařízení porušit, zaplatí pokutu 6 denárů z [každé] své libry[^2]. Kdyby se pak někdo z výše řečených Deutzských provinil pod librou nebo nad librou, dá zadostiučinění podle již stanovené pokuty, větší nebo menší, při zachování poměrného odhadu.
+- typ: odstavec
+  de: Gleiche Bussen für zu kurze Masse.
+  cs: Stejné pokuty za nedostatečné míry.
+- typ: odstavec
+  de: |-
+    4. Insuper si quis memoratorum Tuitiensium contra latitudinem observatam a Coloniensibus lanei operis excesserit, consimili pena punietur is, quam Colonienses sepefati solent infligere taliter apud eos excedentibus.
+  cs: |-
+    4. Kromě toho, jestliže se někdo ze zmíněných Deutzských proviní proti šíři, kterou zachovávají Kolínští vlněného řemesla, bude potrestán podobným trestem, jaký často zmiňovaní Kolínští obvykle ukládají těm, kdo se u nich takto proviní.
+- typ: odstavec
+  de: Verteilung der Bussen.
+  cs: Rozdělení pokut.
+- typ: odstavec
+  de: 5. Emendarum vero sic provenientium de excessibus Tuitiensium medietatem recipiet et huius medietatis mediam innocentibus
+  cs: 5. Z pokut takto plynoucích z přestupků Deutzských pak polovinu obdrží a polovinu této poloviny přidělí nevinným
+- typ: odstavec
+  de: a) Vorl. appabato.
+  cs: a) Předloha appabato.
+- typ: odstavec
+  de: |-
+    ¹ Lau S. 205 und Schulte, Geschichte des mittelalterl. Handels und Verkehrs I S. 123 entnehmen dieser Stelle, dass bei Absatzstockungen die Fabrikation zeitweilig eingestellt wurde. Ich glaube eher, dass diese Bestimmung gegen die Arbeit bei Nacht gerichtet ist, welche späterhin so oft verboten wird.
+  cs: |-
+    ¹ Lau S. 205 a Schulte, Geschichte des mittelalterl. Handels und Verkehrs I S. 123 z tohoto místa vyvozují, že se při odbytových potížích výroba dočasně zastavovala. Domnívám se spíše, že toto ustanovení je namířeno proti práci v noci, která je později tak často zakazována.[^3]
+poznamky:
+- n: 1
+  text: 'Gezo̊we (Gezäu, Gezeug) – tkalcovský stav s jeho náčiním, zejména paprskem (brdem), jehož šíře a počet zubů určovaly šíři a hustotu sukna; latinsky „instrumentum apparatum“.'
+- n: 2
+  text: 'Smysl je zřejmě: 6 denárů pokuty za každou libru, o kterou je sukno lehčí než předepsaná váha (srov. marginálii „pokuta za příliš lehké sukno“); při menším nebo větším manku se pokuta poměrně snižuje nebo zvyšuje.'
+- n: 3
+  text: 'Odkaz ¹ stojí v tisku na této straně dvakrát („observari¹“ a „2.¹“), poznámka pod čarou je jen jedna a věcně patří k článku 2.'

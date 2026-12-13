@@ -1,0 +1,45 @@
+id: '506'
+list: '506'
+strana: verso
+sken: 513
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 756. 1411 Juli 30—1411 Dez. 24. Van dem wůllenampte ind irre zangenᵃ ᵇ.
+  cs: 756. 30. července – 24. prosince 1411. O cechu tkalců vlny {wůllenampte} a jeho plombovacích kleštích {zangen}ᵃ ᵇ.
+- typ: odstavec
+  de: |-
+    Id is zo wissen, dat vur unse herren v. r. gekomen is as van der zangen, da dat wullenampt ire doicher mit plient zo blien, dat die zo balde umbge ind ein dem anderen dainne oversie ind niet also verwart en werde, als des noit were; ind vort umb anderre uneindrechtigeit under sich, so haint unse herren v. r. darumb deser nageschreven punte overdragen ind in dit register doin schrijven ind willent die vort so gehalden hain.
+  cs: |-
+    Budiž vědomo, že k našim pánům z rady došlo [podání] o kleštích, jimiž cech tkalců vlny obvykle plombuje svá sukna {doicher}, že příliš rychle kolují z ruky do ruky, jeden druhému přitom leccos promíjí a nejsou opatrovány tak, jak by bylo třeba; a dále kvůli jiné nesvornosti mezi nimi. Proto se naši páni z rady usnesli na těchto níže psaných článcích, dali je zapsat do tohoto rejstříku a chtějí, aby se napříště tak dodržovaly.
+- typ: odstavec
+  de: Wahl und Stellung der 4 Stempelmeister.
+  cs: Volba a postavení čtyř mistrů pečetidla.
+- typ: odstavec
+  de: |-
+    1. In den irsten so¹ solen die meistere van dem wullenampte zo allen halven jaren as mit namen zo kirsmissen in zo s. Johans missen binnen echt dagen davur bijeinkomen ind solen bij iren eiden vier meistere kiesen under in die erbersten ind die nutzsten, die sij geproeven mogen. Die solen² mit der zangen gaen as van kirstach bis s. Johans dage ind van s. Johans dage bis kirstag ind so vort alleweige. Ind die vier meister, die si also kiesent, die solen begrijfen bi den eiden, die si unsen herren v. r. ind irme ampte gedaen hant³, die zange trůwelich zo bewaren na iren besten sinnen ind also zo regieren, as ir boisboůch dat uswijst, ind dainne niemant zo oeversien umb lief noch umb leit bi iren eiden. Ind were sache, dat unse herren kuntlich gewar wurden, dat si id niet also en bewarden, as't in zogeburt, dat willent unse herren rijchten, as sich dat geburt, ind vort die zange beveilen, as si dunkt, dat des dem noit sij⁴. Ind were sache, dat iemant⁵ gekoren wurde ind sich des weigerde ind niet doin en wulde, as vurs. is, de en sal ouch gein deil hain an dienste noch an genesse, ire meisterschaf antreffende, ind derselve mach der meisterschaf damit afsijn.
+  cs: |-
+    1. Předně¹ se mají mistři {meistere} cechu tkalců vlny každého půl roku, totiž o Vánocích a o svátku sv. Jana, sejít v průběhu osmi dní předtím a mají na svou přísahu zvolit ze svého středu čtyři mistry, ty nejpočestnější a nejschopnější, jaké dovedou rozpoznat. Ti mají² s kleštěmi obcházet, a to od Božího hodu vánočního do dne sv. Jana a ode dne sv. Jana do Božího hodu vánočního, a tak dále pořád. A ti čtyři mistři, které takto zvolí, se mají zavázat při přísahách, které složili našim pánům z rady a svému cechu³, že budou kleště věrně opatrovat podle svého nejlepšího vědomí a spravovat je tak, jak to vykazuje jejich kniha pokut {boisboůch}, a nikoho přitom nešetřit ani z přízně, ani z nevole, při své přísaze. A kdyby naši páni prokazatelně zjistili, že je neopatrují tak, jak jim přísluší, chtějí to naši páni soudit, jak se sluší, a kleště pak svěřit, komu uznají za potřebné⁴. A kdyby byl někdo⁵ zvolen, zdráhal se toho a nechtěl činit, co je výše řečeno, nemá mít žádný podíl na službě ani na požitcích, které se jejich mistrovského úřadu týkají, a tentýž tím mistrovský úřad ztrácí.
+- typ: odstavec
+  de: a) i. i. zangen ist von anderer, gleichzeitiger Hand hinzugefügt.
+  cs: a) Slova i. i. zangen [ind irre zangen] připsala jiná, současná ruka.
+- typ: odstavec
+  de: 'b) Durch die Bemerk.: Habetur correctum in principio libri memoriarum wird auf n. 770 hingewiesen. Am Rande ist diese Änderung vermerkt mit nochmaligem Hinweis auf n. 770.'
+  cs: 'b) Poznámkou „Habetur correctum in principio libri memoriarum“ (Opravené znění je na začátku knihy memoriálů) se odkazuje na č. 770. Na okraji je tato změna poznamenána s opětovným odkazem na č. 770.'
+- typ: odstavec
+  de: '¹ In n. 766 VII fehlt die Einleitung und der Anfang lautet: In dem iersten soilen unse herren v. r. nu vortan zo allen halven jairen as zo kirsmissen ind zo s. Johans missen umber zwene man uis dem nůwen ingegangen raide mit zo der zangen schicken, derselver gein van dem wullenampte sijn en sall. Ind darzo.'
+  cs: '¹ V č. 766 VII chybí úvod a začátek zní: „Předně mají naši páni z rady napříště každého půl roku, totiž o Vánocích a o svátku sv. Jana, posílat ke kleštím vždy dva muže z nově nastoupivší rady, z nichž žádný nemá být z cechu tkalců vlny. A k tomu.“'
+- typ: odstavec
+  de: '² n. 766 VII schiebt ein: mit den vurs. herren.'
+  cs: '² Č. 766 VII vkládá: „s výše řečenými pány“.'
+- typ: odstavec
+  de: '³ 1442 Juni 8 sind die Worte von ind so vort bis hant ersetzt durch: Ind soilen dieselve nuwegekoiren (vier) meister (ind vier amptzbroeder) komen vur unse herren v. r. in ire raitzkamer of vur einen burgermeister zerzijt ind zwene unser herren, die unse herren darzo schickende wurden, binnen den nesten vierzien dagen na der kur ind soilen alda mit iren upgereckden vingeren lijflichen zo den heilgen sweiren. Die in Klammern gesetzten Worte sind nachgetragen, anscheinend v. d. Hand der anderen Worte.'
+  cs: '³ 8. června 1442 byla slova od ind so vort po hant nahrazena tímto: „A titíž nově zvolení (čtyři) mistři (a čtyři bratři cechu) mají do čtrnácti dní po volbě předstoupit před naše pány z rady v jejich radní síni nebo před úřadujícího purkmistra a dva z našich pánů, které k tomu naši páni vyšlou, a mají tam se vztyčenými prsty osobně přísahat na svaté.“ Slova v závorkách jsou připsána, zřejmě toutéž rukou jako ostatní [nová] slova.'
+- typ: odstavec
+  de: '⁴ n. 766 VII schiebt ein: ind vort die zange dem ampte genzlichen neimen.'
+  cs: '⁴ Č. 766 VII vkládá: „a dále cechu kleště úplně odejmout“.'
+- typ: odstavec
+  de: '⁵ n. 766 VII schiebt ein: van dem ampte darzo.'
+  cs: '⁵ Č. 766 VII vkládá: „z cechu k tomu“.'

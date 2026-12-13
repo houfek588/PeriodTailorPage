@@ -1,0 +1,80 @@
+id: '518'
+list: '518'
+strana: verso
+sken: 525
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: V. Van den schoerren ind noppersen.
+  cs: V. O postřihačích {schoerren} a nopovačích {noppersen}.
+- typ: odstavec
+  de: §§ 1—6 entsprechen n. 746 §§ 1—6.
+  cs: §§ 1–6 odpovídají č. 746 §§ 1–6.
+- typ: odstavec
+  de: Kein Garn zum Tuchmachen zu kaufen.
+  cs: Nekupovat přízi k výrobě sukna.
+- typ: odstavec
+  de: |-
+    7¹. Vort en sall niemant gein Oiverlentzsch garn noch ander garn gelden Coeltzsch gewant davan zo machen. Wer dat daroever dede ind daemit bevunden wurde, der en sall sich in den nesten zokomenden drijn jairen darna an dem ampte niet geneiren. Ind derselve sall darzo dat garn of dat doiche, dat davan gemacht were, verburt ind verloiren haven.
+  cs: |-
+    7¹. Dále nikdo nesmí kupovat hornozemskou[^1] přízi {garn} ani jinou přízi, aby z ní dělal kolínské sukno {gewant}. Kdo by to přesto učinil a byl s tím přistižen, nesmí se v nejbližších třech následujících letech cechovním řemeslem živit. A navíc tentýž propadne a ztratí přízi nebo sukno, které by z ní bylo vyrobeno.
+- typ: odstavec
+  de: Keine Wäscheflocken² zum Tuchmachen zu kaufen.
+  cs: Nekupovat prací vločky² k výrobě sukna.
+- typ: odstavec
+  de: |-
+    8. Vort en sall nieman geine weschplocke gelden, Coeltz gewant davan zo machen. Wer dat daroever dede ind damit bevunden wůrde, der en sall sich an dem ampte in drijn jairen nietme geneiren ind darzo die plocke verloiren haven.
+  cs: |-
+    8. Dále nikdo nesmí kupovat prací vločky {weschplocke}, aby z nich dělal kolínské sukno. Kdo by to přesto učinil a byl s tím přistižen, nesmí se tři roky cechovním řemeslem živit a navíc vločky propadne.
+- typ: odstavec
+  de: § 9 entspricht n. 751 § 1.
+  cs: § 9 odpovídá č. 751 § 1.
+- typ: nadpis
+  uroven: 3
+  de: VI. (1417—1434 Okt. 16.) Van der Franckfortzscher ind Oyverlentzscher wollen³. R.-V. Diese Wolle ist zur Prüfung in die Wollküche zu bringen.
+  cs: VI. (1417 – 16. října 1434.) O frankfurtské a hornozemské vlně³. Nařízení rady, že tuto vlnu je třeba přinášet ke zkoušce do vlnařské kuchyně {Wollküche}.
+- typ: odstavec
+  de: Einlieferung zur Prüfung.
+  cs: Odevzdání ke zkoušce.
+- typ: odstavec
+  de: |-
+    1. Vort want vur desen zijden etzwat vel wollen zo Franckfůrt ind anderswa oiven inme lande gegoulden ind her zo Coelne bracht is, so haint unse herren v. r. darup verdragen, wer also van nů vortan alda wolle gilt, dat der die wolle, sobalde as sij her vur die stat van Coelne kompt, in die wollekuchen lieveren sall. Ind asdan soilen die rijchtere, wijger ind underkeufere die wolle bij iren eiden oeversien, of sij gut genoich sij, Coeltz gewant davan zo machen.
+  cs: |-
+    1. Dále, protože v minulých dobách bylo ve Frankfurtu a jinde nahoře v zemi nakoupeno dosti mnoho vlny {wollen} a přivezeno sem do Kolína, usnesli se naši páni z rady, že kdo napříště tam vlnu koupí, má ji, jakmile dorazí sem před město Kolín, odevzdat do vlnařské kuchyně {wollekuchen}. A pak mají soudci, vážní {wijger} a dohodci {underkeufere} na svou přísahu vlnu prohlédnout, zda je dost dobrá, aby se z ní dělalo kolínské sukno.
+- typ: odstavec
+  de: Strafe für Nichteinlieferung.
+  cs: Trest za neodevzdání.
+- typ: odstavec
+  de: |-
+    2. Ind wer der wollen also gegoulden hette ind der in die kůchen niet en lieverde, der sall einen maint lank unden in eime der steide turne ligen; ind gein meister zerbank in raitzstat en sall binnen dem mainde bij sijme eide niet vraegen, umb den uiszolaissen. Ind sall darzo derselve van iekligem clude, dat he also in die kuchen niet gelievert en hette, zweilf s. zo boissen gelden half den rijchteren ind half den wijgeren.
+  cs: |-
+    2. A kdo by takto vlnu koupil a neodevzdal ji do kuchyně, má měsíc ležet dole v jedné z městských věží; a žádný mistr, který právě zasedá na lavici v radě, nesmí během toho měsíce na svou přísahu žádat, aby byl propuštěn. A navíc tentýž zaplatí z každého balíku {clude}, který by takto do kuchyně neodevzdal, pokutu dvanácti šilinků {s.}, polovinu soudcům a polovinu vážným.
+- typ: odstavec
+  de: Verbot der Verwendung ausgeschlossener Wolle.
+  cs: Zákaz používat vyřazenou vlnu.
+- typ: odstavec
+  de: |-
+    3. Ind wat der wollen van den rijchteren ind wijgeren uisgeworpen wirt, der uisgeworpenre wollen en sall man binnen Coelne zo Coeltzem gewande niet vermachen, noch de in dat tirteihuis noch den tirteieren heimvoeren, noch da laissen wijgen, sodat sij umber zu geinchem Coeltzen gewande gemacht en werde bij verlust ind rijchtongen sulcher doiche ind boissen, as vurs. steit.
+  cs: |-
+    3. A kterou vlnu soudci a vážní vyřadí, tu vyřazenou vlnu nelze v Kolíně zpracovat na kolínské sukno ani ji odvážet do tiretového domu {tirteihuis} nebo domů k tkalcům tirety {tirteieren}, ani ji tam dávat vážit, aby se z ní vůbec nedělalo žádné kolínské sukno, pod ztrátou a potrestáním takových suken a pod pokutou, jak je výše psáno.
+- typ: nadpis
+  uroven: 3
+  de: VII. Dit is van der zangen.
+  cs: VII. Toto je o plombovacích kleštích {zangen}.
+- typ: odstavec
+  de: §§ 1—5 entsprechen n. 756 §§ 1—5. § 6 entspricht n. 750. § 7 entspricht n. 756 § 9. § 8 entspricht n. 748.
+  cs: §§ 1–5 odpovídají č. 756 §§ 1–5. § 6 odpovídá č. 750. § 7 odpovídá č. 756 § 9. § 8 odpovídá č. 748.
+- typ: odstavec
+  de: ¹ §§ 7 und 8 ersetzen n. 751 §§ 2 und 3.
+  cs: ¹ §§ 7 a 8 nahrazují č. 751 §§ 2 a 3.
+- typ: odstavec
+  de: ² Wollflocken, die bei der Wollwäsche abfallen.
+  cs: ² Vlněné vločky, které odpadají při praní vlny.
+- typ: odstavec
+  de: ³ In der Form ist diese R.-V. offenbar etwas verändert, vielleicht auch inhaltlich. Da diese R.-V. nicht wie die vorhergehenden Statuten in dem Bussbuche Z 191 sich findet, welches mit seinen Nachträgen bis 1417 reicht, so ist anzunehmen, dass sie aus späterer Zeit stammt.
+  cs: ³ Toto nařízení rady je zřejmě poněkud pozměněno co do formy, snad i obsahu. Protože se nenachází, jako předchozí statuty, v knize pokut Z 191, která i s dodatky sahá do roku 1417, lze předpokládat, že pochází z pozdější doby.
+poznamky:
+- n: 1
+  text: 'Oiverlentzsch / Oyverlentzsch (oberländisch) – „hornozemský“, z Horního Porýní a jižního Německa (proti proudu Rýna od Kolína); vlna a příze odtud platily za horší než kolínské.'

@@ -1,0 +1,116 @@
+id: '230'
+list: '230'
+strana: verso
+sken: 256
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    arbeidende man dem andern eynen dach umb den anderen helfen noch arbeiden, dan umb synen gesatten loyn als vurgeschrieven steit.
+  cs: |-
+    pracující muž nemá jinému pomáhat ani pro něj pracovat den za den [výměnou práce], nýbrž jen za svou stanovenou mzdu {loyn}, jak je psáno výše.
+- typ: odstavec
+  de: |-
+    6. Item sal man eynre frauwen die zytᵃ zu beugen, zu laufen, zu hefften, zu kruden, meden ind degelichin knaben, dez dagis geben zu loyne 8 d.ᵇ die vurgenant zyt und von sente Remeistage fort bis unser frauwen dach lichtmisse 6 d.ᶜ.
+  cs: |-
+    6. Dále se má ženě v té doběᵃ za ohýbání, „laufen“, vyvazování a plení[^1], [stejně jako] děvečkám a denním chlapcům, dávat mzdou na den 8 peníků {d.}ᵇ po výše řečenou dobu a ode dne sv. Remigia {sente Remeistage} dále až do svátku Naší Paní Hromnic {lichtmisse} 6 peníků.ᶜ
+- typ: odstavec
+  de: |-
+    7. Item den mistdregeren dieselbe zyt 8 d. und fort 6 d.ᵈ.
+  cs: |-
+    7. Dále nosičům hnoje {mistdregeren} po tutéž dobu 8 peníků a potom 6 peníků.ᵈ
+- typ: odstavec
+  de: |-
+    8. Item den gurtenerßen 8 d. den dach ind zu koste mitbrude etc.
+  cs: |-
+    8. Dále zahradnicím {gurtenerßen} 8 peníků na den a ke stravě příkrm {mitbrude} atd.
+- typ: odstavec
+  de: |-
+    9. Item sal man geben den frauwen die zyt zu koste an mitbrude eyn dritteil eyns pontz fleischs ind 1 kop wyns ind an dem festeldage 1 hering oder 3 eiger ind eynen kop wyns.
+  cs: |-
+    9. Dále se má ženám v té době dávat ke stravě jako příkrm třetina libry {pontz} masa a 1 koflík {kop} vína a v postní den {festeldage} 1 sleď nebo 3 vejce a jeden koflík vína.
+- typ: odstavec
+  de: |-
+    10. Item dem mistregeren sal man geben kost ind wyn als den frauwen ind yren loyn als vurgeschrieven steit.
+  cs: |-
+    10. Dále se má nosičům hnoje dávat strava a víno jako ženám a jejich mzda, jak je psáno výše.
+- typ: odstavec
+  de: |-
+    11. Item han wir gesast ind geboden eynen gemeynen loyn allen zymmerluden, deckeren ind steynmetzen, die vur sich selber werkelude sint ind umb degelichen loyn in der lude koste arbeident, sal man den meistern geben zu dageloyn ind der koste 2 ß. ind vurrechtes 3¹/₂ ß., ind den meister knechten 20 d. ind vurrechtes 3 ß. und den lerknechten 16 d. ind vurrechtz 2¹/₂ ß. ind gedingden knechten von halffasten mit sente Mertins dach 20 d. ind von sente Mertins dage bis halfasten den meistern 18 d. ind sinen gedingden knechten 12 d.
+  cs: |-
+    11. Dále jsme stanovili a přikázali obecnou mzdu všem tesařům {zymmerluden}, pokrývačům {deckeren} a kameníkům {steynmetzen}, kteří jsou samostatnými řemeslníky a pracují za denní mzdu na stravě u lidí: mistrům {meistern} se má dávat denní mzdou {dageloyn} se stravou 2 šilinky {ß.} a bez stravy {vurrechtes} 3¹/₂ šilinku, stárkům {meister knechten} 20 peníků a bez stravy 3 šilinky, učňům {lerknechten} 16 peníků a bez stravy 2¹/₂ šilinku, a najatým tovaryšům {gedingden knechten} od poloviny půstu {halffasten} do dne sv. Martina {sente Mertins dach} 20 peníků; a ode dne sv. Martina do poloviny půstu mistrům 18 peníků a jejich najatým tovaryšům 12 peníků.
+- typ: odstavec
+  de: |-
+    12. Item sal man den werkluden, steynmetzen, zymmerluden ind deckern mit koste halden eym yclichin werkman morgens zußen echten ader 9 uren 1 eßen geben mitbrude ind eynerley fleisch oder festelspyse, als zum dage zidich ist, ind eym yclichin ¹/₂ quarte wyns ind zu vuderen broit und kese, als dan zydich ist, ind dem manne ¹/₂ quarte wyns ind zu abende 1 eßen als dez morgens. Dieᵉ sommer zyt 2 quart und den wynter 1¹/₂ quart.
+  cs: |-
+    12. Dále se má řemeslníkům, kameníkům, tesařům a pokrývačům, [kteří pracují] na stravě, dávat: každému dělníkovi ráno mezi osmou a devátou hodinou 1 jídlo, příkrm a jeden druh masa nebo postního jídla, jak se k tomu dni hodí, a každému ¹/₂ kvarty {quarte} vína; a k svačině {zu vuderen}[^2] chléb a sýr, jak se v tu dobu hodí, a muži ¹/₂ kvarty vína; a večer 1 jídlo jako ráno. ᵉV letní době 2 kvarty a v zimě 1¹/₂ kvarty.
+- typ: odstavec
+  de: |-
+    13. Item eyme opperknechte eyns deckers 8 d. zu loyn ind syne gewonliche kost.
+  cs: |-
+    13. Dále přidavači {opperknechte}[^3] pokrývače 8 peníků mzdy a jeho obvyklou stravu.
+- typ: odstavec
+  de: |-
+    14. Item den wantbeslegeren sal man geben vurrechtes den dach 3 ß. ind in der koste 18 d. ind aifter sente Mertins dage aen kost 2¹/₂ ß. ind in der kost 1 ß., ind yren opperknechten aen kost 2 ß. ind in der kost 1 ß.
+  cs: |-
+    14. Dále se má mazačům stěn {wantbeslegeren}[^4] dávat bez stravy 3 šilinky na den a se stravou 18 peníků, a po dni sv. Martina bez stravy 2¹/₂ šilinku a se stravou 1 šilink; a jejich přidavačům bez stravy 2 šilinky a se stravou 1 šilink.
+- typ: odstavec
+  de: |-
+    15. Item sal man eyme yclichen bendermeyster van halfasten an bis sente Mertins dach den dach zu loyne geven (. . . . .)ᶠ und eyme meister bender knechte, der sin werk kan, 14 d.ᵍ indʰ eyme
+  cs: |-
+    15. Dále se má každému bednářskému mistru {bendermeyster} od poloviny půstu až do dne sv. Martina dávat denní mzdou (. . . . .)ᶠ a bednářskému stárkovi {meister bender knechte}, který umí svou práci, 14 peníků,ᵍ aʰ
+- typ: odstavec
+  de: |-
+    a) van lichtmysse bis Remigii van allen arbeyden in den wingarten später hinzugefügt.
+  cs: |-
+    a) „van lichtmysse bis Remigii van allen arbeyden in den wingarten“ [od Hromnic do sv. Remigia za všechny práce ve vinicích] později doplněno.
+- typ: odstavec
+  de: |-
+    b) Ueber der 8 ein späteres albus.
+  cs: |-
+    b) Nad číslem 8 pozdější „albus“.
+- typ: odstavec
+  de: |-
+    c) Von späterer Hand 8 albus.
+  cs: |-
+    c) Pozdější rukou „8 albus“.
+- typ: odstavec
+  de: |-
+    d) Von späterer Hand beigefügt 10 d. bezw. 8 d.
+  cs: |-
+    d) Pozdější rukou připojeno „10 d.“, resp. „8 d.“
+- typ: odstavec
+  de: |-
+    e) Von anderer Hand hinzugefügt.
+  cs: |-
+    e) Doplněno jinou rukou.
+- typ: odstavec
+  de: |-
+    f) Von späterer Hand hinzugefügt 18 d.; das ist durchgestrichen und daneben geschrieben 2 alb.
+  cs: |-
+    f) Pozdější rukou doplněno „18 d.“; to je přeškrtnuto a vedle připsáno „2 alb.“
+- typ: odstavec
+  de: |-
+    g) Uebergeschrieben 18, durchstrichen und daneben gesetzt 20 hl.
+  cs: |-
+    g) Nadepsáno „18“, přeškrtnuto a vedle připsáno „20 hl.“
+- typ: odstavec
+  de: |-
+    h) ind bis 10 d. gestrichen.
+  cs: |-
+    h) „ind“ až po „10 d.“ škrtnuto.
+poznamky:
+- n: 1
+  text: |-
+    Ženské práce ve vinici: beugen = ohýbání (a přivazování) tažňů révy, hefften = vyvazování letorostů ke kolům, kruden = plení. „Laufen“ je nejasné – snad lauben, tj. odlisťování (vylamování přebytečného listí a zálistků); ponechávám v původní podobě.
+- n: 2
+  text: |-
+    „Zu vuderen“ – odpolední jídlo mezi ranním a večerním (srov. undern, Undernessen = jídlo v odpoledních hodinách); překládám jako svačinu.
+- n: 3
+  text: |-
+    Opperknecht (Opfer-, Oppermann) = pomocný dělník, přidavač, který mistrovi podává materiál.
+- n: 4
+  text: |-
+    Wantbesleger (Wandbeschläger) = řemeslník, který mazal (omazával) stěny, zvláště výplně hrázděných stěn hliněnou mazanicí a omítkou.

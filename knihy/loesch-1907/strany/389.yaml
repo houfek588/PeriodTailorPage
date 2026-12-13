@@ -1,0 +1,105 @@
+id: '389'
+list: '389'
+strana: recto
+sken: 396
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    heirschaf zo irme live gehoirt, ind vort alle de cleider, de ir heirschaf gift, weme dat is, da der kemerlink anders geinen loin van in nimpt, dan eme sin hirschaf gift. Ind asmenchen sunderlingen loin he intfenkt, asmenche boisse is he davan schuldich.
+  cs: |-
+    pán potřebuje pro vlastní osobu, a dále všechny šaty {cleider}, které jejich pán daruje, ať je to komukoli, pokud z nich komorník {kemerlink} nebere jinou mzdu, než jakou mu dává jeho pán. A kolikrát přijme zvláštní mzdu, tolik pokut je za to povinen [zaplatit].
+- typ: odstavec
+  de: |-
+    Bruderschaftsbuch Z 163 f. 3 Spalte 1.
+  cs: |-
+    Kniha bratrstva (Bruderschaftsbuch) Z 163 f. 3, sloupec 1.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    615. 1423 Juni 15. Van dem schroederampte. Zwei Ratsbeschlüsse¹.
+  cs: |-
+    615. 15. června 1423. O cechu krejčích {schroederampte}. Dvě usnesení rady¹.
+- typ: odstavec
+  de: |-
+    Unse herren v. r. haint van clagen ind anbrengens weigen der meistere van dem schroederampte umb des besten willeᵃ oeverdragen:
+  cs: |-
+    Naši páni z rady se na stížnost a podání mistrů cechu krejčích pro všeobecné dobroᵃ usnesli:
+- typ: odstavec
+  de: |-
+    Beschlagnahmung d. untauglichen Werkes. Abschaffung des Reinigungseides.
+  cs: |-
+    Zabavení vadného díla. Zrušení očistné přísahy.
+- typ: odstavec
+  de: |-
+    1. Wilch van in einich werk machet, dat boisswortich is, dat die meistere zerzijt, as sij umbgeent, dat bruchige werk neimen ind in der nester naberen huis zo halden leigen solen, bis dat sij die boissen gevent, umbdat mallich mit sime bruchigen werke oeverwijst moege werden, ind geine eide nietme darvur gedain en werden, as bis hude her geschiet is.
+  cs: |-
+    1. Udělá-li kdo z nich nějaké dílo {werk}, které zasluhuje pokutu {boisswortich}, mají tehdejší mistři, když chodí na obchůzku, to vadné dílo vzít a uložit do úschovy v domě nejbližšího souseda, dokud pokuty nezaplatí, aby každý mohl být svým vadným dílem usvědčen a aby se za to už nekladly žádné přísahy, jak se dělo až dosud.
+- typ: odstavec
+  de: |-
+    Nur Amtsgenossen dürfen einen eigenen Schneidertisch aufstellen.
+  cs: |-
+    Vlastní krejčovský stůl smějí postavit jen členové cechu.
+- typ: odstavec
+  de: |-
+    2. Vort dat gein man sich an dem schroederampte taifelen anneimen en sall upzohalden, he en sij z'ierst meister worden ind have gedain na uswijsongen des amptzbriefs. Indᵇ of iemant dat darenboiven dede, dat die meister deme sine taifel moegen nederleigen.
+  cs: |-
+    2. Dále že se nikdo v cechu krejčích nesmí odvážit postavit si [vlastní] stůl {taifelen}, dokud se nejprve nestal mistrem a neučinil vše podle znění cechovní listiny {amptzbriefs}. Aᵇ kdyby to někdo přesto učinil, mohou mistři jeho stůl odstranit.
+- typ: odstavec
+  de: |-
+    Wilch verdrach gemacht wart in den jairen unss herren MCCCCXXIII up s. Vitus ind Modestus dach der heilger mertelerᶜ. Usgesachtᵈ oevermitz Johan Wistorp, Heinrich van Ousheymᵉ, Goiswijn Vogel ind Goitschall Raboiden.
+  cs: |-
+    Kteréžto usnesení bylo učiněno léta Páně 1423 na den sv. Víta a Modesta, svatých mučedníkůᶜ. Vyhlášenoᵈ prostřednictvím Johana Wistorpa, Heinricha van Ousheymᵉ, Goiswijna Vogela a Goitschalla Raboidena.
+- typ: odstavec
+  de: |-
+    Rmem. I f. 88'.
+  cs: |-
+    Rmem. I f. 88'.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    616. 1426 Febr. 18. Van den schroedersenᶠ. R.-V., dass sie alte Unterkleider allgemein, neue aber nur von Sartuch (Barchent) und Tirtei machen dürfenᵍ.
+  cs: |-
+    616. 18. února 1426. O švadlenách {schroedersen}ᶠ. Nařízení rady, že smějí obecně dělat staré spodní šaty, nové však jen z barchetu {Sartuch} a tirety {Tirtei}ᵍ.
+- typ: odstavec
+  de: |-
+    a) Die Worte von van clagen bis wille fehlen in Z 163.
+  cs: |-
+    a) Slova od van clagen po wille v Z 163 chybějí.
+- typ: odstavec
+  de: |-
+    b) Der Schluss des § 2 von Ind ab ist von derselben Hand mit anderer Tinte nachgetragen.
+  cs: |-
+    b) Konec § 2 od slova Ind je dodatečně připsán toutéž rukou, jiným inkoustem.
+- typ: odstavec
+  de: |-
+    c) Im Texte steht: Datum ut supra. Das Datum ist aus der vorhergehenden Eintragung eingesetzt.
+  cs: |-
+    c) V textu stojí: Datum ut supra [Dáno jako výše]. Datum je doplněno z předchozího zápisu.
+- typ: odstavec
+  de: |-
+    d) Von hier ab wieder andere Tinte.
+  cs: |-
+    d) Odtud opět jiný inkoust.
+- typ: odstavec
+  de: |-
+    e) Zusatz in Z 163: van dem wullenampte. Die Reihenfolge der Namen ist dort anders.
+  cs: |-
+    e) Dodatek v Z 163: van dem wullenampte [z cechu tkalců vlny]. Pořadí jmen je tam jiné.
+- typ: odstavec
+  de: |-
+    f) Überschrift nur im Rmem. I.
+  cs: |-
+    f) Nadpis jen v Rmem. I.
+- typ: odstavec
+  de: |-
+    g) Durch ein Zeichen ist die Vorlage I als Nachtrag zur R.-V. v. 1423 n. 615 bezeichnet. Am Rande steht: Anno MCCCCXLV die 8 octobris innovatum est decretum istud, ut in novo registro (scriptum est). (S. n. 619.) Die R.-V. von 1432 Aug. 20 n. 617 ist unmittelbar darunter geschrieben.
+  cs: |-
+    g) Předloha I je značkou označena jako dodatek k nařízení rady z roku 1423 (č. 615). Na okraji stojí: Anno MCCCCXLV die 8 octobris innovatum est decretum istud, ut in novo registro (scriptum est) [Léta 1445 dne 8. října bylo toto nařízení obnoveno, jak (je zapsáno) v novém registru]. (Viz č. 619.) Nařízení rady z 20. srpna 1432 (č. 617) je zapsáno bezprostředně pod ním.
+- typ: odstavec
+  de: |-
+    ¹ Beide §§ sind als getrennte Verordnungen im Schröderbruderschaftsbuche Z 163 auf f. 3 resp. f. 4' enthalten, an beiden Stellen mit Datum und
+  cs: |-
+    ¹ Oba §§ jsou jako samostatná nařízení obsaženy v knize krejčovského bratrstva Z 163 na f. 3, resp. f. 4', na obou místech s datem a

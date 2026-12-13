@@ -1,0 +1,104 @@
+id: '480'
+list: '480'
+strana: verso
+sken: 487
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 733. 1322 Nov. 5—Dez. 4. Die viri discreti de Orsburg factores pannorum laneorum nehmen durch 6 verschiedene Verträge mit den Teileigentümern die Häuser domus Yconis und zůme Hůteline in Erbleihe und lösen ausserdem eine Erbrente, die an den Häusern haftete, ab¹.
+  cs: 733. 5. listopadu – 4. prosince 1322. Viri discreti de Orsburg factores pannorum laneorum [rozvážní muži z Orsburgu, výrobci vlněných suken] berou šesti různými smlouvami s podílovými vlastníky do dědičného nájmu domy domus Yconis a zůme Hůteline a kromě toho vykupují dědičnou rentu, která na domech vázla¹.
+- typ: odstavec
+  de: Schreinsbuch n. 362k ff. 12'—13'. Verzeichnet Lau S. 205.
+  cs: Schreinsbuch n. 362k ff. 12'—13'. Zaznamenáno Lau S. 205.
+- typ: nadpis
+  uroven: 2
+  de: 734. 1326 Jan. 4. Die Amtleute der Richerzeche gestatten den Wollenwebern vom Griechenmarkt und von Oversburg den Schnitt ihres eigenen Tuches in einzelnen Fällenᵃ.
+  cs: 734. 4. ledna 1326. Úředníci Richerzeche[^1] dovolují tkalcům vlny {Wollenwebern} z Řeckého trhu a z Oversburgu v jednotlivých případech prodej vlastního sukna na střih {Schnitt}[^2]ᵃ.
+- typ: odstavec
+  de: In nomine sancte et individue trinitatis!
+  cs: Ve jménu svaté a nerozdílné Trojice!
+- typ: odstavec
+  de: 'Nosᵇ:'
+  cs: 'Myᵇ:'
+- typ: seznam
+  de:
+  - (1) Iohannes Iůde,
+  - (2) Rutgerus Raitz miles scabinus,
+  - (3) Emundus de Baculo,
+  - (4) Wernerus Overstoltz | in platea Reni scabinus,
+  - (5) Gobelinus Hardevůst in platea Reni,
+  - (6) Theodericus Gir de Kovilzhoven scabinus,
+  - (7) Hermannus Hardevůst,
+  - (8) Henricus Iůde, |
+  - (9) Henricus Hardevůst,
+  - (10) Henricus Gryn scabinus,
+  - (11) Wernerus Overstolz de Fovea arene scabinus,
+  - (12) Gerardus de Lyntgassen scabinus,
+  - (13) Hildegerus | Hirtzlin,
+  - (14) Bruno Schoinweder,
+  - (15) Hildegerus dominus de Stessa miles scabinus,
+  - (16) Godeschalcus Overstolz in Vilzergravenᶜ scabinus,
+  - (17) Theodericus de Cervo scabinus,
+  - (18) Tilmannus Cleyngedancg,
+  - (19) Iohannes de Cornu scabinus,
+  - (20) Robinus Gryn,
+  - (21) Franco Gir de Schonecken scabinus,
+  - (22) Iohannes Quattermart de Domo ducis miles,
+  - (23) Iohannes Quattermart de Fovea arene miles scabinus et
+  - (24) Henricus Overstolz
+  cs:
+  - (1) Iohannes Iůde,
+  - (2) Rutgerus Raitz, rytíř, šepmistr {scabinus},
+  - (3) Emundus de Baculo,
+  - (4) Wernerus Overstoltz na Rýnské ulici, šepmistr,
+  - (5) Gobelinus Hardevůst na Rýnské ulici,
+  - (6) Theodericus Gir de Kovilzhoven, šepmistr,
+  - (7) Hermannus Hardevůst,
+  - (8) Henricus Iůde,
+  - (9) Henricus Hardevůst,
+  - (10) Henricus Gryn, šepmistr,
+  - (11) Wernerus Overstolz de Fovea arene, šepmistr,
+  - (12) Gerardus de Lyntgassen, šepmistr,
+  - (13) Hildegerus Hirtzlin,
+  - (14) Bruno Schoinweder,
+  - (15) Hildegerus, pán de Stessa, rytíř, šepmistr,
+  - (16) Godeschalcus Overstolz in Vilzergravenᶜ, šepmistr,
+  - (17) Theodericus de Cervo, šepmistr,
+  - (18) Tilmannus Cleyngedancg,
+  - (19) Iohannes de Cornu, šepmistr,
+  - (20) Robinus Gryn,
+  - (21) Franco Gir de Schonecken, šepmistr,
+  - (22) Iohannes Quattermart de Domo ducis, rytíř,
+  - (23) Iohannes Quattermart de Fovea arene, rytíř, šepmistr, a
+  - (24) Henricus Overstolz
+- typ: odstavec
+  de: '. . officiati de richerzechgeyde in perpetuum cognoscere veritatem:'
+  cs: '. . úředníci Richerzeche {richerzechgeyde}, [dáváme všem] navěky poznat pravdu:'
+- typ: odstavec
+  de: Gestattung des Gewandschnittes für Angehörige und Angestellte.
+  cs: Povolení prodeje sukna na střih pro příbuzné a zaměstnance.
+- typ: odstavec
+  de: 1. Quod matura deliberacione prehabita concedimus per presentes . . dilectis nostris . . concivibus . . officium lanei panni in foro Grecorum et in Oyrsbůrch exercentibusᵈ liberam potestatem incidendi
+  cs: 1. Že po předchozí zralé úvaze touto listinou udělujeme našim milým spoluměšťanům, kteří provozují řemeslo vlněného sukna na Řeckém trhu a v Oyrsbůrchuᵈ, svobodnou moc stříhat {incidendi}
+- typ: odstavec
+  de: 'a) Rückseite von späterer Hand: wullenampt.'
+  cs: 'a) Na rubu pozdější rukou: wullenampt.'
+- typ: odstavec
+  de: b) Vor fast jedem Namen stehen 2 Reverenzpunkte.
+  cs: b) Téměř před každým jménem stojí 2 tečky na znamení úcty.
+- typ: odstavec
+  de: c) Aus Vilzegraven verbessert.
+  cs: c) Opraveno z Vilzegraven.
+- typ: odstavec
+  de: d) Vorl. excercentibus.
+  cs: d) Předloha excercentibus.
+- typ: odstavec
+  de: ¹ Es sind alle Eigentumsanteile bis auf ¹/₂₄ vertreten. Der Jahreszins beträgt zusammen für das ganze Haus 40 Mark.
+  cs: ¹ Zastoupeny jsou všechny vlastnické podíly kromě ¹/₂₄. Roční nájemné činí za celý dům celkem 40 marek.
+poznamky:
+- n: 1
+  text: 'Richerzeche (richerzechgeyde) – kolínské sdružení předních patricijských rodů, které až do 14. století dohlíželo na řemesla, udělovalo cechům práva a vykonávalo tržní dozor; jeho úředníci (officiati, Amtleute) zasedali v měšťanském domě. Seznam jmen tvoří přední patricijové, mnozí z nich šepmistři (scabini) městského soudu.'
+- n: 2
+  text: 'Gewandschnitt (incidere pannos) – prodej sukna na střih („na loket“), výsada kupců se suknem (Gewandschneider); tkalci vlny směli normálně prodávat jen celá sukna.'

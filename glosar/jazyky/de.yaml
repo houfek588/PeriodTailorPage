@@ -1,6 +1,694 @@
-# Tvary originálu pro jazyk "de" (2. vrstva – viz GLOSAR.md). Zatím prázdné – doplní se s první knihou v tomto jazyce.
+# Tvary originálu pro jazyk "de" (2. vrstva – viz GLOSAR.md). Každý klíč v `tvary` musí existovat v glosar/zaklad.yaml.
+# Normalizace build.norm_de: malá písmena, bez přehlásek a ů, ey→ei, ai/ay→ei, v→f, th→t; koncovky n/en/e/s/es/er/ern/em.
+# První kniha: loesch-1907 (kolínské cechovní listiny, kolínská středohornoněmčina, latina a němčina editora 1907).
 
-bez_odkazu: []
+bez_odkazu:
+- wollen
+- sijden
+- weiter
+- weite
+- raten
 homonyma: {}
 k_rozhodnuti: {}
-tvary: {}
+tvary:
+  akciza:
+  - assise
+  - assijse
+  - Accise
+  - axijse
+  - axise
+  - assinse
+  am:
+  - ame
+  amtman:
+  - amptman
+  - Amtmann
+  - amptmann
+  barchet:
+  - sardoich
+  - sarrock
+  - Sartuch
+  - Barchent
+  barvir:
+  - verwer
+  - ferwer
+  - Färber
+  barvir-morenou:
+  - roeder
+  bavlna:
+  - boumwolle
+  - boumwollen
+  - boůmwolle
+  - Baumwolle
+  belit:
+  - bleichen
+  - bleicherse
+  - bleicher
+  bez-stravy:
+  - vurrechtes
+  - vorrechtes
+  - vurrechtz
+  bily-penik:
+  - albus
+  - wijspennink
+  - wispenninge
+  - wispenning
+  - wyspennink
+  - alb.
+  boryt:
+  - Waid
+  - weide
+  - weidener
+  bratrstvo:
+  - broiderschaf
+  - broiderschaft
+  - broderschaf
+  - broderschaft
+  - brůderschaf
+  - broederschaf
+  - brůederschaf
+  - fraternitas
+  - fraternitate
+  - fraternitatis
+  - fraternitatem
+  - fraternitati
+  - broderschoff
+  - broderschof
+  - Bruderschaft
+  cech:
+  - ampt
+  - amptz
+  - ambacht
+  - Amt
+  - officium
+  - garnampt
+  - zunft
+  - ampte und zunft
+  - Handwerkerzünfte
+  - zunfte
+  cech-hedvabnic:
+  - sijdeampt
+  - sideampt
+  - sidampt
+  - sidemecherampt
+  - Seidamt
+  - sideamptz
+  - sidamptz
+  - sidemecheramptz
+  - sijdampt
+  cech-krejcich:
+  - schroederampt
+  - Schröderamt
+  - schroderampt
+  - snyder ampt
+  - snyder amptz
+  - snyderampt
+  cechmistr:
+  - amptzmeister
+  - Amtsmeister
+  - amptmeister
+  - amptzmeistere
+  cechovni-listina:
+  - amptzbrief
+  - amptzbriefs
+  - amptzbrieve
+  - Amtsbrief
+  celnik:
+  - Zöllner
+  - theolonarius
+  - theolonario
+  cepice:
+  - mutze
+  - mutzen
+  cesacka-vlny:
+  - kemmersse
+  - kemmerssen
+  ctyricet-ctyri:
+  - vierindvierzich
+  - Vierundvierziger
+  dilna:
+  - werkstat
+  - werkstatt
+  dohodce:
+  - underkeufer
+  - ůndercoufer
+  - ůndercoufere
+  - Makler
+  - mecheler
+  - underkouffer
+  dohodne:
+  - underkouf
+  - voringe
+  - voringen
+  drom:
+  - drome
+  fejda:
+  - Fehde
+  - veede
+  gaffel:
+  - gaffel
+  - gaffelhuis
+  - gaffelhuisse
+  hala:
+  - halle
+  - Halle
+  haler:
+  - haller
+  - hl.
+  hedvabi:
+  - Seide
+  - sijde
+  - siden
+  hedvabnice:
+  - sidemechersche
+  - sidemechersen
+  - sijdmechersen
+  - Seidweberin
+  - Seidweberinnen
+  - Seidmacherin
+  - heuftsidemechersche
+  - heuftsidefrawe
+  - heuftsidefrawen
+  hladic:
+  - slichter
+  - Schlichter
+  - Tuchglätter
+  hladirna:
+  - slichthuis
+  - slijchthuis
+  hostina-sluzba:
+  - dienst
+  - deinst
+  - conredum
+  hostinsky:
+  - wirt
+  houne:
+  - kotz
+  - kotzen
+  - kotze
+  huka:
+  - heuke
+  - mansheuke
+  jehneci-vlna:
+  - lampwolle
+  - lampwollen
+  kabatec:
+  - wammes
+  - wambois
+  - wammesch
+  - Wams
+  - wambusch
+  kamenec:
+  - alluin
+  - Alaun
+  karty:
+  - karten
+  klobucnik:
+  - hoedemecher
+  - Hutmacher
+  - vilzhuedemecher
+  - vilzhuedemechere
+  - hodemecher
+  - filzhodemecher
+  - filzhodemechern
+  - Filzhutmacher
+  kniha-pokut:
+  - boisboich
+  - boisbouch
+  - boisboůch
+  koflik:
+  - kop
+  - koppe
+  komise:
+  - Schickung
+  - schickonge
+  kozesinove-zbozi:
+  - Pelzwerk
+  - buntwerk
+  - peltzwerk
+  kozesnik:
+  - Kürschner
+  - buntworter
+  - Buntwörter
+  - Pelzer
+  - buntwortere
+  - peltzer
+  - kursener
+  kram:
+  - gadem
+  - gadom
+  - gademe
+  - gedeme
+  - geidemen
+  - geddeme
+  - cubicula
+  - cubiculis
+  - Gademen
+  - under den gedemen
+  - unter den Gademen
+  - gadoim
+  krejci:
+  - schroder
+  - schroeder
+  - Schröder
+  - schrodere
+  - sartor
+  - sartores
+  - schroedelinge
+  - snyder
+  - snydern
+  - cleyder snyder
+  - snydere
+  kukla:
+  - kogel
+  - kogelen
+  kupec-se-suknem:
+  - gewantsnider
+  - gewantsnijder
+  - gewantsnyder
+  - gewantsnydere
+  - Gewandschneider
+  - waitmenger
+  - waitmengere
+  - pannicida
+  - pannicidae
+  - pannicidarum
+  - pannicidis
+  kupecky-dum:
+  - koufhuis
+  - koufhuise
+  kvarta:
+  - quart
+  - quarte
+  libra-vaha:
+  - phunt
+  - pontz
+  limec:
+  - koller
+  loket:
+  - elle
+  - elen
+  - eilen
+  lot:
+  - loit
+  - loyt
+  maldr:
+  - malder
+  marka:
+  - marck
+  - marchas
+  - marcas
+  - marcarum
+  - m.
+  - mark
+  - mr.
+  - mr. brabantz
+  - mark brab.
+  meric:
+  - stricher
+  - strijcher
+  - Tuchmesser
+  mestan:
+  - burger
+  mestska-rada:
+  - rait
+  - rat
+  - Rat
+  - raid
+  - rade
+  - raitz
+  mistr:
+  - meister
+  - meystere
+  - magistri
+  - magistris
+  - magister
+  mistr-pametnich-knih:
+  - magister memoriarum
+  - magistri memoriarum
+  - magistris memoriarum
+  - magistro memoriarum
+  mistryne:
+  - meistersse
+  - meistersen
+  - meisterschen
+  - meisterse
+  - meisterssen
+  morena:
+  - roede
+  mzda:
+  - loyn
+  - loyns
+  - dageloyn
+  - dageloin
+  - degelichen loyn
+  - loin
+  narizeni:
+  - ordinancie
+  - ordinancien
+  - gebot
+  - gebode
+  nit:
+  - garn
+  - gaern
+  - gare
+  nohavice:
+  - hoisen
+  - haesin
+  - hosen
+  nohavickar:
+  - hoismecher
+  okraj-latky:
+  - litzen
+  - litschen
+  pacholek:
+  - knape
+  - knappe
+  paprsek:
+  - ret
+  - riet
+  pecet:
+  - segel
+  - siegel
+  pecetni-dum:
+  - siegelhuis
+  - segelhuis
+  penik:
+  - pennink
+  - penninge
+  - denarius
+  - denarii
+  - denariis
+  - denariorum
+  - pennig
+  - denarium
+  - Denare
+  - denarios
+  plast:
+  - mantel
+  platidlo:
+  - paiment
+  - paimentz
+  - paiement
+  - pagament
+  - pagamentum
+  platno:
+  - lijnwat
+  - lijnwait
+  - Leinwand
+  - lynen duch
+  - lynen duche
+  plomba:
+  - blij
+  - blije
+  plombovaci-klesti:
+  - zange
+  pokladnice:
+  - schrijn
+  - schrin
+  - schrine
+  - schrijne
+  pokladnice-pokut:
+  - boisskiste
+  - boissekiste
+  pokuta:
+  - boisse
+  - boesse
+  - bůesse
+  - bruche
+  - brůchge
+  - pene
+  - emenda
+  - buisse
+  porta:
+  - gebunt
+  posel:
+  - bode
+  - boiden
+  - boeden
+  postrihac:
+  - schorre
+  - schoerre
+  - scherre
+  - schorren
+  - Tuchscherer
+  - doichscherre
+  - doichscherreamptz
+  - doichscherreampt
+  pradlena:
+  - Garnmacherin
+  - Garnmacherinnen
+  - Goldspinnerin
+  - goultspenresse
+  - goultspenrissen
+  - spinnersche
+  pradlena-hedvabi:
+  - Seidspinnerin
+  - Seidspinnerinnen
+  prezencni-penize:
+  - presencie
+  - presencien
+  prikryvka:
+  - deckelocher
+  - decklochen
+  - deckloch
+  prisaha:
+  - eyd
+  - eyde
+  - eit
+  prodej-na-strih:
+  - gewantsnit
+  - Gewandschnitt
+  - snit
+  - snyt
+  - snede
+  - sniede
+  - zu sniede
+  - zů snede
+  - ze snede
+  - zo snede
+  purkmistr:
+  - burgermeister
+  - Bürgermeister
+  radni-pritel:
+  - raitzfrunde
+  ram-napinaci:
+  - ramen
+  - raemen
+  - rame
+  rentmistr:
+  - rentmeister
+  rentovni-komora:
+  - rentkamer
+  rucitel:
+  - burge
+  - bůrge
+  - fideiussor
+  - fideiussores
+  - fideiussorum
+  samet:
+  - Samt
+  - fluweel
+  saty:
+  - cleider
+  - cleit
+  - cleidink
+  - cleydungh
+  sepmistr:
+  - scabinus
+  - scabini
+  - scheffen
+  - Schöffen
+  silink:
+  - schillinc
+  - schillinge
+  - solidos
+  - solidi
+  - solidorum
+  - schilling
+  - schillinghe
+  spolkova-listina:
+  - verbuntbrief
+  - verbontbrief
+  - Verbundbrief
+  spolubratr:
+  - broeder
+  - broider
+  - broidere
+  - broedere
+  - brůder
+  - brůdere
+  - brůedere
+  - broderen
+  - amptzgenoissen
+  - amptzgenoisse
+  - broder
+  spravce-haly:
+  - hallmeister
+  - Hallenmeister
+  - hallemeister
+  spravce-pokladnice:
+  - schrinmeister
+  - schrijmeister
+  - schrinmeistere
+  - schrijmeistere
+  stapel:
+  - staepel
+  - stappel
+  - staepelgelt
+  - staepelgelde
+  starek:
+  - meisterknecht
+  - meisterkneicht
+  strihaci-stul:
+  - taifel
+  - taifelen
+  striz:
+  - scharen
+  - schorhare
+  suknice:
+  - rock
+  - vrauwenrock
+  - Samtrock
+  sukno:
+  - doich
+  - gewant
+  - gewantz
+  - Tuch
+  - laken
+  - lijnendoich
+  - gewand
+  - doech
+  sultys:
+  - scholtis
+  - scholteiß
+  - scholteiße
+  - Schultheiss
+  - Schultheiß
+  - villicus
+  - villico
+  svadlena:
+  - schroedersse
+  - schroedersen
+  svec:
+  - Schuhmacher
+  - schomecher
+  tabard:
+  - tabbart
+  - tapert
+  - tabert
+  - thabart
+  - tabart
+  - Tappert
+  tkadlec-barchetu:
+  - sardoichswever
+  - Sartuchweber
+  - Barchentweber
+  - sardoichsampt
+  - sarrocksampt
+  - sardoichsamptz
+  tkadlec-cichovin:
+  - Ziechenweber
+  - ziechampt
+  - zeichampt
+  - Sacktuchweber
+  tkadlec-platna:
+  - lijnenwever
+  - Leineweber
+  - lijnenampt
+  - lijnenamptz
+  - Leineweberamt
+  tkadlec-vlny:
+  - wullenwever
+  - wullenweveren
+  - Wollenweber
+  - Gewandmacher
+  - wullenampt
+  - wullenamptz
+  - wůllenampt
+  - Wollenamt
+  - wollenampt
+  - wollenamptz
+  tkalcovsky-stav:
+  - gezauwe
+  - gezaůwe
+  - gezouwe
+  - gezo̊we
+  - gezauw
+  tovarys:
+  - knecht
+  - kneicht
+  - geselle
+  ucednice:
+  - leirdochter
+  - dochter
+  - dochtere
+  ucen:
+  - leirknecht
+  - leirjunge
+  - lerknecht
+  - leirkneichte
+  - leerknabe
+  - lereknabe
+  - leerknaben
+  - lereknaben
+  upravce-sukna:
+  - zeuwer
+  - zeůwer
+  valchar:
+  - volre
+  - voller
+  - wollre
+  vlna:
+  - wolle
+  - wulle
+  vlnarska-kuchyne:
+  - Wollküche
+  - Wolkůche
+  - wullenkoichen
+  vlneny-odpad:
+  - flocken
+  vymahac:
+  - vorderere
+  - requisitor
+  - requisitores
+  - requisitoribus
+  vysivac:
+  - wapensticker
+  - Wappensticker
+  - sidensticker
+  - bordurwirker
+  - wapenstickerampt
+  - wapenstickeramptz
+  vysluzily:
+  - verdient
+  - verdeynt
+  - verdeint
+  - verdiende
+  - verdeinde
+  - verdienden
+  - deservitus
+  - deserviti
+  - deservitis
+  - deservitorum
+  - verdeinde broderschaf
+  - verdienden broderen
+  zaplombovat:
+  - blijen
+  - geblijet
+  - blyen
+  zavoj:
+  - sleyer
+  - sleier
+  - Schleier
+  zlaty:
+  - gulden
+  - rh. Gulden
+  - rijnsche gl.
+  - overlensche gl.
+  - oeverlensche gl.
+  - sware gl.
+  - gl.
+  znacka:
+  - zeichen
+  - zeichenen

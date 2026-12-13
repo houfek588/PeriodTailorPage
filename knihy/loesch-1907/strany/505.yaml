@@ -1,0 +1,60 @@
+id: '505'
+list: '505'
+strana: recto
+sken: 512
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sich iemant van in vergesse ind in der hallen of vur der hallen einiche trefflige unhoeschiet begienge mit worden of mit werken, des man in kuntligen oevergain kunde, so haint unse herren oeverdraegen, dat derselve achter der zijt sich nummerme an dem ampte generen sall ind sall darzo zien jair usser Coelne sijn ind blijven. Were ouch sache, dat iemant van in einge unhoeschiet up iren gaffelhuisse begienge, dat sall dat ampte richten ind boissen na uswisungen irs amptz boiche.
+  cs: |-
+    někdo z nich zapomněl a v hale {hallen} nebo před halou se dopustil nějaké závažné neslušnosti slovy nebo skutky, z níž by mohl být zjevně usvědčen, usnesli se naši páni, že se tentýž od té doby už nikdy nesmí živit cechovním řemeslem {ampte} a navíc má být a zůstat deset let mimo Kolín. Kdyby se také někdo z nich dopustil nějaké neslušnosti v jejich domě gaffelu {gaffelhuisse}, má to cech soudit a pokutovat podle znění knihy svého cechu.
+- typ: odstavec
+  de: Androhung strenger Strafen und der Entziehung des Stempels.
+  cs: Pohrůžka přísnými tresty a odnětím pečetidla.
+- typ: odstavec
+  de: |-
+    3. Ind were sache, dat herenboiven unse herren v. r. vernemen, dat sich dat ampt mit der zangen ind wagen niet also en hielden ind regierden, as vurs. steit, und ouch dat under in alsulche trefflige zwist achter deser zijt me uperstoenden, so haint unse herren oeverdragen, dat ein rait zerzijt sich der zangen ind des amptz underwinden ind anneimen willen zo regieren, updat dat ampte in eren gehalden werde. Ind unse herren willent dan vortme alle gebrech des amptz also strenkligen doin richten ind straifen, as in dunkt, dat des noit geboere, ind ein ander daran gedenke.
+  cs: |-
+    3. A kdyby naši páni z rady přesto zvěděli, že cech s kleštěmi {zangen} a vahou nezachází a nespravuje je tak, jak výše psáno, a také že by mezi nimi po této době opět vznikly takové závažné spory, usnesli se naši páni, že rada, která bude v tu dobu úřadovat, se kleští i cechu ujme a vezme je do své správy, aby byl cech udržován ve cti. A naši páni pak dále dají všechny prohřešky cechu soudit a trestat tak přísně, jak se jim bude zdát nezbytné, aby si to jiní vzali k srdci.
+- typ: odstavec
+  de: |-
+    Actum et infirmatum anno domini millesimo quadringentesimo nono ipso die b. Theodori martyris.
+  cs: |-
+    Jednáno a potvrzeno léta Páně tisícího čtyřstého devátého, právě v den blahoslaveného Theodora mučedníka[^1].
+- typ: odstavec
+  de: Rmem. I ff. 47—47'.
+  cs: Rmem. I ff. 47–47'.
+- typ: nadpis
+  uroven: 2
+  de: 754. 1410 Mai 21. Der Rat nimmt die Ernennung der Richter, Wieger und Makler in der Wollküche wieder für sich in Anspruch¹.
+  cs: 754. 21. května 1410. Rada si opět vyhrazuje jmenování soudců, vážných a dohodců ve vlnařské kuchyni {Wollküche}¹.
+- typ: odstavec
+  de: Gedruckt Stein II SS. 206—207.
+  cs: Otištěno Stein II SS. 206–207.
+- typ: nadpis
+  uroven: 2
+  de: 755. 1410 Juni 20². Van dem raitzkůr in dem wullenampte. R.-V., sie nach Gebühr zu halten und J. Kepler nicht ohne vorherige Anzeige zu wählen.
+  cs: 755. 20. června 1410². O volbě do rady v cechu tkalců vlny. Nařízení rady, aby ji konali, jak se sluší, a J. Keplera nevolili bez předchozího ohlášení.
+- typ: odstavec
+  de: |-
+    Id sij zu wissen, dat unse herren v. r. oeverdragen hant ind hant Peter van Wichterich, Johan van Waldenbergh, Johan van Lendynckhusen ind Philips van Sleyde doin sagen, want sij zerzijt van des wullenamptz wegen zo raide saissen, dat sij under iren vrunden in irem ampte bestellen solen, dat die kůer geschien sall alzijt, as sich die billigen geburt, alsodat geine irronge davan geschieᵃ, ind ouch dat sij Jacob Kepler niet zo raide en kiesen zo geinre zijt, sij en doen dat dan unsen herren v. r., die zerzijt sint, irst kunt. Concordatum feria sexta post Viti.
+  cs: |-
+    Budiž vědomo, že naši páni z rady se usnesli a dali Peterovi van Wichterich, Johanovi van Waldenbergh, Johanovi van Lendynckhusen a Philipsovi van Sleyde, kteří tehdy zasedali v radě za cech tkalců vlny {wullenamptz}, oznámit, aby mezi svými přáteli ve svém cechu zařídili, aby se volba {kůer} konala vždy tak, jak se po právu sluší, tak aby z toho nevzešel žádný zmatekᵃ, a také aby Jacoba Keplera nikdy nevolili do rady, leda by to předtím oznámili našim pánům z rady, kteří budou v tu dobu úřadovat. Usneseno v pátek po sv. Vítu.
+- typ: odstavec
+  de: Rmem. I f. 51.
+  cs: Rmem. I f. 51.
+- typ: odstavec
+  de: a) Die Worte v. alsodat bis geschie sind von der Hand des Textes nachgetragen.
+  cs: a) Slova od alsodat po geschie jsou doplněna rukou, která psala text.
+- typ: odstavec
+  de: ¹ Bis dahin wurden diese Beamten vom Wollenamte gewählt. S. n. 78 § 11.
+  cs: ¹ Do té doby tyto úředníky volil cech tkalců vlny. Viz č. 78 § 11.
+- typ: odstavec
+  de: ² Die Jahreszahl ergiebt sich aus dem Platze in der Vorlage.
+  cs: ² Letopočet vyplývá z místa zápisu v předloze.
+poznamky:
+- n: 1
+  text: 'Sv. Theodor mučedník (Theodor Tiro) se slavil 9. listopadu – odtud editorovo datum 9. listopadu 1409. „Infirmatum“ stojí v předloze místo „firmatum“ (potvrzeno).'

@@ -1,0 +1,111 @@
+id: '388'
+list: '388'
+strana: verso
+sken: 395
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Näheres über das Meisterstück.
+  cs: |-
+    Podrobnosti o mistrovském kusu.
+- typ: odstavec
+  de: |-
+    7. Vort dat werk, dat he behelt, dat sall he zo 8 dagen brengen ind die lude, den dat werk zobehoirt, mit ind die meistere dat laissen besien ind danneaf ein vierdel wijns zo geschenke geven. Ind en sall gein werk daentuschen snijden noch machen, dat werk, dat he gesneden hait, id en sij ierst besien. Ind machde he einich werk daentuschen, asmaench stucke, asmaenche m. gilt he zo boissen.
+  cs: |-
+    7. Dále dílo {werk}, které se mu zdaří, má do 8 dnů přinést, a s ním i lidi, jimž dílo patří, a dát je mistrům prohlédnout a darovat jim za to čtvrtku {vierdel} vína. A mezitím nesmí stříhat ani dělat žádné jiné dílo, dokud dílo, které ustřihl, nebude nejprve prohlédnuto. A kdyby mezitím nějaké dílo udělal, kolik kusů, tolik marek {m.} zaplatí pokutou.
+- typ: odstavec
+  de: |-
+    Anmeldung der Wohnung. Besitz eines Harnisches.
+  cs: |-
+    Ohlášení bydliště. Držení zbroje.
+- typ: odstavec
+  de: |-
+    8. Vort sall he sijn huis wijsen, wa man in vinde zo gebode.
+  cs: |-
+    8. Dále má ukázat svůj dům, kde ho lze zastihnout, je-li obeslán.
+- typ: odstavec
+  de: |-
+    9. Vort sall he sijn voll harnesch haven in behoif der steide ind in sijnsselfs urber.
+  cs: |-
+    9. Dále má mít svou plnou zbroj {harnesch} k potřebě města i ke svému vlastnímu užitku.
+- typ: odstavec
+  de: |-
+    Bruderschaftsbuch Z 163 ff. 5'—6.
+  cs: |-
+    Kniha bratrstva (Bruderschaftsbuch) Z 163 fol. 5'–6.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    613. 1409 Apr. 16. R.-V. Den Gesellen wird verboten, ohne Erlaubnis ihrer Meister altes oder neues Werk zu machen.
+  cs: |-
+    613. 16. dubna 1409. Nařízení rady. Tovaryšům se zakazuje dělat bez svolení jejich mistrů staré nebo nové dílo.
+- typ: odstavec
+  de: |-
+    In den jaren uns herren MCCCCIX des 16 dages in april.
+  cs: |-
+    Léta Páně 1409, 16. dne v dubnu.
+- typ: odstavec
+  de: |-
+    It si zo wissen, dat unse hern v. r. verboden hain allen gesellen, de da denen eren meisteren ind der stede unvereit sin, dat si gein werk machen in solen, wer nuwe noch alt, it en were sache mit wist ind willen sins meisters up sinre taifelen. Ind weir't sache, dat einich kneicht einich werk machde, as vurs. steit, dat man de boisse davan nemen sal, as sich dat heischt.
+  cs: |-
+    Budiž věděno, že naši páni z rady zakázali všem tovaryšům {gesellen}, kteří slouží svým mistrům a městu nepřísahali {unvereit}, aby dělali jakékoli dílo, ať nové, nebo staré[^1], leda s vědomím a vůlí svého mistra na jeho stole {taifelen}[^2]. A kdyby nějaký tovaryš {kneicht} udělal nějaké dílo, jak je výše řečeno, má se za to vybrat pokuta, jak náleží.
+- typ: odstavec
+  de: |-
+    Dit is usgesaicht overmitz Rolant den teschmecher, Johan vanᵃ Aiche schoinmecher, Reymer den goltsleger¹, de van unsen hern darbi geschickt waren.
+  cs: |-
+    To bylo vyhlášeno prostřednictvím Rolanta, brašnáře, Johana vanᵃ Aiche, obuvníka, a Reymera, zlatotepce¹, kteří k tomu byli vysláni našimi pány.
+- typ: odstavec
+  de: |-
+    De 4ᵇ meistere zo der zijt waren Richkoyntz, Godert bi s. Kathrinen, Symon in der Jodengassen, Wyllem an der Haichtportzen.
+  cs: |-
+    Čtyřmiᵇ mistry byli v té době Richkoyntz, Godert u sv. Kateřiny, Symon v Židovské ulici a Wyllem u brány Haichtportze.
+- typ: odstavec
+  de: |-
+    Item dese vurs. punten quamen van eime gesellen, der heisch Hans van Monster, der sich so wravelich intgain de meistere laicht as van bruchen wegen. Ind eme wart bevolen van unsen hern, dat he den meisteren gehoirsam sin solde. Ind queme einche clage van eme me, dat wolden si an eme richten, ein ander solde daran gedenken.
+  cs: |-
+    Také tyto výše řečené články vznikly kvůli jednomu tovaryši jménem Hans van Monster, který se tak svévolně postavil proti mistrům kvůli pokutám. A naši páni mu nařídili, aby byl mistrům poslušný. A kdyby na něj přišla ještě nějaká stížnost, potrestají ho za to tak, že si to jiný zapamatuje.
+- typ: odstavec
+  de: |-
+    Bruderschaftsbuch Z 163 f. 2'.
+  cs: |-
+    Kniha bratrstva Z 163 f. 2'.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    614. (1409—1423)². Ratsverordnung (?). Die herrschaftlichen Schneider sollen nicht um Lohn für Dritte arbeiten.
+  cs: |-
+    614. (1409–1423)². Nařízení rady (?). Panští krejčí nemají pracovat za mzdu pro třetí osoby.
+- typ: odstavec
+  de: |-
+    Item alle degene, de heirschaf denen ind kemerlink sin, de mogen machen na goder alder gewonden alle de cleidink, de irme
+  cs: |-
+    Také všichni ti, kdo slouží pánům a jsou komorníky {kemerlink}[^3], smějí podle dobrého starého zvyku dělat všechny šaty {cleidink}, které jejich
+- typ: odstavec
+  de: |-
+    a) Vorl. der.
+  cs: |-
+    a) Předloha: der.
+- typ: odstavec
+  de: |-
+    b) IIII ist übergeschrieben.
+  cs: |-
+    b) IIII je připsáno nad řádek.
+- typ: odstavec
+  de: |-
+    ¹ Reymer van Glesch. S. n. 103 Name 6.
+  cs: |-
+    ¹ Reymer van Glesch. Viz č. 103, jméno 6.
+- typ: odstavec
+  de: |-
+    ² Nach dem Platze in der Vorlage. Die Hand ist dieselbe wie in der R.-V. von 1409 (n. 613).
+  cs: |-
+    ² Podle místa zápisu v předloze. Ruka je táž jako v nařízení rady z roku 1409 (č. 613).
+poznamky:
+- n: 1
+  text: „Nuwe noch alt“ – nové dílo (šití nových oděvů) i staré dílo (opravy a přešívání obnošených oděvů), obojí vyhrazené mistrům.
+- n: 2
+  text: „Taifel“ (Tafel) – krejčovský stůl, na němž mistr stříhal a šil; práce „na mistrově stole“ = v jeho dílně a pod jeho dohledem.
+- n: 3
+  text: „Kemerlink“ – komorník, sluha ve službách šlechtice či jiného pána („heirschaf“); editorův nadpis je nazývá panskými krejčími, tj. krejčími v osobní službě pána, kteří šijí pro jeho dům.

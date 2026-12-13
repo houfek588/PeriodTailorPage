@@ -1,0 +1,45 @@
+id: '355'
+list: '355'
+strana: recto
+sken: 362
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Sacktuchweber (Ziechenweber)¹.
+  cs: Tkalci pytloviny a cíchovin (Sacktuchweber, Ziechenweber)¹.
+- typ: nadpis
+  uroven: 2
+  de: 579. 1359 Nov. 29. Erwerbung eines Hauses.
+  cs: 579. 29. listopadu 1359. Získání domu.
+- typ: odstavec
+  de: |-
+    Conradus de Gemenich erwirbt in usus omnium suorum sociorum pertinentium ad officium personarum dictorum zeichwortere Coloniensium ein Haus in Deifgassen cum structura dicta rame zu freiem Eigentum für Conrad et omnes sibi nunc et postremo complices ac socii officii dicti zeichwortere Colonienses².
+  cs: |-
+    Conradus de Gemenich získává pro potřebu všech svých druhů, kteří náležejí k cechu {officium} osob zvaných kolínští tkalci cíchovin {zeichwortere}, dům v Deifgasse se stavbou zvanou rám {rame}[^1] do svobodného vlastnictví pro Conrada a pro všechny jeho nynější i budoucí společníky a druhy z cechu zvaného kolínští tkalci cíchovin².
+- typ: odstavec
+  de: Schreinsbuch n. 58 f. 12'.
+  cs: Schreinsbuch n. 58 f. 12'.[^2]
+- typ: nadpis
+  uroven: 2
+  de: 580. 1455 Mai 20. Das Sartuch- und das Leineweberamt einigen sich mit dem Ziechamt über den Ort der Vereidigung, die Wachenverteilung, die Verhütung neuen Unfriedens und die Aufbewahrung des Verbundbriefs. (Ausfertigung für das Ziechamt.)
+  cs: 580. 20. května 1455. Cech tkalců barchetu a plátenický cech se dohodují s cechem tkalců cíchovin o místě skládání přísahy, rozdělení stráží, předcházení novým rozbrojům a uložení Listiny spolku. (Vyhotovení pro cech tkalců cíchovin.)
+- typ: odstavec
+  de: Wir meistere ind gemeine sarrox- ind lijnenweveramptz
+  cs: My, mistři a celý cech tkalců barchetu a plátna {sarrox- ind lijnenweveramptz}
+- typ: odstavec
+  de: |-
+    ¹ Über ihr Arbeitsgebiet giebt eine undatierte Eingabe (16. Jahrh. Mitte) Auskunft. Sartuch-, Leinen- und Ziechenamt zeigen ein Übereinkommen an, dass die Ziechenweber ziechen- und sackdoich, dae man secke uis machen mach, die Leineweber ziechenbilde als zo taifellaiken ind twelen ader dergelichen zu verfertigen allein befugt sind. (Zunftsachen, Papierblatt.)
+  cs: |-
+    ¹ O oboru jejich práce podává zprávu nedatované podání (polovina 16. stol.). Cech tkalců barchetu, plátenický cech a cech tkalců cíchovin oznamují dohodu, že tkalci cíchovin jsou výhradně oprávněni zhotovovat cíchovinu a pytlovinu {ziechen- und sackdoich}, z níž se dají dělat pytle, tkalci plátna pak vzorované plátno {ziechenbilde}, jako na ubrusy a ručníky {taifellaiken ind twelen} nebo podobně. (Zunftsachen, papírový list.)
+- typ: odstavec
+  de: |-
+    ² 1360 März 26 lösen derselbe Conradus et omnes socii societatis officii dicti zeichworterambt eine Rente an dem Hause ab. Ebd. f. 13'. Beide Urkunden ausführlicher bei Lau S. 209, Anmerk. 4.
+  cs: |-
+    ² 26. března 1360 vykupují týž Conradus a všichni druzi společenství cechu zvaného zeichworterambt rentu váznoucí na domě. Tamtéž f. 13'. Obě listiny podrobněji u Laua S. 209, Anmerk. 4.
+poznamky:
+- n: 1
+  text: Rám (rame, Rahmen) – napínací rám na sušení a napínání utkaných kusů látky; stál zpravidla na dvoře nebo za domem a patřil k základnímu vybavení tkalcovských cechů.
+- n: 2
+  text: Schreinsbuch, šrajnová kniha – kniha kolínského šrajnu (Schrein), farní úřední evidence převodů nemovitostí a zástav; zápisy jsou latinské.

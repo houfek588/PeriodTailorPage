@@ -1,0 +1,65 @@
+id: '385'
+list: '385'
+strana: recto
+sken: 392
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Schneider (Schröder)¹.
+  cs: |-
+    Krejčí (Schneider, Schröder)¹.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    609. 1373 Aug. 31—Sept. 28². Der Rat verbietet Schneidern und Tuchglättern, Waffen zu besitzen.
+  cs: |-
+    609. 31. srpna – 28. září 1373². Rada zakazuje krejčím a hladičům sukna držet zbraně.
+- typ: odstavec
+  de: |-
+    Item notandum, quod sartores et slichterenᵃ non habebunt arma. Et hoc est ita ordinatum per dominos nostros.
+  cs: |-
+    Také je třeba poznamenat, že krejčí {sartores} a hladiči sukna {slichteren}ᵃ nebudou mít zbraně. A tak to nařídili naši páni.
+- typ: odstavec
+  de: |-
+    Bürgeraufnahmebuch C 655 f. 23'. Ohne näheres Datum gedruckt Quellen I S. 172.
+  cs: |-
+    Kniha přijímání měšťanů (Bürgeraufnahmebuch) C 655 f. 23'. Bez bližšího data otištěno Quellen I S. 172.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    610. (1397—1409) um September 1³. Das Domkapitel bekundet, dass die Schneider eine Bruderschaft zur Unterhaltung von 5 Kerzen am Heiligenkreuzaltar gestiftet haben, und nimmt sie zugleich in die Bruderschaft St. Peters auf.
+  cs: |-
+    610. (1397–1409) kolem 1. září³. Dómská kapitula osvědčuje, že krejčí založili bratrstvo k udržování 5 svící u oltáře sv. Kříže, a zároveň je přijímá do bratrstva sv. Petra.
+- typ: odstavec
+  de: |-
+    In dem namen des herren amen! Dat capitel des Doems van Coelne dat doit kunt euwige selicheit in got dem herren allen minschen, die diesen brief sehen ader hoeren leisen.
+  cs: |-
+    Ve jménu Páně, amen! Kapitula kolínského dómu oznamuje a přeje věčnou spásu v Bohu Pánu všem lidem, kteří tento list uvidí nebo uslyší číst.
+- typ: odstavec
+  de: |-
+    Wa dat die dinge, die da besat of bestediget werden in die ere goitz und sijner lieven heilgen, dat die billichen ind moegelichen zo loven sint ind in ewiger gedeichtnisse zo behalden sijnt, darumb so doin wir dat capitel des Doems zo Coelne kunt ind offenbair, wa dat die frunt goitz in Christo unserem herren, die schroeder der stat van Coelne haven begeirt ind gemacht ein broiderschaft under in van irem ampte des jairs mit vunf wessen
+  cs: |-
+    Protože věci, které se ustanovují nebo potvrzují ke cti Boha a jeho milých svatých, je slušné a náležité chválit a uchovávat ve věčné paměti, proto my, kapitula dómu v Kolíně, oznamujeme a zjevně vyhlašujeme, že přátelé Boží v Kristu, našem Pánu, krejčí {schroeder} města Kolína, si přáli a zřídili mezi sebou ze svého cechu {ampte} bratrstvo {broiderschaft}, [jež bude] každý rok [udržovat] pět voskových
+- typ: odstavec
+  de: |-
+    a) et slichteren ist von der Hand des Textes übergeschrieben.
+  cs: |-
+    a) et slichteren je připsáno nad řádek rukou písaře textu.
+- typ: odstavec
+  de: |-
+    ¹ Vgl. n. 23 § 2; n. 25 I §§ 29—31; n. 50, 51, 62 II §§ 7, 8, 16, 17; nn. 57, 58, 393—395 und 402.
+  cs: |-
+    ¹ Srov. č. 23 § 2; č. 25 I §§ 29–31; č. 50, 51, 62 II §§ 7, 8, 16, 17; č. 57, 58, 393–395 a 402.
+- typ: odstavec
+  de: |-
+    ² Nach dem Platze in der Vorlage. Auch drei im J. 1373 zu Bürgern aufgenommenen Schmieden wird der Besitz von Waffen untersagt. Quellen I S. 173. Vgl. Lau S. 139 f.
+  cs: |-
+    ² Podle místa zápisu v předloze. Také třem kovářům přijatým roku 1373 za měšťany se zakazuje držet zbraně. Quellen I S. 173. Srov. Lau S. 139 n.
+- typ: odstavec
+  de: |-
+    ³ Zur Datierung von nn. 610 und 611 ist zu bemerken, dass der Schrift nach n. 611 um 1400, n. 610 erst um 1450 eingetragen worden ist. Das Original von n. 610 aber ist unmittelbar vor der Abfassung von n. 611 ausgestellt worden, wie deren § 1 ergiebt. Man könnte versucht sein, um des bei n. 610 nachgetragenen Datums 1360 willen die Abfassung beider Schriftstücke in dieses Jahr zu verlegen und auch den Text von n. 611 für eine Abschrift zu halten. Allein eine Vergleichung mit dem Amtsbriefe von 1397 n. 57 § 1 lehrt, dass n. 611, mithin auch n. 610, jünger als er ist, denn jener begnügt sich noch mit dem Beginn der Sonntagsruhe um Mitternacht, n. 611 fordert sie schon um 8 Uhr. Vgl. dazu I S. 156 Anmerkung 1 und 2. Andererseits giebt die folgende n. 613 einen wahrscheinlichen terminus ad quem. — Herr Dr. Keussen hatte auf meine Bitte die Freundlichkeit, den Schriftcharakter, von nn. 610 und 611 noch einmal zu prüfen.
+  cs: |-
+    ³ K datování č. 610 a 611 je třeba poznamenat, že podle písma bylo č. 611 zapsáno kolem roku 1400, č. 610 teprve kolem roku 1450. Originál č. 610 však byl vydán bezprostředně před sepsáním č. 611, jak vyplývá z jejího § 1. Mohli bychom být v pokušení kvůli datu 1360, dodatečně připsanému u č. 610, klást sepsání obou písemností do tohoto roku a pokládat i text č. 611 za opis. Srovnání s cechovní listinou z roku 1397 (č. 57 § 1) však ukazuje, že č. 611, a tedy i č. 610, je mladší než ona, neboť cechovní listina se ještě spokojuje s počátkem nedělního klidu o půlnoci, kdežto č. 611 jej požaduje již od 8 hodin. Srov. k tomu I S. 156 pozn. 1 a 2. Na druhé straně dává následující č. 613 pravděpodobný terminus ad quem. – Pan Dr. Keussen byl na mou prosbu tak laskav, že povahu písma č. 610 a 611 ještě jednou přezkoumal.

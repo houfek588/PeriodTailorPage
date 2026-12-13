@@ -1,0 +1,96 @@
+id: '228'
+list: '228'
+strana: verso
+sken: 254
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 1. Bestimmungen über Gewicht und Preis des Brodes. 1405.
+  cs: 1. Ustanovení o váze a ceně chleba. 1405.
+- typ: odstavec
+  de: |-
+    Aufzeichnung in einer Pergamenthandschrift von 10 Blättern in Quart, 16. Jahrhundert, Anfang; im Staatsarchiv, als „Weisthum der Stadt Koblenz“ bezeichnet, Bl. 10. Gedruckt Reisach und Linde, Archiv f. rh. Gesch. II, 122.
+  cs: |-
+    Záznam v pergamenovém rukopise o 10 listech ve čtvrtce, počátek 16. století; ve Státním archivu, označen jako „Weisthum der Stadt Koblenz“ [Právní nález města Koblence],[^1] l. 10. Otištěno: Reisach a Linde, Archiv f. rh. Gesch. II, 122.
+- typ: odstavec
+  de: |-
+    Id ist zu wissen, daz eyn malder ruckens brodes Covelentzer maiße wygen sal 312 phunt¹, van demselven malder sal man backen 60 broder, der sal eynt wyhen 5 phunt 6 loit, der sal eynt gelden 1 engelschen ader 6 hl., daz machet 20 ß. eyn malder.
+  cs: |-
+    Budiž vědomo, že jeden maldr {malder} žitného chleba koblenzské míry má vážit 312 liber {phunt}¹; z téhož maldru se má upéct 60 chlebů, každý má vážit 5 liber 6 lotů {loit} a každý má stát 1 anglický peník {engelschen} nebo 6 haléřů {hl.}, což dělá 20 šilinků {ß.} za maldr.
+- typ: odstavec
+  de: |-
+    Item eyn broit van 3 hl. desselven kornes sal wyhen 2¹/₂ phunt 3 loyt, der macht man uß eym malder 120 broder.
+  cs: |-
+    Dále chléb za 3 haléře z téhož obilí má vážit 2¹/₂ libry 3 loty; takových se z jednoho maldru udělá 120 chlebů.
+- typ: odstavec
+  de: |-
+    Item 1 malder wys brodes Covelentzer maißen sal wyhen 200 phunt, da machet man uß dem malder 216 broder, der sal eynt gelden 2 hl. ind sal wyhen 31 loit.
+  cs: |-
+    Dále 1 maldr bílého chleba koblenzské míry má vážit 200 liber; z maldru se udělá 216 chlebů, každý má stát 2 haléře a vážit 31 lotů.
+- typ: odstavec
+  de: |-
+    Item 1 malder gemenget wys sal wyhen 252 phunt, van dem malder machet man 144 broder, der sal 1 wihen 1¹/₂ phunt und 8 loit, ind sal eynt gelden 3 hl., da kompt daz malder vur 3 mr. brabantz.
+  cs: |-
+    Dále 1 maldr smíšeného bílého [chleba][^2] má vážit 252 liber; z maldru se udělá 144 chlebů, jeden má vážit 1¹/₂ libry a 8 lotů a každý má stát 3 haléře; maldr tak přijde na 3 brabantské marky {mr. brabantz}.
+- typ: odstavec
+  de: |-
+    Item eyn ruckenbroit von 6 haller sal wyhen 4¹/₂ phunt ind 6 loit, daz ist eyn malder 28 ß. ind vur dye kost 6 ß., da geit y eyme brode abe na dem rechten gewiechte obengeschriben ¹/₂ punt.
+  cs: |-
+    Dále žitný chléb za 6 haléřů {haller} má vážit 4¹/₂ libry a 6 lotů; to je [počítáno] maldr za 28 šilinků a na náklady 6 šilinků, takže každému chlebu ubývá oproti správné váze výše psané ¹/₂ libry.
+- typ: odstavec
+  de: |-
+    Item eyn gemenget wyßbroit van 3 hl. sal wyhen 1¹/₂ phunt ind 4 loit, da geit y dem brode abe na dem rechten gewichte 4 loit.
+  cs: |-
+    Dále smíšený bílý chléb za 3 haléře má vážit 1¹/₂ libry a 4 loty; tak každému chlebu ubývá oproti správné váze 4 loty.
+- typ: odstavec
+  de: |-
+    Item eyn wys broit van 2 hl. sal wyhen 27¹/₂ loit, da komet daz malder vur 3 mr. ind vur die kost 6 ß., da geit y eyme brode abe na dem rechten gewiechte 3¹/₂ loit ind hait der raid die mynronge funden in dem besten, uf daz die becker sich y beclagen dorfen ind destebas zo mogen komen.
+  cs: |-
+    Dále bílý chléb za 2 haléře má vážit 27¹/₂ lotu; maldr tak přijde na 3 marky a na náklady 6 šilinků, takže každému chlebu ubývá oproti správné váze 3¹/₂ lotu. Toto snížení rada {raid} stanovila v nejlepším úmyslu, aby si pekaři nemuseli stěžovat[^3] a aby se jim tím lépe dařilo.
+- typ: odstavec
+  de: |-
+    Ind mach der raid dez hohen ind nyedern nach dem daz dy froicht, weiß ind korn, uf und abe nymmet.
+  cs: |-
+    A rada to může zvyšovat i snižovat podle toho, jak obilí, pšenice a žito, stoupá a klesá [v ceně].
+- typ: odstavec
+  de: |-
+    Acta sunt hec anno domini Mquadringentesimo quinto.
+  cs: |-
+    Stalo se léta Páně tisícího čtyřstého pátého.
+- typ: nadpis
+  uroven: 2
+  de: 2. Bestimmungen des Raths zur Sicherung des Eigenthums in Wald und Feld und über die Höhe der Handwerkerlöhne. 1416.
+  cs: 2. Nařízení rady k ochraně majetku v lese a na poli a o výši řemeslnických mezd. 1416.
+- typ: odstavec
+  de: |-
+    Handschrift von 4 Papierblättern in gross Quart im Besitze des Professors Dr. Kraus in Freiburg i. B. Die letzte Seite ist unbeschrieben. Auf S. 1—6 schreibt eine Hand aus dem Anfang des 15. Jh. Im Text finden sich dann Aenderungen von einer Hand aus dem Ende des Jahrhunderts. Von derselben Hand rühren die Zusätze her, welche sich auf der zweiten Hälfte der Seite 6 und der ersten Hälfte der Seite 7 finden.
+  cs: |-
+    Rukopis o 4 papírových listech ve velké čtvrtce, v majetku profesora dr. Krause ve Freiburgu im Breisgau.[^4] Poslední strana je nepopsaná. Na s. 1–6 píše ruka z počátku 15. stol. V textu jsou pak změny rukou z konce století. Od téže ruky pocházejí dodatky, které jsou na druhé polovině strany 6 a na první polovině strany 7.
+- typ: odstavec
+  de: Anno domini MCCCCXVI etc.
+  cs: Léta Páně 1416 atd.
+- typ: odstavec
+  de: |-
+    1. It sy zu wissen, daz wir scholteiße, scheffen, burgermeistere ind rait gemeynlichen der stat zu Covelentz, alt ind nuwe,
+  cs: |-
+    1. Budiž vědomo, že my, šultys {scholteiße}, šepmistři {scheffen}, purkmistři {burgermeistere} a veškerá rada {rait} města Koblence, stará i nová,
+- typ: odstavec
+  de: |-
+    ¹ Nach Lamprecht, Deutsches Wirthschaftsleben im Mittelalter II, 507, ist das Koblenzer Pfund gleich 466,34 Gramm.
+  cs: |-
+    ¹ Podle Lamprechta, Deutsches Wirthschaftsleben im Mittelalter II, 507, se koblenzská libra rovná 466,34 gramu.
+poznamky:
+- n: 1
+  text: |-
+    Weistum (Weisthum) je záznam místního práva, které „nalezli“ a vyhlásili šepmistři nebo obec (právní nález, výnos).
+- n: 2
+  text: |-
+    „Gemenget wys“ – chléb ze směsi obilí (pšenice se žitem, tzv. Mengkorn), jakostí mezi čistě bílým (pšeničným) a žitným chlebem. Maldr (Malter) je dutá míra na obilí; uvedené váhy (312, 200 a 252 liber) jsou váhy chleba upečeného z jednoho maldru.
+- n: 3
+  text: |-
+    „Y“ je střhn. ie (kdy, vůbec), nikoli tisková chyba; věta však postrádá zápor – doslova „aby si pekaři kdy museli stěžovat“, smysl je zjevně „aby si nemuseli stěžovat“. Snížení váhy chleba vyrovnává pekařům náklady na pečení (kost = 6 šilinků na maldr).
+- n: 4
+  text: |-
+    Franz Xaver Kraus (1840–1901), církevní a umělecký historik, rodák z Trevíru, profesor ve Freiburgu im Breisgau.

@@ -1,0 +1,117 @@
+id: '153'
+list: '153'
+strana: recto
+sken: 160
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Befreiung vom Zins b. Vertragsbruch seitens des Rates.
+  cs: Osvobození od úroku při porušení smlouvy radou.
+- typ: odstavec
+  de: |-
+    6ᵃ. Ind sowa onse hern v. r. vurs. diese vurs. punte neit in hielten na irre macht, ais vurs. steit, so in solint sij des vurs. zins neit bůren noch haven; sonder die vurs. partijen solint des zins in(t)tragen sin up die tirmine vursᵇ.
+  cs: |-
+    6ᵃ. A kdyby naši výše řečení páni z rady tyto výše řečené články podle své moci nedodrželi, jak je výše řečeno, pak nemají výše řečený úrok {zins} vybírat ani mít; nýbrž výše řečené strany mají být úroku zproštěny k výše řečeným termínůmᵇ.
+- typ: odstavec
+  de: § 7 entspricht ebd. § 5, zweiter Satzᶜ.
+  cs: § 7 odpovídá tamtéž § 5, druhé větěᶜ.
+- typ: odstavec
+  de: Z. 79 Pergamentblatt, einseitig beschrieben.
+  cs: Z. 79 Pergamenový list, popsaný po jedné straně.
+- typ: nadpis
+  uroven: 3
+  de: II. 1373 vor Okt. 1. R.-V. über die Verpachtung der Garnzwirnräder.
+  cs: II. 1373 před 1. říjnem. Nařízení rady o pronájmu kol na skaní příze.
+- typ: odstavec
+  de: Gedruckt Stein II S. 125 §§ 1—5, vgl. ebd. S. 398.
+  cs: Otištěno Stein II S. 125 §§ 1–5, srov. tamtéž S. 398.
+- typ: nadpis
+  uroven: 3
+  de: III. 1383—c. 1400. R.-V. Herabsetzung der Zahl der Garnzwirnräder auf 7¹.
+  cs: III. 1383 – asi 1400. Nařízení rady. Snížení počtu kol na skaní příze na 7¹.
+- typ: odstavec
+  de: Gedruckt Stein II S. 125 § 6. (Auch in die Statutensammlung von 1407 aufgenommen, Stein II S. 198.)
+  cs: Otištěno Stein II S. 125 § 6. (Pojato také do sbírky statut z roku 1407, Stein II S. 198.)
+- typ: nadpis
+  uroven: 2
+  de: 377. (1370—1397².) Dieᵈ gesetze van dem lijnengarne.
+  cs: 377. (1370–1397².) Zákonyᵈ o lněné přízi {lijnengarne}.
+- typ: nadpis
+  uroven: 3
+  de: I. Technische Vorschriften für die Garnverarbeitung. Entwurf einer Ratsverordnung.
+  cs: I. Technické předpisy pro zpracování příze. Návrh nařízení rady.
+- typ: odstavec
+  de: |-
+    Dit sint die ordinantien, deᵉ geraimpt sint up verbesseren unsir herren v. r. as van deim lijnengarne, dat man zo Colne macht, updat der caufman in Colne noch inbuissen Colne neit versuimet noch bedroigen in werde ind sunderlingen dat diegiene, die it machent, dat die in narungen blijven.
+  cs: |-
+    Toto jsou nařízení {ordinantien}, kteráᵉ byla sjednána s výhradou zlepšení ze strany našich pánů z rady, totiž o lněné přízi, která se dělá v Kolíně, aby kupec {caufman} v Kolíně ani mimo Kolín nebyl poškozen ani oklamán, a zvláště aby ti, kdo ji dělají, zůstali při živobytí.
+- typ: odstavec
+  de: Verbot „Eilgarn“ zu verarbeiten.
+  cs: Zákaz zpracovávat „eilgarn“.
+- typ: odstavec
+  de: |-
+    1. In deim eirsten, dat niͤman ingein wijs eilgarrin, dat gebůgt is, neit in zwirne noch in bereide in geine wijs, want der caufman damit bedroigen wirt.
+  cs: |-
+    1. Zaprvé, aby nikdo žádným způsobem neskal {zwirne} ani neupravoval „eilgarn“ {eilgarrin}, které je vyvářené v louhu {gebůgt}, nijak, neboť kupec je tím klamán.[^1]
+- typ: odstavec
+  de: Fertiges Garn nicht in Kellern zu verwahren.
+  cs: Hotovou přízi neuchovávat ve sklepích.
+- typ: odstavec
+  de: 2. Item dat man ingein garrin aichter der zijt, dae it usgehaven ind bereit is, in geine kelre in sal setzen updat deim caufmanne sijn gewichte werde.
+  cs: 2. Item aby nikdo žádnou přízi {garrin} poté, co je vyzdvižena a upravena, nedával do žádných sklepů, aby kupec dostal svou [pravou] váhu.[^2]
+- typ: odstavec
+  de: 60 Strähne auf das Pfund.
+  cs: 60 přaden na libru.
+- typ: odstavec
+  de: 3. Item dat ingein ℔ garrins beneden 60 strenge halden in sal.
+  cs: 3. Item aby žádná libra {℔} příze neobsahovala méně než 60 přaden {strenge}.
+- typ: odstavec
+  de: Mangel an Gewicht.
+  cs: Nedostatek váhy.
+- typ: odstavec
+  de: 4. Item sowat garrins dat zo lichte vunden wirt ind sijn gewichte neit in hait, it si in Colne of darinbuissen, asmanich loet an iͤclichme ℔, asmaniche boesse.
+  cs: 4. Item jakákoli příze, která bude shledána příliš lehkou a nemá svou váhu, ať v Kolíně nebo mimo něj – kolik lotů {loet} na každé libře [chybí], tolik pokut {boesse}.
+- typ: odstavec
+  de: Betrügerische Zusammensetzung d. Garnbündel.
+  cs: Podvodné skládání svazků příze.
+- typ: odstavec
+  de: |-
+    5. Item dat man ingeine strenge kurter in sal schurzen inboiven ein vinger breit inbinnen dan as inbuissen noch afgesneden ende in die heufde in sal usheiven noch ingeine zobrochen strenge in die heuft in sal stechen up die boesse.
+  cs: |-
+    5. Item aby se žádné přadeno nezkracovalo {schurzen} uvnitř o víc než na šířku prstu oproti vnějšku, ani se do svazků {heufde} nevkládaly odstřižené konce, ani se do svazku nestrkalo žádné přetržené přadeno, pod pokutou.[^3]
+- typ: odstavec
+  de: a) § 6 ist durchgestrichen.
+  cs: a) § 6 je přeškrtnut.
+- typ: odstavec
+  de: b) Hinter vurs. ist ind durchgestrichen.
+  cs: b) Za vurs. je přeškrtnuto ind.
+- typ: odstavec
+  de: c) § 7 ist hier mit anderer Tinte nachgetragen.
+  cs: c) § 7 je zde dopsán jiným inkoustem.
+- typ: odstavec
+  de: d) Aus ein verbessert.
+  cs: d) Opraveno z ein.
+- typ: odstavec
+  de: 'e) Vorl.: der.'
+  cs: 'e) Předloha: der.'
+- typ: odstavec
+  de: |-
+    ¹ Der Ablauf der zehnjährigen Pachtzeit einerseits und die Zeit der Niederschrift anderseits sind die Grenzen für die Abfassungszeit. Das Verzeichnis der städtischen Einkünfte in der Statutensammlung von 1407 (Stein II n. 114 LXV § 17) spricht von 12 Rädern. Da nach Knipping I S. LXVI die Zahl der Räder weiterhin geringer bleibt, wird man wohl die Abfassung dieses Verzeichnisses vor der des obigen Nachtrages anzusetzen haben.
+  cs: |-
+    ¹ Hranicemi doby vzniku jsou na jedné straně uplynutí desetileté nájemní doby a na druhé straně doba zápisu. Soupis městských příjmů ve sbírce statut z roku 1407 (Stein II n. 114 LXV § 17) mluví o 12 kolech. Protože podle Knippinga I S. LXVI zůstává počet kol i nadále nižší, bude třeba vznik tohoto soupisu klást před vznik výše uvedeného dodatku.
+- typ: odstavec
+  de: |-
+    ² 1370 erlangt der Rat die Aufsicht in Zunftsachen. Andererseits weisen Schrift und Sprache noch auf das 14. Jahrhundert hin. 1397 ist der neue A.-Br. n. 22 erlassen.
+  cs: |-
+    ² Roku 1370 získává rada dozor nad cechovními záležitostmi. Na druhé straně písmo a jazyk ukazují ještě na 14. století. Roku 1397 je vydána nová cechovní listina (A.-Br.) č. 22.
+poznamky:
+- n: 1
+  text: |-
+    Eilgarn – význam nejistý; patrně méněcenná příze, kterou nařízení zakazuje dále zpracovávat. Gebůgt (gebeucht) = vyvářené v louhu (bučené), tj. bělené praním v popelovém louhu; bučení zvyšovalo zdánlivou kvalitu, ale oslabovalo vlákno. Nadepsané e v „niͤman“ (= nieman, nikdo) ponecháno podle tisku.
+- n: 2
+  text: |-
+    Ve vlhkém sklepě příze nabírá vlhkost a tím i váhu; kupec by tak platil za vodu.
+- n: 3
+  text: |-
+    Strenge (přadena) se skládala do svazků (heufde, heuft – doslova „hlavy“). Smysl „inboiven ein vinger breit inbinnen dan as inbuissen“ chápu tak, že přadena uvnitř svazku nesmějí být kratší o víc než šířku prstu než přadena na povrchu; význam slova usheiven (zde „vkládat“) je nejistý.

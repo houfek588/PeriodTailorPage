@@ -78,6 +78,25 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   strana PDF (= strana tisku + 85), v Gallice snímek f = strana PDF − 2 (neověřeno). PDF nemá textovou vrstvu:
   originál přepsán ze skenu, pomocné OCR Tesseract (bez diakritiky) v `zdroje/ocr/`. Náhledy oříznuté na zrcadlo
   sazby. Import: `nastroje/archiv/import_pastoret.py`.
+- `loesch-1907` (H. von Loesch, Die Kölner Zunfturkunden nebst anderen Kölner Gewerbeurkunden bis zum Jahre 1500,
+  sv. II – Spezieller Teil, Bonn 1907 – **německy**, `jazyk: de`; listiny v kolínské středohornoněmčině a latině
+  1230–1500, záhlaví a poznámky editora). Oddíly textilních a oděvních řemesel: tkalci přikrývek, barvíři, výrobkyně
+  příze, kupci se suknem, přadleny zlaté nitě, kloboučníci, kožešníci, tkalci plátna a obchodníci s plátnem, tkalci
+  cíchovin, barchetu a závojů, krejčí, přadleny hedvábí a hedvábnice, tkalci tirety, postřihači, obchodníci
+  s borytem, vyšívači erbů, tkalci vlny (soukeníci) a dodatky k nim (s. 98–102, 104–109, 152–210, 261–262, 288–293, 307–314, 322–332, 355–376,
+  385–394, 418–435, 456–471, 478–528, 572–573, 576–586; krajní strany jen
+  s vybranými oddíly). Id stran = strana tisku,
+  `titul`; `sken` = strana PDF (= strana tisku + 7), v prohlížeči Internet Archive snímek n = strana PDF − 1
+  (ověřeno). PDF má textovou vrstvu (OCR Google) v `zdroje/ocr/`; originál přepsán ze skenu. Náhledy oříznuté na
+  sazbu. Import: `nastroje/archiv/import_loesch.py`.
+- `bar-1898` (M. Bär, Urkunden und Akten zur Geschichte der Verfassung und Verwaltung der Stadt Koblenz bis zum Jahre
+  1500, Bonn 1898, Publikationen der Gesellschaft für Rheinische Geschichtskunde XVII; Internet Archive
+  urkundenundakte00brgoog): oddíl VIII „Einige Quellen aus dem Bereiche des Handwerks“ (s. 225–241) – úvod editora,
+  ceny chleba 1405, nařízení rady o mzdách 1416 (mzdy krejčích a kožešníka), řád tkalců vlny 1432, mistrovská zkouška
+  krejčích 1454, manželský původ u krejčích 1459, řád kloboučníků 1471; na s. 241 jen konec řádu kloboučníků. Id stran
+  = strana tisku, `titul`; `sken` = strana PDF (= strana tisku + 26), v prohlížeči Internet Archive snímek n = strana
+  PDF − 1 (ověřeno). PDF bez textové vrstvy → pomocné OCR Tesseract v `zdroje/ocr/`; originál přepsán ze skenu.
+  Import: `nastroje/archiv/import_bar.py`.
 
 ## Zdroje
 
@@ -93,3 +112,5 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
 | thierry-1853 | Bibliothèque nationale de France (Gallica) | [ark:/12148/bpt6k2515d](https://gallica.bnf.fr/ark:/12148/bpt6k2515d) (f = strana PDF − 2) | nekomerční užití s uvedením „Source gallica.bnf.fr / BnF“ |
 | thierry-1870 | Bibliothèque nationale de France (Gallica) | [ark:/12148/bpt6k315784](https://gallica.bnf.fr/ark:/12148/bpt6k315784) (f = strana PDF − 2) | nekomerční užití s uvedením „Source gallica.bnf.fr / BnF“ |
 | pastoret-1811 | Bibliothèque nationale de France (Gallica) | [ark:/12148/bpt6k1086868](https://gallica.bnf.fr/ark:/12148/bpt6k1086868) (f = strana PDF − 2) | nekomerční užití s uvedením „Source gallica.bnf.fr / BnF“ |
+| loesch-1907 | Internet Archive (digitalizace Google Books) | [bub_gb_qXRKAAAAYAAJ](https://archive.org/details/bub_gb_qXRKAAAAYAAJ) (snímek n = strana PDF − 1) | volné dílo (editor † 1947) |
+| bar-1898 | Internet Archive (digitalizace Google Books) | [urkundenundakte00brgoog](https://archive.org/details/urkundenundakte00brgoog) (snímek n = strana PDF − 1) | volné dílo (editor † 1928) |

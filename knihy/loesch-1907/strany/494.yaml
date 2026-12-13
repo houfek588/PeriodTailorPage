@@ -1,0 +1,88 @@
+id: '494'
+list: '494'
+strana: verso
+sken: 501
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: of mit einre vuist sloege¹ of ungewoenlige eide swoere, id sij binnen der hallen of vur der hallen², der gilt eine ame wijns zo boissen.
+  cs: nebo ho udeřil pěstí¹, nebo by se zaklínal nepřístojnými přísahami, ať v hale {hallen}, nebo před halou², ten zaplatí za pokutu ohm vína {ame}.
+- typ: odstavec
+  de: Grüne und blaue Tücher schon in der Wolle zu färben.
+  cs: Zelená a modrá sukna se mají barvit už ve vlně.
+- typ: odstavec
+  de: '22. Vort were sache, dat einich man³ einche doicher machte, die man ducker heischt, die doicher soilen verloiren sin. Dat is also zu verstain: die (man) van wijsme doiche groin of blach machde, id en were dan z''ierst an der wollen geverwet.'
+  cs: '22. Dále kdyby někdo³ vyrobil nějaká sukna {doicher}, kterým se říká ducker[^1], ta sukna propadnou. Rozumí se to takto: [sukna,] která by někdo z bílého sukna udělal zelená nebo modrá, ledaže by byla nejprve obarvena ve vlně.'
+- typ: odstavec
+  de: Zu leichte Tücher.
+  cs: Příliš lehká sukna.
+- typ: odstavec
+  de: 23ᵃ. Vortme were sache, dat einich doich⁴ zo licht were ein ℔, dat gilt 6 s.; is't 2 ℔ zo licht, dat gilt eine m. Ind⁵ is't sache, dat id lichter is, asmaenche ℔, asmaenchen gl.; ind darzo sall man dat rijssen.
+  cs: 23ᵃ. Dále kdyby některé sukno⁴ bylo o jednu libru lehčí [než má být], platí se 6 šilinků; je-li o 2 libry lehčí, platí se jedna marka. A⁵ je-li ještě lehčí, kolik liber, tolik zlatých; a k tomu se má roztrhat.
+- typ: odstavec
+  de: Verbot f. Nichtbrüder zu arbeiten (um Lohn).
+  cs: Zákaz pracovat pro nečleny bratrstva (za mzdu).
+- typ: odstavec
+  de: 24 Vort sowilch meister of broider einich doich of stucke wirkt ieman, der gein broider en is, der sall sine broiderschaf verloiren hain. Ind dergein, des dat doch of stucke is, de sall 3 m. zo boissen gelden.
+  cs: 24. Dále kterýkoli mistr nebo bratr, který by utkal nějaké sukno nebo kus někomu, kdo není bratrem, ztratí své bratrstvo {broiderschaf}. A ten, komu sukno nebo kus patří, zaplatí 3 marky pokuty.
+- typ: odstavec
+  de: Nur eigene Tuchstücke z. Stempelung zu bringen.
+  cs: K plombování se smějí nosit jen vlastní kusy sukna.
+- typ: odstavec
+  de: 25ᵇ. Vort sowilch man einich stucke up die halle brenkt zo blijen, of man dem darvur zospreche, de sal id behalden up sinen eit, dat id sin sij, ind nieman zo behulpe en doe.
+  cs: 25ᵇ. Dále kdokoli přinese do haly nějaký kus {stucke} k oplombování {blijen}, bude-li to proti němu namítnuto, ten má na svou přísahu doložit, že je jeho a že to nedělá nikomu k pomoci.
+- typ: odstavec
+  de: Keine Tücher auswärts zubereiten zu lassen.
+  cs: Sukna se nesmějí dávat upravovat jinde.
+- typ: odstavec
+  de: 26ᶜ. Vort sowilch man einich doich of stucke buissen Coelne gijft zo zauwen, de sal 12. m. zo boissen gelden, he sij meister of broider, de damit bruchlich vunden wurde. Ind sall darzo sine broiderschaf verloiren hain ind mach sij wederwinnen mit gnaden mit 12 m. ind eime veirdeil wijns.
+  cs: 26ᶜ. Dále kdokoli dá nějaké sukno nebo kus upravit {zauwen}[^2] mimo Kolín, zaplatí 12 marek pokuty, ať je mistr nebo bratr ten, kdo by v tom byl shledán provinilým. A k tomu ztratí své bratrstvo a může je z milosti získat zpět za 12 marek a čtvrtku {veirdeil} vína.
+- typ: odstavec
+  de: Pfuscher nicht zu unterstützen.
+  cs: Fušery nepodporovat.
+- typ: odstavec
+  de: 27ᵈ. Vort sowilch meister of broider, die ieman behulplich were, de der broiderschaf niet en hedde, as mit Coeltzschem gewande zo verkoufen of zo verusseren, id were enbinnen Coelne of enbuissen Coelne, die sall sine broiderschaf verloiren haven ind darzo 8 m. zo boissen gelden.
+  cs: 27ᵈ. Dále kterýkoli mistr nebo bratr, který by pomáhal někomu, kdo nemá bratrstvo, prodávat nebo zcizovat kolínské sukno {gewande}, ať v Kolíně nebo mimo Kolín, ztratí své bratrstvo a k tomu zaplatí 8 marek pokuty.
+- typ: odstavec
+  de: Diebstahl seitens der Wollkämmerinnen.
+  cs: Krádež ze strany česaček vlny.
+- typ: odstavec
+  de: 28. Vort were sache, dat einiche kembersche⁶ bevunden wurde mit verstoilenre wollen, des man kuntlichen gewar wurde, die en sall sich an dem ampte niet geneiren. Ind geve ir darenboven einich meister of broider zo wirken, der sall sin ampt verloiren
+  cs: 28. Dále kdyby se u některé česačky vlny {kembersche}⁶ našla kradená vlna a prokazatelně se to zjistilo, ta se nesmí řemeslem živit. A kdyby jí přesto nějaký mistr nebo bratr dal práci, ten ztratí
+- typ: odstavec
+  de: 'a) Durchstrichen, am Rande: non.'
+  cs: 'a) Přeškrtnuto, na okraji: non.'
+- typ: odstavec
+  de: 'b) Überschrift von gleichzeitiger Hand: Dit is van den stoicken. Ferner v. anderer Hand: scriptum, blijen.'
+  cs: 'b) Nadpis současnou rukou: Dit is van den stoicken (Toto je o kusech). Dále jinou rukou: scriptum, blijen.'
+- typ: odstavec
+  de: 'c) Am Rande v. anderer Hand: zeuwer.'
+  cs: 'c) Na okraji jinou rukou: zeuwer.'
+- typ: odstavec
+  de: 'd) Am Rande v. anderer Hand: verkoufen gewant.'
+  cs: 'd) Na okraji jinou rukou: verkoufen gewant.'
+- typ: odstavec
+  de: '¹ Statt der Worte von of mit bis sloege hat n. 766 § 24: noch den anderen slain.'
+  cs: '¹ Místo slov od of mit po sloege má č. 766 § 24: noch den anderen slain (ani druhého bít).'
+- typ: odstavec
+  de: '² n. 766 § 24 schiebt ein: wer der stucken einich begienge.'
+  cs: '² Č. 766 § 24 vkládá: wer der stucken einich begienge (kdo by se dopustil některé z těch věcí).'
+- typ: odstavec
+  de: '³ n. 766 § 25 schiebt ein: an dem ampte.'
+  cs: '³ Č. 766 § 25 vkládá: an dem ampte (v cechu).'
+- typ: odstavec
+  de: '⁴ n. 766 § 26 schiebt ein: as dat gemacht wurde.'
+  cs: '⁴ Č. 766 § 26 vkládá: as dat gemacht wurde (když bylo vyrobeno).'
+- typ: odstavec
+  de: '⁵ Statt d. Worte v. Ind ab lautet d. Schluss in n. 766 § 26: Mer wat doiche dat me dan zwei ℔ zo lijcht were, die sall man (oever den rugge) rijssen. Ind dergenre, der die doiche gemacht hette of doin machen, der sall darzo van asmaenchem ℔, as dat zo lijcht were, asmaenchen gl. zo boissen gelden. Die eingeklammerten Worte sind durch Unterstreichen ungültig gemacht; vor rijssen ist zo eingeschoben.'
+  cs: '⁵ Místo slov od Ind zní závěr v č. 766 § 26: Mer wat doiche dat me dan zwei ℔ zo lijcht were, die sall man (oever den rugge) rijssen. Ind dergenre, der die doiche gemacht hette of doin machen, der sall darzo van asmaenchem ℔, as dat zo lijcht were, asmaenchen gl. zo boissen gelden (Ale sukna, která by byla o více než dvě libry lehčí, se mají (přes hřbet) roztrhat. A ten, kdo by sukna vyrobil nebo dal vyrobit, má k tomu zaplatit pokutu tolik zlatých, o kolik liber by bylo příliš lehké). Slova v závorce jsou podtržením zrušena; před rijssen je vloženo zo.'
+- typ: odstavec
+  de: '⁶ In n. 766 § 31 ist hier mit anderer Tinte übergeschrieben: of spenresse.'
+  cs: '⁶ V č. 766 § 31 je zde jiným inkoustem nadepsáno: of spenresse (nebo přadlena).'
+poznamky:
+- n: 1
+  text: 'Ducker – podle výkladu v textu sukno utkané z bílé (nebarvené) vlny a teprve hotové přebarvené na zeleno nebo modře, tj. barvené „v kuse“, nikoli „ve vlně“; takové barvení bylo méně stálé.'
+- n: 2
+  text: 'Zauwen (zouwen) – upravovat, dokončovat sukno (valchovat, počesávat, stříhat, barvit); zeuwer je ten, kdo sukno takto upravuje.'

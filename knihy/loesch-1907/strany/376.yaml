@@ -1,0 +1,49 @@
+id: '376'
+list: '376'
+strana: verso
+sken: 383
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Und haint disse verdrage van beweil unser herren v. r. zerzijt up dat segelhuis durch ire raitzfrund boven up der Iserenwagen doin orkonden Johan van Kurten stimeister zerzit und Johan Ryndorp und Bertram van der Ketten nemlich den eirsamen Johan van Odendail, Johan Duysberch, zerzit van unsen heren v. r. gekoren, verordente segelheren.
+  cs: |-
+    A tato usnesení z příkazu našich pánů z rady tehdy v pečetním domě {segelhuis} nahoře na Železné váze (Iserenwagen) úředně oznámili jejich přátelé z rady Johan van Kurten, tehdejší stimeister {stimeister}[^1], Johan Ryndorp a Bertram van der Ketten, a to ctihodným Johanu van Odendail a Johanu Duysberchovi, tehdejším pečetním pánům {segelheren}, zvoleným a ustanoveným našimi pány z rady.
+- typ: odstavec
+  de: |-
+    Zweite Rolle Z 159 f. 12'.
+  cs: |-
+    Druhý svitek Z 159 f. 12'.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Schleier-(Kopftuch-)weber.
+  cs: |-
+    Tkalci závojů a šátků (Schleier-(Kopftuch-)weber).
+- typ: nadpis
+  uroven: 2
+  de: |-
+    591 A. (1149 oder kurz vorher). Die Schleierweber und die Decklakenweber kaufen von der Sondergemeinde St. Martin ein Grundstück contra pellifices¹.
+  cs: |-
+    591 A. (1149 nebo krátce předtím). Tkalci závojů a tkalci přikrývek kupují od farní obce sv. Martina pozemek contra pellifices [naproti kožešníkům]¹.
+- typ: odstavec
+  de: |-
+    N(otum) s(it), q(uod) venditores peplorum et tegumentorum pulvinarium, id est sciza, locum contra pellifices de suburbio situm acquisiverunt a parrochianis s. Martini, ita ut deinceps libere et hereditario iure eum in sua possessione obtineant. In(de) d(ederunt) t(estimonium).
+  cs: |-
+    Budiž známo, že prodavači závojů {peplorum} a povlaků na polštáře {tegumentorum pulvinarium}, to jest sciza[^2], získali od farníků sv. Martina místo na předměstí naproti kožešníkům {pellifices}, aby je odnynějška svobodně a dědičným právem drželi ve svém vlastnictví. O tom vydali svědectví.
+- typ: odstavec
+  de: |-
+    Schreinskarte St. Martin 3 I 36. Gedruckt nach Höniger, Kölner Schreinsurkunden I SS. 43—44.
+  cs: |-
+    Šrajnová karta (Schreinskarte) sv. Martin 3 I 36. Otištěno podle Höniger, Kölner Schreinsurkunden I SS. 43–44.
+- typ: odstavec
+  de: |-
+    ¹ Höniger weist mit Recht darauf hin, dass dieser Kauf die in n. 10 von 1149 erwähnte Anlegung eines Verkaufsplatzes zum Zwecke hatte. — peplum bedeutet im Mittelalter Schleier oder Kopftuch. S. meine Besprechung von Croon, Zur Entstehung des Zunftwesens, die im Korrespondenzblatt der Westdeutschen Zeitschrift (Februarnummer 1902) erscheinen soll.
+  cs: |-
+    ¹ Höniger právem upozorňuje, že účelem této koupě bylo zřízení prodejního místa, zmíněné v č. 10 z roku 1149. – Peplum znamená ve středověku závoj nebo šátek. Viz mou recenzi Croonovy práce Zur Entstehung des Zunftwesens, která má vyjít v Korrespondenzblatt der Westdeutschen Zeitschrift (únorové číslo 1902).
+poznamky:
+- n: 1
+  text: „Stimeister“ (Stimmmeister) – kolínský úřad vykonávaný členy rady; editor ho blíže nevysvětluje, proto je titul ponechán v původní podobě.
+- n: 2
+  text: „Sciza“ – latinizované lidové slovo, zřejmě kolínské „zieche“ (cícha, povlak na peřinu či polštář); prodavači závojů a povlaků jsou tu předchůdci tkalců závojů a tkalců přikrývek a cíchovin.

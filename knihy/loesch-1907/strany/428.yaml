@@ -1,0 +1,61 @@
+id: '428'
+list: '428'
+strana: verso
+sken: 435
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: konnen; of sij moessen doich nemen umb 6 m., dat men weder fro is, den derden pennink min zo geven. Ind herumb geldent vele van denᵃ vanne sijdampt den gwantsnit, solchs desde unvermirkderwijse zo gebruichen, ind drijven also dobbel mirklige narongen ind ampte. Wilche penwarden durch sulchen schamele luden ind vort van den vurkeuferschen dorch de stat van huise zo huise veile gedragen ind also zo schaden verkouft wijrt, daedorch de gewantsnidt, dat ein mirklige naronge alwege gweist is, vergenklich ind der stat an ere axijse deshalven sere besneden wijrt ind sulchen arme wichter zo gebreche dorch commen.
+  cs: 'nebo musejí brát sukno {doich} za 6 marek, které jsou pak rády prodat o třetí peník [tj. o třetinu] laciněji. A proto si mnohé z cechu hedvábnic kupují právo prodeje sukna na loket {gwantsnit},[^1] aby to mohly tím nenápadněji provozovat, a provozují tak dvojí značnou živnost a řemeslo. Toto zboží {penwarden} roznášejí takoví chudí lidé a dále překupnice {vurkeuferschen} po městě z domu do domu na prodej a prodávají je se ztrátou, čímž prodej sukna na loket {gewantsnidt}, který byl vždy značnou živností, upadá, město je proto silně zkracováno na své akcíze {axijse} a takové chudé dívky upadají do nouze.'
+- typ: odstavec
+  de: Wucherischer Verkauf von Seide.
+  cs: Lichvářský prodej hedvábí.
+- typ: odstavec
+  de: '7. Item dat 17 deᵇ punte des brieves vermaich: entspricht n. 63 (von 1470) § 18.'
+  cs: '7. Item sedmnáctýᵇ bod listiny zní: odpovídá č. 63 (z roku 1470) § 18.'
+- typ: odstavec
+  de: Item we dit punte ouch gehalden worden is ind noch degelix gehalden wirt, mach men leider bij den nesten vurs. punten mirken, dae ein ℔ sijden umb 19 m. an verdendem loene gegeven wijrt ind weder umb bar gelt niet over 15 m. verkofft kan werden, dat solche bezalonge financie ind me dan financie is. Ind of ein wirdiger raet den gront, we dat solche sijde van den schamelen luden in bezalongen genomen ind weder vercofft moess werden (wissen weulde), mochte men an den vurkeuferschen ind anderen, de men zo sinen zijden findende wirt, erfaren.
+  cs: Item jak se i tento bod dodržoval a dosud denně dodržuje, lze bohužel poznat z nejbližších výše řečených bodů, kde se libra hedvábí dává za 19 marek na vydělanou mzdu a za hotové se pak nedá prodat za víc než 15 marek, takže taková platba je lichva {financie}, a víc než lichva.[^2] A kdyby ctihodná rada chtěla znát podstatu toho, jak musejí chudí lidé takové hedvábí brát jako platbu a znovu je prodávat, mohla by to zjistit od překupnic a jiných, které se v pravý čas najdou.
+- typ: odstavec
+  de: Wer van dem sijdampte ouch nelingen etzligen fursten ind doemherren etc. de sijden, de den jonferen van Essen up'me Houltzmarte nelinge genomen worden is, verkofft hat, de wosten wale, dat solche fursten ader herren gein couflude en weren, de sijden vortan zo Franckfort ader anderswa veile zo haven etc.
+  cs: Ti z cechu hedvábnic, kdo nedávno prodali některým knížatům a dómským kanovníkům atd. hedvábí, které bylo nedávno zabaveno pannám z Essenu na Holzmarktu, dobře věděli, že taková knížata nebo páni nejsou kupci, kteří by hedvábí dále nabízeli na prodej ve Frankfurtu nebo jinde atd.
+- typ: odstavec
+  de: Ind wan ouch ein erber raet den gront davan wissen weulde, villichten weurden sich de underkeufere zo sinen zijden finden, de den gront forder wusten zo ercleren ᶜ ¹.
+  cs: A kdyby i ctihodná rada chtěla znát podstatu věci, snad by se v pravý čas našli dohodci {underkeufere}, kteří by uměli podstatu dále objasnit ᶜ ¹.
+- typ: odstavec
+  de: Z 174 IV Papierdoppelblatt.
+  cs: Z 174 IV, papírový dvojlist.
+- typ: nadpis
+  uroven: 2
+  de: 662. 1490 Aug. 4. Zeugenverhör vor Ratsdeputierten über parteiisches Verfahren bei der Seidenbesichtigung bei dem Seidenfärber Heinrich Clöcknergasse.
+  cs: 662. 4. srpna 1490. Výslech svědků před vyslanci rady o straníckém postupu při ohledání hedvábí u barvíře hedvábí Heinricha Clöcknergasse.
+- typ: odstavec
+  de: Aussage des Heinrich Clöcknergasse.
+  cs: Výpověď Heinricha Clöcknergasse.
+- typ: odstavec
+  de: 1. Heynrych Cloecknergasse sideferver hinder s. Peter hait gesacht bi sime eide, hie unsen herren v. r. up den verbuntbrief gedain hait, dat up der zwelf apostelen dach niestlieden² die meister ind meistersen des sideamptz in sin huis gekoemen sin ind haint aldae vill side uis sinre kuipen geworpen ind funden
+  cs: 1. Heynrych Cloecknergasse, barvíř hedvábí {sideferver} za [kostelem] sv. Petra, vypověděl při své přísaze, kterou složil našim pánům z rady na Spolkovou listinu {verbuntbrief},[^3] že o posledním svátku dvanácti apoštolů² přišli mistři a mistrové cechu hedvábnic {sideamptz} do jeho domu, vyhodili tam z jeho kádí {kuipen} mnoho hedvábí a našli
+- typ: odstavec
+  de: a) Vorl. dem.
+  cs: a) Předloha dem.
+- typ: odstavec
+  de: b) Durchstrichen 22de.
+  cs: b) Škrtnuto 22de.
+- typ: odstavec
+  de: 'c) Es folgt noch abgebrochen: Item dat 25de punte des brieves vermach.'
+  cs: 'c) Následuje ještě nedokončené: Item dat 25de punte des brieves vermach (Item dvacátý pátý bod listiny zní).'
+- typ: odstavec
+  de: ¹ Es liegt ausserdem ein Konzept von derselben Hand für einige dieser Paragraphen vor.
+  cs: ¹ Kromě toho se dochoval koncept některých z těchto paragrafů od téže ruky.
+- typ: odstavec
+  de: ² Juli 15.
+  cs: ² 15. července.
+poznamky:
+- n: 1
+  text: 'Gewantsnit (Gewandschnitt) – právo prodávat sukno na loket (na střih), vyhrazené kupcům se suknem (Gewandschneider); hedvábnice si je kupovaly, aby mohly sukno, jímž platily dělnicím, nenápadněji prodávat.'
+- n: 2
+  text: 'Financie (lat. financia) – v pozdně středověké němčině nepoctivý obchod, lichva, předražování. „An verdendem loene“ = na vydělanou mzdu, tj. hedvábí se počítá místo mzdy za vyšší cenu, než jakou má na trhu.'
+- n: 3
+  text: 'Verbundbrief (Spolková listina) z roku 1396 byla ústavou města Kolína; přísahali na ni měšťané a členové gafflí. Svátek rozeslání apoštolů (Divisio apostolorum) připadá na 15. července.'

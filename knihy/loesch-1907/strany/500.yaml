@@ -1,0 +1,75 @@
+id: '500'
+list: '500'
+strana: verso
+sken: 507
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: he eine m. zo boissen gelden, des dat doich is, ind¹ iem des niet zo laissen in geinrelei wijs. Nochtant sall man des doichs niet blijen, id en sij dan wail genopt. Ind dese boisse sall vallen in die boisskiste.
+  cs: zaplatit jednu marku pokuty ten, komu sukno {doich} patří, a¹ nemá se mu to nijak prominout. Přesto se sukno nemá plombovat {blijen}, pokud není dobře nopováno. A tato pokuta má připadnout do pokladnice pokut {boisskiste}.
+- typ: odstavec
+  de: Desgleichen. Strafe für Nopperinnen.
+  cs: Totéž. Pokuta pro nopovačky.
+- typ: odstavec
+  de: 5. Vort were sache, dat einiche noepperse einiche doiche oevel nopde, die sall 6 s. verloiren hain; die mach dergen vorderen, des dat doich is.
+  cs: 5. Dále kdyby některá nopovačka {noepperse} nějaká sukna špatně nopovala, ztratí 6 šilinků; ty smí požadovat ten, komu sukno patří.
+- typ: odstavec
+  de: Tücher noch weiss zu noppen und zu recken.
+  cs: Sukna se mají nopovat a napínat ještě bílá.
+- typ: odstavec
+  de: 6. Vort so hain wir semenclichen ind eindreichtlichen verdragen, dat² man die wijsse doich noppen sall. Ind wanne dat doich³ gemacht is, so sall man dat doich wijss recken. Ind man sall dem doiche ein blij geven up der ramen. Were sache, dat einich man ein doich dede roeden, id en were dan gereckt ind geblijet, der gilt eine m. zo boissen, asducke as he damit bevunden wurde.
+  cs: 6. Dále jsme se všichni společně a jednomyslně usnesli, že² se mají nopovat {noppen} bílá sukna. A když je sukno³ hotové, má se napínat {recken} bílé. A suknu se má dát olověná plomba {blij} na rámu {ramen}. Kdyby někdo dal sukno barvit mořenou {roeden}, aniž by bylo napnuté a oplombované, zaplatí jednu marku pokuty, kolikrát by s tím byl přistižen.
+- typ: odstavec
+  de: Nur gestempelte Tücher zu färben.
+  cs: Barvit se smějí jen oplombovaná sukna.
+- typ: odstavec
+  de: 7. Vort were sache, dat einich roeder ein doich roede, dat ungeblijet were, de gilt eine m. zo boissen, asducke as he damit bevunden wurde.
+  cs: 7. Dále kdyby některý barvíř mořenou {roeder} obarvil sukno, které by nebylo oplombováno, zaplatí jednu marku pokuty, kolikrát by s tím byl přistižen.
+- typ: odstavec
+  de: Erstes Hallenbuch Z 191 ff. 8'—9.
+  cs: První kniha haly Z 191 ff. 8'–9.
+- typ: nadpis
+  uroven: 2
+  de: 747. c. 1400⁴. Beschluss des Wollenamtes, enthaltend technische Bestimmungen.
+  cs: 747. Kolem roku 1400⁴. Usnesení cechu tkalců vlny obsahující technická ustanovení.
+- typ: odstavec
+  de: Id sij zo wijssen, dat meistere ind broedere eindreichtlichen umb des gemeinen amptz beste wille oeverkomen ind eins worden sint deser punte hernageschreven.
+  cs: Budiž známo, že se mistři a bratři kvůli dobru celého cechu jednomyslně dohodli a shodli na těchto dále napsaných bodech.
+- typ: odstavec
+  de: Wollenwebern verboten, ungestempelte Tücher v. d. Rahmen zu nehmen.
+  cs: Tkalcům vlny je zakázáno snímat z rámů neoplombovaná sukna.
+- typ: odstavec
+  de: '1. In dem iersten were sache, dat einich man were, he were meister, broider of zeuwer, die einich doich ungeblijet van der ramen dede, die sall lijden die punte ind gesetz, die herna geschreven steent: Vort wereᵃ sache, dat einich man were, he were meister of broider, die einich doich dede van der ramen of af lies doin, dat ungeblijet were, de sall ein jair lank sin ampt verloiren hain, ind iem geine genade zo doin binnen dem jaire. Ind gein man en sall bidden, iem einche genade zo doin binnen dem jaire, as vurs. steit. Ind dat mach man afloesen mit 50 m.'
+  cs: '1. Předně kdyby někdo, ať mistr, bratr nebo upravovač sukna {zeuwer}, sňal z rámu nějaké neoplombované sukno, ten má utrpět [tresty podle] bodů a ustanovení, které jsou dále napsány: Dáleᵃ kdyby někdo, ať mistr nebo bratr, sňal z rámu nebo dal sejmout nějaké sukno, které by nebylo oplombováno, ten ztratí na celý rok cech {ampt} a během toho roku se mu nemá udělit žádná milost. A nikdo nemá prosit, aby se mu během roku udělila nějaká milost, jak je výše řečeno. A to lze vykoupit 50 markami.'
+- typ: odstavec
+  de: Dasselbe Verbot für Zeuwer.
+  cs: Týž zákaz pro upravovače sukna.
+- typ: odstavec
+  de: 2. Vort were sache, dat einich zeuwer were, de einich doich afdede, dat gereckt were, of af lies doin, id en were dan geblijet mit der zangen, der sall sijn ampt verloiren hain ind en sall sich an dem ampt nietme geneiren binnen dem jaireᵇ.
+  cs: 2. Dále kdyby některý upravovač sňal nebo dal sejmout nějaké napnuté sukno, které by nebylo oplombováno plombovacími kleštěmi {zangen}, ztratí cech a během toho rokuᵇ se už nesmí řemeslem živit.
+- typ: odstavec
+  de: Unreine Tücher.
+  cs: Nečistá sukna.
+- typ: odstavec
+  de: 3. Vort were sache, dat einich zeuwer were, de ein doich
+  cs: 3. Dále kdyby některý upravovač nějaké sukno
+- typ: odstavec
+  de: a) Die Worte von Vort were bis zum Schlusse des § 1 sind durchgestrichen, am Rande steht non.
+  cs: a) Slova od Vort were do konce § 1 jsou přeškrtnuta, na okraji stojí non.
+- typ: odstavec
+  de: b) „binnen dem jaire“ ist durchgestrichen.
+  cs: b) „binnen dem jaire“ (během toho roku) je přeškrtnuto.
+- typ: odstavec
+  de: '¹ Der Satz schliesst in n. 766 V: der man iem niet laissen en sall.'
+  cs: '¹ Věta končí v č. 766 V slovy: der man iem niet laissen en sall (kterou mu nemají prominout).'
+- typ: odstavec
+  de: ² Der Anfang des § 6 bis hierher ist in n. 766 V ausgelassen.
+  cs: ² Začátek § 6 až sem je v č. 766 V vynechán.
+- typ: odstavec
+  de: '³ Für „Ind wanne dat doich“ setzt n. 766 V in sulcher wijs: wanne ein wijs doich.'
+  cs: '³ Místo „Ind wanne dat doich“ má č. 766 V in sulcher wijs: wanne ein wijs doich (takto: když bílé sukno).'
+- typ: odstavec
+  de: ⁴ Für die Datierung gilt dasselbe, wie für die vorausgehende n. 746.
+  cs: ⁴ Pro datování platí totéž jako pro předchozí č. 746.

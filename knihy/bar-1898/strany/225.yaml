@@ -1,0 +1,41 @@
+id: '225'
+list: '225'
+strana: recto
+sken: 251
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: VIII. Einige Quellen aus dem Bereiche des Handwerks.
+  cs: VIII. Několik pramenů z oblasti řemesla.
+- typ: odstavec
+  de: |-
+    In diesem Abschnitte habe ich einige Quellen aus dem Bereiche des Handwerks zusammengestellt, die aber in ihrer Gesammtheit betrachtet so lückenhaft überliefert sind, dass es nicht möglich ist, eine zusammenhängende Einleitung dieser Quellengruppe vorauszuschicken. Ich muss mich vielmehr darauf beschränken, einige der ältesten Ueberlieferungen über Koblenzer Handwerker in Rücksicht ihres Ergebnisses über den freien oder unfreien Stand der Letzteren zu prüfen und hierauf einige spätere Bestimmungen über Preise und Löhne als von wirthschaftgeschichtlichem Werthe zu kennzeichnen.
+  cs: |-
+    V tomto oddíle jsem sestavil několik pramenů z oblasti řemesla, které se však jako celek dochovaly tak kuse, že této skupině pramenů nelze předeslat souvislý úvod. Musím se spíše omezit na to, abych několik nejstarších zpráv o koblenzských řemeslnících prověřil z hlediska toho, co vypovídají o jejich svobodném či nesvobodném stavu, a pak upozornil na několik pozdějších ustanovení o cenách a mzdách jako na prameny cenné pro hospodářské dějiny.
+- typ: odstavec
+  de: |-
+    In den oben mehrfach erwähnten Zollrollen von 1104 und 1209 befinden sich einige Nachrichten über die Koblenzer Schuhmacher. Sie erscheinen in einem abhängigen Verhältnisse vom Zöllner des S. Simeonstiftes. Die Nachrichten sind folgende: Fremde Schuhmacher dürfen in Koblenz nur mit Erlaubniss des Zöllners Schuhwerk verkaufen. Die einheimischen Schuhmacher kommen dreimal ungebeten zum Gericht zusammen, jeder derselben hat dann 1 den., am Martinstage aber 5 den., zu erlegen. Sie erhalten den Marktzins, welchen die auswärtigen Schuhmacher von Mariä Geburt bis Martini, also während des Marktes, zu entrichten haben. Dafür geben sie dem Zöllner und den Schöffen ein Essen, der Zöllner wiederum giebt ihnen Wein und Käse. So nach der Zollrolle von 1104¹. Aus derjenigen von 1209² ist noch ersichtlich, dass jeder Schuhmacher nach dem Essen dem Zöllner 5 den. giebt, also die obigen Martinsdenare, ausgenommen die beiden Meister (des Amtes) und der
+  cs: |-
+    V celních rolích {Zollrollen} z let 1104 a 1209, zmíněných výše už několikrát, je několik zpráv o koblenzských ševcích {Schuhmacher}. Jeví se v nich jako závislí na celníkovi {Zöllner} kapituly sv. Simeona.[^1] Zprávy jsou tyto: Cizí ševci smějí v Koblenci prodávat obuv jen se svolením celníka. Domácí ševci se třikrát [ročně] scházejí bez předvolání k soudu a každý z nich tehdy odvede 1 peník {den.}, na den sv. Martina však 5 peníků. Dostávají tržní poplatek, který platí přespolní ševci od Narození Panny Marie do sv. Martina, tedy po dobu trhu. Za to dávají celníkovi a šepmistrům {Schöffen} hostinu a celník jim zase dává víno a sýr. Tolik celní role z roku 1104¹. Z role z roku 1209² je navíc patrné, že každý švec dává po hostině celníkovi 5 peníků, tedy výše zmíněné martinské peníky, vyjma obou mistrů {Meister} (cechu {Amtes}) a
+- typ: odstavec
+  de: |-
+    ¹ Mittelrhein. U.-B. I, 468: Sutores aliunde venientes non audebunt ibi calceos vendere absque licentia thelonearii vel ipsius ministri. Sutores ipsius loci ter conveniunt ad placitum iniussi et unusquisque tunc dabit denarium unum et in festivitate s. Martini 5 denarios. Dabitur autem eis census sutorum aliunde venientium a festivitate s. Marie usque ad festum s. Martini. Pro hoc autem dabunt theloneario et 8 senatoribus bonum pastum. Thelonearius autem dabit eis 6 sextaria vini et caseum, qui manu una possit levari.
+  cs: |-
+    ¹ Mittelrhein. U.-B. I, 468:[^2] Ševci přicházející odjinud tam nesmějí prodávat obuv bez svolení celníka nebo jeho služebníka. Ševci z tohoto místa se třikrát scházejí bez předvolání k soudnímu sněmu {placitum} a každý tehdy dá jeden peník {denarium} a o svátku sv. Martina 5 peníků. Ševcům se pak bude dávat poplatek {census}, který platí ševci přicházející odjinud, od svátku sv. Marie do svátku sv. Martina. Za to dají celníkovi a 8 radním {senatoribus} dobrou hostinu. Celník jim pak dá 6 sextářů vína a sýr, jaký lze zvednout jednou rukou.[^3]
+- typ: odstavec
+  de: |-
+    ² Mittelrhein. U.-B. II, 282: Post festum quoque s. Martini theloneario et villico dabunt sutores Confluentie eis et scabinis servitium laudabile, villico secum habente militem et servum. Quod si laudabile non fuerit servitium satisfacient theloneario et villico secundum quod scabini judicaverint. . . . . . . Completo servitio dabit quilibet eorum theolonario 5 den., exceptis duobus magistris eorum et pincerna. Theolenarius quidem dabit dimidium cadum vini et tantum casei, quantum fortissimus eorum una manu levare poterit. Item non querent alium judicem in aliquibus causis tractandis quam theolenarium, nisi excedant lite, que vulgariter dicitur friedebreche.
+  cs: |-
+    ² Mittelrhein. U.-B. II, 282: Po svátku sv. Martina pak dají koblenzští ševci celníkovi a šultysovi {villico}, jim a šepmistrům {scabinis}, náležitou hostinu {servitium}, přičemž šultys bude mít s sebou rytíře a sluhu. Nebude-li hostina náležitá, dají celníkovi a šultysovi náhradu podle toho, jak rozhodnou šepmistři . . . . . . Po skončení hostiny dá každý z nich celníkovi 5 peníků {den.}, vyjma jejich dvou mistrů {magistris} a šenka {pincerna}. Celník jim pak dá půl sudu vína a tolik sýra, kolik nejsilnější z nich zvedne jednou rukou. Také nebudou v žádných projednávaných věcech hledat jiného soudce než celníka, ledaže by se provinili sporem, jemuž se lidově říká „friedebreche“ [porušení míru].
+poznamky:
+- n: 1
+  text: |-
+    Kapitula (kolegiátní kostel) sv. Simeona v Trevíru, které arcibiskup Poppo roku 1042 daroval koblenzské clo; celník tedy byl od té doby úředníkem kapituly, nikoli arcibiskupa (viz s. 226).
+- n: 2
+  text: |-
+    Mittelrheinisches Urkundenbuch (Středorýnský diplomatář), vyd. H. Beyer, L. Eltester a A. Goerz, 3 sv., Koblenz 1860–1874; číslo za svazkem je číslo listiny.
+- n: 3
+  text: |-
+    „Senatores“ zde editor v textu vykládá jako šepmistry (Schöffen) městského soudu. Sextář (sextarium) je dutá míra na víno.

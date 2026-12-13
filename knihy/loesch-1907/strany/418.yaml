@@ -1,0 +1,24 @@
+id: '418'
+list: '418'
+strana: verso
+sken: 425
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Seidspinnerinnen.
+  cs: Přadleny hedvábí (Seidspinnerinnen).
+- typ: nadpis
+  uroven: 2
+  de: 650. c. 1412 Dez. 25.—1413 Juni 24². Van dem rade sijde zo spinnen. Der Rat verbietet die Herstellung eines Spinn- und Zwirnrades.
+  cs: 650. Kolem 25. prosince 1412 – 24. června 1413². O kole k předení hedvábí. Rada zakazuje zhotovení kola k předení a skaní.[^1]
+- typ: odstavec
+  de: Id sij zo wissen, dat an unse herren v. r. komen was, we
+  cs: Budiž věděno, že se k našim pánům z rady doneslo, že
+- typ: odstavec
+  de: ² Nach dem Platze in der Vorlage.
+  cs: ² [Datováno] podle místa [zápisu] v předloze.
+poznamky:
+- n: 1
+  text: 'Kolínské rat / rade = kolo (něm. Rad), ne rada. Šlo patrně o mechanické spřádací a skací kolo, které by nahradilo ruční práci; rada je zakázala, aby lidé živící se tímto řemeslem nepřišli o obživu (viz následující stranu).'

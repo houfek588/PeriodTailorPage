@@ -1,0 +1,77 @@
+id: '497'
+list: '497'
+strana: recto
+sken: 504
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Betrügerische Entfernung des zweiten Stempels.
+  cs: Podvodné odstranění druhé plomby.
+- typ: odstavec
+  de: 17. Vort sowat doich 3 s.ᵃ geldent ind gezeichent sint mit zwen blijen, ind die der ein afdede, de gilt eine ame wins zo boissen.
+  cs: 17. Dále sukna {doich}, za která se platí 3 šilinkyᵃ a jsou označena dvěma olověnými plombami {blijen} – kdo by jednu z nich sňal, zaplatí za pokutu ohm vína {ame}.
+- typ: nadpis
+  uroven: 3
+  de: III. Dit is van den slichteren¹ ind anderen punten².
+  cs: III. Toto je o hladičích sukna¹ a o jiných bodech².
+- typ: odstavec
+  de: Verbot des Tuchverkaufs in den Tuchglättereien.
+  cs: Zákaz prodeje sukna v hladírnách.
+- typ: odstavec
+  de: 1. Item so en sall gein slichter noch sin wijf noch sin gesinde noch nieman van sinen weigen engein Coeltz doich enbinnen sime huise nieman zeunen noch verkoufen. Ind sowilch slijchter herweder dede³, de sal 8 gl. zo boissen gelden, asducke he darweder dede.
+  cs: 1. Item žádný hladič sukna {slichter}, ani jeho žena, ani jeho čeleď, ani nikdo jeho jménem nesmí ve svém domě nikomu vystavovat ani prodávat žádné kolínské sukno. A kterýkoli hladič by proti tomu jednal³, zaplatí 8 zlatých {gl.} pokuty, kolikrát by proti tomu jednal.
+- typ: odstavec
+  de: Strafe wegen Tuchkaufs in einer Tuchglätterei.
+  cs: Pokuta za nákup sukna v hladírně.
+- typ: odstavec
+  de: 2ᵇ. Vortme sowilch burger of burgerse⁴ of wirt einich doich, dat zo Coelne gemacht is, gilt in einchme slijchthuis enbuissen der hallen⁵, der burger of burgerse of wirt gilt 8 gl. zo boissen, asducke as si darweder deden. Dat'z zo wijssen, id sij, wa id sij buissen der hallen, die gilt die boisse, as vurs. is.
+  cs: 2ᵇ. Dále kterýkoli měšťan nebo měšťanka⁴ nebo hostinský {wirt}, který by koupil nějaké sukno vyrobené v Kolíně v některé hladírně {slijchthuis} mimo halu⁵, ten měšťan, měšťanka nebo hostinský zaplatí 8 zlatých pokuty, kolikrát by proti tomu jednali. To je třeba vědět – ať je to kdekoli mimo halu, platí se pokuta, jak je výše řečeno.
+- typ: odstavec
+  de: Zum Verkauf in der Halle bestimmte Tücher nicht zusammenzupacken.
+  cs: Sukna určená k prodeji v hale se nesmějí balit dohromady.
+- typ: odstavec
+  de: 3. Vort so en sall gein man doich upleigen, die man in der hallen verkoufen sall. Sowe dat dede, der gilt 6 s. zo boissen.
+  cs: 3. Dále nikdo nesmí skládat do balíků {upleigen} sukna, která se mají prodávat v hale {hallen}. Kdo by to učinil, zaplatí 6 šilinků pokuty.
+- typ: odstavec
+  de: Tuchglättern das Makeln in der Halle verboten.
+  cs: Hladičům sukna je zakázáno zprostředkovat obchody v hale.
+- typ: odstavec
+  de: 4. Vort so en sall gein slijchter in die halle gain, zo geime koufe zo sprechen, updat sij irs slichtens debas gewarden kunden ind iedermanne debas gereitschaf doin moigen. Ind sowe darweder deit, de gilt 5 m. zo boissen, asducke as he darweder dede.
+  cs: 4. Dále žádný hladič nesmí chodit do haly, aby se vměšoval do nějakého obchodu, aby se tím lépe mohli věnovat svému hlazení a každému tím lépe posloužit. A kdo proti tomu jedná, zaplatí 5 marek pokuty, kolikrát by proti tomu jednal.
+- typ: odstavec
+  de: Verbot gewisser Kunstgriffe.
+  cs: Zákaz jistých úskoků.
+- typ: odstavec
+  de: 5. Vort were sache, dat einich slijchter of slijchterkneicht of ieman van sinen weigen einich doich vreimde of Coeltz in der valden schoere mit metzeren of smirde, der sal 50 m. zo boissen gelden ind sin ampt verloiren hain, sich binnen Coelne nummer daan zo geneiren. Ind were einich meister of broider, der dat dem slichter heische doin, der sall dieselve boisse gelden.
+  cs: 5. Dále kdyby některý hladič nebo hladičský tovaryš {slijchterkneicht} nebo někdo jeho jménem nějaké sukno, cizí nebo kolínské, stříhal v záhybu {in der valden} noži {metzeren} nebo mazal {smirde}[^1], zaplatí 50 marek pokuty a ztratí cech {ampt}, takže se v Kolíně už nikdy nesmí [řemeslem] živit. A kdyby nějaký mistr nebo bratr hladiči přikázal, aby to učinil, zaplatí tutéž pokutu.
+- typ: odstavec
+  de: Beschränkung des Tuchhandels der Tuchglätter.
+  cs: Omezení obchodu hladičů se suknem.
+- typ: odstavec
+  de: 6. Vort so en sall gein slijchter gein gewant gelden noch
+  cs: 6. Dále žádný hladič nesmí kupovat sukno {gewant} ani
+- typ: odstavec
+  de: 'a) Später eingeschoben: zo boissen, entsprechend dem Text v. n. 766 § 25.'
+  cs: 'a) Později vloženo: zo boissen (za pokutu), v souladu s textem č. 766 § 25.'
+- typ: odstavec
+  de: 'b) § 2 ist durchstrichen, am Rande: non.'
+  cs: 'b) § 2 je přeškrtnut, na okraji: non.'
+- typ: odstavec
+  de: ¹ §§ 1, 2, 4—8. Über die Schlichter d. h. Tuchglätter vgl. oben n. 415 § 9. Schmoller, Strassburger Tucher- und Weberzunft S. 443 scheint die Schlichter mit den Zeuwern zu verwechseln, da er ihnen das Anschlagen der Tücher an die Rahmen zuschreibt. Nach § 7 scheinen jedem Tuchglätter gewisse Webereien (sine clancde) ausschliesslich zugewiesen worden zu sein. Vgl. n. 745 II § 11.
+  cs: ¹ §§ 1, 2, 4–8. O schlichterech, tj. hladičích sukna, srov. výše č. 415 § 9. Schmoller, Strassburger Tucher- und Weberzunft S. 443 zřejmě zaměňuje schlichtery se zeuwery, neboť jim připisuje napínání suken na rámy. Podle § 7 byly zřejmě každému hladiči výhradně přiděleny určité tkalcovské dílny (sine clancde). Srov. č. 745 II § 11.
+- typ: odstavec
+  de: ² §§ 3, 9, 10.
+  cs: ² §§ 3, 9, 10.
+- typ: odstavec
+  de: '³ Der Satz lautet von hier ab in n. 766 III § 1: of liesse geschien, der en sall sich in eime jaire darna an dem ampt niet geneiren.'
+  cs: '³ Věta zní odtud v č. 766 III § 1 takto: of liesse geschien, der en sall sich in eime jaire darna an dem ampt niet geneiren (nebo by to dopustil, ten se rok poté nesmí řemeslem živit).'
+- typ: odstavec
+  de: '⁴ n. 766 III § 2 schiebt ein: of ingesessener.'
+  cs: '⁴ Č. 766 III § 2 vkládá: of ingesessener (nebo usedlý obyvatel).'
+- typ: odstavec
+  de: '⁵ In n. 766 III § 2 lautet der Rest des Paragraphen: so sall der slichter dieselve burgere, burgersen of wirt warnen ind in sagen, dat sij des niet doin en soilen, sunder sij soilen die doiche up der hallen gelden. Ind of die burgere, burgerse of wirt des niet en achten ind gelijchwale die doiche in dem slichthuise gulde, der sall eicht gl. zo boissen gelden. Ind of der slichter of sijn gesinde dieselven also niet en warnden, so sall der slichter die boisse gelden.'
+  cs: '⁵ V č. 766 III § 2 zní zbytek paragrafu takto: so sall der slichter dieselve burgere, burgersen of wirt warnen ind in sagen, dat sij des niet doin en soilen, sunder sij soilen die doiche up der hallen gelden. Ind of die burgere, burgerse of wirt des niet en achten ind gelijchwale die doiche in dem slichthuise gulde, der sall eicht gl. zo boissen gelden. Ind of der slichter of sijn gesinde dieselven also niet en warnden, so sall der slichter die boisse gelden (hladič má ty měšťany, měšťanky nebo hostinského varovat a říci jim, že to nemají dělat, nýbrž že mají sukna kupovat v hale. A kdyby to měšťan, měšťanka nebo hostinský nedbali a sukna v hladírně přesto koupili, zaplatí osm zlatých pokuty. A kdyby je hladič nebo jeho čeleď takto nevarovali, zaplatí pokutu hladič).'
+poznamky:
+- n: 1
+  text: 'Význam ustanovení není zcela jasný: „in der valden schoere mit metzeren of smirde“ zřejmě zakazuje stříhat sukno v přehybu noži (a tak zakrývat vady nebo zkracovat kus) a natírat je tukem či jinou látkou, aby vypadalo lépe nebo bylo těžší.'

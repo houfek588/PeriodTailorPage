@@ -1,0 +1,113 @@
+id: '166'
+list: '166'
+strana: verso
+sken: 173
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - (11) Hermannus de Mummersloch,
+  - (12) Ingebrandus filius | quondam Ingebrandi,
+  - (13) Ludewicus dictus Gyse,
+  - (14) Wernerus filius Pantaleonis et
+  - (15) Mathias dictus Scheyve
+  cs:
+  - (11) Hermannus z Mummersloch,
+  - (12) Ingebrandus, syn zesnulého Ingebranda,
+  - (13) Ludewicus zvaný Gyse,
+  - (14) Wernerus, syn Pantaleonův, a
+  - (15) Mathias zvaný Scheyve,
+- typ: odstavec
+  de: |-
+    cives Colonienses notum facimus et tenore presentium publice protestamur, quod nos unanimi consensu, voluntate et deliberacione provida — honore, utilitate, commodo et profectu fraternitatis nostre et fratrum ac confratrum nostrorum¹ in hoc perpensis — ordinacionem et statutum fecimus in hunc modum videlicet:
+  cs: |-
+    měšťané kolínští, oznamujeme a obsahem této listiny veřejně prohlašujeme, že jsme jednomyslným souhlasem, vůlí a po prozíravé úvaze – majíce přitom na zřeteli čest, užitek, pohodlí a prospěch našeho bratrstva {fraternitatis} a našich bratří a spolubratří¹ – učinili nařízení a ustanovení takto:
+- typ: odstavec
+  de: Darlehn v. 100 M. an die Meister.
+  cs: Půjčka 100 marek mistrům.
+- typ: odstavec
+  de: |-
+    1. Quod nos dabimus et assignabimus magistris a nobis eligendis in festo nativitatis b. Iohannis baptiste singulis annis centum marchas talis pagamenti, scilicet tribus bonis grossis turonensibus regalis monete de Francia pro viginti quinque denariis computatis.
+  cs: |-
+    1. Že mistrům {magistris}, které zvolíme, dáme a vykážeme každý rok o svátku Narození sv. Jana Křtitele sto marek {marchas} v takovém platidle, že tři dobré tourské groše {grossis turonensibus} francouzské královské ražby se počítají za dvacet pět peníků {denariis}.
+- typ: odstavec
+  de: Festmahl nach der Meisterwahl.
+  cs: Hostina po volbě mistrů.
+- typ: odstavec
+  de: |-
+    2. De quibus singulis annis, quando electio eorum celebrata fuerit, infra quindenam post huiusmodi electionem ministrabunt nobis unum conredum, prout moris fuerit et a bona consuetudine hucusque laudabiliter observatum.
+  cs: |-
+    2. Z nich nám [mistři] každý rok, když se jejich volba uskuteční, do čtrnácti dnů po této volbě vystrojí jednu hostinu {conredum}, jak bývá zvykem a jak se podle dobrého obyčeje dosud chvályhodně zachovávalo.
+- typ: odstavec
+  de: Wachsspende an d. gewesenen Meister.
+  cs: Dávka vosku bývalým mistrům.
+- typ: odstavec
+  de: |-
+    3. Item et dabunt ac assignabunt cuilibet magistrorum dicte fraternitatis nostre, qui fuerunt magistri, a tempore electionis sue infra festum b. Remigii subsequens quatuor talenta cere, que vulgariter medewas appellatur.
+  cs: |-
+    3. Rovněž dají a vykážou každému z mistrů našeho řečeného bratrstva, kteří byli mistry, od doby své volby do nejbližšího svátku sv. Remigia čtyři libry {talenta} vosku, jemuž se lidově říká medewas[^1].
+- typ: odstavec
+  de: Wachsspende an d. Pfarrer von Kl. St. Martin. Lohn d. Wächter.
+  cs: Dávka vosku faráři u Malého sv. Martina. Mzda strážných.
+- typ: odstavec
+  de: |-
+    4. Item dabunt et assignabunt in festo purificacionis b. Marie virginis² quolibet anno plebano³ s. Martini Coloniensis novem talenta cere⁴ et vigilatoribus nostris sub cubiculis nocturno tempore custodientibus precium laboris et vigilacionum suarum, prout cum eisdem de precio eorum fuerit per nos conventum.
+  cs: |-
+    4. Rovněž dají a vykážou každý rok o svátku Očišťování blahoslavené Panny Marie² faráři³ kolínského [kostela] sv. Martina devět liber vosku⁴ a našim strážným, kteří v noci hlídají pod kramy {cubiculis}, mzdu za jejich práci a bdění, jak s nimi o jejich mzdě sjednáme.
+- typ: odstavec
+  de: Beleuchtungskosten u. Hauszins.
+  cs: Náklady na osvětlení a nájem domu.
+- typ: odstavec
+  de: |-
+    5. Insuper persolvent luminaria circa lucernas nostras sub cubiculis et censum de domo nostra, ubi consilia nostra pro tempore habebimus et habemus.
+  cs: |-
+    5. Mimoto zaplatí svícení v našich lampách pod kramy a činži z našeho domu, kde máme a budeme mít svá shromáždění.
+- typ: odstavec
+  de: Auslagen der Boten.
+  cs: Výlohy poslů.
+- typ: odstavec
+  de: |-
+    6. Item et expensas nunciorum nostrorum, prout consuetum est, persolvere tenebuntur.
+  cs: |-
+    6. Rovněž budou povinni hradit výlohy našich poslů, jak je zvykem.
+- typ: odstavec
+  de: Instandhaltung der Schlösser.
+  cs: Údržba zámků.
+- typ: odstavec
+  de: |-
+    7. Preterea clausuras et seras cubiculorum nostrorum firmiter et edificialiter conservabunt, ne in hiis aliquem defectum paciamur.
+  cs: |-
+    7. Kromě toho budou uzávěry a zámky našich kramů udržovat pevné a v dobrém stavu, abychom na nich neutrpěli žádnou újmu.
+- typ: odstavec
+  de: Anteil d. Meister a. d. Einnahmen.
+  cs: Podíl mistrů na příjmech.
+- typ: odstavec
+  de: |-
+    8. Ceterum adiectum est premissis, quod, quidquid acciderit vel evenerit inter cubicula de iudiciis, emendis et recognicionibus, exceptis et deductis concessionibus fraternitatis nostre, illud dividetur equali proporcione videlicet pro media parte magistris et requisitoribus pro tempore existentibus et pro alia media parte ipsi fraternitati.
+  cs: |-
+    8. K výše uvedenému se dále připojuje, že cokoli připadne nebo vzejde pod kramy ze soudů, pokut {emendis} a uznání [dluhů], s výjimkou a po odečtení [poplatků za] udělení našeho bratrstva, rozdělí se rovným dílem, totiž polovina úřadujícím mistrům a vymahačům {requisitoribus} a druhá polovina samotnému bratrstvu.
+- typ: odstavec
+  de: Bürgen f. d. Rückzahlung d. Darlehns der Meister.
+  cs: Rukojmí za splacení půjčky mistrů.
+- typ: odstavec
+  de: |-
+    9. Et magistri a nobis, ut predictum est, eligendi constituent nobis et fraternitati nostre, ita quod quilibet eorum (constituat) tres fideiussores fide dignos de fraternitate nostra stantes inter cubicula,
+  cs: |-
+    9. A mistři, které podle výše řečeného zvolíme, ustanoví nám a našemu bratrstvu – a to tak, že každý z nich (ustanoví) – tři hodnověrné rukojmí {fideiussores} z našeho bratrstva, kteří stojí pod kramy,
+- typ: odstavec
+  de: '¹ In n. 392 eingeschoben: tam presencium quam futurorum.'
+  cs: '¹ V č. 392 vloženo: tam presencium quam futurorum.'
+- typ: odstavec
+  de: ² Febr. 2.
+  cs: ² 2. února.
+- typ: odstavec
+  de: '³ n. 392 schiebt ein: ecclesie parochialis.'
+  cs: '³ Č. 392 vkládá: ecclesie parochialis.'
+- typ: odstavec
+  de: '⁴ n. 392 schiebt ein: in honorem dei et s. Martini.'
+  cs: '⁴ Č. 392 vkládá: in honorem dei et s. Martini.'
+poznamky:
+- n: 1
+  text: Medewas (Medewachs) byl zřejmě vosk odváděný jako dávka (mede = plat, odměna); editor slovo nevykládá. Talentum cere = libra vosku.

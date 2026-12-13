@@ -1,0 +1,88 @@
+id: '524'
+list: '524'
+strana: verso
+sken: 531
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Actum 25 die iulii referentibus Iohanne Moelich et Iohanne Hauschilt.
+  cs: |-
+    Jednáno 25. července na zprávu Johanna Moelicha a Johanna Hauschilta.
+- typ: odstavec
+  de: |-
+    Nomina senatorum C 5 f. 22.
+  cs: |-
+    Nomina senatorum C 5 f. 22.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    775. 1447 Dez. 23. Gerlach von Frankfurt, Schlichter, der einige Tücher verkürzt hatte und dafür in den Turm gekommen war, schwört Urfehde.
+  cs: |-
+    775. 23. prosince 1447. Gerlach z Frankfurtu, hladič sukna {Schlichter}, který zkrátil několik suken a byl za to vsazen do věže, skládá přísahu, že se nebude mstít {Urfehde}.
+- typ: odstavec
+  de: |-
+    H. U. A. n. 12024 Pgm.
+  cs: |-
+    H. U. A. n. 12024, pergamen.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    776. (1453 März.) Cl. v. Eppensteyn, Schlichter, bittet den Rat, ihn der Stadt Frankfurt a. M. zur Zulassung als Tuchmakler auf den dortigen Messen zu empfehlen¹.
+  cs: |-
+    776. (březen 1453.) Cl. v. Eppensteyn, hladič sukna {Schlichter}, prosí radu, aby ho doporučila městu Frankfurtu nad Mohanem k připuštění za dohodce se suknem {Tuchmakler} na tamních veletrzích¹.
+- typ: odstavec
+  de: |-
+    G, l. herren! Ich bidden u. g. dienstlichen, umb mir einen schin under u. g. steide siegele an die stat van Franckenfort zo geven, updat sij mich zo Franckenfort zo dem underkeuferampte van dem wullengewande zolaissen willen, updat ich min broit in den missen verdienen moige. Ure gnedige antwort!
+  cs: |-
+    Milostiví, milí páni! Služebně prosím Vaše Milosti, abyste mi dali osvědčení {schin} pod pečetí města Vašich Milostí pro město Frankfurt, aby mě ve Frankfurtu chtěli připustit k úřadu dohodce {underkeuferampte} s vlněným suknem {wullengewande}, abych si mohl na veletrzích vydělat svůj chléb. [Prosím o] Vaši milostivou odpověď!
+- typ: odstavec
+  de: |-
+    Clais van Eppensteyn schlichter u. g. getruwe ingesessen.
+  cs: |-
+    Clais van Eppensteyn, hladič sukna, věrný usedlík Vašich Milostí.
+- typ: odstavec
+  de: |-
+    Brb. XXI, eingelegtes Papierbl. zw. f. 120 und f. 121.
+  cs: |-
+    Brb. XXI, vložený papírový list mezi f. 120 a f. 121.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    777. 1453 Juni. Van den vollren. R.-V. Die Walker sollen dem Wollenamt wie bisher dienen und keine besondere Gesellschaft bildenᵃ².
+  cs: |-
+    777. červen 1453. O valchářích {vollren}. Nařízení rady. Valcháři mají sloužit cechu tkalců vlny {Wollenamt} jako dosud a nemají tvořit zvláštní společenstvíᵃ².
+- typ: odstavec
+  de: |-
+    In den jairen uns herren LIII in iunio haint unse herren verdragen ind den volren gemeinlichen uis doin sagen, dat sij den van dem wullenampte vortan dienen soilen, as bisherzo gewoenlich geweist is under in. Ind wer des neit doin en woulde, der mach anderswar zien ind sich buissen Collen generen. Ind wer dat also diede, der en sall sich achter der zijt, of hie wael wijder zo Collen queme, an dem ampteᵇ neitme generen. Ouch is in gesacht, dat sij achter dieser zijt gein vergaderonge haven noch halden en soilen, anders dan der verbuntbrief inhelt.
+  cs: |-
+    Léta Páně [14]53 v červnu se naši páni usnesli a dali všem valchářům {volren} společně oznámit, že mají od nynějška sloužit těm z cechu tkalců vlny {wullenampte}, jak bylo dosud mezi nimi obvyklé. A kdo by to nechtěl činit, ten může jít jinam a živit se mimo Kolín. A kdo by tak učinil, ten se potom, i kdyby se zase vrátil do Kolína, již nesmí živit tímto řemeslem {ampte}ᵇ. Také jim bylo řečeno, že od té doby nemají mít ani konat žádné shromáždění {vergaderonge}, leda jak to obsahuje spolková listina {verbuntbrief}[^1].
+- typ: odstavec
+  de: |-
+    M. Prot. I f. 9.
+  cs: |-
+    M. Prot. I f. 9.
+- typ: odstavec
+  de: |-
+    a) Am Rande: Non lege.
+  cs: |-
+    a) Na okraji: „Non lege“ (Nečti).
+- typ: odstavec
+  de: |-
+    b) Vorl. noch einmal: sich.
+  cs: |-
+    b) Předloha ještě jednou: „sich“.
+- typ: odstavec
+  de: |-
+    ¹ Kanzleivermerk übergeschrieben: concessum in forma, d. h. wie bei dem nebenstehenden Gesuch. Daraus ergiebt sich auch das Datum.
+  cs: |-
+    ¹ Nad textem připsaná kancelářská poznámka: „concessum in forma“ (povoleno v [obvyklé] formě), tj. jako u vedlejší žádosti. Z toho vyplývá i datum.
+- typ: odstavec
+  de: |-
+    ² Vgl. oben n. 752, ferner den Verbundbrief Stein I S. 195 § 11.
+  cs: |-
+    ² Srov. výše č. 752, dále spolkovou listinu (Verbundbrief) Stein I s. 195 § 11.
+poznamky:
+- n: 1
+  text: 'Verbundbrief (spolková listina) z 14. září 1396 je ústavní listina města Kolína, podle níž se správa města opírala o 22 gaffelů; zakazovala mimo jiné zvláštní spolčování a shromáždění mimo gaffely.'

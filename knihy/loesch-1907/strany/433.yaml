@@ -1,0 +1,45 @@
+id: '433'
+list: '433'
+strana: recto
+sken: 440
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Ind hiebij haint unse herren v. r. denselven iren geschickden raitzfrunden bevoilen, die meistere ind meistersen vanme sideampt zo besenden ind in bi iren eiden, sij demselven ampte gedaen haint, ernstlich zo doin bevelen ind uissaigen, dat sij iren amptzbrief wederumb zo sich nemen ind sich darna in allen ind icklichen punten ind articulen vortan haven, halden ind regieren, ind dat sij geinen iren wirkersen mit einicher waren, wilcherleie die ouch weren, bezalonge doin, sunder in alzijt iren geburlichen loin an gelde ind anders niet geven sullen.
+  cs: A přitom naši páni z rady uložili týmž svým vyslaným radním přátelům {raitzfrunden}, aby si mistry a mistrové {meistersen} cechu hedvábnic {sideampt} obeslali a při přísahách, které témuž cechu složili, jim důrazně nařídili a oznámili, že mají opět vzít k sobě svou cechovní listinu {amptzbrief} a napříště se jí ve všech a každém bodu a článku řídit, zachovávat ji a podle ní spravovat [cech], a že nemají žádným svým dělnicím {wirkersen} platit nějakým zbožím, ať jakéhokoli druhu, nýbrž mají jim vždy dávat jejich náležitou mzdu v penězích, a nic jiného.
+- typ: odstavec
+  de: Actum et concordatum anno domini etc. XCIIII feria secunda tertia februarii.
+  cs: Jednáno a usneseno léta Páně atd. [14]94 v pondělí 3. února.
+- typ: odstavec
+  de: Rmem. III ff. 247'—248.
+  cs: Rmem. III ff. 247'–248.
+- typ: nadpis
+  uroven: 3
+  de: III. 1494 März 8. Van derselver Catherinen in des amptz boich vur eine meisterse zo schriven.
+  cs: III. 8. března 1494. O zapsání téže Catheriny do cechovní knihy {amptz boich} za mistrovou.
+- typ: odstavec
+  de: 'Als unse herren v. r. hiebevoer up anroifen Katryngin eliger huisfrawen Hermans Slosgins den meisteren ind meistersen van dem sideampt eins- ind anderwerf haint doin uissaigen, dat si dieselve Cathringin vur eine meisterse in irs amptz boich schriven sullenᵃ, nadem Hilgin Bircken, die der vurs. Kathringin moenchin geweist were, ind dieselve Hilgin ir ouch irre geburlicher zijt, bi ire gedient ind geliert zo haven, gestanden hette ind noch gestunde innehalt eins offenbaren instrumentz, unse herren v. r. darup gesien ind gehort hedden; ind die meistere ind meistersen sich darinne ungehorsamelich gehalden hetten: so haint unse herren v. r. verdragen ind bevoilen, denselven meisteren ind meistersen eins vur all uiszosaigen, dat si diese selve Catringin van stunt an in irs amptz boich vur eine meisterse inschriven. Dan of si sich des avermails weigerden, so willent si unse herren v. r. in ire memorialboich laissen schriven ind mit dieser registracien ouch also ingeschreven haven.'
+  cs: 'Když naši páni z rady již dříve na dovolání Katryngin, manželky Hermana Slosgina, dali mistrům a mistrovým cechu hedvábnic jednou i podruhé oznámit, že mají tutéž Cathringin zapsat do své cechovní knihy za mistrovou {meisterse}ᵃ, protože Hilgin Bircken, která byla učitelkou {moenchin} výše řečené Kathringin, jí také dosvědčila, že u ní náležitou dobu sloužila a učila se, a stále to dosvědčuje podle obsahu veřejné listiny {offenbaren instrumentz},[^1] kterou naši páni z rady viděli a vyslechli; a protože se mistři a mistrové v té věci zachovali neposlušně: usnesli se naši páni z rady a nařídili oznámit týmž mistrům a mistrovým jednou provždy, že mají tutéž Catringin neprodleně zapsat do své cechovní knihy za mistrovou. Kdyby se toho však znovu zdráhali, chtějí ji naši páni z rady dát zapsat do své pamětní knihy {memorialboich} a tímto zápisem ji mají i za takto zapsanou.'
+- typ: odstavec
+  de: Actum et concordatum anno domini etc. XCIIII sabbato octava marcii.
+  cs: Jednáno a usneseno léta Páně atd. [14]94 v sobotu 8. března.
+- typ: odstavec
+  de: Rmem. III f. 248.
+  cs: Rmem. III f. 248.
+- typ: nadpis
+  uroven: 2
+  de: 665. 1498 Febr. 17. Peters Qwettincks huisfrauwe beruerendeᵇ. Hinsichtlich der Anrechnung ihrer Lehrzeit soll es gemäss dem Amtsbriefe und dem Amtsbuche gehalten werden.
+  cs: 665. 17. února 1498. Ve věci manželky Petera Qwettinckaᵇ. Pokud jde o započtení její učební doby, má se postupovat podle cechovní listiny a cechovní knihy.
+- typ: odstavec
+  de: Als sich eine zweischelicheit gehalden hait tuschen meisteren ind meistersen des sidamptz binnen der stat Coelne an
+  cs: Když vznikl spor mezi mistry a mistrovými cechu hedvábnic {sidamptz} v městě Kolíně na
+- typ: odstavec
+  de: a) Vorl. sulle.
+  cs: a) Předloha sulle.
+- typ: odstavec
+  de: b) Die Überschrift ist nicht ganz gleichzeitig mit dem Texte.
+  cs: b) Nadpis není zcela současný s textem.
+poznamky:
+- n: 1
+  text: 'Offenbares instrument (instrumentum publicum) – notářská listina, veřejný notářský zápis s plnou průkazní mocí.'

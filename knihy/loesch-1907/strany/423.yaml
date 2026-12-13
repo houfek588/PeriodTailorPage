@@ -1,0 +1,79 @@
+id: '423'
+list: '423'
+strana: recto
+sken: 430
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: 'getruwer burger ind burgerschen ain deme sidemecherampt vur ein gemeine beste, und updat niemant an der sijdekoufmanschaft bedrogen, ind dat ampt de voirder in eren und vorten regiert werde, vordraigen hain disse ponte hieonder geschreven:'
+  cs: 'věrných měšťanů a měšťanek v cechu hedvábnic {sidemecherampt} pro obecné dobro, aby nikdo nebyl při obchodu s hedvábím {sijdekoufmanschaft} oklamán a aby byl cech i nadále spravován ve cti a řádně,[^1] usnesli na těchto níže psaných bodech:'
+- typ: odstavec
+  de: Verbot des Verkaufs fremder Seide.
+  cs: Zákaz prodeje cizího hedvábí.
+- typ: odstavec
+  de: 1. As dat¹ gein kremer noch kremersche binnen unser staidt side, sidelin noch sidensnoir veil haven soellen, de en sint binnen Colne van heuftsidemecherschen gewijrkt. Ind of einich kremer of kremersche damit of mit falschen goede befonden wurden, dat soellen die meistere ind meisterschen des amptz zerzijt² moigen nemen ind straifen na lude dis heuftbriefs, dardurch dise brief gestechen is.
+  cs: 1. Totiž že¹ žádný kramář ani kramářka {kremer noch kremersche} v našem městě nemá mít na prodej hedvábí, drobné hedvábné zboží {sidelin} ani hedvábné šňůry {sidensnoir}, které nebyly zhotoveny v Kolíně samostatnými hedvábnicemi {heuftsidemecherschen}.[^2] A kdyby byl některý kramář nebo kramářka přistižen s takovým nebo s falešným zbožím, smějí to mistři a mistrové {meisterschen} cechu, kteří jsou právě v úřadě², zabavit a potrestat podle znění hlavní listiny {heuftbriefs}, kterou je tato listina provlečena.
+- typ: odstavec
+  de: Gegen Ungebühr den Amtsmeistern gegenüber.
+  cs: Proti nevhodnému chování k cechmistrům.
+- typ: odstavec
+  de: 2. Vort wer saiche, dat iemant an diesem ampt tgen die meistere of meisterschen, as sij van des amptz wegen vorgadert weren, unhoesch were, ind de meistere of meisterschen mit unzemelichen worden verspreche, der of de sal gelden vunf m. zo boissen, allet de boissen³ zo keren na lude des heuftbriefs.
+  cs: 2. Dále kdyby se stalo, že by se někdo v tomto cechu choval nezdvořile k mistrům nebo mistrovým, když by byli shromážděni v záležitostech cechu, a urážel by mistry nebo mistrové nepatřičnými slovy, ten nebo ta zaplatí pět marek pokuty {boissen}; se všemi pokutami³ se má naložit podle znění hlavní listiny.
+- typ: odstavec
+  de: Herren zum Seidamt.
+  cs: Páni [z rady] k cechu hedvábnic.
+- typ: odstavec
+  de: 3. Ouch⁴ sullen wijr zwein man in unserem raide keisen zo halven jairen, einen darbij ein jair lank zo blijven, die zo gesinnen unde begerden der meistere ind meisterschen dis amptz allezijt⁵ mit inᵃ umgain soellen, dat werk zo besien⁶ ind helfen zo straifen na lude des heuftbriefs⁷. Ind wanne unsere raitzfrunde dan foilgen in maissen vurs., so sollen de meistere ind meistersenᵇ denselven glijch in presencien geven sonder argelist.
+  cs: 3. Také máme v naší radě volit každého půl roku dva muže tak, aby jeden z nich zůstával při tom rok; ti mají na žádost a přání mistrů a mistrových tohoto cechu vždy⁵ s nimiᵃ obcházet, prohlížet práci⁶ a pomáhat trestat podle znění hlavní listiny⁷. A když naši radní přátelé {raitzfrunde} takto vyhoví, jak bylo řečeno, mají jim mistři a mistrovéᵇ dávat stejný podíl na prezenčních penězích {presencien} bez úskoku.
+- typ: odstavec
+  de: Ind disser dinge in urkunde der warheit hain wijr (der) vurs. steide ingesiegel ad causas an diesen brief gehangen im jaire unses hern duisent veirhondert sevenzich up goedesdach veirundzwenzichsten dach in octobri.
+  cs: Na svědectví pravdy těchto věcí jsme k této listině přivěsili pečeť výše řečeného města ad causas,[^3] léta Páně tisícího čtyřstého sedmdesátého, ve středu dne dvacátého čtvrtého října.
+- typ: odstavec
+  de: Z 174 IIᵃ f. 4. Abschrift v. d. Hand des Gerhard von Wesel c. 1490 s. nn. 661, ferner 63 und 64.
+  cs: Z 174 IIᵃ f. 4. Opis rukou Gerharda von Wesel z doby kolem 1490, viz č. 661, dále 63 a 64.
+- typ: nadpis
+  uroven: 2
+  de: 659. 1479 Jan. 15. Der Rat schärft den Seidmacherinnen und Seidspinnerinnen ein, nicht mit Waren zu lohnen⁸.
+  cs: 659. 15. ledna 1479. Rada důrazně připomíná hedvábnicím a přadlenám hedvábí, aby nevyplácely mzdu zbožím⁸.
+- typ: odstavec
+  de: Den sijdmechersen ind sijdspenrissen zo sprechen ind in zo bevelen, dat sij sich halden na luide irs briefs ind vortan mit
+  cs: Hedvábnicím {sijdmechersen} a přadlenám hedvábí {sijdspenrissen} se má domluvit a nařídit, aby se řídily zněním své listiny a napříště
+- typ: odstavec
+  de: a) Vorl. noch einmal yn.
+  cs: a) Předloha ještě jednou yn.
+- typ: odstavec
+  de: b) Vorl. meisterse.
+  cs: b) Předloha meisterse.
+- typ: odstavec
+  de: '¹ 1480: Item en sall statt as dat.'
+  cs: '¹ 1480: Item en sall místo as dat.'
+- typ: odstavec
+  de: '² 1480 lautet der Schluss v. zerzijt ab: mit raide unser raitzfrunde mogen nemen ind straifen, wie vurs. steit.'
+  cs: '² 1480 zní závěr od zerzijt: mit raide unser raitzfrunde mogen nemen ind straifen, wie vurs. steit (smějí s radou našich radních přátel zabavit a potrestat, jak výše řečeno).'
+- typ: odstavec
+  de: '³ 1480 lautet der Schluss von boissen ab: in behoef des amptz.'
+  cs: '³ 1480 zní závěr od boissen: in behoef des amptz (ve prospěch cechu).'
+- typ: odstavec
+  de: '⁴ 1480 lautet der Anfang statt Ouch: Ind updat dit ampt dievoirder in eren ind guden regiment behalden ind gehanthafft werde, so.'
+  cs: '⁴ 1480 zní začátek místo Ouch: Ind updat dit ampt dievoirder in eren ind guden regiment behalden ind gehanthafft werde, so (A aby byl tento cech i nadále udržován a zachován ve cti a dobré správě, tedy).'
+- typ: odstavec
+  de: '⁵ 1480 eingeschoben: navolgen ind.'
+  cs: '⁵ 1480 vloženo: navolgen ind (vyhovět a).'
+- typ: odstavec
+  de: '⁶ 1480 eingeschoben: die boissen invoirderen.'
+  cs: '⁶ 1480 vloženo: die boissen invoirderen (vybírat pokuty).'
+- typ: odstavec
+  de: '⁷ 1480 statt n. l. d. h.: allit wie vurs. steit.'
+  cs: '⁷ 1480 místo n. l. d. h.: allit wie vurs. steit (vše, jak výše řečeno).'
+- typ: odstavec
+  de: ⁸ S. n. 62 § 17. Vgl. n. 64 § 21.
+  cs: ⁸ Viz č. 62 § 17. Srov. č. 64 § 21.
+poznamky:
+- n: 1
+  text: 'In eren und vorten – „vorten“ je nejasné; verze z roku 1480 má „in eren ind guden regiment“ (ve cti a dobré správě), překlad se drží tohoto smyslu.'
+- n: 2
+  text: 'Sidelin – patrně drobné hedvábné zboží (zdrobnělina od side, hedvábí), snad stužky či úzké tkaniny; sidensnoir = hedvábná šňůra. Heuftsidemecherschen („hlavní hedvábnice“) jsou samostatné hedvábnice (mistrové), které pracují s vlastním hedvábím a smějí držet učednice.'
+- n: 3
+  text: 'Sigillum ad causas – menší pečeť města Kolína, užívaná pro běžné úřední a soudní listiny (na rozdíl od velké městské pečeti).'

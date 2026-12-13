@@ -1,0 +1,69 @@
+id: '365'
+list: '365'
+strana: recto
+sken: 372
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    II. 1432 Okt. 30. Van Johan van Baensbur sardoichswever. Der Rat gewährt ihm Verzeihung wegen der Fehde, die aus Johanns Streit mit dem Sartuchamte hervorgegangen warᵃ.
+  cs: |-
+    II. 30. října 1432. O Johanu van Baensbur, tkadlci barchetu {sardoichswever}. Rada mu promíjí fejdu, která vzešla z Johannova sporu s cechem tkalců barchetu {Sartuchamt}ᵃ.
+- typ: odstavec
+  de: |-
+    Zu wissen sij, dat unse herren v. r. verdragen haint van sulcher sachen ind zweidracht, as sich tuschen Johan van Baensbur up eine, den meisteren des sardoichsampte ind Herman van der Ganss up die ander sijden erhaven ind untstanden wairen, darumb der egenante Johan mit unsen herren ind der stat Coelne zu unwillen ind veden komen was, wie sich die vur of na ergangen moigen haven; wilcher sachen ind veden, ind sowat daran treffende is, der vurs. Johan mit unsen herren v. r. ind irre stat Coelne fruntlich gescheiden ind gesoint isᵇ.
+  cs: |-
+    Budiž věděno, že naši páni z rady se usnesli o takových záležitostech a svárech, jaké vznikly a povstaly mezi Johanem van Baensbur na jedné straně a mistry cechu tkalců barchetu {sardoichsampt} a Hermanem van der Ganss na straně druhé a kvůli nimž se jmenovaný Johan dostal s našimi pány a s městem Kolínem do nevole a do fejdy {veden}[^1], ať už k nim došlo dříve nebo později; v těchto záležitostech a fejdách i ve všem, co se jich týká, je výše řečený Johan s našimi pány z rady a s jejich městem Kolínem přátelsky rozsouzen a usmířenᵇ.
+- typ: odstavec
+  de: |-
+    Ind darumb so haint unse herren v. r. dem vurg. Johann van Baensbur der veden ind alles unwillen, wie sich die bis an diesen dach gemacht haint, guedeclich verziegen ind ouch overmitz ire mitraetzfrunde mit namen Johan Kaldenberg, Johan Durre ind Roiloff van Assenheim dem vurg. Johan uis doin sagen. Dit geschach des niesten doinrestags na s. Symon ind Juden dach anno etc. 1432.
+  cs: |-
+    A proto naši páni z rady výše řečenému Johannovi van Baensbur milostivě prominuli fejdu i všechnu nevoli, jak k nim až do dnešního dne došlo, a dali to výše řečenému Johanovi také oznámit prostřednictvím svých přátel ze spolurady, jmenovitě Johana Kaldenberga, Johana Durreho a Roiloffa van Assenheim. Stalo se nejbližší čtvrtek po dni sv. Šimona a Judy léta atd. 1432.
+- typ: odstavec
+  de: |-
+    Ind desgelijchs hait Johan van Baensbur vurs. unsen herren einen besiegelden verzichbrief wederumb gegeven.
+  cs: |-
+    A rovněž výše řečený Johan van Baensbur dal na oplátku našim pánům zapečetěný list o zřeknutí {verzichbrief}[^2].
+- typ: odstavec
+  de: |-
+    Rmem. I f. 120.
+  cs: |-
+    Rmem. I f. 120.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    III. 1432 Dez. 3. Johan van Baensburch sardoichswever. Der Rat verspricht ihm Verzeihung, sichert ihm für etwaige Klagen den Rechtsweg zu.
+  cs: |-
+    III. 3. prosince 1432. Johan van Baensburch, tkadlec barchetu {sardoichswever}. Rada mu slibuje odpuštění a pro případné žaloby mu zaručuje cestu práva.
+- typ: odstavec
+  de: |-
+    Zu wissen sij, dat unse herren v. r. vur sich ind ire helpere ind helpershelpere gegeven haint Johan van Baensburgh ind sinen helperen eine ganze, vaste, stiede soine sunder argelist der veden, die hei up unse herren, ire stat ind gemeinde gedain ind geworven hait gehat. Ind haint vort verziegen dieselve unse herren up alle vurergangenen sachen tuschen in ind dem vurs. Johan, wie sich die ergangen haint bis an diesen dach mit worden of mit schriften, sowie man die noemen sall in eincherleie wijse, dat nummerme an iem zu wrechen. Mer hait der vurg. Johan einche anspraiche an einchme unsme burgere besonder, die noch ungericht were, des sall alleman dem anderen binnen unser stat zu rechte stain ind darumb recht geven ind neimen sunder argelist. Verdragen des gudestags na s. Andries dage anno etc. XXX secundo etc.
+  cs: |-
+    Budiž věděno, že naši páni z rady za sebe, za své pomocníky i za pomocníky svých pomocníků dali Johanovi van Baensburgh a jeho pomocníkům úplné, pevné a trvalé smíření {soine} bez lsti za fejdu, kterou proti našim pánům, jejich městu a obci vedl a podnikal. A dále se titíž naši páni zřekli všech minulých záležitostí mezi nimi a výše řečeným Johanem, jak k nim až do dnešního dne došlo slovy nebo písemně, ať se nazývají jakkoli, takže je na něm už nikdy nebudou mstít. Má-li však výše řečený Johan nějaký nárok vůči některému našemu měšťanovi jednotlivě, který by ještě nebyl vyřízen, má každý druhému v našem městě stát k právu a v té věci právo dát i přijmout bez lsti. Usneseno ve středu po dni sv. Ondřeje léta atd. třicátého druhého atd.
+- typ: odstavec
+  de: |-
+    Ind dis vurs. verdrachs hait Johan van Baensburch vurs. eine copije: ind hei hait unsen herren einen besiegelden brief wederumb gegeven. Hei sijnt over ind an geweist her Everhart Hardfuyst burgermeister, Johan Kaldenberg, Johan Durre ind Roeloff van Assenhem.
+  cs: |-
+    A z tohoto výše řečeného usnesení má výše řečený Johan van Baensburch opis; a on dal na oplátku našim pánům zapečetěný list. Při tom byli přítomni pan Everhart Hardfuyst, purkmistr {burgermeister}, Johan Kaldenberg, Johan Durre a Roeloff van Assenhem.
+- typ: odstavec
+  de: |-
+    Rmem. I f. 121'.
+  cs: |-
+    Rmem. I f. 121'.
+- typ: odstavec
+  de: |-
+    a) Diese Registratur ist eingeklammert. Unten steht: Mutatum, ut patet, folio proximo sequenti. S. III.
+  cs: |-
+    a) Tento zápis je v předloze vzat do závorek. Pod ním stojí: Mutatum, ut patet, folio proximo sequenti [Změněno, jak je patrno na nejbližším následujícím listu]. Viz III.
+- typ: odstavec
+  de: |-
+    b) Durchgestrichen: sijnt.
+  cs: |-
+    b) Přeškrtnuto: sijnt.
+poznamky:
+- n: 1
+  text: Kolínské „vede“ (něm. Fehde) – fejda, soukromá válka či nepřátelství vyhlášené jednotlivcem proti městu nebo jinému nepříteli; Johan van Baensbur ji podle všeho vyhlásil městu poté, co mu cech tkalců barchetu odňal členství (srov. listinu I. na s. 363–364).
+- n: 2
+  text: „Verzichbrief“ – listina, jíž se Johan zříká dalších nároků a pomsty (obdoba tzv. přísahy o nemstě, něm. Urfehde).

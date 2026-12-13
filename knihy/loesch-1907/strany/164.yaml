@@ -1,0 +1,73 @@
+id: '164'
+list: '164'
+strana: verso
+sken: 171
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    rade dergienre, die hievor genůmt sint, ůmbe gemach¹ inde gemeinen vrůmen ůnser brůdere van ierre alre gewerschaffe, so hain wir verdragen in dieser wijs:
+  cs: |-
+    rady těch, kdo jsou výše jmenováni, pro pohodlí¹ a společný prospěch našich bratří a z pověření jich všech usnesli takto:
+- typ: odstavec
+  de: Verbot, säumigen Schuldnern neuen Kredit zu geben.
+  cs: Zákaz poskytovat liknavým dlužníkům nový úvěr.
+- typ: odstavec
+  de: |-
+    1. Quem it also, dat einich man van ůnser brůderschaffe iemanne sin gewant borgede ove geborgt hette inde he darůmbe zoinninge dede unser meisterschaffe, die wir na zide haven, inde vor in zůbrehte sůelge scholt mit brieve ove mit levendichme ůrkůnde zweier ove driere gůder manne, so nieman ůnder ůns, de in ůnse brůderschaf gehoirt, na der zijt, dat it ieme verbodin wirt van ůnser meisterscheffe, ieme einich gewant borgin sal, bis he ieme siner schůelde genůg gedeit. Mer ein iewelich man van dieser brůderscheffe mach ůmbe gereide penninge sijn gewant vercoufen, soweme he wilt, sůnder argelist.
+  cs: |-
+    1. Kdyby se stalo, že by některý muž z našeho bratrstva {brůderschaffe} někomu dával nebo už dal své sukno {gewant} na úvěr a ohlásil by to našim mistrům {meisterschaffe}, které tou dobou máme, a prokázal by před nimi takový dluh listinou nebo živým svědectvím dvou nebo tří dobrých mužů, pak nikdo z nás, kdo patří k našemu bratrstvu, nemá od chvíle, kdy mu to naši mistři zakážou, onomu [dlužníkovi] dát na úvěr žádné sukno, dokud tomu [věřiteli] svůj dluh nesplatí. Avšak každý muž z tohoto bratrstva smí své sukno prodat za hotové peníze, komu chce, bez zlé lsti.
+- typ: odstavec
+  de: Unschuldeid gegenüber unbewiesenen Schuldforderungen.
+  cs: Očistná přísaha proti neprokázaným pohledávkám.
+- typ: odstavec
+  de: |-
+    2. Quem it oug also, dat einich ůnser brůdere scholt van gewande widirde² an iemanne, die he noch mit brieven noch mit levendichme ůrkůnde zůbrengin en moihte, wolde sijn scholtgemair mit sime eide sich enschůldichgen sůelger schůelde vor ůnser meisterscheffe, des sal sich ůnse brůder, de cleggir is, laissen genůegin.
+  cs: |-
+    2. Kdyby se také stalo, že by některý z našich bratří na někom požadoval² dluh za sukno, který by nemohl prokázat ani listinou, ani živým svědectvím, a jeho dlužník by se chtěl z takového dluhu před našimi mistry očistit svou přísahou, má se tím náš bratr, který je žalobcem, spokojit.
+- typ: odstavec
+  de: Verklagten Schuldnern nicht Kredit zu geben.
+  cs: Žalovaným dlužníkům neposkytovat úvěr.
+- typ: odstavec
+  de: |-
+    3. Were dat sachge, dat de scholtgemair sich weigerde, sůelges eides ce důne, so en sal engeyn ůnser brůdere ieme einich gewant borgin, bis he sich ůntwirrit wieder den clegere mit minnen ove mit rehte.
+  cs: |-
+    3. Kdyby se dlužník zdráhal takovou přísahu složit, nemá mu žádný z našich bratří dát na úvěr žádné sukno, dokud se se žalobcem nevyrovná po dobrém nebo soudně.
+- typ: odstavec
+  de: Nichtleistung versprochener Baarzahlung.
+  cs: Nezaplacení slíbené hotovosti.
+- typ: odstavec
+  de: |-
+    4. Were oug dat sachge, dat ieman ůzser einichger ůnser brůder geddeme gewant dingede inde dede dragen, alse mit gereiden penningen ce bezailne inde dat ůngeloist ove ůngequijt liese, dat nieman ůnser brůdere deme einich gewant borgin noch vercoufen en sal ůmbe gereide penninge, bis he dat gewant bescailt hefvet.
+  cs: |-
+    4. Kdyby si také někdo smluvil sukno z krámu {geddeme} některého z našich bratří a dal si je odnést s tím, že je zaplatí hotovými penězi, a pak je nechal nevyplacené a nevyrovnané, nemá mu nikdo z našich bratří dát žádné sukno na úvěr ani prodat za hotové peníze, dokud to sukno nezaplatí.
+- typ: odstavec
+  de: Strafe für Ungehorsam gegen diesen Beschluss.
+  cs: Trest za neuposlechnutí tohoto usnesení.
+- typ: odstavec
+  de: |-
+    5. Vort were dat sache, dat einich man van ůnser brůderscheffe diese vorsprochgene kůre verbreche inde niet stede en hilde inde he des mit zwein ůnser brůdere ove me verwůnnen wůrde, de sal sine brůderschaf verloren haven inde en sal si niemer wieder haven můgen, id en si, dat he alsemaniche zweilf d. der brůderscheffe ce buessen geve, alsemanicher m. wert gewantz he borgt ove vercouft wieder diese vorworde; inde der niet ce laissene. Inde so engein man, de gewant pliet ce snidene, noch alincstendere³ noch scrodere noch schorre noch ůndercoufere wiedder den nemelichen man coufen noch vercoufen en sal, alselange bis he diese brůderschaf wiedergewinnet, also alse it hie vorsprochgin is. Inde sowe dat verbreche inde niet stede en hilde, de sal eine ame wijns geven dieser brůderscheffe, inde des niet ce laissene.
+  cs: |-
+    5. Dále, kdyby některý muž z našeho bratrstva toto výše vyslovené usnesení {kůre} porušil a nedodržel a byl by z toho usvědčen dvěma nebo více našimi bratry, ztratí své bratrstvo a už nikdy je nebude moci znovu mít, leda by bratrstvu zaplatil za pokutu tolikrát dvanáct peníků {d.}, za kolik marek {m.} sukna dal na úvěr nebo prodal proti této úmluvě; a to bez prominutí. A žádný muž, který prodává sukno na střih {gewant pliet ce snidene}, ani prodavač celých kusů sukna {alincstendere}³, ani krejčí {scrodere}, ani postřihač {schorre}, ani dohodce {ůndercoufere}[^1] nemá s tímtéž mužem kupovat ani prodávat, dokud toto bratrstvo opět nezíská, jak je zde výše řečeno. A kdo by to porušil a nedodržel, dá tomuto bratrstvu jeden ám {ame} vína[^2]; a to bez prominutí.
+- typ: odstavec
+  de: Dauernde Entziehung des Bruderrechts.
+  cs: Trvalé odnětí bratrského práva.
+- typ: odstavec
+  de: 6. Oug si dat ce wiszene, were dat sachge, dat de nemeliche
+  cs: '6. Také budiž známo: kdyby tentýž'
+- typ: odstavec
+  de: '¹ n. 397 schiebt ein: nůts.'
+  cs: '¹ Č. 397 vkládá: nůts.'
+- typ: odstavec
+  de: '² n. 397: vorderde statt widirde.'
+  cs: '² Č. 397: vorderde místo widirde.'
+- typ: odstavec
+  de: ³ Verkäufer ganzer Tücher, alinc ganz.
+  cs: ³ Prodavači celých kusů sukna, alinc = celý.
+poznamky:
+- n: 1
+  text: Undercoufer (Unterkäufer) = dohodce, přísežný zprostředkovatel obchodu (senzál), který na trhu sjednával koupě mezi cizími kupci a místními prodavači.
+- n: 2
+  text: Ame (Ohm, ám) = dutá míra na víno; kolínský ám měřil zhruba 140–150 litrů.

@@ -1,0 +1,80 @@
+id: '496'
+list: '496'
+strana: verso
+sken: 503
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Keine Tücher zu recken, wenn nicht gestempelt wird.
+  cs: Sukna se nesmějí napínat, když se neplombuje.
+- typ: odstavec
+  de: '7. Vortme wanne man die zangen lait ind nietme en blijet, sowe dan einich doich darna reckt, die sal 3 m. zo boissen gelden; dat is zo verstain, as man zo der mijssen varen sall ind man die zangen up die halle lait. Ind die daenbinnen reckde, bijs man weder blijet, die sall die boisse lijden, it en sij mit der richter willen up der hallen up iren eit, dat sij den urloff gegeven haint.'
+  cs: '7. Dále když se plombovací kleště {zangen} odloží a už se neplombuje {blijet}, kdo pak nějaké sukno {doich} napne, zaplatí 3 marky pokuty; to se rozumí takto: když se má jet na veletrh {mijssen}[^1] a kleště se uloží v hale {halle}. A kdo by mezitím, než se zase plombuje, napínal, má utrpět pokutu, ledaže by to bylo s vůlí soudců v hale, [potvrzenou] na jejich přísahu, že k tomu dali svolení.'
+- typ: odstavec
+  de: Färber dürfen nur klare Tücher färben.
+  cs: Barvíři smějí barvit jen čistá sukna.
+- typ: odstavec
+  de: '8. Vort so en sall gein roeder geine doich untfangen van geime zeuwer, die roit, groen of fielvar geverwit sin sůllen, sowa die doiche niet clair en sint, as sij dem roeder heimkoment; so sall der roeder dem zeuwer die doich zerstunt mit zeuwers gesinde of mit sinsselfs gesinde weder heimsenden. Ind sowa der roeder die doich darenboiven verwede, so sall der roeder sin siedegelt an dem doiche verloiren hain: dat soilen die 8, die darzo gesat werdent, alle wechen zwir besien. Ind sowat sij boiswortich vindent, dat soilen sij up die halle brengen up iren eit.'
+  cs: '8. Dále žádný barvíř mořenou {roeder} nesmí od žádného upravovače sukna {zeuwer} přijmout sukna, která mají být obarvena na červeno, zeleno nebo fialovo, nejsou-li čistá {clair}, když k barvíři domů přijdou; barvíř má taková sukna upravovači ihned poslat zpět domů po upravovačově čeledi nebo po své vlastní. A kdyby je barvíř přesto obarvil, ztratí na tom suknu svou mzdu za vaření {siedegelt}[^2]: na to má těch 8, kteří k tomu budou ustanoveni, každý týden dvakrát dohlédnout. A cokoli shledají hodným pokuty, to mají na svou přísahu ohlásit v hale.'
+- typ: odstavec
+  de: Tücher nur im Rheine zu spülen.
+  cs: Sukna se smějí máchat jen v Rýně.
+- typ: odstavec
+  de: 9. Vort we einich doich spoelt in einchme poile anders dan inme Rijne, asmaench doich, asmaench m. zo boissen.
+  cs: 9. Dále kdo by máchal nějaké sukno v nějaké tůni {poile} jinde než v Rýně, [zaplatí] za každé sukno marku pokuty.
+- typ: odstavec
+  de: Schlecht appretierte Tücher.
+  cs: Špatně upravená sukna.
+- typ: odstavec
+  de: 10. Vort sowilch zeuwer einich doich mismachde, da sall he sinen loin an verloiren hain ind ieklich kneicht sall 6 s. zo boissen gelden.
+  cs: 10. Dále kterýkoli upravovač by nějaké sukno pokazil, ztratí na něm svou mzdu a každý tovaryš {kneicht} zaplatí 6 šilinků pokuty.
+- typ: odstavec
+  de: Beförderung in eine falsche Tuchglätterei.
+  cs: Odnesení sukna do nesprávné hladírny.
+- typ: odstavec
+  de: 11. Vortme wilch zeuwer einich doich verdroege in einich slichthuis, dar id niet en gehoerte, der sal ein m. zo boissen gelden, asducke as dat geschege, of he it langer leis in deim slichthuis dan eine nacht.
+  cs: 11. Dále který upravovač by odnesl nějaké sukno do některé hladírny {slichthuis}, kam nepatří, zaplatí jednu marku pokuty, kolikrát by se to stalo, nebo kdyby je nechal v hladírně déle než jednu noc.
+- typ: odstavec
+  de: Mangelhaft gewaschene und gewalkte Tücher nicht auf die Trockenrahmen zu spannen.
+  cs: Nedostatečně vyprané a vyvalchované sukno se nesmí napínat na sušicí rámy.
+- typ: odstavec
+  de: 12. Vort sowilch kneicht de ein doich upsloege, id en were wale gemacht an weschen ind an vollen, die sall dieselve boisse lijden, as vurs. is, mit namen 6 s.; id en were dan, dat he id bijbrengen kunde, dat he it van geheische sins meisters gedain hedde, so sall¹ sin meister die boisse lijden.
+  cs: 12. Dále kterýkoli tovaryš by napnul {upsloege} sukno, které by nebylo dobře zpracováno při praní a valchování {vollen}, ten má utrpět tutéž pokutu, jak je výše řečeno, totiž 6 šilinků; ledaže by dokázal, že to učinil na příkaz svého mistra – pak má¹ pokutu utrpět jeho mistr.
+- typ: odstavec
+  de: Bestrafung der Zeuwer wegen ganz missratener Tücher.
+  cs: Potrestání upravovačů za zcela pokažená sukna.
+- typ: odstavec
+  de: 13ᵃ. Vort were sache, dat einich zeuwer einich doich mismachde, dat van sinen schulden gerijssen wurde, der zeuwer sal sins amptz darven, bijs he genoichgedain hait vur dat doich.
+  cs: 13ᵃ. Dále kdyby některý upravovač nějaké sukno pokazil tak, že by se jeho vinou roztrhalo, má ten upravovač být zbaven cechu {amptz}, dokud za to sukno nedá náhradu.
+- typ: odstavec
+  de: Zu kurze Tücher.
+  cs: Příliš krátká sukna.
+- typ: odstavec
+  de: 14. Vortme were sache, dat man einche doiche vunde up der ramen, dat eine eilen zo kurt were, dat sall eine m. zo boissen gelden. Ind sowat zwa eilen zo kurt is, dat sall man rijssen ind niet buissen Coelne laissen.
+  cs: 14. Dále kdyby se na rámu {ramen} našla nějaká sukna o loket {eilen} kratší [než mají být], platí se jedna marka pokuty. A co je o dva lokte kratší, to se má roztrhat a nesmí se to pustit ven z Kolína.
+- typ: odstavec
+  de: Zu schmale Tücher.
+  cs: Příliš úzká sukna.
+- typ: odstavec
+  de: 15. Vort were sache, dat einich doich zo small were, asmaench post, asmaench 3 s. zo boissen.
+  cs: 15. Dále kdyby některé sukno bylo příliš úzké, [platí se] za každý post {post}[^3] 3 šilinky pokuty.
+- typ: odstavec
+  de: Gestempelte Tücher nicht wieder z. recken.
+  cs: Oplombovaná sukna se nesmějí znovu napínat.
+- typ: odstavec
+  de: 16. Vortme sowat doich besprochen werdent, up den ramen zo verwen, die in dem ruggen geblijet sijnt, sower die doich dan anderwerf reckt, de sall in die boisskiste, asducke as dat geschege, geven 8 m. ind darzo sine broiderschaf verloiren hain. Ind derselve sall die doich binnen der mijssen, da sij inne besprochen sint, doin verwen.
+  cs: 16. Dále sukna, která jsou na rámech objednána {besprochen} k obarvení a jsou oplombována na hřbetě {ruggen} – kdo by ta sukna pak znovu napínal, dá do pokladnice pokut {boisskiste}, kolikrát by se to stalo, 8 marek a k tomu ztratí své bratrstvo {broiderschaf}. A týž má sukna dát obarvit ještě v době veletrhu, na který byla objednána.
+- typ: odstavec
+  de: a) Durch einen Pfeil ist angedeutet, dass dieser Paragraph nach der Redaktion v. 1434 vor § 10 zu stehen kommt. S. n. 766 II § 14.
+  cs: a) Šipkou je naznačeno, že tento paragraf má podle redakce z roku 1434 stát před § 10. Viz č. 766 II § 14.
+- typ: odstavec
+  de: '¹ Statt der folgenden Worte heisst es in n. 766 II § 17: meister ind kneicht mallich gelijchevel boissen gelden.'
+  cs: '¹ Místo následujících slov stojí v č. 766 II § 17: meister ind kneicht mallich gelijchevel boissen gelden (mistr i tovaryš, každý z nich zaplatí stejnou pokutu).'
+poznamky:
+- n: 1
+  text: 'Mijsse (Messe) – veletrh, zejména frankfurtský, na který kolínští soukeníci vozili sukno; v té době se v hale neplombovalo.'
+- n: 2
+  text: 'Siedegelt – mzda barvíře za „vaření“, tj. barvení sukna v kotli s barvivem.'
+- n: 3
+  text: 'Post – nejspíš jednotka šíře sukna (svazek osnovních nití v paprsku); přesná hodnota z textu nevyplývá.'

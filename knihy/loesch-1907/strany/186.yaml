@@ -1,0 +1,85 @@
+id: '186'
+list: '186'
+strana: verso
+sken: 193
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ungverdeinden broderen (were), de de verdeinde broderschaf haiven woilde, der were zwene of me, de mogen darumb lossen; dem in sal man irre neit versagen na formen, as vurs. is.
+  cs: |-
+    nevysloužilých bratří {ungverdeinden broderen} chtěl mít vysloužilé bratrství {verdeinde broderschaf}, a bylo by jich dva nebo více, ti mohou o ně losovat; a tomu [na koho los padne] se nemá odepřít podle formy, jak je výše řečeno.
+- typ: odstavec
+  de: Bruderschaftsbuch Z 85 f. 21'.
+  cs: Kniha bratrstva Z 85 f. 21'.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    407. 1360 Febr. 27. Alle Räte setzen unter Erlassung der bisher verhängten Bussen eine Busse fest für jedes Stück fremden Tuches, das sich bei den Gewandschneidern „Boiven-můren“¹ findet.
+  cs: |-
+    407. 27. února 1360. Všechny rady promíjejí dosud uložené pokuty a stanovují pokutu za každý kus cizího sukna, který se najde u kupců se suknem {Gewandschneidern} „Boiven-můren“¹.
+- typ: odstavec
+  de: |-
+    Kůnt si, dat overmitz alle rede alsulche boissen, as die gewantsnedere Boiven-můren, de die burgermeister nů zerzijt umb des vremden gewantz wille, dat bi in vůnden wart, gepant hatten, verbůrt hatten, in gelassen sijnt nů zerzijt, umbdat si sich allis vremtz gewantz, dat si bi in haint, tůschen dijt ind deme sůndage in der vasten, as man singt oculi², id si stůcke of ganz, quijt machen solen. Ind asmainch stůcke of ganze doich vremtz gewantz as man na der zijt vint in iren hůsen, asmanche boisse sal dergein gelden, in des hůs dat dat vůnden wirt; die geschreven steit in deme brieve, den die gewantsnedere under den gedemen haint van unsen heirren vanme ampte der richerzecht³. Ind man kůntge dijt zů der morgensprachen of neit, dat in mach si neit intschuldgin.
+  cs: |-
+    Budiž vědomo, že všemi radami {rede} se nyní prominuly takové pokuty {boissen}, jaké propadli kupci se suknem {gewantsnedere} „Boiven-můren“, kterým purkmistři {burgermeister} nedávno kvůli cizímu suknu {gewantz}, jež bylo u nich nalezeno, zabavili zástavy {gepant}[^1], a to proto, že se mají mezi dneškem a postní nedělí, kdy se zpívá Oculi², zbavit všeho cizího sukna, které u sebe mají, ať jsou to kusy {stůcke}, nebo celá sukna. A kolik kusů nebo celých suken {doich} cizího sukna se po té lhůtě najde v jejich domech, tolik pokut zaplatí ten, v jehož domě se to najde; [tu pokutu,] která je zapsána v listině, již mají kupci se suknem v kramech {gedemen} od našich pánů z úřadu Richerzeche {ampte der richerzecht}³. A ať se to ohlásí na ranním shromáždění {morgensprachen}, nebo ne, to je nemá omlouvat.
+- typ: odstavec
+  de: |-
+    Ind dijs haint alle rede verdragen ind doin schriven in des raitz register in den jaren ůnss herren, do man schreif MCCCLX des důnrestags na deme sůndage invocavit in der vasten.
+  cs: |-
+    A na tom se všechny rady usnesly a daly to zapsat do rejstříku rady {raitz register} léta Páně, když se psalo MCCCLX, ve čtvrtek po postní neděli Invocavit.
+- typ: odstavec
+  de: |-
+    Gleichzeitige Abschrift aus einem verlorenen Ratsmemorialbuche im Bruderschaftsbuche Z 85 f. 21.
+  cs: |-
+    Současný opis ze ztracené pamětní knihy rady v knize bratrstva Z 85 f. 21.
+- typ: nadpis
+  uroven: 2
+  de: 408. c. 1370—80. Erste Ordnung der Kaufhalle für fremdes Tuch im Kaufhause⁴ auf dem Altenmarkt.
+  cs: 408. Kolem 1370–80. První řád kupecké haly pro cizí sukno v kupním domě⁴ na Starém trhu.
+- typ: odstavec
+  de: Gedruckt Stein II SS. 47—49.
+  cs: Otištěno Stein II SS. 47–49.
+- typ: nadpis
+  uroven: 2
+  de: 409. 14. Jahrhd. 2. Hälfte⁵. Beschluss über die Präsentieᵃ.
+  cs: 409. 2. polovina 14. stol.⁵ Usnesení o prezenčních penězích {Präsentie}ᵃ.
+- typ: odstavec
+  de: |-
+    Item de zwen, de deinen soelen, de geint zume deinst eider amptmanneᵇ zu presencien 6 s., as man gessen hat.
+  cs: |-
+    Item ti dva, kteří mají sloužit, dají při službě {deinst} každému úředníkovi {amptmanne}ᵇ jako prezenční peníze {presencien} 6 šilinků {s.}, když se pojedlo.[^2]
+- typ: odstavec
+  de: Bruderschaftsbuch Z 85 f. 10'.
+  cs: Kniha bratrstva Z 85 f. 10'.
+- typ: odstavec
+  de: |-
+    a) Die sehr verblasste Schrift war nur mittelst Reagentien zu entziffern. b) Hinter amptmanne steht pro wohl versehentlich.
+  cs: |-
+    a) Velmi vybledlé písmo bylo možné rozluštit jen pomocí chemických činidel. b) Za amptmanne stojí patrně omylem pro.
+- typ: odstavec
+  de: |-
+    ¹ Vgl. n. 403 und die dort angeführte Urkunde von 1352. Es dürften hier die in letzterer erwähnten Zwischenhändler mit Kölner Tuch gemeint sein.
+  cs: |-
+    ¹ Srov. č. 403 a tam uvedenou listinu z roku 1352. Míní se tu patrně překupníci s kolínským suknem, o nichž se zmiňuje tato listina.
+- typ: odstavec
+  de: ² März 8.
+  cs: ² 8. března.
+- typ: odstavec
+  de: ³ S. n. 24.
+  cs: ³ Viz č. 24.
+- typ: odstavec
+  de: |-
+    ⁴ Stein verwechselt diese Halle mit der Kölnischen. S. Lau SS. 292 und 312, Knipping I S. LXII.
+  cs: |-
+    ⁴ Stein tuto halu zaměňuje s halou pro kolínské sukno. Viz Lau SS. 292 a 312, Knipping I S. LXII.
+- typ: odstavec
+  de: ⁵ Nach der Schrift.
+  cs: ⁵ Podle písma.
+poznamky:
+- n: 1
+  text: 'Pfänden (gepant) = vymáhat pokutu zabavením zástavy; verbůrt = propadlé (pokuty). „Boiven-můren“ (doslova „nad hradbami“) je místní označení skupiny kupců se suknem, podle editora (pozn. 1) snad překupníků s kolínským suknem; jméno ponecháno v podobě z tisku. Richerzeche bylo sdružení kolínských patricijů, které až do převratu 1396 dozíralo na řemesla a vydávalo jim listiny.'
+- n: 2
+  text: 'Prezenční (Präsentie, presencie) = peníze vyplácené přítomným při shromáždění nebo hostině bratrstva. „Ti dva, kteří mají sloužit“ jsou patrně mistři, kteří v daném roce vystrojují „službu“ (hostinu), srov. č. 404.'

@@ -1,0 +1,53 @@
+id: '238'
+list: '238'
+strana: verso
+sken: 264
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    der stat Covelentz secret ingesegel an dysen brief gehangen. Datum anno domini MCCCC quinquagesimo quarto, ipso die beati Urbani pape.
+  cs: |-
+    k této listině přivěšena sekretní pečeť {secret ingesegel} města Koblence. Dáno léta Páně 1454, právě v den blahoslaveného papeže Urbana.
+- typ: nadpis
+  uroven: 2
+  de: 5. Der Rath bestimmt die eheliche Geburt als Vorbedingung für die Aufnahme in das Schneideramt. 1459, Juni 24.
+  cs: 5. Rada stanoví manželský původ jako podmínku přijetí do cechu krejčích. 1459, 24. června.
+- typ: odstavec
+  de: |-
+    Aeltestes Rathbuch Bl. 27.
+  cs: |-
+    Aeltestes Rathbuch, list 27.
+- typ: odstavec
+  de: |-
+    Wir burgermeister und rait der stat Covelentz tun kunt also, als die bescheiden meistere des snyder amptz bynnen Covelentz eyn zitlank bis her etlich uneliche in ere zunft ufgnomen hant, des halb dan under in in ere zunft und broderschaft etwe dick zweyonge scheltwort und unwille intstanden sint, uf das nu solichs in zukomenden ziden vermydet werde und voirter nit me under in ingesche, und die gene, die in ere geselschof und zunft sint, fredelich fruntlich und in gunst mit eyn leben und verliben mogen, auch die heilge ee als billich und zemlich ist in eren und werde gehalden werde, und darumb auch die gene, die ane geboren sint, vur andern unelichen vurtel und vurschin haben, darumb und auch umb ander sache uns dar zu bewegende han wir den egenanten snydern erem ampte und zunft bynnen Covelentz gegunnt, gonnen und erleuben vur uns und unser nacomen in craft dys brieves, das sy nu voirter aifter tach datum dys brieves geynen, der buyssen der heilgen ee geboren ist, in ere zunft ufnemen, noch werkstatt halden laissen oder vur meister intphain sullen, so verre an uns ist, yedoch mit beheltniß herbrachter loblicher gesetze und gewanheit irs amptz. Unde des zu urkunt han wir burgermeister und rait vurgeschrieben unser secret ingesigel an dysen brief tun hangen, der geben ist na unsers herren Cristi geburt MCCCC und dar na in dem LIX jair, uf sente Johans Baptiste tag genant im latine nativitas Johannis Baptiste.
+  cs: |-
+    My, purkmistři {burgermeister} a rada {rait} města Koblence, oznamujeme: Jelikož rozvážní mistři {meistere} cechu krejčích {snyder amptz} v Koblenci po nějakou dobu až dosud přijímali do svého cechu {zunft} některé nemanželsky zrozené, a proto mezi nimi v jejich cechu a bratrstvu {broderschaft} mnohokrát vznikly rozepře, nadávky a nevole – aby se tomu nyní v budoucích časech předešlo a nadále se to mezi nimi už nedělo, aby ti, kdo jsou v jejich společnosti a cechu, mohli spolu pokojně, přátelsky a ve vzájemné přízni žít a setrvávat, aby se také svaté manželství, jak je slušné a náležité, drželo ve cti a vážnosti, a proto také aby ti, kdo jsou [manželsky] zrozeni,[^1] měli před ostatními nemanželskými výhodu a přednost –, z toho důvodu a také z jiných důvodů, které nás k tomu pohnuly, jsme výše jmenovaným krejčím {snydern}, jejich cechu {ampte und zunft} v Koblenci dopřáli, dopřáváme a povolujeme za sebe a své nástupce mocí této listiny, aby napříště ode dne data této listiny nikoho, kdo se narodil mimo svaté manželství, nepřijímali do svého cechu, ani mu nedovolili držet dílnu {werkstatt}, ani ho nepřijímali za mistra, pokud to záleží na nás, avšak se zachováním zavedených chvalitebných ustanovení a zvyklostí jejich cechu. A na svědectví toho jsme my, výše psaní purkmistři a rada, dali k této listině přivěsit naši sekretní pečeť; listina je dána po narození našeho Pána Krista roku 1400 a potom v 59. roce, na den sv. Jana Křtitele, latinsky zvaný nativitas Johannis Baptiste [Narození sv. Jana Křtitele].
+- typ: nadpis
+  uroven: 2
+  de: 6. Ordnung der Hutmacher¹. 1471.
+  cs: 6. Řád kloboučníků¹. 1471.
+- typ: odstavec
+  de: |-
+    Aeltestes Rathbuch, Bl. 16.
+  cs: |-
+    Aeltestes Rathbuch, list 16.
+- typ: nadpis
+  uroven: 3
+  de: Ordenonge der hodemecher.
+  cs: Řád kloboučníků {hodemecher}.
+- typ: odstavec
+  de: |-
+    Wir burgermeister und rait der stat Covelentz bekenen, das wir unsern mitburgeren den filzhodemechern semenclich und yeclichem besunder etliche punt umb ere verderflicheyt zu verhoden,
+  cs: |-
+    My, purkmistři a rada města Koblence, vyznáváme, že jsme našim spoluměšťanům, výrobcům plstěných klobouků {filzhodemechern}, všem společně i každému zvlášť, [povolili] některé články {punt}, aby se předešlo jejich úpadku,
+- typ: odstavec
+  de: |-
+    ¹ Im Koblenzer Stadtarchiv befindet sich die Filzhutmacher-Ordnung welche der Rath der Stadt Köln 1397 den dortigen Hutmachern vorgeschrieben hatte. Sie ist in ein Heft von 8 Blättern von einer Hand des 15. Jh. eingetragen
+  cs: |-
+    ¹ V koblenzském městském archivu se nachází řád výrobců plstěných klobouků, který rada města Kolína roku 1397 předepsala tamějším kloboučníkům. Byl zapsán rukou z 15. stol. do sešitu o 8 listech
+poznamky:
+- n: 1
+  text: '„die gene, die ane geboren sint“ – slovo „ane“ je zřejmě zkomolené (čekali bychom „in der ee“, v manželství); smysl je jasný z protikladu „vur andern unelichen“ (před ostatními nemanželskými).'

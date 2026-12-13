@@ -1,0 +1,75 @@
+id: '157'
+list: '157'
+strana: recto
+sken: 164
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    slach na dem zokomenden s. Remeys dage binnen zwen jairen (usbereite), den man des kůntlich oeverkomen moegte, dat de noch niemand van sinen wegen, da he winnonge of waisdom an haveᵃ, binnen . . .ᵇ jairen darna an dem garnampte binnen Coelne sichᶜ niet geneiren ind dat garn verlesenᵈ sal; ind sal darzo 10 m. zo boissen geldenᵉ. Vort of iemans dit gebot verwravelde of dat heᶠ buissen Colne voere anderswar woinen, it were, war id were, umbdat he Erffortz garn of ander garn na sinen willen machen moechte, wen man also bevůnde, de en sal sich achter der zijt binnen Colne an garnampte nummerme geneiren. Were ouch iemand, de heremboiven Erffortz garn heimlichen machte, bij weim dat vůnden wurde, da sal men dat garn neimen ind keren't half up die rentkamer ind half an die meister des garnamptz, die id vůnden ind usbreichten.
+  cs: |-
+    způsob {slach} po nejbližším dni sv. Remigia během dvou let upravil (usbereite) a bylo by mu to zjevně dokázáno, ten ani nikdo jeho jménem, z něhož má zisk nebo prospěchᵃ, se během . . .ᵇ let potom nemá v cechu příze {garnampte} v Kolíně živitᶜ a přízi má ztratitᵈ; a má k tomu zaplatit 10 marek {m.} pokutyᵉ. Dále kdyby někdo toto nařízení svévolně porušil nebo kdybyᶠ odešel bydlet jinam mimo Kolín, ať by to bylo kdekoli, aby mohl dělat erfurtskou nebo jinou přízi podle své vůle, u koho by se to tak shledalo, ten se potom v Kolíně v cechu příze už nikdy nemá živit. Kdyby také někdo navzdory tomu tajně dělal erfurtskou přízi, u koho by se to našlo, tomu se má příze vzít a obrátit napůl do rentovní komory a napůl mistrům cechu příze, kteří ji našli a odhalili.
+- typ: odstavec
+  de: |-
+    Ouch en sall niemand binnen Colne gein Erffortz garn, id sijᵍ wijs of geverwet, zo coelzschen pennewerden niet usmachenʰ, id en were zo Colne gezwirnt ind geverwet under der boissen vurs.
+  cs: |-
+    Také nikdo v Kolíně nemá žádnou erfurtskou přízi, ať bíláᵍ nebo barvená, dohotovovat na kolínské drobné zboží {pennewerden}ʰ, ledaže by byla v Kolíně skaná a barvená, pod výše řečenou pokutou.[^1]
+- typ: odstavec
+  de: Scriptum feria 5 post Viti anno quadringentesimo octavo.
+  cs: Psáno ve čtvrtek po sv. Vítu roku [1]408.
+- typ: odstavec
+  de: Rmem. I f. 42'.
+  cs: Rmem. I f. 42'.
+- typ: nadpis
+  uroven: 2
+  de: 381. 1421 Okt. 9. Van dem Erforschem garne. Der Rat verbietet, es auf kölnische Weise zu appretieren. Ferner verbietet er den Kölner Kaufleuten, ihr Garn auf den Märkten in die Packhäuser fremder Kaufleute zu bringen.
+  cs: 381. 9. října 1421. O erfurtské přízi {Erforschem garne}. Rada zakazuje upravovat ji na kolínský způsob. Dále zakazuje kolínským kupcům nosit na trzích svou přízi do balíren cizích kupců.
+- typ: odstavec
+  de: |-
+    Id sij zu wissen, dat unse herren v. r. van clagen ind anbrengen der meistere ind vort van dem gemeinen garnampte as up dat Erfortzsche roe garn, dat nů eine wijle herbinnen Coelne bracht is ind vort up den coelzschen slach uisbereit ind gemacht is worden, gemeinlichen oeverdragen haint: Sower van nů vortan einich Erffortz garn, id were roe, wijs of geverwet, heimlich of
+  cs: |-
+    Budiž známo, že naši páni z rady se na stížnosti a podání mistrů a dále celého cechu příze ohledně erfurtské surové {roe} příze, která se nyní nějakou dobu sem do Kolína přiváží a dále se upravuje a zpracovává na kolínský způsob, společně usnesli: Kdokoli by od nynějška nějakou erfurtskou přízi, ať surovou, bílou nebo barvenou, tajně nebo
+- typ: odstavec
+  de: a) Die Worte von noch niemand bis have sind von gleicher Hand nachgetragen.
+  cs: a) Slova od noch niemand po have jsou doplněna toutéž rukou.
+- typ: odstavec
+  de: b) Die ursprüngliche Zahl ist ausradiert und mit anderer Tinte x nachgetragen.
+  cs: b) Původní číslo je vyškrabáno a jiným inkoustem je doplněno x.
+- typ: odstavec
+  de: c) sich ist von der Hand des Textes nachgetragen.
+  cs: c) sich je doplněno rukou textu.
+- typ: odstavec
+  de: d) Die Worte von ind bis verlesen sind von gleicher Hand nachgetragen.
+  cs: d) Slova od ind po verlesen jsou doplněna toutéž rukou.
+- typ: odstavec
+  de: e) Die Worte von ind sal bis gelden sind von gleicher Hand nachgetragen.
+  cs: e) Slova od ind sal po gelden jsou doplněna toutéž rukou.
+- typ: odstavec
+  de: f) of dat he ist von gleicher Hand für ind gesetzt.
+  cs: f) of dat he je toutéž rukou napsáno místo ind.
+- typ: odstavec
+  de: g) Hinter sij ist ro mit anderer Tinte nachgetragen.
+  cs: g) Za sij je jiným inkoustem doplněno ro [surová].
+- typ: odstavec
+  de: h) Nach uismachen ist en sall durchgestrichen.
+  cs: h) Za uismachen je přeškrtnuto en sall.
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    anno domini MCCCC decimo post festum nativitatis b. Iohannis, mit dem halven raide, damit dit vurs. overdrach oeverdragen is, eindrechtlige oeverdragen haint, dat ditselve overdrach vortan verlengt sin sal 6 jair lank. Concordatum de novo et inscriptum anno MCCCC decimo crastino b. Severini.
+  cs: |-
+    anno domini MCCCC decimo post festum nativitatis b. Iohannis, mit dem halven raide, damit dit vurs. overdrach oeverdragen is, eindrechtlige oeverdragen haint, dat ditselve overdrach vortan verlengt sin sal 6 jair lank. Concordatum de novo et inscriptum anno MCCCC decimo crastino b. Severini. [léta Páně 1410 po svátku Narození sv. Jana, se spolu s polovinou rady, s níž bylo toto výše řečené usnesení přijato, jednomyslně usnesli, že totéž usnesení má být napříště prodlouženo na 6 let. Znovu usneseno a zapsáno roku 1410 nazítří po sv. Severinovi.]
+- typ: odstavec
+  de: '³ Nachtrag: Dit verdrach is vort 10 jair lank verlengt.'
+  cs: '³ Dodatek: Dit verdrach is vort 10 jair lank verlengt. [Toto usnesení je dále prodlouženo na 10 let.]'
+- typ: odstavec
+  de: |-
+    ⁴ Nachtrag: Dit is vort verlengt zein jair oevermitz unse herren v. r. mit eren frunden, trefflich darbij geheischt, anno domini MCCCCXXI decima die octobris.
+  cs: |-
+    ⁴ Dodatek: Dit is vort verlengt zein jair oevermitz unse herren v. r. mit eren frunden, trefflich darbij geheischt, anno domini MCCCCXXI decima die octobris. [Toto je dále prodlouženo na deset let skrze naše pány z rady s jejich přáteli, k tomu slavnostně povolanými, léta Páně 1421 desátého dne října.]
+poznamky:
+- n: 1
+  text: |-
+    Pennewerden (Pfennigwerte) – zboží prodávané v drobném, „za peníky“, tj. v malých množstvích pro drobný prodej. Slach (Schlag) = způsob, druh úpravy; „zo coelzschen slach“ = na kolínský způsob.

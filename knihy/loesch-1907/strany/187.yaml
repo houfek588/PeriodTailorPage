@@ -1,0 +1,85 @@
+id: '187'
+list: '187'
+strana: recto
+sken: 194
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 410. (1378 Anf. Juni¹.) R.-V. betr. den Gewandschnitt.
+  cs: 410. (Začátek června 1378¹.) Nařízení rady o prodeji sukna na střih {Gewandschnitt}.
+- typ: odstavec
+  de: 'Id si ze wijssen, dat uns hirren v. r. uiverdragen hain:'
+  cs: 'Budiž vědomo, že se naši páni z rady usnesli:'
+- typ: odstavec
+  de: Gewandschnitt nur i. d. Gademen². Zulassung durch Rat.
+  cs: Prodej sukna na střih jen v kramech². Povolení radou.
+- typ: odstavec
+  de: |-
+    1. Dat neiman ingein wůllengewant zů snede verkoifen en sal dan tuschen deim Nůwen vleischůis in(de) der Můenzen, inde hei in have den snijt gewůnnen weder unse hirren, of dei si darbi schickent.
+  cs: |-
+    1. Že nikdo nemá prodávat vlněné sukno {wůllengewant} na střih {zů snede} jinde než mezi Novým masným domem a mincovnou, a to jen tehdy, získal-li právo prodeje na střih {snijt} od našich pánů nebo od těch, které k tomu ustanoví.
+- typ: odstavec
+  de: Gebühr v. 10 Gld halb an den Rat. Ausschluss d. Weber.
+  cs: Poplatek 10 zlatých, z toho polovina radě. Vyloučení tkalců.
+- typ: odstavec
+  de: |-
+    2. Inde weilch man de ein gůit man is inde in sinen eren is, uisgescheiden weiver, volre, sleichter, inde dei zů deim ampte³ gehoirent, deim soelen si den snijt lenen umme 10 gl., dei half vallen soelen up der steide rentkamer, dat ander halfschijt den verdeinden broderen under geidemen. Vort weir't sache, dat eiman einich wůllengewant herenboiven zo snede verkoichte heimelich of offenbare, des man in uivergain moichte, de sal gelden hůndert m. zo boissen, dei hei zo der stůnt geiven sal; inde ein jair uisser Collen zo sijn inde bi vůnf milen bi Collen neit zo sijn dat jair uis bi sime eide.
+  cs: |-
+    2. A kterémukoli muži, který je řádný muž a je bezúhonný, s výjimkou tkalců {weiver}, valchářů {volre}, hladičů {sleichter} a těch, kdo patří k cechu {ampte}³, tomu mají právo prodeje na střih propůjčit za 10 zlatých {gl.}; polovina z nich má připadnout městské rentovní komoře {rentkamer}, druhá polovina vysloužilým bratřím {verdeinden broderen} v kramech {geidemen}. Dále, kdyby se stalo, že by někdo nad to prodával vlněné sukno na střih tajně nebo veřejně a dalo by se mu to prokázat, ten zaplatí jako pokutu {boissen} sto marek, které má zaplatit ihned, a má být jeden rok mimo Kolín a po celý ten rok se nezdržovat blíže než pět mil od Kolína, při své přísaze.
+- typ: odstavec
+  de: Accise d. Gewandschneider.
+  cs: Akcíza kupců se suknem.
+- typ: odstavec
+  de: |-
+    3. Vort soelen dei, de den snijt winnent of gewůnnen haint, van eider doiche geiven ein m. der steide zo assise, dat soelen si zo den heilgen sweiren.
+  cs: |-
+    3. Dále ti, kdo právo prodeje na střih získávají nebo už získali, mají z každého sukna {doiche} dávat městu jednu marku jako akcízu {assise}; to mají přísahat na svaté.
+- typ: odstavec
+  de: Hosenmachern d. Gewandschnitt verboten.
+  cs: Nohavičkářům je prodej sukna na střih zakázán.
+- typ: odstavec
+  de: |-
+    4. Vort soelen dei hoismecher geinrekůn gewant verkoifen dan gemachde hoesen. Weir id sache, dat si einich gewant darenboiven verkoichten heimelich of offenbair, dei soelen gelden deiselve boisse, wei si vurs. steit; inde vort sich an hoesen noch an gewande nůmmerᵃ zo geneiren.
+  cs: |-
+    4. Dále nohavičkáři {hoismecher} nemají prodávat žádné sukno {gewant}, nýbrž jen hotové nohavice {hoesen}. Kdyby se stalo, že by nad to prodali nějaké sukno tajně nebo veřejně, zaplatí tutéž pokutu, jak je výše psáno, a napříště se už nikdyᵃ nesmějí živit ani nohavicemi, ani suknem.
+- typ: odstavec
+  de: Accise d. Hosenmacher.
+  cs: Akcíza nohavičkářů.
+- typ: odstavec
+  de: |-
+    5. Vort soelen si van eider doiche geiven ein m. der steide zo assisen inde dat soelen si zo den heilgen sweiren.
+  cs: |-
+    5. Dále mají z každého sukna dávat městu jednu marku jako akcízu a to mají přísahat na svaté.
+- typ: odstavec
+  de: Bruderschaftsbuch Z 85 f. 22. (Offenbar Abschrift aus einem verlorenen Ratsbuche).
+  cs: Kniha bratrstva Z 85 f. 22. (Zřejmě opis ze ztracené knihy rady.)
+- typ: nadpis
+  uroven: 2
+  de: |-
+    411. (1378 c. Okt. 13.) Ordinacio de pannicidis. Zuweisung der ganzen Gebühr für die Verleihung des Gewandschnitts (10 Gld.) an den Rat.
+  cs: |-
+    411. (Kolem 13. října 1378.) Ordinacio de pannicidis [Nařízení o kupcích se suknem]. Celý poplatek za propůjčení práva prodávat sukno na střih (10 zl.) připadá radě.
+- typ: odstavec
+  de: |-
+    It sij zu wissen, dat unse herren v. r. mit den wijden reden umb ein gemeine beste irre stede oeverdragen havent:
+  cs: |-
+    Budiž vědomo, že se naši páni z rady spolu se širší radou {wijden reden} pro obecné dobro svého města usnesli:
+- typ: odstavec
+  de: a) Vorl. hinter nůmmer noch einmal sich.
+  cs: a) V předloze za nůmmer ještě jednou sich.
+- typ: odstavec
+  de: |-
+    ¹ Inbezug auf die Datierung von nn. 410 u. 411 und den Zusammenhang s. die Vorbemerkung zu n. 97.
+  cs: |-
+    ¹ K datování č. 410 a 411 a k souvislostem viz úvodní poznámku k č. 97.
+- typ: odstavec
+  de: |-
+    ² Es sind die alten Gewandschneidergademen. Das in nn. 23, 24, 94 und 391 zur Ortsbestimmung genannte Haus des Yko (später Weberhaus Airsburg) wurde mit dem Weberhaus Griechenmarkt 1373 niedergerissen und daselbst das neue städtische Fleischhaus errichtet. Die 1373 von der Stadt erbauten Gademen können demnach nicht, wie Knipping annimmt, dem Wollengewandschnitt gedient haben. Sie lagen vor dem Schlachthaus (am Rhein) und dem Frankenturme. Vgl. Lau S. 313, Knipping I S. LXVII, II SS. 128 und 131.
+  cs: |-
+    ² Jde o staré kramy kupců se suknem. Dům Ykův (později tkalcovský dům Airsburg), uváděný k určení místa v č. 23, 24, 94 a 391, byl roku 1373 stržen spolu s tkalcovským domem na Griechenmarktu a na jeho místě byl postaven nový městský masný dům. Kramy, které roku 1373 postavilo město, proto nemohly sloužit prodeji vlněného sukna na střih, jak se domnívá Knipping. Ležely před jatkami (u Rýna) a před věží Frankenturm. Srov. Lau S. 313, Knipping I S. LXVII, II SS. 128 a 131.
+- typ: odstavec
+  de: ³ D. h. dem Wollenamte.
+  cs: ³ Tj. k cechu tkalců vlny.
+poznamky: []

@@ -1,0 +1,104 @@
+id: '236'
+list: '236'
+strana: verso
+sken: 262
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Item sal nyeman an eyn stuck werks litschen machen.
+  cs: |-
+    Dále nikdo nemá na kusu díla {stuck werks} dělat okraje (lemy) {litschen}.[^1]
+- typ: odstavec
+  de: |-
+    Item nyeman sal dem anderen eyn stuck werks abspannen.
+  cs: |-
+    Dále nikdo nemá druhému přetáhnout {abspannen} kus díla.
+- typ: odstavec
+  de: |-
+    Item wan unser eynre gemans hait vur sym gewande stain, dem sal unser keynre roefen.
+  cs: |-
+    Dále když u někoho z nás stojí před jeho suknem {gewande} nějaký [zákazník], nemá ho nikdo z nás volat [k sobě].
+- typ: odstavec
+  de: |-
+    Item so wie wir zu marte komen, da sullent wir samen loissen, yd in sy dan dat eyme eyne jairstat have.
+  cs: |-
+    Dále jakmile přijdeme na trh, máme spolu losovat [o místa], leda by někdo měl roční stanoviště {jairstat}.[^2]
+- typ: odstavec
+  de: |-
+    So wer Kirpurgerᵃ doicher gilt, die sal er laissen, so wie er die gilt.
+  cs: |-
+    Kdo koupí kirchberskáᵃ sukna {doicher}, má je [druhým] přenechat za tolik, za kolik je koupil.[^3]
+- typ: odstavec
+  de: |-
+    Item nyemans sal Binger doicher gelden, die er voirter verkeufen wilt.
+  cs: |-
+    Dále nikdo nemá kupovat binžská sukna, která chce dále prodávat.
+- typ: odstavec
+  de: |-
+    Item so wanne weyt, rode, scherte oder karten komen veile, da sullent id die meister eyn gebot machen und sullent id die gesellen laissen verstain, ab des yemans gelden wille oder nyt.
+  cs: |-
+    Dále kdykoli přijde na prodej boryt {weyt}, mořena {rode}, scherte[^4] nebo mykací štětky {karten}, mají to mistři ohlásit na shromáždění {gebot} a dát na vědomí spolučlenům cechu {gesellen}, zda by toho někdo chtěl koupit nebo ne.
+- typ: odstavec
+  de: |-
+    Item wer gewant machen wilt, der sal nyt deckelocher machen, die er verkeufeᵇ.
+  cs: |-
+    Dále kdo chce vyrábět sukno {gewant}, nemá vyrábět přikrývky {deckelocher} na prodej.ᵇ
+- typ: odstavec
+  de: |-
+    Item man sal keynen zu meister machen, der nyt burger ist oder eynichen lack hait.
+  cs: |-
+    Dále se nemá nikdo stát mistrem {meister}, kdo není měšťanem {burger} nebo má nějakou vadu {lack}.
+- typ: odstavec
+  de: |-
+    Item wat boessen die nu vort an vallent in dyser zunft, die sullent half vallen in unse broderschoff zu gloichte und die ander helfte in unse geselschaff, usgescheiden die wispenning, as man zugebode verboet.
+  cs: |-
+    Dále pokuty {boessen}, které od nynějška v tomto cechu {zunft} připadnou, mají napolovic připadnout našemu bratrstvu {broderschoff} na světlo {gloichte}[^5] a druhá polovina naší společnosti {geselschaff}, vyjma bílých peníků {wispenning}, [jež se platí,] když se svolává na shromáždění.
+- typ: odstavec
+  de: |-
+    Item as hie vursteit van dem doech, dat mit dem bogen geslain ist, nyt zu verven, hait der rait in nu zuglaissen, dat sy nu voirter solich doich verven mogen, so verre id verves wert ist, dat die vier, die dar zu gesat, dat erkennen na eren besten synnen.
+  cs: |-
+    Dále pokud jde o to, co stojí výše o sukně z vlny čechrané lukem {bogen}, že se nemá barvit,[^6] rada {rait} jim nyní povolila, že smějí napříště takové sukno barvit, pokud je hodno barvení, což mají posoudit ti čtyři, kteří jsou k tomu ustanoveni, podle svého nejlepšího svědomí.
+- typ: odstavec
+  de: |-
+    Acta statuta ordinata et regulata sunt hoc modo premisso anno domini MCCCC tricesimo secundo, vigilia assumpcionis virginis Marie etc. per concilium Confluentinum.
+  cs: |-
+    Jednáno, ustanoveno, nařízeno a upraveno bylo výše uvedeným způsobem léta Páně 1432, v předvečer Nanebevzetí Panny Marie atd., koblenzskou radou.
+- typ: nadpis
+  uroven: 2
+  de: 4. Ordnung des Raths über die Meisterprüfung der Schneider. 1454, Mai 25.
+  cs: 4. Nařízení rady o mistrovské zkoušce krejčích. 1454, 25. května.
+- typ: odstavec
+  de: |-
+    Aeltestes Rathbuch, Bl. 26.
+  cs: |-
+    Aeltestes Rathbuch, list 26.
+- typ: odstavec
+  de: |-
+    Zu wissen, dat eyn rait zu Covelentz overmitz amptman da selbs in den besten umb gemeynen nutz und uf das nyeman bedrogen werden und yeclichem recht geschie overcomen geordent gesast und geboden hant, das nu vortme gheyner, de van dem snyder ampt heimsch oder fremde heymlich oder uffenbair sich bynnen Covelentz meister setzen ader eyne werkstat uf halden sal,
+  cs: |-
+    Budiž vědomo, že rada {rait} v Koblenci prostřednictvím tamějšího amtmana {amptman} v dobrém úmyslu, pro obecný užitek a aby nikdo nebyl podveden a každému se stalo po právu, se usnesla, uspořádala, ustanovila a přikázala, že se napříště nikdo z cechu krejčích {snyder ampt}, ať domácí, či cizí, nemá v Koblenci tajně ani veřejně usadit jako mistr {meister} ani si otevřít dílnu {werkstat},
+- typ: odstavec
+  de: |-
+    a) Ursprünglich stand Montebuyrs oder Kirpurger.
+  cs: |-
+    a) Původně stálo Montebuyrs oder Kirpurger [montabaurská nebo kirchberská].
+- typ: odstavec
+  de: |-
+    b) Die oben genannte zweite Ordnung schaltet hier ein: Item wer decklocher machen wil, der sal nit gewant machen, das er die verkeufe, die boesse dat stuck 12 ß.
+  cs: |-
+    b) Výše zmíněný druhý řád zde vkládá: Item wer decklocher machen wil, der sal nit gewant machen, das er die verkeufe, die boesse dat stuck 12 ß. [Dále kdo chce vyrábět přikrývky, nemá vyrábět sukno na prodej, pokuta 12 šilinků za kus.]
+poznamky:
+- n: 1
+  text: '„litschen“ (Litzen) = okraje látky, lemy sukna, jimiž se mohl označovat původ a jakost; smysl zákazu není jistý (snad šlo o klamné značení).'
+- n: 2
+  text: '„jairstat“ = stálé, na celý rok najaté prodejní místo na trhu; ostatní si místa losovali.'
+- n: 3
+  text: '„Kirpurger doicher“ chápe edice jako sukno z Kirchbergu (Hunsrück), možné je i ztotožnění s Kirburgem ve Westerwaldu; „Binger doicher“ je sukno z Bingenu na Rýně. Kupec takového sukna je měl zřejmě přenechat spolubratrům za nákupní cenu, nikoli s ním sám obchodovat; výklad slovesa „laissen“ (přenechat, nebo ponechat beze změny) je nejistý.'
+- n: 4
+  text: '„scherte“ – nejasné slovo, snad osnovní příze (scheren = snovat osnovu); ponecháno v původní podobě. „Gesellen“ zde nejsou tovaryši, nýbrž spolučlenové cechu: nákup barviv a mykacích štětek se týká majitelů dílen a řád o nich mluví jako o „unse geselschaff“ (naše společnost).'
+- n: 5
+  text: '„zu gloichte“ = na světlo, tj. na svíce bratrstva v kostele.'
+- n: 6
+  text: 'Vlna rozvolňovaná (načechrávaná) strunou luku dávala méně hodnotné sukno. Ustanovení, na něž se odkazuje („as hie vursteit“), ve výše otištěném znění řádu není; bylo snad ve druhém znění s pokutami (viz údaj o prameni na [[234|s. 234]]).'

@@ -1,0 +1,70 @@
+id: '290'
+list: '290'
+strana: verso
+sken: 297
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    darup gehoirt was, verdragen, dat achter deser zijt niemant, he sij, wer he sij, der des amptz vrijheit niet en hait, binnen Coelne huede veil brengen noch verkoufen en soele. Dede iemantz dat darenboiven, dem moegen die meistere des huedmecheramptz vurs. die huede neimen ind die behalden bis an unse herren.
+  cs: |-
+    předtím k tomu vyslechnuta, se usnesli, že po této době nikdo, ať je to kdokoli, kdo nemá svobodu cechu {amptz vrijheit}, nemá v Kolíně přinášet na prodej ani prodávat klobouky {huede}. Kdyby to přesto někdo udělal, smějí mu mistři výše řečeného cechu kloboučníků {huedmecheramptz} klobouky vzít a podržet je až do [rozhodnutí] našich pánů.
+- typ: odstavec
+  de: |-
+    Dit is verdragen ind geslossen anno etc. LXVIII up vrijdach na dem sondage iubilate 13 dages in dem meie referente Iohanne Dass magistro memoriarum.
+  cs: |-
+    Toto bylo usneseno a uzavřeno roku atd. [14]68 v pátek po neděli Iubilate, 13. dne v květnu, na zprávu Johanna Dasse, mistra pamětních knih {magistro memoriarum}.[^1]
+- typ: odstavec
+  de: Rmem. II f. 115'.
+  cs: Rmem. II f. 115'.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    II. 1471 Mai 31. Der Rat hebt den Schlusssatz des ersten Absatzes von I auf und führt eine Busse von 4 Schill. ein¹.
+  cs: |-
+    II. 31. května 1471. Rada ruší závěrečnou větu prvního odstavce I a zavádí pokutu 4 šilinků¹.
+- typ: odstavec
+  de: |-
+    Unse herren v. r. haint dat vurg. verdrach van denᵃ vreimden hueden an dem ende verandert alsus: Dede iemantz dat dairenboiven, der sall van iederem hoede gelden zo boissen vier s., die die meistere des amptz invorderen soelen, half unsen herren up die rentkamer ind half dem ampt. Concordatum anno LXXI up frijdach des lesten dages in dem meie referente Iohanne Duym magistro memoriarum.
+  cs: |-
+    Naši páni z rady {v. r.} výše řečené usnesení o cizíchᵃ kloboucích na konci změnili takto: Kdyby to přesto někdo udělal, zaplatí za každý klobouk pokutu čtyři šilinky {s.}, které mají mistři cechu vybrat, napůl pro naše pány do rentovní komory {rentkamer} a napůl pro cech {ampt}. Usneseno roku [14]71 v pátek, posledního dne v květnu, na zprávu Johanna Duyma, mistra pamětních knih.
+- typ: odstavec
+  de: Rmem. II f. 115' als Nachtrag zu I.
+  cs: Rmem. II f. 115' jako dodatek k I.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    III. 1477 Dez. 5. Van den hoedmecheren ind kremeren inme Umbgangᵇ. Der Rat befiehlt auf Klagen der Hutmacher, dass die Krämer die gegen die Ansprüche der Ersteren vom Domkapitel erwirkte Inhibition rückgängig machen.
+  cs: |-
+    III. 5. prosince 1477. Van den hoedmecheren ind kremeren inme Umbgang (O kloboučnících a kramářích v Ochozu)ᵇ. Rada na stížnosti kloboučníků nařizuje, aby kramáři zrušili inhibici, kterou proti jejich nárokům vymohli u dómské kapituly.
+- typ: odstavec
+  de: |-
+    As die meistere des huedmecheramptz onsen herren mit claigt vurbracht haint, dat her Johan van Zuydendorp dechen s. Mariengreden eine inhibicie zo gesinnen der wirdiger, eidelererᶜ ind eirsamen hern dechen ind capitel inme Doim tegen sij uisgesant hait, sulchen verbot ind forderonge tegen ind an diegene, die huede in dem Ombgange veil haint, up penen, in dem mandate begriffen, (avezostellen) etc.; begerende, dat unse herren in dain bijstendich (sin) ind die burgere, die die huede veil haint, onderwijsen willen, dat sulche inhibicie avegestelt (werde), nadem die zo derselver wervonge uisgegangen sij etc.: darup haint onse herren verdragen ind Tilman Oeverbach, Johan van Herten, Johan Goetze ind Johan Eycheister iren raitzfrunden bevoilen dengenen, die die huede in dem Ombgange veil haven, zo sagen, dat sij die vurg. inhibicie avewerven bij der sonnen of denselven dach up ein der stede toirn gaen, biszerzit die avegestalt werde.
+  cs: |-
+    Když mistři cechu kloboučníků se stížností přednesli našim pánům, že pan Johan van Zuydendorp, děkan [kostela] Panny Marie ad Gradus (s. Mariengreden), vydal proti nim na žádost důstojných, urozenýchᶜ a počestných pánů děkana a kapituly v dómu inhibici {inhibicie}, aby pod tresty uvedenými v mandátu (zastavili) takový zákaz a vymáhání proti těm a vůči těm, kdo mají v Ochozu {Ombgange} klobouky na prodej, atd.; a žádali, aby jim naši páni byli nápomocni a poučili měšťany, kteří mají klobouky na prodej, že taková inhibice má být zrušena, protože byla vydána na jejich přičinění atd.: na to se naši páni usnesli a uložili svým radním přátelům Tilmanu Oeverbachovi, Johanu van Herten, Johanu Goetzemu a Johanu Eycheisterovi, aby řekli těm, kdo mají v Ochozu klobouky na prodej, že mají výše řečenou inhibici do západu slunce zrušit, jinak mají téhož dne jít do jedné z městských věží {toirn}, dokud nebude zrušena.[^2]
+- typ: odstavec
+  de: Rmem. III f. 82'.
+  cs: Rmem. III f. 82'.
+- typ: odstavec
+  de: a) Vorlage dem.
+  cs: a) Předloha má dem.
+- typ: odstavec
+  de: b) Die Überschrift ist nicht ganz gleichzeitig mit dem Text.
+  cs: b) Nadpis není zcela současný s textem.
+- typ: odstavec
+  de: c) So die Vorlage.
+  cs: c) Tak v předloze.
+- typ: odstavec
+  de: |-
+    ¹ Am 27. Mai war eine Kommission eingesetzt worden: Zo den huedemecheren sijnt geschickt dese herren herna geschreven, irs amptz brief ind onser herren verdrach daran treffende, anno LXXI 27 maii: 6 Namen. Schick. Verz. f. 42.
+  cs: |-
+    ¹ 27. května byla ustanovena komise: Zo den huedemecheren sijnt geschickt dese herren herna geschreven, irs amptz brief ind onser herren verdrach daran treffende, anno LXXI 27 maii (Ke kloboučníkům byli vysláni níže zapsaní páni ve věci jejich cechovní listiny a usnesení našich pánů, roku [14]71 27. května): 6 jmen. Schick. Verz. f. 42.
+poznamky:
+- n: 1
+  text: |-
+    Mistr pamětních knih (magister memoriarum) vedl pamětní knihu rady (Ratsmemoriale, zkratka Rmem.), do níž se zapisovala usnesení rady.
+- n: 2
+  text: |-
+    Ochoz (Umbgang, Ombgang) je prostor kolem kolínského dómu v dómské imunitě (Domfreiheit), kde měli kramáři své stánky; dómská kapitula zde uplatňovala vlastní pravomoc, proto se kramáři mohli proti cechu dovolávat jejího zákazu (inhibice). „Up ein der stede toirn gaen“ = jít do vězení v jedné z městských věží.

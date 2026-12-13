@@ -1,0 +1,21 @@
+id: titul
+list: titul
+strana: recto
+sken: 9
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: URKUNDEN UND AKTEN ZUR GESCHICHTE DER VERFASSUNG UND VERWALTUNG DER STADT KOBLENZ BIS ZUM JAHRE 1500
+  cs: LISTINY A AKTA K DĚJINÁM ÚSTAVY A SPRÁVY MĚSTA KOBLENCE DO ROKU 1500
+- typ: odstavec
+  de: BEARBEITET VON MAX BÄR
+  cs: ZPRACOVAL MAX BÄR
+- typ: odstavec
+  de: BONN. HERMANN BEHRENDT. 1898
+  cs: BONN. HERMANN BEHRENDT. 1898[^1]
+poznamky:
+- n: 1
+  text: |-
+    Svazek vyšel v řadě Publikationen der Gesellschaft für Rheinische Geschichtskunde (Publikace Společnosti pro rýnské dějepisectví), sv. XVII. Edice z něj vybírá jen oddíl VIII „Několik pramenů z oblasti řemesla“ (s. 225–241) s mzdami krejčích a kožešníků a s řády tkalců vlny, krejčích a kloboučníků.

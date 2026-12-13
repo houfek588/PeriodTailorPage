@@ -1,0 +1,122 @@
+id: '308'
+list: '308'
+strana: verso
+sken: 315
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    cum domini nostri officiales et magistri eorum venerint ad observandum iudicia sua, quod ipsi domini et fratres fraternitatis predicte cedant dominis officialibusᵃ et eorum iudicia obmittant. Actum anno domini MCCC tertio vigilia b. Agilolphiᵇ ᶜ.
+  cs: |-
+    když naši páni úředníci {officiales} a jejich mistři přijdou konat své soudy, mají titíž páni a bratři řečeného bratrstva {fraternitatis} ustoupit pánům úředníkůmᵃ a své soudy odložit. Jednáno léta Páně 1303 v předvečer sv. Agilolfaᵇ ᶜ.
+- typ: odstavec
+  de: Schreinsb. n. 133 f. 39'.
+  cs: Schreinsb. č. 133 f. 39'.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    543. 1323 Nov. 10. 30 genannte Buntwerkleute vom Pelzwerkmarkte stiften eine geschlossene Bruderschaft zu geselligen und religiösen Zweckenᵈ ᵉ ¹.
+  cs: |-
+    543. 10. listopadu 1323. 30 jmenovaných kožešníků (Buntwerkleute) z trhu s kožešinami zakládá uzavřené bratrstvo ke společenským a náboženským účelůmᵈ ᵉ ¹.
+- typ: odstavec
+  de: In godes namen amen!
+  cs: Ve jménu Božím, amen!
+- typ: odstavec
+  de: |-
+    It si kůnt allen dengienen, die nů sint inde herna kůmen sůlen, de(i) dusen brief aneseynt inde horent liesen, dat wir gesellen de(i) bůntwerklůde van der Peltzerien inde van deyme Aldeme kleydermarte als van deme vrien marte vůr der Moentzen unser driszich, de(i) herna steynt beschrieven bit namen:
+  cs: |-
+    Budiž známo všem, kteří nyní jsou a kteří potom přijdou, kdo tuto listinu uvidí a uslyší číst, že my, druzi {gesellen}, kožešníci {bůntwerklůde} z Kožešnického trhu (Peltzerie) a ze Starého trhu s oděvy (Alde kleydermart), totiž ze svobodného trhu před mincovnou, nás třicet, kteří jsou níže zapsáni jmény:[^1]
+- typ: seznam
+  de:
+  - (1) Johan Ploc,
+  - (2) Johan syn sůn,
+  - (3) her Johan van der Strijtgaszen,
+  - (4) Daniel Kardemůyme,
+  - (5) Waldeman vanme Heylegeyste,
+  - (6) Brůn Etzel,
+  - (7) Johan syn sůn,
+  - (8) Jacob van Worinc,
+  - (9) Herman van Seyne,
+  - (10) Richwin vanme Slůszele,
+  - (11) Johan vanme Slůszele syn neyve,
+  - (12) Henrich Schaif,
+  - (13) Johan Koppart,
+  - (14) Johan van der Santkůlen,
+  - (15) Johan veren Marien sůn,
+  - (16) Thilman syn brůder,
+  - (17) Wilhelm Baldewin,
+  - (18) Wilhelm Grobbe,
+  - (19) Philips van Hoenkirgen,
+  - (20 u. 21) Iwayn inde Everart gebrodere Daniels sůyne,
+  - (22) Mertyn,
+  - (23) Wenemair van Gevelstorp,
+  - (24) Johan van Hayre,
+  - (25) Vogel,
+  - (26) Cone Inboyven můren,
+  - (27) Johan van Maentze,
+  - (28) Gerart Schůltisze,
+  - (29) Wilhelm van Důren inde
+  - (30) Heynrich Scheylart
+  cs:
+  - (1) Johan Ploc,
+  - (2) Johan, jeho syn,
+  - (3) pan Johan van der Strijtgaszen,
+  - (4) Daniel Kardemůyme,
+  - (5) Waldeman vanme Heylegeyste,
+  - (6) Brůn Etzel,
+  - (7) Johan, jeho syn,
+  - (8) Jacob van Worinc,
+  - (9) Herman van Seyne,
+  - (10) Richwin vanme Slůszele,
+  - (11) Johan vanme Slůszele, jeho synovec,
+  - (12) Henrich Schaif,
+  - (13) Johan Koppart,
+  - (14) Johan van der Santkůlen,
+  - (15) Johan, syn paní Marie,
+  - (16) Thilman, jeho bratr,
+  - (17) Wilhelm Baldewin,
+  - (18) Wilhelm Grobbe,
+  - (19) Philips van Hoenkirgen,
+  - (20 a 21) Iwayn a Everart, bratři, Danielovi synové,
+  - (22) Mertyn,
+  - (23) Wenemair van Gevelstorp,
+  - (24) Johan van Hayre,
+  - (25) Vogel,
+  - (26) Cone Inboyven můren,
+  - (27) Johan van Maentze,
+  - (28) Gerart Schůltisze,
+  - (29) Wilhelm van Důren a
+  - (30) Heynrich Scheylart
+- typ: odstavec
+  de: a) Hinter officialibus ist actum et cetera durchgestrichen.
+  cs: a) Za officialibus je přeškrtnuto actum et cetera.
+- typ: odstavec
+  de: |-
+    b) Von einer anderen Hand des 14. Jahrhd. ist nachgetragen: Et est sciendum, quod, quandocumque dicta domus aliquo edificio indiguerit, extunc ipsi fratres dictam domum, cum necesse fuerit, edificialiter pro porcione eos contingente sicut officiati predicti conservabunt.
+  cs: |-
+    b) Jinou rukou ze 14. století je doplněno: Et est sciendum, quod, quandocumque dicta domus aliquo edificio indiguerit, extunc ipsi fratres dictam domum, cum necesse fuerit, edificialiter pro porcione eos contingente sicut officiati predicti conservabunt (A budiž věděno, že kdykoli by řečený dům potřeboval nějakou stavební opravu, budou titíž bratři, bude-li třeba, řečený dům stavebně udržovat podílem, který na ně připadá, stejně jako výše řečení úředníci).
+- typ: odstavec
+  de: |-
+    c) Zusatz von einer dritten Hand des 14. Jahrhd. (in der Vorl. durch ein Zeichen als zu dieser Eintragung gehörig bezeichnet): Et si hoc contradicerent, extunc nichil iuris optinebunt in eadem.
+  cs: |-
+    c) Dodatek třetí rukou ze 14. století (v předloze označený značkou jako patřící k tomuto zápisu): Et si hoc contradicerent, extunc nichil iuris optinebunt in eadem (A kdyby proti tomu odporovali, nebudou v něm napříště mít žádné právo).
+- typ: odstavec
+  de: |-
+    d) Auf der Rückseite von einer Hand von c. 1400: Die van dem Pelzermarte [Vorl.: Plezermarte] in(d) Cleydermarte.
+  cs: |-
+    d) Na rubu rukou z doby kolem 1400: Die van dem Pelzermarte [předloha: Plezermarte] in(d) Cleydermarte (Ti z Kožešnického trhu a Trhu s oděvy).
+- typ: odstavec
+  de: |-
+    e) Wie in nn. 393—395 ist e mit darüberstehendem i durch e(i) wiedergegeben worden.
+  cs: e) Jako v č. 393–395 je e s nadepsaným i přepsáno jako e(i).
+- typ: odstavec
+  de: |-
+    ¹ Diese wesentlich gesellige Bruderschaft von Kürschnern darf natürlich nicht mit der Kürschnerzunft verwechselt werden. Auch mit der hohen Bruderschaft (n. 44 § 7) ist sie schwerlich identisch. Die Verkaufsstände bei der Münze hatten die Kürschner schon im 12. Jahrhundert inne. S. Höniger, Schreinsurkunden I S. 44. (Mart. 3 I 42.)
+  cs: |-
+    ¹ Toto v podstatě společenské bratrstvo kožešníků se ovšem nesmí zaměňovat s kožešnickým cechem. Sotva je také totožné s vysokým bratrstvem (č. 44 § 7). Prodejní stánky u mincovny drželi kožešníci již ve 12. století. Viz Höniger, Schreinsurkunden I s. 44 (Mart. 3 I 42).
+poznamky:
+- n: 1
+  text: |-
+    Peltzerie (Kožešnický trh) a Starý trh s oděvy (Alder Kleidermarkt) ležely v Kolíně v okolí mincovny (Münze) poblíž Starého trhu; „vrie mart“ je svobodný (veřejný) trh. Kolínské „u“ s nadepsaným „o“ je v přepisu vyjádřeno jako „ů“.

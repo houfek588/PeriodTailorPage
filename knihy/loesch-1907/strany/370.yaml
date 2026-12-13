@@ -1,0 +1,82 @@
+id: '370'
+list: '370'
+strana: verso
+sken: 377
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    van deme stucke soilen sij up der Iserenwaigen oirloff heischen, as sij't so weulden laissen machen, ind dat sall man in umb niet siegelen.
+  cs: |-
+    mají si na ten kus na Železné váze vyžádat svolení, chtějí-li jej dát takto udělat, a ten jim má být zpečetěn zdarma.
+- typ: odstavec
+  de: |-
+    Vernichtung des Stempels durch die Bleicher.
+  cs: |-
+    Zničení pečeti (plomby) běliči.
+- typ: odstavec
+  de: |-
+    7. Were ouch sache, dat einich bleicher of bleicherse einich blij afsloegen of verwarlusten van den doichen, daevan sall der bleicher of bleicherse van ieklichem stucke eine m. zo boissen gelden, die partije en weulde dan mit dem eide behalden, dat id ain argelist geschiet were. Ind dat doich sall man wederumb zo vergeifs blijen ind die boisse half unsen herren v. r. ind half den bijsitzeren up dem siegelhuis.
+  cs: |-
+    7. Kdyby se také stalo, že by některý bělič nebo bělička {bleicher of bleicherse} z kusů látky utrhli nebo ztratili nějakou olověnou plombu {blij}[^1], má za to bělič nebo bělička zaplatit pokutu jednu marku {m.} z každého kusu, ledaže by se ta strana chtěla přísahou očistit, že se to stalo bez lsti. A kus látky se má znovu zdarma zaplombovat a pokuta [připadne] napůl našim pánům z rady a napůl přísedícím v pečetním domě {siegelhuis}.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    IV. Ratsverordnung¹.
+  cs: |-
+    IV. Nařízení rady¹.
+- typ: odstavec
+  de: |-
+    Strafe wegen übermässig gedehnter Tücher.
+  cs: |-
+    Trest za nadměrně natahované kusy látky.
+- typ: odstavec
+  de: |-
+    1. In dem irsten sowat sardoicher in der bleichen, of sowae id were, gereckt of gedeint wurden, anders dan billich ind geburlich is, die soilen zomaile verloiren sijn, want dat boisse ind valsch is, ind der koufman daemit bedroegen wirt ind ouch dergen, die id slijssen sall. Darumb is oeverdraigen, dat man alle alsulchen doiche zo vier stucken snijden sall ind ouch alle alsulchen doiche, die in der bleichen unbesegelt vonden wurden. Ind die stucker soilen half sijn unsen herren v. r. ind die ander helfte dergienre, die dat bewairen soilen, daemit zo doin, sowat sij willent. Item die doiche, die also vonden wurden, sall man zerstunt in der bleichen upheiven ind draigen sij up die Iserenwaige ind aldae sall man van den doicheren richten, as vurs. steit.
+  cs: |-
+    1. Zaprvé, které barchety {sardoicher} by byly na bělidle {bleichen} nebo kdekoli jinde napínány nebo natahovány {gereckt of gedeint} jinak, než je slušné a náležité, mají zcela propadnout, protože je to zlé a falešné a klame se tím kupec i ten, kdo je bude nosit. Proto se usnáší, že všechny takové kusy látky {doiche} se mají rozstřihnout na čtyři díly, a stejně tak všechny kusy, které by byly na bělidle nalezeny nezpečetěné. A ty díly mají z poloviny připadnout našim pánům z rady a z druhé poloviny těm, kdo na to mají dohlížet, ať s nimi naloží, jak chtějí. Také kusy látky takto nalezené se mají na bělidle ihned sebrat a odnést na Železnou váhu (Iserenwaige) a tam se má nad těmi kusy soudit, jak je výše řečeno.
+- typ: odstavec
+  de: |-
+    Verbot gewisser Bleichmittel.
+  cs: |-
+    Zákaz určitých bělicích prostředků.
+- typ: odstavec
+  de: |-
+    2. Item so en sall gein man noch wijf mit geiner weiteschen² noch mit kalke einche sardoiche bleichen. Sower daemit bevunden wurde, sall van ieder boeden³ zo boissen geven zwene gl., dat ouch vallen sall, as vurs. steit; ind des en sall man nieman niet laissen. Item sowilch man of wijf hiemit bevonden wurde, der en sall sich nochtant zo dem schaiden, den he an den doichen hette, an eime halven jaire an dem ampte niet genieren, id si bleicher of weiver.
+  cs: |-
+    2. Také nemá žádný muž ani žena bělit barchety borytovým popelem {weiteschen}² ani vápnem. Kdo by při tom byl přistižen, má dát pokutou dva zlaté {gl.} z každé kádě {boeden}³, které také připadnou, jak je výše řečeno; a nikomu se to nemá prominout. Také kterýkoli muž nebo žena, kdo by při tom byl přistižen, se kromě škody, kterou by na kusech látky utrpěl, nesmí půl roku živit řemeslem, ať je to bělič, nebo tkadlec {weiver}.
+- typ: odstavec
+  de: |-
+    § 3 entspricht n. 54 § 8.
+  cs: |-
+    § 3 odpovídá č. 54 § 8.
+- typ: odstavec
+  de: |-
+    Aufsichtskommission. Kontrollumgang.
+  cs: |-
+    Dozorčí komise. Kontrolní obchůzka.
+- typ: odstavec
+  de: |-
+    4. Item herbij haint unse herren geschickt zwene unser herren v. r.; die up der Iserenwaigen pleint zo sijn, ind dan die bij dat siegel geschickt sijnt, ind die vier meistere van dem ampte. Die eicht man sullen die sachen bij iren eiden also verwairen, as vurs. steit; ind moegen die eicht umbgain, sowanne sij willent, of irre 6, 4 of 5, 3 of 2, umb dat zo verhueden ind die boisheit zo straifen.
+  cs: |-
+    4. Také k tomu naši páni vyslali dva z našich pánů z rady, kteří bývají na Železné váze, dále ty, kdo jsou vysláni k pečeti {siegel}, a čtyři mistry cechu. Těchto osm mužů má při svých přísahách na tyto věci dohlížet, jak je výše řečeno; a smějí chodit na obchůzku, kdykoli chtějí, všech osm, nebo jich 6, 4 nebo 5, 3 nebo 2, aby tomu předcházeli a zlovolnost trestali.
+- typ: odstavec
+  de: |-
+    ¹ Wahrscheinlich sind die Ratsverordnungen II bis IV vor 1420 anzusetzen. Denn es ist wahrscheinlicher, dass § 3 dieser R.-V. in den Amtsbrief von 1420 n. 54 übernommen wurde, als der umgekehrte Fall, da diese Bestimmung durch den Amtsbrief bekannt genug gewesen wäre.
+  cs: |-
+    ¹ Nařízení rady II až IV je pravděpodobně třeba klást před rok 1420. Je totiž pravděpodobnější, že § 3 tohoto nařízení rady byl převzat do cechovní listiny z roku 1420 (č. 54), než naopak, neboť toto ustanovení by bylo z cechovní listiny dost známé.
+- typ: odstavec
+  de: |-
+    ² Waidasche.
+  cs: |-
+    ² Borytový popel.
+- typ: odstavec
+  de: |-
+    ³ Fass.
+  cs: |-
+    ³ Sud, káď.
+poznamky:
+- n: 1
+  text: „Blij“ (olovo) – olověná plomba (pečeť), kterou pečetní mistři připevňovali ke zkontrolovanému kusu barchetu; „blijen“ = opatřit olověnou plombou.

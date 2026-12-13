@@ -1,0 +1,30 @@
+id: titul
+list: titul
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: DIE KÖLNER ZUNFTURKUNDEN NEBST ANDEREN KÖLNER GEWERBEURKUNDEN BIS ZUM JAHRE 1500
+  cs: KOLÍNSKÉ CECHOVNÍ LISTINY SPOLU S JINÝMI KOLÍNSKÝMI ŽIVNOSTENSKÝMI LISTINAMI DO ROKU 1500
+- typ: odstavec
+  de: BEARBEITET VON HEINRICH VON LOESCH
+  cs: ZPRACOVAL HEINRICH VON LOESCH
+- typ: odstavec
+  de: ZWEITER BAND
+  cs: DRUHÝ SVAZEK
+- typ: odstavec
+  de: SPEZIELLER TEIL
+  cs: ZVLÁŠTNÍ ČÁST[^1]
+- typ: odstavec
+  de: BONN. P. HANSTEINS VERLAG. 1907
+  cs: BONN. NAKLADATELSTVÍ P. HANSTEIN. 1907[^2]
+poznamky:
+- n: 1
+  text: |-
+    Zvláštní část řadí listiny abecedně podle jednotlivých řemesel; obecné listiny a základní cechovní listiny z roku 1397 otiskuje první svazek. Edice z druhého svazku vybírá jen oddíly textilních a oděvních řemesel.
+- n: 2
+  text: |-
+    Svazek vyšel v řadě Publikationen der Gesellschaft für Rheinische Geschichtskunde (Publikace Společnosti pro rýnské dějepisectví), sv. XXII.

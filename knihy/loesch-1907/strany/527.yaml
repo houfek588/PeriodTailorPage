@@ -1,0 +1,68 @@
+id: '527'
+list: '527'
+strana: recto
+sken: 534
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    II. Zo verhueden, kreizonge in der raitzkuire zo machen.
+  cs: |-
+    II. Aby se zabránilo hádkám {kreizonge} při volbě do rady.
+- typ: odstavec
+  de: |-
+    Up Punderich zo deme wullenampt, die morn s. Thomas dach¹ ire raitzkur doin sullen, sijnt geschickt, deme gemeinen ampt zo sagen van unser herren weigen, dat sij verhoeden, dat egeine kreizonge, as vur me dae geschiet sij, in der kur zo machen etc., dese naegeschreven herren: 6 Namen, darunter 1 Bürgermeister und 1 Rentmeister.
+  cs: |-
+    Do [domu] Punderich k cechu tkalců vlny {wullenampt}, který má zítra, na den sv. Tomáše¹, konat svou volbu do rady {raitzkur}, jsou vysláni, aby celému cechu jménem našich pánů řekli, ať zabrání tomu, aby se při volbě dělaly nějaké hádky, jak se tam už dříve stalo atd., tito níže psaní páni: 6 jmen, mezi nimi 1 purkmistr a 1 rentmistr.
+- typ: odstavec
+  de: |-
+    Schick. Verz. f. 68. Gedruckt Stein I S. 431 Anm. 1.
+  cs: |-
+    Schick. Verz. f. 68. Otištěno Stein I s. 431 pozn. 1.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    785. 1474 Juni 17. Van Hientz van Mentz. R.-V. Die Freunde vom Wollenamt dürfen ihn als Dieb nötigenfalls auch ohne Richterboten greifen.
+  cs: |-
+    785. 17. června 1474. O Hientzovi van Mentz. Nařízení rady. Přátelé z cechu tkalců vlny {Wollenamt} ho smějí jako zloděje v případě potřeby zadržet i bez soudních poslů.
+- typ: odstavec
+  de: |-
+    Umbdat Hientz van Mentz beruchtiget is mit handedich zo sijn, da den burgeren ire doiche ontfirnt ind gestoilen sint worden, ind sich uiswendich helt, updat dan die wairheit davan vernoimen moige werden, so haint unse herren v. r. verdragen ind erlouft den frunden van dem wullenampte, denselven Hientzen, wanne sij in ankomen konnen, mit der stat boiden, of sij die darzo krijgen moigen, ind of des nit sijn moechte, sonder boiden anzogrijfen ind zo toirn zo brengen bis an unse herren².
+  cs: |-
+    Protože Hientz van Mentz je podezříván {beruchtiget}, že se podílel {handedich} [na krádeži], když byla měšťanům odcizena a ukradena jejich sukna {doiche}, a zdržuje se mimo [město], usnesli se naši páni z rady, aby se o tom mohla zjistit pravda, a dovolili přátelům {frunden} z cechu tkalců vlny, aby téhož Hientze, kdykoli na něj budou moci narazit, zadrželi s městskými posly {boiden}, mohou-li je k tomu získat, a kdyby to nebylo možné, i bez poslů, a dopravili ho do věže až [k rozhodnutí] našich pánů².
+- typ: odstavec
+  de: |-
+    Concordatum anno etc. LXXIIII die veneris 17 iunii referente Iohanne Duyme magistro memoriarum.
+  cs: |-
+    Usneseno léta atd. [14]74 v pátek 17. června na zprávu Johanna Duyma, mistra pamětních knih {magistro memoriarum}.
+- typ: odstavec
+  de: |-
+    Rmem. III f. 27.
+  cs: |-
+    Rmem. III f. 27.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    786. 1489 Mai 5. Auf Klagen des Wollenamts verbietet der Rat, Wolle, die aus der Umgegend bis zu 4 Meilen stammt, ausserhalb der Wollküche zum Weiterverkauf zu kaufen. Dagegen dürfen Kölner Einwohner die Wolle frei verkaufen, die von eignen Schafheerden in der Umgegend oder von ihren in Köln geschorenen Schafen stammt. In der Wollküche hat jeder Einwohner den Anspruch, an dort abgeschlossenen Ankäufen teilzunehmen. Der Wieger soll die Wage frei gehen lassen.
+  cs: |-
+    786. 5. května 1489. Na stížnost cechu tkalců vlny zakazuje rada kupovat k dalšímu prodeji mimo vlnařskou kuchyni {Wollküche}[^1] vlnu {Wolle}, která pochází z okolí do 4 mil. Naproti tomu smějí kolínští obyvatelé volně prodávat vlnu, která pochází z jejich vlastních stád ovcí v okolí nebo z jejich ovcí ostříhaných v Kolíně. Ve vlnařské kuchyni má každý obyvatel nárok podílet se na koupích, které se tam uzavřou. Vážný {Wieger} má nechat váhu volně užívat.
+- typ: odstavec
+  de: |-
+    Gedruckt Stein II SS. 635—636. Ein nur am Schlusse abweichender Text ist gedruckt Stein II SS. 665—666 § 22.
+  cs: |-
+    Otištěno Stein II s. 635–636. Text, který se liší jen na konci, je otištěn Stein II s. 665–666 § 22.
+- typ: odstavec
+  de: |-
+    ¹ Dez. 21.
+  cs: |-
+    ¹ 21. prosince.
+- typ: odstavec
+  de: |-
+    ² An den Rand ist ein Galgen gemalt und vermerkt: Suspensus fuit patibulo anno etc. LXXVI die mercurii tercia decembris (1476 Dez. 3). Requiescat in pace!
+  cs: |-
+    ² Na okraj je namalována šibenice a poznamenáno: „Suspensus fuit patibulo anno etc. LXXVI die mercurii tercia decembris“ (Byl pověšen na šibenici léta atd. [14]76 ve středu třetího prosince) (3. prosince 1476). „Requiescat in pace!“ (Odpočívej v pokoji!)
+poznamky:
+- n: 1
+  text: 'Wollküche („vlnařská kuchyně“) – kolínský městský dům pro trh s vlnou, kde se vlna vážila na městské váze a prodávala pod dohledem.'

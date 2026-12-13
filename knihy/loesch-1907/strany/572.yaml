@@ -1,0 +1,54 @@
+id: '572'
+list: '572'
+strana: verso
+sken: 579
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Kürschner.
+  cs: |-
+    Kožešníci (Kürschner) – dodatky.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    547 A. 1497 Nov. 16. Prozess über „unzeitiges“ Pelzwerk.
+  cs: |-
+    547 A. 16. listopadu 1497. Spor o „mimosezónní“ kožešiny.
+- typ: odstavec
+  de: |-
+    Köln macht Nürnberg bekannt, dass seine Bürger und Eingesessenen Johan Monschow, Hinrich van Geneis, Heinrich van Essen ind Diederich Soengin alsamen buntwurtere beeidet haben, dass in ihrer Gegenwart der Nürnberger Bürger Wolff Sauerman dem Kölner Bürger Karl Wolff auf der letzten Herbstmesse zu Frankfurt a M. sulch knochenwerkᵃ zu verkoufen angepotten, as hie noch zu Nuwenbergk legen habe, das besser ind frischer seulde sin, dan dasgene die obgemelte unse burger up die zijt in Nuwenbergk gegoulden hette. Auf diese feste Zusage hin sei der Handel dahin abgeschlossen worden, dass Wolff dem Sauermann für das Pelzwerk einige harlentsche Tücher geben solle, wogegen Sauermann zu Nürnberg dem Faktor des Wolff, Joist Swinde, das Pelzwerk zu überliefern habe. Darauf habe Sauermann in Gegenwart des vereideten Nürnberger Maklers, genannt „fredeman“, die Tücher besichtigt und angenommen, das Tuch zu 14 rh. Gulden, während das Tausend Pelzwerk zu 12 rh. Gulden gerechnet wurde. Aber als nu das werk dem unseren zo overschicken ind van dem gesworen (underkeufer) des buntwerters- adir koerseneramptz binnen unser statt, ouch bei den obgemelten gezuigen besehen, so befinde sich, das es niet ufrechtich noch zijdich guet, as der vurg. Sawerman den unseren zo lieberen geleublich ind truwelich zugesacht habe, sonder vur unzeitig schebnis ind vur kein knochenwerk erkant worden sei, alles an geferde ind argelist. Köln hat dem Wolff auf Verlangen diese Urkunde für seinen Nürnberger Rechtsstreit ausgestellt.
+  cs: |-
+    Kolín oznamuje Norimberku, že jeho měšťané a obyvatelé Johan Monschow, Hinrich van Geneis, Heinrich van Essen a Diederich Soengin, všichni kožešníci {buntwurtere}, odpřisáhli, že v jejich přítomnosti nabídl norimberský měšťan Wolff Sauerman kolínskému měšťanu Karlu Wolffovi na posledním podzimním veletrhu ve Frankfurtu nad Mohanem, „že mu prodá takovou kožešinu {knochenwerk}ᵃ[^1], jakou má ještě ležet v Norimberku a která prý je lepší a čerstvější než ta, kterou výše zmíněný náš měšťan svého času koupil v Norimberku“. Na tento pevný příslib byl obchod uzavřen tak, že Wolff dá Sauermannovi za kožešiny {Pelzwerk} několik harlemských suken {harlentsche Tücher}, kdežto Sauermann měl v Norimberku předat kožešiny Wolffovu faktorovi Joistu Swindemu. Nato si Sauermann v přítomnosti přísežného norimberského dohodce, zvaného „fredeman“, sukna prohlédl a přijal, sukno po 14 rýnských zlatých {rh. Gulden}, kdežto tisíc kožešin se počítalo po 12 rýnských zlatých. „Když však bylo to zboží {werk} posláno našemu [měšťanovi] a prohlédnuto přísežným (dohodcem {underkeufer}) cechu kožešníků {buntwerters- adir koerseneramptz} v našem městě, také za přítomnosti výše zmíněných svědků, ukázalo se, že to není poctivé ani v pravý čas získané dobré zboží {zijdich guet}, jak výše řečený Sawerman našemu [měšťanovi] věrohodně a věrně slíbil dodat, nýbrž že bylo uznáno za mimosezónní prašivé kůže {unzeitig schebnis} a za žádný knochenwerk, to vše bez úskoku a lsti.“ Kolín vystavil Wolffovi na jeho žádost tuto listinu pro jeho soudní spor v Norimberku.
+- typ: odstavec
+  de: |-
+    Brb. XXXIX f. 199' f.
+  cs: |-
+    Brb. XXXIX f. 199' a násl.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Leinenweber.
+  cs: |-
+    Tkalci plátna (Leinenweber) – dodatky.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    560 A. 1482 Juni 8. Gesuch des Sarrock- und Leinenamts.
+  cs: |-
+    560 A. 8. června 1482. Žádost cechu tkalců barchetu a plátna {Sarrock- und Leinenamt}.
+- typ: odstavec
+  de: |-
+    Sarrock- und Leinenamt mit den Beigeschworenen bitten den Rat, die kürzlich eingeführte, aber seitdem widerrufene Bestimmung wieder
+  cs: |-
+    Cech tkalců barchetu a plátna se svými přísežnými {Beigeschworenen} prosí radu, aby nedávno zavedené, ale mezitím odvolané ustanovení opět
+- typ: odstavec
+  de: |-
+    a) Vorl. konchenwert offenbar bei der Abschrift aus knochenwerk, das unten noch einmal vorkommt, verlesen.
+  cs: |-
+    a) Předloha „konchenwert“, zjevně při opisu chybně přečteno z „knochenwerk“, které se níže vyskytuje ještě jednou.
+poznamky:
+- n: 1
+  text: 'Knochenwerk – obchodní druh (třída) kožešin, zde zřejmě kvalitní zimní kožešina; přesný význam se nepodařilo ověřit, proto ponecháno v původní podobě. Opakem je „unzeitig schebnis“ – kůže zvířat ulovených mimo sezónu (v létě), s řídkou či prašivou srstí; odtud editorův nadpis „unzeitiges Pelzwerk“.'

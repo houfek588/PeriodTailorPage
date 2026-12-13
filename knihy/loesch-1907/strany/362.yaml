@@ -1,0 +1,87 @@
+id: '362'
+list: '362'
+strana: verso
+sken: 369
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Prüfung und Stempelung der Sartücher.
+  cs: Ohledání a značení barchetů.
+- typ: odstavec
+  de: |-
+    6. Vort sowanne sardoicher also gemaicht sint, we vurs. is, ind van der gezaůwen genoimen werdent, so sall man de sardoiche boiven de Iserenwaige an den Maltzbuchell dragen. Ind darzo soillen viere man¹ gesat werden zwene unser herren v. r. ind zwene van denselven ambachtzluden. Ind de viere soillen alle sardoichere, de binnen Coelne gemaicht werdent, besien ind de up- ind afsetzen ind zeichenen ind daroever richten in alre maissen, we vurs. is.
+  cs: |-
+    6. Dále kdykoli jsou barchety {sardoicher} takto zhotoveny, jak výše řečeno, a sejmuty ze stavu {gezaůwen}, mají se barchety nosit nahoru nad Železnou váhu {Iserenwaige} na Maltzbuchel.[^1] A k tomu mají být ustanoveni čtyři muži¹, dva z našich pánů z rady a dva z týchž řemeslníků {ambachtzluden}. A ti čtyři mají všechny barchety, které se v Kolíně zhotoví, ohledat, zařadit výš nebo níž {up- ind afsetzen}, označit {zeichenen} a soudit o nich ve všem tak, jak výše řečeno.
+- typ: odstavec
+  de: Eid, nur gestempelte Sartücher zu veräussern.
+  cs: Přísaha, že se budou prodávat jen označené barchety.
+- typ: odstavec
+  de: |-
+    7. Vort so soillen² alle degene, de sardoicher wirkent ind machent, zo den heiligen sweiren, dat si³ geine sardoiche van sich en laissen komen, si en haven z'ierst up der vurs. Iserenwaigen geweist ind sin gezeichent, as vurs. is⁴.
+  cs: |-
+    7. Dále mají² všichni, kdo tkají a dělají barchety, přísahat na svaté [ostatky], že³ ze svých rukou nepustí žádný barchet, který by předtím nebyl na výše řečené Železné váze a nebyl označen, jak výše řečeno⁴.
+- typ: odstavec
+  de: Prüfung der von den Bleicherinnen gebleichten Sartücher.
+  cs: Ohledání barchetů vybílených bělířkami.
+- typ: odstavec
+  de: |-
+    8. Item van den bleichersen is oeverdragen: Sowanne si den luden ire sardoichere us der bleichen leverent, doechte dan iemant, dat sin doich niet wale noch genoich gebleicht en were, so mach de sulchen sine doiche up die Iserenwaige vurs. doin dragen ind laissen dat de viere, de van unser herren weigen darzo gesat sint, besien. Ind vindent de asdan, dat dat sardoich niet wale noch genoich gebleicht en were, dat mit versůmenisse der bleichersen zokomen were, so sall die bleicherse seiss s. zo boissen gelden, des man ire niet laissen en sall. Ind die bleichersen soillen eime iekligen sůlchen sardoich bleichen ind wijss genoich machen, als sich dat geboert.
+  cs: |-
+    8. Rovněž o bělířkách {bleichersen} je usneseno: Když lidem vydávají jejich barchety z bělidla a někomu by se pak zdálo, že jeho sukno {doich} není dobře ani dostatečně vybíleno, smí takový dát své sukno odnést na výše řečenou Železnou váhu a nechat je ohledat těmi čtyřmi, kteří jsou k tomu ustanoveni jménem našich pánů. A zjistí-li pak, že barchet není dobře ani dostatečně vybílen, což se stalo nedbalostí bělířky, má bělířka zaplatit šest šilinků {s.} pokuty, které jí nemají být prominuty. A bělířky mají každému jeho barchet vybílit a udělat dost bílým, jak se sluší.
+- typ: odstavec
+  de: Rückgabefrist für die Bleicherinnen.
+  cs: Lhůta pro vrácení suken bělířkami.
+- typ: odstavec
+  de: |-
+    9. Item die bleichersen soillen eime iekligen sin sardoich binnen zwen maenden, waile gebleicht ind alle bereit, nademe si dat untfangen haint, wederleveren.
+  cs: |-
+    9. Rovněž mají bělířky každému jeho barchet vrátit dobře vybílený a zcela upravený do dvou měsíců poté, co jej přijaly.
+- typ: odstavec
+  de: Stempelungsgebühr.
+  cs: Poplatek za značení.
+- typ: odstavec
+  de: |-
+    10. Vort so sall man van eime iekligen sardoiche, zo segelen ind zo besien, geiven eichtzien d.
+  cs: |-
+    10. Dále se má z každého barchetu za zapečetění a ohledání dát osmnáct peníků {d.}.
+- typ: odstavec
+  de: Durchgegangene Sartuchweber.
+  cs: Uprchlí tkalci barchetu.
+- typ: odstavec
+  de: |-
+    11. Vortme were sache, dat einich man of wijf van desem ambacht růmich wůrde mit der lude goide ind haven of dat verkoechten, de soillen ire ambacht verloren haven. Mar were sache, dat he of si, de also růmich geweist weren, den luden namails genoich deden, ind de irs ambachtz gebrůichen weulden, de moigen dat ambacht wedergewinnen, gelijch of si des nie gehat en hetten. Ind des soilen in de meistere, de darzo gesat sint, gonnen⁵.
+  cs: |-
+    11. Dále kdyby se stalo, že by nějaký muž nebo žena z tohoto řemesla {ambacht} uprchli se zbožím a majetkem lidí nebo je prodali, ti mají své řemeslo ztratit. Kdyby však ten nebo ta, kdo takto uprchli, později lidem učinili zadost a chtěli své řemeslo provozovat, mohou řemeslo znovu získat, jako by je nikdy neměli. A to jim mají mistři, kteří jsou k tomu ustanoveni, dovolit⁵.
+- typ: odstavec
+  de: Lehrzeit.
+  cs: Učební doba.
+- typ: odstavec
+  de: |-
+    12. Vort soillen de leirkneichte van s. Remeis missen⁶ ⁷ vortan drůi jaire leren, ee si meistere mogen werden, si sin man
+  cs: |-
+    12. Dále se mají učni {leirkneichte} od svátku sv. Remigia⁶ ⁷ napříště učit tři roky, než se smějí stát mistry, ať jsou to muži
+- typ: odstavec
+  de: ¹ 1449 fehlt man.
+  cs: ¹ Roku 1449 chybí man.
+- typ: odstavec
+  de: '² 1449 für soillen nunmehr: is overdragen, dat.'
+  cs: '² Roku 1449 místo soillen nyní: is overdragen, dat (je usneseno, že).'
+- typ: odstavec
+  de: '³ 1449 fehlen die Worte: zo den heiligen sweiren, dat si.'
+  cs: '³ Roku 1449 chybějí slova: zo den heiligen sweiren, dat si (přísahat na svaté, že).'
+- typ: odstavec
+  de: '⁴ 1449 Zusatz: Ind were sache, dat id iemant herenboiven dede, so soilen sij dieselve doiche verloiren haven ind unsen herren up irre steide rentkamer ervallen sijn.'
+  cs: '⁴ Roku 1449 dodatek: Ind were sache, dat id iemant herenboiven dede, so soilen sij dieselve doiche verloiren haven ind unsen herren up irre steide rentkamer ervallen sijn (A kdyby to někdo učinil proti tomu, mají tatáž sukna ztratit a ta mají propadnout našim pánům do městské rentovní komory).'
+- typ: odstavec
+  de: '⁵ 1449 Zusatz: Ind of einich bleicher of bleicherse dat ouch deden, die soilen 20 m. zo boissen gelden, ee sij sich weder setzen zo bleichen.'
+  cs: '⁵ Roku 1449 dodatek: Ind of einich bleicher of bleicherse dat ouch deden, die soilen 20 m. zo boissen gelden, ee sij sich weder setzen zo bleichen (A kdyby to učinil také některý bělíř nebo bělířka, mají zaplatit 20 marek pokuty, než se smějí znovu usadit k bělení).'
+- typ: odstavec
+  de: ⁶ Okt. 1.
+  cs: ⁶ 1. října.
+- typ: odstavec
+  de: '⁷ 1449 statt der Worte van s. Remeis missen nunmehr: in cost irre meistere.'
+  cs: '⁷ Roku 1449 místo slov van s. Remeis missen nyní: in cost irre meistere (na stravě svých mistrů).'
+poznamky:
+- n: 1
+  text: Železná váha (Isernwaage) – městská váha u ulice Maltzbüchel v Kolíně; v patře nad ní („boiven“) se ohledávaly a značily barchety.

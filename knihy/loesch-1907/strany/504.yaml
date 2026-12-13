@@ -1,0 +1,60 @@
+id: '504'
+list: '504'
+strana: verso
+sken: 511
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - 21. Geret Luytgins son,
+  - 22. Herman Stůmp,
+  - 23. Henken van Sybergh,
+  - 24. Gobel Sůyre,
+  - 25. Henken Kol,
+  - 26. Heinrich van Altena.
+  cs:
+  - 21. Geret, syn Luytginův,
+  - 22. Herman Stůmp,
+  - 23. Henken van Sybergh,
+  - 24. Gobel Sůyre,
+  - 25. Henken Kol,
+  - 26. Heinrich van Altena.
+- typ: odstavec
+  de: Rmem. I f. 22'.
+  cs: Rmem. I f. 22'.
+- typ: nadpis
+  uroven: 2
+  de: 753. 1409 Nov. 9. Van dem wullenampte. Der Rat erlässt, um neue Zwistigkeiten im Amte zu verhüten, Bestimmungen über die Verwaltung des Stempels und das Betragen der Amtsgenossen.
+  cs: 753. 9. listopadu 1409. O cechu tkalců vlny. Rada vydává, aby zabránila novým sporům v cechu, ustanovení o správě pečetidla a o chování členů cechu.
+- typ: odstavec
+  de: |-
+    Id si zo wissen, dat unse herren v. r. etzligen van iren raitzgesellen mit namen her Goebel van der Eren, her Coyno Schimmelpenninck burgermeistere, her Abel van der Lynden rentmeister, her Johan Floryn, her Herbort Ruwe, her Johan van Aichge, Everhart van Monheim ind Gerlach van Eelse geschickt haint an dat wullenampt, deme ein gemeine gebot umb der nageschreven sachen wille gegeven was, ind haint in allen beide meisteren ind broederen van dem ampte vestligen doin sagen van verdrage unser herren: Also as zwist ind zweiunge under in ein zijt her geweist is van der zangen, damit man die doiche zo blijen pliet, van den doichen zo wigen ind van scholtworden, die under in in der hallen ind ouch in iren gaffelhuissen sich ergangen haint, dat unse herren van in niet vur guet gehat haint; doch want unse herren v. r. nu verstanden haint, dat sij sich undereinanderen van allen vurledenen zwistigen sachen guetligen geslicht ind geschieden haint, darzo unse herren v. r. ouch umb des besten vreden wille iren willen gegeven ind in des gegunt haint, ind umb beden wille, irreᵃ vrunde up die versuimnisse, die si in deme ampte mit irre zwist tgaen unse herren v. r. gedain haint; ind updat si vortan vredeliche ind rostlige sitzen ind ire ampte in eren halden ind regieren: so haint in unse herren ernstligen doin sagen ind willent ouch also gehalden hain in alre wijs, herna geschreven steit:
+  cs: |-
+    Budiž vědomo, že naši páni z rady vyslali některé ze svých druhů v radě, jmenovitě pana Goebela van der Eren a pana Coyna Schimmelpennincka, purkmistry, pana Abela van der Lynden, rentmistra, pana Johana Floryna, pana Herborta Ruweho, pana Johana van Aichge, Everharta van Monheim a Gerlacha van Eelse, k cechu tkalců vlny {wullenampt}, který byl kvůli níže psaným věcem obeslán ke společnému shromáždění, a dali jim všem, mistrům i bratřím {broederen} cechu, důrazně oznámit usnesení našich pánů: Jelikož mezi nimi nějakou dobu panovaly rozepře a nesvornost o plombovací kleště {zange}[^1], jimiž se sukna obvykle plombují, o vážení suken a o nadávky, k nimž mezi nimi docházelo v hale i v jejich domech gaffelu {gaffelhuissen}, což naši páni od nich neměli za dobré; protože však naši páni z rady nyní zvěděli, že se mezi sebou o všech minulých sporných věcech po dobrém urovnali a smířili, k čemuž naši páni z rady pro zachování co nejlepšího míru také dali svůj souhlas a toho jim přáli, a na prosbu jejichᵃ přátel [jim prominuli] i provinění, jichž se svými spory v cechu dopustili vůči našim pánům z rady; a aby napříště žili pokojně a v klidu a svůj cech udržovali a spravovali ve cti, dali jim naši páni důrazně oznámit a chtějí také, aby se to ve všem dodržovalo, jak je níže psáno:
+- typ: odstavec
+  de: Verwaltung des Stempels. Strafen.
+  cs: Správa pečetidla. Pokuty.
+- typ: odstavec
+  de: |-
+    1. Zom irsten dat si erberen, verstendigen luden van irme ampte die zange bevelen solen, die bi iren eiden alle doiche blijen ind ouch wigen soelen, as dat na innehalt iers amptz boiche¹ ind eide geburt. Ind sowilche doiche si darenboiven vinden, die boisfellich weren, die soelen sij boessen na uswisungen irs eitz ind boichs ind dainne nieman schonen dem armen noch dem rijchen.
+  cs: |-
+    1. Předně, aby kleště svěřili počestným a rozumným lidem ze svého cechu, kteří mají na svou přísahu všechna sukna {doiche} plombovat olovem a také vážit, jak se sluší podle obsahu knihy jejich cechu¹ a přísahy. A která sukna by přitom shledali propadlá pokutě {boisfellich}, ta mají pokutovat podle znění své přísahy a knihy a nikoho přitom nešetřit, ani chudého, ani bohatého.
+- typ: odstavec
+  de: Benehmen in und vor d. Halle und in der Gaffel.
+  cs: Chování v hale a před halou a v gaffelu.
+- typ: odstavec
+  de: |-
+    2. Ouch haint in unse herren doin sagen ind geboeden, dat si in der hallen, de der stat zogehoirt, ind vur der hallen hoesch sijn mit worden ind mit werken. Ind were sache, dat darenboiven
+  cs: |-
+    2. Také jim naši páni dali oznámit a přikázat, aby v hale {hallen}, která náleží městu, i před halou byli slušní slovy i skutky. A kdyby se přesto
+- typ: odstavec
+  de: a) Vorl. ire.
+  cs: a) Předloha má ire.
+- typ: odstavec
+  de: ¹ Dieses Buch, welches nach § 2 auch noch das Verhalten auf der Gaffel regelte, kann nicht mit dem Hallenbuche Z 191 identisch sein. Es muss sich um ein verlorenes Amtsbuch handeln.
+  cs: ¹ Tato kniha, která podle § 2 upravovala i chování na gaffelu, nemůže být totožná s knihou haly (Hallenbuch) Z 191. Musí jít o ztracenou cechovní knihu.
+poznamky:
+- n: 1
+  text: 'Zange – plombovací kleště, jimiž se na sukno vtiskovala olověná plomba (blijen = plombovat, opatřit olověnou plombou); editor v záhlaví a marginálii mluví o „Stempel“ (pečetidlo, razidlo). Plomba stvrzovala, že sukno prošlo ohledáním a vážením v sukenické hale.'

@@ -1,0 +1,51 @@
+id: '458'
+list: '458'
+strana: verso
+sken: 465
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 703. 1455 Dez. 5. Herman van Bruwijlre ind schorre. (Beleidigung des Tuchscherer- und des Schneideramtes¹.)
+  cs: 703. 5. prosince 1455. Herman van Bruwijlre a postřihači. (Urážka cechu postřihačů sukna a cechu krejčích¹.)
+- typ: odstavec
+  de: |-
+    Zo wissen, dat unse herren im jaire LV up s. Nicolais avende up alsulchen gebrech ind vorderonge, tuschen dem schroederampte ind den schoerren as clegeren ind Herman van Bruwijlre as eime beclaegden geluidt, oevermitz unse herren v. r. durch mont hern Johans vanme Hirtze mit urdel gewijst is na anspraichen, antwerden ind konden darup gehoirt. So hait man der konden niet gehoirt. Wilt Herman van Bruwijlre zo den heiligen sweiren, dat he die worde niet gesaecht have, inmaissen sijne wederpartijen in irre anspraichen luiden laissen, he gesaecht soele haven, so sall he irre anspraichen ledich ind quijt sijn. Ind mit dem eide hait Herman in untgaenwordicheit sijnre wederpartijen vur unsen herren v. r. in irre raitzkameren vollenfaren, as mit urdel gewijst was. Ad relacionem et commissionem Iohannis de Stralen magistri memoriarum.
+  cs: |-
+    Budiž známo, že ve sporu a nároku, který vznikl mezi cechem krejčích {schroederampte} a postřihači {schoerren} jako žalobci a Hermanem van Bruwijlre jako obžalovaným, naši páni z rady roku [14]55 v předvečer sv. Mikuláše ústy pana Johana vanme Hirtze rozsudkem nalezli, když předtím vyslechli žaloby, odpovědi a svědectví {konden}: Svědectví se tedy nebere v potaz[^1]. Bude-li Herman van Bruwijlre ochoten přísahat na svaté, že ta slova neřekl, jak je jeho protivníci ve své žalobě uvádějí, že je prý řekl, má být jejich žaloby prost a zbaven. A tuto přísahu Herman v přítomnosti svých protivníků před našimi pány z rady v jejich radní síni složil, jak bylo rozsudkem nalezeno. Na zprávu a z pověření Johanna de Stralen, mistra pamětních knih[^2].
+- typ: odstavec
+  de: M. Prot. I f. 18.
+  cs: M. Prot. I f. 18.
+- typ: nadpis
+  uroven: 2
+  de: 704. 1459. R.-V. Die Tuchscherer sollen jährlich schwören, dem Hallmeister zwecks Erhebung der Accise von allen Tuchkäufen, bei denen sie zugegen waren, ferner von verheimlichten Käufen, von denen sie Kunde erhalten haben, Anzeige zu machen².
+  cs: 704. 1459. Nařízení rady. Postřihači sukna {Tuchscherer} mají každoročně přísahat, že budou správci haly {Hallmeister} kvůli vybírání akcízy {Accise} hlásit všechny prodeje sukna, při nichž byli přítomni, a dále utajené prodeje, o nichž se dozvěděli².
+- typ: odstavec
+  de: Gedruckt Stein II S. 384 § 12.
+  cs: Otištěno Stein II S. 384 § 12.
+- typ: nadpis
+  uroven: 2
+  de: 705. 1462 Juli 16³. Van den scherren. R.-V. über ihren Gewerbebetrieb.
+  cs: 705. 16. července 1462³. O postřihačích. Nařízení rady o provozování jejich řemesla.
+- typ: odstavec
+  de: |-
+    Zo wissen, dat unse herren v. r. in dem jaire uns herren etc. zweiindseszich up gudestach 16 dages in iulio eindrechtlichen verdragen, gesat ind geordiniert haint dese punten herna geschreven. Ind updat die umbers gehalden werden vestlichen zo urber des gemeinen besten, so haint unse herren mitverdragen, dat zo allen halven jaren, wanne die nuwe rait ingegangen is, die richtere ind blijer an dem wullenampt vur unse herren komen ind aldair ire eide doin sullen zo schaffen, dat dese gesetze strenglichen gehalden werden, niemande, den sij bruchich of boesselich wisten oder vonden, der boissen zo oeversien noch qwijt zo schelden, sonder die boisse na luide deser gesetze truwelichen inzovorderen
+  cs: |-
+    Budiž známo, že naši páni z rady se roku Páně atd. [14]62 ve středu 16. dne července jednomyslně usnesli, ustanovili a nařídili tyto níže zapsané body. A aby byly vždy pevně dodržovány k užitku obecného dobra, usnesli se naši páni zároveň, že každého půl roku, jakmile nastoupí nová rada, mají soudci {richtere} a plombovači {blijer}[^3] cechu tkalců vlny {wullenampt} předstoupit před naše pány a tam přísahat, že zajistí přísné dodržování těchto ustanovení, že nikomu, o kom by věděli nebo koho by přistihli, že propadl pokutě, pokutu neprominou ani ho jí nezprostí, nýbrž že budou pokutu podle znění těchto ustanovení věrně vymáhat
+- typ: odstavec
+  de: '¹ Am Rande: Non lege.'
+  cs: '¹ Na okraji: Non lege [nečti].'
+- typ: odstavec
+  de: ² Vgl. n. 419.
+  cs: ² Srov. č. 419.
+- typ: odstavec
+  de: ³ Das Datum stimmt nicht.
+  cs: ³ Datum nesouhlasí.
+poznamky:
+- n: 1
+  text: 'Kolínské „So hait man der konden niet gehoirt“ je zřejmě výrok rozsudku: svědecké výpovědi (konden, Kundschaft) se nepřipouštějí a spor se rozhodne očistnou přísahou obžalovaného. Doslova „svědků se tedy neposlouchalo“.'
+- n: 2
+  text: 'Magister memoriarum (Memorialmeister) – člen rady pověřený vedením pamětních knih rady (Memorialbücher, zkratka editora Rmem.), do nichž se zapisovala usnesení a výroky rady.'
+- n: 3
+  text: 'Blijer (od blij = olovo) – přísežní cechovní úředníci, kteří prohlíželi hotové sukno a opatřovali je olověnou plombou (pečetí); richtere byli cechovní soudci (ohledači), kteří dohlíželi na dodržování řádu a vybírali pokuty.'

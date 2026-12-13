@@ -1,0 +1,110 @@
+id: '196'
+list: '196'
+strana: verso
+sken: 203
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: 4. Item laissen zo wissen, dat gelt zo einfainᵃ.
+  cs: 4. Item dát vědět, [kde] se mají peníze přijmoutᵃ.
+- typ: odstavec
+  de: Benachrichtigung betr. die Übergabe obiger Gelder.
+  cs: Oznámení o předání uvedených peněz.
+- typ: odstavec
+  de: |-
+    Item sullen die schrinmeistere beide partijen zovoerenz laissen wissen mit irme boden, wa man dat gelt untfangen ind oeverlieveren sall.
+  cs: |-
+    Item mají správci pokladnice {schrinmeistere} předem dát po svém poslovi {boden} oběma stranám vědět, kde se mají peníze přijmout a předat.
+- typ: nadpis
+  uroven: 3
+  de: 5. Den dienst zo doinᵃ.
+  cs: 5. Vykonání službyᵃ.
+- typ: odstavec
+  de: Termin u. Ansagung des Dienstes, Wachsspende.
+  cs: Lhůta a ohlášení služby, dar vosku.
+- typ: odstavec
+  de: |-
+    Vort sall der, die da dient ind dat gelt intfangen hait, dienen binnen vierzien dagen na s. Johans dach vurs. up einen dach, as man anderswa niet en dient. Ind as hie dienen will, dat sall hie die broeder einen dach zovoerenz laissen wissen, ind sall ieklichem broder senden sess ℔ was, des besten dat man veil vinden kan, na raide der schrinmeistere des avendes in sin huis ind laissen in wissen, wa man dienen sall. Ind of hie liever geve 8 s. vur ieder ℔ wass, dat steit zo sime willen.
+  cs: |-
+    Dále ten, kdo slouží {dient} a peníze přijal, má posloužit do čtrnácti dnů po výše řečeném dni sv. Jana, a to v den, kdy se nikde jinde neslouží. A když chce posloužit, má to bratřím {broeder} dát vědět den předem a má každému bratrovi poslat šest liber vosku {was}, toho nejlepšího, jaký lze koupit, podle rady správců pokladnice, večer do jeho domu, a dát mu vědět, kde se bude sloužit. A dal-li by raději 8 šilinků za každou libru vosku, to je na jeho vůli.
+- typ: nadpis
+  uroven: 3
+  de: 6. Zo dem essen.
+  cs: 6. K jídlu.
+- typ: odstavec
+  de: Speisenfolge. Geldspende.
+  cs: Pořadí jídel. Peněžitý dar.
+- typ: odstavec
+  de: |-
+    Item up den dach des dienst sall man up die anrichte setzen eine schinke ind zunge ind gesalzen vleisch.
+  cs: |-
+    Item v den služby se má na kredenc {anrichte} postavit šunka, jazyk a nasolené maso.
+- typ: odstavec
+  de: |-
+    Zo dem irsten gange sall man geven wilbrait of birswill¹ gepeffert, mit kneil² beschaiden.
+  cs: |-
+    Jako první chod se má dát zvěřina {wilbrait} nebo kančí krkovice {birswill}¹ opepřená a posypaná skořicí {kneil}².
+- typ: odstavec
+  de: |-
+    Zo dem anderen gange mallich sinen koenzelenbrij³ ind irre zwen zwei junge hoinre dat ein gevult ind dat ander ungefult ind virzgen⁴ ⁵, darbij kese ind ovitz, sowes dan zijdich is, guden win ind broit⁶ des genoich.
+  cs: |-
+    Jako druhý chod každému jeho kaši {koenzelenbrij}³ a vždy na dva dvě mladá kuřata, jedno nadívané a druhé nenadívané, a broskve {virzgen}⁴ ⁵, k tomu sýr a ovoce, jaké je právě v sezóně, dobrého vína a chleba⁶ dostatek.
+- typ: odstavec
+  de: |-
+    Item as man gessen hait, sall der, die dient, ieklichem broder sess s. zo presencien geven.
+  cs: |-
+    Item když se pojí, má ten, kdo slouží, dát každému bratrovi šest šilinků {s.} jako prezenční peníze {presencien}.
+- typ: nadpis
+  uroven: 3
+  de: 7. Warnunge.
+  cs: 7. Zaopatření {Warnunge}.[^1]
+- typ: odstavec
+  de: Wachs für verstorbene Brüder.
+  cs: Vosk pro zemřelé bratry.
+- typ: odstavec
+  de: |-
+    Vort so is verdragen: Sowanne einich verdient broder aflijvich wirt, so sullen die schrinmeister dem aflijvigen of sinen niesten senden seszien ℔ wais, wilche gelt man uis dem schrine nemen sall.
+  cs: |-
+    Dále je usneseno: kdykoli některý vysloužilý bratr {verdient broder} zemře, mají správci pokladnice zemřelému nebo jeho nejbližším poslat šestnáct liber vosku; ty peníze se mají vzít z pokladnice {schrine}.
+- typ: nadpis
+  uroven: 3
+  de: 8⁷. Dait der broider neit min sin sal dan 21ᵇ.
+  cs: 8⁷. Aby bratří nebylo méně než 21ᵇ.
+- typ: odstavec
+  de: Dienst f. fehlende Brüder. Entschädigung b. Überzahl.
+  cs: Služba za chybějící bratry. Náhrada při nadpočtu.
+- typ: odstavec
+  de: |-
+    Vort so hain wir verdragen up dat irste punte, inhaldende, dat unser broeder nu vortan niet me dan einindzwenzich sin en sall; ind want dan unser broeder up dese zijt niet me dan eichtzien en is, so sall gelichewail, der da dient, alzijt einindzwenzich dienen. Ind somanch der broeder min were, somenchwerf sall, der da dient, eilf m. in dat schrin legen vur was, koichen ind presencie. Ind desselvenglijchs, of der broeder me wurden dan einindzwenzich, want zo allen zwen jairen ein ingeit, ind der broeder
+  cs: |-
+    Dále jsme se usnesli k prvnímu bodu, který obsahuje, že našich bratří má být napříště nejvýše dvacet jedna: protože nás bratří je v tuto dobu jen osmnáct, má ten, kdo slouží, přesto vždy posloužit dvaceti jednomu. A o kolik bratří by bylo méně, tolikrát má ten, kdo slouží, vložit do pokladnice jedenáct marek za vosk, koláče a prezenční peníze. A stejně tak, kdyby bratří bylo více než dvacet jedna, protože každé dva roky jeden přistupuje, a bratří
+- typ: odstavec
+  de: a) Ueberschrift von Hand B. b) Die Ueberschriften von §§ 8—17 sind von Hand B.
+  cs: a) Nadpis rukou B. b) Nadpisy §§ 8–17 jsou psány rukou B.
+- typ: odstavec
+  de: ¹ Kehlbraten von Eber.
+  cs: ¹ Pečeně z kančího krku.
+- typ: odstavec
+  de: ² Kaneel, Zimmet.
+  cs: ² Kanela, skořice.
+- typ: odstavec
+  de: ³ Unbekannt.
+  cs: ³ Neznámé.
+- typ: odstavec
+  de: ⁴ Pfirsiche.
+  cs: ⁴ Broskve.
+- typ: odstavec
+  de: '⁵ 1487 statt: ind virzgen, hier: ind mallich sijnen veirzijch.'
+  cs: '⁵ Roku 1487 místo ind virzgen zde: ind mallich sijnen veirzijch [a každému jeho broskev].'
+- typ: odstavec
+  de: '⁶ 1487 fehlt: ind broit.'
+  cs: '⁶ Roku 1487 chybí: ind broit [a chléb].'
+- typ: odstavec
+  de: ⁷ Vgl. § 1.
+  cs: ⁷ Srov. § 1.
+poznamky:
+- n: 1
+  text: 'Warnunge – podle editorovy marginálie jde o dar vosku pozůstalým po zemřelém bratrovi; slovo patrně znamená „zaopatření, výbava“ (střhn. warnunge, k warnen = opatřit, vystrojit), srov. § 15 na s. 198.'
+

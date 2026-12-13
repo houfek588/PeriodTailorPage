@@ -1,0 +1,85 @@
+id: '177'
+list: '177'
+strana: recto
+sken: 184
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    corporali assecurando promittimus per presentes, quod nulli hominum, cuiuscumque condicionis fuerit atque status, infra annum integrum, qui in festo nativitatis b. Iohannis baptiste proxime venturo currere incipiet, nostram fraternitatem inter cubicula Coloniensia coniunctim vel divisim concedemus nec sibi eandem fraternitatem concedi aliqualiter consenciemus termino durante supradicto.
+  cs: |-
+    rukou ujišťujíce touto listinou slibujeme, že po celý rok, který začne běžet o nejbližším svátku Narození sv. Jana Křtitele, neudělíme nikomu z lidí, ať je jakéhokoli postavení a stavu, naše bratrstvo {fraternitatem} pod kolínskými kramy {cubicula}, ať společně, nebo jednotlivě, ani nesvolíme, aby mu bylo totéž bratrstvo po dobu výše řečené lhůty jakkoli uděleno.
+- typ: odstavec
+  de: |-
+    In cuius rei testimonium atque fidem sigilla nostrum . . Werneri Overstols scabini . . Richolfi de Mummersloch . . Iohannis Overstols de Windecgen et . . Mathie Scheve, quibus nos ceteri fratres et cives supradicti utimur et contenti sumus, quoad premissorum observanciam presentibus sunt appensa. Datum in crastino b. Viti martiris anno domini MCCC tricesimo quarto.
+  cs: |-
+    Na svědectví a stvrzení toho jsou k této listině přivěšeny pečeti nás, . . Wernera Overstolse, šepmistra {scabini}, . . Richolfa z Mummersloch, . . Iohanna Overstolse z Windecgen a . . Mathiase Scheva, jichž my ostatní výše řečení bratři a měšťané užíváme a s nimiž se spokojujeme, pokud jde o zachovávání výše uvedeného. Dáno nazítří po svátku sv. Víta mučedníka léta Páně MCCC třicátého čtvrtého.
+- typ: odstavec
+  de: In dem Regest, Mitteil. a. d. Stadtarchiv, S. 133, sind Datum und Nummer verdruckt. H. U. A. n. 1425ᵃ. G. B. Urschrift Pgm. 4 Löcher für Siegelschnüre.
+  cs: V regestu, Mitteil. a. d. Stadtarchiv, S. 133, jsou datum a číslo chybně vytištěny. H. U. A. n. 1425ᵃ. G. B. Originál, pergamen. 4 otvory pro pečetní šňůry.
+- typ: nadpis
+  uroven: 2
+  de: 397. 1334 Okt. 3. Die Meister der Gewandschneider zugleich mit den genannten Abgeordneten der Brüder erneuern mit Zustimmung sämtlicher Bruderschaftsangehöriger den Beschluss von 1261—69 (n. 390) betreffend den Verkauf auf Kredit¹. Sie verbieten ferner, Tücher ausserhalb der Gademen zum Verkauf zu bringen.
+  cs: 397. 3. října 1334. Mistři kupců se suknem spolu se jmenovanými zmocněnci bratří obnovují se souhlasem všech členů bratrstva usnesení z let 1261–1269 (č. 390) o prodeji na úvěr¹. Dále zakazují nabízet sukna k prodeji mimo kramy.
+- typ: odstavec
+  de: Die Einleitung entspricht bis auf die Personennamen der in n. 390.
+  cs: Úvod odpovídá až na osobní jména úvodu č. 390.
+- typ: odstavec
+  de: 'Namen der Meister:'
+  cs: 'Jména mistrů:'
+- typ: seznam
+  de:
+  - (1) Johain Krambyon.
+  - (2) Herman Kannus.
+  cs:
+  - (1) Johain Krambyon.
+  - (2) Herman Kannus.
+- typ: odstavec
+  de: 'Namen der bevollmächtigten Brüder:'
+  cs: 'Jména zmocněných bratří:'
+- typ: seznam
+  de:
+  - (1) heren Werneirs Overstols up Santkulen scheffens,
+  - (2) heren Richoilfs van Mummerslochs,
+  - (3) heren Johains Overstols van der Windecgen,
+  - (4) heren Werneyrs Panthaleoyns des ailden,
+  - (5) heren Mathijs Scheven des ailden,
+  - (6) Johains Florins,
+  - (7) Jacobs Hardevůst van den Boten genant,
+  - (8) Hermains van der Arken,
+  - (9) Johains vanme Gůldeme hoifde,
+  - (10) Tilmayns van Heinsberg,
+  - (11) Goiswins Mailboyden,
+  - (12) Johains Plocks,
+  - (13) Franken Loschairtz,
+  - (14) Hermans vanme Kessele,
+  - (15) Brůyns Stilkins,
+  - (16) Gerairtz Loschairts,
+  - (17) Henrich vanme Steirren,
+  - (18) Johans Incgebraynts,
+  - (19) Franken Stilkins,
+  cs:
+  - (1) pana Wernera Overstolse up Santkulen, šepmistra {scheffens},
+  - (2) pana Richolfa van Mummersloch,
+  - (3) pana Johanna Overstolse van der Windecgen,
+  - (4) pana Wernera Panthaleona staršího,
+  - (5) pana Mathiase Scheva staršího,
+  - (6) Johanna Florina,
+  - (7) Jacoba Hardevůsta, řečeného van den Boten,
+  - (8) Hermanna van der Arken,
+  - (9) Johanna vanme Gůldeme hoifde,
+  - (10) Tilmanna van Heinsberg,
+  - (11) Goiswina Mailboyda,
+  - (12) Johanna Plocka,
+  - (13) Franka Loschairta,
+  - (14) Hermanna vanme Kessele,
+  - (15) Brůyna Stilkina,
+  - (16) Gerarta Loschairta,
+  - (17) Henricha vanme Steirren,
+  - (18) Johanna Incgebraynta,
+  - (19) Franka Stilkina,
+- typ: odstavec
+  de: ¹ Der ältere Beschluss wird nicht citiert, aber fast buchstäblich gleichlautend wieder veröffentlicht. Die einzelnen Abweichungen sind bei n. 390 vermerkt.
+  cs: ¹ Starší usnesení se necituje, ale je znovu vyhlášeno téměř doslova ve stejném znění. Jednotlivé odchylky jsou zaznamenány u č. 390.

@@ -1,0 +1,60 @@
+id: '479'
+list: '479'
+strana: recto
+sken: 486
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: Tuitiensibus, qui sunt de offitio lanei operis, assignabit scultetus Tuiciensis; residuam vero medietatem recipient Colonienses, qui presunt offitio lanei operis.
+  cs: Deutzským, kteří náležejí k vlněnému řemeslu, deutzský šultys {scultetus}; zbývající polovinu pak obdrží Kolínští, kteří vlněnému řemeslu předsedají.
+- typ: odstavec
+  de: Prüfung des Werkes bei den Kölner Kommissionären der Deutzer.
+  cs: Prohlídka zboží u kolínských komisionářů deutzských [tkalců].
+- typ: odstavec
+  de: |-
+    6. Preterea sepius dicti Tuitienses apud domesticos¹ suos Colonienses, in quorum domibus pannos suos venditioni exposuerint, procurabunt et tales habebunt eosdem, quod sine contradictione et impedimento visitationemᵃ superius expressam in domibus suis fieri permittant et eandem cohertionem, quam Colonienses de offitio lanei operis in domo sua communi, in qua pannos vendunt, observant, in domibus suis servari sustineant. Si vero per locatores domuum Colonienses prenotata ordinatio impedimentum sustinuerit, nos archiepiscopus Coloniensis vel noster scultetus Tuitiensis homines Tuitienses sepe nominatos ad hoc compellemus, ut a talium locatorum Coloniensium domibus divertent et ad illorum Coloniensium domos se cum mercibus suis transferent, per quos hec ordinatio potiusᵇ promoveatur quam impediatur.
+  cs: |-
+    6. Dále se často řečení Deutzští postarají u svých kolínských hostitelů {domesticos}¹, v jejichž domech vystavují svá sukna na prodej, a budou je mít takové, aby bez odporu a překážky dovolili ve svých domech výše uvedenou prohlídkuᵃ a strpěli, aby se v jejich domech zachovával týž dozor, jaký zachovávají Kolínští vlněného řemesla ve svém společném domě, v němž prodávají sukna. Kdyby však kolínští pronajímatelé domů výše uvedenému nařízení překáželi, my, arcibiskup kolínský, nebo náš deutzský šultys přinutíme často jmenované deutzské lidi, aby se z domů takových kolínských pronajímatelů odstěhovali a se svým zbožím přešli do domů těch Kolínských, kteří budou toto nařízení spíšeᵇ podporovat než mařit.
+- typ: odstavec
+  de: Verfahren gegen ungehorsame Weber.
+  cs: Postup proti neposlušným tkalcům.
+- typ: odstavec
+  de: |-
+    7. Hoc adiecto, quod si quis de predictis Tuiciensibus contumax, opponens se premissis inventus fuerit, ante dicti cives Colonienses significabunt hoc sculteto Tuitiensi, cum eius copiam habere poterunt, qui expedite infra 15 dies iuxta quantitatem contumacie plenam de transgressore exhibebit iusticiam eisdem. Quod si non fecerit libere, apud magistros civium Colonienses de tali Tuitiensi contumace deponent querimoniam et dicti magistri Colonienses contra illum Tuitiensem tanquam contra concivem suum Coloniensem iuxta consuetudinem civitatis Coloniensis procedent.
+  cs: |-
+    7. S tímto dodatkem: bude-li někdo z řečených Deutzských shledán vzpurným a protivícím se výše uvedenému, výše řečení kolínští měšťané to oznámí deutzskému šultysovi, jakmile se k němu budou moci dostat, a ten jim do 15 dnů pohotově zjedná proti přestupníkovi plné právo podle míry jeho vzpurnosti. Jestliže to ochotně neučiní, podají na takového vzpurného Deutzského stížnost u kolínských purkmistrů {magistros civium} a řečení kolínští mistři budou proti tomu Deutzskému postupovat jako proti svému kolínskému spoluměšťanovi podle obyčeje města Kolína.
+- typ: odstavec
+  de: Et ut hec firma et inconvulsa permaneant, presentem cartulam sigilli nostri munimine duximus corroborandam.
+  cs: A aby to zůstalo pevné a neotřesené, rozhodli jsme se tento list stvrdit ochranou naší pečeti.
+- typ: odstavec
+  de: Acta sunt hec anno domini MCC XXIX kalendas aprilis 15.
+  cs: Stalo se roku Páně 1229 patnáctého dne před dubnovými kalendami.[^1]
+- typ: odstavec
+  de: H. U. A, n. 94. Urschr. Pgm. Das erzbischöfliche Siegel ist abgefallen, die Siegelschnur ist erhalten.
+  cs: H. U. A. n. 94. Originál, pergamen. Arcibiskupská pečeť odpadla, pečetní šňůra se zachovala.
+- typ: nadpis
+  uroven: 2
+  de: 732. 1278 März. Die viri discreti de foro Grecorum videlicet factores lanei panni nehmen das Haus Aachen und zwei anstossende Gademen für zusammen 24 Mark kölnischer Pfennige in Erbleihe.
+  cs: 732. Březen 1278. Viri discreti de foro Grecorum videlicet factores lanei panni [rozvážní muži z Řeckého trhu, totiž výrobci vlněného sukna] berou do dědičného nájmu dům Aachen a dva přilehlé krámy {Gademen}[^2] za celkem 24 marek kolínských peníků.
+- typ: odstavec
+  de: Gedruckt Quellen III SS. 123—124 zu 1277².
+  cs: Otištěno Quellen III SS. 123—124 k roku 1277².
+- typ: odstavec
+  de: a) Vorl. visititionem.
+  cs: a) Předloha visititionem.
+- typ: odstavec
+  de: b) Vorl. prootius (mit Abkürzungszeichen für pro).
+  cs: b) Předloha prootius (se zkratkovým znaménkem pro pro).
+- typ: odstavec
+  de: ¹ Später Wirte genannt.
+  cs: ¹ Později nazýváni Wirte [hostitelé].
+- typ: odstavec
+  de: ² Immerhin könnte die Urkunde auch 1277 zwischen dem 28. u. 31. März ausgestellt sein.
+  cs: ² Listina by ovšem mohla být vydána i v roce 1277 mezi 28. a 31. březnem.
+poznamky:
+- n: 1
+  text: '15. den před dubnovými kalendami = 18. března. Kolín počítal rok od Velikonoc, proto editor datuje listinu podle dnešního počtu k 18. březnu 1230.'
+- n: 2
+  text: 'Gadem (kolínsky gadem, gademe) – krám, malá prodejní nebo skladová komora, obvykle přistavěná k domu a pronajímaná řemeslníkům a obchodníkům.'

@@ -1,0 +1,21 @@
+id: '241'
+list: '241'
+strana: recto
+sken: 267
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    meisteren vurgeschriben in den rait komen unde eym scholtis und burgermeister zur zit by eren truwen unde eyde gloven alle punten, so vyl die meistere beroirt in dysem zedele, nach vermogen sunder argelist zu halden under eynre penen van 10 mr. nyt zu versumen.
+  cs: |-
+    výše psanými mistry {meisteren} přijít do rady {rait} a šultysovi {scholtis} a purkmistrovi {burgermeister} toho času slíbit na svou věrnost a přísahu {eyde}, že budou podle svých sil a bez lsti zachovávat všechny články {punten} této cedulky {zedele}, pokud se mistrů týkají; a to nezanedbat pod pokutou {penen} 10 marek {mr.}.
+- typ: odstavec
+  de: |-
+    Actum et datum ipsa die beati Gregorii anno etc. LXX secundum stilum treverensem.
+  cs: |-
+    Jednáno a dáno právě v den blahoslaveného Řehoře léta atd. [14]70 podle trevírského stylu.[^1]
+poznamky:
+- n: 1
+  text: 'Den sv. Řehoře je 12. března; rok 1470 podle trevírského stylu (rok začínal 25. března) odpovídá 12. březnu 1471, proto editor řád datuje rokem 1471. Na téže straně tisku dále následuje č. 7, řád pro vozky vinných sudů a vinné šroťáky (Urtzel-Führer und Schröder, 1473 a 1488), který do této edice není zařazen.'

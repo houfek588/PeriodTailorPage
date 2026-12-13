@@ -1,0 +1,56 @@
+id: '481'
+list: '481'
+strana: recto
+sken: 488
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: pannos suos laneos . . sibi . . uxoribus . . liberis suis . . familie sue ac . . servientibus ipsis in nopturis . . filatricibus lane . . cambiatricibus ac aliis . . laboratoribus suis quibuscumque pro sua remuneracione. Et hoc facient in domibus foro Grecorum et Oyrsbůrch antedictis.
+  cs: svá vlněná sukna pro sebe, své manželky, své děti, svou čeleď a pro ty, kdo jim slouží při čištění sukna od uzlíků {in nopturis}, pro přadleny vlny, česačky {cambiatricibus}[^1] a jiné své dělníky jakéhokoli druhu jako jejich odměnu. A budou to dělat ve výše řečených domech na Řeckém trhu a v Oyrsbůrchu.
+- typ: odstavec
+  de: Erlaubnis, gegen Wareneintausch Gewand zu schneiden.
+  cs: Povolení prodávat sukno na střih výměnou za zboží.
+- typ: odstavec
+  de: 2. Insuper incidere poterunt pannos suos laneos pro quibuscumque mercaturis baratrie, quod vulgariter barteringe appellatur.
+  cs: 2. Kromě toho mohou svá vlněná sukna prodávat na střih {incidere} za jakékoli zboží směnou {baratrie}, čemuž se lidově říká barteringe.
+- typ: odstavec
+  de: Erlaubnis, zufällig überschüssige Tuchstücke zu verkaufen.
+  cs: Povolení prodávat náhodou přebývající kusy sukna.
+- typ: odstavec
+  de: 3. Et si sine preconceptu, subtilitateᵃ, fraude seu dolo aliquibus in talibus incisionibus alique specie pannorum eis superflue remanserint, illas pro pecunia vendere poterunt vel eas incidere sibi . . uxoribus suis . . familie sue ac aliis eis servientibus eo modo, quo superius est expressum.
+  cs: 3. A jestliže některým z nich při takovém stříhání bez předchozího úmyslu, chytračeníᵃ, podvodu nebo lsti zbudou nějaké kusy sukna navíc, mohou je prodat za peníze nebo je nastříhat pro sebe, své manželky, svou čeleď a jiné, kdo jim slouží, způsobem výše vyjádřeným.
+- typ: odstavec
+  de: Mehrere, die ein ganzes Tuch kaufen, dürfen es in den Weberkaufhäusern zerschneiden.
+  cs: Více kupců, kteří koupí celé sukno, je smějí rozstříhat v prodejních domech tkalců.
+- typ: odstavec
+  de: 4. Si etiam duo, tres vel quatuor unum pannum erga eos emerint, illi talem pannum inter se incidere poterunt in domibus foro Grecorum et Oyrsbůrch prenotatis sitis inter domum, in qua lineus pannus venditur, et callem vocatam Veren-Eykin-soy, in quibus stare et pannos suos laneos vendere sunt consueti.
+  cs: 4. Také jestliže dva, tři nebo čtyři koupí od nich jedno sukno, mohou si je mezi sebou rozstříhat v domech na výše uvedeném Řeckém trhu a v Oyrsbůrchu, které leží mezi domem, v němž se prodává lněné plátno, a uličkou zvanou Veren-Eykin-soy a v nichž [tkalci] obvykle stávají a prodávají svá vlněná sukna.
+- typ: odstavec
+  de: In cuius rei testimonium sigillum maius civitatis Coloniensis presentibus est appensum. Datum sabbato post festum circumcisionis domini anno eiusdem millesimo trecentesimo vicesimo sexto.
+  cs: Na svědectví toho je k této listině přivěšena velká pečeť města Kolína. Dáno v sobotu po svátku Obřezání Páně léta téhož [Pána] tisícího třístého dvacátého šestého.
+- typ: odstavec
+  de: H. U. A. n. 1166 Pgm. Offenbar Abschrift, da keine Siegelspur vorhanden. Sie hat, wie Nagelspuren zeigen, als Plakat gedient. Mehrere Löcher, durch Mäusefrass entstanden.
+  cs: H. U. A. n. 1166, pergamen. Zřejmě opis, protože chybí jakákoli stopa po pečeti. Jak ukazují stopy po hřebících, sloužil jako vyhláška. Několik děr způsobených okusem myší.
+- typ: nadpis
+  uroven: 2
+  de: 735. 1332 April 14. Die Amtleute der Richerzeche erteilen den Meistern und Brüdern der Bruderschaft von dem Wollenamte vom Griechenmarkt und von Oversburg das Recht, ihr Tuch, Garn oder Wolle ohne Entschädigung zurückzufordern, falls es von Personen, denen sie es zur Bearbeitung übergeben haben, verpfändet worden istᵇ.
+  cs: 735. 14. dubna 1332. Úředníci Richerzeche udělují mistrům a bratřím bratrstva {Bruderschaft} cechu tkalců vlny z Řeckého trhu a z Oversburgu právo požadovat bez náhrady zpět své sukno, přízi nebo vlnu, pokud je zastavily osoby, jimž je dali ke zpracováníᵇ.
+- typ: odstavec
+  de: In name der heylger driveldich[e]it amen!
+  cs: Ve jménu svaté Trojice, amen!
+- typ: odstavec
+  de: |-
+    Wir amptlůde up der bůrger hůys van der rigerzeichgeide burgere zů Kolne | doin kůnt alle dengienen, die dy[e]sen brief sient of horent lesin, dat wir anegesien hain deynst inde vrůntschaf, die | uns allewege bewijst haint die eirsame lude die meistere inde brůdere der broderschaf van deme wůllenampte | vanme Kreichmarte inde van Orsbůrch unse samenebůrgere. Inde hain wir in geůrloft, want ir ampt is manichveldig, inde sij ire doich, ir garn inde ire wolle důcke mislichen geven moissen, [a]s dat zů bereyden inde ze machgin zo nůtze inde zů urbůre irs ampts, dat, of aichtermailtz eynch ro doich, wolle inde garn, dat sij usgegevin
+  cs: |-
+    My, úředníci {amptlůde} Richerzeche v měšťanském domě, měšťané v Kolíně, oznamujeme všem, kdo tento list uvidí nebo uslyší číst, že jsme vzali v úvahu služby a přátelství, které nám vždy prokazovali ctihodní lidé, mistři a bratři bratrstva {broderschaf} cechu tkalců vlny {wůllenampte} z Řeckého trhu a z Orsbůrchu, naši spoluměšťané. A povolili jsme jim – protože jejich řemeslo je rozmanité a oni musejí své sukno, svou přízi a vlnu často dávat různým lidem, aby je upravili a zhotovili k užitku a prospěchu jejich řemesla –, že kdyby někdy nějaké surové sukno {ro doich}, vlnu nebo přízi, které vydali
+- typ: odstavec
+  de: 'a) Vorlage: sublitate.'
+  cs: 'a) Předloha: sublitate.'
+- typ: odstavec
+  de: 'b) Auf der Rückseite von Hand des 15. Jahrhunderts: wollenampt.'
+  cs: 'b) Na rubu rukou 15. století: wollenampt.'
+poznamky:
+- n: 1
+  text: 'Noptura (od noppen) – čištění utkaného sukna od uzlíků a nečistot (noppování); cambiatrix je nejisté, snad česačka vlny (srov. kemben, kämmen = česat).'

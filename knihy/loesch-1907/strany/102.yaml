@@ -1,0 +1,40 @@
+id: '102'
+list: '102'
+strana: verso
+sken: 109
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: dem onsme herren, de uns zu eime oivermeister gegeven isᵃ, want wir uns anders niet darbij generen en kunden ind moisten verderflichen darumb werden.
+  cs: našeho pána, který nám byl dán za vrchního mistra {oivermeister}ᵃ, neboť jinak bychom se tím nemohli uživit a museli bychom proto přijít na mizinu.
+- typ: odstavec
+  de: Lohnarbeit für Kölner Einwohner.
+  cs: Zakázková práce pro kolínské obyvatele.
+- typ: odstavec
+  de: |-
+    4. Vort sowat wir onsen herren, burgeren ind ingesessenen luden zů Coelne wirken soilen, dat wir dat doen moigen mallich na sime willen, up die vurs. breide zů besiegelen ind ouch zů besien, umbdat mallich bewart werdeᵇ.
+  cs: |-
+    4. Dále cokoli máme tkát našim pánům, měšťanům a usedlým lidem v Kolíně, abychom to směli dělat každému podle jeho vůle, s tím, že se to podle výše řečené šíře zapečetí {besiegelen} a také ohledá, aby byl každý chráněnᵇ.
+- typ: odstavec
+  de: Anfertigung von Marktwaren.
+  cs: Výroba zboží na trh.
+- typ: odstavec
+  de: 5. Vort van martwerke moigen wirᶜ breider ind swairre machen ind darumb geine boisse gelden, mer niet zu verergeren, dan vurs. is.
+  cs: 5. Dále zboží na trh {martwerke} smímeᶜ dělat širší a těžší a nemusíme za to platit žádnou pokutu, ne však horší, než je výše řečeno.
+- typ: odstavec
+  de: Z 54. Gleichzeitige Abschrift auf einem Papierblatt, das anscheinend aus einem Briefbuche ausgerissen ist. Auf der Rückseite 2 Briefe, von deren erstem der Anfang fehlt.
+  cs: Z 54. Současný opis na papírovém listu, který byl zřejmě vytržen z knihy odeslaných listů (Briefbuch). Na rubu 2 listy, z nichž prvnímu chybí začátek.
+- typ: odstavec
+  de: a) is über durchstrichenem was.
+  cs: a) is nad přeškrtnutým was.
+- typ: odstavec
+  de: |-
+    b) Kanzleizusatz: ind dat niet van in laissen zo komen, der overmeister, van unsen herren in gegeven, hei en have dat besien up die vurs. boesse of up ire gezauwen (Vorl.: gezau).
+  cs: |-
+    b) Kancelářský dodatek: ind dat niet van in laissen zo komen, der overmeister, van unsen herren in gegeven, hei en have dat besien up die vurs. boesse of up ire gezauwen [a nevydat to z ruky, dokud to vrchní mistr, kterého jim dali naši páni, neohledá, pod výše řečenou pokutou nebo pod ztrátou jejich stavů] (předloha: gezau).
+- typ: odstavec
+  de: 'c) moigen wir steht über durchstrichenem: mach mallich.'
+  cs: 'c) moigen wir stojí nad přeškrtnutým: mach mallich.'
+poznamky: []

@@ -1,0 +1,112 @@
+id: '176'
+list: '176'
+strana: verso
+sken: 183
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    waitmengere mit deme eirstme geboyde van deme gewande genůych důyn, ove antwer hey hait syne broderschaf verloren inde man sal in verkundegen under den gedemen.
+  cs: |-
+    kupci se suknem {waitmengere} za to sukno {gewande} na první předvolání učinit zadost, jinak ztratil své bratrstvo {broderschaf} a má se to o něm vyhlásit pod kramy {gedemen}.
+- typ: odstavec
+  de: Nicht durch Nichtbrüder um Bussenerlass zu bitten.
+  cs: Nežádat o prominutí pokuty prostřednictvím nečlenů bratrstva.
+- typ: odstavec
+  de: |-
+    9. Ever so hayn wir gesat: Soweilchᵃ schroder ove schorre ove knape, de brůchge hait gedayn inde bůyswortich is, eynchen anderen man bůszen unser broderschaf breichge, inde be(i)de mit eme ove bůszen in, ze gayne an uns ove an sy, ze bidden ove noitbeyde ze důne, vůr de bůsze ze laiszene, de gilt 2 m. ze bůszen, inde alsdicke als hey't deit, inde des neit ze laiszene; der bůszen sal uns 2 d. inde den schroderen 1 d. ervallen ze gevene.
+  cs: |-
+    9. Dále jsme ustanovili: Kterýkoliᵃ krejčí {schroder} nebo postřihač {schorre} nebo pacholek {knape}, který se dopustil přečinu {brůchge} a propadl pokutě, by přivedl někoho jiného mimo naše bratrstvo a požádal ho, aby s ním nebo bez něho šel k nám nebo k nim [krejčím] prosit nebo naléhavě žádat o prominutí pokuty {bůsze}, zaplatí 2 marky {m.} pokuty, a to kolikrát by tak učinil, a bez prominutí; z této pokuty mají připadnout 2 d. nám a 1 d. krejčím[^1].
+- typ: odstavec
+  de: Unbesiegelter Pergamentstreifen. H. U. A., noch nicht numerirt (aus dem Fahneschen Nachlass).
+  cs: Nezpečetěný pergamenový proužek. H. U. A., dosud nečíslováno (z Fahneovy pozůstalosti).
+- typ: nadpis
+  uroven: 2
+  de: 396. 1334 Juni 16. Die genannten verdienten Brüder der Bruderschaft der Gewandschneider beschliessen, ein Jahr lang keine neuen Brüder aufzunehmen.
+  cs: 396. 16. června 1334. Jmenovaní vysloužilí bratři bratrstva kupců se suknem se usnášejí, že po jeden rok nepřijmou žádné nové bratry.
+- typ: odstavec
+  de: 'Universis presentes literas visuris et audituris nos:'
+  cs: 'Všem, kdo tuto listinu uvidí a uslyší, [oznamujeme] my:'
+- typ: seznam
+  de:
+  - (1) Wernerus Overstols up Santkůlen scabinus,
+  - (2) Richolfus de Mummersloch,
+  - (3) Iohannes Overstolts, |
+  - (4) Iohannes de s. Egidio,
+  - (5) Gobelinus Gyso,
+  - (6) Wernerus Panthaleonis senior,
+  - (7) Mathias Scheyve senior,
+  - (8) Cristianus in Walingassin,
+  - (9) Iohannes | Florin,
+  - (10) Iacobus Hardevůst de Boten,
+  - (11) Iohannes de Aureo capite,
+  - (12) Hermannus de Arca,
+  - (13) Hermannus de Mummersloch,
+  - (14) Tilmannus de | Heynsberg,
+  - (15) Goiswinus Mailboyde,
+  - (16) Iohannes Ploc,
+  - (17) Hermannus de Caldario,
+  - (18) Franco Loschart,
+  - (19) Bruno Stilkin,
+  - (20) Gerardus Loschart,
+  - (21) Henricus de Stella,
+  - (22) Iohannes Ingebrandi,
+  - (23) Franko Stilkin,
+  - (24) Gobelinus de Merzenich,
+  - (25) Wernerus Panthaleonis iunior,
+  - (26) Henricus Stilkin,
+  - (27) Gobelinus Florin,
+  - (28) Iacobus Kiver,
+  - (29) Paulus Scheve,
+  - (30) Mathias Scheve eius frater,
+  - (31) Iohannes Crambion et
+  - (32) Hermannus Cannusᵇ
+  cs:
+  - (1) Wernerus Overstols up Santkůlen, šepmistr {scabinus},
+  - (2) Richolfus z Mummersloch,
+  - (3) Iohannes Overstolts,
+  - (4) Iohannes od sv. Egidia,
+  - (5) Gobelinus Gyso,
+  - (6) Wernerus Panthaleonis starší,
+  - (7) Mathias Scheyve starší,
+  - (8) Cristianus ve Walingasse,
+  - (9) Iohannes Florin,
+  - (10) Iacobus Hardevůst z Botenu,
+  - (11) Iohannes de Aureo capite,
+  - (12) Hermannus de Arca,
+  - (13) Hermannus z Mummersloch,
+  - (14) Tilmannus z Heynsbergu,
+  - (15) Goiswinus Mailboyde,
+  - (16) Iohannes Ploc,
+  - (17) Hermannus de Caldario,
+  - (18) Franco Loschart,
+  - (19) Bruno Stilkin,
+  - (20) Gerardus Loschart,
+  - (21) Henricus de Stella,
+  - (22) Iohannes Ingebrandi,
+  - (23) Franko Stilkin,
+  - (24) Gobelinus z Merzenichu,
+  - (25) Wernerus Panthaleonis mladší,
+  - (26) Henricus Stilkin,
+  - (27) Gobelinus Florin,
+  - (28) Iacobus Kiver,
+  - (29) Paulus Scheve,
+  - (30) Mathias Scheve, jeho bratr,
+  - (31) Iohannes Crambion a
+  - (32) Hermannus Cannusᵇ,
+- typ: odstavec
+  de: |-
+    cives Colonienses fratres deserviti inter cubicula pannicidarum Coloniensium notum facimus publice protestando, quod nostra ac omnium confratrum nostrorum inter cubicula utilitate in hoc diligencius perpensata et profectu de communi nostro consensu et ratihabicione ordinavimus insimul et statuimus infrascripta per nos firmiter observari: ita videlicet, quod promisimus et fide prestita
+  cs: |-
+    měšťané kolínští, vysloužilí bratři pod kramy {cubicula} kolínských kupců se suknem {pannicidarum}, oznamujeme a veřejně prohlašujeme, že jsme po pečlivém uvážení užitku a prospěchu našeho i všech našich spolubratří pod kramy se společným souhlasem a schválením spolu nařídili a ustanovili, abychom pevně zachovávali, co je níže psáno: totiž že jsme slíbili a věrou danou
+- typ: odstavec
+  de: a) Hinter So ist wael durchgestrichen.
+  cs: a) Za So je přeškrtnuto wael.
+- typ: odstavec
+  de: b) Vor den einzelnen Namen stehen in der Regel 2 Reverenzpunkte.
+  cs: b) Před jednotlivými jmény stojí zpravidla 2 tečky na znamení úcty.
+poznamky:
+- n: 1
+  text: Údaj „2 d. … 1 d.“ ponechán podle tisku; editor zkratku nevykládá. Při pokutě 2 marky jde patrně o podíly (d. = deil, díl; tedy 2 díly nám, 1 díl krejčím), nikoli o peníky.

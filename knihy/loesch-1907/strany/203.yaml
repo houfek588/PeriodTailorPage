@@ -1,0 +1,75 @@
+id: '203'
+list: '203'
+strana: recto
+sken: 210
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Verbot, m. Indigo gefärbtes Tuch zu verkaufen.
+  cs: Zákaz prodávat sukno barvené indigem.
+- typ: odstavec
+  de: |-
+    12. Item want die doicher, die mit der quader farven genant de duiwelsfarve gewerft werdent, niet koufmansgoit en sint, soe verbietent unse heren up die hoeste boisse ind up verboeronge der doicher, dat niemant, hei si, wer hei si, sulche doecher, mit der duiwelsfarven gewervet, up der hallen noch binnen ire stat veil en haeven noch en verkoufen. Wer dairweder dede, der sall die doecher verbuirt und verloeren hain und dairzo eichtzein m. zo boissen gelden. Und hervur sall der hallmeister und der stricher bi iren eiden einen iederman warnen, dat hei ungeschediget und unbedrogen blive.
+  cs: |-
+    12. Rovněž, protože sukna {doicher}, která jsou barvena tou zlou barvou {quader farven}, zvanou ďábelská barva {duiwelsfarve}, nejsou poctivým kupeckým zbožím, zakazují naši páni pod nejvyšší pokutou a pod propadnutím suken, aby kdokoli, ať je to kdo chce, taková sukna, barvená ďábelskou barvou, vystavoval k prodeji nebo prodával na hale nebo v jejich městě. Kdo by proti tomu jednal, ten má sukna propadnout a ztratit a k tomu zaplatit osmnáct marek {m.} pokuty. A správce haly {hallmeister} a měřič {stricher} mají proto na svou přísahu každého [před tím] varovat, aby nebyl poškozen ani podveden.[^1]
+- typ: odstavec
+  de: Kommissionären verboten, eignes Gut zu verkaufen.
+  cs: Komisionářům se zakazuje prodávat vlastní zboží.
+- typ: odstavec
+  de: |-
+    13¹. Vort so en sall gein wirt geinrekunne goit veile haeven in deme koufhuise unden noch oeven, dat sin si, it en si siner geste. Sower herweder deit, der gilt 18 m. zo boessen, asducke hei dat deit.
+  cs: |-
+    13¹. Dále žádný hostinský {wirt} nemá v kupeckém domě {koufhuise} dole ani nahoře vystavovat k prodeji žádné zboží, které by bylo jeho, leda by patřilo jeho hostům. Kdo by proti tomu jednal, zaplatí pokaždé, když to udělá, 18 marek pokuty.[^2]
+- typ: odstavec
+  de: Handelsbeschränkung für Kommissionäre.
+  cs: Omezení obchodu pro komisionáře.
+- typ: odstavec
+  de: |-
+    14². Vort so en sall gein wirt koufman sin einichs guetz, des sine geste koufluede sint, it si mit gelden of mit verkoufen noch ouch geselschaft mit in daevan haven binnen noch buissen Coelne. Asducke einich wirt dairweder dede of iemans van sinen wegen, so sall hei zo boissen vunfzich m. gelden; wilche boesse half den pechteren zerzijt und die ander helfte half up die rentkamer und einerhalf den richteren zerzit up der hallen ervallen sall. Und weir't saiche, dat die richtere und pechtere zerzit an iemant des verduichten, nae deme moegen si senden ind sinen eit daevan nemen.
+  cs: |-
+    14². Dále žádný hostinský nemá kupčit s žádným zbožím, s nímž kupčí jeho hosté, ať kupováním, nebo prodáváním, a nemá s nimi v tom mít ani společenství, v Kolíně ani mimo něj. Kolikrát by některý hostinský nebo někdo jeho jménem proti tomu jednal, zaplatí padesát marek pokuty; ta pokuta má připadnout napůl tehdejším nájemcům {pechteren} a druhá polovina napůl rentovní komoře {rentkamer} a napůl tehdejším rychtářům {richteren} na hale. A kdyby rychtáři a nájemci někoho z toho podezírali, smějí pro něj poslat a vzít od něho o tom přísahu.[^3]
+- typ: odstavec
+  de: Anständiges Betragen auf der Halle.
+  cs: Slušné chování na hale.
+- typ: odstavec
+  de: |-
+    15³. Vort so en sall niemant den anderen up der hallen beheischen legen noch swigen noch horenson schelden noch doebelen umb gelt noch unhoesch sin mit dem live. Sower dat deit, gilt zwae m. zo boissen und zwei veirdel wins den gesellen up der hallen; ind sall dairzo dem huise und deme wedersache besseren. Ouch sower einen ungewoenlichen eit sweirtᵃ, der gilt den gesellen zwei weirdel wins zo boessen. Und sower ein metz zoege up den anderen of mit einre fuist sloege, der gilt vunf m. zo boessen und sall dairzo besseronge (doin), as vurs. steit. Und desgelichen van allen ungewonlichen sachen.
+  cs: |-
+    15³. Dále nikdo nemá na hale druhého nařknout ze lži {beheischen legen} ani mu poroučet mlčet, ani mu nadávat „kurvy syn“, ani hrát v kostky o peníze, ani se k němu tělesně chovat hrubě. Kdo to udělá, zaplatí dvě marky pokuty a dvě čtvrtky {veirdel} vína společníkům na hale; a k tomu má dát nápravu domu i protivníkovi. Také kdo by se nepřístojně zaklínalᵃ, zaplatí společníkům pokutou dvě čtvrtky vína. A kdo by na druhého tasil nůž nebo ho udeřil pěstí, zaplatí pět marek pokuty a k tomu má (dát) nápravu, jak výše řečeno. A stejně tak u všech nepřístojných věcí.[^4]
+- typ: odstavec
+  de: 3 Gerichtstage wöchentlich.
+  cs: 3 soudní dny týdně.
+- typ: odstavec
+  de: |-
+    16⁴. Vort were saiche, dat einich gast of koufman sich beclaigde van einicher schoult of gebreche des gewandes up der hallen, so sint dri dinkliche daege in der wechen, dat ist mit namen dinstag, donrestag und saiterstag. Dar hant unse herren v. r. zwene richtere bi geschickt, der si einen zo halven jairen dairzo keisen und schicken soellen, die up die vurs. dri daege in der wechen, sowanne dat it werkdaige ist, allwege zo wesperzit
+  cs: |-
+    16⁴. Dále, kdyby se nějaký host nebo kupec stěžoval kvůli nějakému dluhu nebo vadě sukna na hale, jsou v týdnu tři soudní dny {dinkliche daege}, totiž úterý, čtvrtek a sobota. K tomu naši páni z rady {v. r.} ustanovili dva rychtáře, z nichž mají každého půl roku jednoho zvolit a ustanovit, a ti [mají] ve výše řečené tři dny v týdnu, kdykoli je pracovní den, vždy v době nešpor
+- typ: odstavec
+  de: a) Vorl. sweidt.
+  cs: a) Předloha má sweidt.
+- typ: odstavec
+  de: ¹ Vgl. Stein II n 51 I § 5.
+  cs: ¹ Srov. Stein II č. 51 I § 5.
+- typ: odstavec
+  de: ² Vgl. ebd. § 9.
+  cs: ² Srov. tamtéž § 9.
+- typ: odstavec
+  de: ³ Vgl. ebd. § 11.
+  cs: ³ Srov. tamtéž § 11.
+- typ: odstavec
+  de: ⁴ Vgl. Stein II n. 82 XXI § 17.
+  cs: ⁴ Srov. Stein II č. 82 XXI § 17.
+poznamky:
+- n: 1
+  text: |-
+    „Quade farve“ (zlá barva), lidově „ďábelská barva“, je podle editorovy marginálie indigo; barvení indigem bylo v 15. století v Porýní zakazováno ve prospěch domácího borytu (Waid) jako údajně nestálé a šidné. Zákaz platí pro halu i „ire stat“ (jejich, tj. pánů, město).
+- n: 2
+  text: |-
+    Hostinský (wirt) zde znamená hostitele, u něhož bydleli cizí kupci a který jejich zboží prodával v komisi; editor ho v marginálii nazývá komisionářem.
+- n: 3
+  text: |-
+    Nájemci (pechtere) jsou zřejmě pachtýři výnosů haly (poplatků a akcízy); rentovní komora (rentkamer) je městská pokladna.
+- n: 4
+  text: |-
+    Výraz „beheischen legen noch swigen“ chápeme jako „nařknout ze lži nebo poroučet mlčet“ (heischen = nazývat, legen = lhát, swigen = mlčet); výklad není zcela jistý. „Horenson“ je nadávka „kurvy syn“, „doebelen“ hra v kostky. Čtvrtka (veirdel) je dutá míra vína. „Gesellen up der hallen“ jsou zřejmě společníci, tj. ostatní kupci a personál na hale.

@@ -1,0 +1,106 @@
+id: '371'
+list: '371'
+strana: recto
+sken: 378
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Beleidigung der umgehenden Ratsherrn und Meister.
+  cs: |-
+    Urážka obcházejících radních a mistrů.
+- typ: odstavec
+  de: |-
+    5. Item of einich man of wijf, die hiemit bevonden wurden, unsen herren v. r. of den meisteren des amptz herumb einche straifonge dede mit worden of mit werken, der of die soilen einen maint in eime der steide turne lijgen.
+  cs: |-
+    5. Také kdyby nějaký muž nebo žena, kteří by při tom byli přistiženi, našim pánům z rady nebo mistrům cechu {amptz} proto nějak spílali slovy nebo činy, ten nebo ta mají měsíc ležet v některé z městských věží.
+- typ: odstavec
+  de: |-
+    Niemand darf auf mehr als 3 Webstühlen Lohnweber beschäftigen. Erläuterung¹.
+  cs: |-
+    Nikdo nesmí zaměstnávat námezdní tkalce na více než 3 stavech. Výklad¹.
+- typ: odstavec
+  de: |-
+    6. Item sower van unsen burgeren of burgersen sardoich umb loin wilt doin wirken, die mach mit drijn gezauwen doin wirken ind niet me. Dat is also zo verstain, die drij gezauwen zo haven in eime huis of an drijn enden in ieklichem ende eine gezauwe. Mer woinden eine alderen als vader ind moider mit iren kinderen soine of doichter in eime huise, die en soilen, diewijle sij also bijeinanderen weren, samen niet me haven dan drij gezauwen; mer wanne sij vaneinanderen gescheiden weren, so moigen sij mallich drij gezauwen haven in der maissen, wie vurs. steit. Ind sower anders herweder dede mit eincher lijst oder behendicheit, so sall man mit den sardoichsdoichen, die sij also machden, doin gelijch mit den doichen, die man gereckt vindt.
+  cs: |-
+    6. Také kdo z našich měšťanů nebo měšťanek chce dávat tkát barchet {sardoich} za mzdu, smí dávat tkát na třech stavech {gezauwen} a ne víc. Tomu je třeba rozumět tak, že ty tři stavy smí mít v jednom domě, nebo na třech místech, na každém místě jeden stav. Bydlí-li však rodiče, totiž otec a matka, se svými dětmi, syny nebo dcerami, v jednom domě, nesmějí mít, dokud jsou takto pohromadě, dohromady víc než tři stavy; když se však od sebe oddělí, smí mít každý z nich tři stavy tak, jak je výše řečeno. A kdo by proti tomu jednal nějakou lstí nebo úskokem, s kusy barchetu {sardoichsdoichen}, které by takto udělal, se má naložit stejně jako s kusy, které se najdou natahované.
+- typ: odstavec
+  de: |-
+    Verbot des Lohnwebens für Auswärtige und Geistlichkeit².
+  cs: |-
+    Zákaz tkaní za mzdu pro cizí a pro duchovenstvo².
+- typ: odstavec
+  de: |-
+    7. Item sowilch meister ind broider einchen luden worte vrauwen ader mannen, die unsen herren niet en sessen zo geboide of verboide, der of die soilen ire ampte verloiren hain, asducke ind mainchwerf man des gewar wurde; dat man doch wederwinnen mach, as vurs. steit.
+  cs: |-
+    7. Také který mistr a bratr {broider} by pracoval pro nějaké lidi, ženy nebo muže, kteří nepodléhají příkazům a zákazům našich pánů, ten nebo ta ztratí svůj cech, kdykoli a kolikrát by se na to přišlo; ten však lze znovu získat, jak je výše řečeno.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    V. Ratsverordnung.
+  cs: |-
+    V. Nařízení rady.
+- typ: odstavec
+  de: |-
+    Verbot neuer Webstühle in den Immunitäten³.
+  cs: |-
+    Zákaz nových stavů v imunitách³.
+- typ: odstavec
+  de: |-
+    1. In den irste dat man geine gezauwen setzen noch wirken en sall up vrijheiden of anderen steiden, dae sij unsen herren niet zo geboide noch verboide en sitzent; doch uisgescheiden diegene, den unse herren des vur deser zijt gegont haint.
+  cs: |-
+    1. Zaprvé, že se nemají stavět stavy ani se na nich pracovat ve svobodách {vrijheiden}[^1] nebo na jiných místech, kde [lidé] nepodléhají příkazům ani zákazům našich pánů; vyjma však ty, jimž to naši páni již před touto dobou povolili.
+- typ: odstavec
+  de: |-
+    Güte des Garns.
+  cs: |-
+    Jakost příze.
+- typ: odstavec
+  de: |-
+    2. Item en sall man geine sardoicher van nu vortan wirken noch machen van wreeken⁴, henfen noch roen garne. Ind sowae man der einchen bevonde, die doicher sall man durch die lengde van eime ende zom anderen uisrijssenᵃ.
+  cs: |-
+    2. Také se nadále nemají tkát ani dělat žádné barchety ze zkažené⁴, konopné ani surové příze {garne}. A kdekoli by se nějaké takové našly, mají se ty kusy podélně roztrhnout od jednoho konce k druhémuᵃ.
+- typ: odstavec
+  de: |-
+    Abschaffung der niedrigsten Qualitätsklasse⁵.
+  cs: |-
+    Zrušení nejnižší jakostní třídy⁵.
+- typ: odstavec
+  de: |-
+    3. Item unse herren v. r. haint verdraigen, dat man van nu vortan die sardoichere mit einre croenen nietme zeichenen en sall, die man doch vur mit einre kronen zo zeichenen plach. Ind wat niet zweier croenen wert en is, dat sall man straifen; dat is also zo verstain, dat man die zo zwen of zo drijn of zo vier stucken snijden sall doch na redelicher achtongen dergenre, van unser herren ind ouch des amptz weigen darbij geschickt. Ind sowat doiche die arger weren dan die doiche, die man mit einre croenen plach zo zeichenen, die sall man rijssen van eime ende zome anderen, inmaissen dat vur erclert steit.
+  cs: |-
+    3. Také se naši páni z rady usnesli, že se barchety {sardoichere} nadále nemají značit jednou korunou {croenen}, ačkoli se dříve jednou korunou značit bývaly. A co nestojí za dvě koruny, má se trestat; tomu je třeba rozumět tak, že se to má rozstřihnout na dva, tři nebo čtyři díly, avšak podle rozumného uvážení těch, kdo jsou k tomu vysláni za naše pány i za cech. A které kusy látky by byly horší než kusy, které se bývaly značit jednou korunou, ty se mají roztrhnout od jednoho konce k druhému, tak jak je výše vyloženo.
+- typ: odstavec
+  de: |-
+    a) Zusatz von anderer Hand des 15. Jahrhd.: und die stucker umb goetz willen geven.
+  cs: |-
+    a) Dodatek jinou rukou 15. století: und die stucker umb goetz willen geven [a díly dát pro Boha (tj. chudým)].
+- typ: odstavec
+  de: |-
+    ¹ Die Arbeitgeber sind Kaufleute, nicht Weber. Vgl. n. 54 § 19.
+  cs: |-
+    ¹ Zaměstnavateli jsou tu kupci, nikoli tkalci. Srov. č. 54 § 19.
+- typ: odstavec
+  de: |-
+    ² Diese beiden Klassen dürften hier gemeint sein.
+  cs: |-
+    ² Míněny tu asi jsou tyto dvě skupiny.
+- typ: odstavec
+  de: |-
+    ³ Vgl. n. 555 III (baumwollene Kopftücher [ranzen] zugelassen).
+  cs: |-
+    ³ Srov. č. 555 III (bavlněné šátky [ranzen] povoleny).
+- typ: odstavec
+  de: |-
+    ⁴ Verdorben.
+  cs: |-
+    ⁴ Zkažený.
+- typ: odstavec
+  de: |-
+    ⁵ Vgl. I § 3 und n. 582 §§ 3 u. 4.
+  cs: |-
+    ⁵ Srov. I § 3 a č. 582 §§ 3 a 4.
+poznamky:
+- n: 1
+  text: „Vrijheiden“ (svobody, imunity) – v Kolíně okrsky kolem kostelů, klášterů a kapitul vyňaté z pravomoci městské rady; řemeslníci v nich pracovali mimo cechovní kontrolu, proto rada zakazuje zřizovat v nich nové tkalcovské stavy.

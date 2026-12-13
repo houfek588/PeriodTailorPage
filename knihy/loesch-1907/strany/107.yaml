@@ -1,0 +1,71 @@
+id: '107'
+list: '107'
+strana: recto
+sken: 114
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    haven sulde; ind er obgenante Johan Mertins dargegen meinte, sine verhanterong des verfens weder iren amptzbrief oeverall niet sin seulde, ind hei ouch mit geinem weide en vervede:
+  cs: |-
+    živit; a výše jmenovaný Johan Mertins naproti tomu mínil, že jeho provozování barvení není vůbec proti jejich cechovní listině {amptzbrief} a že také nebarví žádným borytem {weide}:
+- typ: odstavec
+  de: |-
+    So haint unse herren v. r. vast vil gespreichs vur ind nae darup gehat, ouch der blaeverfer amptbrief offentlich in irer raitzkameren darup in biwesen der frunde ind geschickden herren van allen reden ind 44 hoeren lesen ind aldoe eindrechtlichen eins vur all verdragen, dat die blaeverfer deme obgemelten Johan Mertins in sinen handel sins verfens niet dragen, sonder in bi sime ampt restlich, vredelich ind unverhindert sullent laissen sitzen ind sijn ampt ind narunge vortan drijven, indeme derselve Johan geins weitz zo sime verven gebruiche gelich den anderen blaeververen, ind dat hie ouch geine stapelguet mit sinre varven en verve.
+  cs: |-
+    Naši páni z rady o tom tedy předtím i potom velmi mnoho jednali, také dali cechovní listinu modrých barvířů {blaeverfer} veřejně přečíst ve své radní síni za přítomnosti přátel a vyslaných pánů ze všech rad a ze Čtyřiceti čtyř (44) a tehdy se jednomyslně jednou provždy usnesli, že modří barvíři nemají výše zmíněnému Johanu Mertinsovi zasahovat do jeho barvířské živnosti, nýbrž ho mají nechat v klidu, pokojně a bez překážek při jeho řemesle a nechat ho dále provozovat řemeslo a živnost, pokud tentýž Johan nebude ke svému barvení užívat žádný boryt jako ostatní modří barvíři a pokud také nebude svými barvami barvit žádné stapelové zboží {stapelguet}.[^1]
+- typ: odstavec
+  de: Actum anno domini MCCCCXCVI up s. Thomas dach des hilgen apostel referentibus magistris memoriarum.
+  cs: Jednáno léta Páně 1496 na den sv. Tomáše, svatého apoštola; referovali mistři pamětních knih.
+- typ: odstavec
+  de: Rmem. III f. 265.
+  cs: Rmem. III f. 265.
+- typ: nadpis
+  uroven: 2
+  de: 312 A. 15. Jahrhd. 2. Hälfte bis bald nach 1513¹. Rolle von der bösen Farbe².
+  cs: 312 A. 2. polovina 15. století až brzy po roce 1513¹. Řád {Rolle} o zlé barvě².
+- typ: nadpis
+  uroven: 3
+  de: Die roll van der boesser farwen genant die duvelsfarve.
+  cs: Řád {roll} o zlé barvě, zvané ďáblova barva {duvelsfarve}.
+- typ: nadpis
+  uroven: 3
+  de: Dat verdrach van der boesser farwen genant die duvelsfarweᵃ.
+  cs: Usnesení o zlé barvě, zvané ďáblova barvaᵃ.
+- typ: odstavec
+  de: |-
+    Kuntᵇ si, dat unse herren v. r. anbracht worden is, wie etzliche in ire statt weullendoich, kotz, weullengarn, mutzen ind dergelichen sonder weit, roede und alluin mer mit der volmer, dat man noempt die duvelsfarwe, mit schorfen, alt iseren, kufferroit, dat man heischt vitrioll, ouch mit gallen, leckmoiß ind gummen verven, dardurch dat manch mensch der dae meint, he goede farwe have, ind so merklichen bedrogen wirt; und of sulchs niet in zeide verhoidtᶜ en wurde, solde noch vorder unwille ind schaiden dairvan untstain. Dairumb solchs allet zo verhueden, ind dat ein iederman mit der farwen verwart werde ind gude farwe kriege, haint unse herren diese naegeschreven punten ordineirt ind verdragen:
+  cs: |-
+    Budiž známoᵇ, že našim pánům z rady bylo oznámeno, jak někteří v jejich městě barví vlněné sukno {weullendoich}, houně {kotz}, vlněnou přízi {weullengarn}, čepice {mutzen} a podobné věci ne borytem {weit}, mořenou {roede} a kamencem {alluin}, nýbrž tou „volmer“ {volmer}, které se říká ďáblova barva {duvelsfarwe}, okujemi {schorfen}, starým železem, skalicí {kufferroit}, které se říká vitriol, také duběnkami {gallen}, lakmusem {leckmoiß} a klovatinou {gummen}, čímž je leckterý člověk, který se domnívá, že má dobrou barvu, citelně oklamán; a kdyby se tomu včas nezabrániloᶜ, vznikla by z toho ještě další nevole a škoda. Aby se tomu všemu předešlo a aby byl každý při barvě chráněn a dostal dobrou barvu, nařídili naši páni a usnesli se na těchto níže psaných článcích:[^2]
+- typ: odstavec
+  de: Verbot, Wollenwaren mit genannten Stoffen zu färben.
+  cs: Zákaz barvit vlněné zboží uvedenými látkami.
+- typ: odstavec
+  de: |-
+    1. Zom ersten, dat gein man woullendoiche, kotze, weullengarn, mutzen ader (der)gelichen binnen Collne mit der felmerß, dat man nent duvelsfarwe, vort mit schurfe, alt isern, kufferroide, dat man heischt vitrioll, noch mit gallen, leckmois unde gommen
+  cs: |-
+    1. Zaprvé, že nikdo nemá v Kolíně vlněná sukna, houně, vlněnou přízi, čepice nebo podobné věci tou „felmerß“ {felmerß}, které se říká ďáblova barva, dále okujemi {schurfe}, starým železem, skalicí {kufferroide}, které se říká vitriol, ani duběnkami, lakmusem a klovatinou
+- typ: odstavec
+  de: a) Diese Überschriften wie auch die der Paragraphen sind mit roter Tinte geschrieben.
+  cs: a) Tyto nadpisy i nadpisy paragrafů jsou psány červeným inkoustem.
+- typ: odstavec
+  de: b) Die Initiale K ist nicht ausgeführt worden.
+  cs: b) Iniciála K nebyla provedena.
+- typ: odstavec
+  de: 'c) Vorl.: vehoidt.'
+  cs: 'c) Předloha: vehoidt.'
+- typ: odstavec
+  de: ¹ Die hier erwähnten herren zo der quader varwen sind anscheinend 1453 eingeführt worden. S. n. 125.
+  cs: ¹ Zde zmínění páni nad zlou barvou (herren zo der quader varwen) byli zřejmě zavedeni roku 1453. Viz č. 125.
+- typ: odstavec
+  de: ² Die Teufelsfarbe ist der Indigo. Vgl. Stein II S. 561 § 3.
+  cs: ² Ďáblova barva je indigo. Srov. Stein II S. 561 § 3.
+poznamky:
+- n: 1
+  text: |-
+    „44“ = kolínský výbor Čtyřiceti čtyř (Vierundvierziger), zástupci gafflí, kteří se podle Verbundbriefu z roku 1396 účastnili nejdůležitějších rozhodnutí rady. Stapelgut (stapelguet) bylo zboží určené k velkoobchodu, podléhající kolínskému skladovému (stapelovému) právu a úřední kontrole; zde zejména sukno určené na trh, na rozdíl od zakázkové práce pro jednotlivce.
+- n: 2
+  text: |-
+    Výčet vyjmenovává látky „zlého“ barvení na rozdíl od poctivého barvení borytem, mořenou a kamencem: „volmer“ (dále „felmerß“) je podle editora indigo (ďáblova barva); význam samotného slova je nejasný. Schorfen/schurfe překládám jako okuje (šupiny železa), které se spolu se starým železem, zelenou skalicí (vitriolem, kolínsky kufferroit „Kupferrauch“) a duběnkami užívaly k barvení načerno; výklad schorfen není jistý. Leckmoiß = lakmus (modré barvivo z lišejníků), gummen = klovatina (rostlinná pryž).

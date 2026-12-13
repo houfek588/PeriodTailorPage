@@ -1,0 +1,51 @@
+id: '330'
+list: '330'
+strana: verso
+sken: 337
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    kesen woulde, einen anderen van einre anderen gaffelen geheischen Tilman Myldenberg gekoiren hait. Daromme gotz ere, der stat ere ind des raitz ere vurzokeren, is verdragen eindrechtlichen bij allen reden ind den vierindveirzigen, den vurg. Herman niet zozolaissen ind den vurg. ampten zo sagen, dat sij einen anderen in sijne stat kesen binnen echt dagen; anders nae den echt dagen willen unse herren einen kesen, as ingelijchen me geschiet sij.
+  cs: |-
+    zvolila [rada] jiného, z jiného gaffelu {gaffelen}, jménem Tilman Myldenberg. Proto, aby byla zachována čest Boží, čest města a čest rady, bylo všemi radami a Čtyřiceti čtyřmi {vierindveirzigen} jednomyslně usneseno výše řečeného Hermana nepřipustit a výše řečeným cechům {ampten} říci, aby místo něho do osmi dnů zvolily jiného; jinak po uplynutí osmi dnů chtějí naši páni zvolit někoho sami, jak se už v podobných případech stalo.
+- typ: odstavec
+  de: |-
+    Ouch is verdragen eindrechtlichen, dat man in zokomenden zijden geinen, der dat lijnenampt oevet ind sich dairan ernert, zo raide noch zo vierindvierzich kesen noch zolaissen en soele in geine wijs. Ind herzo soelen unse herren v. r. binnen raitz ire frunde schicken, die dit verdrach den ampten vurs. uissagen, sich darna in deme besten zo richten.
+  cs: |-
+    Také bylo jednomyslně usneseno, že se v budoucích časech nemá nikdo, kdo provozuje plátenické řemeslo {lijnenampt} a živí se jím, žádným způsobem volit ani připouštět do rady ani do Čtyřiceti čtyř. A k tomu mají naši páni z rady vyslat z rady své přátele, kteří toto usnesení výše řečeným cechům oznámí, aby se jím co nejlépe řídily.
+- typ: odstavec
+  de: Rmem. II ff. 170'—171.
+  cs: Rmem. II ff. 170'–171.
+- typ: nadpis
+  uroven: 3
+  de: III. 1471 Apr. 8. Der Rat ernennt eine Kommission zur Aussage des obigen Befehls. (Apr. 17. Überbringung des Befehls.)
+  cs: 'III. 8. dubna 1471. Rada jmenuje komisi, která má oznámit výše uvedený příkaz. (17. dubna: doručení příkazu.)'
+- typ: odstavec
+  de: |-
+    Darnae up maendach nae palmen echten dages inme april haint unse herren geschickt, den ampten zo sagen, as vurs. steit, hern Luyffart van Schyderich burgermeister, hern Evert vanme Hyrtze, hernᵃ Peter van der Clocken, Clais van Aich, Ailff van Dalen ind Peter van Erelentz, die den ampten vurs., dairomme gemeinlichen verboidt up die gaffele, dit verdrach uisgesacht haint up gudestach in den heiligen paisdagen 17 dage in aprille tuschen seven ind 8 uiren.
+  cs: |-
+    Potom v pondělí po Květné neděli, osmého dne v dubnu, vyslali naši páni, aby cechům oznámili, co je výše psáno, pana Luyffarta van Schyderich, purkmistra {burgermeister}, pana Everta vanme Hyrtze, panaᵃ Petera van der Clocken, Claise van Aich, Ailffa van Dalen a Petera van Erelentz; ti toto usnesení oznámili výše řečeným cechům, kvůli tomu společně obeslaným do gaffelu, ve středu ve svatých velikonočních dnech, 17. dne v dubnu, mezi sedmou a osmou hodinou.
+- typ: odstavec
+  de: Rmem. II f. 171 als Zusatz zu I
+  cs: Rmem. II f. 171 jako dodatek k I
+- typ: nadpis
+  uroven: 2
+  de: 560. 15 Jahrhd. zweite Hälfte¹. Das Sartuchs- und das Leinenamt beschweren sich beim Rate über 2 Personen, welche die Wahl des Hausmeisters bisher verhindert und die Meister und Brüder thätlich bedroht haben.
+  cs: 560. Druhá polovina 15. století¹. Cech tkalců barchetu a plátenický cech si stěžují radě na 2 osoby, které dosud bránily volbě správce domu a mistrům i bratřím vyhrožovaly násilím.
+- typ: odstavec
+  de: |-
+    G. l. herren! En niesten vergangen soindage, so wir na alder, loevelicher gewonden ind u. g. schrift, unse huismeisterkuir zo doin, uf unser gaffelen bijeinanderen verbot waren, haint Clais Emmerych ind Thoenis sijn neve sulchen wesen vurgestalt, darbij die kuir geinen vortgank genemen kunde. Und als men deshalven zom anderen mail up ein nuwet kesen soilde ind einre van den meisteren mit namen Jacob van s. Joeris dairbij geordinert wart, updat sulcher irrongen niet me noit gebuirde, doe erhoif sich durch dieselven int leste noch me verstoerongen dan zovoren. Ind die kuir ist noch hude bij dage niet gedain.
+  cs: |-
+    Milostiví milí páni! Minulou neděli, když jsme byli podle starého, chvályhodného zvyku a podle přípisu Vaší Milosti obesláni do našeho gaffelu, abychom vykonali volbu správce domu {huismeisterkuir},[^1] způsobili Clais Emmerych a jeho synovec Thoenis takový výstup, že volba nemohla pokračovat. A když se proto mělo podruhé volit znovu a jeden z mistrů, jménem Jacob van s. Joeris, k tomu byl ustanoven, aby už k takovým zmatkům nemuselo docházet, povstalo jejich přičiněním nakonec ještě víc výtržností než předtím. A volba není dodnes vykonána.
+- typ: odstavec
+  de: a) Hier fängt eine andere Hand an.
+  cs: a) Zde začíná jiná ruka.
+- typ: odstavec
+  de: ¹ Nach der Schrift datiert.
+  cs: ¹ Datováno podle písma.
+poznamky:
+- n: 1
+  text: Huismeister (Hausmeister) – správce domu gaffelu (cechovního shromaždiště), volený členy; pečoval o dům, jeho zařízení a hospodaření.

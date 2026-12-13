@@ -1,0 +1,102 @@
+id: '154'
+list: '154'
+strana: verso
+sken: 161
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Betrug mit Erfurter Garn.
+  cs: Podvod s erfurtskou přízí.
+- typ: odstavec
+  de: |-
+    6. Item dat man ingein Erfortz garin in sal machen under ander garrin noch vercaufen vůr ander garin; dan man sal Erforcz garin einlitzich vercaufen, vur dat it isᵃ.
+  cs: |-
+    6. Item aby se žádná erfurtská příze {Erfortz garin} nedělala mezi jinou přízi ani neprodávala za jinou přízi; nýbrž erfurtská příze se má prodávat samotná {einlitzich} za to, čím jeᵃ.
+- typ: nadpis
+  uroven: 3
+  de: II. Dit sint die gesetze, der den garrinmechirsen noet is¹.
+  cs: II. Toto jsou zákony, kterých je výrobkyním příze {garrinmechirsen} zapotřebí¹.
+- typ: odstavec
+  de: Feierstunden an den Abenden vor Feiertagen.
+  cs: Konec práce ve večerech před svátky.
+- typ: odstavec
+  de: |-
+    1. In dem eirsten dat man vanᵇ s. Remeis missen bis paischen sunaiventz, apostelaventz, unsirvrauwenaventz ind dergelichs vijravende (zo) 5 uren werc sal laisen. Indᶜ van paischen bis zo s. Remeys missen up die vurg. avende sal man werc laissen zo 6 uren.
+  cs: |-
+    1. Zaprvé aby se odᵇ mše sv. Remigia do Velikonoc v předvečer neděle, v předvečer svátků apoštolů, v předvečer svátků Panny Marie a v podobné předvečery svátků nechávalo práce {werc} v 5 hodin. Aᶜ od Velikonoc do mše sv. Remigia se má ve výše řečené předvečery nechávat práce v 6 hodin.
+- typ: odstavec
+  de: Gegen Feiertagsarbeit. Ausnahmen.
+  cs: Proti práci o svátcích. Výjimky.
+- typ: odstavec
+  de: |-
+    2. Item so inᵈ sal man up ingeine geboiden virdagen ingein werc an deim garrinampte doen, sunder in die varwe zo begaden of upzuschudden of umbzoschudden of zo beslaine.
+  cs: |-
+    2. Item nemáᵈ se v žádný zasvěcený svátek konat žádná práce v cechu výrobkyň příze {garrinampte}, leda [přízi] vložit do lázně {varwe}, vytřepat, přetřepat nebo zatížit.[^1]
+- typ: odstavec
+  de: Beginn u. Schluss d. Tagesarbeit.
+  cs: Začátek a konec denní práce.
+- typ: odstavec
+  de: |-
+    3². Item dat man vur dage neit upstain in sal, an deim garne zo wirken ind auch aventz neit langer wirkin in sal dan bis nachtliet of zo 8 uren.
+  cs: |-
+    3². Item aby se nevstávalo před rozedněním k práci na přízi a také aby se večer nepracovalo déle než do nočního zvonění {nachtliet} nebo do 8 hodin.
+- typ: odstavec
+  de: Lehrtöchter.
+  cs: Učednice.
+- typ: odstavec
+  de: |-
+    4. Item so in sal ingeine dochter, de zo leren kompt an dat ampt, kurter dienen dan 6 jair ind man sal sij schrijven in ein boech, sowanne si daran kompt. Ind were, dat si mit vravel van irme herschaf binnen iren jairen scheiden wulde, so in sal si niͤman van deim ampte zo dienste nemen; ind dat zo urdeilen overmitz die overmeistere. Hait die doichter reicht, so mach si sich anderswa vermeden; hait si unreicht, so in sal si niͤman in deim ampte intfangen zo dienste, as vurs. is.
+  cs: |-
+    4. Item žádná dívka {dochter}, která přichází do cechu se učit, nemá sloužit kratší dobu než 6 let a má se zapsat do knihy, jakmile do něho přijde. A kdyby chtěla během svých let svévolně odejít od svých hospodářů {herschaf}, nemá ji nikdo z cechu vzít do služby; a o tom mají rozhodnout vrchní mistři {overmeistere}. Má-li dívka pravdu, smí se najmout jinde; nemá-li pravdu, nemá ji nikdo v cechu přijmout do služby, jak je výše řečeno.
+- typ: odstavec
+  de: Eintrittsprüfung
+  cs: Vstupní zkouška
+- typ: odstavec
+  de: |-
+    5. Item so in sal sich ingeine doichter na iren jaren selver setzen, si in werde vunden, dat si ir ampt kunne, overmitz diegiene, den dat bevoilen wirt van unsen herren v. r.
+  cs: |-
+    5. Item žádná dívka se po svých [učebních] letech nemá usadit sama na sebe, leda by se skrze ty, jimž to naši páni z rady svěří, shledalo, že své řemeslo umí.
+- typ: odstavec
+  de: 'Lohnarbeiterinnen: Höchstzahl, Zulassungsbedingungen.'
+  cs: 'Námezdní dělnice: nejvyšší počet, podmínky přijetí.'
+- typ: odstavec
+  de: |-
+    6. Item so in sal niͤman me loenwortersen halden dan eine. Die loenwertersen solint sijn gude vrauwen, den it mislunge were, of gude medde, die ir ampt kunnent ind mit vrieden van irme herschaf gescheiden sint.
+  cs: |-
+    6. Item nikdo nemá držet víc než jednu námezdní dělnici {loenwortersen}. Námezdní dělnice mají být dobré ženy, kterým se nevedlo, nebo dobré děvečky {medde}, které své řemeslo umějí a od svých hospodářů odešly v dobrém.
+- typ: odstavec
+  de: Z 78 Papierbl. Kl. Folio, beiderseitig beschrieben.
+  cs: Z 78 Papírový list, malé folio, popsaný po obou stranách.
+- typ: nadpis
+  uroven: 2
+  de: 378. 1373 Okt. oder bald danach³. Die Garnkaufleute bitten den Rat, den Lohn, welchen die Garnmacherinnen an die Garnzwirner für das Zwirnen auf den Rädern zahlen müssen, herabzusetzen oder aber die Räder den Garnkaufleuten selbst für den bisherigen Zins zu verpachten.
+  cs: 378. Říjen 1373 nebo brzy potom³. Kupci s přízí žádají radu, aby snížila mzdu, kterou musejí výrobkyně příze platit skačům příze {Garnzwirner} za skaní na kolech, anebo aby kola pronajala samotným kupcům s přízí za dosavadní úrok.
+- typ: odstavec
+  de: Streit zwischen Garnmacherinnen u. Garnzwirnern.
+  cs: Spor mezi výrobkyněmi příze a skači příze.
+- typ: odstavec
+  de: Lieve, genedige, vursich(ti)ge, wijse herren!
+  cs: Milí, milostiví, prozíraví, moudří páni!
+- typ: odstavec
+  de: Uch genuche zů wissen, dat wir die cauflude ur burgere, die dat lijnengarrin inbuszsen lantz plient zo verkaufen ind onse huisvrauwen,
+  cs: Račte vědět, že my, kupci {cauflude}, vaši měšťané, kteří obvykle prodáváme lněnou přízi mimo zemi, a naše manželky,
+- typ: odstavec
+  de: 'a) Hier folgt noch einmal Item, aber nichts dahinter.'
+  cs: 'a) Zde následuje ještě jednou Item, ale nic za ním.'
+- typ: odstavec
+  de: b) Hinter van ist unsirvrauwen liechtmissen durchgestrichen.
+  cs: b) Za van je přeškrtnuto unsirvrauwen liechtmissen [Hromnic].
+- typ: odstavec
+  de: 'c) Vorl.: In.'
+  cs: 'c) Předloha: In.'
+- typ: odstavec
+  de: d) in ist von der Hand des Textes nachgetragen.
+  cs: d) in je doplněno rukou textu.
+- typ: odstavec
+  de: ¹ II ist wohl die Rekapitulation des wesentlichen Inhalts einer Bittschrift
+  cs: ¹ II je patrně shrnutím podstatného obsahu prosebného listu
+poznamky:
+- n: 1
+  text: |-
+    Výjimky se týkají prací, které nesnesou odklad, patrně při bělení a úpravě příze v lázni (louhu): přízi vložit do lázně (varwe, zde asi louh či lázeň, nikoli barva), vytřepat (upschudden), přetřepat či obrátit (umbschudden) a zatížit, zakrýt (beslain). Přesný technický význam sloves není jistý.

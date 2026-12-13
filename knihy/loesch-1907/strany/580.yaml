@@ -1,0 +1,61 @@
+id: '580'
+list: '580'
+strana: verso
+sken: 587
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Tirteiweber.
+  cs: |-
+    Tkalci tirety (Tirteiweber) – dodatky.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    698 A. (1380—1423)¹ Düsseldorf. Herzog von Berg, Graf von Ravensberg an den Kölner Rat².
+  cs: |-
+    698 A. (1380–1423)¹ Düsseldorf. Vévoda z Bergu, hrabě z Ravensbergu, kolínské radě².
+- typ: odstavec
+  de: |-
+    Der Herzog hat das Schreiben des Rats erhalten, laut welchem die Kölner Bürger vom Tirteiamt, welche Tücher in die Walkmühle zu Geroyde, Kirchspiel Gladbach, führen, von Peter van Calcheym mit Wegnahme derselben bedroht sind. Der Herzog erklärt von neuem, für die Sicherheit der Kölner sorgen und für Schaden aufkommen zu wollen.
+  cs: |-
+    Vévoda obdržel dopis rady, podle něhož kolínským měšťanům z cechu tkalců tirety {Tirteiamt}, kteří vozí sukna do valchy {Walkmühle} v Geroyde, farnost Gladbach, hrozí Peter van Calcheym, že jim je odebere. Vévoda znovu prohlašuje, že chce pečovat o bezpečnost Kolíňanů a ručit za škody.
+- typ: odstavec
+  de: |-
+    Undatierte Briefe nr. 806, Papier, besiegelt.
+  cs: |-
+    Undatierte Briefe nr. 806, papír, zpečetěno.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Tuchscherer.
+  cs: |-
+    Postřihači sukna (Tuchscherer) – dodatky.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    707 A. 1498 April 23. Windeck. Hinrich van Nesselroed, Amtmann zor Newenburch an den Kölner Rat.
+  cs: |-
+    707 A. 23. dubna 1498. Windeck. Hinrich van Nesselroed, amtman zor Newenburch (v Neuenburgu), kolínské radě.
+- typ: odstavec
+  de: |-
+    Gruß. Ich han hebevoren eime uweren mitburger nemlich Johan van Dijrdorff wonende binnen Collen zom Drachen uf dem Steynwege etzlich Engelsch doich gedaen, he mir soulde laissen verven ind vort scheren ind bereiden; wilches doichs dan ein zit lank ontboren haven, wewal ich it zo villen zijden ind dickmail gesonnen han, gutlich mir min doich werden laessen ind leveren. Hat mir neit moegen verhelfen, bis nu kurz verleden han ich min doich wederkrigen bis uf seß ellen Engelsch doichs, dat mir noch gebricht. Ersucht, den Beklagten zur Rückgabe der 6 Ellen und Schadensersatz anzuhalten.
+  cs: |-
+    Pozdrav. Dal jsem dříve jednomu z vašich spoluměšťanů, totiž Johanu van Dijrdorff, bydlícímu v Kolíně v domě U Draka na Steynwegu, nějaké anglické sukno {Engelsch doich}, aby mi je dal obarvit {verven} a potom postříhat {scheren} a upravit {bereiden}; toho sukna jsem pak nějakou dobu postrádal, ačkoli jsem po něm mnohokrát a často žádal, aby mi mé sukno po dobrém nechal vydat a dodal. Nic mi to nepomohlo, až jsem nyní nedávno dostal své sukno zpět až na šest loket {ellen} anglického sukna, které mi ještě chybějí. Žádá, aby rada žalovaného přiměla k vrácení 6 loket a k náhradě škody.
+- typ: odstavec
+  de: |-
+    Datierte Briefe, Papier, Siegelspuren.
+  cs: |-
+    Datierte Briefe, papír, stopy pečeti.
+- typ: odstavec
+  de: |-
+    ¹ Jahresdatum fehlt. Sexta feria post Elysabetz.
+  cs: |-
+    ¹ Letopočet chybí. „Sexta feria post Elysabetz“ (v pátek po sv. Alžbětě).
+- typ: odstavec
+  de: |-
+    ² Ebenfalls ohne Jahresdatum liegt ein Schreiben des Peter van Cailchem an den Rat vor, in dem dieser erklärt, dass die mit Zerus, Wilhem, Coynraed und Alff van Caylchheym geschlossene Sühne nicht für ihn gelte. (Undat. Briefe nr. 805.)
+  cs: |-
+    ² Rovněž bez letopočtu se dochoval dopis Petera van Cailchem radě, v němž prohlašuje, že smír uzavřený se Zerusem, Wilhemem, Coynraedem a Alffem van Caylchheym pro něho neplatí. (Undat. Briefe nr. 805.)

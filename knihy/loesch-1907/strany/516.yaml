@@ -1,0 +1,106 @@
+id: '516'
+list: '516'
+strana: verso
+sken: 523
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: II. Dit is van den verweren, zeuweren ind roederen¹ ².
+  cs: II. Toto je o barvířích {verweren}, upravovačích sukna {zeuweren} a barvířích mořenou {roederen}¹ ².
+- typ: odstavec
+  de: Waidprobe.
+  cs: Zkouška borytu.
+- typ: odstavec
+  de: |-
+    1. Zome iersten dat man alle weit binnen Coelne versoeken sall up vunf m.; ind vort gemeinlich vůnftehalve m. zo verwen ind niemant darunden zo verwen den meisterenkneichten mallich up den eit. Ind wie ein weit versoeken sall, de sall id dem verwer of dem meisterkneicht kunt doin, de sall mit darbij gain, dat dat weit gemessen werde ind sall bestellen, dat id volge, so as dar gemessen wirt. Ind sall vort bestellen mit demgeme, die dat weit verwen sall, dat he in dem versoekeweide niet anders en verwe dan meischewolle. Ind die meisterkneicht sall die wolle wijgen, dat dat clude niet me en sij dan einindzwenzich ℔. Ind hievan sall der meister of der meisterkneicht haven sess wijspennink vur sijne arbeit, dat he die wolle wijgt ind dat weit bestelt zo messen. Ind deser sess wijspenninge sall drij geven, die dat weit verkeůft, ind, die id verwet, die sall die ander drij geven.
+  cs: |-
+    1. Předně, aby se všechen boryt {weit} v Kolíně zkoušel na pět marek {m.}; a dále aby stárci {meisterenkneichten}[^1] obecně barvili za čtyři a půl marky a nikomu pod tuto [cenu], každý na svou přísahu. A kdo chce boryt zkoušet, má to oznámit barvíři nebo stárkovi; ten má jít s ním, aby byl boryt změřen, a má zařídit, aby byl vydán tak, jak se tam naměří. A dále má s tím, kdo bude borytem barvit, zařídit, aby ve zkušebním borytu {versoekeweide} nebarvil nic jiného než míšenou vlnu {meischewolle}[^2]. A stárek má vlnu zvážit, aby balík {clude} nevážil víc než dvacet jedna liber. A za to má mistr nebo stárek dostat šest bílých peníků {wijspennink} za svou práci, že vlnu zváží a zařídí změření borytu. A z těchto šesti bílých peníků má tři dát ten, kdo boryt prodává, a ten, kdo jím barví, má dát ostatní tři.
+- typ: odstavec
+  de: |-
+    Ind alle diese vurs. punten soilen die meistere ind meisterekneicht, die nů sijnt ind namails komen werdent, lijflich zo den heilgen sweren, vast ind stede zo halden sunder argelist.
+  cs: |-
+    A všechny tyto výše řečené články mají mistři a stárci, kteří nyní jsou a kteří v budoucnu přijdou, osobně odpřisáhnout na svaté, že je budou pevně a stále dodržovat bez zlé lsti.
+- typ: odstavec
+  de: Hallenrichter als Aufsichtsbehörde.
+  cs: Soudci haly jako dozorčí úřad.
+- typ: odstavec
+  de: |-
+    2. Ind des stalen soilen sij gesinnen an den richteren up der hallen, die ouch den eit van in neimen solen.
+  cs: |-
+    2. A vzorek {stalen} si mají vyžádat od soudců v hale {hallen}, kteří od nich mají také přijmout přísahu.
+- typ: odstavec
+  de: Betr. Färbung der geringen Wolle³.
+  cs: O barvení méně jakostní vlny³.
+- typ: odstavec
+  de: |-
+    3. Vort den meilverstalen³ sall man up der hallen holen ind den verwen up vierziendenhalven wijspennink ind niet daunden.
+  cs: |-
+    3. Dále vzorek meilver {meilverstalen}³ se má vyzvednout v hale a barvit podle něj za třináct a půl bílého peníku a ne pod to.
+- typ: odstavec
+  de: §§ 4—11 entsprechen n. 745 II §§ 1—8.
+  cs: §§ 4–11 odpovídají č. 745 II §§ 1–8.
+- typ: odstavec
+  de: Keine ungestempelten Tücher zu färben.
+  cs: Nebarvit neplombovaná sukna.
+- typ: odstavec
+  de: |-
+    12⁴. Vort were sache, dat einich roeder ein doich roede, dat ungeblijet were, der gilt eine m. zo boissen, asducke as he damit bevunden wurde.
+  cs: |-
+    12⁴. Dále, kdyby nějaký barvíř mořenou obarvil mořenou sukno {doich}, které by nebylo zaplombováno, zaplatí pokutu jedné marky, a to tolikrát, kolikrát by s tím byl přistižen.
+- typ: odstavec
+  de: §§ 13—19 entsprechen n. 745 II §§ 9, 13, 10—12, 14, 15.
+  cs: §§ 13–19 odpovídají č. 745 II §§ 9, 13, 10–12, 14, 15.
+- typ: odstavec
+  de: Tuch nicht ungestempelt vom Trockenrahmen zu nehmen.
+  cs: Nesnímat sukno ze sušicího rámu neplombované.
+- typ: odstavec
+  de: |-
+    20⁵. Vort were sache, dat einich man, he were meister, broider of zeuwer, einche doiche van den ramen dede of lies doin, dat ungeblijet were, der en sall sich an dem ampte binnen Coelne nietme geneiren.
+  cs: |-
+    20⁵. Dále, kdyby nějaký muž, ať mistr, bratr nebo upravovač sukna, sňal nebo dal sejmout z rámů {ramen} nějaká sukna, která by nebyla zaplombována, nesmí se již v Kolíně cechovním řemeslem živit.
+- typ: odstavec
+  de: Länge des Tuchs im Rahmen.
+  cs: Délka sukna v rámu.
+- typ: odstavec
+  de: |-
+    21. Item dat man naele an die ramen slain sall gemessen na der steide maissen, dat ein doich up der raemen sessindvierzich elen lank sijn sall, as man dit darůp messen sall.
+  cs: |-
+    21. Dále, aby se do rámů zatloukly hřebíky {naele}, odměřené podle městských měr, tak aby sukno na rámu bylo čtyřicet šest loket {elen} dlouhé, jak se to podle nich má měřit.
+- typ: odstavec
+  de: Bestrafung der Zeuwer (vgl. § 20).
+  cs: Trestání upravovačů sukna (srov. § 20).
+- typ: odstavec
+  de: |-
+    22. Were ouch sache, dat einich zeuwer einich doich afdede of af lies doin, dat gereckt were, id en were dan geblijet mit der zangen, der sall sijn ampt verloiren hain ind en sall sich an dem ampt nietme geneiren.
+  cs: |-
+    22. Kdyby také nějaký upravovač sukna sňal nebo dal sejmout nějaké napnuté sukno, které by nebylo zaplombováno kleštěmi {zangen}, ten ztratí svůj cech a nesmí se již cechovním řemeslem živit.
+- typ: odstavec
+  de: Unsauberes Werk.
+  cs: Nečistá práce.
+- typ: odstavec
+  de: |-
+    23. Ouch were sache, dat einich zeuwer einich doich machde, dat beslempt were, die sall sijnen loin van dem doiche verloiren
+  cs: |-
+    23. Kdyby také nějaký upravovač sukna zhotovil nějaké sukno, které by bylo zamazané {beslempt}, ten má svou mzdu za to sukno ztratit
+- typ: odstavec
+  de: ¹ Die Überschrift ist zu eng.
+  cs: ¹ Nadpis je vymezen příliš úzce.
+- typ: odstavec
+  de: ² §§ 1—3 mögen eine ältere R.-V. enthalten. Eine jüngere Fassung s. unter n. 771.
+  cs: ² §§ 1–3 snad obsahují starší nařízení rady. Mladší znění viz pod č. 771.
+- typ: odstavec
+  de: ³ Gemäss dem meilverstalen muss die meilverwolle (Stein II n. 184 § 1) gefärbt werden.
+  cs: ³ Podle vzorku meilverstalen se musí barvit vlna meilverwolle (Stein II n. 184 § 1).
+- typ: odstavec
+  de: ⁴ § 12 entspricht n. 746 § 7.
+  cs: ⁴ § 12 odpovídá č. 746 § 7.
+- typ: odstavec
+  de: ⁵ §§ 20, 22 u. 23 entsprechen n. 747 §§ 1—3.
+  cs: ⁵ §§ 20, 22 a 23 odpovídají č. 747 §§ 1–3.
+poznamky:
+- n: 1
+  text: 'Meisterkneicht – „mistrovský pacholek“, vrchní tovaryš (stárek) barvírny, který vedl práci u kádí; zde zároveň přísežný dozorce nad zkoušením borytu.'
+- n: 2
+  text: 'Meischewolle – význam nejistý; nejspíš míšená (smíšená) vlna nižší jakosti, kterou se zkoušela barvicí síla borytu. Clude – balík (chomáč) vlny o stanovené váze.'

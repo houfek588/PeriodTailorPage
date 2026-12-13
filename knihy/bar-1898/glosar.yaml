@@ -1,0 +1,52 @@
+# Knižní výjimky glosáře – Bär, Urkunden und Akten … Koblenz (1898), oddíl VIII (řemesla).
+# Tvary platné jen v této knize (homonyma: weyt = boryt × weit = široký, morgen = jitro × zítra, amen, punten = články).
+bez_odkazu:
+- punten
+hesla:
+- id: sarrock
+  cs: sarrock (ženský oděv)
+  kategorie: odevy
+  tvary:
+  - sarrock
+  nahradit_tvary: true
+  pozn: |-
+    Sarrock – v koblenzském ceníku krejčích 1416 druh ženské suknice (nejlevnější z ženských oděvů); v Kolíně jinak název barchetu (sartuch) – viz loesch-1907.
+- id: huka
+  tvary:
+  - henken
+- id: tkadlec-vlny
+  tvary:
+  - wever
+  - weber
+- id: ucen
+  tvary:
+  - knabe
+- id: boryt
+  tvary:
+  - weyt
+- id: morena
+  tvary:
+  - rode
+- id: am
+  tvary:
+  - amen
+- id: jitro
+  tvary:
+  - morgen
+- id: libra-vaha
+  tvary:
+  - punt
+- id: silink
+  tvary:
+  - ß.
+  - ß. brab.
+- id: penik
+  tvary:
+  - d.
+  - den.
+- id: lot
+  hledat:
+  - \blot(u|ů|y)\b
+- id: striz
+  hledat:
+  - \bstříž\w*

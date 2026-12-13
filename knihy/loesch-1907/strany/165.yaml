@@ -1,0 +1,67 @@
+id: '165'
+list: '165'
+strana: recto
+sken: 172
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    man, de sine brůderschaf aldus verlůre, alse it hie vorsprochgin is, dri mainde in verrafvele stůende inde die brůderschaf niet wiedder gewůnne, also alse it hie vorscrieven steit, dat he sine brůderschaf eweliche have verloren sůnder alrehande wiederrede.
+  cs: |-
+    muž, který by takto ztratil své bratrstvo {brůderschaf}, jak je zde výše řečeno, zůstal tři měsíce v propadnutí {verrafvele} a bratrstvo znovu nezískal, jak je zde výše psáno, ztratí své bratrstvo navěky bez jakékoli námitky.
+- typ: odstavec
+  de: |-
+    In ůrkůnde in(d) stedicheide dieser dinge so hain wir die meistere, die hievor genant sijn, ůnse ingesiegele mit ingesiegelen alre dergienre, die hievor genůmt sint, van gewerschaffe, van wiszen inde van gemeinen willen aller dergienre, die in [ůnse] brůderschaf gehorint, die bůrgere sint ce Kolne, an diesen brief gehangin. Wir oug alle diegiene, die in diese brůderschaf gehorint, cevordirs die ůn[der den geddemen] st[e]int inde die an diesme brieve niet genůmt en sint, alincstendere, schrodere, schorre inde ůndercoufere ergien des, dat wir alle dieser vorsprochgin[re vůrworden eindreichtich worde]n sijn inde ůp ůns erkiesen sůelge bůesse inde pine, alse hie vorgescrieven steit, inde ůrkůnden dat ůnder den ingesie[gelen unser brůdere, die hievor ge]nůmt sint, die an diesme brieve heint. Dit is gescieht inde bescrieven na godes gebůrde dusint jair zwei[hůndert inde . . .¹ inde s]eiszich jair antdages paschen.
+  cs: |-
+    Na svědectví a stvrzení těchto věcí jsme my, výše jmenovaní mistři {meistere}, z pověření, s vědomím a ze společné vůle všech, kdo patří k [našemu] bratrstvu a jsou měšťany v Kolíně, přivěsili k této listině své pečeti spolu s pečetěmi všech, kdo jsou výše jmenováni. Také my všichni, kdo k tomuto bratrstvu patříme, především ti, kdo stojí pod [kramy], a kdo nejsme v této listině jmenováni, prodavači celých kusů sukna {alincstendere}, krejčí {schrodere}, postřihači {schorre} a dohodci {ůndercoufere}, vyznáváme, že jsme se všichni na této výše řečené [úmluvě jednomyslně shod]li a že na sebe bereme takovou pokutu {bůesse} a trest, jak je zde výše psáno, a stvrzujeme to pod pečetěmi [našich bratří, výše jme]novaných, které visí na této listině. Stalo se a sepsáno léta od narození Páně tisícího dvou[stého . . .¹ šede]sátého, v oktávu Velikonoc {antdages paschen}[^1].
+- typ: odstavec
+  de: |-
+    H. U. A. n. 252. Urschr. Pgm. Der untere Rand der Urkunde, an dem wohl die Siegel hingen, ist ungleichmässig weggeschnitten. Wie nämlich viele Nagellöcher zeigen, ist die Urkunde als Plakat verwendet worden. Sie ist schön und gross geschrieben; wo im Text eine rote Kapitale steht, ist ein neuer Paragraph hier gesetzt worden. Von den 5 letzten Zeilen des Textes sind an der linken Ecke Stücke abgerissen. Der Text ist nach der Fassung von 1334 (n. 397) in Klammern ergänzt.
+  cs: |-
+    H. U. A. n. 252. Originál, pergamen. Dolní okraj listiny, na němž patrně visely pečeti, je nerovnoměrně odříznut. Jak totiž ukazuje množství dírek po hřebících, byla listina používána jako vyhláška. Je psána krásně a velkým písmem; kde je v textu červená kapitála, je zde zaveden nový paragraf. Z posledních 5 řádků textu jsou v levém rohu utrženy kousky. Text je v hranatých závorkách doplněn podle znění z roku 1334 (č. 397).
+- typ: nadpis
+  uroven: 2
+  de: 391. 1311 März 8. Die genannten gewesenen Meister der Gewandschneiderbruderschaft treffen Bestimmungen über die Wahl der Meister und deren finanzielle Ansprüche und Leistungen.
+  cs: 391. 8. března 1311. Jmenovaní bývalí mistři bratrstva kupců se suknem vydávají ustanovení o volbě mistrů a o jejich finančních nárocích a povinnostech.
+- typ: odstavec
+  de: In nomine domini amen!
+  cs: Ve jménu Páně, amen!
+- typ: odstavec
+  de: |-
+    Universis presentes litteras visuris et audituris nos, qui fuimus magistri et requisitores² fraternitatis fratrum et confratrum pannicidarum sub cubiculis Coloniensibus inter | domum dictam Verin-Ykinhůs et Monetam Coloniensem, videlicet:
+  cs: |-
+    Všem, kdo tuto listinu uvidí a uslyší, [oznamujeme] my, kteří jsme byli mistry {magistri} a vymahači {requisitores}² bratrstva {fraternitatis} bratří a spolubratří kupců se suknem {pannicidarum} pod kolínskými kramy {cubiculis} mezi domem zvaným Verin-Ykinhůs a kolínskou mincovnou, totiž:
+- typ: seznam
+  de:
+  - (1) Symon dictus Hyrzelin,
+  - (2) Hyldegerus dictus Schonweder,
+  - (3) Welterus dictus Roitstoch,
+  - (4) Symon dictus Roitstoch,
+  - (5) Iohannes | dictus de s. Egidio,
+  - (6) Iohannes dictus de Novo foro,
+  - (7) Iohannes Anselmi,
+  - (8) Franco dictus Losschart,
+  - (9) Rygolphus de Mummersloch,
+  - (10) Thilmannus de Heinsberg,
+  cs:
+  - (1) Symon zvaný Hyrzelin,
+  - (2) Hyldegerus zvaný Schonweder,
+  - (3) Welterus zvaný Roitstoch,
+  - (4) Symon zvaný Roitstoch,
+  - (5) Iohannes zvaný od sv. Egidia,
+  - (6) Iohannes zvaný z Nového trhu,
+  - (7) Iohannes Anselmi,
+  - (8) Franco zvaný Losschart,
+  - (9) Rygolphus z Mummersloch,
+  - (10) Thilmannus z Heinsbergu,
+- typ: odstavec
+  de: ¹ Die in Klammern teilweise ergänzten Worte sind ausgerissen.
+  cs: ¹ Slova, zčásti doplněná v závorkách, jsou vytržena.
+- typ: odstavec
+  de: ² Deutsch (s. n. 393) vorderere. Dies ist der Nebentitel der Meister.
+  cs: ² Německy (viz č. 393) vorderere. Je to vedlejší titul mistrů.
+poznamky:
+- n: 1
+  text: Antdages paschen (achtdages paschen) = osmý den Velikonoc, tj. neděle po Velikonocích (Bílá neděle); tak datum uvádí i editor v záhlaví listiny.

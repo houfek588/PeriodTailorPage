@@ -1,0 +1,91 @@
+id: '172'
+list: '172'
+strana: verso
+sken: 179
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 393. 1318 Okt. 28. Die Meister¹ und gemeinen Brüder der Gewandschneiderbruderschaft regeln die Rechtsverhältnisse derjenigen Schneider und Tuchscherer, welche zur Gewandschneiderbruderschaft gehören²ᵃ.
+  cs: 393. 28. října 1318. Mistři¹ a všichni bratři bratrstva kupců se suknem upravují právní poměry těch krejčích a postřihačů sukna, kteří patří k bratrstvu kupců se suknem²ᵃ.
+- typ: odstavec
+  de: In godes namen amen!
+  cs: Ve jménu Páně, amen!
+- typ: odstavec
+  de: |-
+    Ind si kunt allen denge(i)nen, de(i) dusen breif aneseynt inde hůrent leisen, dat wir | meystere inde vorderere inde oug de brodere gemeynne der broderschaf der gewantsnydere | under den gedemen ze Kolne umbe gemeinne beste inde nutz unser bruderschaf eyndreitligen over|dragen haen der stucke, de nae steynt geschreven in aldus gedaenre wijs:
+  cs: |-
+    A budiž známo všem, kdo tuto listinu uvidí a uslyší číst, že jsme se my, mistři {meystere} a vymahači {vorderere} i všichni bratři bratrstva {broderschaf} kupců se suknem {gewantsnydere} pod kramy {gedemen} v Kolíně, pro společné dobro a užitek našeho bratrstva jednomyslně usnesli na článcích, které jsou níže psány, tímto způsobem:
+- typ: odstavec
+  de: Verbot, Tuch ausserhalb der Gademen zu kaufen.
+  cs: Zákaz kupovat sukno mimo kramy.
+- typ: odstavec
+  de: |-
+    1. Dat ingeyn schroder noch schorre under den gedemen ze Kolne in sal gaen buschen den gedemen gelden eynnich gewant nog tirtey nog haesinᵇ, id in si mit urlof unser meystere under den gedemen. Sowe yt dainboven deit, inde asducke as hei't deit ove brigt, de sal uns ze boessen gelden zwa m. koltz pagementz.
+  cs: |-
+    1. Že žádný krejčí {schroder} ani postřihač {schorre} pod kramy v Kolíně nemá chodit kupovat mimo kramy žádné sukno {gewant}, ani tiretu {tirtey}, ani nohavice {haesin}ᵇ, leda se svolením našich mistrů pod kramy. Kdo by to přesto učinil, a kolikrát by to učinil nebo porušil, zaplatí nám jako pokutu {boessen} dvě marky {m.} kolínského platidla.
+- typ: odstavec
+  de: Verbot des Tuchschnitthandels.
+  cs: Zákaz prodeje sukna na loket.
+- typ: odstavec
+  de: |-
+    2. Ever so haen wir overdragen, dat ingeyn schroder nog schorre nog sine gewalt ingeyn gewant inbunnen unsen gedemen nog inbuschen ussnyden sal nog verkoyfin. Inde sowe dat deit, inde asducke as hei't deit, de sal gelden zwa m. ze boessin.
+  cs: |-
+    2. Dále jsme se usnesli, že žádný krejčí ani postřihač ani nikdo z jeho lidí[^1] nemá v našich kramech ani mimo ně žádné sukno stříhat na prodej {ussnyden} ani prodávat. A kdo to učiní, a kolikrát to učiní, zaplatí dvě marky pokuty.
+- typ: odstavec
+  de: Zwang, das Bruderrecht zu erwerben.
+  cs: Povinnost získat bratrské právo.
+- typ: odstavec
+  de: |-
+    3. Ever so haen wir overdragen, dat man nemanne sal geven voringe³ under den gedemen, hei in have unse broderschaf gewunnen inde oyg der schrodere.
+  cs: |-
+    3. Dále jsme se usnesli, že se pod kramy nikomu nemá dávat dohodné {voringe}³, leda by získal naše bratrstvo a také [bratrstvo] krejčích.
+- typ: odstavec
+  de: Andern die Kunden nicht abzujagen.
+  cs: Nepřetahovat jiným zákazníky.
+- typ: odstavec
+  de: |-
+    4. Ever so haen wir overdragen, dat ingeyn schroder nog schorre in sal deme anderme sinen koyfman nog sinen vrunt avenemen nog vischen, id in si, dat man eme roife van sime gademe inde in heysche. Inde sowe dit brigt, inde asducke as hei't brigt, de sal seys s. ze boessen gelden.
+  cs: |-
+    4. Dále jsme se usnesli, že žádný krejčí ani postřihač nemá druhému odvádět ani odlákat jeho kupce ani jeho přítele, leda by ho někdo od jeho krámu zavolal a vyžádal si ho. A kdo to poruší, a kolikrát to poruší, zaplatí šest šilinků {s.} pokuty.
+- typ: odstavec
+  de: Eid auf diese Satzung.
+  cs: Přísaha na toto ustanovení.
+- typ: odstavec
+  de: |-
+    5. Ever so haen wir overdragen, dat ingeyn schroder nog schorre under den gedemen unse broderschaf haven in sal nog in mag wunnen, hei in sole z'eirst sichgerin inde geloven in gůden truwen, alle deise punte, de vurs. steynt, vaste inde stede ze halden aen argelist inde vort alle degenen ze melden z'allen ziden, de dit breggent, bi sinre sichgereit inde bi sinre wairheit. Inde sowe(i) dit melt unsen meisterin, de sal haven dat halfscheit der boessin.
+  cs: |-
+    5. Dále jsme se usnesli, že žádný krejčí ani postřihač pod kramy nemá mít naše bratrstvo ani je nesmí získat, leda by nejprve zaručil a na dobrou víru slíbil, že všechny tyto výše psané články bude pevně a stále dodržovat bez zlé lsti, a dále že vždy oznámí všechny, kdo je poruší, a to při své záruce a při své pravdě. A kdo to oznámí našim mistrům, dostane polovinu pokuty.
+- typ: odstavec
+  de: Eintrittsgebühr für Schneider.
+  cs: Vstupní poplatek pro krejčí.
+- typ: odstavec
+  de: |-
+    6. Ever so haen wir overdragen: Sowelich man meister wilt werden under den gedemen van den schroderin, des vader ingeyn meister vurmaelz hait geweist, de sal geven, umbe der schrodere broderschaf ze wunnen, eynne m. koeltz pagementz.
+  cs: |-
+    6. Dále jsme se usnesli: Kterýkoli muž z krejčích, který se chce stát mistrem {meister} pod kramy a jehož otec nebyl dříve mistrem, dá za získání bratrstva krejčích jednu marku kolínského platidla.
+- typ: odstavec
+  de: Vertretung der Schneider durch ihre Gesellen.
+  cs: Zastupování krejčích jejich tovaryši.
+- typ: odstavec
+  de: 7. Ever so haen wir overdragen, sowelich man van den
+  cs: '7. Dále jsme se usnesli: kterýkoli muž z'
+- typ: odstavec
+  de: a) In n. 393—395 ist das eigentümliche e mit darüberstehendem i im Druck durch e(i) wiedergegeben worden.
+  cs: a) V č. 393–395 je zvláštní e s nadepsaným i vyjádřeno v tisku jako e(i).
+- typ: odstavec
+  de: b) haesin Nebenform von hosen „Bekleidung der Beine (vom Schenkel oder erst vom Knie an) samt den Füssen“ Lexer, Mittelhochd. Taschenwörterbuch. Sie sind gewöhnlich von Wollentuch.
+  cs: b) haesin, vedlejší tvar slova hosen, „oděv nohou (od stehna nebo až od kolena) i s chodidly“, Lexer, Mittelhochd. Taschenwörterbuch. Bývají obvykle z vlněného sukna.
+- typ: odstavec
+  de: '¹ Doppeltitel: meystere inde vorderere. Vgl. n. 391.'
+  cs: '¹ Dvojí titul: meystere inde vorderere. Srov. č. 391.'
+- typ: odstavec
+  de: ² Vgl. die von den Gewandschneidern erlassenen Tuchscherverordnungen nn. 72 u. 73.
+  cs: ² Srov. nařízení pro postřihače sukna vydaná kupci se suknem, č. 72 a 73.
+- typ: odstavec
+  de: ³ S. über diese Gebühr n. 394.
+  cs: ³ O tomto poplatku viz č. 394.
+poznamky:
+- n: 1
+  text: Sine gewalt – doslova „jeho moc“, tj. lidé, kteří jsou pod jeho mocí (čeleď, tovaryši).

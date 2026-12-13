@@ -1,0 +1,72 @@
+id: '195'
+list: '195'
+strana: recto
+sken: 202
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    were, der einen sun of broder hette, . . . .ᵃ die unser broderschaft begert ind den broederen geneme were, der sall sij haven vur vierzich rijnsche gl. vurs. Ind were der levendige broder kijnder of irre broder me dan ein, die sullen darumb lossen: soweme id dan mit dem losse velt, der sall diese broderschaf haven, in maissen wie vurs. steit. Ind were sache, dat diese broderschaft iemant anders gulde, des vader of broder niet diese broderschaft verdient en hette, der sall vunfzich rijnsche gl. geven, vunf s. ind dri m. vur den gl.
+  cs: |-
+    měl syna nebo bratra . . . .ᵃ, který by o naše bratrstvo {broderschaft} žádal a byl bratřím {broederen} vhod, ten je má mít za čtyřicet rýnských zlatých {rijnsche gl.}, jak výše řečeno. A bylo-li by dětí nebo bratrů žijícího bratra více než jeden, mají o ně losovat: komu pak los padne, ten má toto bratrstvo mít, tak jak je výše řečeno. A kdyby se stalo, že by toto bratrstvo koupil někdo jiný, jehož otec ani bratr si toto bratrstvo nevysloužili {verdient}, ten má dát padesát rýnských zlatých, počítaje tři marky a pět šilinků za zlatý.
+- typ: odstavec
+  de: Ebd. ff. 24'—25.
+  cs: Tamtéž fol. 24'–25.
+- typ: nadpis
+  uroven: 3
+  de: XI. 1459 vor Febr. 2. Die Brüder der Bruderschaft der Herren unter den Gademen geben sich Satzungen.
+  cs: XI. Před 2. únorem 1459. Bratři bratrstva pánů v kramech {unter den Gademen} si dávají ustanovení.
+- typ: odstavec
+  de: |-
+    In dem jaire uns herren duissent vierhondert nuinindfonfzich vur lichtmissen verdrogen die broedere dese nuwe ordinancie, sowie die herna geschreven steit.
+  cs: |-
+    Léta Páně tisícího čtyřstého padesátého devátého před Hromnicemi se bratři usnesli na tomto novém ustanovení {ordinancie}, jak je dále psáno.
+- typ: nadpis
+  uroven: 3
+  de: 1. Wievill der broedere sin sall.
+  cs: 1. Kolik má být bratří.
+- typ: odstavec
+  de: Zahl der Brüder
+  cs: Počet bratří
+- typ: odstavec
+  de: |-
+    Zo dem irsten dat unser broedere nu vortan niet me dan einindzwenzich sin en sall, id en queme dan bij, in maissen as herna geschreven ind ercliert sall werden in dem zienden punte¹.
+  cs: |-
+    Zaprvé, že našich bratří má být napříště nejvýše dvacet jedna, leda by k tomu [někdo] přistoupil tak, jak bude dále napsáno a vysvětleno v desátém bodě¹.
+- typ: nadpis
+  uroven: 3
+  de: 2. Wie man lossen sall, ind wanne ind wie man dat gelt verburgen sall.
+  cs: 2. Jak se má losovat a kdy a jak se mají peníze zaručit.
+- typ: odstavec
+  de: Wahl eines Meisters.
+  cs: Volba mistra.
+- typ: odstavec
+  de: |-
+    Vort so sullen die verdiende broedere mallich sine kuir doin ind die in dat loss werpen, ind zo mitzfasten ein uis dem loss nemen, zo dienen zwei jair lank naeinander. Ind wem dat gelt also gevelt, der sall selver dienen of einen broder deser broderschaft vur in ind gein vremder, ind sall haven zweidusent m. an gudem, hardem paimente genge ind geve zo Coelne, die man ieme lieveren sall up s. Johans baptisten dachᵇ zo mitzsomer. Vur wilche zweidusent m. vurs. ind ouch vur den dienst zo doin na luide des boichs hie [zwelfᶜ] burgen setzen sall, die hie under den broederen bidden mach, wievill hie der gehaven kan, ind dan vort ander eirber man, binnen Coelne gesessen ind geerft, zwene vur einen; ind sall darzo lijflichen mit upgereckten vingeren zo den hilligen sweren, dat gelt wederzogeven na luide des briefs ind den dienst zo doin na luide ind inhalde des boichs.
+  cs: |-
+    Dále mají vysloužilí bratři {verdiende broedere} každý učinit svou volbu {kuir} a vhodit ji do losu a o středopostí vytáhnout z losu jednoho, aby sloužil dva roky po sobě. A komu takto peníze připadnou, ten má sloužit sám nebo za něj bratr tohoto bratrstva, a žádný cizí, a má mít dva tisíce marek v dobrém, tvrdém platidle {paimente}, platném a běžném v Kolíně, které se mu mají vydat na den sv. Jana Křtiteleᵇ o letním slunovratu. Za výše řečených dva tisíce marek a také za vykonání služby {dienst} podle znění knihy má postavit [dvanáctᶜ] ručitelů {burgen}, které si může vyprosit mezi bratry, kolik jich může mít, a pak dále jiné počestné muže, usedlé v Kolíně a s dědičným majetkem, dva za jednoho; a má k tomu osobně se vztyčenými prsty na svaté přísahat, že peníze vrátí podle znění listiny a službu vykoná podle znění a obsahu knihy.[^1]
+- typ: nadpis
+  uroven: 3
+  de: 3. Die 7 m. in schrin zo leigenᵈ.
+  cs: 3. Vložit 7 marek do pokladnice {schrin}ᵈ.
+- typ: odstavec
+  de: Abgabe des Meisters.
+  cs: Odvod mistra.
+- typ: odstavec
+  de: |-
+    Ouch sall, der dat gelt intfangen hait, van stunt an 7 m. in dat schrin legen.
+  cs: |-
+    Také ten, kdo peníze přijal, má ihned vložit do pokladnice 7 marek.
+- typ: odstavec
+  de: |-
+    a) Hier sind etwa 5 Worte ausradiert und von anderer Hand des 15. Jahrhd. darüber geschrieben: hie sij alt of jůnk. b) dach ist ausradiert, dafür von wenig späterer Hand: avent. c) Die Zahl ist ausradiert und nicht deutlich zu lesen, dafür von wenig späterer Hand: zwenzijch. d) Überschrift von wenig späterer Hand B.
+  cs: |-
+    a) Zde je vyškrábáno asi 5 slov a jinou rukou 15. století je nad tím napsáno: hie sij alt of jůnk [ať je starý, nebo mladý]. b) dach [den] je vyškrábáno, místo toho o málo pozdější rukou: avent [předvečer]. c) Číslo je vyškrábáno a nedá se zřetelně přečíst, místo něho o málo pozdější rukou: zwenzijch [dvacet]. d) Nadpis o málo pozdější rukou B.
+- typ: odstavec
+  de: ¹ S. § 8.
+  cs: ¹ Viz § 8.
+poznamky:
+- n: 1
+  text: 'Kuir (Kür) = volba; každý vysloužilý bratr zřejmě vhodil do losu jméno nebo znamení a vytažený se stal na dva roky „sloužícím“ mistrem, který spravoval peníze bratrstva a vystrojoval hostiny. „Kniha“ (boich) je kniha bratrstva s jeho ustanoveními, „list“ (brief) úpis, který mistr vystavil na svěřené peníze.'

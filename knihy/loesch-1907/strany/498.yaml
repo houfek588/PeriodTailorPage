@@ -1,0 +1,98 @@
+id: '498'
+list: '498'
+strana: verso
+sken: 505
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: verkoufen binnen Coelne, id en sij dan binnen der hallen umb sin gelt. Ind sowe herweder dede, de gilt 8 gl. zo boissen.
+  cs: prodávat v Kolíně, leda v hale {hallen} za své peníze. A kdo by proti tomu jednal, zaplatí 8 zlatých pokuty.
+- typ: odstavec
+  de: Schleunige Rückgabe nicht hingehöriger Tücher.
+  cs: Rychlé vrácení cizích suken.
+- typ: odstavec
+  de: 7. Vort so en sall gein slichter geine doich langer halden dan eine nacht, dat sinre clancden¹ niet en is. Ind asmaench nacht as hie it darenboiven heilt, asmaench m. zo boissen.
+  cs: 7. Dále žádný hladič sukna {slichter} nesmí déle než jednu noc podržet sukno {doich}, které nepatří k jeho okruhu zákazníků {clancden}¹[^1]. A kolik nocí by je podržel déle, tolik marek pokuty.
+- typ: odstavec
+  de: Tücher nicht zu „kreigen“.
+  cs: Sukna se nesmějí „kreigen“.
+- typ: odstavec
+  de: 8. Vort so en sall gein slichter geine doiche kreigen noch laissen kreigen noch sine gereitschaf darzo lenen. Sowilch slichter darweder dede, de sall 8 gl. zo boissen gelden.
+  cs: 8. Dále žádný hladič nesmí sukna „kreigen“ {kreigen}[^2] ani je dávat „kreigen“, ani k tomu půjčovat své náčiní. Kterýkoli hladič by proti tomu jednal, zaplatí 8 zlatých pokuty.
+- typ: odstavec
+  de: Maklergebühr.
+  cs: Dohodné.
+- typ: odstavec
+  de: 9. Vort so en sall nieman den wirden geven zo underkoufe me dan 2 s coelz paimentz van eime ieklichen doiche. Sowe herweder dede, asmaench doich, asmaench m. zo boissen, asducke dat geschuit.
+  cs: 9. Dále nikdo nesmí dávat hostinským {wirden} jako dohodné {underkoufe} více než 2 šilinky kolínského platidla {paimentz} z každého sukna. Kdo by proti tomu jednal, [zaplatí] za každé sukno marku pokuty, kolikrát se to stane.
+- typ: odstavec
+  de: Die zur Ausfuhr gepackte Ware nicht wieder auszulegen.
+  cs: Zboží zabalené k vývozu se nesmí znovu vystavovat.
+- typ: odstavec
+  de: 10. Vortme sowat doich die upgelaicht sint, ind die man zo marte voiren sall, der en sall man niet weder in die halle brengen zo zeunen. Sowe dat dede, der gilt van ieklichme doiche 6 s. zo boissen.
+  cs: 10. Dále sukna, která jsou složena do balíků {upgelaicht} a mají se vézt na trh, se nesmějí znovu přinášet do haly k vystavení. Kdo by to učinil, zaplatí za každé sukno 6 šilinků pokuty.
+- typ: nadpis
+  uroven: 3
+  de: IV. Dit is van den vurstenderen².
+  cs: IV. Toto je o prodejních zmocněncích {vurstenderen}².
+- typ: odstavec
+  de: Betr. gemeinsame Verkaufsstätten.
+  cs: O společných prodejních místech.
+- typ: odstavec
+  de: 1. Vort soilen umber zwene stain up einre stat ind niet me. Ind sowa man me vunde dan zwei weiverzeichen up einre stat, asmaench doich, asmaench m. zo boissenᵃ.
+  cs: 1. Dále mají na jednom místě stát vždy dva a ne víc. A kde by se na jednom místě našlo víc než dvě tkalcovské značky {weiverzeichen}, [platí se] za každé sukno marka pokutyᵃ.
+- typ: odstavec
+  de: 2 vurstender. Handelsbeschränkung für dieselben.
+  cs: 2 zmocněnci. Omezení jejich obchodu.
+- typ: odstavec
+  de: 2. Vort so soilen zwene vurstender sin ind niet me; der en sall gein slichter sijn noch mit engeime slichter gemeinschaf haven. Ind dieselve vurstender en soilen gein gewant gelden noch verkoufen dan ire eigen gewant, dat sij selver machent.
+  cs: 2. Dále mají být dva zmocněnci a ne víc; žádný z nich nesmí být hladičem ani mít s žádným hladičem společenství. A titíž zmocněnci nesmějí kupovat ani prodávat jiné sukno {gewant} než své vlastní, které sami vyrábějí.
+- typ: odstavec
+  de: Eid derselben.
+  cs: Jejich přísaha.
+- typ: odstavec
+  de: 3. Vort en soilen niet me dan zwene vurstender sijn. Die soilen vur sicheren ind na zo den heilgen sweiren, dat sij dem gaste as dem burger mallichs beste doin soilen ind truweligen bewaren na iren besten sinnen noch gein gewant gelden noch verkoufen en soilen³, dan ire eigen gewant, dat sijselver gemacht haint.
+  cs: 3. Dále nemají být víc než dva zmocněnci. Ti mají předem slíbit a potom na svaté [ostatky] přísahat, že budou hostu stejně jako měšťanovi, každému, dbát jeho nejlepšího prospěchu a věrně [jeho zboží] opatrovat podle svého nejlepšího vědomí a že nebudou kupovat ani prodávat žádné sukno³ kromě vlastního, které sami vyrobili.
+- typ: odstavec
+  de: Bürgen für die „vurstender“.
+  cs: Ručitelé za „vurstender“.
+- typ: odstavec
+  de: 4. Ouch sal ein ieklich vurstender zwene burgen setzen vur duisent gl. umb des willen, dat mallich sins gutz de sicher sij.
+  cs: 4. Také má každý zmocněnec postavit dva ručitele {burgen} za tisíc zlatých, aby si každý byl svým zbožím tím jistější.
+- typ: odstavec
+  de: Regelmässige Besucher nicht zu vertreten.
+  cs: Pravidelné návštěvníky [haly] nezastupovat.
+- typ: odstavec
+  de: 5. Vort so en soilen die vurstender niemans gewant vur sich setzen, der selver zer hallen alle dage geit.
+  cs: 5. Dále zmocněnci nesmějí před sebe vystavovat sukno nikoho, kdo sám každý den chodí do haly.
+- typ: odstavec
+  de: Stände der „vurstender“.
+  cs: Stánky „vurstender“.
+- typ: odstavec
+  de: 6. Vort sall ein ieklich vurstender haven zwa steide in der hallen ind niet me, wa man sij die wijst.
+  cs: 6. Dále má mít každý zmocněnec v hale dvě místa {steide} a ne víc, tam, kde mu je vykážou.
+- typ: odstavec
+  de: Jährliche Umlage wegen der Stempelungskosten.
+  cs: Každoroční poplatek na náklady plombování.
+- typ: odstavec
+  de: 7. Vort sowilch man der broiderschaf gebruchen wilt, der sall 4 s. zo durpelgelde geven ind damit sall man blij gelden. Ind wat darenboiven oiverde, dat sall man leigen in die kiste bij dat boisgelt;
+  cs: 7. Dále kdokoli chce užívat bratrstva {broiderschaf}, má dát 4 šilinky jako prahové {durpelgelde} a z toho se má koupit olovo {blij}. A co by nad to přebylo, to se má uložit do pokladnice k penězům z pokut;
+- typ: odstavec
+  de: 'a) Durchstrichen folgt von der Hand des Textes: Vort soilen alle vurstender af sijn, si sijn slichter of we sij sin. Diese Bestimmung, der die folgenden Paragraphen widersprechen, war offenbar nur aus Versehen aus einer älteren Vorlage abgeschrieben worden, wiewohl sie inzwischen schon beseitigt war.'
+  cs: 'a) Následuje přeškrtnuto rukou textu: Vort soilen alle vurstender af sijn, si sijn slichter of we sij sin (Dále mají být všichni zmocněnci zrušeni, ať jsou to hladiči, nebo kdokoli jiný). Toto ustanovení, jemuž následující paragrafy odporují, bylo zjevně jen omylem opsáno ze starší předlohy, ačkoli mezitím už bylo odstraněno.'
+- typ: odstavec
+  de: ¹ n. 766 III § 13 hat clancten.
+  cs: ¹ Č. 766 III § 13 má clancten.
+- typ: odstavec
+  de: ² Diese sind amtlich bestellte Verkaufsbevollmächtigte für die Weber. Die Überschrift passt nicht auf die §§ 1, 7 u. 8.
+  cs: ² Jsou to úředně ustanovení prodejní zmocněnci tkalců. Nadpis neodpovídá §§ 1, 7 a 8.
+- typ: odstavec
+  de: '³ D. h. auf eigne Rechnung. Später eingeschoben entsprechend dem Text von n. 766 IV § 3: im zo gehorende.'
+  cs: '³ Tj. na vlastní účet. Později vloženo v souladu s textem č. 766 IV § 3: im zo gehorende (jemu patřící).'
+poznamky:
+- n: 1
+  text: 'Clancde (clancte) – podle editora (s. 497, pozn. 1) okruh tkalcovských dílen výhradně přidělených určitému hladiči; přesný význam slova není jistý.'
+- n: 2
+  text: 'Kreigen – význam nejasný, editor slovo v marginálii ponechává v uvozovkách; snad nedovolené natahování nebo jiná úprava sukna, která měla zastřít jeho vady.'

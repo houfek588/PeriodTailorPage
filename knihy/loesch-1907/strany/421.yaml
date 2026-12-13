@@ -1,0 +1,62 @@
+id: '421'
+list: '421'
+strana: recto
+sken: 428
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: quod sijdmecherse non dabunt beginis ad filandum, petentes manutenere conclusionem, ne fame pereant. Conclusum die veneris desuper deliberandum.
+  cs: že hedvábnice {sijdmecherse} nebudou dávat bekyním příst, a žádají o zachování usnesení, aby [přadleny] nezahynuly hladem. Usneseno o tom jednat v pátek.
+- typ: odstavec
+  de: M. Prot. II f. 2'.
+  cs: M. Prot. II f. 2'.
+- typ: nadpis
+  uroven: 3
+  de: II. 1470ᵃ. Seidespinnen in den Klöstern.
+  cs: II. 1470ᵃ. Předení hedvábí v klášterech.
+- typ: odstavec
+  de: 'Dese naegeschreven herren sijnt geschickt zo der sachen des sijdespenresampt, antreffende, die sijdemecherse der geistlicheit niet zo spinnen zo geven: 9 Namen.'
+  cs: 'Tito níže psaní páni jsou vysláni k záležitosti cechu přadlen hedvábí {sijdespenresampt}, která se týká toho, aby hedvábnice nedávaly duchovenstvu příst: 9 jmen.'
+- typ: odstavec
+  de: Schick. Verz. f. 16.
+  cs: Schick. Verz. f. 16.
+- typ: nadpis
+  uroven: 2
+  de: 654. 1482 Sept. 11. Schlichtung zwischen Seidmacherinnen und Seidspinnerinnen.
+  cs: 654. 11. září 1482. Smírčí jednání mezi hedvábnicemi a přadlenami hedvábí.
+- typ: odstavec
+  de: 'Umb zo vertasten, tuschen den sijdemechersen ind sijdespennersen des sijdespinnens halven eindreichticheit zo vinden, darbij die sijdemecherse 6 ind die sijdespennersen 6 irre frunde schicken sullen, haint unse herren ire frunde ind ouch van allen reden ind 44 geschickt diese nageschreven herren anno etc. LXXXII die 11 septembris: 8 Namen.'
+  cs: 'Aby se pokusili nalézt mezi hedvábnicemi a přadlenami hedvábí {sijdespennersen} shodu ve věci předení hedvábí, k čemuž mají hedvábnice vyslat 6 a přadleny hedvábí 6 svých přátel, vyslali naši páni své přátele, a to i ze všech rad a ze Čtyřiceti čtyř,[^1] tyto níže psané pány, roku atd. [14]82 dne 11. září: 8 jmen.'
+- typ: odstavec
+  de: Schick. Verz. f. 119'.
+  cs: Schick. Verz. f. 119'.
+- typ: nadpis
+  uroven: 1
+  de: Seidweberinnen (Seidmacherinnen).
+  cs: Hedvábnice (Seidweberinnen, Seidmacherinnen).
+- typ: nadpis
+  uroven: 2
+  de: 655. 1429 Sept. 28. R.-V. Van der verboidenre vreimder sijden.
+  cs: 655. 28. září 1429. Nařízení rady. O zakázaném cizím hedvábí.
+- typ: odstavec
+  de: Unse herren v. r. haint verdragen van alsulcher gezwirnder sijden, as van Parijs of uis anderen landen herkomen is, dat man die tuschen dit ind s. Mertijns dage nestkomende uis der stat van Coelne senden sall ungeverwet. Ind sowat der me achter dem dage binnen Coelne vonden wurde, die sall alle zomaile verloiren sijn half unsen herren v. r. ind die ander helfte dem, de id meldet, sunder einche bede darvur zo doin.
+  cs: Naši páni z rady se usnesli o takovém skaném hedvábí {gezwirnder sijden}, jaké přichází z Paříže nebo z jiných zemí, že se má mezi dneškem a nejbližším svátkem sv. Martina nebarvené vyvézt z města Kolína. A cokoli by se ho po tom dni ještě v Kolíně našlo, to všechno propadne, polovinou našim pánům z rady a druhou polovinou tomu, kdo to oznámí, a nebude možné za ně prosit o milost.[^2]
+- typ: odstavec
+  de: Item soilen die sijdeverwer ind -verwerschen zo den heilgen sweiren, dat sij der gezwirnder sijden nietme verwen en soilen, na iren besten sinnen. Ind of sij darweder deden, so en soilen sij sich mit sijdeverwen binnen Coelne zo ewigen dagen nietme geneiren.
+  cs: Item barvíři a barvířky hedvábí {sijdeverwer ind -verwerschen} mají přísahat na svaté, že takové skané hedvábí podle svého nejlepšího vědomí už nebudou barvit. A kdyby proti tomu jednali, nesmějí se už nikdy v Kolíně živit barvením hedvábí.
+- typ: odstavec
+  de: Verdragen up s. Michaels avent anno etc. XXIX.
+  cs: Usneseno v předvečer sv. Michala roku atd. [14]29.
+- typ: odstavec
+  de: Rmem. I f. 113.
+  cs: Rmem. I f. 113.
+- typ: odstavec
+  de: 'a) Oben am Rande steht: anno LXX.'
+  cs: 'a) Nahoře na okraji stojí: anno LXX (roku [14]70).'
+poznamky:
+- n: 1
+  text: '„Van allen reden ind 44“ – ze všech rad (tj. ze zasedající rady i z rad předchozích období) a z výboru Čtyřiceti čtyř (Vierundvierziger), který rada přibírala k závažným jednáním.'
+- n: 2
+  text: 'Gezwirnde sijde – skané hedvábí (ze dvou či více vláken skroucená nit) k šití, vyšívání a tkaní. Cizí skané hedvábí z Paříže a odjinud se muselo nebarvené vyvézt z města a kolínští barvíři je nesměli barvit; nařízení chránilo domácí výrobu.'

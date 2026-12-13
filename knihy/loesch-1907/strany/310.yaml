@@ -1,0 +1,54 @@
+id: '310'
+list: '310'
+strana: verso
+sken: 317
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Keine Gäste mitzubringen oder Speisen fortzusenden.
+  cs: Nepřivádět hosty ani neposílat jídla pryč.
+- typ: odstavec
+  de: |-
+    4. Ever weire dat sachge, dat ieman van uns brůderen eynche persone, it si man, vrouwe, kynt ove kenne¹, up den dag, dat man deynen sal, darbreichte ove eynche schuttele mit eyncher spysen van danne sende, de gilt van ewelichme půnte seis s. zů bůyszen uns brůderen in dat schrijn.
+  cs: |-
+    4. Kdyby se však stalo, že by někdo z nás bratří {brůderen} v den, kdy se má konat hostina, přivedl nějakou osobu, ať muže, ženu, dítě nebo známého¹, nebo odtamtud poslal pryč nějakou mísu {schuttele} s nějakým jídlem, zaplatí za každý takový bod šest šilinků {s.} pokuty nám bratřím do pokladnice {schrijn}.
+- typ: odstavec
+  de: Bürgen für die Meister.
+  cs: Ručitelé za mistry.
+- typ: odstavec
+  de: |-
+    5. Vort so sal ewelich meister setzen uns brůderen seis bůrgen binnen unser brůderschaf vůr vůnfzich m., de we(i)derzůgevene up s. Mertyns dag darna over eyn jair uns brůderen, ove we(i)me wir't beveylen, under syme eyde na allen den vůrworden, als it vurs. steit. Inde sowe hey up denselven dag uns brůderen datselve gelt neit weder in ge(i)ve, so is hey meyneydig worden inde hait syne brůderschaf verloren. Inde vort de bůrgen, de hey hait gesat, de sint behaift inde verbůnden, vůr datselve gelt uns brůderen wederzůgevene. Also werdent si gemaynt van unser weygen, so solen si invaren leisten in eyne eirsame herberge, de si van unser weygen wirt bewijst, up ire pende inde kost zů eszene inde zů drinkene als gůde bůrgen. Inde als si vertzeyn naicht geleist haynt, so sal ewelich bůrge syne aynzale ge(i)ven van demeselfme gelde uns . . brůderen, ove weyme wir't beveylen van unser weygen, sunder eynche wederreyde inde argelist. Inde weir dat sagge, dat irre eynche daane versůmich we(i)re inde neit bezailde, als it vurs. steit, so hait hey sine brůderschaf verloren. Inde vort mogen wir brůdere, ove weyme wir't beveylen, den sachwalde ove den bůrgen vůr allen gereichten geistelich ove werenklich anespreggen vur datselve gelt, dat bekant is vůr amptlůden.
+  cs: |-
+    5. Dále má každý mistr {meister} postavit nám bratřím šest ručitelů {bůrgen} z našeho bratrstva {brůderschaf} za padesát marek {m.}, [kteří ručí], že je nám bratřím nebo tomu, komu to svěříme, vrátí na den sv. Martina potom za rok, pod svou přísahou podle všech úmluv, jak výše řečeno. A kdyby nám bratřím téhož dne tytéž peníze nevrátil, stal se křivopřísežníkem a ztratil své bratrstvo. A dále ručitelé, které postavil, jsou zavázáni a povinni nám bratřím tytéž peníze vrátit. Budou-li naším jménem upomenuti, mají nastoupit ležení {leisten} v počestné hospodě, kterou jim naším jménem určíme, a tam jíst a pít na své zástavy a náklady jako dobří ručitelé. A když ležení trvalo čtrnáct nocí, má každý ručitel dát svůj díl z týchž peněz nám . . bratřím nebo tomu, komu to naším jménem svěříme, bez jakéhokoli odporu a lsti. A kdyby se stalo, že by se v tom některý z nich opozdil a nezaplatil, jak výše řečeno, ztratil své bratrstvo. A dále smíme my bratři nebo ten, komu to svěříme, hlavního dlužníka {sachwalde} nebo ručitele žalovat o tytéž peníze přede všemi soudy, duchovními i světskými, neboť je to doznáno před úředníky {amptlůden}.[^1]
+- typ: odstavec
+  de: Haftung der Frauen der Meister.
+  cs: Ručení manželek mistrů.
+- typ: odstavec
+  de: |-
+    6. Ever so sal ewelichs meister wijf, ove hey eyne hait, sich mit ierme manne verbůnden inde geloͥven vůr datselve gelt, uns brůderen wederzege(i)vene, we it mit eme kůme, na allen den vůrworden, als it vurs. steit, sůnder argelist.
+  cs: |-
+    6. Dále se má manželka každého mistra, má-li nějakou, spolu se svým mužem zavázat a slíbit, že nám bratřím tytéž peníze vrátí, ať to s ním dopadne jakkoli, podle všech úmluv, jak výše řečeno, bez lsti.
+- typ: odstavec
+  de: Eintreibung der Bruderschaftsgelder von den gewesenen Meistern.
+  cs: Vymáhání peněz bratrstva od bývalých mistrů.
+- typ: odstavec
+  de: |-
+    7. Ever die meistere, de(i) na zijden sint, solen darzů verbůnden syn: Were dat sagge, dat eynich der meistere, de(i) vůr in hait geweist, ove enich siner burgen datselve gelt neit in geven up de(i)selve zijt na allen den vurworden, als it vurs. steit, dat si datselve gelt van unser weygen heyschen solen van in inde invorderen mit gereichte ove ayn gereichte, we it in werden mag, ayn argelist.
+  cs: |-
+    7. Dále mistři, kteří jsou v té době [v úřadě], k tomu mají být zavázáni: Kdyby se stalo, že by některý z mistrů, kteří byli před nimi, nebo některý z jeho ručitelů tytéž peníze v tutéž dobu podle všech úmluv, jak výše řečeno, nevydal, mají tytéž peníze naším jménem od nich žádat a vymáhat soudně nebo mimosoudně, jak jen jim to bude možné, bez lsti.
+- typ: odstavec
+  de: Befreiung vom Meisteramt.
+  cs: Osvobození od mistrovského úřadu.
+- typ: odstavec
+  de: |-
+    8. Vort is dat gevůrwert under uns: Soweilg unser brudere meister wirt gekoren inde datselve gelt under uns brůderen neit verburgen in moychte nog in kůnde ayn eyncherhande argelist bi syme eyde, dat de(i) sal ge(i)ven inde bezalen seis mark penninge, as genge in(de) geve is, vůr syne meisterschaf uns brůderen in dat schryn inde sal damede verdeynt sijn. Inde wir brůdere solen eynen anderen meister keysen under uns in syne stat ayn argelijst; also dat hey de(i) seis m. geven sal binnen viere wechgen, darna dat hey gekoren wart zů eyne meister. Inde geve hey des geltz neit mit namen seis m., als it vurs. steit, so is hey unser geselschaf us inde hait sine brůderschaf verloren.
+  cs: |-
+    8. Dále je mezi námi ujednáno: Kdo z nás bratří bude zvolen mistrem a bez jakékoli lsti na svou přísahu nemohl ani nedokázal za tytéž peníze postavit mezi námi bratry ručitele, ten má dát a zaplatit nám bratřím do pokladnice za svůj mistrovský úřad {meisterschaf} šest marek peněz, jaké jsou běžné a platné, a tím má být [považován za] vysloužilého {verdeynt}. A my bratři máme mezi sebou bez lsti zvolit na jeho místo jiného mistra; a to tak, že on má těch šest marek dát do čtyř týdnů poté, co byl zvolen mistrem. A kdyby ty peníze, totiž šest marek, nedal, jak výše řečeno, je vyloučen z našeho společenství {geselschaf} a ztratil své bratrstvo.
+- typ: odstavec
+  de: ¹ Bekannte.
+  cs: ¹ Známí.
+poznamky:
+- n: 1
+  text: |-
+    Ležení (leisten, Einlager) byla středověká forma ručení: upomenutý ručitel musel pobývat v určené hospodě na vlastní útraty, dokud dluh nebyl zaplacen. „Sachwalde“ je hlavní dlužník (tj. mistr, za něhož se ručí).

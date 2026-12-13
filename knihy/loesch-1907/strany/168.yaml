@@ -1,0 +1,93 @@
+id: '168'
+list: '168'
+strana: verso
+sken: 175
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    recognicionibus, hoc ipsi magistri fraternitati in continenti refundere tenebuntur. Si vero aliquis defectus ipsis magistris occurreret in huiusmodi expensis, hunc defectum ipsa fraternitas ipsis magistris tenebitur refundere et resarcire.
+  cs: |-
+    uznání, jsou to mistři {magistri} povinni bratrstvu {fraternitati} neprodleně vrátit. Pokud by však mistrům při takových výlohách vznikl nějaký schodek, je bratrstvo povinno jim tento schodek vrátit a nahradit.
+- typ: odstavec
+  de: Pflicht, das Meisteramt anzunehmen.
+  cs: Povinnost přijmout úřad mistra.
+- typ: odstavec
+  de: |-
+    13. Preterea quicunque electus in magistrum vel requisitorem hoc renueret acceptare, ille solvet fraternitati nostre nomine pene ipso facto statim duas marchas bonorum denariorum coloniensium predictorum; ita quod, si infra quindenam immediate subsequentem solvendo pro pena dictas duas marchas non dederit et electioni sue consenserit, quod extunc ipse et heredes sui erunt perpetue privati fraternitate nostra predicta nunquam eandem recuperaturi.
+  cs: |-
+    13. Kromě toho kdokoli, kdo by byl zvolen mistrem nebo vymahačem {requisitorem} a zdráhal by se to přijmout, zaplatí našemu bratrstvu tím samým ihned jako pokutu {pene} dvě marky {marchas} dobrých výše řečených kolínských peníků {denariorum}; a to tak, že kdyby do čtrnácti dnů bezprostředně následujících řečené dvě marky jako pokutu nezaplatil ani nesvolil ke své volbě, budou on i jeho dědicové navěky zbaveni našeho řečeného bratrstva a nikdy je znovu nezískají.
+- typ: odstavec
+  de: Vorbehalt der Abänderung.
+  cs: Výhrada změn.
+- typ: odstavec
+  de: |-
+    14. Salvo nobis et fraternitati nostre in omnibus et per omnia iure addendi, minuendi, corrigendi et declarandi omnia et singula supradicta.
+  cs: |-
+    14. S výhradou práva pro nás a naše bratrstvo ve všem a ve všech ohledech všechno výše řečené i každou jednotlivost doplňovat, krátit, opravovat a vykládat.
+- typ: odstavec
+  de: |-
+    In cuius rei testimonium et ampliorem firmitatem nos, qui sigilla propria habuimus, ea apposuimus huic scripto. Nos vero propria sigilla non habentes contenti sumus sigillis aliorum hiis appensis. Datum et actum anno domini millesimo trecentesimo undecimo in crastino dominice, qua cantatur reminiscere.
+  cs: |-
+    Na svědectví toho a pro větší pevnost jsme my, kdo jsme měli vlastní pečeti, je k tomuto spisu připojili. My však, kdo vlastní pečeti nemáme, spokojujeme se s pečetěmi ostatních, které jsou zde přivěšeny. Dáno a jednáno léta Páně tisícího třístého jedenáctého, nazítří po neděli, kdy se zpívá Reminiscere.
+- typ: odstavec
+  de: H. U. A. n. 760ᵃ G. B. Urschrift Pergament. 28 Löcher für Siegelschnüre.
+  cs: H. U. A. n. 760ᵃ G. B. Originál, pergamen. 28 otvorů pro pečetní šňůry.
+- typ: nadpis
+  uroven: 2
+  de: 392. 1317 Juni 25. Die genannten gewesenen Meister der Gewandschneiderbruderschaft treffen Bestimmungen über die Wahl, die Amtsgewalt und die finanziellen Ansprüche und Leistungen der Meister¹.
+  cs: 392. 25. června 1317. Jmenovaní bývalí mistři bratrstva kupců se suknem vydávají ustanovení o volbě mistrů, o jejich úřední pravomoci a o jejich finančních nárocích a povinnostech¹.
+- typ: odstavec
+  de: 'Die Einleitung entspricht derjenigen in n. 391 bis auf die Namen. Diese lauten:'
+  cs: 'Úvod odpovídá úvodu č. 391 až na jména. Ta znějí:'
+- typ: seznam
+  de:
+  - (1) Wernerus Overstoltz de Santkulen scabinus,
+  - (2) Symon dictus Rodstok,
+  - (3) Iohannes de s. Egidio,
+  - (4) Franco dictus Loschart,
+  - (5) Hermannus de Mummerslog dictus de Alauda,
+  - (6) Rycholfus de Mummerslog,
+  - (7) Gobelinus filius quondam Gysonis,
+  - (8) Lodewicus eius frater,
+  - (9) Mathias dictus Scheyve,
+  - (10) Wernerus filius quondam Pantaleonis de Molenheym,
+  - (11) Anselmus de Wůlkenburg,
+  - (12) Iohannes dictus Florin,
+  - (13) Cristianus de Walingassen,
+  - (14) Iacobus Hardevůst de Botin,
+  - (15) Henricus Stillekin filius quondam Martini,
+  - (16) Thilmannus de Heynsberg et
+  - (17) Hermannus sororius eius de Arca filius quondam Iohannis Gyse.
+  cs:
+  - (1) Wernerus Overstoltz ze Santkulen, šepmistr {scabinus},
+  - (2) Symon zvaný Rodstok,
+  - (3) Iohannes od sv. Egidia,
+  - (4) Franco zvaný Loschart,
+  - (5) Hermannus z Mummerslog zvaný de Alauda,
+  - (6) Rycholfus z Mummerslog,
+  - (7) Gobelinus, syn zesnulého Gysa,
+  - (8) Lodewicus, jeho bratr,
+  - (9) Mathias zvaný Scheyve,
+  - (10) Wernerus, syn zesnulého Pantaleona z Molenheymu,
+  - (11) Anselmus z Wůlkenburgu,
+  - (12) Iohannes zvaný Florin,
+  - (13) Cristianus z Walingassen,
+  - (14) Iacobus Hardevůst z Botinu,
+  - (15) Henricus Stillekin, syn zesnulého Martina,
+  - (16) Thilmannus z Heynsbergu a
+  - (17) Hermannus, jeho švagr, de Arca, syn zesnulého Iohanna Gyse.
+- typ: odstavec
+  de: Weiter lautet die Einleitung wie in n. 391.
+  cs: Dále zní úvod jako v č. 391.
+- typ: odstavec
+  de: Wahl d. Meister vor Johannis, Annahmepflicht.
+  cs: Volba mistrů před svátkem sv. Jana, povinnost volbu přijmout.
+- typ: odstavec
+  de: 1. Quod nos quolibet anno cum maiore parte eligemus duos magistros et requisitores ex fratribus nostris deservitis aut non
+  cs: 1. Že každý rok většinou hlasů zvolíme dva mistry a vymahače z našich bratří vysloužilých {deservitis} nebo nevysloužilých,
+- typ: odstavec
+  de: ¹ Nur die neuen Bestandteile sind abgedruckt. Im Übrigen wird auf n. 391 verwiesen, wo die geringeren Abweichungen vermerkt sind.
+  cs: ¹ Otištěny jsou jen nové části. Jinak se odkazuje na č. 391, kde jsou zaznamenány menší odchylky.

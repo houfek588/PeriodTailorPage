@@ -1,0 +1,48 @@
+id: '512'
+list: '512'
+strana: verso
+sken: 519
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 765. 1433. Prozess gegen D. Knoch.
+  cs: 765. 1433. Proces s D. Knochem.
+- typ: nadpis
+  uroven: 3
+  de: I. 1433 April 23. Ditmar Knoch wullenweiver. Der zu Grevenbroich verhaftete frühere Kölner Wollenweber D. Knoch bekennt, mit einer nachgemachten Zange Tücher selbst gestempelt zu haben, sowie ungestempelte Tücher verhandelt zu haben.
+  cs: I. 23. dubna 1433. Ditmar Knoch, tkadlec vlny. Bývalý kolínský tkadlec vlny D. Knoch, zatčený v Grevenbroichu, přiznává, že padělanými kleštěmi sám plomboval sukna a že prodával neplombovaná sukna.
+- typ: odstavec
+  de: |-
+    Dit is, dat Ditmar Knoch wullenwever, der zu Coelne plach zu woinen und uisser Coelne gezoigen was ind zu des Greven broich sich niedergeslagen hadde, daselbs in gevenkenis bekant hait:
+  cs: |-
+    Toto je, co Ditmar Knoch, tkadlec vlny {wullenwever}, který dříve bydlíval v Kolíně, z Kolína se odstěhoval a usadil se v Grevenbroichu, tamtéž ve vězení přiznal:
+- typ: odstavec
+  de: |-
+    In den jairen uns herren duisent vierhondert druinddrissisch des donrestags op s. Joeris dach schickden unse herren v. r. ire vrunde mit namen Gerart van dem Voisse, Kirstiain van Lechnich, Clais van Eylsich zu des Greven broich, umb zu verhoiren geleigenheit der sachen van den wullendoichen, die Ditmar vurs. binnen Coelne gemacht ind gehandelt hadde. Ind Herman van Seendorp zerzijt kelner daselbs van weigen des hogeborn fursten hern Adolphs herzougen zu Guylche ind zu dem Berge was mit daan ind over, dat Ditmar vurs. ain wedoin gesacht ind bekant hait, gelijch herna geschreven steit:
+  cs: |-
+    Léta Páně tisícího čtyřstého třicátého třetího, ve čtvrtek na den sv. Jiří, vyslali naši páni z rady své přátele, jmenovitě Gerarta van dem Voisse, Kirstiaina van Lechnich a Claise van Eylsich, do Grevenbroiche, aby vyslechli, jak se mají věci s vlněnými sukny {wullendoichen}, která výše řečený Ditmar v Kolíně vyrobil a jimiž obchodoval. A Herman van Seendorp, tehdejší tamní správce {kelner} jménem urozeného knížete pana Adolfa, vévody jülišského a bergského, byl při tom, když výše řečený Ditmar bez mučení {ain wedoin} vypověděl a přiznal, jak je níže psáno:
+- typ: odstavec
+  de: |-
+    1. In dem irsten so hait Ditmar vurs. gesacht: Doe iem sine doiche en deil misrachden, ind in dat slichthuis brachte, so bat hei den knecht, dat hei iem daeinne behulplich were. So behalp iem der knecht zu zwen of zu drin maelen ind gaff iem blij, die Ditmar selver an sine doicher deide, as in der knecht gewijst hadde. Ind vort so hantierde der knecht dat, als dat sijn seulde.
+  cs: |-
+    1. Předně výše řečený Ditmar řekl: Když se mu jeho sukna {doiche} zčásti nepovedla a [on je] přinesl do hladírny {slichthuis}, poprosil tovaryše {knecht}, aby mu v tom byl nápomocen. Tovaryš mu tedy dvakrát nebo třikrát pomohl a dal mu olověné plomby {blij}, které Ditmar sám připevnil na svá sukna, jak mu tovaryš ukázal. A dále s tím tovaryš zacházel tak, jako by to bylo v pořádku.
+- typ: odstavec
+  de: |-
+    2. Item doe dis zu viel wart, doe sachte der knecht zu Ditmar: „Ich will uch raet geven, ein ijseren zu machen laissen, dat ir dis allen dach niet en durft“. Doe sachte Ditmar: „Woe sall ich daran gerachen¹? Die iseren sijnt doch geslossen ind verwart“. Doe schreif iem der knecht up einen scheverstein, wie dat iseren sijn seulde, ind wijste in up den Doymhoff, dae seulde hei id laissen machen umb dri s.; doch so gaff hei 4 s. daevan. Ind wanne dat ijseren gemacht were, so seulde hei id den knecht laissen sien, als hei dat ouch gedain have.
+  cs: |-
+    2. Dále, když toho bylo příliš mnoho, řekl tovaryš Ditmarovi: „Poradím vám, dejte si udělat železo {ijseren}, abyste tohle všechno nepotřeboval každý den.“ Ditmar řekl: „Jak se k němu dostanu¹? Železa jsou přece zamčená a střežená.“ Tovaryš mu tedy napsal na břidlicovou tabulku {scheverstein}, jak má železo vypadat, a poslal ho na Dómské nádvoří (Doymhoff), kde si je měl dát udělat za tři šilinky {s.}; dal za ně však 4 šilinky. A až bude železo hotové, měl je ukázat tovaryšovi, což také učinil.
+- typ: odstavec
+  de: |-
+    3. Item doe Ditmar dit iseren gehat hait, wanne iem dan ein doich misrachde, des hei niet koen en was zu verkoufen, so sloich hei dat blij daran mit dem ijseren.
+  cs: |-
+    3. Dále, když už Ditmar to železo měl, kdykoli se mu pak nějaké sukno nepovedlo, takže se ho neodvážil prodat, vtiskl na ně tím železem olověnou plombu.
+- typ: odstavec
+  de: |-
+    4. Item hait Ditmar gesacht, dat Johan Luynrich zu iem sprache: „Dieser dinge wirt zu vel; qweme dit uis, so en wert ir noch wir alle niet waile daeran“. Ouch so have Johan Lunrich ein par hosen van eime doiche gerissen ind seichte: „Die will ich neimen, die sint mime soene Kirstgin gut“. Doe en weulde Ditmar iem der niet weigeren, want hei meinte, dat hei sine dinge alle waile wiste.
+  cs: |-
+    4. Dále Ditmar řekl, že mu Johan Luynrich pravil: „Těch věcí je příliš mnoho; kdyby to vyšlo najevo, nebylo by dobře ani vám, ani nám všem.“ Také prý Johan Lunrich odtrhl z jednoho sukna [látku na] pár nohavic {hosen} a řekl: „Ty si vezmu, ty se hodí mému synovi Kirstginovi.“ Ditmar mu je nechtěl odepřít, protože se domníval, že ten o všech jeho věcech dobře ví.
+- typ: odstavec
+  de: ¹ treffen, gelangen.
+  cs: ¹ trefit, dostat se [k něčemu].

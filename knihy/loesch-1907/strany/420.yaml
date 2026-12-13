@@ -1,0 +1,56 @@
+id: '420'
+list: '420'
+strana: verso
+sken: 427
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Priestern und Schwestern (mit Ausnahme derer von der Stolchgasse) am 15. Dez. vorgelesen als auch am 20. Dez. den vorgeladenen Seidmachern und Seidmacherinnen. Es folgen Abschriften der Entwürfe für die Reverse, welche Weissefrauenkloster, Gereonsstrassenkonvent und Reimersgassenkonvent ausstellen sollten, mit dem Bemerken, dass die übrigen ähnlich gehalten waren. Die Beschränkung auf 10 Jahre steht in dem Reverse des Gereonsstrassenkonventes nicht. In demselben Reverse steht auch, dass der Konvent mit seinen Personen sich mit den anderen ihm zugestandenen Gewerbszweigen (ampten) behelfen soll.
+  cs: |-
+    kněžím a sestrám (s výjimkou těch ze Stolchgasse) 15. prosince, tak i 20. prosince předvolaným hedvábníkům a hedvábnicím. Následují opisy návrhů reversů, které měly vystavit klášter Bílých paní, konvent v ulici sv. Gereona a konvent v Reimersgasse, s poznámkou, že ostatní byly zněním podobné. Omezení na 10 let v reversu konventu v ulici sv. Gereona není. V témž reversu stojí také, že se konvent se svými osobami má živit ostatními řemesly {ampten}, která mu jsou povolena.
+- typ: odstavec
+  de: Rmem. II ff. 70—74.
+  cs: Rmem. II ff. 70–74.
+- typ: nadpis
+  uroven: 2
+  de: 652. 1469 Juni 20. Sijdspenressampt. Der Rat genehmigt deren neuen Amtsbrief¹ und beschliesst, zwei Ratsherren, halbjährlich je einen, zur Mitaufsicht über die Arbeiten zu ernennen².
+  cs: 652. 20. června 1469. Cech přadlen hedvábí {Sijdspenressampt}. Rada schvaluje jeho novou cechovní listinu¹ a usnáší se jmenovat dva radní, na každé pololetí jednoho, ke spoludozoru nad pracemi².
+- typ: odstavec
+  de: |-
+    Unse herren v. r. haint gehoirt den nuwen brief des sidspenressenamptz ind deme ampte sulchen brief zogelaissen ind bevoilen zo geven ind mit verdragen, dat man zo allen halven jairen einen raitzman soile kiesen, der zo gesinnen der meistere ind meisteren desselven amptz mit in umbgain, dat werke besien ind daevan ouch mit ind geliche den meisteren ind meistersen presencie haven ind deilen sall, updat id bequemlichen bereidt ind gemacht werde. Ouch sullen die zwene raitzmanne mit den meisteren gaen, wanne sij des gesinnen, an die geistliche ende, zo besien, of dair einche sijde gesponnen wurde, dat an onse herren vortzobrengen.
+  cs: |-
+    Naši páni z rady vyslechli novou listinu cechu přadlen hedvábí {sidspenressenamptz}, tuto listinu cechu povolili a nařídili ji vydat a zároveň se usnesli, že se má každého půl roku zvolit jeden radní {raitzman}, který má na žádost mistrů a mistrových {meisteren} téhož cechu s nimi obcházet a prohlížet práci a má z toho také spolu s mistry a mistrovými a stejně jako oni mít a dělit prezenční peníze {presencie},[^1] aby byla [práce] náležitě připravena a zhotovena. Také mají oba radní chodit s mistry, kdykoli o to požádají, do duchovních domů {geistliche ende}, aby prohlédli, zda se tam nespřádá nějaké hedvábí, a to oznámit našim pánům.
+- typ: odstavec
+  de: Concordatum anno LXIX up dinxtach 20 daiges in iunio referente Gerardo Schymmelpennynck.
+  cs: Usneseno roku [14]69 v úterý 20. června, referoval Gerardus Schymmelpennynck.
+- typ: odstavec
+  de: Rmem. II f. 121.
+  cs: Rmem. II f. 121.
+- typ: nadpis
+  uroven: 2
+  de: 653. 1470. Streitigkeiten der Seidspinnerinnen mit den Beginen und Nonnen.
+  cs: 653. 1470. Spory přadlen hedvábí s bekyněmi a jeptiškami.
+- typ: nadpis
+  uroven: 3
+  de: I. 1470 Febr. 26. Sijdspenrissen contra beginas³.
+  cs: I. 26. února 1470. Přadleny hedvábí {Sijdspenrissen} proti bekyním³.
+- typ: odstavec
+  de: Officium sijdspenrissen scribit memorans conclusionis facte, quod begine et sorores in conventibus non filabunt sericam, et
+  cs: Cech přadlen hedvábí píše a připomíná učiněné usnesení, že bekyně a sestry v konventech nebudou příst hedvábí, a
+- typ: odstavec
+  de: ¹ Derselbe ist nicht erhalten. Sie erhielten, wie es scheint, gleichzeitig mit den Seidmacherinnen (vgl. n. 62) einen Amtsbrief. Dahmen, Beitr. z. Gesch. d. Kölner Seidamtes II S. 5 zitiert einen Amtsbrief des Seidspinnerinnenamtes v. 1456 Okt. 22. In demselben sei unter anderem verboten, dass die Seidmacherinnen ihr Rohmaterial ausserhalb Kölns verarbeiten liessen. Ich habe diesen Brief, dessen Quelle nicht angegeben ist, nicht auffinden können.
+  cs: ¹ Ta se nedochovala. Jak se zdá, dostaly přadleny cechovní listinu současně s hedvábnicemi (srov. č. 62). Dahmen, Beitr. z. Gesch. d. Kölner Seidamtes II S. 5 cituje cechovní listinu cechu přadlen hedvábí z 22. října 1456. V ní bylo prý mimo jiné zakázáno, aby hedvábnice dávaly svou surovinu zpracovávat mimo Kolín. Tuto listinu, jejíž pramen není uveden, se mi nepodařilo nalézt.[^2]
+- typ: odstavec
+  de: ² Vgl. hierzu Bd. I S. 256.
+  cs: ² Srov. k tomu sv. I S. 256.
+- typ: odstavec
+  de: '³ Diese Notiz ist überschrieben: die lune 26 februarii.'
+  cs: '³ Tento záznam je nadepsán: die lune 26 februarii (v pondělí 26. února).'
+poznamky:
+- n: 1
+  text: 'Presencie (lat. praesentia) – prezenční peníze, poplatek či podíl vyplácený za osobní účast (zde patrně za účast na prohlídce práce); radní se o ně dělí stejně jako mistři a mistrové cechu.'
+- n: 2
+  text: 'Čísla 62, 63 a 64, na která editor zde i na dalších stranách odkazuje, nejsou listinami tohoto oddílu; jde patrně o cechovní listiny hedvábnic otištěné v I. svazku edice (č. 62 cechovní listina otištěná v úplnosti, č. 63 listina z 22. srpna 1470, č. 64 návrh z roku 1480).'

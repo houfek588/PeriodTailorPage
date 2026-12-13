@@ -1,0 +1,60 @@
+id: '501'
+list: '501'
+strana: recto
+sken: 508
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: macht, dat beslempt were, die sall sinen loin van dem doiche verloiren hain ind sall darzo einen gl. zo boissen gelden. Ind were sache, dat he dat doich besseren moechte, so sall iem der loin zo staden stain, mer he sall den gl. zo boissen gelden, ind iem des niet zo laissen.
+  cs: upravil tak, že by bylo zablácené {beslempt}[^1], ztratí za to sukno {doiche} svou mzdu a k tomu zaplatí jeden zlatý {gl.} pokuty. A kdyby to sukno mohl napravit, má mu mzda zůstat, ale zlatý pokuty zaplatí a nemá se mu to prominout.
+- typ: odstavec
+  de: Ungestempelte Tücher nicht zu glätten.
+  cs: Neoplombovaná sukna se nesmějí hladit.
+- typ: odstavec
+  de: 4ᵃ. Vort were sache, dat einich slichter were, die einich doich vielte of lies valden, dat binnen Coelne gemacht were, id en were dan geblijet up der ramen mit der zangen, die sall zweilf gl. zo boissen geven, asducke as man in damit bevunde, ind iem des niet zo laissen. Ind were sache, dat einich slichter were of slichterskneicht, die ein blij an ein doich hienge, die en sall sich binnen dem jaire an dem ampte niet geneiren.
+  cs: 4ᵃ. Dále kdyby některý hladič sukna {slichter} složil {vielte} nebo dal složit nějaké sukno vyrobené v Kolíně, aniž by bylo na rámu oplombováno plombovacími kleštěmi {zangen}, zaplatí dvanáct zlatých pokuty, kolikrát by s tím byl přistižen, a nemá se mu to prominout. A kdyby některý hladič nebo hladičský tovaryš [sám] přivěsil na sukno olověnou plombu {blij}, ten se po dobu roku nesmí řemeslem živit.
+- typ: odstavec
+  de: Keine unsaubern Tücher zu glätten.
+  cs: Nečistá sukna se nesmějí hladit.
+- typ: odstavec
+  de: 5. Vort so haint verdragen meistere ind broedere, dat gein slichter gein doich en sall slichten, dat beslempt is. Ind were sache, dat einich slichter were, die ein doich slechde, dat beslempt were, die gilt eine m. zo boissen, asducke as he damit bevunden wurde.
+  cs: 5. Dále se mistři a bratři usnesli, že žádný hladič nesmí hladit sukno, které je zablácené. A kdyby některý hladič hladil sukno, které by bylo zablácené, zaplatí jednu marku pokuty, kolikrát by s tím byl přistižen.
+- typ: odstavec
+  de: Erstes Hallenbuch Z 191 ff. 9—10.
+  cs: První kniha haly Z 191 ff. 9–10.
+- typ: nadpis
+  uroven: 2
+  de: 748. c. 1400¹. Beschluss des Wollenamtes betr. die Vorbereitungen zu den Frankfurter Messen.
+  cs: 748. Kolem roku 1400¹. Usnesení cechu tkalců vlny o přípravách na frankfurtské veletrhy.
+- typ: odstavec
+  de: Vort is oeverdragen, dat man engeine doiche . . . .ᵇ dage vur s. Bartholomeis dage ind seiss dage na s. Bartholomeis dage, . . . .ᵇ dage des maendages vur halfvasten ind seiss dage darna volgende niemanne en sall blijen up der ramen umb des willen, dat mallich sin doiche de zijtlicher bereide ind ouch die zijtlicher zo marte komen. Ind sowe sin gewant wilt zo marte senden, de sal dat gewant beslagen haen ind dat gewant vur undergank der sunnen buissen Coelne hain, as des niesten dages na s. Bartholomeis dage ind des maendages vur halfvasten. Ind sowe herweder in eincher wijs dede, asmanich doich as man darenboiven zo marte sente, asmaench m. zo boissen, id en were dan sache, dat gotzgewalt of herrennoit dat breche. Ind as dat geschege, so soilen meistere ind broedere² darup warden, so man ierste varen mach ind dat dem gemeinen ampt kunt doin, ind mallich sich darna zo richten up die vurs. boisse.
+  cs: Dále je ujednáno, že […]ᵇ dní před svátkem sv. Bartoloměje a šest dní po svátku sv. Bartoloměje [a] […]ᵇ dní před pondělím před středopostím {halfvasten} a šest dní potom se nikomu nemají na rámu {ramen} plombovat {blijen} žádná sukna, aby každý svá sukna tím dříve připravil a aby také tím dříve přišla na trh. A kdo chce své sukno {gewant} poslat na trh, ten má mít sukno zabalené {beslagen} a mít je před západem slunce mimo Kolín, totiž nazítří po svátku sv. Bartoloměje a v pondělí před středopostím. A kdo by proti tomu jakkoli jednal, kolik suken by nad to poslal na trh, tolik marek pokuty, ledaže by tomu zabránila vyšší moc {gotzgewalt} nebo válečná nouze {herrennoit}[^2]. A kdyby se tak stalo, mají mistři a bratři² dávat pozor, kdy se bude moci nejdříve jet, a oznámit to celému cechu, a každý se má podle toho řídit pod výše řečenou pokutou.
+- typ: odstavec
+  de: Erstes Hallenbuch Z 191 f. 10.
+  cs: První kniha haly Z 191 f. 10.
+- typ: nadpis
+  uroven: 2
+  de: 748 A. c. 1400. Ordnung der Wollküche.
+  cs: 748 A. Kolem roku 1400. Řád vlnařské kuchyně {Wollküche}.
+- typ: odstavec
+  de: Gedruckt Stein II SS. 113—114.
+  cs: Otištěno Stein II SS. 113–114.
+- typ: odstavec
+  de: 'a) § 4 ist durchgestrichen, am Rande steht: vacat.'
+  cs: 'a) § 4 je přeškrtnut, na okraji stojí: vacat.'
+- typ: odstavec
+  de: b) Die ursprüngliche Zahl ist beidemal ausradirt, darüber von anderer Hand zweilf geschrieben.
+  cs: b) Původní číslo je v obou případech vyškrábáno a nad ním je jinou rukou napsáno zweilf (dvanáct).
+- typ: odstavec
+  de: ¹ Für die Datierung gilt dasselbe wie für n. 746.
+  cs: ¹ Pro datování platí totéž jako pro č. 746.
+- typ: odstavec
+  de: '² n. 766 VII statt meistere ind broedere nunmehr: diegene, die mit der zangen geent.'
+  cs: '² Č. 766 VII má místo meistere ind broedere nyní: diegene, die mit der zangen geent (ti, kdo obcházejí s plombovacími kleštěmi).'
+poznamky:
+- n: 1
+  text: 'Beslempt – zablácené, zanesené kalem (nedostatečně vyprané), tedy nečisté sukno; srov. marginálie editora „Unreine Tücher“ a „Keine unsaubern Tücher zu glätten“.'
+- n: 2
+  text: 'Gotzgewalt („Boží moc“) – vyšší moc, např. povodeň nebo nepohoda; herrennoit („panská nouze“) – překážka způsobená válkou nebo zásahem pánů, např. nejistota cest.'

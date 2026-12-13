@@ -1,0 +1,66 @@
+id: '288'
+list: '288'
+strana: verso
+sken: 295
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Hutmacher.
+  cs: Kloboučníci (Hutmacher).
+- typ: nadpis
+  uroven: 2
+  de: |-
+    518. 1444 März—Nov. Streit zwischen J. Virnuss und dem Hutmacheramte betr. seinen zweiten Verkaufsladen.
+  cs: |-
+    518. Březen–listopad 1444. Spor mezi J. Virnussem a cechem kloboučníků o jeho druhý prodejní krám.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    I. 1444 April 3. Johan Virnuss. Der Rat will ihn wegen des an ihn vermieteten Gadems gegen die Beschwerde¹ des Hutmacheramts schützen².
+  cs: |-
+    I. 3. dubna 1444. Johan Virnuss. Rada ho chce chránit proti stížnosti¹ cechu kloboučníků ohledně krámu, který mu pronajala².
+- typ: odstavec
+  de: |-
+    Unsen herren is vurkomen van Johanne Virnůss, dat iem van den hoedemecheren in sijne medonge, he mit unsen herren angegangen hait van dem huisgin of gadom, an dem Lijnwaetzmarte geleigen, gedragen werde, dat he der medongen niet na innehalt sijns briefs, he darup gemacht, gebruichen moege. So haint unse herren verdragen ind willen, dat man dem vurs. Johanne Virnůss sijne medonge halde ind darin niet en drage boiven die vurs. sijne brieve.
+  cs: |-
+    K našim pánům došlo od Johanna Virnůsse, že mu kloboučníci {hoedemecheren} zasahují do jeho nájmu {medonge}, který uzavřel s našimi pány o domek nebo krám {gadom} ležící na Plátenném trhu (Lijnwaetzmart), takže nemůže nájmu užívat podle obsahu své listiny, která mu na to byla vydána. Proto se naši páni usnesli a chtějí, aby se výše řečenému Johannu Virnůssovi jeho nájem zachoval a aby se mu do něj nezasahovalo proti jeho výše řečeným listinám.
+- typ: odstavec
+  de: |-
+    Concordatum feria sexta post iudica anno 44 etc. ad relacionem Iohannis Bodenclop et Iohannis Hauschilt.
+  cs: |-
+    Usneseno v pátek po [neděli] Iudica roku [14]44 atd. na zprávu Johanna Bodenclopa a Johanna Hauschilta.
+- typ: odstavec
+  de: Rmem. II f. 23'.
+  cs: Rmem. II f. 23'.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    II. 1444 Nov. 11. Der Rat vermittelt zwischen J. Virnuss und dem Hutmacheramt dahin, dass ersterer das gemietete Gadem binnen Jahresfrist schliesst.
+  cs: |-
+    II. 11. listopadu 1444. Rada zprostředkovává mezi J. Virnussem a cechem kloboučníků dohodu, že první z nich do roka zavře najatý krám.
+- typ: odstavec
+  de: |-
+    Unse herren haint bevoilen, alle verdrach, sij tuschen dem hoedemecherampte ind Johann Viernuss gemacht ind verdragen haint, uiszodoin ind zo cancelleren, ind haint vort tuschen beiden partijen asverre oevermitz ire frunde mit namen beide rentmeistere zerzijt, Herman van Bruwilre, Thijs van Tijtz ind Johann Hauschilt gesprochen, dat sij alre vurledener sachen gutlichen eins, ind Johann irme amptzbrieve gehoirsam soele sijn, ind dat gadom, Johan van unsen herren gehadt ind gemedt hait, vort van paeschen oever ein jar halden sall na luide des brieves, he van der medongen hait; ind achter der zijt sall he der medongen nietme zo doin haven.
+  cs: |-
+    Naši páni přikázali všechna usnesení, která mezi cechem kloboučníků {hoedemecherampte} a Johannem Viernussem učinili a ujednali, vyškrtnout a zrušit, a dále skrze své přátele, jmenovitě oba tehdejší rentmistry {rentmeistere}, Hermana van Bruwilre a Thijse van Tijtz, a Johanna Hauschilta, mezi oběma stranami vyřkli, že mají být ve všech minulých věcech smírně zajedno a že Johann má být poslušen jejich cechovní listiny {amptzbrieve} a že krám {gadom}, který Johan měl a najal od našich pánů, má podržet ještě rok od Velikonoc podle znění listiny, kterou o nájmu {medongen} má; a po té době už nemá mít s nájmem nic společného.
+- typ: odstavec
+  de: |-
+    Concordatum et relatum per Hermannum de Bruwijlre et Mathiam de Tijtz die Martini anno 1444³.
+  cs: |-
+    Usneseno a oznámeno Hermannem de Bruwijlre a Mathiasem de Tijtz na den sv. Martina roku 1444³.
+- typ: odstavec
+  de: Rmem. II f. 23'.
+  cs: Rmem. II f. 23'.
+- typ: odstavec
+  de: ¹ Wahrscheinlich auf Grund von n. 39 § 13.
+  cs: ¹ Pravděpodobně na základě č. 39 § 13.
+- typ: odstavec
+  de: ² Die Verordnung ist durchgestrichen.
+  cs: ² Nařízení je přeškrtnuto.
+- typ: odstavec
+  de: |-
+    ³ In dem Verzeichnis der städtischen Hauszinseinnahmen von 1446 Juni 6 (Stein II n. 202 V) finden sich noch 5 Gulden von einem Gadem des J. Virnuss.
+  cs: |-
+    ³ V soupisu městských příjmů z domovních činží ze 6. června 1446 (Stein II č. 202 V) je ještě uvedeno 5 zlatých z krámu J. Virnusse.

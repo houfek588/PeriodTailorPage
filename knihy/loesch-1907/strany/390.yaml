@@ -1,0 +1,112 @@
+id: '390'
+list: '390'
+strana: verso
+sken: 397
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    I. Text des Ratsmemorialbuches.
+  cs: |-
+    I. Text pamětní knihy rady.
+- typ: odstavec
+  de: |-
+    Unse herren v. r. haint verdragen, dat die vrauwen, die dat schroederampt hantierent, van nů vortan vrauwencleider mogen machen, zo verstain nůwe, gebilde sarrocke¹ ind underwambensᵃ van tirteidoiche, ind vort alreleie vrauwenunderwambens van alden cleideren zo machen. Ind anders en solen sij geine ander nuwe schroederwerk machen.
+  cs: |-
+    Naši páni z rady se usnesli, že ženy, které provozují krejčovské řemeslo {schroederampt}, smějí odnynějška dělat ženské šaty {vrauwencleider}, totiž nové [šaty] ze vzorovaného barchetu {gebilde sarrocke}¹ a spodní kabátce {underwambens}ᵃ z tirety {tirteidoiche}, a dále dělat ze starých šatů všelijaké ženské spodní kabátce {vrauwenunderwambens}[^1]. Jinou novou krejčovskou práci {schroederwerk} však dělat nemají.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    II. Text von Z 163.
+  cs: |-
+    II. Text Z 163.
+- typ: odstavec
+  de: |-
+    Unse heren v. r. haint verdragen, dat die vrawen, die sich mit dem ampt generen, dat die moegen machen van gebilden sarrockᵇ vrawenunderkleider ind ouch van tirtei, ind vort van aldem werk, dat in kumpt. Ind sullen vort geinrelei nůwe werk machen van siden noch van wullen, it si, wat et si.
+  cs: |-
+    Naši páni z rady se usnesli, že ženy, které se tímto řemeslem živí, smějí dělat ženské spodní šaty {vrawenunderkleider} ze vzorovaného barchetu {gebilden sarrock}ᵇ a také z tirety {tirtei}, a dále ze starého díla, které k nim přijde. A nemají dále dělat žádné nové dílo z hedvábí {siden} ani z vlny {wullen}, ať je to cokoli.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Weiterer Text von Z 163.
+  cs: |-
+    Další text Z 163.
+- typ: odstavec
+  de: |-
+    Der dach gink ain den irsten mandach in der vasten in dem jair unses here MCCCCXXVIᶜ.
+  cs: |-
+    Platit začalo první pondělí v postě léta Páně 1426ᶜ.
+- typ: odstavec
+  de: |-
+    Uisgesacht oevermitz Heynrych van Elverfelde ind Phylyps van der Sleyden.
+  cs: |-
+    Vyhlášeno prostřednictvím Heynrycha van Elverfelde a Phylypse van der Sleyden.
+- typ: odstavec
+  de: |-
+    Item die amptzmeister waren Conrayt Sas, Jan van Andernach, Gotschalck in der Weferstrayssen ind Clays an der Wolkůchen.
+  cs: |-
+    Cechmistry {amptzmeister} byli Conrayt Sas, Jan van Andernach, Gotschalck ve Weferstrayssen a Clays u vlnařské kuchyně (an der Wolkůchen).
+- typ: odstavec
+  de: |-
+    I. Rmem. I f. 89 als Nachtrag zu n. 614.
+    II. Bruderschaftsbuch Z 163 f. 4' Spalte 2.
+  cs: |-
+    I. Rmem. I f. 89 jako dodatek k č. 614.
+    II. Kniha bratrstva (Bruderschaftsbuch) Z 163 f. 4', sloupec 2.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    617. 1432 Aug. 20. Die Schneiderinnen sollen nach Vermögen zur Abtragung der Hausbauschuld der Schneider beitragenᵈ.
+  cs: |-
+    617. 20. srpna 1432. Švadleny mají podle svých možností přispívat na splácení dluhu krejčích za stavbu domuᵈ.
+- typ: odstavec
+  de: |-
+    Darna anno etc. XXX secundo feria quarta post assumptionem etc. haint unse herren verdragen, dat ein igliche van denᵉ rijchsten schrodersen, die schroederwerk machent, alle jair geven sall dem schroederampte zu vollest irs buws viere s., item die arme schroedersen zwien s.; ind dit solange zu halden, bis die schoult des buws bezailt is. Ind die des niet vermogen of die ouch man haven, die up eine gaffele vereidt sijnt, die en soilen niet geven.
+  cs: |-
+    Potom léta atd. [14]32, ve středu po Nanebevzetí atd., se naši páni usnesli, že každá z nejbohatšíchᵉ švadlen {schrodersen}, které dělají krejčovskou práci, má každý rok dávat cechu krejčích na pomoc s jeho stavbou čtyři šilinky {s.} a chudé švadleny dva šilinky; a to se má dodržovat tak dlouho, dokud nebude dluh za stavbu zaplacen. A ty, které na to nemají, nebo ty, jejichž muži přísahali na některou gaffel {gaffele}, nemají dávat nic.
+- typ: odstavec
+  de: |-
+    Rmem. I f. 89' als Nachtrag zur R.-V. v. 1423 n. 615.
+  cs: |-
+    Rmem. I f. 89' jako dodatek k nařízení rady z roku 1423 (č. 615).
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Angabe der abgeschickten Herren. § 1 ist dort sehr zusammengezogen. Die Verordnungen scheinen hier nach der mündlichen Aussage niedergeschrieben worden zu sein.
+  cs: |-
+    uvedením vyslaných pánů. § 1 je tam značně zkrácen. Nařízení zde byla podle všeho zapsána podle ústního vyhlášení.
+- typ: odstavec
+  de: |-
+    a) wambens von gleicher Hand übergeschrieben.
+  cs: |-
+    a) wambens připsáno nad řádek toutéž rukou.
+- typ: odstavec
+  de: |-
+    b) Hinter sarrock ist under durchgestrichen.
+  cs: |-
+    b) Za sarrock je přeškrtnuto under.
+- typ: odstavec
+  de: |-
+    c) Vorlage zweifellos versehentlich: MCCCXXVI.
+  cs: |-
+    c) Předloha nepochybně omylem: MCCCXXVI.
+- typ: odstavec
+  de: |-
+    d) Darunter: Vide aliud conclusum anno 47. Gemeint ist die R.-V. von 1445 (n. 619).
+  cs: |-
+    d) Pod tím: Vide aliud conclusum anno 47 [Viz jiné usnesení z roku [14]47]. Míněno je nařízení rady z roku 1445 (č. 619).
+- typ: odstavec
+  de: |-
+    e) Von der Hand des Textes ist ein i. v. d. statt ursprünglichem die geschrieben worden.
+  cs: |-
+    e) Rukou písaře textu je napsáno ein i. v. d. místo původního die.
+- typ: odstavec
+  de: |-
+    ¹ Der gebilde sarrock dürfte dem gemusterten Baseler Vogelschürlitz entsprechen. Vgl. Geering, Handel und Industrie der Stadt Basel SS. 301 ff.
+  cs: |-
+    ¹ Gebilde sarrock zřejmě odpovídá vzorovanému basilejskému barchetu zvanému Vogelschürlitz. Srov. Geering, Handel und Industrie der Stadt Basel SS. 301 n.
+poznamky:
+- n: 1
+  text: „Underwambes“ – spodní kabátec, přiléhavý živůtek nošený pod svrchními šaty; švadlenám bylo dovoleno šít nové jen z levného barchetu a tirety, kdežto nové šaty z hedvábí a vlněného sukna zůstaly vyhrazeny krejčím.

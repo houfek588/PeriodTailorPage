@@ -1,0 +1,58 @@
+id: '209'
+list: '209'
+strana: recto
+sken: 216
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Vortme haint unse heren verdragen, wer sich nu vortan an dat doi(ch)schirerampte vur meister setzen wilt, sich dairan zo generen binnen Coelne, dat die meister zerzit des amptz demselven dat ampte niet verlenen en suillen, sich dairan zo generen, hei en have denselven eit gedain in maissen vurs., den de meister untfangen suillen, updat dit verdrach niet vergenklich, sonder, inmaissen vurs. is, gehalden werde.
+  cs: |-
+    Dále se naši páni usnesli, že kdo se chce od nynějška usadit jako mistr v cechu postřihačů sukna {doi(ch)schirerampte}, aby se jím v Kolíně živil, tomu tehdejší mistři cechu nemají cech {ampte} propůjčit, aby se jím živil, dokud nesloží tutéž přísahu výše řečeným způsobem, kterou mají mistři přijmout, aby toto usnesení nepominulo, ale bylo zachováváno, jak výše řečeno.
+- typ: odstavec
+  de: Hallenordnungen Z 87 f. 3' Abschrift v. c. 1500.
+  cs: Řády haly Z 87 f. 3'. Opis z doby kolem 1500.
+- typ: nadpis
+  uroven: 2
+  de: 420. 1450. R.-V. Accise von den Burscheiter Tüchern.
+  cs: '420. 1450. Nařízení rady: akcíza z burtscheidských suken.'
+- typ: odstavec
+  de: |-
+    In dem jaire uns herren duisent vierhundert ind vonfzich haint unse herren v. r. verdragen, dat man van allen Burscheit doichen assise geven sall van eime ieklichem doiche zwene s., sij werden binnen Coelne versneden of buissen Coelne versandt. Ind alle diegene, die mit den Burscheit doichen ombgaent, soelen ire eide darup doin gelijch den gewantsnijderen, zo allen maenden die assijse up dese kamer zo brengen sonder argelist.
+  cs: |-
+    V roce Páně tisíc čtyři sta padesát se naši páni z rady {v. r.} usnesli, že ze všech burtscheidských suken {Burscheit doichen} se má dávat akcíza {assise} dva šilinky {s.} z každého sukna, ať se v Kolíně rozkrájejí, nebo se odešlou mimo Kolín. A všichni, kdo s burtscheidskými sukny obchodují, mají na to složit přísahu stejně jako kupci se suknem {gewantsnijderen}, že budou každý měsíc bez lsti odvádět akcízu do této komory.[^1]
+- typ: odstavec
+  de: Verzeichnisbuch der Gewandschneider Z 90 f. 2'.
+  cs: Seznamová kniha kupců se suknem Z 90 f. 2'.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    421. (15. Jahrh. vor 1469¹.) Der gewantsnijdere eit betr. die Accise und das Verbot des Handels mit fremdem Eigentum ausser dem anderer Gewandschneider².
+  cs: |-
+    421. (15. stol., před 1469¹.) Der gewantsnijdere eit (Přísaha kupců se suknem) o akcíze a o zákazu obchodovat s cizím majetkem kromě majetku jiných kupců se suknem².
+- typ: odstavec
+  de: Nur zum Schnitt Tuch in die Häuser zu bringen. Accise zu zahlen.
+  cs: Do domů přinášet sukno jen k prodeji na loket. Platit akcízu.
+- typ: odstavec
+  de: |-
+    1. Si soelen vur sicheren ind na mit iren upgereckden vingeren lijflichen zo den heiligen sweren, dat si geinrelei doich noch gewant, id sij Brabantz, Engelsch, Coeltzsch, of wie man't anders nennen mach, binnen die huisere, dair sij die willent snijden, brengen noch doin brengen en soelen mit einicherhande behendicheit of argelist, dan dat sij snijdent of zo snede verkoufen willent, ind dat sij zerstunt binnen den niesten vier wechen des gudestaigs, nadem dat sij einich der vurg. doich vergoulden hetten, van eime ieklichem doich zwaeᵃ m., van eime halven doich 1 m. ind also vortan na gebuere, dat des doichs were, up der steide rentkamer mit der assisen, die darup gesatzt were, uisrichten ind bezalen soelen. Wer van in an
+  cs: |-
+    1. Mají nejprve slíbit a potom se zdviženými prsty tělesně přísahat svatým, že do domů, kde chtějí [sukno] krájet, nebudou žádným chytráctvím ani lstí přinášet ani dávat přinášet žádné sukno {doich} ani látku {gewant}, ať brabantské, anglické, kolínské, nebo jak se jinak může nazývat, kromě toho, které krájejí nebo chtějí prodávat ke krájení {zo snede}, a že ihned během nejbližších čtyř týdnů ve středu {gudestaigs} poté, co by některé z výše řečených suken koupili, mají do rentovní komory {rentkamer} města odvést a zaplatit z každého sukna dvěᵃ marky {m.}, z polovičního sukna 1 marku a tak dále podle poměru, kolik by sukna bylo, s akcízou, která by na ně byla uložena. Kdo z nich by na
+- typ: odstavec
+  de: a) Die Worte von zwae bis also fortan sind ungültig gemacht (1487).
+  cs: a) Slova od zwae po also fortan jsou zrušena (1487).
+- typ: odstavec
+  de: |-
+    ¹ 1469 ist, wie auf f. 3 bemerkt ist, das Buch Z 90 angelegt. Vorn sind von derselben Hand dieser Eid und darauf eine Verordnung von 1450 (n. 420) eingetragen.
+  cs: |-
+    ¹ Kniha Z 90 byla, jak je poznamenáno na f. 3, založena roku 1469. Vpředu jsou touž rukou zapsány tato přísaha a za ní nařízení z roku 1450 (č. 420).
+- typ: odstavec
+  de: |-
+    ² Neben der Überschrift steht: Mutatum, ut habetur in alio libro rotularum. Auf f. 2' oben steht: Diese veranderonge des eitz mit dem innehalt sinre punten is overmitz die rentmeistere ind herren dieser camer den gewantsnideren gemeinlichen uisgesait. Daneben am Rande: Anno LXXXVII 28 septembris. Die Abweichungen dieser neuen 1487 Sept. 28 verkündigten Formel sind in den unten verzeichneten Correkturen wiedergegeben. Der Entwurf von 1487 August (Stein II n. 465 § 16) hatte eine Verdoppelung der Accisesätze (oben §§ 3 u. 4) vorgeschlagen. Die Ratsverordnung von demselben Monat (Stein II n. 466 § 9) unterscheidet nicht mehr zwischen dem in Köln und dem auswärts gekauften Tuche und setzt 4 Mark für das englische Tuch, 2 für sonstiges Tuch fest. Darnach ist Knipping I S. LXVII zu berichtigen.
+  cs: |-
+    ² Vedle nadpisu stojí: Mutatum, ut habetur in alio libro rotularum (Změněno, jak je uvedeno v jiné knize rotulí). Na f. 2' nahoře stojí: Diese veranderonge des eitz mit dem innehalt sinre punten is overmitz die rentmeistere ind herren dieser camer den gewantsnideren gemeinlichen uisgesait (Tuto změnu přísahy s obsahem jejích bodů oznámili rentmistři a páni této komory všem kupcům se suknem společně). Vedle na okraji: Anno LXXXVII 28 septembris (Roku [14]87, 28. září). Odchylky této nové formule, vyhlášené 28. září 1487, jsou uvedeny v opravách zaznamenaných níže. Návrh ze srpna 1487 (Stein II č. 465 § 16) navrhoval zdvojnásobení sazeb akcízy (výše §§ 3 a 4). Nařízení rady z téhož měsíce (Stein II č. 466 § 9) už nerozlišuje mezi suknem koupeným v Kolíně a jinde a stanoví 4 marky za anglické sukno a 2 za ostatní sukno. Podle toho je třeba opravit Knipping I s. LXVII.
+poznamky:
+- n: 1
+  text: |-
+    Burtscheid (Burscheit) u Cách bylo významné soukenické středisko. „Dese kamer“ je zřejmě rentovní komora, do jejíž knihy (Z 90) bylo nařízení zapsáno.

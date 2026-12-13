@@ -1,0 +1,51 @@
+id: '483'
+list: '483'
+strana: recto
+sken: 490
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: gelegen is, umbedat wir wale willen, dat unse wevere zo Munster ir gewant ussniden inde mit snede usvercoufen moegen indeᵃ ouch ander burgere aldae.
+  cs: stanoveno, protože si dobře přejeme, aby naši tkalci {wevere} v Münsteru mohli své sukno {gewant} stříhat a prodávat na střih {mit snede}, aᵃ také jiní tamější měšťané.
+- typ: odstavec
+  de: Vortme willen wir meisterschaf unser wevere oever dese dinge setzen, dat man der meisterschaf gehoirsam sij in desen dingen.
+  cs: Dále chceme nad těmito věcmi ustanovit úřad mistrů {meisterschaf} našich tkalců, aby byl úřad mistrů v těchto věcech poslouchán.
+- typ: odstavec
+  de: |-
+    Inde wurde mit desen dingen anders gedain dan bescheidelich, dar moegen wir alleweige as ir herre zo doin inde suste zo unsme inde unser stede inde unser burgere beste ain argelistᵇ. . . . Inde umbe stedicheit deser dinge hain wir desen brief mit unsme segele besegelt; der gegeven wirt zo Hamboich des vridages nae unss herren upvarts dage, dae man schreif nae godes geburt dusent drijhondert inde nunindedrijssichᶜ.
+  cs: |-
+    A kdyby se s těmito věcmi nakládalo jinak než náležitě, můžeme do toho vždy jako jejich pán zasáhnout a jinak [jednat] k našemu nejlepšímu a k nejlepšímu našeho města a našich měšťanů, bez lstiᵇ. . . . A pro stálost těchto věcí jsme tento list zpečetili svou pečetí; jenž je dán v Hamboichu v pátek po dni Nanebevstoupení našeho Pána, když se psalo od narození Božího tisíc tři sta třicet devětᶜ.
+- typ: odstavec
+  de: Stadtarchiv Münstereifel. Abschrift von c. 1600, offenbar aus Anlass eines Streites zwischen Webern und Bürgern ausgefertigt. Ich habe die Orthographie des Originals wiederherzustellen gesucht (die Abschrift schwankt zwischen buchstäblicher Treue und Modernisierung).
+  cs: Městský archiv Münstereifel. Opis z doby kolem 1600, zjevně pořízený u příležitosti sporu mezi tkalci a měšťany. Snažil jsem se obnovit pravopis originálu (opis kolísá mezi doslovnou věrností a modernizací).
+- typ: nadpis
+  uroven: 2
+  de: 738. 1352. Richter, Schöffen, Rat und „alle Räte“ treffen einen Schiedsspruch zwischen den Wollengewandschneidern unter den Gademen einerseits und den Wollengewandmachern (Wollenamt) von den Häusern Oversburg und Griechenmarkt andererseitsᵈ.
+  cs: 738. 1352. Soudci, šepmistři, rada a „všechny rady“ vynášejí rozhodčí výrok mezi kupci s vlněným suknem {Wollengewandschneidern} „pod krámy“ na jedné straně a soukeníky {Wollengewandmachern} (cechem tkalců vlny) z domů Oversburg a Griechenmarkt na straně druhéᵈ.
+- typ: odstavec
+  de: In goitz namen amen!
+  cs: Ve jménu Božím, amen!
+- typ: odstavec
+  de: |-
+    Wir . . richtere . . scheffene . , rait ind alle rede, die vur ind na in deme engen raide der stat van Coelne gesessen hain, doin kunt allen luden, die diesen brief sůelin sien of hoerin lesen: Want eine lange zijt her zwist, stoiss | ind manigerhande daidinge gewest sint tuschen unsen lieven bůrgeren den brůederin van der hrůederschaf der wullengewantsnijdere under den gedemen an die eine side ind den bruederen ind den susteren van der brůederschaf der wullen|gewantmechere van beiden hůsen Oirsbůrch ind Criechmart an die ander side, umb ir wullengewant mit den reifen ind zu sniede zu verkoufen; ind die vurs. beide partien nů mit iren gueden willen ind vůrraide allis des zwistis, stoiss | ind alre daidingen, die vůrmailz bis up diesen dach huide tuschen un an beiden siden darvan gewest sint, an uns alintlichin bleven sint ind uns der einre ewiger scheidůngen eindreichtlichin geloicht haint:
+  cs: |-
+    My, soudci {richtere}, šepmistři {scheffene}, rada a všechny rady, které předtím i potom zasedaly v užší radě {engen raide} města Kolína, oznamujeme všem lidem, kteří tento list uvidí nebo uslyší číst: Protože již dlouhou dobu byly spory, rozepře a rozmanitá jednání mezi našimi milými měšťany, bratry bratrstva[^2] kupců s vlněným suknem {wullengewantsnijdere} pod krámy {gedemen} na jedné straně a bratry a sestrami bratrstva soukeníků {wullengewantmechere} z obou domů Oirsbůrch a Criechmart na straně druhé, o prodej jejich vlněného sukna na míru {mit den reifen}[^1] a na střih {zu sniede}; a protože obě výše řečené strany nyní dobrovolně a s rozmyslem celý ten spor, rozepři a všechna jednání, která o tom mezi nimi na obou stranách byla až do dnešního dne, zcela svěřily nám a jednomyslně nám slíbily, že přijmou jedno věčné rozhodnutí:
+- typ: odstavec
+  de: 'a) Die Worte von inde bis zum Schluss des Absatzes sind in der Vorlage unterstrichen; am Rande steht: clausula concernens.'
+  cs: 'a) Slova od inde do konce odstavce jsou v předloze podtržena; na okraji stojí: clausula concernens [příslušná klauzule].'
+- typ: odstavec
+  de: b) Hier steht in der Vorlage am Rande Finis und ist hinter argelist ein Zeichen gemacht. Hiernach scheint ein Teil der Schlussformel weggelassen worden zu sein.
+  cs: b) Zde stojí v předloze na okraji Finis a za argelist je učiněno znaménko. Zdá se tedy, že část závěrečné formule byla vypuštěna.
+- typ: odstavec
+  de: c) Darunter steht loco . . . . (das folgende Wort ist nicht zu lesen, sigilli ist es nicht).
+  cs: c) Pod tím stojí loco . . . . (následující slovo nelze přečíst, sigilli to není).
+- typ: odstavec
+  de: 'd) Auf der Rückseite von der Hand des Textes: Gewantsnider ind wullenampt. Oben von gleichzeitiger Hand: Wullenampt.'
+  cs: 'd) Na rubu rukou textu: Gewantsnider ind wullenampt. Nahoře současnou rukou: Wullenampt.'
+poznamky:
+- n: 1
+  text: 'Kolínské reif = střhn. reif „provaz, měřicí šňůra“, v Kolíně úřední měřidlo sukna (srov. s. 201: „mit dem reifen … geven“ = odměřit měřidlem); „mit den reifen ind zu sniede verkoufen“ je tedy drobný prodej (editor: Detailverkauf) sukna odměřovaného a odstřihovaného na loket, na rozdíl od prodeje celých kusů. Výklad není zcela jistý (srov. i s. 484).'
+- n: 2
+  text: V tisku poškozené „hrůederschaf“ (správně brůederschaf), ponecháno podle tisku.

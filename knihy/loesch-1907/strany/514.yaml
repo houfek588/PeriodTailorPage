@@ -1,0 +1,89 @@
+id: '514'
+list: '514'
+strana: verso
+sken: 521
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vurs. up gewant zo machen ind zo bereiden under sich gemacht hatten mit penen ind boissen darup begriffen, darin dat vaste maencherleie gebreche ind ergeronge des gewantz gevallen was, dat einsdeils lude umb valscheit willen dainne begangen an ir lijf gericht¹ ind ouch einsdeils der doiche gebrant worden sijnt binnen kurter zijt.
+  cs: |-
+    mezi sebou vydali o výrobě a úpravě sukna {gewant} s pokutami a tresty v nich obsaženými a při nichž došlo k velmi mnoha vadám a ke zhoršení sukna, takže v krátké době byli zčásti lidé pro podvod, jehož se při tom dopustili, potrestáni na těle¹ a zčásti byla i sukna spálena.
+- typ: odstavec
+  de: |-
+    Ind umb dan datselve wůllenampt, dat ein van den treflichsten, mirklichsten ampten binnen Coelne is, wederumb in ere ind wirdicheit zo brengen, da dat van alders inne zo stain plach, so haint unse herren v. r. des amptz boich vur sich genoimen ind die punte dainne begriffen gepůirt, gelengt ind gekůrtet ind willent die nů vortan also gehalden hain, inmaissen as herna geschreven steit. Verdragen ind geslossen in den jairen unss herren, do man schreif dusent vierhundert vierinddrijssich, up s. Gallen dach des heilgen buschofs.
+  cs: |-
+    A aby byl tentýž cech tkalců vlny {wůllenampt}, který je jedním z nejvýznačnějších a nejpřednějších cechů v Kolíně, opět uveden do cti a vážnosti, v níž odedávna býval, vzali naši páni z rady knihu cechu před sebe a články v ní obsažené pročistili, rozšířili a zkrátili a chtějí, aby se napříště dodržovaly tak, jak je níže psáno. Usneseno a uzavřeno léta Páně, kdy se psalo tisíc čtyři sta třicet čtyři, na den sv. Havla, svatého biskupa.
+- typ: nadpis
+  uroven: 3
+  de: I. Ordnung für die Wollenweber in der Kölnischen Halle.
+  cs: I. Řád pro tkalce vlny v kolínské hale.
+- typ: odstavec
+  de: §§ 1—3 entsprechen n. 745 I §§ 1—3.
+  cs: §§ 1–3 odpovídají č. 745 I §§ 1–3.
+- typ: odstavec
+  de: Nur eigene Tuchstücke in die Halle zu bringen².
+  cs: Do haly přinášet jen vlastní kusy sukna².
+- typ: odstavec
+  de: |-
+    4. Vort wilch man einich stuck doichs up die halle brenget zo blijen, of man iem darvur zospreche, der sall behalden up sijnen eit, dat id sijn sij, ind nieman zo behelpe en doe.
+  cs: |-
+    4. Dále: kdo přinese do haly {halle} nějaký kus sukna {doichs} k zaplombování, má, bude-li z toho obviněn, na svou přísahu dosvědčit, že je jeho a že to nedělá nikomu k pomoci.
+- typ: odstavec
+  de: §§ 5—11 entsprechen n. 745 I §§ 4—10.
+  cs: §§ 5–11 odpovídají č. 745 I §§ 4–10.
+- typ: odstavec
+  de: Vernichtung der untauglichen Tücher.
+  cs: Ničení nevyhovujících suken.
+- typ: odstavec
+  de: |-
+    12³. Vort haint unse herren verdragen up die wandelberige doiche, de man hiebevoerenz vurlangs die lidsche plach zo rijssen, dat man die nů vortan durch den rugge rijssen sall. Ind of iemant die doiche wederumb zosamen nede, der en sall sich achter der zijt, dat he damit bevunden wurde, an dem ampte nietme geneiren.
+  cs: |-
+    12³. Dále se naši páni usnesli o vadných suknech {wandelberige doiche}, která se dříve obvykle trhala podél okraje {lidsche}, že se napříště mají trhat napříč přes hřbet {rugge}[^1]. A kdyby někdo ta sukna zase sešil, nesmí se od doby, kdy by s tím byl přistižen, již živit cechovním řemeslem.
+- typ: odstavec
+  de: § 13 entspricht n. 745 I § 12.
+  cs: § 13 odpovídá č. 745 I § 12.
+- typ: odstavec
+  de: Beschränkung der Herstellung von „Schneidetüchern“.
+  cs: Omezení výroby „střižních suken“ (Schneidetücher).
+- typ: odstavec
+  de: |-
+    14ᵃ. Vort is oeverdragen, dat eine ieklige persone van dem ampte des jairs niet me dan zwei snidedoich machen en sall. Ind wer darenboiven einich snidedoich me machde, die soilen verburt ind verloiren sijn dengenen, den die zange zerzijt bevoilen is.
+  cs: |-
+    14ᵃ. Dále bylo usneseno, že žádná osoba z cechu nesmí za rok vyrobit víc než dvě střižní sukna {snidedoich}. A kdo by nad to vyrobil nějaké střižní sukno navíc, ta mají propadnout a připadnout těm, jimž jsou v tu dobu svěřeny kleště {zange}.
+- typ: odstavec
+  de: Dichtigkeit und Masse der Tücher.
+  cs: Hustota a rozměry suken.
+- typ: odstavec
+  de: |-
+    15ᵇ. Vort is van nuwes oeverdragen, dat ein ieklich doich, dat man nů vortan zo Coelne machet, haven sall an der werpden⁴ eicht gebunt, ind umber ein drage sall halden zwenzich veideme ind niet min; ind eichtindvierzich elen ein doich lank an der werpdenᶜ; darumb dat man ouch zer wechen umbgain sall zellen up
+  cs: |-
+    15ᵇ. Dále bylo nově usneseno, že každé sukno, které se napříště v Kolíně vyrobí, má mít v osnově {werpden}⁴ osm svazků {gebunt} a každý díl {drage}[^2] má obsahovat dvacet nití {veideme}, a ne méně; a sukno má být čtyřicet osm loket {elen} dlouhé v osnověᶜ; proto se také má každý týden obcházet a počítat na
+- typ: odstavec
+  de: 'a) Am Rande: snidedoich. Von anderer Hand: non. Unter Schneidetüchern sind anscheinend die nur ausnahmsweise zugelassenen Tücher mit 7½ statt 8 Gebinden von Kettenfäden zu verstehen. Vgl. § 15.'
+  cs: 'a) Na okraji: snidedoich. Jinou rukou: non. Střižními sukny se zřejmě rozumějí jen výjimečně povolená sukna se 7½ místo 8 svazky osnovních nití. Srov. § 15.'
+- typ: odstavec
+  de: 'b) Am Rande: van den eicht gebunden ind ouch snidedoichen.'
+  cs: 'b) Na okraji: van den eicht gebunden ind ouch snidedoichen (o suknech o osmi svazcích a také o střižních suknech).'
+- typ: odstavec
+  de: 'c) Eingeschoben: ungeverlich.'
+  cs: 'c) Vsunuto: ungeverlich (přibližně).'
+- typ: odstavec
+  de: ¹ Vgl. n. 765.
+  cs: ¹ Srov. č. 765.
+- typ: odstavec
+  de: ² § 4 entspricht n. 745 I § 25.
+  cs: ² § 4 odpovídá č. 745 I § 25.
+- typ: odstavec
+  de: '³ § 12 ändert n. 745 I § 11 und n. 749 ab. Am Rande steht: Wandelber doiche.'
+  cs: '³ § 12 mění č. 745 I § 11 a č. 749. Na okraji stojí: Wandelber doiche (vadná sukna).'
+- typ: odstavec
+  de: ⁴ Kette des Gewebes.
+  cs: ⁴ Osnova tkaniny.
+poznamky:
+- n: 1
+  text: 'Vadné sukno se dříve trhalo podél okraje (lidsche, kraj sukna), takže je šlo snadno znovu sešít a prodat; nově se mělo trhat „přes hřbet“ (rugge), tj. napříč středem, aby bylo nepoužitelné.'
+- n: 2
+  text: 'Gebunt (Gebinde) – svazek osnovních nití o určitém počtu, jímž se měřila hustota (dostava) osnovy; drage – zřejmě dílčí jednotka svazku, zde po dvaceti nitích (veideme = nitě); přesný význam slova drage není jistý.'

@@ -1,0 +1,56 @@
+id: '422'
+list: '422'
+strana: verso
+sken: 429
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 656. 1456 Dez. 11. Van den sijdemecheren. Der Rat lehnt es ab, eine neue Ordnung derselben zu bestätigen. Nachträgliche Eintragung in das Lehrtöchterregister ist zulässig.
+  cs: 656. 11. prosince 1456. O hedvábnicích {sijdemecheren}. Rada odmítá potvrdit jejich nový řád. Dodatečný zápis do rejstříku učednic je přípustný.
+- typ: odstavec
+  de: Der sijdmechersen ampt hait van unsen herren begert, in zozolaissen ind zo willigen etliche nuwe gesetze ind ordinancie, datselve ire ampt antreffende, die sij nu gemacht hedden. Darup is verdragen up vrijdach 11 dage in decembri¹, in zo sagen, dat unse herren die niet zolaissen en willen, mer dat sij bi iren alden gewoenheiden ind gesetzen des amptz blijven soilen ind die halden.
+  cs: Cech hedvábnic {sijdmechersen ampt} žádal naše pány, aby povolili a schválili některá nová ustanovení a nařízení {ordinancie} týkající se tohoto cechu, která [hedvábnice] nyní sepsaly. Nato bylo v pátek 11. prosince¹ usneseno sdělit jim, že naši páni je povolit nechtějí, nýbrž že mají zůstat při starých zvyklostech a ustanoveních svého cechu a ty dodržovat.
+- typ: odstavec
+  de: Darzo is verdragen, of einiche dochter, zerzijt as sij an dat ampt komen is, niet en were in dat register geschreven, kan die namails mit irre moenen, da sij bij gewoent ind gewirkt hait, oder mit geleuflicher konden bewisen, wanne sij an dat ampt komen sij, van der zijt an sall man sij in dat regijster schrijven.
+  cs: K tomu bylo usneseno, že jestliže některá učednice {dochter} nebyla v době, kdy přišla do cechu, zapsána do rejstříku a může později doložit prostřednictvím své učitelky {moenen}, u níž bydlela a pracovala,[^1] nebo věrohodným svědectvím, kdy do cechu přišla, má být do rejstříku zapsána od té doby.
+- typ: odstavec
+  de: M. Prot. I f. 26.
+  cs: M. Prot. I f. 26.
+- typ: nadpis
+  uroven: 2
+  de: 657. 1470 Jan. 8. Van dem sidampt ind dat sij den brief, onse herren ordiniert haint, ontfangen ind sich dana halden soelen. Der Rat droht, den Brief sonst dem Seidspinnerinnenamte zur Verfügung zu stellen².
+  cs: 657. 8. ledna 1470. O cechu hedvábnic {sidampt} a o tom, že mají přijmout listinu, kterou naši páni nařídili, a řídit se jí. Rada hrozí, že jinak listinu dá k dispozici cechu přadlen hedvábí².
+- typ: odstavec
+  de: Unse herren v. r. haint verdragen ind bevoilen den geschickden raitzfrunden, den meisteren, meisterschen ind dem ganzen sijdampt zo sagen, den nuwen amptzbrief, den onse herren up ire ampt ordiniert haint, zo ontfangen ind sich darna zo halden ind ire ampt zo regieren. Ind of sij sich des weigerden, as sij bisher gedain haint, so soele man den brief up eine taefel schrijven ind geven den dem sidespenreampt, die taefel zo hangen, da in die alrebest dient. Vort haint unse herren verdragen, dat man dit verdrach niet wederdragen noch afstellen soele dan bij desem sitzenden raide ind bij dem halven raide, der zom niesten uisgegangen is.
+  cs: Naši páni z rady se usnesli a uložili vyslaným radním {raitzfrunden}, aby řekli mistrům, mistrovým {meisterschen} a celému cechu hedvábnic {sijdampt}, že mají přijmout novou cechovní listinu {amptzbrief}, kterou naši páni pro jejich cech nařídili, řídit se jí a podle ní spravovat svůj cech. A kdyby se toho zdráhaly, jako dosud činily, má se listina napsat na desku a dát cechu přadlen hedvábí {sidespenreampt}, aby si desku pověsil, kde se mu to nejlépe hodí. Dále se naši páni usnesli, že toto usnesení se nesmí zrušit ani odvolat jinak než touto zasedající radou spolu s polovinou rady, která naposledy odstoupila.[^2]
+- typ: odstavec
+  de: Concordatum anno etc. LXX die lune octava ianuarii referentibus dominis deputatis ad hanc causam et magistris memoriarum Roperto Blytterswich et Andrea Lederbach.
+  cs: Usneseno roku atd. [14]70 v pondělí 8. ledna; referovali páni k této věci vyslaní a mistři pamětních knih {magistris memoriarum} Ropertus Blytterswich a Andreas Lederbach.
+- typ: odstavec
+  de: Rmem. II f. 129'.
+  cs: Rmem. II f. 129'.
+- typ: nadpis
+  uroven: 2
+  de: 658. 1470 Okt. 24. Transfixbrief zum Amtsbrief v. 1470 Aug. 22 (n. 63) betr. verschiedene Gegenstände³.
+  cs: 658. 24. října 1470. Transfix {Transfixbrief} k cechovní listině z 22. srpna 1470 (č. 63) o různých věcech³.[^3]
+- typ: odstavec
+  de: Wir burgermeistere ind rait der stede Coelne doin kunt alremaillich oevermitz dissen brief, dat wijr van anbrengen unser lever,
+  cs: My, purkmistři a rada města Kolína, oznamujeme všem touto listinou, že jsme na podnět našich milých,
+- typ: odstavec
+  de: ¹ Das Datum stimmt nicht.
+  cs: ¹ Datum nesouhlasí.
+- typ: odstavec
+  de: ² S. den Amtsbrief n. 62. Vgl. n. 63.
+  cs: ² Viz cechovní listinu č. 62. Srov. č. 63.
+- typ: odstavec
+  de: ³ Die drei Paragraphen dieser Urkunde sind mit hier vermerkten Abweichungen in den Entwurf von 1480 n. 64 aufgenommen worden.
+  cs: ³ Tři paragrafy této listiny byly se zde poznamenanými odchylkami převzaty do návrhu z roku 1480, č. 64.
+poznamky:
+- n: 1
+  text: 'Moene (něm. Muhme) – doslova teta; zde mistrová, u níž učednice bydlela a pracovala (editor u výrazu moengin na s. 432: „vlastně teta, zde učitelka“).'
+- n: 2
+  text: 'Kolínská rada se obměňovala po polovinách každého půl roku; „polovina rady, která naposledy odstoupila“, jsou radní, jejichž funkční období právě skončilo. Usnesení tak nebylo možné změnit bez souhlasu obou polovin.'
+- n: 3
+  text: 'Transfix – listina připojená k jiné listině tak, že je provlečena pečetním proužkem nebo šňůrou téže pečeti; doplňuje nebo mění ustanovení hlavní listiny. Čísla 62–64 odkazují patrně na cechovní listiny hedvábnic v I. svazku edice.'

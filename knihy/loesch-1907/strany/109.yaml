@@ -1,0 +1,24 @@
+id: '109'
+list: '109'
+strana: recto
+sken: 116
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Verwahrung dieser Rolle.
+  cs: Uschování tohoto řádu.
+- typ: odstavec
+  de: |-
+    4. Ouch is in raitzstatt verordent und beslossen, dat forder der jungst, zo dessen ampt in raet sesse (ind) gekoeren wirt, diese amptzrolle sall vam meister zerbank entfangen, die dat neistkomen halve jair vorder verwaren, dat si niet verunreint, zerrissen, zerbrochen ader verloren werde, bisup vierzehen dache, vordem widder der halve nuwe rait zu raide gain ader komen wirt. Und wilcher amptman dese rolle niet also, we obstett, in icklichen puncten verwarnt und widder in obgenanten vierzhein dagen dem meister zerbank overlevert, der sall ein gultgulden zu pene in die gemeine raitzbuiss ane widderrede unde naichlaissen zo bezalen schuldich sin, darzo ein nuwe boich disser rollen of sin costen glich deser van nuwen schriven und ufrichten laissen, eim icklichen meister zerbank zerzit anstatt der verlornen, verwusten ader zerrissen zo overleveren.
+  cs: |-
+    4. Také bylo v radě nařízeno a usneseno, že napříště ten, kdo bude z tohoto cechu {ampt} jako poslední zvolen, aby zasedal v radě, má tento cechovní řád {amptzrolle} převzít od mistra lavice {meister zerbank} a nejbližšího půl roku jej dále opatrovat, aby nebyl umazán, roztrhán, poškozen nebo ztracen, až do čtrnácti dnů před tím, než nová polovina rady opět nastoupí do rady. A který člen cechu {amptman} by tento řád takto, jak výše stojí, ve všech bodech neopatroval a ve výše řečených čtrnácti dnech jej mistru lavice opět neodevzdal, ten je povinen zaplatit jeden zlatý ve zlatě {gultgulden} pokuty {pene} do společné radní pokladnice pokut {raitzbuiss}, bez odporu a bez prominutí, a k tomu dát na svůj náklad znovu sepsat a pořídit novou knihu tohoto řádu stejnou jako tato, aby ji odevzdal každému tehdejšímu mistru lavice místo ztracené, zničené nebo roztrhané.[^1]
+- typ: odstavec
+  de: |-
+    Göttinger Universitätsbibliothek Cod. MS. jurid. 527 ff. 64—64', Abschrift bald nach 1513.
+  cs: |-
+    Göttinger Universitätsbibliothek Cod. MS. jurid. 527 fol. 64–64', opis brzy po roce 1513.
+poznamky:
+- n: 1
+  text: |-
+    „Meister zerbank“ (mistr u lavice) je zřejmě předsedající cechmistr, který vedl jednání cechu „na lavici“; „der jungst“ je člen cechu naposledy zvolený do rady. Kolínská rada se obměňovala po polovinách každého půl roku. „Gultgulden“ je zlatý ražený ze zlata (na rozdíl od početního zlatého).

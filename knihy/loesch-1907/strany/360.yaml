@@ -1,0 +1,68 @@
+id: '360'
+list: '360'
+strana: verso
+sken: 367
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    oefde, der sall niet die min den zwen ampten vurs. sin andeil geven van der renten vurs.
+  cs: |-
+    ten má přesto oběma výše řečeným cechům {ampten} dát svůj podíl z výše řečené renty.
+- typ: odstavec
+  de: Niederschlagung der Injurienprozesse, Wiederaufstellung der Schildchen im Gaffelhause.
+  cs: Zastavení sporů o urážky, opětovné vyvěšení štítků v domě gaffelu.
+- typ: odstavec
+  de: |-
+    3. Item alle unwille, aveneimonge der schilde, oeverfarongen ind boissen schelt- ind kreizworde, wie die tuschen uch allen up der gaffelen of anderswair bis up diesen dach geschiet ind ergangen sin moigen, sprechen unse herren zo allen sijden doit ind einen iederen davan quijt ind ledich. Ind dem sin schilt afgedain were, sall man gonnen, den weder zo setzen, da hei vur gestanden hait, also dat niemant den anderen daromme hernamails bedadingen noch beclagen en sall. Dan ir van allen ampten vurs. soult vortan gude gonst, fruntschaft ind broiderschaft under mallich anderen halden, as uch gehoert, ind ouch besunder na luide urs fruntlichen verdragis vurs., dat unse herren so vinden, dat id wijslichen bedacht is, ind dabij laissen.
+  cs: |-
+    3. Rovněž veškerou nevoli, snímání štítů, přestupky a pokuty za hanlivá a hádavá slova {schelt- ind kreizworde}, jak se mezi vámi všemi v gaffelu {gaffelen} nebo jinde až do tohoto dne mohly stát a udát, prohlašují naši páni na všech stranách za mrtvé a každého z toho za prostého a volného. A tomu, komu byl sňat jeho štít {schilt}, se má dovolit, aby jej znovu pověsil tam, kde předtím visel, takže nikdo nemá kvůli tomu druhého napříště pohánět k soudu ani žalovat. Nýbrž vy ze všech výše řečených cechů máte napříště zachovávat dobrou přízeň, přátelství a bratrství jeden k druhému, jak se vám sluší, a zvláště také podle znění své výše řečené přátelské smlouvy, o níž naši páni shledávají, že je moudře uvážena, a při ní to ponechávají.
+- typ: odstavec
+  de: Anerkennung der Abrechnung zwischen den Amtsmeistern.
+  cs: Uznání vyúčtování mezi cechmistry.
+- typ: odstavec
+  de: |-
+    4. Ouch laissen unse herren id bij der rechenschaf, die meistere van den drin ampten under sich gehalden ind gedain haint.
+  cs: |-
+    4. Také ponechávají naši páni v platnosti vyúčtování, které mistři tří cechů mezi sebou vedli a provedli.
+- typ: odstavec
+  de: |-
+    Ind hiemit soilt ir partijen zo allen sijden geslijcht ind vereinigt sin ind onse herren willen van diesen sachen geine vorder reden noch underwijsonge herweder hoeren, sunder id hiebij vestlichen ind upreichtlichen gehalden ind darweder niet gedain haven. Dan were iemant van uch ampten, der sich herweder mit wravel stelte oder leichte of dieser puncten einich verbrieche ind niet en hielte, wanne dat an unse herren bracht wurde, den willen sij na geleigenheit also doin zuchtigen ind straifen, dat ein ander sich daane spiegele, ind des nietme en geschie. Wurde ouch iemant tgen diese puncten oder hernamails in einichen anderen sachen van einichen deir ampten vurs., id were mit boissen of anders, boiven reden vurgenoimen ind beswiert, der mach dat sonder misdoin an unse herren brengen; dem willen sij sulchen bijstant doin, den des vurneimens ind beswiernis zo untledigen ind daroever ire ereliernis ind erkentnis doin, as sich gebueren sall.
+  cs: |-
+    A tím máte být vy, strany, na všech stranách urovnány a smířeny a naši páni nechtějí o těchto věcech slyšet žádné další řeči ani námitky, nýbrž chtějí, aby se to pevně a poctivě zachovávalo a nic se proti tomu nečinilo. Kdyby se však někdo z vás, cechů, proti tomu svévolně {wravel} postavil nebo lehkomyslně porušil a nedodržel některý z těchto bodů, toho chtějí naši páni, až to bude přineseno před ně, podle okolností dát potrestat a ztrestat tak, aby se na něm jiný zrcadlil a už se to nestalo. A kdyby také někdo proti těmto bodům nebo později v nějakých jiných věcech byl od některého z výše řečených cechů, ať pokutami {boissen} či jinak, nad míru stíhán a obtěžován, může to bez provinění přednést našim pánům; tomu chtějí poskytnout takovou pomoc, aby jej toho stíhání a zatížení zbavili, a o tom učinit své objasnění a rozhodnutí, jak se bude slušet.
+- typ: odstavec
+  de: |-
+    Ind dit salt ir uren mitbroederen ind bijgeswoeren vort sagen, sich darna wissen, zo richten ind zo halden.ᵃ
+  cs: |-
+    A to máte dále oznámit svým spolubratřím a přísežným {bijgeswoeren}, aby věděli, jak se tím řídit a zachovávat.ᵃ[^1]
+- typ: odstavec
+  de: |-
+    Uisgesacht in raitzstat, as vurs. steit, anno domini millesimo quadringentesimo septuagesimo septimo up gudestach den zienden dach des maintz decembris referentibus Francke Hix et Tilmanno Overbach magistris memoriarum.
+  cs: |-
+    Oznámeno v radnici, jak výše řečeno, léta Páně tisícího čtyřstého sedmdesátého sedmého ve středu desátého dne měsíce prosince, podle zprávy Francka Hixe a Tilmanna Overbacha, mistrů pamětních knih.
+- typ: odstavec
+  de: Rmem. III ff. 84—85.
+  cs: Rmem. III ff. 84–85.
+- typ: nadpis
+  uroven: 1
+  de: Sartuchweber (Barchentweber).
+  cs: Tkalci barchetu (Sartuchweber, Barchentweber).
+- typ: nadpis
+  uroven: 2
+  de: 582. 1393—1407¹. Ordnung der Sartuchweber.
+  cs: 582. 1393–1407¹. Řád tkalců barchetu.
+- typ: odstavec
+  de: |-
+    Dit sint de půnte, der unse herren v. r. oeverdragen haent als van den sardoichen ind willent de gehalden hain, as herna voelgt.
+  cs: |-
+    Toto jsou body, na nichž se naši páni z rady usnesli o barchetech {sardoichen}[^2] a které chtějí mít zachovávány, jak následuje níže.
+- typ: odstavec
+  de: ¹ Vor 1393 kann diese Ordnung nicht abgefasst sein, da die Stempelgebühr (§ 6) in den Stadtrechnungen erscheinen müsste. (Knipping I SS. 1 ff.)
+  cs: ¹ Před rokem 1393 nemohl být tento řád sepsán, protože poplatek za značení (§ 6) by se [pak] musel objevit v městských účtech. (Knipping I SS. 1 ff.)
+poznamky:
+- n: 1
+  text: Odkazovací značka ᵃ je v tisku zřetelná, ale odpovídající textová poznámka a) na této ani na následující straně chybí (vada tisku).
+- n: 2
+  text: Barchet (sardoich, sartuch, sarrock) – tkanina z lněné osnovy a bavlněného útku, často česaná do chlupu; v Kolíně ji vyráběl samostatný cech tkalců barchetu (sardoichsampt).

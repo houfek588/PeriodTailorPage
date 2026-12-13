@@ -1,0 +1,110 @@
+id: '368'
+list: '368'
+strana: verso
+sken: 375
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Ind want dan alle ind eikliche punten vurs. gelijch dem houftbrieve zo ewigen zijden soillen unverbruchlich gehalden werden, so haen wir unser stede segel ad causas an dit transfix gehangen. Datum anno domini millesimo quadringentesimo quadragesimo primo die decima sexta mensis iunii.
+  cs: |-
+    A protože všechny a každý z výše řečených článků mají být stejně jako hlavní listina {houftbrieve} na věčné časy neporušitelně dodržovány, přivěsili jsme k tomuto transfixu naši městskou pečeť pro soudní věci {segel ad causas}. Dáno léta Páně tisícího čtyřstého čtyřicátého prvního, šestnáctého dne měsíce června.
+- typ: odstavec
+  de: |-
+    H. U. A. n. 11505. Urschrift Pgm. Transfix zum Amtsbriefe von 1420 n. 54, vom Hauptbrief getrennt. Siegel abgefallen.
+  cs: |-
+    H. U. A. č. 11505. Originál, pergamen. Transfix k cechovní listině z roku 1420 (č. 54), oddělený od hlavní listiny. Pečeť odpadla.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    585. 1449 Dez. 3. Revidierte Rolle des Rates für das Sartuchhaus. Dieselbe besteht in einer neuen Redaktion der ursprünglichen Ordnung (n. 582)¹ und mehrerer Ratsverordnungen, die ihr in der ersten Rolle während der ersten Hälfte des 15. Jahrhd. hinzugefügt worden waren²³.
+  cs: |-
+    585. 3. prosince 1449. Revidovaný řád (Rolle) rady pro barchetní dům {Sartuchhaus}[^1]. Sestává z nové redakce původního řádu (č. 582)¹ a několika nařízení rady, která k němu byla v prvním svitku připojena během první poloviny 15. století²³.
+- typ: odstavec
+  de: |-
+    Im jaire unss herren duisent vierhondert nuinindvierzich des dirden daigs in decembri haint unse herren v. r. deser punte herna geschreven up't nuwet eindrechtlichen van anbrengen irre raitzfrunde mit namen Johan van Strailen, Johan Koelgijn, Daem van Loeven ind Johan Hamersteyn oeverdraigen ind willent die vortan bestediget gehalden haven under den boissen, die darup gesat sijnt:
+  cs: |-
+    Léta Páně tisícího čtyřstého čtyřicátého devátého, třetího dne v prosinci, se naši páni z rady na návrh svých přátel z rady, jmenovitě Johana van Strailen, Johana Koelgijna, Daema van Loeven a Johana Hamersteyna, znovu jednomyslně usnesli na těchto níže psaných článcích a chtějí, aby byly odnynějška potvrzeny a dodržovány pod pokutami {boissen}, které jsou na ně stanoveny:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    I. Neue Fassung der Ordnung (n. 582).
+  cs: |-
+    I. Nové znění řádu (č. 582).
+- typ: odstavec
+  de: |-
+    §§ 1—2 entsprechen n. 582 §§ 1—2 mit dort vermerkten Abweichungen.
+  cs: |-
+    §§ 1–2 odpovídají č. 582 §§ 1–2 s odchylkami, které jsou tam uvedeny.
+- typ: odstavec
+  de: |-
+    Baumwollengehalt der Tücher⁴.
+  cs: |-
+    Obsah bavlny v kusech barchetu⁴.
+- typ: odstavec
+  de: |-
+    3. Vort so sall man die sardoicher machen, dat ein ieklich doich sall haven seven ℔ boumwollen ind niet min. Ind of't sache were, dat man einche sardoiche machde, die doch guet weren ind niet alsoviel wollen en hedden, as vurs. steit, die mach man gelijchwoll kroenen, darna dat sij doch wert weren zo kroenen.
+  cs: |-
+    3. Dále se mají barchety {sardoicher} dělat tak, aby každý kus {doich} měl sedm liber bavlny {boumwollen} a ne méně. A kdyby se stalo, že by se udělaly nějaké barchety, které by sice byly dobré, ale neměly tolik bavlny {wollen}, jak je výše řečeno, smějí se přesto korunovat {kroenen}[^2], podle toho, jakého korunování jsou hodny.
+- typ: odstavec
+  de: |-
+    §§ 4—11 entsprechen n. 582 §§ 6—13 mit dort vermerkten Abweichungen.
+  cs: |-
+    §§ 4–11 odpovídají č. 582 §§ 6–13 s odchylkami, které jsou tam uvedeny.
+- typ: odstavec
+  de: |-
+    Erfordernis gewisser Fertigkeiten.
+  cs: |-
+    Požadavek určitých dovedností.
+- typ: odstavec
+  de: |-
+    12. Item en sall man nieman vortan dat lijnenampte verlenen, he en konne dan ouch falen⁵ ind disch-lachendoich weiven.
+  cs: |-
+    12. Také se nadále nemá nikomu udělit cech tkalců plátna {lijnenampte}, leda by uměl tkát také látku na fale {falen}⁵ a ubrusovinu {disch-lachendoich}.
+- typ: odstavec
+  de: |-
+    § 13 entspricht n. 54 § 12.
+  cs: |-
+    § 13 odpovídá č. 54 § 12.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    II. R.-V. über die Gebührnisse der Beisitzer im Sartuchhause (Stempelmeister).
+  cs: |-
+    II. Nařízení rady o požitcích přísedících v barchetním domě (pečetních mistrů).
+- typ: odstavec
+  de: |-
+    Id sij zo wissen, dat unse herren verraimpt ind oeverdraigen
+  cs: |-
+    Budiž věděno, že naši páni stanovili a usnesli se,
+- typ: odstavec
+  de: |-
+    ¹ Dort nach einer Abschrift gegeben.
+  cs: |-
+    ¹ Tam otištěno podle opisu.
+- typ: odstavec
+  de: |-
+    ² Der Rat hat diese Punkte, wie die Einleitung sagt, up't nuwet beschlossen. Die erste Rolle ist nicht mehr erhalten. Trotzdem unsere Vorlage von einer Hand geschrieben ist, heben sich die 4 Ratsverordnungen noch deutlich von einander ab. II, IV und V bilden jede ein einheitliches Ganzes, für III ist dies zweifelhaft. — Eine Inhaltsangabe dieser Ordnung (mit verdrucktem Datum) s. Knipping I S. LXXVI.
+  cs: |-
+    ² Rada se na těchto článcích, jak praví úvod, usnesla up't nuwet [znovu]. První svitek se již nedochoval. Ačkoli je naše předloha psána jednou rukou, 4 nařízení rady se od sebe dosud zřetelně odlišují. II, IV a V tvoří každé jednotný celek, u III je to sporné. – Obsah tohoto řádu (s chybně vytištěným datem) viz Knipping I S. LXXVI.
+- typ: odstavec
+  de: |-
+    ³ Am Rande der Paragraphen sind von einer anderen Hand Inhaltsangaben beigefügt, die hier als bedeutungslos weggelassen worden sind.
+  cs: |-
+    ³ Na okraji paragrafů jsou jinou rukou připsány obsahové poznámky, které zde jako bezvýznamné vypouštíme.
+- typ: odstavec
+  de: |-
+    ⁴ § 3 ersetzt n. 582 §§ 3—5. Vgl. V § 3.
+  cs: |-
+    ⁴ § 3 nahrazuje č. 582 §§ 3–5. Srov. V § 3.
+- typ: odstavec
+  de: |-
+    ⁵ Mantel (von velum).
+  cs: |-
+    ⁵ Plášť (z lat. velum).
+poznamky:
+- n: 1
+  text: „Sartuchhaus“ – městský dům, v němž přísežní pečetní mistři ohledávali hotové kusy barchetu, označovali je pečetí podle jakosti a kde se barchet prodával.
+- n: 2
+  text: „Kroenen“ – opatřit kus barchetu pečetí s korunami, jejichž počet (tři, dvě, jedna) vyjadřoval jakost (srov. č. 582 a s. 371 a 375); kus, který žádné koruny nezasloužil, se rozstřihl nebo roztrhl.

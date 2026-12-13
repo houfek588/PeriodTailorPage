@@ -1,0 +1,81 @@
+id: '581'
+list: '581'
+strana: recto
+sken: 588
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Wappensticker.
+  cs: |-
+    Vyšívači erbů (Wappensticker) – dodatky.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    712 A. 1397 Ende bis 1398 Anfang. Akten betreffend ein von dem Bordurwirker Stephan Unger in Paris für den Herzog von Burgund gemaltes und durch einen Kunststicker- und einen Malergesellen angeblich gestohlenes Bild¹.
+  cs: |-
+    712 A. Konec roku 1397 až počátek roku 1398. Akta o obrazu, který v Paříži namaloval pro vévodu burgundského vyšívač {Bordurwirker} Stephan Unger a který prý ukradli tovaryš uměleckého vyšívače a tovaryš malíře¹.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    I. Brief des Pariser Hofkunststickers Stephan Unger an einen Kölner Fachgenossen²ᵃ.
+  cs: |-
+    I. Dopis pařížského dvorního uměleckého vyšívače {Hofkunststicker} Stephana Ungera kolínskému druhovi z oboru²ᵃ.
+- typ: odstavec
+  de: |-
+    Vruntliche groisse vurs. an minen lieven vrunt Willem! Wist, dat ich gesunt bin van der goitz genaden ind desselven beger ich van uch alweige. Vort wist, dat ich uch vruntlichen bidden, of it sache wereᵇ, dat Bernart bourdurwirker, de ander zijt mit uch gewoint heift, of sin geselle Mertin ein schilder zo Collen quemen, dat ir sovil durch minen wille wilt doin, dat ir si niet in laist vortvaren, si in geven uch weder, dat Bernart mir genomen heift in mime huise. Hei was mit mir verhurt ein jair ind hei bat mich, dat ich eme leinde ein altertafel, de is des herzogen van Bourgoingne, um zo conterfeiten; ind is zomale reinlich bewoirpen up linendoich. Bernart heift de eltertafel eweichgedragen sunder sprechen, des ich eme niet zogetruet in hedde, want de eltertafel sal mir driwerf me schaden doin, dan si wert is. Ind ich bidden uch trulich, dat ir des niet in laist. Ind ich bidde uch, of ich einge dink doin mach zo Parijs om oren wille, ich sal it zomale gerne doin. Got si mit uch allweige.
+  cs: |-
+    Přátelské pozdravy předem mému milému příteli Willemovi! Vězte, že jsem z milosti Boží zdráv, a totéž vám vždy přeji. Dále vězte, že vás přátelsky prosím: kdyby se stalo, že by Bernart, vyšívač {bourdurwirker}, který s vámi kdysi bydlel, nebo jeho tovaryš {geselle} Mertin, malíř {schilder}, přišli do Kolína, abyste kvůli mně učinil tolik, že je nenecháte jít dál, dokud vám nevrátí to, co mi Bernart vzal v mém domě. Byl u mne na rok najat a prosil mě, abych mu půjčil oltářní obraz {altertafel}, který patří vévodovi burgundskému, aby jej okopíroval; a ten je velmi čistě navržen na lněném plátně {linendoich}. Bernart oltářní obraz beze slova odnesl, čehož bych se od něho nenadál, neboť ten oltářní obraz mi způsobí třikrát větší škodu, než kolik má cenu. A věrně vás prosím, abyste to neopomněl. A prosím vás, mohu-li kvůli vám v Paříži něco učinit, velmi rád to udělám. Bůh buď vždycky s vámi.
+- typ: odstavec
+  de: |-
+    Bi mir Steffain Unger bourdurwirker des koininks van Vranckrich, des herzogen van Berri, des herzogen van Bourgoingnen, de(s) herzogen van Orliens.
+  cs: |-
+    Ode mne, Steffaina Ungera, vyšívače krále francouzského, vévody z Berry, vévody burgundského a vévody orleánského.
+- typ: odstavec
+  de: |-
+    Undat. Briefe nr. 344 Papier, Siegelspuren. Gedruckt Meister l. c. S. 84.
+  cs: |-
+    Undat. Briefe nr. 344, papír, stopy pečeti. Otištěno Meister l. c. s. 84.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    II. (1397) Nov. 15. Klage des Herzogs beim Kölner Rat gegen die beiden Gesellenᶜ³.
+  cs: |-
+    II. (1397) 15. listopadu. Žaloba vévody u kolínské rady proti oběma tovaryšůmᶜ³.
+- typ: odstavec
+  de: |-
+    Philippus dux Burgondie, comes Flandrie, Arthesii et Burgondie.
+  cs: |-
+    Filip, vévoda burgundský, hrabě flanderský, artoiský a burgundský.
+- typ: odstavec
+  de: |-
+    a) Adresse: An minen leiven und geminden vrunt Willem van Bumbel bordurwirker zo Collen.
+  cs: |-
+    a) Adresa: „Mému milému a milovanému příteli Willemu van Bumbel, vyšívači v Kolíně.“
+- typ: odstavec
+  de: |-
+    b) Vorl. wre.
+  cs: |-
+    b) Předloha „wre“.
+- typ: odstavec
+  de: |-
+    c) Adresse auf
+  cs: |-
+    c) Adresa na
+- typ: odstavec
+  de: |-
+    ¹ Siehe Meister, Neue Dokumente über Kunstbeziehungen zwischen Burgund und Köln um die Wende des 14. Jahrhunderts. Historisches Jahrbuch 21 (1900) S. 78—85. Meister gibt u. a. weitere Nachrichten über die Tätigkeit des Etienne Bièvre alias de Bièvre dit le Hongres in Frankreich. Wie aus Meisters weiteren Feststellungen hervorgeht, ist Unger wahrscheinlich entweder gebürtiger Kölner oder er hat doch dort seine Lehrzeit verbracht. — Siehe ferner Aldenhoven, Geschichte der Kölner Malerschule S. 388.
+  cs: |-
+    ¹ Viz Meister, Neue Dokumente über Kunstbeziehungen zwischen Burgund und Köln um die Wende des 14. Jahrhunderts. Historisches Jahrbuch 21 (1900) s. 78–85. Meister uvádí mimo jiné další zprávy o činnosti Etienna Bièvre alias de Bièvre dit le Hongres ve Francii. Jak vyplývá z dalších Meisterových zjištění, byl Unger pravděpodobně buď rodilý Kolíňan, nebo tam aspoň strávil svá učební léta. – Viz dále Aldenhoven, Geschichte der Kölner Malerschule s. 388.
+- typ: odstavec
+  de: |-
+    ² Dieser Brief scheint dem des Herzogs vorauszugehen, da Unger erst vermutet, dass die Gesellen sich in Köln aufhalten.
+  cs: |-
+    ² Tento dopis zřejmě předchází dopisu vévody, neboť Unger teprve předpokládá, že se tovaryši zdržují v Kolíně.
+- typ: odstavec
+  de: |-
+    ³ Von diesem Briefe liegt eine gleichzeitige freie Übersetzung in kölnischer
+  cs: |-
+    ³ Z tohoto dopisu se dochoval současný volný překlad do kolínského

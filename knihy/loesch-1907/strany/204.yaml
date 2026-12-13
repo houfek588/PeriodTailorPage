@@ -1,0 +1,78 @@
+id: '204'
+list: '204'
+strana: verso
+sken: 211
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    naevolgen und dair richten soellen zerstunt, dem gast genoich zo doen mit der sonnen, gelt of pende zo geven of up den torn zo gain; die pende hei dri daege halden sall und niet langer.
+  cs: |-
+    zakročit a tam ihned soudit, aby se hostu do západu slunce dostalo zadostiučinění, [totiž aby dlužník] dal peníze nebo zástavy, nebo šel do věže {torn}; zástavy má [host] držet tři dny a ne déle.[^1]
+- typ: odstavec
+  de: Vorladung, Exekution.
+  cs: Obeslání, exekuce.
+- typ: odstavec
+  de: |-
+    17¹. Vort so sall ein burger dem anderen gebieden zwei gebot und niet me. Sower der einich versiet, der gilt dri s. zo boessen, asducke hei dat deit, und sall doch binnen drin daegen genoich doin mit gelde of mit penden, of hei sall up den torn gain. Und die pende sall der cleger halden 8 daige ind niet langer. Ouch so mach der richter naevolgen und pende nemen, of man der niet gerne geven en wulde; und dat allet in sachen, diese gesetze beroerende, und niet anders, sonder argelist.
+  cs: |-
+    17¹. Dále jeden měšťan má druhého obeslat {gebieden} dvakrát a ne vícekrát. Kdo by některé obeslání zanedbal, zaplatí pokaždé, když to udělá, tři šilinky {s.} pokuty, a přesto má do tří dnů dát zadostiučinění penězi nebo zástavami, jinak má jít do věže. A zástavy má žalobce držet 8 dní a ne déle. Také rychtář smí jít za [dlužníkem] a zástavy si vzít, kdyby je nechtěl dát dobrovolně; a to všechno ve věcech, které se týkají těchto ustanovení, a ne jinak, bez lsti.
+- typ: odstavec
+  de: Haftung der Hallenbehörden nur f. besond. übergebn. Tuch.
+  cs: Úředníci haly ručí jen za sukno zvlášť předané do úschovy.
+- typ: odstavec
+  de: |-
+    18. Vort were saiche, dat einich burger ader gast, of wer der were, einich gewant up der hallen liesse stain, dat deime peichter, hallmeister, wirden, stricher of knechte niet zo verwairen bevoelen en were, wurde dan also einich doeche verloeren, dae en sall ein rait vuran, vort hallmeister, peichter, wirt, stricher of knechte geine richtonge af schuldich sin; ain sowat denselven also zo verwairen bevoelen wurde, dae soellen si haeven van dem stucke zwelf d. dairumb, of dat guet verwairloist wurde, dat si dat dan richten soellen sonder wederrede mit namen diegene, den dat also zo verwaeren bevoelen were.
+  cs: |-
+    18. Dále, kdyby se stalo, že by nějaký měšťan nebo host, ať je to kdokoli, nechal na hale stát nějaké sukno {gewant}, které nebylo svěřeno do úschovy nájemci {peichter}, správci haly {hallmeister}, hostinským, měřičům ani pacholkům {knechte}, a nějaké sukno by se tak ztratilo, pak předně rada a dále správce haly, nájemce, hostinský, měřič ani pacholci nejsou povinni dát za to žádnou náhradu; ale cokoli by jim bylo takto svěřeno do úschovy, za to mají dostat od kusu dvanáct peněz {d.}, a za to, kdyby zboží bylo zanedbáno, mají je bez odmluvy nahradit, a to právě ti, jimž bylo takto svěřeno do úschovy.
+- typ: odstavec
+  de: Verkündigung dieser Ordnung.
+  cs: Vyhlášení tohoto řádu.
+- typ: odstavec
+  de: |-
+    19². Vort so moegen die zwene richter, die dat jair sitzent, gebieden den wirden und unsen burgeren, die vremde gewant brengent, zosaemen zo koemen up die halle, in zo saigen und kunt zo doen dese satzonge van der hallen, updat sich mallich daeinne sins schaedens hoede.
+  cs: |-
+    19². Dále oba rychtáři, kteří ten rok zasedají, smějí přikázat hostinským a našim měšťanům, kteří přivážejí cizí sukno, aby se sešli na hale, a oznámit a vyhlásit jim toto ustanovení o hale, aby se v tom každý chránil před škodou.
+- typ: odstavec
+  de: Gegen Wiederausfuhr u. Verkauf ausser der Halle.
+  cs: Proti zpětnému vývozu a prodeji mimo halu.
+- typ: odstavec
+  de: |-
+    20. Item dat gewantsnider, Engelsche, Verder noch niemans anders einiche doiche, die binnen Coelne besein (weren, mit einicher listᵃ) of behendicheit upkoufenᵇ, afslaich buissen Coelne zo machen, dae unsen heren ire assinse mit untfunden vurden, versenden soellen, id en geschege dan mit wissen und oirloff des hallmeistersᶜ, beheltnisse unsen heren und der hallen irs rechten. Und soellen burger, ingesessen und uiswendigen alle doichere, die si binnen Coelne in vurs. maissen verkoufen, up die halle lieveren, aldae strichen laissen, updat unsen heren und der stede ire assise daevan werde up die boesse vurs., soducke dat geschege.
+  cs: |-
+    20. Rovněž [se ustanovuje], že kupci se suknem {gewantsnider}, Angličané, Verder ani nikdo jiný nemají odesílat žádná sukna, která si v Kolíně prohlédli (a nějakou lstíᵃ) nebo chytráctvím skoupiliᵇ, aby je mimo Kolín prodali se srážkou {afslaich}, čímž by naši páni byli ošizeni o svou akcízu {assinse}, ledaže by se to stalo s vědomím a svolením správce halyᶜ, s výhradou práva našich pánů a haly. A měšťané, usedlíci i přespolní {uiswendigen} mají všechna sukna, která v Kolíně výše řečeným způsobem prodají, dodat na halu a dát je tam změřit, aby naši páni a město z nich dostali svou akcízu, pod výše řečenou pokutou, kolikrát se to stane.[^2]
+- typ: odstavec
+  de: Gegen Umgehung der geschworenen Tuchmesser.
+  cs: Proti obcházení přísežných měřičů sukna.
+- typ: odstavec
+  de: |-
+    21. Vort so en sall niemant, hei si inwendich of uiswendig, binnen Coelne einiche doiche strichen und messen, iemantz daemit zo lieveren anders dan die gesworen stricher. Und of einiche doeche befunden wurden, die also sunder wissen und oirloff des hallmeisters gestrichen, gemessen, versant, gelievert weren, as vurs.
+  cs: |-
+    21. Dále nikdo, ať domácí, nebo přespolní, nemá v Kolíně odměřovat {strichen} a přeměřovat žádná sukna, aby je tím někomu dodal, kromě přísežných měřičů {stricher}. A kdyby se našla nějaká sukna, která by byla takto bez vědomí a svolení správce haly změřena, přeměřena, odeslána [nebo] dodána, jak výše řečeno,
+- typ: odstavec
+  de: |-
+    a) Hier scheint die vorliegende Abschrift einige Worte ausgelassen zu haben.
+  cs: a) Zde dochovaný opis zřejmě vynechal několik slov.
+- typ: odstavec
+  de: b) Vorl. upkouff.
+  cs: b) Předloha má upkouff.
+- typ: odstavec
+  de: |-
+    c) Vorl. hallrichters hallmeisters. In der Urschrift ist vermutlich hallrichters durch hallmeisters verbessert worden.
+  cs: |-
+    c) Předloha má hallrichters hallmeisters. V prvopisu bylo patrně hallrichters opraveno na hallmeisters.
+- typ: odstavec
+  de: ¹ Vgl. ebd. § 18.
+  cs: ¹ Srov. tamtéž § 18.
+- typ: odstavec
+  de: ² Entnommen aus Stein II n. 82 XXI § 20.
+  cs: ² Převzato ze Stein II č. 82 XXI § 20.
+poznamky:
+- n: 1
+  text: |-
+    „Mit der sonnen“ – do západu slunce téhož dne; „up den torn gain“ = jít do věže, tj. do vězení pro dlužníky.
+- n: 2
+  text: |-
+    „Verder“ je nejasné – snad kupci z Verdenu nebo jiného místa; ponecháváme podobu z tisku. „Afslaich machen“ (doslova „udělat srážku“) chápeme jako prodej se slevou či pod cenou mimo Kolín; výklad je nejistý.

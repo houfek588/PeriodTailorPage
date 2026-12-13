@@ -1,0 +1,43 @@
+# Knižní výjimky glosáře – Loesch, Die Kölner Zunfturkunden II (1907), kolínské textilní a oděvní cechy.
+# Přepisy sdílených hesel platí jen pro tuto knihu (viz nastroje/glosar_io.py, vrstva 3).
+hesla:
+- id: upravce-sukna
+  cs: upravovač sukna
+  hledat:
+  - \bupravovač\w*
+- id: zaplombovat
+  cs: plombovat
+  hledat:
+  - \b(za)?plomb(ovat|uje|ují|oval\w*|ován\w*)
+- id: spolubratr
+  cs: bratr (člen bratrstva, cechu)
+  hledat:
+  - \bbratr(a|ovi|em|ů|ům|y|ech|ští)?\b|\bbratři\b|\bbratří\b
+- id: mistryne
+  cs: mistrová (mistryně)
+  hledat:
+  - \bmistrov(á|é|ou|ých|ým|ými)\b|\bmistryn\w*
+- id: meric
+  cs: měřič sukna
+  hledat:
+  - \bměřič\w*
+- id: kram
+  cs: krám (kramy)
+  hledat:
+  - \bkram(y|ech|ů|ům)\b|\bkrám\w*
+- id: pradlena
+  cs: přadlena (příze, zlaté nitě)
+  hledat:
+  - \bpřadl\w*|\bvýrobkyn\w* příze
+- id: nit
+  cs: příze (nit)
+  hledat:
+  - \bpříz\w*
+- id: pecet
+  cs: pečeť
+  hledat:
+  - \bpečeť\w*|\bpečet(i|ě|í)\b
+- id: tovarys
+  cs: tovaryš
+  hledat:
+  - \btovaryš\w*

@@ -1,0 +1,111 @@
+id: '210'
+list: '210'
+strana: verso
+sken: 217
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    einichen der vurs. puntenᵃ bruchich vonden wurde, der sall zerstunt meineidich sijn ind sall dairzo sijnen snit ind broederschaf eine mit alle den doichen verloiren han, die dan zerzijt bi iem vonden wurden in sime huise, da hei alsus sijne doich zom snede verkoufen pliet.
+  cs: |-
+    některém z výše řečených bodůᵃ shledán provinilým, ten má být ihned [pokládán za] křivopřísežníka a k tomu má ztratit své právo prodeje na loket {snit} i bratrstvo {broederschaf} spolu se všemi sukny {doichen}, která by se tehdy u něho našla v jeho domě, kde takto obvykle prodává svá sukna ke krájení.
+- typ: odstavec
+  de: Nur mit dem Gute von Gewandschneidern zu handeln.
+  cs: Obchodovat jen se zbožím kupců se suknem.
+- typ: odstavec
+  de: |-
+    2. Vort en soelen sij geins mans gelt of guet hantieren noch dairmit ombgaen dan mit irme eigen, proper gude of dergenre, die die broederschaf haint, under den penen vurs.
+  cs: |-
+    2. Dále nemají nakládat s penězi ani zbožím žádného [jiného] člověka ani s nimi obchodovat, leda se svým vlastním zbožím nebo [zbožím] těch, kdo mají bratrstvo, pod výše řečenými tresty {penen}.
+- typ: odstavec
+  de: 1 Mark Accise v. eingeführtem Tuch. Monatl. Eid.
+  cs: 1 marka akcízy z dovezeného sukna. Měsíční přísaha.
+- typ: odstavec
+  de: |-
+    3. Item alle diegene, die den gewantsnit haint binnen Coelne, sowat die doiche uiswendich herinbrengen, ind binnen Coelne verkouft werden, dairvan soelen sij darzo geven as van eime ieklichen doiche eine m. zo assisenᵇ ind soelen zo allen maenden, wanne sij ire assise brengent, as vurs. steit, mit irme eide mit begrijfen ind beweren, dat sij recht verassijset haint.
+  cs: |-
+    3. Rovněž všichni, kdo mají v Kolíně právo prodeje sukna na loket {gewantsnit}: cokoli suken přivezou zvenčí a v Kolíně se prodá, z toho mají navíc dávat z každého sukna jednu marku {m.} akcízyᵇ {assisen} a mají každý měsíc, když přinášejí svou akcízu, jak výše řečeno, svou přísahou stvrdit a dosvědčit, že akcízu odvedli správně.
+- typ: odstavec
+  de: 2 Mark Accise von in Köln gekauftem Tuch.
+  cs: 2 marky akcízy ze sukna koupeného v Kolíně.
+- typ: odstavec
+  de: |-
+    4. Item alle doiche, sij binnen Coelne gelden, dairinne sij des gewantsnijtz gebruichen ind geniessen, soelen sij gevenᶜ zwae m.ᵈ, sij versnijden sij of sij versenden sij binnen Coelne of dairenbuissen, allit sonder argelist ind geverde.
+  cs: |-
+    4. Rovněž ze všech suken, která v Kolíně koupí a při nichž užívají práva prodeje na loket a mají z něho užitek, mají dávatᶜ dvě markyᵈ, ať je rozkrájejí, nebo je odešlou v Kolíně či mimo něj, to vše bez lsti a úskoku.
+- typ: odstavec
+  de: Gleiche Accise für Kotzen.
+  cs: Stejná akcíza z houní.
+- typ: odstavec
+  de: 5. Ouchᵉ soelen sij van den kotzen¹ bezalen as van anderen doiche.
+  cs: 5. Takéᵉ mají platit z houní {kotzen}¹ jako z jiného sukna.
+- typ: odstavec
+  de: |-
+    Hundertster Pfennig bei Einfuhr durch Nichtgewandschneider zum Verkauf in Köln.
+  cs: |-
+    Setý peník při dovozu k prodeji v Kolíně osobami, které nejsou kupci se suknem.
+- typ: odstavec
+  de: |-
+    6. Item alle diegene, die den gewantsnit niet en haint ind uiswendige doiche Engelschs, Brabantz ader andere of ouch kotze herinne brengent, die sij binnen Coelne verkoufent, die soelen den 100sten pennink dairvan geven zo allen virdeljairs sonder argelist.
+  cs: |-
+    6. Rovněž všichni, kdo nemají právo prodeje sukna na loket a přivážejí cizí sukna, anglická, brabantská nebo jiná, anebo také houně, které v Kolíně prodávají, mají z nich každé čtvrtletí bez lsti dávat setý peník.
+- typ: odstavec
+  de: Verzeichnisbuch der Gewandschneider Z 90 ff. 2—2'.
+  cs: Seznamová kniha kupců se suknem Z 90 fol. 2–2'.
+- typ: nadpis
+  uroven: 2
+  de: 422. c. 1469—1500. Gebühr für Gewandschnitt.
+  cs: 422. Kolem 1469–1500. Poplatek za právo prodeje sukna na loket.
+- typ: odstavec
+  de: Wer den gewantsnit gilt, sall geven 50 m.ᶠ ².
+  cs: Kdo si kupuje právo prodeje sukna na loket, má dát 50 marek.ᶠ ²
+- typ: odstavec
+  de: Ebd. f. 1'.
+  cs: Tamtéž f. 1'.
+- typ: nadpis
+  uroven: 2
+  de: 423. c. 1469—1500. Gebühr für Gewandschnittᵍ.
+  cs: 423. Kolem 1469–1500. Poplatek za právo prodeje sukna na loketᵍ.
+- typ: odstavec
+  de: Wer den gewantsneit gilt, sall geven nu vortan 75 m.
+  cs: |-
+    Kdo si kupuje právo prodeje sukna na loket {gewantsneit}, má od nynějška dát 75 marek.
+- typ: odstavec
+  de: Ebd. f. 1'.
+  cs: Tamtéž f. 1'.
+- typ: odstavec
+  de: a) punten am Rande nachgetragen.
+  cs: a) punten doplněno na okraji.
+- typ: odstavec
+  de: |-
+    b) Die Worte eine m. zo assisen sind am Rande (1487) ersetzt durch: wie herna foulgt.
+  cs: |-
+    b) Slova eine m. zo assisen jsou na okraji (1487) nahrazena slovy: wie herna foulgt (jak dále následuje).
+- typ: odstavec
+  de: 'c) Zusatz (1487): und vam slechten.'
+  cs: 'c) Dodatek (1487): und vam slechten (a z prostého [sukna]).'
+- typ: odstavec
+  de: 'd) Zusatz (1487): ind van eime Englischen 4 m.'
+  cs: |-
+    d) Dodatek (1487): ind van eime Englischen 4 m. (a z anglického 4 marky).
+- typ: odstavec
+  de: |-
+    e) §§ 5 und 6, welche auch in der Vorlage besondere Absätze bilden, dürften Zusätze zum ursprünglichen Eid sein, die aber auch, da von derselben Hand geschrieben, jedenfalls vor 1469 liegen.
+  cs: |-
+    e) §§ 5 a 6, které i v předloze tvoří samostatné odstavce, jsou zřejmě dodatky k původní přísaze, které však, protože jsou psány touž rukou, v každém případě spadají do doby před rokem 1469.
+- typ: odstavec
+  de: |-
+    f) Zusatz von anderer, wenig späterer Hand: nues geltz, macht 75 m. lichtz geltz.
+  cs: |-
+    f) Dodatek jinou, o málo pozdější rukou: nues geltz, macht 75 m. lichtz geltz (nové měny, činí 75 marek lehké měny).
+- typ: odstavec
+  de: g) Diese Notiz folgt direkt unter n. 422.
+  cs: g) Tento záznam následuje přímo pod č. 422.
+- typ: odstavec
+  de: ¹ Kotzen sind grobes, zottiges Wollenzeug (Lexer).
+  cs: ¹ Houně (Kotzen) jsou hrubá, chlupatá vlněná tkanina (Lexer).
+- typ: odstavec
+  de: ² Dieser Satz galt seit 1381. Vgl. Knipping I S. LXVIII.
+  cs: ² Tato sazba platila od roku 1381. Srov. Knipping I s. LXVIII.

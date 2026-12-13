@@ -1,0 +1,53 @@
+id: '331'
+list: '331'
+strana: recto
+sken: 338
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Ind desselven sondages zo avent hait der vurs. Clais Goebell ind Johan sine soene, die bij uns niet en gehoerent noch vereidt en sint, an die gaffel doin komen ind haint up die meistere gehalden ind aldae van scheiden gezuckt, die meistere ind anderen van unser geselschaft understanden zo archwilligen, ind swirlichen gewoint, als leider, got besser't, wail zo bewisen steit. Ind Clais reif mit luider stimmen: „Hue stoiss dairin ind slach dairweder!“, sodat die meistere zerzijt ind etliche me anderen binnen dieser wirdiger, hilliger, vrijer stede irs lijfs ind levens in groisser vorten ind sorgen gain moissen ind vurbass zo geinre kuir me verstain en doerren noch en moegen.
+  cs: |-
+    A téže neděle večer se výše řečený Clais Goebell[^1] a jeho syn Johan, kteří k nám nepatří ani nám nejsou zavázáni přísahou, dostavili do gaffelu, napadli mistry a tasili tam [zbraně] z pochev, pokusili se mistrům a dalším z našeho společenství ublížit a [některé] těžce zranili, jak to – bohužel, dej Bůh nápravu – lze dobře dokázat. A Clais hlasitě křičel: „Hej, bodni do toho a bij do nich!“, takže tehdejší mistři a ještě několik dalších musí v tomto důstojném, svatém, svobodném městě chodit ve velkém strachu a obavách o zdraví a život a nadále se už neodvažují ani nemohou přistoupit k žádné volbě.
+- typ: odstavec
+  de: |-
+    Anroifen darumb u. g., als arme undersaissen ire gnedige lantherren ind rechte beschirmer billich ind zo rechte sullen, sulchen uproire zo stoeren, ind wir unse kuir als van alders gewoenlichen zo unser aller sementlichen noitturft macht haven zo vollenbrengen ind wir unsers lijfs ind levens verfeilicht werden, ind sulchen snoeden upstant, intgain uns erhaven, also zo rechtfirdigen, dat der vurbass niet behert en werde intgaen noch anderen, die noch groisser ind me geacht sijn dan wir, dair uns got alle vur behoeden wille.
+  cs: |-
+    Vzýváme proto Vaši Milost, jak chudí poddaní mají slušně a po právu vzývat své milostivé zeměpány a pravé ochránce, abyste takovou vzpouru potlačili, abychom měli moc vykonat svou volbu {kuir}, jak je odedávna zvykem, k nezbytné potřebě nás všech, a abychom byli bezpečni na zdraví a životě, a abyste takovou ničemnou vzpouru, proti nám vyvolanou, potrestali tak, aby se už napříště nedála ani proti jiným, kteří jsou ještě větší a váženější než my, před čímž nás Bůh všechny chraň.
+- typ: odstavec
+  de: |-
+    U. g. goitwillige, getruwe burgere die meistere ind gemeine broedere der sardoichs- ind lijnenampter.
+  cs: |-
+    Vaší Milosti ochotní, věrní měšťané, mistři a všichni bratři {broedere} cechů tkalců barchetu a plátna {sardoichs- ind lijnenampter}.
+- typ: odstavec
+  de: Zunfts. Papierbl.
+  cs: Zunfts., papírový list.
+- typ: nadpis
+  uroven: 1
+  de: Leinwandhändler (Leinengewandschneider)¹.
+  cs: Obchodníci s plátnem (Leinwandhändler, Leinengewandschneider)¹.
+- typ: nadpis
+  uroven: 2
+  de: 561. 1247 Aug. 19. Die Bruderschaft der Leinwandhändler nimmt ein Haus in Erbleihe².
+  cs: 561. 19. srpna 1247. Bratrstvo obchodníků s plátnem bere dům do dědičného nájmu².
+- typ: odstavec
+  de: |-
+    Notum sit tam futuris, quam presentibus, quod Symon dictus Comes et uxor eius Gertrudis concesserunt domum suam sitam, prope domum Iconis versus Monetam, in qua stant, linwatmengere, fraternitati eorundem et eorum heredibus etᵃ successoribusᵇ iure hereditario tenendam et possidendam, quam iidem linwatmengere de communi eorum consilio sibi conquisiverunt, ita quod singulis annis ad duos terminos 18 m., videlicet in nativitate b. Iohannis baptiste 9 m. et in nativitate domini 9 m. dicto S(ymoni) et uxori eius G(ertrudi) et eorum heredibus persolvent. Si autem aliquem predictorum terminorum censum ipsum non solvendo neglexerint, 100 m. in ipsos erunt consecuti. Quodsi predicti S(ymon) et G(ertrudis) vel eorum heredes supradicte fraternitati hoc factum
+  cs: |-
+    Budiž známo budoucím i přítomným, že Symon zvaný Comes a jeho manželka Gertruda přenechali svůj dům, ležící poblíž domu Iconova směrem k Mincovně, v němž mají svá stání obchodníci s plátnem {linwatmengere}, jejich bratrstvu {fraternitati} a jeho dědicům aᵃ nástupcůmᵇ, aby jej drželi a vlastnili dědičným právem; tento dům si titíž obchodníci s plátnem získali na základě své společné porady, a to tak, že každoročně ve dvou termínech zaplatí řečenému S(ymonovi), jeho manželce G(ertrudě) a jejich dědicům 18 marek, totiž na Narození sv. Jana Křtitele 9 marek a na Narození Páně 9 marek. Pokud by však v některém z řečených termínů tento plat {censum} zanedbali nezaplacením, získají [Symon a Gertruda] vůči nim nárok na 100 marek. Pokud by však řečení S(ymon) a G(ertruda) nebo jejich dědicové výše řečenému bratrstvu tuto svou úmluvu
+- typ: odstavec
+  de: a) et gleichzeitig übergeschrieben.
+  cs: a) et současně připsáno nad řádek.
+- typ: odstavec
+  de: 'b) Mit anderer Tinte nachgetragen: ad fraternitatem pertinentibus.'
+  cs: 'b) Jiným inkoustem doplněno: ad fraternitatem pertinentibus (náležejícím k bratrstvu).'
+- typ: odstavec
+  de: ¹ Vgl. über sie und ihr Verhältnis zu den Wollengewandschneidern n. 23 I § 4, n. 24, n. 25 §§ 29 u. 30, n. 94 u. n. 95.
+  cs: ¹ O nich a o jejich vztahu ke kupcům s vlněným suknem srov. č. 23 I § 4, č. 24, č. 25 §§ 29 a 30, č. 94 a č. 95.
+- typ: odstavec
+  de: ² Das später s. g. Leinwandhaus vgl. n. 304.
+  cs: ² Později tzv. Plátenický dům (Leinwandhaus), srov. č. 304.
+poznamky:
+- n: 1
+  text: V záhlaví listiny (s. 330) a na začátku stížnosti se výtržník jmenuje Clais Emmerych a jeho synovec Thoenis, zde Clais Goebell a jeho syn Johan – tisk to nijak nevysvětluje; snad jde o tytéž osoby pod jiným jménem, nebo o další účastníky.

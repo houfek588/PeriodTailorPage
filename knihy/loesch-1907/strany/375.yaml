@@ -1,0 +1,72 @@
+id: '375'
+list: '375'
+strana: recto
+sken: 382
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    590. 1497 Juni 3. Van den sardoichs- ind lijnenweveren. Der Rat erlaubt ihren Amtsmeistern, Sartücher, mit denen Hausierhandel getrieben wird, zu beschlagnahmen.
+  cs: |-
+    590. 3. června 1497. O tkalcích barchetu a plátna {sardoichs- ind lijnenweveren}. Rada povoluje jejich cechmistrům zabavovat barchety, s nimiž se obchoduje podomně.
+- typ: odstavec
+  de: |-
+    Want die meistere ind broedere gemeinlich van beiden ampter nemlich sardoichs- ind lijnenweveren unsen herren v. r. mit clagden vurbracht haint, wie etzliche sardochsdochere binnen irre stat up financie upbracht ind van huse zo huse zo schaden verkouft werden in verderfenisse der vurs. amptere; und daebij unse herren v. r. flisligen angeroifen ind gebieden, sij herinne nae nottorft gegen sulchen verderflicheit gnediklich zo versein: demnae so haint unse herren v. r. geslossen ind verdragen ind den gemelten meisteren der vurs. amptere ader dengenen, den die meister davan beveilᵃ gedan haint, erlouft, wae sij sulchen sardochsdoechere, as up der straissen umbgedragen ind niet up der hallen verkouft werden, ankomen kunden, dat sij dieselven as verburt gut achter unse herren v. r. in der steide rentkamer stellen sullen, die halfscheit danneaf zo nutz des gemeinen gutz ind die ander halfscheit zo behoif der amptere zo keren.
+  cs: |-
+    Protože mistři a bratři {broedere} obou cechů společně, totiž tkalců barchetu a tkalců plátna, přednesli našim pánům z rady stížnost, že se v jejich městě některé kusy barchetu {sardochsdochere} skupují pro překupnický zisk {up financie}[^1] a prodávají se ode domu k domu ke škodě a zkáze výše řečených cechů; a přitom naše pány z rady snažně vzývali a prosili, aby proti takové zhoubnosti milostivě učinili potřebná opatření: proto se naši páni z rady usnesli a dohodli a povolili jmenovaným mistrům výše řečených cechů nebo těm, které mistři k tomu pověřiliᵃ, že kdekoli přijdou na takové kusy barchetu, které se roznášejí po ulicích a neprodávají se v hale {hallen}, mají je jako propadlé zboží odevzdat našim pánům z rady do městské rentovní komory {rentkamer}, a to polovinu z nich obrátit k užitku obecného dobra a druhou polovinu ve prospěch cechů.
+- typ: odstavec
+  de: |-
+    Concordatum anno XCVII tercia iunii referentibus etc.
+  cs: |-
+    Usneseno léta [14]97, 3. června, na zprávu atd.
+- typ: odstavec
+  de: |-
+    Rmem. III f. 269.
+  cs: |-
+    Rmem. III f. 269.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    591. 1498 März 1. R.-V. über die Stempelung der Sartücher.
+  cs: |-
+    591. 1. března 1498. Nařízení rady o pečetění barchetu.
+- typ: odstavec
+  de: |-
+    Anno etc. XCVIII des eirsten dachs merz haint unse herren v. r. eindrechtlichen geslossen und verdragen:
+  cs: |-
+    Léta atd. [14]98, prvního dne března, se naši páni z rady jednomyslně usnesli a dohodli:
+- typ: odstavec
+  de: |-
+    Kommission zur Prüfung der Tauglichkeit der Tücher¹.
+  cs: |-
+    Komise ke zkoušení jakosti kusů barchetu¹.
+- typ: odstavec
+  de: |-
+    1. Dat nu fortan sowanne einche sardoechsdoecher bruchich ader straifveillich befunden wourden, alsodat alsulche doecher rijsens of snidens wert weren, asdan sullent de zwein herren boven up dem segelhuis, van unsen herren v. r. verordent, eine mit den zwen, van dem ampte daselvest geschickt, die veir meistere des amptz zo sich heischen, alsodat irer eicht sin sullent, de over sulchen doecher, as vurg., straifen ader ordelen sullent.
+  cs: |-
+    1. Že odnynějška, kdykoli by se nějaké kusy barchetu {sardoechsdoecher} shledaly vadnými nebo trestuhodnými, takže by zasluhovaly roztržení nebo rozstřižení, mají si oba páni nahoře v pečetním domě {segelhuis}, ustanovení našimi pány z rady, spolu s oběma, které tam vyslal cech, přizvat čtyři mistry cechu, aby jich bylo osm, a ti mají nad takovými kusy, jak je výše řečeno, trestat nebo soudit.
+- typ: odstavec
+  de: |-
+    Busse für minderwertiges Tuch.
+  cs: |-
+    Pokuta za méněcennou látku.
+- typ: odstavec
+  de: |-
+    2. Darna zor selver zeit haint unse herren v. r. mit verdragen: Sowanne dat einich derselver sardoechsdoecher also straifberlich, boisfellich befunden worde und neit drier kronen wert were, dar man up zwae kronen sleit, wer dan dergener, id were meister oft knecht, der sulche doecher, as upgerort, gemacht hetten, der sall, soducke als dat geschege, 1 m. coelz zo boissen geven die helfte unsen herren v. r. up irre stede rentkameren, die andere helfte dem ampt leveren.
+  cs: |-
+    2. Potom se v týž čas naši páni z rady také usnesli: Kdykoli by se některý z těchto kusů barchetu shledal natolik trestuhodným a propadlým pokutě {boisfellich}, že by nestál za tři koruny {kronen}, takže se na něj vyrazí dvě koruny, ten, kdo by takové kusy, jak je výše uvedeno, udělal, ať je to mistr, nebo tovaryš {knecht}, má, kolikrát by se to stalo, dát pokutou 1 kolínskou marku {m. coelz} a odevzdat polovinu našim pánům z rady do rentovní komory jejich města a druhou polovinu cechu.
+- typ: odstavec
+  de: |-
+    a) Vorl. beweil.
+  cs: |-
+    a) Předloha: beweil.
+- typ: odstavec
+  de: |-
+    ¹ Vgl. n. 585 IV § 4.
+  cs: |-
+    ¹ Srov. č. 585 IV § 4.
+poznamky:
+- n: 1
+  text: „Up financie“ – k překupnickému zisku; „financie“ označovalo v pozdním středověku lichvářské nebo spekulativní obchodování (překupnictví), jímž se obcházel prodej v hale.

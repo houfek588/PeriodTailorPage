@@ -1,0 +1,64 @@
+id: '240'
+list: '240'
+strana: verso
+sken: 266
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Item sal nyeman van erem ampte sonabentz unde apostelen abentz und heylge dage nyt wirken noch wirken laissen mit kertzen, uf 1 mr. zu penen as dick solchs geschege.
+  cs: |-
+    Dále nikdo z jejich cechu {ampte} nemá v sobotní večery, v předvečery svátků apoštolů a o svátcích pracovat ani nechat pracovat při svíčkách, pod pokutou {penen} 1 marky {mr.}, kolikrát by se to stalo.
+- typ: odstavec
+  de: |-
+    Item sal ir keynre abentz langer wirken dan bis 9 uwern und morgens nyt eer bestain dan as id 4 uwern hait geslain under eynre penen 6 schilling as dick eynre solchs dede.
+  cs: |-
+    Dále nikdo z nich nemá večer pracovat déle než do 9 hodin a ráno nemá začínat dříve, než odbijí 4 hodiny, pod pokutou 6 šilinků {schilling}, kolikrát by to kdo učinil.
+- typ: odstavec
+  de: |-
+    Item welch broder van erem ampt aiflyvich wirt, so mach syn wyf dat ampt vort dryven as lange sy left und dar zo behalden as vyl gesyntz, as do ir man lefte, und die selben frauwen sullen verbonden syn glich den anderen vurgeschriben under allen punten und penen dys zedels.
+  cs: |-
+    Dále zemře-li některý spolubratr {broder} z jejich cechu, smí jeho žena provozovat řemeslo dál, dokud žije, a ponechat si k tomu tolik čeledi {gesyntz}, kolik [měla], když její muž žil; a tytéž ženy mají být zavázány stejně jako ostatní výše psaní, pod všemi články a pokutami této cedulky {zedels}.
+- typ: odstavec
+  de: |-
+    Vort umb dat gut werk gemacht und nyeman da inne bedrogen werde, dar umb sal nyeman under in keyne hoede wirken noch laissen machen, dan alleyn van scharen van lampwollen und schorhare, as dat van alders gewenlich geweest ist, so wa eynich meister oder knecht des gewar wurde, der da inne befunden wurde, der sal gelden 1 mr. zu boessen als manchen hoit he also gemacht hette.
+  cs: |-
+    Dále, aby se dělalo dobré dílo a nikdo v tom nebyl podveden, nemá nikdo z nich vyrábět ani dávat vyrábět žádné klobouky {hoede} jinak než jen ze stříže {scharen} jehněčí vlny {lampwollen} a ze stříhané srsti {schorhare},[^1] jak bylo odedávna obvyklé; kdekoli by se o tom některý mistr nebo tovaryš dozvěděl, ten, kdo by byl v tom přistižen, zaplatí {gelden} pokutou {boessen} 1 marku za každý klobouk, který by takto udělal.
+- typ: odstavec
+  de: |-
+    Item sal keyner meister werden noch zo glaissen syn, er habe dan mit kuntschaf vier jair gleert, als van den leerknaben geroirt ist.
+  cs: |-
+    Dále se nikdo nemá stát mistrem {meister} ani k tomu být připuštěn, leda by se prokazatelně {mit kuntschaf} čtyři roky učil, jak je řečeno o učních.
+- typ: odstavec
+  de: |-
+    Auch sal eyn meister nyt me dan eyn lereknaben han, aber na den vier jaren mach er eyn anderen dingen by den irsten, uf 2 gulden penen.
+  cs: |-
+    Také nemá mistr mít více než jednoho učně {lereknaben}, ale po čtyřech letech smí k prvnímu najmout {dingen} druhého; pod pokutou 2 zlatých {gulden}.
+- typ: odstavec
+  de: |-
+    Item sal keyn meister eynichem gesellen zo arbeden geben, er in habe dan zum mynsten dru jair gleret, das kundich sy, id in were dan, das er us fremden landen her queme unde sulchs mit dem eyde beweert uf 1 mr. zu boessen.
+  cs: |-
+    Dále nemá žádný mistr dávat práci žádnému tovaryši {gesellen}, leda by se nejméně tři roky učil, a to prokazatelně, anebo by přišel z cizích zemí a doložil to přísahou {eyde}; pod pokutou 1 marky.
+- typ: odstavec
+  de: |-
+    Auch sullent alle hodemecher knecht eren glovede doin eym scholtis oder burgermeister zur zit, als van andern hantwerken und andern knechten hie gewenlich ist, und ab sulchs nyt in geschege und van den meisteren nyt vurbracht wurde und dem knecht over echtage zu werken gebe, der aif die dat overtreden, sullen 1 mr. zo penen gelden as dick solchs geschege.
+  cs: |-
+    Také mají všichni kloboučničtí tovaryši {hodemecher knecht} složit slib {glovede} šultysovi {scholtis} nebo purkmistrovi {burgermeister} toho času, jak je zde obvyklé u jiných řemesel a jiných tovaryšů; a kdyby se tak nestalo a mistři [tovaryše] nepředvedli, a [mistr] dával tovaryši práci déle než osm dní, ten nebo ti, kdo by to přestoupili, mají zaplatit pokutou 1 marku, kolikrát by se to stalo.
+- typ: odstavec
+  de: |-
+    Me were sache, das eynich hodemecherknechte aif knabe sonder wyssen syns meisters van ungefage oder bezalonge synre schulde van hynnen zoge an ander stede oder lande, dem selben sullen alle meister und knechte na schriben und intbeden so wie id glegen ist und were sache, das dar na eynich knecht by dem selben arbeden wurde oder wulde, sullen alle meister und knecht dem selben uch nyt me zu arbeden geben oder by eme dienen under eynre penen eyns gulden, as dick dat geschege, so verre er sulchs vurhin gewyst hette und alle boessen sullen dem rade half und die ander helftc den anderen hodemeistern werden.
+  cs: |-
+    Dále kdyby se stalo, že by některý kloboučnický tovaryš nebo učeň {knabe} bez vědomí svého mistra, ze zlovůle {ungefage}[^2] nebo bez zaplacení svých dluhů odtud odešel do jiných měst nebo zemí, mají za ním všichni mistři a tovaryši psát a dát vědět, jak se věc má; a kdyby se stalo, že by potom nějaký tovaryš u něho pracoval nebo chtěl pracovat, nemají mu všichni mistři a tovaryši už dávat práci ani u něho sloužit, pod pokutou jednoho zlatého, kolikrát by se to stalo, pokud by to [tovaryš] předem věděl; a všechny pokuty mají napolovic připadnout radě {rade} a druhá polovina[^3] ostatním mistrům kloboučníkům.
+- typ: odstavec
+  de: |-
+    Item sullent alle meister, ytzunt und herna meister werden zo Covelentz, das irst sy in ir ampt ufgnomen synt uf den nesten aif uf den zweyten raitzdach mit eym oder zweyn anderen
+  cs: |-
+    Dále mají všichni mistři, kteří se nyní i napříště stanou v Koblenci mistry, jakmile jsou přijati do svého cechu, v nejbližší nebo druhý radní den {raitzdach} spolu s jedním nebo dvěma jinými
+poznamky:
+- n: 1
+  text: 'Stříž (Schur) = vlna a srst ostříhaná z živých zvířat, na rozdíl od méně hodnotné vlny získávané z kůží zabitých zvířat (jirchářská vlna). Plstěné klobouky se tedy směly vyrábět jen z jehněčí stříže a stříhané srsti.'
+- n: 2
+  text: '„van ungefage“ = z neplechy, ze svévole (ungefüge); smysl věty je, že tovaryš odešel bez vědomí mistra a bez zaplacení dluhů.'
+- n: 3
+  text: 'V tisku „helftc“ – tisková chyba za „helfte“ (polovina).'

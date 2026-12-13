@@ -1,0 +1,77 @@
+id: '465'
+list: '465'
+strana: recto
+sken: 472
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: dainne einich wederstant van iemande geschege, dat sij dat unsen herren kontdoin soilen, die in dan darzo behulplich sijn soilen, as sij des noet sijn dunkt na geleigener sachen.
+  cs: přitom někdo v něčem protivil, mají to oznámit našim pánům, kteří jim pak mají k tomu pomoci, jak uznají za potřebné podle povahy věci.
+- typ: odstavec
+  de: Rmem. II f. 38 als Nachtrag zu I.
+  cs: Rmem. II f. 38 jako dodatek k I.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    714. 1457 Febr 4. Köln an Maastricht: Maastricht (Trijchte) hat sich für seinen Bürger Johan van Sijngelsbeke beduirwirker¹ verwandt, dass Reynart wapensticker, Kölner Eingesessener, veranlasst werde, alsulken werk, as Johan iem te bereiden gegeven, das Reinart nun schon ein Jahr zurückhalte, herauszugeben. Köln erklärt, Reinart sei zur Zeit nicht in Köln, will ihm aber bei seiner Rückkehr die Klage vorlegen.
+  cs: |-
+    714. 4. února 1457. Kolín Maastrichtu: Maastricht (Trijchte) se přimluvil za svého měšťana Johana van Sijngelsbeke, tkalce bordur {beduirwirker}¹, aby byl Reynart, vyšívač erbů {wapensticker}, usedlý v Kolíně, přiměn vydat „takovou práci, jakou mu Johan dal zhotovit“, kterou Reinart zadržuje již rok. Kolín prohlašuje, že Reinart nyní v Kolíně není, ale po jeho návratu mu žalobu předloží.
+- typ: odstavec
+  de: Brb. XXIIIb f. 6'.
+  cs: Brb. XXIIIb f. 6'.
+- typ: nadpis
+  uroven: 2
+  de: 715. 1469—1482 Streitigkeiten zwischen dem Wappenstickeramt und dem Schelenkonvent.
+  cs: 715. 1469–1482. Spory mezi cechem vyšívačů erbů a konventem Schelen[^1].
+- typ: nadpis
+  uroven: 3
+  de: I. 1469 Aug. 23. Wapenstickere. Einsetzung einer Schickung.
+  cs: I. 23. srpna 1469. Vyšívači erbů. Ustavení komise {Schickung}[^2].
+- typ: odstavec
+  de: Dese hernageschreven herren sijnt geschickt up clage der wapenstickere tgen die susteren up s. Gereoyns straissen ind alle anderen, die sich irs amptz onderwinden weder des amptz brief.
+  cs: Tito níže zapsaní páni jsou vysláni na žalobu vyšívačů erbů proti sestrám na ulici sv. Gereona a proti všem ostatním, kdo se ujímají jejich řemesla proti cechovní listině.
+- typ: odstavec
+  de: Anno LXIX 23 augusti.
+  cs: Roku [14]69 23. srpna.
+- typ: odstavec
+  de: 7 Namen, darunter 3 Klagemeister.
+  cs: 7 jmen, mezi nimi 3 mistři pro stížnosti {Klagemeister}.
+- typ: odstavec
+  de: Schick. Verz. f. 10.
+  cs: Schick. Verz. f. 10.
+- typ: nadpis
+  uroven: 3
+  de: II. 1469 Okt. 30. Begijnen. Einsetzung einer zweiten Schickung.
+  cs: II. 30. října 1469. Bekyně. Ustavení druhé komise.
+- typ: odstavec
+  de: Zo hoeren die gebreche tuschen den wapenstickeren ind den susteren up s. Gereoyns straissen, item van den broederen zer Lungen ind van allen anderen begijnen, sijnt geschickt dese nageschreven herren anno 69 penultima octobris.
+  cs: K vyslechnutí sporů mezi vyšívači erbů a sestrami na ulici sv. Gereona, dále s bratry zer Lungen a se všemi ostatními bekyněmi {begijnen} jsou vysláni tito níže zapsaní páni, roku [14]69 předposledního října.
+- typ: odstavec
+  de: 11 Namen, darunter ein Bürgermeisterᵃ.
+  cs: 11 jmen, mezi nimi jeden purkmistrᵃ.
+- typ: odstavec
+  de: Schick. Verz. 12.
+  cs: Schick. Verz. 12.
+- typ: nadpis
+  uroven: 3
+  de: III. Anfang² 1470. Wapenstickere contra sorores up s. Gereoyns straissen.
+  cs: III. Začátek² 1470. Vyšívači erbů proti sestrám na ulici sv. Gereona.
+- typ: odstavec
+  de: Concordatum et conclusum in causa officii wapenstickere
+  cs: Usneseno a rozhodnuto ve věci cechu vyšívačů erbů
+- typ: odstavec
+  de: a) 2 weitere Kommissare werden am 10. Juni 1470, 3 am 24. Okt. 1470 ernannt.
+  cs: a) 2 další komisaři jsou jmenováni 10. června 1470, 3 dne 24. října 1470.
+- typ: odstavec
+  de: ¹ Bordürenwirker.
+  cs: ¹ Tkadlec bordur.
+- typ: odstavec
+  de: '² Oben auf der Seite steht: anno LXX. Vom Febr. 23 ist die nächste datierte Eintragung.'
+  cs: '² Nahoře na stránce stojí: anno LXX. Nejbližší datovaný zápis je z 23. února.'
+poznamky:
+- n: 1
+  text: 'Schelenkonvent – kolínský konvent bekyň „Schelen“ na Gereonstraße (ulici sv. Gereona); bekyně se živily mimo jiné vyšíváním a tkaním bordur, a tím konkurovaly cechu vyšívačů erbů.'
+- n: 2
+  text: 'Schickung – komise členů rady vyslaná k vyšetření a urovnání sporu; editor cituje rejstřík komisí (Schick. Verz.).'

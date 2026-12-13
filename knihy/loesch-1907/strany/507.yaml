@@ -1,0 +1,86 @@
+id: '507'
+list: '507'
+strana: recto
+sken: 514
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: 4 beigeordnete Brüder.
+  cs: 4 přidělení bratři.
+- typ: odstavec
+  de: |-
+    2ᵃ. Item desselvengelijchs solen ouch die broedere gemeinlich zo derselver zijt vier broeder under in kiesen die erbersten ind nutzsten, die sij under in geproeven mogen bi iren eiden, die dat ampt hantierent of drijvent. Die solen mit¹ den vier meisteren dat halve jair gaen ind ire eide vur den meisteren vam ampte doin, die zange truwelich zo bewaren² ind vort allit dat zo doin, dat vur van den meisteren geschreven steit.
+  cs: |-
+    2ᵃ. Rovněž tak mají i bratři {broedere} společně v tutéž dobu zvolit ze svého středu na svou přísahu čtyři bratry, ty nejpočestnější a nejschopnější, jaké mezi sebou dovedou rozpoznat a kteří řemeslo provozují nebo vedou. Ti mají¹ po půl roku obcházet [s kleštěmi] spolu se čtyřmi mistry a složit před mistry cechu přísahu, že budou plombovací kleště {zange} věrně opatrovat² a dále činit všechno, co je výše psáno o mistrech.
+- typ: odstavec
+  de: Anzeige an den Rat
+  cs: Oznámení radě
+- typ: odstavec
+  de: |-
+    3. Were ouch sache, dat diegene, die alsus mit der zangen geent, ieman boisvellich vunden, ind de sich darweder sette ind der boissen niet geven en weulde ind niet gehoirsam sijn en weulde³, dat solen si bi iren eiden an unse herren brengen. Die solen in dat dan helpen richten, as si des dan noit sal dunken sijn.
+  cs: |-
+    3. Kdyby také ti, kdo takto obcházejí s kleštěmi, shledali někoho propadlého pokutě {boisvellich} a ten se tomu vzepřel, nechtěl pokutu zaplatit a nechtěl být poslušný³, mají to na svou přísahu oznámit našim pánům. Ti jim to pak pomohou potrestat, jak to uznají za nutné.
+- typ: odstavec
+  de: Niemand darf die eignen Tücher stempeln.
+  cs: Nikdo nesmí plombovat vlastní sukna.
+- typ: odstavec
+  de: |-
+    4. Vort wilch meister of broider de mit der zangen geit, sowanne man dem sijne doiche blien ind oeversien sal, so sal he afgaen bi sime eide ind guet noch qwait darzo sagen ind sal id die anderen blien ind oeversien laissen ind allit darzo doin laissen, as in zogeburt.
+  cs: |-
+    4. Dále: který mistr nebo bratr obchází s kleštěmi, ten má, kdykoli se mají jeho vlastní sukna {doiche} plombovat a ohledávat, při své přísaze odstoupit a neříkat k tomu nic dobrého ani zlého; plombování a ohledání má nechat ostatním a nechat je učinit všechno, co jim při tom přísluší.
+- typ: odstavec
+  de: Stempelung am Weberzeichen.
+  cs: Plombování u tkalcovy značky.
+- typ: odstavec
+  de: |-
+    5. Vort sal man allen doichen dat bli slaen an des wevers zeichen. Ind vunde man einich doich anders gebliet⁴, dat gilt einen gl. zo boussen, den solen diegene geven, die dat doich gebliet hant.
+  cs: |-
+    5. Dále se má všem suknům vtisknout olověná plomba {bli} u tkalcovy {wevers} značky. A kdyby se našlo nějaké sukno zaplombované jinak⁴, propadá pokutě jednoho zlatého {gl.}, kterou mají zaplatit ti, kdo sukno zaplombovali.
+- typ: odstavec
+  de: Zeuwer. Verbot, ungestempelte Tücher von den Rahmen zu nehmen.
+  cs: Upravovači sukna (Zeuwer). Zákaz snímat z rámů neplombovaná sukna.
+- typ: odstavec
+  de: |-
+    6⁵. Vort en sal gein zeuwer gein doich van der raemen doin, id en si dan gebliet, as iem geburt. Wilch zeuwer herweder dede, de gilt zo boussen, as dat boisbouch innehelt.
+  cs: |-
+    6⁵. Dále žádný upravovač sukna {zeuwer}[^1] nesmí sejmout žádné sukno z rámu {raemen}, leda by bylo zaplombováno, jak se sluší. Který upravovač by jednal proti tomu, zaplatí pokutu, jak obsahuje kniha pokut {boisbouch}.
+- typ: odstavec
+  de: Tuchglätter. Verbot, ungestempelte Tücher zu falten.
+  cs: Hladiči sukna. Zákaz skládat neplombovaná sukna.
+- typ: odstavec
+  de: |-
+    7. Vort so en sal gein slijchter noch slichtersknecht gein doich valden, id en si dan gebliet, as iem geburt. Wilch slijchter of slijchtersknecht herweder dede, de gilt zo boussen, as vurs. is.
+  cs: |-
+    7. Dále žádný hladič sukna {slijchter} ani tovaryš hladiče {slichtersknecht} nesmí skládat žádné sukno, leda by bylo zaplombováno, jak se sluší. Který hladič nebo tovaryš hladiče by jednal proti tomu, zaplatí pokutu, jak je výše řečeno.
+- typ: odstavec
+  de: Gegen Tuchhandel der Tuchglätter.
+  cs: Proti obchodu hladičů se suknem.
+- typ: odstavec
+  de: |-
+    8. Vort so en sal gein slijchter gein doich gelden iemselver noch niemant anders, vort zo verkoufen noch winnonge noch wasdom daran zo haven. Wilch slijchter herweder dede, de gilt van iekligem doiche zo boussen 10 m. ind sal sich vort an dem slijchtampt niet geneiren.
+  cs: |-
+    8. Dále žádný hladič nesmí kupovat žádné sukno, ani pro sebe, ani pro nikoho jiného, aby je dál prodal, ani z něho mít zisk nebo prospěch. Který hladič by jednal proti tomu, zaplatí z každého sukna pokutu 10 marek {m.} a nadále se nesmí živit hladičským řemeslem {slijchtampt}.
+- typ: odstavec
+  de: 'a) Am Rande: Legatur tempore, quo iuramenta magistrorum prestantur, vel proxime infra. Ferner von anderer Hand: non (ergänze: scribe. Vgl. n. 770).'
+  cs: 'a) Na okraji: „Legatur tempore, quo iuramenta magistrorum prestantur, vel proxime infra“ (Ať se předčítá v době, kdy mistři skládají přísahy, nebo co nejdříve potom). Dále jinou rukou: non (doplň: scribe [nepiš]; srov. č. 770).'
+- typ: odstavec
+  de: '¹ n. 766 VII schiebt ein: mit unser herren gesatten frunden ind.'
+  cs: '¹ Č. 766 VII vkládá: „s přáteli dosazenými našimi pány a“.'
+- typ: odstavec
+  de: '² n. 766 VII schiebt ein: ind dat ampt regieren.'
+  cs: '² Č. 766 VII vkládá: „a spravovat cech“.'
+- typ: odstavec
+  de: '³ Der Schluss des § 3 nach weulde lautet in n. 766 VII: of diegene, die mit der zangen umbgent, mit worden of werken misshandelde of ire huiser vur den zoslussen, der sall einen maint lank in eime der steide turne ligen. Ind umb den man uiszolaissen, en sall gein raitzmeister zerbank binnen dem mainde up sijnen eit vraegen. Ind weim van den meisteren of den, die mit der zangen geent, dat geschuit, die soilen dat an den richter brengen; ind der richter sall dat dan vort an unse herren v. r. brengen. Ind wer van den, die mit der zangen geent, of der richter, as''t an in komen were, des an unse herren v. r. niet en breichte, der sall dieselve vurs. boisse lijden.'
+  cs: '³ Závěr § 3 po weulde zní v č. 766 VII: „nebo kdo by ty, kdo obcházejí s kleštěmi, urážel slovy nebo skutky nebo jim zavřel dveře svého domu, ten má měsíc ležet v jedné z městských věží. A o propuštění toho muže nesmí během toho měsíce žádný radní mistr, který právě zasedá na lavici[^2], na svou přísahu žádat. A komu z mistrů nebo z těch, kdo obcházejí s kleštěmi, se to stane, ti to mají oznámit soudci; a soudce to má pak dále oznámit našim pánům z rady. A kdo z těch, kdo obcházejí s kleštěmi, nebo soudce, kdyby to na něj došlo, by to našim pánům z rady neoznámil, ten má snést tutéž výše řečenou pokutu.“'
+- typ: odstavec
+  de: '⁴ n. 766 VII schiebt ein: dan bij dat zeichen.'
+  cs: '⁴ Č. 766 VII vkládá: „než u značky“.'
+- typ: odstavec
+  de: ⁵ §§ 6—8 fehlen in n. 766 VII. Zu § 6 vgl. n. 745 II § 1.
+  cs: ⁵ §§ 6–8 v č. 766 VII chybějí. K § 6 srov. č. 745 II § 1.
+poznamky:
+- n: 1
+  text: 'Zeuwer – podle editora (s. 495, pozn. 2) řemeslníci, kteří sukno prali, valchovali a sušili napnuté na rámech (raemen); nejde o tkalce. Překládáme „upravovač sukna“.'
+- n: 2
+  text: 'Raitzmeister zerbank – nejspíš radní mistr, který byl právě „na lavici“, tj. úřadoval (rozhodoval o propuštění vězňů); výklad není jistý.'

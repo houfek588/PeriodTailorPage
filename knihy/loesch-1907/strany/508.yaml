@@ -1,0 +1,69 @@
+id: '508'
+list: '508'
+strana: verso
+sken: 515
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Gegen falsche Zangen.
+  cs: Proti falešným kleštím.
+- typ: odstavec
+  de: |-
+    9. Were ouch sache, dat man iemant vunde, de eine zange hette, anders dan den si bevoilen is, dem willent unse herren tasten an lijf ind gut¹.
+  cs: |-
+    9. Kdyby se také našel někdo, kdo by měl kleště {zange}, a nebyl by to ten, komu jsou svěřeny, toho chtějí naši páni postihnout na těle i statku¹.
+- typ: odstavec
+  de: Rmem. I ff. 61'—62.
+  cs: Rmem. I ff. 61'–62.
+- typ: nadpis
+  uroven: 2
+  de: '757. 1411 Juli 30—1417 c. Juli 25². Amtsbeschluss: Verbot, auf der Frankfurter Messe die Tücher zu versteigern.'
+  cs: '757. 30. července 1411 – kolem 25. července 1417². Usnesení cechu: zákaz dražit sukna na frankfurtském veletrhu.'
+- typ: odstavec
+  de: |-
+    Vort sind die meistere ind bruedere des wullenamptz oeverdragen, dat sowilch manᵃ van desem ambacht einchen umbslach zo Franckfort deit bereiden, die sall van ieklichme umbslage einen gl. zo boissen gelden.
+  cs: |-
+    Dále se mistři a bratři cechu tkalců vlny {wullenamptz} usnesli, že kterýkoli mužᵃ z tohoto řemesla {ambacht} dá ve Frankfurtu uspořádat nějakou dražbu {umbslach}[^1], zaplatí z každé dražby pokutu jednoho zlatého {gl.}.
+- typ: odstavec
+  de: Erstes Hallenbuch Z 191 f. 13 oben.
+  cs: Erstes Hallenbuch Z 191 f. 13 nahoře.
+- typ: nadpis
+  uroven: 2
+  de: 758. 1411 Juli 30—1417 c. Juli 25³. Amtsbeschluss über die Verwahrung der Zangen zum Bleien des Tuches und den Lohn für das Umgehen mit denselben.
+  cs: 758. 30. července 1411 – kolem 25. července 1417³. Usnesení cechu o úschově kleští k plombování sukna a o odměně za obcházení s nimi.
+- typ: odstavec
+  de: |-
+    Id sij zo wissen, dat die meistere ind broidere des wullenamptz gemeinlichen umb des gemeinen amptz beste wille oeverdragen ind eins worden sijnt⁴, dat man nu vortan die zangen sliessen sal in vier schrijn, as eine ieklige zange in ein schrijn ind zo ieklichem schrijne ein slussel; also dat⁵ die vier meister ind vier broider, die mit der zangen umbgeent, die schrijn ind slussel halden soelen; as allit ein⁶ meister ind ein broider ein schrijn mit eime slussel, der ein dat schrijn, der ander den slussel⁷, darumb dat sij lossen soelen. Ind sowanne sij mit der zangen umbgeent, so en sullen sij niet vanein scheiden bi iren eiden, sij en haven die zangen z'eirst geslossen. Ind man sal eime iekligem meister ind broider, die also mit der zangen umbgeent, seiss m. van dem halven jair geven. Indᵇ were ouch sache, dat die meister ind broider naemails eins wurden, dat man me geven seulde dengenen,
+  cs: |-
+    Budiž vědomo, že se mistři {meistere} a bratři {broidere} cechu tkalců vlny společně pro dobro celého cechu usnesli a dohodli⁴, že se napříště mají kleště {zangen} zamykat do čtyř skříní {schrijn}, totiž každé kleště do jedné skříně a ke každé skříni jeden klíč; tak aby⁵ skříně a klíče měli u sebe ti čtyři mistři a čtyři bratři, kteří obcházejí s kleštěmi: vždy jeden⁶ mistr a jeden bratr jednu skříň s jedním klíčem, jeden skříň, druhý klíč⁷, o což mají losovat. A kdykoli obcházejí s kleštěmi, nesmějí se při své přísaze rozejít, dokud kleště nejprve nezamknou. A každému mistru a bratru, který takto obchází s kleštěmi, se má dávat šest marek {m.} za půl roku. Aᵇ kdyby se také mistři a bratři později shodli, že by se mělo dávat víc těm,
+- typ: odstavec
+  de: 'a) In n. 766 VII lautet der Anfang: Vort wilch man.'
+  cs: 'a) V č. 766 VII zní začátek: „Dále který muž“.'
+- typ: odstavec
+  de: b) Von Ind bis zum Schluss des Absatzes in der Vorlage unterstrichen, also ungültig gemacht.
+  cs: b) Od Ind až do konce odstavce je v předloze podtrženo, tedy zrušeno.
+- typ: odstavec
+  de: '¹ In n. 766 VII Zusatz: ind den doin richten, gelijch vur mit dem hogerichte verdragen is.'
+  cs: '¹ V č. 766 VII dodatek: „a dát ho soudit, jak bylo dříve ujednáno s vrchním soudem {hogerichte}“.'
+- typ: odstavec
+  de: ² Nach dem Platze in der Vorlage.
+  cs: ² Podle místa zápisu v předloze.
+- typ: odstavec
+  de: ³ Nach dem Platze in der Vorlage.
+  cs: ³ Podle místa zápisu v předloze.
+- typ: odstavec
+  de: '⁴ Statt der Einleitung heisst es in n. 766 VII: Vortme is umb des gemeinen amptz besten willen oeverdragen ind gesat.'
+  cs: '⁴ Místo úvodu stojí v č. 766 VII: „Dále bylo pro dobro celého cechu usneseno a stanoveno“.'
+- typ: odstavec
+  de: '⁵ n. 766 VII schiebt ein: zwene van unsen herren v. r. ind.'
+  cs: '⁵ Č. 766 VII vkládá: „dva z našich pánů z rady a“.'
+- typ: odstavec
+  de: '⁶ n. 766 VII schiebt ein: van unsen herren ind ein.'
+  cs: '⁶ Č. 766 VII vkládá: „z našich pánů a jeden“.'
+- typ: odstavec
+  de: '⁷ In n. 766 VII heisst es statt der Worte von der ein bis slussel: die vanme ampte dat schrijn ind van unsen herren v. r. die slussel.'
+  cs: '⁷ V č. 766 VII stojí místo slov od der ein po slussel: „ten z cechu skříň a ten z našich pánů z rady klíč“.'
+poznamky:
+- n: 1
+  text: 'Umbslach (Umschlag) – veřejný prodej, dražba; podle editorova záhlaví jde o dražbu suken na frankfurtském veletrhu.'

@@ -1,0 +1,101 @@
+id: '152'
+list: '152'
+strana: verso
+sken: 159
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Garnmacherinnen.
+  cs: Výrobkyně příze (Garnmacherinnen).[^1]
+- typ: nadpis
+  uroven: 2
+  de: 376. (c. 1149—1159.) Die Wollengarnverkäufer mieten einen Platz am Markte.
+  cs: 376. (asi 1149–1159.) Prodavači vlněné příze si najímají místo na trhu.
+- typ: odstavec
+  de: |-
+    N(otum) s(it), q(uod) illi, qui vendunt lanea fila, conduxerunt locum iuxta aquaeductum et macellos situm a parrochianis. I(nde) d(ederunt) t(estimonium).
+  cs: |-
+    Budiž známo, že ti, kdo prodávají vlněnou přízi, si od farníků najali místo ležící u vodovodu a masných krámů. O tom vydali svědectví.[^2]
+- typ: odstavec
+  de: Gedruckt nach Höniger, Kölner Schreinsurkunden I S. 43 (Mart. 3 I 34).
+  cs: Otištěno podle Höniger, Kölner Schreinsurkunden I S. 43 (Mart. 3 I 34).
+- typ: nadpis
+  uroven: 2
+  de: 376 A. (1370—1380.) Ordnung der Wage im Garnhause¹.
+  cs: 376 A. (1370–1380.) Řád váhy v domě příze {Garnhause}¹.
+- typ: odstavec
+  de: Gedruckt Stein SS. 50—51 als n. 51 III.
+  cs: Otištěno Stein SS. 50–51 jako č. 51 III.
+- typ: nadpis
+  uroven: 2
+  de: 376 B. 1373. Verpachtung der Garnzwirnräder mit einem Nachtrag².
+  cs: 376 B. 1373. Pronájem kol na skaní příze {Garnzwirnräder} s dodatkem².
+- typ: nadpis
+  uroven: 3
+  de: I. 1373 vor Okt. 1. Namenliste der Pächter der Räder und Entwurf zu I.
+  cs: I. 1373 před 1. říjnem. Jmenný seznam nájemců kol a návrh k I.[^3]
+- typ: nadpis
+  uroven: 3
+  de: A. Namenliste.
+  cs: A. Jmenný seznam.
+- typ: odstavec
+  de: 'Dit sint diegiene, die die rader haent, dae man dat garn up zwirnet:'
+  cs: 'Toto jsou ti, kdo mají kola {rader}, na nichž se skaje {zwirnet} příze:'
+- typ: seznam
+  de:
+  - 1. In deim eirsten Clais Greve up der Bach hait 2 rader.
+  - 2. Item Heinrich van Bunne hait 3 rader.
+  - 3. Item meister Johan Swaiss³ hait 1.
+  - 4. Item Johan vanme Hamme hait 1.
+  - 5. Item meister Wilhelm van Parijs hait 2.
+  - 6. Item Tiele huisdecker van der Klocken hait 1.
+  - 7. Item Hennekin van der Burch up s. Johans straisse hait 1 rat.
+  - 8. Item Gobel van Eichgetze up Wyerstraisse hait 1 rat.
+  cs:
+  - 1. Zaprvé Clais Greve na Bachu (up der Bach) má 2 kola.
+  - 2. Item Heinrich van Bunne má 3 kola.
+  - 3. Item mistr Johan Swaiss³ má 1.
+  - 4. Item Johan vanme Hamme má 1.
+  - 5. Item mistr Wilhelm van Parijs má 2.
+  - 6. Item Tiele, pokrývač domů, od Zvonu (van der Klocken) má 1.
+  - 7. Item Hennekin van der Burch v ulici sv. Jana má 1 kolo.
+  - 8. Item Gobel van Eichgetze ve Wyerstraisse má 1 kolo.
+- typ: nadpis
+  uroven: 3
+  de: B. Entwurf zu II.
+  cs: B. Návrh k II.
+- typ: odstavec
+  de: Pacht von den Rädern.
+  cs: Nájemné z kol.
+- typ: odstavec
+  de: |-
+    1. Ind alsus sint dieser reder 12. Der sal iͤ ein geiven 12 gl. aeve ir wert unsen hern up die rentkamer zien jaire, naeinander volginde, half zo s. Remeys missen ind half zo paischen.
+  cs: |-
+    1. A tak je těchto kol 12. Z nich má každé dávat 12 zlatých {gl.} nebo jejich hodnotu našim pánům do rentovní komory {rentkamer} po deset let jdoucích po sobě, polovinu na mši sv. Remigia a polovinu o Velikonocích.[^4]
+- typ: odstavec
+  de: §§ 2—4 entsprechen Stein II S. 125 §§ 2—4; § 5 entspricht ebd. § 5 erster Satz.
+  cs: §§ 2–4 odpovídají Stein II S. 125 §§ 2–4; § 5 odpovídá tamtéž § 5, první větě.
+- typ: odstavec
+  de: ¹ Vgl. die Ordnungen des Kaufhauses auf dem Altenmarkt, Stein II SS. 24—25, 47—50, 117—118, sowie Lau S. 292.
+  cs: ¹ Srov. řády kupního domu na Starém trhu (Altenmarkt), Stein II SS. 24–25, 47–50, 117–118, a také Lau S. 292.
+- typ: odstavec
+  de: ² Knipping I S. LXVI enthält eine wesentlich übereinstimmende Liste der Pächter (nach den Stadtrechnungen).
+  cs: ² Knipping I S. LXVI obsahuje v podstatě shodný seznam nájemců (podle městských účtů).
+- typ: odstavec
+  de: ³ Knipping I S. LXVI lautet der Name vermutlich richtiger Swaiff.
+  cs: ³ U Knippinga I S. LXVI zní jméno, patrně správněji, Swaiff.
+poznamky:
+- n: 1
+  text: |-
+    Horní část strany zaujímá konec oddílu řezníků (Fleischer, č. 375 z roku 1493), který do edice nepatří. Kolínské výrobkyně příze (Garnmacherinnen) skaly a prodávaly přízi; vedle nich se v oddílu objevují i prodavači vlněné příze a nájemci kol na skaní.
+- n: 2
+  text: |-
+    Farníci (parrochiani) – farní obec, zde patrně obec u sv. Martina (Mart. = šrajnová kniha farnosti sv. Martina), která vedla vlastní pozemkové zápisy. Zkratky latinského zápisu rozepsal editor v kulatých závorkách.
+- n: 3
+  text: |-
+    V tisku stojí v záhlaví I „Entwurf zu I.“, kdežto oddíl B má nadpis „Entwurf zu II.“; jedno z čísel je patrně tisková chyba (návrh se nejspíš vztahuje k II). Ponecháno podle tisku.
+- n: 4
+  text: |-
+    Za „Der sal“ je v tisku i s nadepsaným e (iͤ = ie), tj. „ie ein“ = každé jedno; nadepsané e je ve skenu jen jako drobná tečka. Svátek sv. Remigia je 1. října. „Aeve ir wert“ = nebo jejich hodnotu (v jiné minci).

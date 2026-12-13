@@ -1,0 +1,89 @@
+id: '499'
+list: '499'
+strana: recto
+sken: 506
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: gelt; ind of daan gebreche, dat sall man ervullen zo dem blije. Ind dat durpelgelt sall man geven¹ tuschen dit ind paischen ind damit sall he ein jair quijt sijn.
+  cs: a kdyby se ho nedostávalo, má se to na olovo {blije} doplnit. A prahové {durpelgelt} se má dát¹ mezi nynějškem a Velikonocemi a tím má [plátce] být na rok vyrovnán.
+- typ: odstavec
+  de: Versäumung der Amtsversammlungen.
+  cs: Zameškání cechovních shromáždění.
+- typ: odstavec
+  de: 8. Vort sowanne dat man dem gemeinen ampt ein gebot deit, sowilch meister of broider niet na en volgt, as eme geboiden were, de sall 6 s. zo boissen gelden. Were sache, dat sich ieman vervravelde ind deme geboide niet na en voilgde, dem en sall man gein recht wedervaren laissen, dat dem ampt zobehoert.
+  cs: 8. Dále kdykoli se svolává celý cech {ampt}, kterýkoli mistr nebo bratr, který se nedostaví, jak mu bylo přikázáno, zaplatí 6 šilinků pokuty. Kdyby se někdo opovážil a svolání neuposlechl, tomu se nemá dostat žádného práva, které náleží cechu.
+- typ: odstavec
+  de: Erstes Hallenbuch Z 191 ff. 1—8.
+  cs: První kniha haly Z 191 ff. 1–8.
+- typ: nadpis
+  uroven: 2
+  de: 746. c. 1400². Beschluss des Wollenamtes, enthaltend technische Bestimmungen.
+  cs: 746. Kolem roku 1400². Usnesení cechu tkalců vlny obsahující technická ustanovení.
+- typ: odstavec
+  de: 'Id sij zo wijssen, dat meistere ind broedere eindreichtlichen umb des gemeinen amptz beste wille oeverkomen sint deser punte herna geschreven³:'
+  cs: 'Budiž známo, že se mistři a bratři kvůli dobru celého cechu jednomyslně dohodli na těchto dále napsaných bodech³:'
+- typ: odstavec
+  de: Zeuwer und Tuchscherer.
+  cs: Upravovači a postřihači sukna.
+- typ: odstavec
+  de: '1. In dem iersten haint verdragen meistere ind broedere umb des gemeinen amptz beste⁴: Sowanne ein zeuwer ein doich geerdt hait, so sall der zeuwer dat doich dem schoere heimsenden⁵.'
+  cs: '1. Předně se mistři a bratři kvůli dobru celého cechu usnesli⁴: kdykoli upravovač sukna {zeuwer} sukno {doich} ošetří hlinkou {geerdt}[^1], má je poslat domů postřihači {schoere}⁵.'
+- typ: odstavec
+  de: Tuchscherer sollen Tücher zurücksenden.
+  cs: Postřihači mají sukna posílat zpět.
+- typ: odstavec
+  de: 2. Vort sowanne dat der schoerre dat doich geschoiren hait, so sall der schoerre dat doich senden, dem dat zogehoert, in sin huis⁶.
+  cs: 2. Dále kdykoli postřihač sukno ostříhá, má je poslat tomu, komu patří, do jeho domu⁶.
+- typ: odstavec
+  de: Verbot, beim Zeuwer noppen zu lassen.
+  cs: Zákaz dávat sukno nopovat u upravovače.
+- typ: odstavec
+  de: 3. Vort so haint darna verdragen beide meistere ind broedere, dat⁷ iederman sine doich selver noppen sall of doin noppen; ind⁸ en sall gein man einche doich doin noppen in des zeuwers huisᵃ. Ind sowe herweder dede, asmaenche doiche as man vindt in des zeuwers huis zo noppen, asmaenche m. zo boissen⁹ in die boisskiste. Die boisse sall gelden der, des die doich sint, ind iem des niet zo laissen in geinre wijs¹⁰.
+  cs: 3. Dále se potom mistři i bratři usnesli, že⁷ každý má svá sukna nopovat {noppen}[^2] sám nebo je dát nopovat; a⁸ nikdo nesmí dávat nějaké sukno nopovat v domě upravovačeᵃ. A kdo by proti tomu jednal, kolik suken se najde v domě upravovače k nopování, tolik marek pokuty⁹ do pokladnice pokut {boisskiste}. Pokutu má zaplatit ten, komu sukna patří, a nemá se mu v žádném případě prominout¹⁰.
+- typ: odstavec
+  de: Schlecht genopptes Tuch.
+  cs: Špatně nopované sukno.
+- typ: odstavec
+  de: 4. Vort sowanne dat die mit der zangen vur eine rame quemen ind vunden da einich doich, dat oevel genopt were, so sall
+  cs: 4. Dále kdykoli ti, kdo [obcházejí] s plombovacími kleštěmi {zangen}, přijdou k rámu {rame} a najdou tam nějaké sukno, které by bylo špatně nopováno, má
+- typ: odstavec
+  de: a) huis ist am Rande nachgetragen.
+  cs: a) huis je doplněno na okraji.
+- typ: odstavec
+  de: '¹ In n. 766 IV § 7 lautet der Schluss v. hier ab: as dat bisher gewoenlich geweist is; ind wer dat zo reichter zijt gift, der sall damit ein jair quijt sijn.'
+  cs: '¹ V č. 766 IV § 7 zní závěr odtud takto: as dat bisher gewoenlich geweist is; ind wer dat zo reichter zijt gift, der sall damit ein jair quijt sijn (jak bylo dosud obvyklé; a kdo je dá v pravý čas, ten má být tím na rok vyrovnán).'
+- typ: odstavec
+  de: ² Von derselben Hand, wie die vorhergehende Ordnung n. 745 geschrieben. Die Form des Beschlusses, wie auch der gelassene Zwischenraum und der rote Initialbuchstabe weisen darauf hin, dass dies ein selbständiger Beschluss ist. Wahrscheinlich ist er mit n. 745 aus einem älteren Buche abgeschrieben worden.
+  cs: ² Psáno toutéž rukou jako předchozí řád č. 745. Forma usnesení, stejně jako ponechaná mezera a červená iniciála, ukazují, že jde o samostatné usnesení. Pravděpodobně bylo spolu s č. 745 opsáno ze starší knihy.
+- typ: odstavec
+  de: ³ Vorstehende Einleitung fehlt in n. 766 V.
+  cs: ³ Výše uvedený úvod v č. 766 V chybí.
+- typ: odstavec
+  de: ⁴ Bis hierher fehlt der Satz in n. 766 V.
+  cs: ⁴ Až sem věta v č. 766 V chybí.
+- typ: odstavec
+  de: '⁵ In n. 766 V folgt: Dede he des niet, so gilt he sess s. zo boissen.'
+  cs: '⁵ V č. 766 V následuje: Dede he des niet, so gilt he sess s. zo boissen (Kdyby to neučinil, zaplatí šest šilinků pokuty).'
+- typ: odstavec
+  de: '⁶ n. 766 V Zusatz: under derselven boissen.'
+  cs: '⁶ Č. 766 V dodává: under derselven boissen (pod toutéž pokutou).'
+- typ: odstavec
+  de: ⁷ Diese Einleitung fehlt in n. 766 V.
+  cs: ⁷ Tento úvod v č. 766 V chybí.
+- typ: odstavec
+  de: '⁸ Der Schluss des Satzes lautet in n. 766 V: mer des en sall in des zeuwers huis niet geschien.'
+  cs: '⁸ Závěr věty zní v č. 766 V: mer des en sall in des zeuwers huis niet geschien (ale v domě upravovače se to dít nemá).'
+- typ: odstavec
+  de: '⁹ Für die Worte von zo boissen bis gelden der setzt n. 766 V: sall der in die boisskiste zo boissen gelden.'
+  cs: '⁹ Místo slov od zo boissen po gelden der má č. 766 V: sall der in die boisskiste zo boissen gelden (má ten zaplatit do pokladnice pokut jako pokutu).'
+- typ: odstavec
+  de: ¹⁰ Die Worte in geinre wijs fehlen in n. 766 V.
+  cs: ¹⁰ Slova in geinre wijs v č. 766 V chybějí.
+poznamky:
+- n: 1
+  text: 'Geerdt – sukno ošetřené (vyprané, vyvalchované) s valchařskou hlinkou (erde), která z vlny odstraňovala tuk; výklad je pravděpodobný, ne zcela jistý.'
+- n: 2
+  text: 'Nopovat (noppen) – vybírat ze sukna uzlíky, nečistoty a vyčnívající konce nití pinzetou; dílčí úprava sukna před dalším zpracováním.'

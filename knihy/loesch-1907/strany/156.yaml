@@ -1,0 +1,54 @@
+id: '156'
+list: '156'
+strana: verso
+sken: 163
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: dunket, nemen ind willen also wirken, dat wir hoffen, dat ir numme clagen in durft horen, umbdat die caumencscaf neit in verge, ind wir auch neit verderflichin in werden.
+  cs: přiměřené, brát a chceme pracovat tak, že doufáme, že už nebudete muset slyšet žádné stížnosti, aby obchod {caumencscaf} nezanikl a abychom ani my nepřišli na mizinu.[^1]
+- typ: odstavec
+  de: Undatierte Briefe n. 864. Gleichzeitige Abschrift, Papierbl.
+  cs: Undatierte Briefe n. 864. Současný opis, papírový list.
+- typ: nadpis
+  uroven: 2
+  de: 379. 1400 Juli 30. Van dem garnrade. Der Rat verpachtet dem J. v. Elvervelde auf 3 Jahre ein Garnzwirnrad. Weil er die Instandsetzung desselben übernimmt, ist er ein Jahr lang pachtfrei. Für die 2 folgenden Jahre zahlt er je 16 Gulden Pacht¹ᵃ.
+  cs: 379. 30. července 1400. O kole na přízi {garnrade}. Rada pronajímá J. v. Elvervelde na 3 roky kolo na skaní příze. Protože převezme jeho opravu, je jeden rok osvobozen od nájemného. Za 2 následující roky platí po 16 zlatých nájemného¹ᵃ.
+- typ: odstavec
+  de: |-
+    Item sij zo wissen, dat unse herren v. r. haint oeverdragen mit Johan van Elvervelde van dem garnrade, dat in dem Mumbersloch in Ambrosius hus van Busa zo stain plach, alsodat Johan vurg. dat rat sal doin wedermachen op sijne kost, sodat dat rat rustig ind gainde werde. Ind he sal dat rat zo sijner nutz haven ind behalden van nu s. Remeys misse neistkomende oever 3 jar; also doch dat he van dem rade dit ierste jar as van nu s. Remeys misse neistkomende oever ein jar geine pacht geven sall umb sulcher koste willen, as he dit ierste jar an dat rat zu machen gelacht hait. Ind dan vortan na dem s. Remeyss dage sal die vurg. Johan die ander zwei jar icliges jares van dem rade up die rentkamer zo paicht bezalen 16 rijnsche gl.
+  cs: |-
+    Item budiž známo, že naši páni z rady se dohodli s Johanem van Elvervelde o kole na přízi, které stávalo v Mumbersloch v domě Ambrosia van Busa, tak, že výše řečený Johan má dát kolo {rat} na své náklady opravit, aby bylo v pořádku a v chodu. A má kolo mít a držet ke svému užitku od nejbližší mše sv. Remigia po 3 roky; avšak tak, že z kola první rok, totiž od nejbližší mše sv. Remigia po jeden rok, nemá dávat žádné nájemné {pacht} kvůli nákladům, které tento první rok vynaložil na opravu kola. A potom dále po dni sv. Remigia má výše řečený Johan ty další dva roky každého roku platit z kola do rentovní komory {rentkamer} jako nájemné 16 rýnských zlatých {gl.}.
+- typ: odstavec
+  de: |-
+    Were ouch sache, dat Johan vanme Hamme namails einiche ansprache van des raitz wegen kerde of lechte an unse herren v. r., des sal Johan van Elvervelde bij unsen herren blijven, wat sij ieme davan heiszen doin.
+  cs: |-
+    Kdyby se také stalo, že by Johan vanme Hamme později kvůli kolu vznesl nebo uplatnil nějaký nárok vůči našim pánům z rady, v tom se má Johan van Elvervelde podrobit našim pánům a učinit, co mu v tom nařídí.
+- typ: odstavec
+  de: Concordatum anno domini millesimo CCCC feria sexta post Iacobi apostoli.
+  cs: Usneseno léta Páně 1400 v pátek po svátku sv. Jakuba apoštola.
+- typ: odstavec
+  de: Rmem. I f. 16'.
+  cs: Rmem. I f. 16'.
+- typ: nadpis
+  uroven: 2
+  de: 380. 1408 Juni 21. Van Erfortzschen garn. Der Rat verbietet, es auf kölnische Weise zu appretieren, ferner auswärts gezwirntes oder gefärbtes Erfurter Garn für den Detailhandel fertig zu stellen. Erneuert 1) 1410 Okt. 24², 2) 1410 Okt. 24—1421 Okt. 10³, 3) 1421 Okt. 10⁴.
+  cs: 380. 21. června 1408. O erfurtské přízi {Erfortzschen garn}. Rada zakazuje upravovat ji na kolínský způsob a dále dohotovovat pro drobný prodej erfurtskou přízi skanou nebo barvenou jinde. Obnoveno 1) 24. října 1410², 2) 24. října 1410 – 10. října 1421³, 3) 10. října 1421⁴.
+- typ: odstavec
+  de: Id sij zo wissen, dat unse herren v. r. eindrechtligen oeverdragen haint, dat sower van nů vortan Erffortz garn zo coelzschen
+  cs: Budiž známo, že naši páni z rady se jednomyslně usnesli, že kdokoli by od nynějška erfurtskou přízi na kolínský
+- typ: odstavec
+  de: a) Die Verordnung ist durchgestrichen
+  cs: a) Nařízení je přeškrtnuto.
+- typ: odstavec
+  de: ¹ Vgl. oben n. 376 B. unter I B § 1 ferner Stein II n. 82 XXX § 1.
+  cs: ¹ Srov. výše č. 376 B. pod I B § 1, dále Stein II n. 82 XXX § 1.
+- typ: odstavec
+  de: '² Nachtrag: Id si zo wissen, dat unse herren v. r., die zo raide saissen'
+  cs: '² Dodatek: Id si zo wissen, dat unse herren v. r., die zo raide saissen [Budiž známo, že naši páni z rady, kteří zasedali v radě]'
+poznamky:
+- n: 1
+  text: |-
+    Konec prosebného listu kupců s přízí (č. 378, začátek na s. 154). Vierdeil (čtvrtec) je patrně dílčí jednotka příze (čtvrt libry) nebo čtvrtletní poplatek z kola; význam není jistý. Stappel (s. 155) = skladové (stapelové) právo, tj. trh, kam se příze musela svážet k prodeji.

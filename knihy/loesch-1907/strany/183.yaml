@@ -1,0 +1,84 @@
+id: '183'
+list: '183'
+strana: recto
+sken: 190
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    die boiven eicht s. bis ain seiszien s. vergoilden wirt, nieman me geiven zů liefnisse noch zů voringen dan zwen d. colz paimentz.
+  cs: |-
+    které se prodává za více než osm šilinků {s.} až do šestnácti šilinků, nikomu dávat jako dar {liefnisse} ani jako dohodné {voringen} více než dva peníze {d.} kolínského platidla {paimentz}.[^1]
+- typ: odstavec
+  de: |-
+    Ever so en sal unser brůe[dere egeiner van] ieclicher eilen gewantz, die boiven seiszien s. vergoilden wirt, einger personen numme geiven zů liefnisse of zů voringen dan zwene alde hl.
+  cs: |-
+    Rovněž nemá žádný z našich bratří z každého lokte {eilen} sukna {gewantz}, který se prodává za více než šestnáct šilinků, dávat nikomu jako dar nebo jako dohodné více než dva staré haléře {alde hl.}.
+- typ: odstavec
+  de: Dgl. bei Hosen¹.
+  cs: Totéž u nohavic¹.
+- typ: odstavec
+  de: |-
+    2. Vort so hain wir overdragen, dat egein unser brůedere einger personen scrhodere of schoerre van ieclichme par hoisen numme geiven en sal dan zwene alde hl.
+  cs: |-
+    2. Dále jsme se usnesli, že žádný z našich bratří nemá dávat žádnému krejčímu {scrhodere} ani postřihači {schoerre} z každého páru nohavic {hoisen} více než dva staré haléře.
+- typ: odstavec
+  de: Von denselben ohne Erlaubnis nichts z. kaufen.
+  cs: Od nich bez dovolení nic nekupovat.
+- typ: odstavec
+  de: |-
+    3. Vort so hain wir overdragen, dat egein broider eingerhande koimanschaf gelden in sal weder schroedere noch schoerre, id en si mit ůrloife unser meistere ind zweier raitmanne.
+  cs: |-
+    3. Dále jsme se usnesli, že žádný bratr {broider} nemá kupovat žádné zboží {koimanschaf} ani od krejčích, ani od postřihačů, leda s dovolením našich mistrů {meistere} a dvou radních {raitmanne}.
+- typ: odstavec
+  de: Verbot grösserer Darlehn an sie.
+  cs: Zákaz větších půjček jim.
+- typ: odstavec
+  de: |-
+    4. Vort so en sal egein broider noch nieman van sinen weigen einchme scrhoedere of schoirre, of hei is gesint, me lenen dan seis s. colz paimentz.
+  cs: |-
+    4. Dále nemá žádný bratr ani nikdo jeho jménem půjčovat žádnému krejčímu nebo postřihači ani jeho čeledi {gesint} více než šest šilinků kolínského platidla.
+- typ: odstavec
+  de: Ihnen nichts unter d. Einkaufspreise zu verkaufen.
+  cs: Neprodávat jim nic pod nákupní cenou.
+- typ: odstavec
+  de: |-
+    5. Ever hain wir overdragen, dat egein broider noch ieman anders van sinen weigen einchme scrhoder, of schoerre of iren wiven of gesinde egein gewant of ho[isen] nairre geiven en sal, dan hei't selve vergoilden hedde.
+  cs: |-
+    5. Rovněž jsme se usnesli, že žádný bratr ani nikdo jiný jeho jménem nemá žádnému krejčímu nebo postřihači ani jejich ženám či čeledi dávat žádné sukno ani nohavice levněji, než za kolik je sám koupil.
+- typ: odstavec
+  de: Geg. Geschenke an sie.
+  cs: Proti darům pro ně.
+- typ: odstavec
+  de: |-
+    6. Herenboiven so en sal egein broider noch ieman anders van sinen weigen einchme scrhoedere of schoerre noch einger andere personen, die voiringe nempt, noch irme gesinde seimeclichen noch sunderlingen eingerhande gaive geiven noch senden noch geloiven in einger wise.
+  cs: |-
+    6. Nad to nemá žádný bratr ani nikdo jiný jeho jménem žádnému krejčímu nebo postřihači ani žádné jiné osobě, která bere dohodné, ani jejich čeledi, ať společně, nebo jednotlivě, dávat, posílat ani slibovat žádný dar {gaive} jakýmkoli způsobem.
+- typ: odstavec
+  de: Versäumung der Versammlungen.
+  cs: Zameškání shromáždění.
+- typ: odstavec
+  de: |-
+    7. Vort hain wir overdragen, dat sowilche zijt einchme broidere verdient of unverdient geboiden wurde, bi unse brůedere ze komen, dat si umb nůtz unser broiderschaf bieinander weren, we dar niet en queme, ee dan man versoit hedde, die gilt zů boissen seis d. coelz paimentz. Versuimpt hei't zemail inde dar niet en koempt, so gilt hei zweilf d. desselven paimentz zů boissen. Ind die boissen sal hei geiven dengenen, die darzů geschickt sint, bi sime eide binnen drin dagen, darna dat si ervallen is.
+  cs: |-
+    7. Dále jsme se usnesli, že kdykoli bude kterémukoli bratrovi, vysloužilému {verdient} či nevysloužilému {unverdient}, nařízeno přijít k našim bratřím, aby se sešli k užitku našeho bratrstva {broiderschaf}, kdo by tam nepřišel dříve, než se zjistí [přítomnost] {versoit}, ten zaplatí jako pokutu {boissen} šest peníků kolínského platidla. Zmešká-li to zcela a vůbec nepřijde, zaplatí jako pokutu dvanáct peníků téhož platidla. A tuto pokutu má odevzdat těm, kdo jsou k tomu ustanoveni, při své přísaze do tří dnů poté, co propadla.[^2]
+- typ: odstavec
+  de: Verpflichtung aller Brüder auf diesen Brief.
+  cs: Zavázání všech bratří k této listině.
+- typ: odstavec
+  de: |-
+    8. Vort hain wir brůdere der gewantsnidere under den geidemen verdient inde unverdient, die nů zů gademe steent, alle seimeclichen geloift inde gesichert in gůeden truwen inde zů den heilgen geswoiren vur unse inde alle unse gewalt ain argelist, die vurg. punte alle vaste, stede ind unverbruchelich zů halden inde egeinrehande meide noch liefnisse herenboiven ze geiven noch zů geloiven mit eingerhande behendicheit. Inde sowilch unser brůedere einich deser punte niet stede en hielte inde die bricht, dat man mit zwen unser brůedere zuigen mach in der wairheit, die sal dan unser broiderschaf zemail uis sin inde unse broiderschaf verloiren hain, nummerme bi uns ze komen. Inde daenboiven sal hei sin meineidich, truwelois inde erlois. Inde dit mogen die meistere inde unse raitluide van unser weigen zů allen zijden vorderen, as si willent, inde un bewist wirt; uisgescheiden doch, dat
+  cs: |-
+    8. Dále jsme my, bratři kupců se suknem {gewantsnidere} v kramech {geidemen}, vysloužilí i nevysloužilí, kteří nyní stojíme v krámě {gademe}, všichni společně slíbili a zaručili v dobré víře a na svaté přísahali za sebe i za všechny, nad nimiž máme moc, bez úskoku, že budeme všechny výše řečené body pevně, stále a neporušitelně dodržovat a že nad to nebudeme dávat ani slibovat žádnou odměnu {meide} ani dar žádnou lstí. A kdo z našich bratří by některý z těchto bodů pevně nedodržel a porušil jej, což lze po pravdě dosvědčit dvěma našimi bratry, ten má být z našeho bratrstva zcela vyloučen a naše bratrstvo ztratit, takže k nám už nikdy nepřijde. A nadto má být křivopřísežný, nevěrný a bezectný. A to mohou mistři a naši radní {raitluide} naším jménem kdykoli vymáhat, jak budou chtít a jak mu bude prokázáno[^3]; vyjma toho však, že
+- typ: odstavec
+  de: ¹ Vgl. oben S. 172 Anmerk. b.
+  cs: ¹ Srov. výše s. 172 pozn. b.
+poznamky:
+- n: 1
+  text: 'Liefnisse je dar (spropitné), voringe dohodné – podle editorovy marginálie na s. 182 („Maklergebühr d. Schneider und Tuchscherer“) jde o odměnu, kterou kupci se suknem platili krejčím a postřihačům za přivedení zákazníka. Paiment (colz paimentz) = kolínské platidlo (měna).'
+- n: 2
+  text: 'Versoit hedde je nejisté (snad k versoeken „zkoumat, zjišťovat“); patrně jde o zjištění přítomných na začátku shromáždění, tedy o pozdní příchod (srov. vyšší pokutu za úplné zameškání).'
+- n: 3
+  text: 'Tisk má „inde un bewist wirt“; čtení „un“ je nejasné (snad „im“ = jemu, nebo „uns“). Přeloženo podle smyslu.'

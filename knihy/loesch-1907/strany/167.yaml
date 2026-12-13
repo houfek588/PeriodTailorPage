@@ -1,0 +1,51 @@
+id: '167'
+list: '167'
+strana: recto
+sken: 174
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    qui sufficiant et congruant fratribus inter cubicula stantibus, tali condicionis forma, pena et pacto interpositis, si de dictis centum marchis in predicto pagamento nobis non satisfacerent infra quindenam anno uno elapso post festum nativitatis b. Iohannis baptiste post electionem eorum, quod extunc ipso facto cadant a fraternitate nostra et eam perdant; ita tamen quod quilibet fideiussorum eorundem ratam suam solvendo de dictis centum marchis a fideiussione predicta poterit liberari. Quam ratam si non solveret vel pignora conpetencia pro eadem assignaret, super que posset pecunia ipsum fideiussorem contingens pro porcione conquiri ad usuras Iudeorum vel Cauwercinorum Coloniensium, similiter cadet a fraternitate nostra predicta. Si eciam aliquis magistrorum vel fideiussorum suorum fortassis caderet a fraternitate predicta non satisfaciendo, ut predictum est, is ipsam fraternitatem suam recuperare non poterit, nisi ante omnia persolvat pro emenda et casu negligencie nobis et fraternitati nostre duas marchas bonorum et legalium coloniensium denariorum; nec dicti magistri et fideiussores eorum solvendo pro emenda dictam penam erunt aliquatenus absoluti, nisi ipsos possimus impetere et convenire super defectibus nobis factis occasioneᵃ premissa coram aliis iudicibus, ubi nobis videbitur expedire. Qui quidem fideiussores moniti super defectum premissorum intrabunt unum honestum hospicium infra parochiam s. Martini Coloniensis ipsis demonstrandum ad iacendum ad comestus more bonorum fideiussorum, abinde nullatenus recessuri, donec de huiusmodi defectu fuerit ipsi fraternitati nostre plenarie satisfactum. Si vero aliquis fideiussorum predictorum medio tempore decesserit, extunc infra quindenam post illius obitum dicti magistri eque idoneum loco defuncti substituent; super quo ceteri fideiussores superstites, si moniti fuerint, tamdiu iacebunt, quousque alter fideiussor loco defuncti eque idoneus fuerit substitutus.
+  cs: |-
+    kteří budou dostateční a přijatelní pro bratry stojící pod kramy {cubicula}, s tou podmínkou, pokutou a úmluvou, že kdyby nám [mistři] řečených sto marek v uvedeném platidle nevyrovnali do čtrnácti dnů po uplynutí jednoho roku od svátku Narození sv. Jana Křtitele následujícího po jejich volbě, tím samým z našeho bratrstva {fraternitate} vypadnou a ztratí je; avšak tak, že každý z těchto rukojmí {fideiussorum} se může z řečeného ručení vyvázat, zaplatí-li svůj podíl z řečených sto marek. Kdyby tento podíl nezaplatil nebo za něj nedal přiměřené zástavy, na něž by bylo možné u kolínských Židů nebo kaursinů {Cauwercinorum}[^1] vypůjčit na úrok peníze připadající podle podílu na tohoto rukojmího, rovněž vypadne z našeho řečeného bratrstva. Kdyby snad také některý z mistrů nebo jejich rukojmí vypadl z řečeného bratrstva, protože nedostál [závazku], jak bylo výše řečeno, nemůže své bratrstvo znovu získat, leda by nejprve zaplatil nám a našemu bratrstvu jako pokutu {emenda} a za svou nedbalost dvě marky dobrých a zákonných kolínských peníků {denariorum}; a zaplacením této pokuty nebudou řečení mistři a jejich rukojmí nikterak zproštěni [odpovědnosti], nýbrž je budeme moci z výše uvedeného důvoduᵃ pohnat a žalovat pro škody nám způsobené i před jinými soudci, kde se nám to bude zdát vhodné. Tito rukojmí, budou-li upomenuti pro nesplnění výše uvedeného, vstoupí do počestného hostince ve farnosti sv. Martina v Kolíně, který jim bude určen, aby tam podle obyčeje dobrých rukojmí leželi a stravovali se[^2], a nijak odtud neodejdou, dokud nebude našemu bratrstvu za takové nesplnění plně učiněno zadost. Zemře-li však některý z řečených rukojmí mezitím, řečení mistři do čtrnácti dnů po jeho smrti dosadí na místo zemřelého jiného stejně způsobilého; ostatní žijící rukojmí budou mezitím, budou-li upomenuti, ležet tak dlouho, dokud nebude na místo zemřelého dosazen jiný stejně způsobilý rukojmí.
+- typ: odstavec
+  de: Verleihung des Bruderrechts nur durch gewesene Meister.
+  cs: Udělování bratrského práva jen bývalými mistry.
+- typ: odstavec
+  de: |-
+    10. Insuper adiectum est statutum et ordinatum inter nos, quod nulla concessio fiet in fraternitate nostra predicta alicui nisi ab illis, qui fuerunt magistri¹, de maioris partis ipsorum magistrorum consilio et voluntate.
+  cs: |-
+    10. Kromě toho bylo mezi námi připojeno, ustanoveno a nařízeno, že v našem řečeném bratrstvu nebude nikomu uděleno [členství] jinak než těmi, kdo byli mistry {magistri}¹, s radou a vůlí většiny těchto mistrů.
+- typ: odstavec
+  de: Wahl d. Meister nur durch d. gewesenen Meister.
+  cs: Volba mistrů jen bývalými mistry.
+- typ: odstavec
+  de: |-
+    11. Item et nullus poterit vel debebit eligere magistros vel requisitores, nisi ipse personaliter fuisset magister vel requisitor, cum maiori parte, qui fuissent magistri in dicta fraternitate.
+  cs: |-
+    11. Rovněž nikdo nemůže ani nemá volit mistry nebo vymahače {requisitores}, leda by sám osobně byl mistrem nebo vymahačem, [a to] spolu s větší částí těch, kdo byli v řečeném bratrstvu mistry.
+- typ: odstavec
+  de: Finanzberichte. Schlussabrechnung mit den Meistern.
+  cs: Finanční výkazy. Závěrečné vyúčtování s mistry.
+- typ: odstavec
+  de: |-
+    12. Item condicionatum est, quod, quandocunque pro consiliis aut aliis utilitatibus fraternitatis ad tractandum convenerimusᵇ, magistri pro tempore existentes expensas concedent et ministrabunt et computacionem de hiis facient anno finito, ita videlicet quod, si aliquid superfluxerit ultra dictas expensas de medietate competente ipsi fraternitati, ut predictum est, de iudiciis, emendis et
+  cs: |-
+    12. Rovněž je stanoveno, že kdykoli se sejdemeᵇ k poradám nebo k jednání o jiných prospěšných věcech bratrstva, úřadující mistři poskytnou a uhradí výlohy a po uplynutí roku z nich složí účet, a to tak, že zbude-li nad řečené výlohy něco z poloviny, která podle výše řečeného náleží samotnému bratrstvu ze soudů, pokut a
+- typ: odstavec
+  de: a) Vorl. occasione doppelt.
+  cs: a) V předloze occasione dvakrát.
+- typ: odstavec
+  de: b) Verl. hinter convenerimus wieder quod.
+  cs: b) V předloze za convenerimus znovu quod.
+- typ: odstavec
+  de: '¹ Statt der Worte qui fuerunt magistri heisst es in n. 392: qui pro tempore sunt magistri et consiliarii nostre fraternitatis.'
+  cs: '¹ Místo slov qui fuerunt magistri stojí v č. 392: qui pro tempore sunt magistri et consiliarii nostre fraternitatis.'
+poznamky:
+- n: 1
+  text: Cauwercini (Kawertschen, kaursini) – lombardští a jihofrancouzští peněžníci (podle města Cahors), kteří vedle Židů půjčovali ve středověkých městech na úrok.
+- n: 2
+  text: Tzv. ležení rukojmí (Einlager, obstagium) – rukojmí se při nesplnění závazku museli na výzvu ubytovat v určeném hostinci a na vlastní náklady tam pobývat, dokud dluh nebyl vyrovnán.

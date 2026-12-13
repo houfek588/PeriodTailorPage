@@ -1,0 +1,58 @@
+id: '322'
+list: '322'
+strana: verso
+sken: 329
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Leineweber³.
+  cs: Tkalci plátna (Leineweber)³.
+- typ: nadpis
+  uroven: 2
+  de: 553. (1347.) R.-V. betr. den Kogeler (blaue Leinwand).
+  cs: 553. (1347.) Nařízení rady o kogeleru {Kogeler} (modrém plátně).[^1]
+- typ: odstavec
+  de: |-
+    Auf Beschwerden von Brügge und anderwärts ernennt der Rat dauernd 2 Herren zur Aufsicht über den Kogeler und setzt Strafen auf unvorschriftsmässige Länge und Beschaffenheit desselben.
+  cs: |-
+    Na stížnosti z Brugg a odjinud jmenuje rada natrvalo 2 pány k dozoru nad kogelerem a stanoví pokuty za délku a jakost kogeleru, které neodpovídají předpisům.
+- typ: odstavec
+  de: Gedruckt Stein II S. 17.
+  cs: Otištěno Stein II S. 17.
+- typ: nadpis
+  uroven: 2
+  de: 554. 1400. Akten betr. die Weberei der Tertianer (ursprünglich Begharden) zum Elefanten (Olvonden, Elephantiner)⁴.
+  cs: 554. 1400. Písemnosti o tkalcovství terciářů (původně bekhardů) U Slona (Olvonden, Elephantiner)⁴.[^2]
+- typ: nadpis
+  uroven: 3
+  de: I. 1400 Juli 16. Van den Olvonden. R.-V. Sie sollen ihr Leinenwerk besehen lassen; alsdann werden ihnen vorläufig 6 Webstühle bewilligtᵃ.
+  cs: I. 16. července 1400. O Olvondech. Nařízení rady. Mají dávat své plátěné dílo k ohledání; potom se jim zatím povoluje 6 tkalcovských stavůᵃ.
+- typ: odstavec
+  de: |-
+    Id sij zo wissen, dat unse herren v. r. haint oeverdragen van den Olvonden binnen Coelne, alsodat man ir werk besein ind meszen sall, as man vur 40 jaren zo besein ind zo meszen plach. Ind wer't sache, dat die Olvonden ir werk niet en wolden laissen besein noch meszen, so verbeident unse herren vesticlichen, dat geine irre burgere, burgersen of ingesessen den Olvonden einich werk zo wirken zubringen soelle, ind ouch dat geine burger, burgerse of ingesessen den Olvonden in dem ampte, dat sij hantieren plegen, deinen soelen.
+  cs: |-
+    Budiž známo, že naši páni z rady se usnesli o Olvondech v Kolíně tak, že se jejich dílo má ohledávat {besein} a měřit, jak se ohledávalo a měřilo před 40 lety. A kdyby Olvondové nechtěli dát své dílo ohledat ani změřit, zakazují naši páni přísně, aby žádný z jejich měšťanů, měšťanek nebo usedlých obyvatel {ingesessen} nepřinášel Olvondům žádné dílo k utkání a také aby žádný měšťan, měšťanka ani usedlý obyvatel nesloužil Olvondům v řemesle, které provozují.
+- typ: odstavec
+  de: |-
+    a) Diese R.-V. ist wie auch die in der Vorlage nächstfolgenden, durchgestrichen. Darüber steht: de Elephantinis vide inferius. S. II.
+  cs: |-
+    a) Toto nařízení rady je stejně jako nařízení, která po něm v předloze následují, přeškrtnuto. Nad ním stojí: de Elephantinis vide inferius (o elefantinech viz níže). Viz II.
+- typ: odstavec
+  de: |-
+    ³ Die venditores (textores) peplorum (vgl. n. 10) suche unter „Schleierweber“. Vgl. ferner „Sartuchweber“.
+  cs: |-
+    ³ Prodavače (tkalce) závojů {venditores (textores) peplorum} (srov. č. 10) hledej pod heslem „Schleierweber“ (tkalci závojů). Srov. dále „Sartuchweber“ (tkalci barchetu).
+- typ: odstavec
+  de: |-
+    ⁴ Im Jahre 1589 ging dieser Konvent (später ad Olivas genannt) in den Besitz der Observanten über. Vgl. Greving, Mitteilungen aus dem Stadtarchiv von Köln, H. 30 S. 151. Vgl. ferner Korth, Verhandlungen über die Hausweberei im Kloster der Tertianer zu Köln, Annalen des Histor. Ver. f. d. Niederrhein 56 SS. 180—188. S. besonders daselbst die wichtigen Zeugenaussagen von 1400 Febr. 8 über den umfänglichen Webereibetrieb im Konvente vor der Weberschlacht.
+  cs: |-
+    ⁴ Roku 1589 přešel tento konvent (později zvaný ad Olivas) do držení observantů. Srov. Greving, Mitteilungen aus dem Stadtarchiv von Köln, H. 30 S. 151. Srov. dále Korth, Verhandlungen über die Hausweberei im Kloster der Tertianer zu Köln, Annalen des Histor. Ver. f. d. Niederrhein 56 SS. 180–188. Viz zvláště tamtéž důležité svědecké výpovědi z 8. února 1400 o rozsáhlém tkalcovském provozu v konventu před bitvou tkalců.[^3]
+poznamky:
+- n: 1
+  text: Kogeler (kolínsky též kogeler, cogeler) – modře barvené lněné plátno, významný kolínský vývozní artikl 14. století (odbyt mimo jiné v Bruggách); rada dohlížela na jeho předepsanou délku a jakost.
+- n: 2
+  text: Terciáři – členové třetího řádu (zde františkánského); bekhardi (Begharden) – mužská obdoba bekyň, laické zbožné komunity žijící často z tkalcovství. Kolínský konvent sídlil v domě „U Slona“ (kolínsky Olvond, Olvonde = slon), odtud jména Olvonden a Elephantiner; v překladu „Olvondové“.
+- n: 3
+  text: Bitva tkalců (Weberschlacht) – krvavá porážka povstání kolínských tkalců vlny 20.–21. listopadu 1371, po níž byl jejich cech zbaven politického vlivu.

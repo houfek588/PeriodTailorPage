@@ -1,0 +1,39 @@
+id: '456'
+list: '456'
+strana: verso
+sken: 463
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Tirteiweber (Tircherchmacher)¹.
+  cs: Tkalci tirety (Tirteiweber, Tircherchmacher)¹.[^1]
+- typ: nadpis
+  uroven: 2
+  de: 699. 1429 Nov. 12. Wullenampt, tirteiamptᵃ. R.-V. über die Unvereinbarkeit beider Gewerbe.
+  cs: 699. 12. listopadu 1429. Cech tkalců vlny, cech tkalců tiretyᵃ. Nařízení rady o neslučitelnosti obou řemesel.
+- typ: odstavec
+  de: |-
+    Unse herren v. r. haint verdragen, dat dat wullenampt ind dat tirteiampt vortan vaneinanderen gescheiden sijn soilen in deser maissen: Wer vortan dat ein ampt drijven wilt, dat der des anderen niet drijven en sall, noch der en sall ouch beider ampte niet drijven. Verdragen anno XXIX crastino b. Martini episcopi.
+  cs: |-
+    Naši páni z rady se usnesli, že cech tkalců vlny {wullenampt} a cech tkalců tirety {tirteiampt} mají být napříště od sebe odděleny tímto způsobem: kdo bude napříště provozovat jedno řemeslo, ten nemá provozovat to druhé, a nikdo také nemá provozovat obě řemesla. Usneseno roku [14]29 nazítří po svátku sv. Martina biskupa.
+- typ: odstavec
+  de: Rmem. I f. 112'.
+  cs: Rmem. I f. 112'.
+- typ: nadpis
+  uroven: 2
+  de: '700. 1481 Okt.—Nov. Reformvorschläge des Rates und einer Gaffelkommission: Item zo gedenken, dat tirteihuis zo besorgen.'
+  cs: '700. Říjen – listopad 1481. Reformní návrhy rady a komise gafflí: Item pamatovat na to, aby se postaralo o dům tirety {tirteihuis}.'
+- typ: odstavec
+  de: Gedruckt nach Stein I S. 475 § 55.
+  cs: Otištěno podle Stein I S. 475 § 55.
+- typ: odstavec
+  de: a) Überschrift nicht ganz gleichzeitig.
+  cs: a) Nadpis není zcela současný [s textem].
+- typ: odstavec
+  de: ¹ Vgl. die Ordnung vom Tirteihaus Stein II n. 82 XII und n. 114 XLV, ferner Knipping I S. LXV.
+  cs: ¹ Srov. řád domu tirety Stein II n. 82 XII a n. 114 XLV, dále Knipping I S. LXV.
+poznamky:
+- n: 1
+  text: 'Tireta (kolínsky tirtei, franc. tiretaine) byla levnější smíšená tkanina, obvykle s lněnou nebo bavlněnou osnovou a vlněným útkem (polovlněná látka). V Kolíně se prodávala a kontrolovala v městském „domě tirety“ (Tirteihaus). Výraz Tircherchmacher je jiný dobový název téhož řemesla.'

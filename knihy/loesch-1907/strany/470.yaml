@@ -1,0 +1,61 @@
+id: '470'
+list: '470'
+strana: verso
+sken: 477
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    oder zo doin etc.; ind ouch den frunden des waipenstickeramptz zo sagen, dat sij van nu vortan in dem vurs. noch anderen conventen geine huissoeckonge mit einicher unzuchtigeit oder gewalt doin sullen. Dan wanne sij van irs amptz wegen in einichen cloesteren ader conventen doin willen, so sullen sij zo sich vorderen ind heischen die herren, zorzijt zo dem sijdeampte van unsen herren gekoiren ind mit den ind irme bijwesen huissoeckonge doin ind anders niet.
+  cs: |-
+    ani je dělat atd.; a také říci přátelům z cechu vyšívačů erbů {waipenstickeramptz}, že napříště nemají ve výše řečeném ani v jiných konventech provádět domovní prohlídky {huissoeckonge} s jakoukoli nevázaností nebo násilím. Když však chtějí za svůj cech [prohlídku] provést v nějakých klášterech nebo konventech, mají si přivolat a vyžádat pány, které naši páni toho času zvolili pro cech hedvábnic {sijdeampte}, a s nimi a v jejich přítomnosti prohlídku provést, a jinak ne.
+- typ: odstavec
+  de: Conclusum anno domini etc. LXXXII lune 9 decembris referente domino Theoderico de Schijderich milite magistro memoriarum.
+  cs: Rozhodnuto roku Páně atd. [14]82 v pondělí 9. prosince na zprávu pana Theodericha de Schijderich, rytíře, mistra pamětních knih.
+- typ: odstavec
+  de: Rmem. III f. 145.
+  cs: Rmem. III f. 145.
+- typ: nadpis
+  uroven: 2
+  de: 716. 1471 Juni 10—Sept. 30. Prozess Kathrinchens, Wolfgangs Frau, gegen das Wappenstickeramt.
+  cs: 716. 10. června – 30. září 1471. Spor Kathrinchen, Wolfgangovy ženy, s cechem vyšívačů erbů {Wappenstickeramt}.
+- typ: nadpis
+  uroven: 3
+  de: I. 1471 Juni 10. Wapenstickerampt ind Catrijngin Wolffgancks. Das Bürgermeistergericht soll ihren Prozess gegen das Amt nicht fortsetzen; sie hat den Verwaltungsweg einzuschlagen.
+  cs: I. 10. června 1471. Cech vyšívačů erbů a Catrijngin Wolffgancksová. Purkmistrovský soud nemá v jejím sporu s cechem pokračovat; má se obrátit správní cestou [na radu].
+- typ: odstavec
+  de: |-
+    Unse herren v. r. haint verdragen ind bevoilen Gerart Borchgreven, Johann van Berchem ind Clais vanme Dale, an der burgermeistere gerichte zo urkunden, dat sij in der sachen tuschen Cathrijngijn eliger huisfrauwen Wolfgancks waepenstickers ind den meisteren des waepenstickeramptz up dat erfolchnisse niet vort enᵃ varen; sonder gebricht ire iet zo den meisteren van des amptz weigen, dat moige sij sueken an unsen herren, die dem ampte den brief verlent haint.
+  cs: |-
+    Naši páni z rady se usnesli a uložili Gerartu Borchgrevenovi, Johannu van Berchem a Claisovi vanme Dale, aby purkmistrovskému soudu písemně oznámili, že ve věci mezi Cathrijngijn, manželkou Wolfgancka, vyšívače erbů, a mistry cechu vyšívačů erbů se nemá dále pokračovatᵃ ve vymáhacím řízení {erfolchnisse}[^1]; nýbrž má-li vůči mistrům za cech nějaký nárok, může jej uplatnit u našich pánů, kteří cechu udělili listinu.
+- typ: odstavec
+  de: Concordatum anno domini MCCCCLXX primo die lune decima iunii referentibus domino Petro de Campana et Iohanne Duyme magistris memoriarumᵇ.
+  cs: Usneseno roku Páně 1471 v pondělí 10. června na zprávu pana Petra de Campana a Johanna Duyma, mistrů pamětních knihᵇ.
+- typ: odstavec
+  de: Rmem. II f. 173.
+  cs: Rmem. II f. 173.
+- typ: nadpis
+  uroven: 3
+  de: II. 1471 Juli 26. Der Rat hebt die Verordnung vom Juni 10 auf, befiehlt, mit dem Prozess fortzufahren.
+  cs: II. 26. července 1471. Rada ruší nařízení z 10. června a přikazuje ve sporu pokračovat.
+- typ: odstavec
+  de: |-
+    Unse herren v. r. haint verdragen ind bevoilen Goedart van dem Wasservas ind Johan van Moelenheim, an der amptlude gericht zo urkunden, nadem an dat gericht anders, dan unse herren verdragen hadden, geurkunt is, ein bekentenis, die meistere des wapenstickeramptz Catrijngin Wolffgancks gedain haint, uiszodoin, dat sulch urkunde ave soile sijn, ind man sole den partijen recht laissen wederfaren up dat vurg. bekentenis.
+  cs: |-
+    Naši páni z rady se usnesli a uložili Goedartu van dem Wasservas a Johanu van Moelenheim, aby soudu úředníků {amptlude gericht}[^2] písemně oznámili – protože soudu bylo oznámeno něco jiného, než se naši páni usnesli, totiž že se má zrušit přiznání, které mistři cechu vyšívačů erbů učinili Catrijngin Wolffgancksové –, že takové oznámení má být neplatné a stranám se má dostat práva na základě výše řečeného přiznání.
+- typ: odstavec
+  de: Concordatum anno LXXI up vrijdach 26 dages in iulio referentibus
+  cs: Usneseno roku [14]71 v pátek 26. dne července na zprávu
+- typ: odstavec
+  de: a) en ist für durchstrichenes zo verbessert.
+  cs: a) en je opraveno ze škrtnutého zo.
+- typ: odstavec
+  de: 'b) Am Schlusse von zeitgenössischer Hand: Vide infra folio 178 aliud concordatum. S. III.'
+  cs: 'b) Na konci současnou rukou: Vide infra folio 178 aliud concordatum [Viz níže na fol. 178 jiné usnesení]. Viz III.'
+poznamky:
+- n: 1
+  text: 'Erfolchnisse (Erfolgung) – soudní vymáhání nároku (obstavení, exekuce) na základě rozsudku nebo uznání dluhu.'
+- n: 2
+  text: 'Amptlude gericht – soud úředníků (Amtleute) kolínské farní obce (Sondergemeinde), který vedl mimo jiné knihy nemovitostí a rozhodoval drobné spory.'

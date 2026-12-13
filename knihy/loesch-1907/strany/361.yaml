@@ -1,0 +1,72 @@
+id: '361'
+list: '361'
+strana: recto
+sken: 368
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Länge der Sartücher.
+  cs: Délka barchetů.
+- typ: odstavec
+  de: |-
+    1. In deme iersten sowat sardoicher de binnen Coelne gemacht werdent, de soillent die meistere also up de gezaůwen setzen, dat, sowanne si alre bereit ind gebleicht sint, so soilen si zweiindvonfzich¹ eillen lank sin².
+  cs: |-
+    1. Předně: jakékoli barchety {sardoicher}, které se v Kolíně zhotovují, mají mistři nasazovat na stavy {gezaůwen} tak, aby byly, až budou zcela upraveny a vybíleny, dlouhé dvaapadesát¹ loktů {eillen}².
+- typ: odstavec
+  de: Breite der Sartücher.
+  cs: Šíře barchetů.
+- typ: odstavec
+  de: |-
+    2. Vort so sall eiklich sardoich eine coeltsche eillen breit sin up der gezauwen³ ind niet min. Ind sowilch sardoich niet eine coeltsche eillen breit en were, dat sall man zwei vinger breit rijssen an einre siden⁴ van eime ende bis in dat ander in die lengde⁵.
+  cs: |-
+    2. Dále má být každý barchet na stavu³ široký jeden kolínský loket a ne méně. A který barchet by nebyl široký jeden kolínský loket, ten se má na jedné straně⁴ natrhnout {rijssen}[^1] na šíři dvou prstů od jednoho konce až k druhému po délce⁵.
+- typ: odstavec
+  de: Sartücher mit höherem Baumwollenzusatz. Qualitätsklassen.
+  cs: Barchety s vyšším podílem bavlny. Jakostní třídy.
+- typ: odstavec
+  de: |-
+    3. Vort sall man sardoicher machen, da in iekligme doiche sall sin eicht ℔ boumwollen ind niet min. Ind as de meistere dat besient, is id dan as goit, as't van reichte sin sall, so soillen si ieme ein zeichen geven van drin kronen. Ind en were id niet as goit, dat id der drier cronen niet wirdich en were, so sall man ieme zwa cronen geiven, wewale id eicht ℔ boumwollen innehette. Ind en weir't der zweier cronen niet wirdich, so soillen de viere meistere, de darzo gesat werdent, dat sardoich also corrigieren ind setzen, as si meinent, dat des noit gebore.
+  cs: |-
+    3. Dále se mají dělat barchety, v nichž má být v každém kuse sukna {doiche} osm liber {℔} bavlny {boumwollen} a ne méně. A když to mistři ohledají a je-li [barchet] tak dobrý, jak má podle práva být, mají mu dát značku {zeichen} se třemi korunami.[^2] A kdyby nebyl tak dobrý a nebyl by hoden tří korun, má se mu dát dvě koruny, ačkoli by obsahoval osm liber bavlny. A kdyby nebyl hoden ani dvou korun, mají čtyři mistři, kteří jsou k tomu ustanoveni, ten barchet opravit a zařadit tak, jak se jim bude zdát potřebné.
+- typ: odstavec
+  de: Sartücher mit geringerem Baumwollenzusatz. Qualitätsklassen.
+  cs: Barchety s menším podílem bavlny. Jakostní třídy.
+- typ: odstavec
+  de: |-
+    4. Vort sall man sardoicher machen, da in iekligme doiche sin sall sevendehalf ℔ boůmwollen ind niet min. Ind as de meistere dat besient, is't dan as goit, as't van reichte sin sall, so soillen si ieme geiven ein zeichen van zwen kronen. Ind of id niet as goit en were, as't van reichte sin seulde, so sall man ieme ein zeichen geven mit einre cronen. Ind of't der einre cronen niet wirdich en were, so sal man dat doich van eime ende bis an dat ander in de lengde rijssen, as vurs. is.
+  cs: |-
+    4. Dále se mají dělat barchety, v nichž má být v každém kuse sukna šest a půl libry bavlny a ne méně. A když to mistři ohledají a je-li tak dobrý, jak má podle práva být, mají mu dát značku se dvěma korunami. A kdyby nebyl tak dobrý, jak by podle práva měl být, má se mu dát značka s jednou korunou. A kdyby nebyl hoden ani jedné koruny, má se to sukno od jednoho konce až k druhému po délce natrhnout, jak výše řečeno.
+- typ: odstavec
+  de: Tücher mit Zusatz feinster Baumwolle.
+  cs: Sukna s přídavkem nejjemnější bavlny.
+- typ: odstavec
+  de: |-
+    5. Vort so sal man sardoicher machen van flůiss⁶, da geine plocke zo en komen. Ind in iekligen sulchen ein doich sal man eicht ℔ flůisch doin ind niet min. Ind dat sall flůisch sin, dat van Fenedyen ind van Bruege pliet zo komen. Ind were sache, dat einich flůisch van anderen landen qweme, dat niet as goit en were, as dat flůisch van den zwen steiden vurs. pliet zo sin, sowat man davan wirkt of maicht, dat sall man birnen. Ouch en sall man dat snoede flůisch under dat goide niet mengen under der boissen vurs. Ind de sardoicher, de gemaicht werdent van flůis, we vurs. is, de sal man zeichenen mit eime zeichen, dat up einre siden eine croine hait; ind up der anderre siden sall geschreven stain „fluiss“.
+  cs: |-
+    5. Dále se mají dělat barchety z flusu {flůiss}⁶, do nichž se nedostanou žádné chomáčky {plocke}. A do každého takového kusu sukna se má dát osm liber flusu a ne méně. A má to být flus, který obvykle přichází z Benátek a z Brugg. A kdyby přišel nějaký flus z jiných zemí, který by nebyl tak dobrý, jak obvykle bývá flus z obou výše řečených měst, cokoli se z něho utká nebo udělá, to se má spálit. Také se nemá horší flus míchat mezi dobrý, pod výše řečenou pokutou. A barchety, které se dělají z flusu, jak výše řečeno, se mají označit značkou, která má na jedné straně korunu; a na druhé straně má být napsáno „fluiss“.
+- typ: odstavec
+  de: ¹ 1449 sessindvunfzich.
+  cs: ¹ 1449 sessindvunfzich (56).
+- typ: odstavec
+  de: '² 1449 Zusatz: eine ele me oder mijn unbefangen. Ind wer darweder dede, der gijlt van ieder doiche eine m. zo boissen.'
+  cs: '² 1449 dodatek: eine ele me oder mijn unbefangen. Ind wer darweder dede, der gijlt van ieder doiche eine m. zo boissen (o loket víc nebo míň se nepočítá. A kdo by jednal proti tomu, zaplatí z každého sukna jednu marku pokuty).'
+- typ: odstavec
+  de: '³ 1449 fehlen die Worte: up der gezauwen.'
+  cs: '³ Roku 1449 chybějí slova: up der gezauwen (na stavu).'
+- typ: odstavec
+  de: '⁴ 1449 statt der Worte von zwei bis siden nur: rijssen.'
+  cs: '⁴ Roku 1449 místo slov od zwei po siden jen: rijssen (natrhnout).'
+- typ: odstavec
+  de: '⁵ 1449 statt in die lengde nunmehr: midden die lengde durch. Ferner Zusatz: as van alders gewoenlich is geweist die maisse van lijnen ind sarrock; ind somanich ret mijn, somanichen s. zo boissen.'
+  cs: '⁵ Roku 1449 místo in die lengde nyní: midden die lengde durch (prostředkem po celé délce). Dále dodatek: as van alders gewoenlich is geweist die maisse van lijnen ind sarrock; ind somanich ret mijn, somanichen s. zo boissen (jak byla odedávna obvyklá míra plátna a barchetu; a o kolik paprsků méně, tolik šilinků pokuty).[^3]'
+- typ: odstavec
+  de: ⁶ fluis (fluisch) dürfte hier die feine, von den unreifen Flocken gereinigte Baumwolle bezeichnen.
+  cs: ⁶ fluis (fluisch) označuje zde patrně jemnou bavlnu očištěnou od nezralých chomáčků.
+poznamky:
+- n: 1
+  text: Natržení (rijssen) látky po délce bylo veřejným znehodnocením vadného zboží – takový kus nesměl být prodáván jako řádné sukno.
+- n: 2
+  text: Značka (zeichen) – olověná plomba nebo pečeť, kterou cechovní ohledači připevňovali na prohlédnutý kus; počet korun na ní vyznačoval jakostní třídu barchetu.
+- n: 3
+  text: „ret“ – Riet, tkalcovský paprsek; počet „paprsků“ (tj. svazků zubů paprsku, a tím nití osnovy) určoval hustotu a šíři tkaniny. Za každý chybějící se platil šilink pokuty. Výklad je pravděpodobný, ne jistý.

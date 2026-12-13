@@ -1,0 +1,113 @@
+id: '231'
+list: '231'
+strana: recto
+sken: 257
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    zusleger 10 d. und eyme spülknechte 18 d.ᵃ ind die dem meister helfentᵇ laisen von dem stuckeᶜ, als daz gewonlich ist, indᵈ sal man den vurgeschrievenen wirkluden, zymmerluden, deckeren, steynmetzen ind benderen, die vorrechtes arbeiden wulden, sal man yclichim also vil zu geben vur syne kost, als yclis loyns vurgeschrieven betyrmet ist.
+  cs: |-
+    přitloukači {zusleger} 10 peníků {d.} a pomocníkovi na vymývání [sudů] {spülknechte} 18 peníků;ᵃ a těm, kdo mistrovi {meister} pomáhajíᵇ „laisen“[^1], [se má platit] od kusu,ᶜ jak je obvyklé. Aᵈ výše psaným řemeslníkům, tesařům, pokrývačům, kameníkům a bednářům {benderen}, kteří by chtěli pracovat bez stravy {vorrechtes}, se má každému dát za jeho stravu tolik, kolik je výše u mzdy {loyns} každého z nich stanoveno.
+- typ: odstavec
+  de: |-
+    16. Itemᵉ sal man den windregeren, die den wyn uf dem halse drehent, halffuderche fas oder umb die maiße, geben zu loyne zu dem fersten yn die stat 2¹/₂ ß. ind zu dem nesten 18 d. ind vort na gehur verre ind na zu bescheidenheit.
+  cs: |-
+    16. Dáleᵉ se má nosičům vína {windregeren}, kteří nosí víno na šíji, půlfudrové sudy {halffuderche fas} nebo podle míry, dávat mzdou na nejvzdálenější místo ve městě 2¹/₂ šilinku {ß.} a na nejbližší 18 peníků, a dále podle náležitosti[^2], [jak je to] daleko či blízko, a podle slušnosti.
+- typ: odstavec
+  de: |-
+    17. Item den holzdregeren von eyme swaiff schiffe uff dat verste 14 ß., dat ist in die Gorgengasse ind die Leergasse ind die Wisergasse uß eyne mr. und dez gelich fort, ind wat uß dem graven wendet tuschen der Nunnengassen ind der Rolantzgassen 1 mr. ind yclich na gebur.
+  cs: |-
+    17. Dále nosičům dříví {holzdregeren} z jedné lodi „swaiff“[^3] na nejvzdálenější místo 14 šilinků, to je do Gorgengasse, Leergasse a Wisergasse plná marka {mr.}, a stejně tak dále; a co od Příkopu {graven} zahýbá mezi Nunnengasse a Rolantzgasse, 1 marka, a každé [místo] podle náležitosti.[^4]
+- typ: odstavec
+  de: |-
+    18. Item in die Kastergasse 6 schillinghe ind uf sente Florins hoff ind in die gassen 8 ß. ind fort umb unser frauwen kirchoff bis uf dat Burgedor ind uf den alden hoff 10 ß. undᶠ uff lant zu werfen 3 ß. von eyme swaiff schiff holzes.
+  cs: |-
+    18. Dále do Kastergasse 6 šilinků {schillinghe}, na dvůr sv. Florina a do [tamních] uliček 8 šilinků, a dále kolem hřbitova u Panny Marie až k Hradní bráně {Burgedor} a na Starý dvůr {alden hoff} 10 šilinků; aᶠ za vyhození na břeh 3 šilinky z jedné lodi „swaiff“ dříví.
+- typ: odstavec
+  de: |-
+    19. Item von yeder mark wert bruholz zu draen uf daz ferste 16 d. ind uf dat neeste als in die Kastergasse 6 d. und fort uf den alden hof und umb unser frauwen kirch von der mark wert 10 d. ind uf sente Floryns hof in da umb 8 d.
+  cs: |-
+    19. Dále za donesení dříví „bruholz“[^5] v hodnotě každé marky na nejvzdálenější místo 16 peníků a na nejbližší, jako do Kastergasse, 6 peníků, a dále na Starý dvůr a kolem kostela Panny Marie z dříví za marku 10 peníků a na dvůr sv. Florina a tam okolo 8 peníků.
+- typ: odstavec
+  de: |-
+    20. Item von eyme sweiff holz zu hauwen vurrechtes 6 ß., als gewonlich ist zu hauwen, ind wer sunderlich gehauwen wil han, der sal geben zu dageloin dem manne 18 d. ind gewonlich kost.
+  cs: |-
+    20. Dále za rozsekání jedné lodi „sweiff“ dříví bez stravy {vurrechtes} 6 šilinků, jak se obvykle seká; a kdo je chce mít sekané zvlášť, má dát muži denní mzdou {dageloin} 18 peníků a obvyklou stravu.
+- typ: odstavec
+  de: |-
+    21. Item eyme peltzer oder eyme kursener, der in eyns mannes huse sitzet ind peltzwerk arbeit, dem sal man geben zu dageloyn 2 ß. ind fur kost als gewonlich ist.
+  cs: |-
+    21. Dále kožešníkovi {peltzer} nebo kožešníkovi {kursener}[^6], který sedí v něčím domě a zpracovává kožešinové zboží {peltzwerk}, se má dávat denní mzdou {dageloyn} 2 šilinky a za stravu, jak je obvyklé.
+- typ: odstavec
+  de: |-
+    22. Item sal man geben von der fruchte uf zu drain von der Moselen an dat ferste von eyme ganghe 2 pennig ind an dat mittel 1 alt moyrgen und an dat neste 1 d., ind von eyme wain uf dat huß von eyme laste eynen d.
+  cs: |-
+    22. Dále se má dávat za vynášení obilí od Mosely na nejvzdálenější místo za jednu cestu 2 peníky {pennig}, na prostřední 1 starý mörchen {alt moyrgen}[^7] a na nejbližší 1 peník; a z vozu do domu za jedno břemeno {laste} jeden peník.
+- typ: odstavec
+  de: |-
+    23. Item sal man geben von eyme malder brodes zu backen in syn huß 2 ß. me oder myn na gebur.
+  cs: |-
+    23. Dále se má dávat za upečení jednoho maldru {malder} chleba do jeho domu 2 šilinky, více nebo méně podle náležitosti.
+- typ: odstavec
+  de: |-
+    24. Item sal man geben von eyme karste zu lenghen der sin ysen mit brenghet 8 d., ind von eyme zande der eym karste abe weder zu machen 4 d., ind von eyme nuwen karste, der sin ysen mit brenget, sal man geben 2 ß.
+  cs: |-
+    24. Dále se má dávat za prodloužení [opotřebené] motyky {karste}[^8], když [majitel] přinese své železo, 8 peníků, za nové udělání zubu, který se motyce ulomil, 4 peníky, a za novou motyku, když [majitel] přinese své železo, se mají dát 2 šilinky.
+- typ: odstavec
+  de: |-
+    a) In 20 geändert.
+  cs: |-
+    a) Změněno na 20.
+- typ: odstavec
+  de: |-
+    b) helfent gestrichen, zu übergeschrieben.
+  cs: |-
+    b) „helfent“ [pomáhají] škrtnuto, nadepsáno „zu“.
+- typ: odstavec
+  de: |-
+    c) myt namen 8 hl. übergeschrieben.
+  cs: |-
+    c) Nadepsáno „myt namen 8 hl.“ [totiž 8 haléřů].
+- typ: odstavec
+  de: |-
+    d) ind sal bis zum Schlusse gestrichen.
+  cs: |-
+    d) „ind sal“ až do konce škrtnuto.
+- typ: odstavec
+  de: |-
+    e) Am Rande vacat.
+  cs: |-
+    e) Na okraji „vacat“ [neplatí].
+- typ: odstavec
+  de: |-
+    f) Von und ab von späterer Hand.
+  cs: |-
+    f) Od „und“ dále pozdější rukou.
+poznamky:
+- n: 1
+  text: |-
+    „Laisen“ je nejasné; u bednářů snad lassen = stáčet (pouštět) víno z sudu do sudu, tedy pomocníci při stáčení, placení od kusu (od sudu). Po opravě b) a c) zní text „die dem meister zu laisen von dem stucke myt namen 8 hl.“, tj. mistrovi za „laisen“ od kusu totiž 8 haléřů.
+- n: 2
+  text: |-
+    V tisku „na gehur“, zřejmě tisková chyba za „na gebur“ (podle náležitosti), jak stojí v článcích 17 a 23. Fudr (Fuder) je velký sud na víno; půlfudrový sud tedy polovina fudru.
+- n: 3
+  text: |-
+    „Swaiff schiff“ (sweiff) – zřejmě míra dříví odpovídající nákladu jedné lodě (snad druhu říčního plavidla); přesný obsah neznám, ponechávám v původní podobě. Nejasný je i výraz „uß eyne mr.“ v témže článku (překládáno „plná marka“).
+- n: 4
+  text: |-
+    Koblenzské ulice a místa ponechávám v podobě rukopisu: Gorgengasse (Görgengasse), Leergasse (Löhrgasse?), Wisergasse (Weißergasse), Nunnengasse, Rolantzgasse, Kastergasse (u kostela sv. Kastora), dvůr sv. Florina (u kostela sv. Florina), kostel Panny Marie (Liebfrauenkirche), Hradní brána (Burgtor) a Starý dvůr (Alter Hof). „Graven“ je (městský) příkop.
+- n: 5
+  text: |-
+    „Bruholz“ – nejspíš dříví na vaření (k pivovarům, brauen), případně lámané dříví (Bruchholz); výklad je nejistý.
+- n: 6
+  text: |-
+    Peltzer (Pelzer) i kursener (Kürschner) označují kožešníka; obě pojmenování stojí vedle sebe jako synonyma. Kožešník zde pracoval v domě zákazníka (tzv. Stör, práce u zákazníka), proto se mu kromě mzdy dávala strava, nebo – jak lze také číst „fur kost“ – náhrada za ni.
+- n: 7
+  text: |-
+    Mörchen (moyrgen, Möhrchen) – drobná trevírská mince, hodnotou zde mezi 1 a 2 peníky.
+- n: 8
+  text: |-
+    Karst je vinařská motyka (často dvojzubá). „Zu lenghen“ = prodloužit, tj. navařit nové železo na obroušenou motyku.

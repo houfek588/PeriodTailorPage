@@ -13,10 +13,30 @@ hesla:
   kategorie: dily
   pozn: |-
     Abanillos – proužky (pruhy) látky na rukávech nebo ramenou, význam nejistý.
+- id: akciza
+  cs: akcíza
+  kategorie: remeslo
+  hledat:
+  - \bakcíz\w*
+  pozn: |-
+    Assise (Accise) – městská spotřební a obchodní daň z prodeje zboží (sukna, příze, plátna), vybíraná při prodeji v hale nebo odváděná měsíčně.
 - id: albornoz
   cs: albornoz
   kategorie: odevy
   pozn: Albornoz – plášť s kápí maurského střihu (burnus).
+- id: am
+  cs: ám (míra vína)
+  kategorie: miry
+  hledat:
+  - \bám(u|y|ů)?\b
+  pozn: Ohm (ame, ame) – velká dutá míra vína (asi 140–160 l).
+- id: amtman
+  cs: amtman
+  kategorie: osoby
+  hledat:
+  - \bamtman\w*
+  pozn: |-
+    Amtmann (amptman) – úředník zeměpána (v Koblenci trevírského arcibiskupa), který spravoval amt – správní okrsek; „ampt zu Covelentz“ tu znamená okrsek, ne cech.
 - id: anaskot
   cs: anaskot
   kategorie: latky
@@ -81,6 +101,13 @@ hesla:
 - id: barvir
   cs: barvíř
   kategorie: remeslo
+- id: barvir-morenou
+  cs: barvíř mořenou
+  kategorie: remeslo
+  hledat:
+  - \bbarvíř\w* mořenou
+  pozn: |-
+    Roeder – barvíř, který barvil sukno mořenou na červeno, v Kolíně při cechu tkalců vlny.
 - id: batonnier
   cs: bâtonnier
   kategorie: remeslo
@@ -93,15 +120,35 @@ hesla:
   cs: bazin
   kategorie: latky
   pozn: Bazin – keprový barchet (bavlněná nebo lněno-bavlněná tkanina).
+- id: belit
+  cs: bělit (plátno, přízi)
+  kategorie: strih
+  hledat:
+  - \bběl(it|ení|ičk\w*|ič\w*|ířk\w*)
+  pozn: Bleichen – bělení příze nebo plátna na slunci; bleicherse = bělířka.
 - id: bez-kvalifikace
   cs: mistr bez kvalifikace
   kategorie: remeslo
   pozn: |-
     Maître sans qualité – mistr, který získal mistrovské právo koupí (královskou listinou), ne učením a zkouškou.
+- id: bez-stravy
+  cs: bez stravy (mzda)
+  kategorie: remeslo
+  hledat:
+  - \bbez stravy\b
+  pozn: |-
+    Vurrechtes (vorrechtes) – mzda vyplácená bez jídla, vyšší než mzda „se stravou“ (in der koste), kdy zaměstnavatel dával i jídlo a víno.
 - id: bezuhonni-muzi
   cs: bezúhonní muži
   kategorie: remeslo
   pozn: Preud’hommes – zkušení a poctiví mistři pověření dozorem nad řemeslem.
+- id: bily-penik
+  cs: bílý peník
+  kategorie: miry
+  hledat:
+  - \bbíl\w* peník\w*
+  pozn: |-
+    Albus (wijspennink, Weißpfennig) – stříbrná mince dolnorýnské měnové unie.
 - id: bobr
   cs: bobr (bobří srst)
   kategorie: latky
@@ -183,6 +230,41 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Communauté – pospolitost mistrů jednoho řemesla se stanovami a přísežnými; v edici překládáno „cech“.
+- id: cech-hedvabnic
+  cs: cech hedvábnic
+  kategorie: remeslo
+  hledat:
+  - \bcech\w* hedvábnic
+  pozn: |-
+    Seidamt (sijdeampt, sidemecherampt) – kolínský ženský cech hedvábnic (výrobkyň hedvábných látek a pásů), cechovní listina 1437.
+- id: cech-krejcich
+  cs: cech krejčích
+  kategorie: remeslo
+  hledat:
+  - \bcech\w* krejčích
+  pozn: |-
+    Schröderamt – kolínský cech krejčích (schroeder), cechovní listina 1397.
+- id: cechmistr
+  cs: cechmistr
+  kategorie: remeslo
+  hledat:
+  - \bcechmist\w*
+  pozn: |-
+    Amtsmeister (amptzmeister) – volený představený cechu, v Kolíně obvykle dva až čtyři na pololetí nebo rok.
+- id: cechovni-listina
+  cs: cechovní listina
+  kategorie: remeslo
+  hledat:
+  - \bcechovní\w* listin\w*
+  pozn: |-
+    Amtsbrief (amptzbrief) – listina s privilegii a stanovami cechu vydaná radou; kolínské cechovní listiny z roku 1397 a pozdější.
+- id: celnik
+  cs: celník
+  kategorie: osoby
+  hledat:
+  - \bceln(ík|íc)\w*
+  pozn: |-
+    Zöllner (lat. theolonarius) – výběrčí cla; v Koblenci celník kapituly sv. Simeona, jemuž podle celních rolí 1104 a 1209 podléhali ševci.
 - id: cendal
   cs: cendál
   kategorie: latky
@@ -214,6 +296,13 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Laneur – česal vlas sukna bodlákem (štětkou z bodláků) před postřihováním.
+- id: cesacka-vlny
+  cs: česačka vlny
+  kategorie: remeslo
+  hledat:
+  - \bčesačk\w*
+  pozn: |-
+    Kämmerin (kemmersse) – žena česající vlnu pro tkalce; řád tkalců jí předepisoval mzdu a zakazoval podvody s vlnou.
 - id: cesana-vlna
   cs: česaná vlna (estain)
   kategorie: latky
@@ -266,6 +355,13 @@ hesla:
   cs: čtvrtka (lokte)
   kategorie: miry
   pozn: Quartier – čtvrtina lokte, míra šíře látky.
+- id: ctyricet-ctyri
+  cs: Čtyřicet čtyři (výbor)
+  kategorie: remeslo
+  hledat:
+  - \bČtyřic\w* čtyř\w*
+  pozn: |-
+    Vierundvierziger – kolínský výbor čtyřiceti čtyř volený gaffely podle spolkové listiny, který se svolával k radě v důležitých věcech.
 - id: cupanina
   cs: cupanina (vycpávková srst)
   kategorie: latky
@@ -317,6 +413,13 @@ hesla:
 - id: dohodce
   cs: dohodce (makléř)
   kategorie: remeslo
+- id: dohodne
+  cs: dohodné
+  kategorie: remeslo
+  hledat:
+  - \bdohodn(é|ého|ým)\b
+  pozn: |-
+    Underkouf, voringe – poplatek placený dohodci (underkeufer) za zprostředkování obchodu.
 - id: domaci-zupan
   cs: domácí župan
   kategorie: odevy
@@ -329,6 +432,12 @@ hesla:
   kategorie: dily
   pozn: |-
     Recaudos – drobné díly (podšívkové kousky, poutka, lemy) vycházející ze zbytků látky.
+- id: drom
+  cs: zbytky osnovy (drom)
+  kategorie: latky
+  hledat:
+  - \bzbyt\w* osnovy
+  pozn: Trumm (drome) – konce osnovy, které zůstanou na stavu po dotkání kusu.
 - id: dvacitka
   cs: dvacítka
   kategorie: osoby
@@ -356,6 +465,13 @@ hesla:
   hledat:
   - \betamín\w*
   pozn: Estameña – řídká vlněná tkanina z česané příze (řeholní oděvy).
+- id: fejda
+  cs: fejda (opověď nepřátelství)
+  kategorie: remeslo
+  hledat:
+  - \bopověď\w*|\bfejd\w*
+  pozn: |-
+    Fehde – soukromá válka; opověď nepřátelství městu nebo jeho měšťanům. Urfehde = přísaha, že se propuštěný nebude mstít.
 - id: filozel
   cs: filozel (floretové hedvábí)
   kategorie: latky
@@ -381,6 +497,13 @@ hesla:
   cs: frizé
   kategorie: latky
   pozn: Frison – kadeřavá (zkrucovaná) zlatá či stříbrná nit.
+- id: gaffel
+  cs: gaffel
+  kategorie: remeslo
+  hledat:
+  - \bgaffel\w*
+  pozn: |-
+    Gaffel – kolínská politická korporace jednoho nebo více řemesel či obchodníků, od roku 1396 základ městské ústavy (22 gaffelů); gaffelhaus = její dům.
 - id: galanternik
   cs: galanterník (kramář)
   kategorie: remeslo
@@ -408,6 +531,20 @@ hesla:
 - id: hacek
   cs: háček
   kategorie: dily
+- id: hala
+  cs: hala (soukenická)
+  kategorie: remeslo
+  hledat:
+  - \bhal(a|y|e|u|ou|ách)\b
+  pozn: |-
+    Halle – městská prodejní hala (soukenická hala, kupecká hala), kde se cizí i domácí sukno měřilo, plombovalo a prodávalo a vybírala se z něj akcíza.
+- id: haler
+  cs: haléř
+  kategorie: miry
+  hledat:
+  - \bhaléř\w*
+  pozn: |-
+    Heller (haller, hl.) – drobná mince (původně z Hallu ve Švábsku); v Koblenci 1405–1416 počítací jednotka cen chleba a mezd.
 - id: hansa
   cs: hansa (vstupní poplatek)
   kategorie: remeslo
@@ -418,6 +555,13 @@ hesla:
   kategorie: latky
   hledat:
   - \bhedváb\w*
+- id: hedvabnice
+  cs: hedvábnice
+  kategorie: remeslo
+  hledat:
+  - \bhedvábnic\w*
+  pozn: |-
+    Seidmacherin (sidemechersche) – mistrová kolínského cechu hedvábnic; samostatná hedvábnice (heuftsidemechersche) vedla vlastní dílnu.
 - id: hedvabny-odpad
   cs: hedvábný odpad (buret)
   kategorie: latky
@@ -428,6 +572,12 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Licheur – řemeslník, který sukno hladil a lisoval (kalandroval) po postřihu.
+- id: hladirna
+  cs: hladírna
+  kategorie: remeslo
+  hledat:
+  - \bhladírn\w*
+  pozn: Slichthuis – dílna nebo budova hladičů sukna.
 - id: hladitko
   cs: hladítko
   kategorie: remeslo
@@ -441,9 +591,20 @@ hesla:
   kategorie: odevy
   pozn: |-
     Haut de chausses – horní část nohavic (od pasu ke kolenům), později samostatné krátké kalhoty.
+- id: hostina-sluzba
+  cs: služba (hostina)
+  kategorie: remeslo
+  pozn: |-
+    Dienst (lat. conredum) – hostina, kterou nový nebo služebně nastupující bratr vystrojil bratrstvu; jejím odbytím se stával „vysloužilým“.
 - id: hostinsky
   cs: hostinský
   kategorie: remeslo
+- id: houne
+  cs: houně
+  kategorie: latky
+  hledat:
+  - \bhoun\w*
+  pozn: Kotze – hrubá vlněná pokrývka či plášťovina (houně).
 - id: hra-s-rakosy
   cs: hra s rákosovými kopími
   kategorie: remeslo
@@ -457,6 +618,13 @@ hesla:
 - id: hrube-sukno
   cs: hrubé sukno (sayal)
   kategorie: latky
+- id: huka
+  cs: huka
+  kategorie: odevy
+  hledat:
+  - \bhuk\w*
+  pozn: |-
+    Heuke – volný plášť bez rukávů (u mužů i žen), jeden z mistrovských kusů kolínských krejčích.
 - id: iluminator
   cs: iluminátor
   kategorie: remeslo
@@ -483,6 +651,13 @@ hesla:
 - id: jehlar-sidlar
   cs: jehlář a šídlář
   kategorie: remeslo
+- id: jehneci-vlna
+  cs: jehněčí vlna
+  kategorie: latky
+  hledat:
+  - \bjehněčí\w* vln\w*
+  pozn: |-
+    Lammwolle (lampwolle) – jemná vlna z prvního stříhání jehňat; řády soukeníků její míchání do sukna omezovaly.
 - id: jircha
   cs: jircha (bíle vydělaná kůže)
   kategorie: latky
@@ -498,6 +673,13 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Mégisserie – jirchářské řemeslo; v Paříži podle něj quai de la Mégisserie.
+- id: jitro
+  cs: jitro (míra plochy)
+  kategorie: miry
+  hledat:
+  - \bjit(ro|ra|er|ru)\b
+  pozn: |-
+    Morgen – plošná míra (výměra, kterou lze zorat za dopoledne); rada 1416 vázala počet najatých dělníků na výměru vinice.
 - id: jupka
   cs: jupka (gipon)
   kategorie: odevy
@@ -573,6 +755,12 @@ hesla:
   - \bkamelot\w*
   pozn: |-
     Chamelote – kamelot, tkanina z velbloudí nebo kozí srsti, často s hedvábím.
+- id: kamenec
+  cs: kamenec
+  kategorie: latky
+  hledat:
+  - \bkamen(ec|cem|ce)\b
+  pozn: Alaun (alluin) – mořidlo k ustálení barviv.
 - id: kamizola
   cs: kamizola
   kategorie: odevy
@@ -627,6 +815,13 @@ hesla:
   kategorie: latky
   pozn: |-
     Cartisane – pergamenová nebo kartonová destička ovinutá hedvábím či kovovou nití (vyšívání, prýmky).
+- id: karty
+  cs: karty (mykací štětky)
+  kategorie: strih
+  hledat:
+  - \bmykací\w* štět\w*
+  pozn: |-
+    Karde (karten) – štětky z plodů štětky soukenické (Dipsacus) na vyčesávání vlasu sukna, popř. mykací hřebeny na vlnu.
 - id: kastelanie
   cs: kastelánie
   kategorie: mista
@@ -684,6 +879,12 @@ hesla:
 - id: klobucnik
   cs: kloboučník
   kategorie: remeslo
+- id: kniha-pokut
+  cs: kniha pokut
+  kategorie: remeslo
+  hledat:
+  - \bknih\w* pokut
+  pozn: Boisbuch – cechovní kniha, do níž se zapisovaly uložené pokuty.
 - id: knoflik
   cs: knoflík
   kategorie: dily
@@ -697,10 +898,24 @@ hesla:
 - id: koberec
   cs: koberec
   kategorie: latky
+- id: koflik
+  cs: koflík (míra vína)
+  kategorie: miry
+  hledat:
+  - \bkoflík\w*
+  pozn: |-
+    Kopf (kop, koppe) – malá míra vína (pohár); dělníci ve vinicích dostávali denně 3–5 koflíků.
 - id: kolovrat
   cs: kolovrat
   kategorie: strih
   pozn: Rouet – kolovrat na předení příze.
+- id: komise
+  cs: komise (rady)
+  kategorie: remeslo
+  hledat:
+  - \bkomis\w*
+  pozn: |-
+    Schickung (schickonge) – komise radních vyslaná k projednání a rozhodnutí věci.
 - id: komnatni-souprava
   cs: komnatní souprava
   kategorie: dily
@@ -756,6 +971,13 @@ hesla:
   kategorie: odevy
   pozn: |-
     Culottes de peau – kalhoty z jelenice nebo jiné kůže, zhotovované vačkáři (boursiers-culottiers).
+- id: kozesinove-zbozi
+  cs: kožešinové zboží
+  kategorie: latky
+  hledat:
+  - \bkožešin\w*
+  pozn: |-
+    Pelzwerk (buntwerk, knochenwerk) – kožešiny a kožešinové zboží; buntwerk = pestrá (veverčí) kožešina.
 - id: kozesnik
   cs: kožešník
   kategorie: remeslo
@@ -826,11 +1048,32 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Aumussier, aumuchier – výrobce kukel (aumusses), v Abbeville v jednom řemesle s čepičáři.
+- id: kupec-se-suknem
+  cs: kupec se suknem
+  kategorie: remeslo
+  hledat:
+  - \bkup(ec|ci|ců|cům|cích|cem|ce|ci) se suknem
+  pozn: |-
+    Gewandschneider (gewantsnider, waitmenger, lat. pannicida) – kupec, který prodával sukno „na střih“ (na loket) v kramech pod radnicí; v Kolíně sdružen v bratrstvu „pánů pod kramy“.
+- id: kupecky-dum
+  cs: kupecký dům
+  kategorie: remeslo
+  hledat:
+  - \bkupeck\w* d(ům|om)\w*
+  pozn: |-
+    Kaufhaus (koufhuis) – městský dům pro prodej cizího zboží, zejména sukna (Gürzenich).
 - id: kus-odevu
   cs: kus oděvu
   kategorie: odevy
   pozn: |-
     Garnement – jednotlivý kus oděvu; robe se skládala z několika garnemens.
+- id: kvarta
+  cs: kvarta
+  kategorie: miry
+  hledat:
+  - \bkvart\w*
+  pozn: |-
+    Quart – dutá míra vína (čtvrtina vědra); dělník dostával denně půl kvarty nebo kvartu vína.
 - id: lanilla
   cs: vlněná látka (lanilla)
   kategorie: latky
@@ -851,6 +1094,11 @@ hesla:
   cs: libra (početní)
   kategorie: miry
   pozn: Livre – početní jednotka = 20 sou = 240 denárů.
+- id: libra-vaha
+  cs: libra (váha)
+  kategorie: miry
+  pozn: |-
+    Pfund (phunt, punt) – jednotka váhy; koblenzská libra podle Lamprechta 466,34 g (poznámka editora).
 - id: lieutenant
   cs: policejní lieutenant
   kategorie: osoby
@@ -867,6 +1115,10 @@ hesla:
   kategorie: miry
   pozn: |-
     Aune – pařížský loket = 3 stopy 7 palců 10⅚ čárky ≈ 118,8 cm; dělí se na půl, třetiny, čtvrti, šestiny, osminy.
+- id: lot
+  cs: lot
+  kategorie: miry
+  pozn: Lot (loit, loet) – 1/32 libry.
 - id: lucke-zlato
   cs: lucké zlato
   kategorie: latky
@@ -877,6 +1129,13 @@ hesla:
   kategorie: mista
   hledat:
   - \bmadrid\w*
+- id: maldr
+  cs: maldr
+  kategorie: miry
+  hledat:
+  - \bmaldr\w*
+  pozn: |-
+    Malter (malder) – dutá míra obilí; z koblenzského maldru žita se pekl stanovený počet chlebů.
 - id: malir
   cs: malíř
   kategorie: remeslo
@@ -907,6 +1166,12 @@ hesla:
   kategorie: miry
   hledat:
   - \bmaraved\w*
+- id: marka
+  cs: marka
+  kategorie: miry
+  hledat:
+  - \bmar(ek|ka|ky|ku|kou|kách|kám)\b
+  pozn: Mark – kolínská početní marka = 12 šilinků = 144 peníků (v platidle).
 - id: marlota
   cs: marlota
   kategorie: odevy
@@ -940,6 +1205,11 @@ hesla:
   kategorie: mista
   pozn: |-
     Ville de loi – město se samosprávou a vlastním soudem (loi), jehož řemeslníci se uznávali za řádně vyučené.
+- id: mestska-rada
+  cs: rada (městská)
+  kategorie: remeslo
+  pozn: |-
+    Rat (rait) – kolínská městská rada; „unse herren van raide“ (v. r.) = naši páni z rady. Po roce 1396 ji volily gaffely.
 - id: mincovni-dvur
   cs: mincovní dvůr (soud)
   kategorie: remeslo
@@ -948,6 +1218,13 @@ hesla:
 - id: mistr
   cs: mistr
   kategorie: remeslo
+- id: mistr-pametnich-knih
+  cs: mistr pamětních knih
+  kategorie: remeslo
+  hledat:
+  - \bmist\w* pamětních knih
+  pozn: |-
+    Magister memoriarum – kolínský radní, který vedl pamětní knihy rady (Ratsmemoriale) se zápisy usnesení.
 - id: mistrovska-zkouska
   cs: mistrovská zkouška
   kategorie: remeslo
@@ -983,6 +1260,13 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Marchande de modes – obchodnice s módním zbožím (stuhy, krajky, pláštíky, čepce), původně manželky galanterníků.
+- id: morena
+  cs: mořena
+  kategorie: latky
+  hledat:
+  - \bmořen\w*
+  pozn: |-
+    Röte (roede) – barvířská mořena (Rubia tinctorum), barvivo na červeno; roeder = barvíř mořenou.
 - id: mosaz
   cs: mosaz
   kategorie: latky
@@ -1219,6 +1503,13 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Fer – železné pečetidlo (razidlo), jímž ohledači nebo přísežní tiskli pečeť na olověnou plombu; v Amiens fer des jurés a fer des eswards, s písmenem ročníku.
+- id: pecetni-dum
+  cs: pečetní dům
+  kategorie: remeslo
+  hledat:
+  - \bpečetní\w* d(ům|om)\w*
+  pozn: |-
+    Siegelhaus – dům, kde se sukno nebo barchet ohledávaly a pečetily (plombovaly) cechovní pečetí.
 - id: peleriinka
   cs: pelerínka
   kategorie: dily
@@ -1228,6 +1519,13 @@ hesla:
   cs: pelisa
   kategorie: odevy
   pozn: Pelisse – ženský pláštík s kapucí podšitý nebo lemovaný kožešinou.
+- id: penik
+  cs: peník
+  kategorie: miry
+  hledat:
+  - \bpeník\w*
+  pozn: |-
+    Pfennig (pennink, lat. denarius) – základní stříbrná mince; bílý peník (albus, wijspennink) byl vyšší hodnoty.
 - id: peric
   cs: péřník (péřnice)
   kategorie: remeslo
@@ -1260,6 +1558,13 @@ hesla:
   cs: plátenec (linger)
   kategorie: osoby
   pozn: Linger – obchodník s plátnem a prádlem.
+- id: platidlo
+  cs: platidlo (paiment)
+  kategorie: miry
+  hledat:
+  - \bplatidl\w*
+  pozn: |-
+    Paiment (pagament) – kolínská běžná (počítací) měna, v níž se počítaly marky, šilinky a peníky, na rozdíl od zlatých.
 - id: platno
   cs: plátno
   kategorie: latky
@@ -1270,6 +1575,13 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Plomb (plonc, plont) – olověná plomba připevněná na kus látky, do níž se razila pečeť.
+- id: plombovaci-klesti
+  cs: plombovací kleště
+  kategorie: strih
+  hledat:
+  - \bplombovací\w* klešt\w*
+  pozn: |-
+    Zange – kleště, jimiž se na sukno zatlačovala olověná plomba (blij) s městskou nebo cechovní značkou; editor je nazývá Stempel (pečetidlo). Duvelszange („ďáblovy kleště“) označovaly sukno barvené indigem.
 - id: pluvial
   cs: pluviál
   kategorie: odevy
@@ -1318,6 +1630,19 @@ hesla:
   kategorie: latky
   pozn: |-
     Drap mortuaire (drap des corps) – sukno, jímž bratrstvo řemesla pokrývalo rakev zemřelého člena.
+- id: pokladnice
+  cs: pokladnice (bratrstva)
+  kategorie: remeslo
+  hledat:
+  - \bpokladnic\w*
+  pozn: |-
+    Schrein (schrijn, schrin) – truhla bratrstva nebo cechu na peníze a listiny; schreinmeister = správce pokladnice.
+- id: pokladnice-pokut
+  cs: pokladnice pokut
+  kategorie: remeslo
+  hledat:
+  - \bpokladnic\w* pokut
+  pozn: Boissekiste – cechovní pokladnice, do níž se ukládaly vybrané pokuty.
 - id: pokladnicka
   cs: pokladnička (cechovní)
   kategorie: remeslo
@@ -1365,6 +1690,13 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Portée – svazek (obvykle 80) nití osnovy; počet port udává hustotu látky.
+- id: posel
+  cs: posel (cechu, bratrstva)
+  kategorie: remeslo
+  hledat:
+  - \bposl(a|ové|ovi|em|ů|ům)?\b|\bposel\b
+  pozn: |-
+    Bote (bode) – placený posel cechu nebo bratrstva, který obesílal členy.
 - id: postrihac
   cs: postřihač (sukna)
   kategorie: remeslo
@@ -1393,6 +1725,13 @@ hesla:
   cs: přadlena, přadlák
   kategorie: osoby
   pozn: Filleresse / filleur – přadlena, přadlák (vlny, hedvábí).
+- id: pradlena-hedvabi
+  cs: přadlena hedvábí
+  kategorie: remeslo
+  hledat:
+  - \bpřadl\w* hedvábí
+  pozn: |-
+    Seidspinnerin – přadlena (skačka) hedvábí; kolínský ženský cech od roku 1456.
 - id: prapor
   cs: prapor
   kategorie: odevy
@@ -1454,6 +1793,13 @@ hesla:
 - id: prevotstvi
   cs: prévôtství
   kategorie: remeslo
+- id: prezencni-penize
+  cs: prezenční peníze
+  kategorie: remeslo
+  hledat:
+  - \bprezenční\w*
+  pozn: |-
+    Presencie – peníze rozdělované členům bratrstva nebo duchovním přítomným na mši, hostině či schůzi.
 - id: prezka
   cs: přezka
   kategorie: dily
@@ -1469,6 +1815,13 @@ hesla:
 - id: prirez
   cs: přířez
   kategorie: dily
+- id: prisaha
+  cs: přísaha
+  kategorie: remeslo
+  hledat:
+  - \bpřísah\w*
+  pozn: |-
+    Eid (eyd, eyde, eit) – přísaha, kterou skládali úředníci, mistři cechu nebo měšťané před radou.
 - id: prisezne-remeslo
   cs: přísežné řemeslo
   kategorie: remeslo
@@ -1486,6 +1839,13 @@ hesla:
 - id: prisezny-urad
   cs: přísežný úřad (jurande)
   kategorie: remeslo
+- id: prodej-na-strih
+  cs: prodej sukna na střih
+  kategorie: remeslo
+  hledat:
+  - \bna střih\b
+  pozn: |-
+    Gewandschnitt (gewantsnit, snit, ze snede) – maloobchodní prodej sukna odstřihovaného na loket; v Kolíně právo kupců se suknem, s nímž se spojovala akcíza.
 - id: prohlidka
   cs: prohlídka
   kategorie: remeslo
@@ -1544,6 +1904,12 @@ hesla:
   kategorie: odevy
   pozn: |-
     Cauchettes, chaussettes – krátké pletené nebo šité punčochy, výrobek čepičářů.
+- id: purkmistr
+  cs: purkmistr
+  kategorie: remeslo
+  hledat:
+  - \bpurkmist\w*
+  pozn: Bürgermeister – v Kolíně dva purkmistři volení radou na rok.
 - id: rad
   cs: řád (předpis)
   kategorie: remeslo
@@ -1551,10 +1917,24 @@ hesla:
   cs: radní (veinticuatro)
   kategorie: remeslo
   pozn: Veinticuatro – radní městské rady v Andalusii (Sevilla, Córdoba…).
+- id: radni-pritel
+  cs: radní přítel
+  kategorie: remeslo
+  hledat:
+  - \bradní\w* přát\w*|\bradní\w* přítel\w*
+  pozn: |-
+    Raitzfrunde – radní (doslova „přátelé z rady“), obvykle vyslaní radou jako komise.
 - id: radnice
   cs: radnice
   kategorie: mista
   pozn: Hostel commun (hôtel de ville) – radnice.
+- id: ram-napinaci
+  cs: rám (napínací)
+  kategorie: strih
+  hledat:
+  - \brám\w*
+  pozn: |-
+    Rahmen (ramen, rame) – napínací rám, na němž se sukno po valchování sušilo a napínalo na předepsanou délku a šíři; přílišné natahování bylo zakázáno.
 - id: ramenni-dilek
   cs: ramenní dílek
   kategorie: dily
@@ -1622,6 +2002,19 @@ hesla:
   cs: řemínek
   kategorie: dily
   pozn: Lanière – kožený řemínek k připnutí nohavic ke kabátci.
+- id: rentmistr
+  cs: rentmistr
+  kategorie: remeslo
+  hledat:
+  - \brentmist\w*
+  pozn: Rentmeister – městský úředník rentovní komory.
+- id: rentovni-komora
+  cs: rentovní komora
+  kategorie: remeslo
+  hledat:
+  - \brentovní\w* komo\w*
+  pozn: |-
+    Rentkammer – kolínský městský finanční úřad (pokladna), do něhož plynuly akcízy a pokuty.
 - id: retizkar
   cs: řetízkář
   kategorie: remeslo
@@ -1659,6 +2052,13 @@ hesla:
   cs: rozparky
   kategorie: dily
   pozn: Maneras – rozparky (otvory pro paže) u plášťů duchovních.
+- id: rucitel
+  cs: ručitel
+  kategorie: remeslo
+  hledat:
+  - \bručitel\w*
+  pozn: |-
+    Bürge (burge, lat. fideiussor) – ručitel za dluh nebo za svěřené peníze bratrstva.
 - id: ruedo
   cs: obvod (spodní lem)
   kategorie: dily
@@ -1746,6 +2146,13 @@ hesla:
   kategorie: osoby
   pozn: |-
     Sénéchal (seneschal) – královský správní a soudní úředník senešalství na jihu a západě Francie (obdoba bailliho na severu).
+- id: sepmistr
+  cs: šepmistr
+  kategorie: remeslo
+  hledat:
+  - \bšepmist\w*
+  pozn: |-
+    Schöffe (scheffen, lat. scabinus) – člen kolínského vrchního soudu (Hochgericht) arcibiskupa.
 - id: serz
   cs: serž
   kategorie: latky
@@ -1767,6 +2174,12 @@ hesla:
 - id: sidlo
   cs: šídlo
   kategorie: remeslo
+- id: silink
+  cs: šilink
+  kategorie: miry
+  hledat:
+  - \bšilink\w*
+  pozn: Schilling (schillinc, lat. solidus) – početní jednotka = 12 peníků.
 - id: sire-latky
   cs: šíře (lez)
   kategorie: dily
@@ -1896,9 +2309,29 @@ hesla:
   cs: spodnička (cotillon)
   kategorie: odevy
   pozn: Cotillon – ženská spodní sukně, u prostých žen i svrchní sukně.
+- id: spolkova-listina
+  cs: spolková listina
+  kategorie: remeslo
+  hledat:
+  - \bspolkov\w* listin\w*
+  pozn: |-
+    Verbundbrief (verbuntbrief) – kolínská ústava z roku 1396, jíž moc ve městě přešla na 22 gaffelů (politických korporací řemesel a obchodníků).
 - id: spolubratr
   cs: spolubratr
   kategorie: remeslo
+- id: spravce-haly
+  cs: správce haly
+  kategorie: remeslo
+  hledat:
+  - \bsprávc\w* haly
+  pozn: |-
+    Hallmeister (Hallenmeister) – městský úředník, který spravoval soukenickou halu a hlásil prodeje kvůli akcíze.
+- id: spravce-pokladnice
+  cs: správce pokladnice
+  kategorie: remeslo
+  hledat:
+  - \bsprávc\w* pokladnic\w*
+  pozn: Schreinmeister – správce pokladnice bratrstva.
 - id: spravce-prevotstvi
   cs: správce pařížského prévôtství
   kategorie: osoby
@@ -1913,6 +2346,20 @@ hesla:
 - id: stanovy
   cs: stanovy
   kategorie: remeslo
+- id: stapel
+  cs: stapel (skladové právo)
+  kategorie: remeslo
+  hledat:
+  - \bstapel\w*
+  pozn: |-
+    Stapel – kolínské skladové právo: cizí zboží se muselo složit a nabídnout na prodej ve městě; stapelné = poplatek z něj.
+- id: starek
+  cs: stárek
+  kategorie: remeslo
+  hledat:
+  - \bstár(e)?k\w*
+  pozn: |-
+    Meisterknecht – přední tovaryš, zástupce mistra v dílně nebo pomocník cechmistrů.
 - id: starinar
   cs: starinář (viésier)
   kategorie: osoby
@@ -1963,6 +2410,11 @@ hesla:
   cs: stříhací stůl
   kategorie: remeslo
   pozn: Bureau – velký stůl, na němž krejčí rozkresluje a stříhá.
+- id: striz
+  cs: stříž (vlna)
+  kategorie: latky
+  pozn: |-
+    Scherwolle (scharen, schorhare) – krátká vlna odstřižená při postřihování sukna; méněcenný materiál.
 - id: stuha
   cs: stuha
   kategorie: dily
@@ -1976,12 +2428,26 @@ hesla:
 - id: sukne-dvorskych-sat
   cs: sukně dvorských šatů
   kategorie: odevy
+- id: suknice
+  cs: suknice
+  kategorie: odevy
+  hledat:
+  - \bsuknic\w*
+  pozn: |-
+    Rock – svrchní šat (u mužů i žen) s rukávy; vrauwenrock = ženská suknice, mistrovský kus krejčích.
 - id: sukno
   cs: sukno
   kategorie: latky
   hledat:
   - \bsukn(o|a|u|em|ech|y)\b
   pozn: Paño – valchované vlněné sukno.
+- id: sultys
+  cs: šultys
+  kategorie: osoby
+  hledat:
+  - \bšultys\w*|\bšoltys\w*
+  pozn: |-
+    Schultheiss (scholteiß, scholtis, lat. villicus) – zeměpánův soudní a správní úředník ve městě, předseda soudu šepmistrů.
 - id: surove-sukno
   cs: surové sukno
   kategorie: latky
@@ -2005,6 +2471,13 @@ hesla:
 - id: svadlena-pradla
   cs: švadlena prádla (plátenice)
   kategorie: remeslo
+- id: svec
+  cs: švec
+  kategorie: remeslo
+  hledat:
+  - \bšev(ci|ců|cům|cích)\b|\bšvec(e|i|em)?\b
+  pozn: |-
+    Schuhmacher – obuvník; nejstarší doložené koblenzské řemeslo (celní role 1104 a 1209).
 - id: svice
   cs: svíce (cechovní)
   kategorie: remeslo
@@ -2036,6 +2509,13 @@ hesla:
   kategorie: latky
   pozn: |-
     Coutil – hustá keprová lněná nebo konopná tkanina na peřiny, matrace a podšívky.
+- id: tabard
+  cs: tabard
+  kategorie: odevy
+  hledat:
+  - \btabard\w*
+  pozn: |-
+    Tabbart – dlouhý svrchní plášť (talárovitý kabát), mistrovský kus kolínských krejčích.
 - id: tablas
   cs: přeložky (tablas)
   kategorie: dily
@@ -2069,6 +2549,20 @@ hesla:
 - id: tkadlec
   cs: tkadlec
   kategorie: remeslo
+- id: tkadlec-barchetu
+  cs: tkadlec barchetu
+  kategorie: remeslo
+  hledat:
+  - \btka(dlec|lc\w*) barchetu
+  pozn: |-
+    Sartuchweber (sardoichswever, Barchentweber) – tkadlec barchetu (lněná osnova, bavlněný útek); v Kolíně cech od konce 14. stol., spojený s tkalci plátna.
+- id: tkadlec-cichovin
+  cs: tkadlec cíchovin
+  kategorie: remeslo
+  hledat:
+  - \btka(dlec|lc\w*) cíchovin
+  pozn: |-
+    Ziechenweber (Sacktuchweber) – tkadlec hustých lněných látek na cíchy a pytle.
 - id: tkadlec-nostrez
   cs: tkadlec nostrez
   kategorie: remeslo
@@ -2088,6 +2582,13 @@ hesla:
   kategorie: remeslo
   pozn: |-
     Tisserand de draps – tkadlec soukenných látek, v Amiens samostatné řemeslo vedle tkalců plátna.
+- id: tkadlec-vlny
+  cs: tkadlec vlny
+  kategorie: remeslo
+  hledat:
+  - \btka(dlec|lc\w*) vlny
+  pozn: |-
+    Wollenweber (kolínsky wullenwever) – tkadlec vlněného sukna; kolínský cech tkalců vlny (wullenampt) byl největším cechem města a vedl i soukenickou halu.
 - id: tkadlec-vysokeho-stavu
   cs: tkadlec vysokého stavu
   kategorie: remeslo
@@ -2144,6 +2645,13 @@ hesla:
 - id: ucebni-smlouva
   cs: učební smlouva
   kategorie: remeslo
+- id: ucednice
+  cs: učednice
+  kategorie: remeslo
+  hledat:
+  - \bučednic\w*
+  pozn: |-
+    Leirdochter (dochter) – učednice v kolínských ženských cechech (přadleny, hedvábnice).
 - id: ucen
   cs: učeň
   kategorie: remeslo
@@ -2276,6 +2784,13 @@ hesla:
   kategorie: latky
   pozn: |-
     Laine – vlna; v amienských řádech tkalců někdy chybně „laine“ za „lame“ (paprsek), viz poznámky.
+- id: vlnarska-kuchyne
+  cs: vlnařská kuchyně
+  kategorie: remeslo
+  hledat:
+  - \bvlnařsk\w* kuchyn\w*
+  pozn: |-
+    Wollküche – budova kolínského cechu tkalců vlny, kde se vlna prala, máčela a připravovala ke zpracování a kde zasedali cechmistři.
 - id: vlneny-odpad
   cs: vlněný odpad (bourre)
   kategorie: latky
@@ -2314,6 +2829,13 @@ hesla:
 - id: vykroj-prukrcniku
   cs: výkroj průkrčníku
   kategorie: strih
+- id: vymahac
+  cs: vymahač
+  kategorie: remeslo
+  hledat:
+  - \bvymahač\w*
+  pozn: |-
+    Vorderer (lat. requisitor) – úředník bratrstva, který vymáhal poplatky, pokuty a dluhy.
 - id: vyroba-cesel
   cs: výroba česel
   kategorie: remeslo
@@ -2341,6 +2863,13 @@ hesla:
 - id: vysivka
   cs: výšivka
   kategorie: strih
+- id: vysluzily
+  cs: vysloužilý (bratr, mistr)
+  kategorie: remeslo
+  hledat:
+  - \bvysloužil\w*
+  pozn: |-
+    Verdient (verdeynt, lat. deservitus) – bratr nebo mistr, který už odsloužil úřad cechmistra nebo předepsanou službu (hostinu) a tím získal plná práva v bratrstvu; protiklad unverdient.
 - id: vyztuzny-prouzek
   cs: výztužný proužek (droit-fil)
   kategorie: dily
@@ -2416,6 +2945,13 @@ hesla:
 - id: zaves
   cs: závěs (lůžka)
   kategorie: dily
+- id: zavoj
+  cs: závoj (šátek)
+  kategorie: odevy
+  hledat:
+  - \bzávoj\w*
+  pozn: |-
+    Schleier (sleyer) – závoj, šátek na hlavu; Schleierweber = tkalci závojů.
 - id: zbrojni-rukav
   cs: zbrojní rukáv
   kategorie: dily
@@ -2463,6 +2999,13 @@ hesla:
 - id: zlatotepec
   cs: zlatotepec
   kategorie: remeslo
+- id: zlaty
+  cs: zlatý (gulden)
+  kategorie: miry
+  hledat:
+  - \bzlat(ý|ých|ým|é|ého|ými)\b
+  pozn: |-
+    Gulden – zlatá mince; v Kolíně hlavně rýnský (oberländischer, overlensche) zlatý, vedle „těžkých“ zlatých (sware gl.).
 - id: znacka
   cs: značka (zboží)
   kategorie: remeslo

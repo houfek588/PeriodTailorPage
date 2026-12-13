@@ -1,0 +1,61 @@
+id: '106'
+list: '106'
+strana: verso
+sken: 113
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: des weitmoyß ind anderre sachen so voechlich zo halden, dat id den naberen daromb lanx noch unsen herren an der bach ind drenken niet schedelich noch unbequeme sij.
+  cs: borytových vláken {weitmoyß} a jiných věcí chovat tak slušně, aby to sousedům v okolí ani našim pánům na potoce a napajedlech nebylo ke škodě ani k obtíži.
+- typ: odstavec
+  de: |-
+    Darup Cornelis unsen herren antworde, diewijle hei hoerte unser herren meinonge, so weulde hei dainne as ein getruwe burger gehoirsam sin; dan die zijt were ieme zo kurt, mit der verwerijen upzobrechen. Ind badt daromb unse herren, ieme die zijt kirstmissen zo verstrecken bis paischen niestzokomende, want hei sich anders in sime eide niet verwaren kunde; so weulde hei ierst dagis umbsien na eime gelegen huise ind sich schicken, binnen sulcher zijt upzobrechen, ind die verwerije an ein ander ende stellen. So haint unse herren sich darup besprochen ind ieme die zijt vurs. umb siner beden willen verstreckt bis paischen niestzokomende ind ieme bevoilen bij sime eide, binnen derselver zijt dem genoich zo sin in maissen vurs. ind darachter ouch die zijt niet vurder zo vertrecken. Dat hait Cornelis angenomen ind is damit van unsen herren gescheiden.
+  cs: |-
+    Na to Cornelis našim pánům odpověděl, že když slyší mínění našich pánů, chce v tom být poslušný jako věrný měšťan; jenže lhůta je mu příliš krátká na to, aby se s barvírnou {verwerijen} vystěhoval. A prosil proto naše pány, aby mu lhůtu do Vánoc prodloužili do nejbližších Velikonoc, neboť jinak by svou přísahu nemohl dodržet; chce se hned ohlédnout po vhodném domě a zařídit se tak, aby se během té doby vystěhoval a barvírnu umístil jinde. Naši páni se o tom tedy poradili, na jeho prosbu mu výše řečenou lhůtu prodloužili do nejbližších Velikonoc a přikázali mu pod jeho přísahou, aby během této doby učinil zadost výše řečeným způsobem a aby ani potom lhůtu dále neprotahoval. To Cornelis přijal a tak od našich pánů odešel.
+- typ: odstavec
+  de: |-
+    Concordatum anno domini MCCCC septuagesimo octavo die veneris decima tercia mensis novembris referentibus Nicolao de Aquis et Theoderico de Lantzkrone magistris memoriarum.
+  cs: |-
+    Usneseno léta Páně 1478 v pátek třináctého dne měsíce listopadu; referovali Nicolaus de Aquis a Theodericus de Lantzkrone, mistři pamětních knih.[^1]
+- typ: odstavec
+  de: Rmem. III f. 104'.
+  cs: Rmem. III f. 104'.
+- typ: nadpis
+  uroven: 3
+  de: III. 1480 Apr. 28—Mai 31¹. Strassenverunreinigung durch eine Färberei.
+  cs: III. 28. dubna – 31. května 1480¹. Znečišťování ulic barvírnou.
+- typ: odstavec
+  de: |-
+    Zo der sachen Cornelis van Aich ind des uisslaens van der verwerien in sijme huis anme Malsboechellᵃ: 1 genannter Rentmeister, 1 genannter Stimmeister, beide Wegemeister, 6 weitere Herren (davon 2 nachgetragen).
+  cs: |-
+    Ve věci Cornelise van Aich a vylévání z barvírny v jeho domě na Malsboechellᵃ: 1 jmenovaný rentmistr, 1 jmenovaný Stimmeister, oba cestmistři (Wegemeister), 6 dalších pánů (z toho 2 dopsáni dodatečně).[^2]
+- typ: odstavec
+  de: Schick. Verz. f. 109.
+  cs: Schick. Verz. f. 109.
+- typ: nadpis
+  uroven: 2
+  de: 312. 1496 Dez. 21. Von Johan Mertins blaeverver. R.-V. Derselbe darf, ohne zum Amte zu gehören, färben, da er nicht mit Waid färbt.
+  cs: 312. 21. prosince 1496. O Johanu Mertinsovi, modrém barvíři {blaeverver}. Nařízení rady. Jmenovaný smí barvit, aniž by patřil k cechu, protože nebarví borytem {Waid}.[^3]
+- typ: odstavec
+  de: |-
+    As sich irronge ind zweidracht tuschen meisteren ind broederen des blaeverferamptz an eine ind einem uiswendigen manne gnant Johan Mertins van Welden, der sich alsoe binnen der stat Colne mit wijve ind gesinde nedergeslagen hait, alhie zo blijven ind dat verveampt zo oeven, an die ander sijde erhaven haint ind untstanden gewest sint; want die meisteren ind broederen des blaververamptz meinten, der upgenante Johan Mertins sulche sin verveampt, so id weder ir ampt ind iren amptzbrief sin, alhie binnen der stat Colne niet drijven noch sine narunge daemit niet
+  cs: |-
+    Jelikož mezi mistry a bratry cechu modrých barvířů {blaeverferamptz} na jedné straně a cizím mužem jménem Johan Mertins van Welden, který se usadil s ženou a čeledí v městě Kolíně, aby tu zůstal a provozoval barvířské řemeslo {verveampt}, na straně druhé povstaly a vznikly nesváry a rozepře; neboť mistři a bratři cechu modrých barvířů mínili, že výše jmenovaný Johan Mertins nemá takové své barvířské řemeslo, jelikož je proti jejich cechu a jejich cechovní listině {amptzbrief}, zde v městě Kolíně provozovat ani se jím
+- typ: odstavec
+  de: 'a) Vorl.: Masboechell.'
+  cs: 'a) Předloha: Masboechell.'
+- typ: odstavec
+  de: ¹ Nach dem Platze im Buche.
+  cs: ¹ Podle místa [zápisu] v knize.
+poznamky:
+- n: 1
+  text: |-
+    Magistri memoriarum – úředníci rady, kteří vedli pamětní knihy rady (Ratsmemoriale, zkratka Rmem.), do nichž se zapisovala usnesení.
+- n: 2
+  text: |-
+    Zápis ze seznamu komisí rady (Schickungen; Schickungsverzeichnis, zkratka Schick. Verz.), tj. pánů vyslaných k projednání věci. Editor jména neotiskuje, uvádí jen úřady: rentmistři spravovali městské finance, cestmistři (Wegemeister) dohlíželi na ulice a cesty; Stimmeister byl rovněž městský úředník (dohlížitel), jeho působnost zde blíže neurčuji.
+- n: 3
+  text: |-
+    Blaeverver (Blaufärber) – „modrý barvíř“, barvíř, který barvil na modro borytem (Waid); kolínští modří barvíři tvořili samostatný cech. Jak vyplývá z dalšího textu, Mertins barvil jinými barvivy, a proto do cechu patřit nemusel.

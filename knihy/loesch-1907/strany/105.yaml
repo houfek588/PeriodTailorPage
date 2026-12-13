@@ -1,0 +1,54 @@
+id: '105'
+list: '105'
+strana: recto
+sken: 112
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    viam in usum publicum et dederit 5 marcas, quousque gaudere velit illa gracia, quas domini scilicet necesse habent, pro deductione ripe ad civitatem. Et desuper dabit literas dominis. Referente Iohanne Stralen.
+  cs: |-
+    cestě k veřejnému užívání a dá-li 5 marek, a to po celou dobu, kdy bude chtít této milosti užívat; ty totiž páni potřebují na vedení břehu k městu. A o tom vydá pánům listinu. Referoval Iohannes Stralen.[^1]
+- typ: odstavec
+  de: M. Prot. I f. 20'.
+  cs: M. Prot. I f. 20'.
+- typ: nadpis
+  uroven: 2
+  de: 311. 1478—1480. Ratsverordnungen betr. die Verunreinigung der Strassen durch die Färber.
+  cs: 311. 1478–1480. Nařízení rady o znečišťování ulic barvíři {Färber}.
+- typ: nadpis
+  uroven: 3
+  de: I. 1478 Okt. 9. Der Rat untersagt 4 genannten Färbern, ferner den Färbern in der Achterstrasse, Farbstoffe und -reste nämlich Waidfasern (weitmoiss), Waidlauge und Rotelauge (rodelave) auf die Strassen bzw. in einen Graben zu schütten.
+  cs: I. 9. října 1478. Rada zakazuje 4 jmenovaným barvířům a dále barvířům v Achterstrasse vylévat na ulice, popřípadě do příkopu, barviva a jejich zbytky, totiž borytová vlákna (weitmoiss), borytový louh a mořenový louh (rodelave).
+- typ: odstavec
+  de: Gedruckt Stein II S. 565.
+  cs: Otištěno Stein II S. 565.
+- typ: nadpis
+  uroven: 3
+  de: II. 1478 Nov. 13. Van Cornelis van Aicheᵃ. Verwerweit uiszoschuddenᵇ. Der Rat befiehlt dem C. v. Aich, seine Färberei zu verlegen und bewilligt ihm dazu einen Aufschub.
+  cs: II. 13. listopadu 1478. O Cornelisovi van Aicheᵃ. Vylévání barvířského borytu {Verwerweit}ᵇ. Rada nařizuje C. v. Aich, aby přeložil svou barvírnu, a povoluje mu k tomu odklad.
+- typ: odstavec
+  de: |-
+    Also die eirsamen herren rentmeistere mit namen her Peter van Ercklentz ind Johan van Hielden van bevele unser herren v. r. Cornelis van Aiche verwer, anme Malssbuchel wonende, ind anderen verweren uisgesacht haint sulchen verdrach¹, unse herren hievur in diesem selven jare up den nuinden dach octobris up uisschudden des weitmoiß, weitlougen ind roedelaven, damit die straisse, die bach ind drenk anme Heuwmart bestopt ind gehindert wurde, gedain haint, ind registriert is; wilchs verdragis ind uissagens derselve Cornelis niet geacht, dat die rentmeistere unseren herren vurbracht haint: darup Cornelis van weigen unser herren besant ind in die raitzkamer geheischt worden is, da ieme van verdrage ind beveile unsere herren oevermitz den eirsamen hern Goiswin van Strailen burgermeister uisgesacht ind bi sime eide bevoilen is, dem verdrage genoich zo sin.
+  cs: |-
+    Jelikož ctihodní páni rentmistři {rentmeistere}, jmenovitě pan Peter van Ercklentz a Johan van Hielden, z rozkazu našich pánů z rady oznámili Cornelisovi van Aiche, barvíři {verwer} bydlícímu na Malssbuchel, a jiným barvířům takové usnesení¹, jaké naši páni předtím v tomtéž roce devátého dne října učinili o vylévání borytových vláken {weitmoiß}, borytového louhu {weitlougen} a mořenového louhu {roedelaven}, jimiž byly ucpávány a zatarasovány ulice, potok a napajedlo na Senném trhu (anme Heuwmart), a jak je zapsáno; a jelikož tentýž Cornelis toto usnesení a oznámení nedbal, což rentmistři přednesli našim pánům: byl proto Cornelis jménem našich pánů obeslán a povolán do radní síně, kde mu z usnesení a rozkazu našich pánů skrze ctihodného pana Goiswina van Strailen, purkmistra {burgermeister}, bylo oznámeno a pod jeho přísahou přikázáno, aby usnesení učinil zadost.
+- typ: odstavec
+  de: |-
+    Ind as hei darup begert ind gebeten hait unse herren, ieme gelich anderen zo gunnen, die louge ind lave uiszoschudden, dat weitmoiß weulde hei binnen's huiss behalden ind van dannen enwech doin voeren, updat hei sin huis, dat hei coestlichen gegoulden ind gebuwet hedde, ind sine naronge niet en doerft verwerpen: darup haint unse herren sich besprochen ind betracht, dat id niet bequeme sij, an der gegenheit in der stat der verwerijen zo gebruichen, ind haint ieme darup durch den burgermeister vurs. doin sagen, tuschen dit ind kirstmissen niestzokomende sine verwerije uis dem huise an ein ander ende darzo bequeme zo voegen ind zo bestellen, ind sich ouch binner derselver zijt mit uisschudden
+  cs: |-
+    A když on nato žádal a prosil naše pány, aby mu stejně jako jiným dopřáli vylévat [borytový] louh {louge} a [mořenový] louh {lave}, borytová vlákna že chce ponechat v domě a odtamtud je dát odvézt, aby nemusel opustit svůj dům, který draze koupil a vystavěl, ani svou živnost: nato se naši páni poradili a uvážili, že není vhodné provozovat barvířství {verwerijen} v té části města, a dali mu skrze výše řečeného purkmistra oznámit, aby mezi nynějškem a nejbližšími Vánoci přenesl a zřídil svou barvírnu z domu na jiné místo, které je k tomu vhodné, a aby se také během téže doby s vyléváním
+- typ: odstavec
+  de: a) Die Überschrift von anderer, gleichzeitiger Hand.
+  cs: a) Nadpis je psán jinou, současnou rukou.
+- typ: odstavec
+  de: b) Zusatz von dritter Hand 16. Jahrhd.
+  cs: b) Dodatek třetí rukou ze 16. století.
+- typ: odstavec
+  de: ¹ S. I.
+  cs: ¹ Viz I.
+poznamky:
+- n: 1
+  text: |-
+    Konec zápisu č. 310 (začátek na s. 104). Smysl věty „quas domini scilicet necesse habent, pro deductione ripe ad civitatem“ není zcela jasný: 5 marek měl barvíř zřejmě dát na stavbu či úpravu břehu (ripa – patrně rýnské nábřeží) směrem k městu; překlad je doslovný.

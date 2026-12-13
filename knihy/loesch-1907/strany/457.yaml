@@ -1,0 +1,53 @@
+id: '457'
+list: '457'
+strana: recto
+sken: 464
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Tuchscherer (Schorren).
+  cs: Postřihači sukna (Tuchscherer, Schorren).
+- typ: nadpis
+  uroven: 2
+  de: 701. 1445 Nov. 15. Der Rat lehnt es ab, den Tuchscherern zu gestatten, in der Kaufhalle für kölnisches Tuch Maklerdienste zu thunᵃ¹.
+  cs: 701. 15. listopadu 1445. Rada odmítá dovolit postřihačům sukna {Tuchscherern}, aby v tržní hale pro kolínské sukno vykonávali službu dohodcůᵃ¹.
+- typ: odstavec
+  de: |-
+    Up sulche schrift, dat wollenampte gemeinlichen an unse herren gedain hait, dainne sij begerden, dat men den schoerren gonnen weulde, dat sij bij den keufen irre doich, die sij schoeren, sijn seulden etc., haint unse herren verdragen: Nadem unse herren nu nelingen oevermitz irre geschickder frunde anbrengen ind verramongen vur verdragen haint, dat zwene stricher ind underkeufer, da vur ein was, up den hallen sijn ind die keufe verwaren soilen, mallich, de irre gesinnet, gevolgich zo sijn umb einen gewoenlichen loen, so willen unse herren in dat gesetze ind verdrach niet gedragen, sonder die vestlichen gehalden haven.
+  cs: |-
+    Na písemné podání, které cech tkalců vlny {wollenampte} společně předložil našim pánům a v němž žádali, aby se postřihačům {schoerren} dovolilo být přítomni při prodeji sukna {doich}, které postřihují atd., se naši páni usnesli takto: Protože naši páni teprve nedávno na přednesení a návrh svých vyslaných přátel dříve ustanovili, že na halách mají být dva měřiči {stricher} a dohodci {underkeufer}, kde dříve byl jeden, a mají dohlížet na prodeje a být k službám každému, kdo o ně požádá, za obvyklou mzdu, nechtějí naši páni do tohoto ustanovení a usnesení zasahovat[^1], nýbrž chtějí, aby bylo pevně dodržováno.
+- typ: odstavec
+  de: Concordatum die lune post Martini anno XLV.
+  cs: Usneseno v pondělí po svátku sv. Martina roku [14]45.
+- typ: odstavec
+  de: Rmem. II f. 28.
+  cs: Rmem. II f. 28.
+- typ: nadpis
+  uroven: 2
+  de: 702. 1453 März 5. Franckfort ex parte Lambrechtz van Wijner doichscherre. Köln bittet, ihn auf der dortigen Messe als Tuchmakler zuzulassen, da er berufsmässiger Makler und gelernter Tuchscherer sei.
+  cs: 702. 5. března 1453. [Do] Frankfurtu ve prospěch Lambrechta van Wijner, postřihače sukna. Kolín žádá, aby byl na tamějším veletrhu připuštěn jako dohodce se suknem, neboť je dohodcem z povolání a vyučeným postřihačem sukna.
+- typ: odstavec
+  de: |-
+    Unse fruntliche groisse etc. Eirsame etc. Uns hait zo kennen gegeven Lambrecht van Wijner unse burger, dat he jairs in den missen sijne naronge mit dem underkoufe van dem gewande binnen urre stat zo soechen pliet ind verstae, dat ure eirsamheit vortan nieman zo dem underkoufe zolaissen wille, he en sij der sachen, daran dat treffe, verstendich. Ind want dan derselve Lambrecht bij uns ein underkeufer geweist is ind dat schorreampt eine zijt van jairen binnen unser stat in meisterswijse gedreven ind sich damit noch, as wir verneimen, ernertᵇ, so begeren wir fruntlichen van uch, den vurg. Lambrecht binnen urre stat, of id uch geleftᶜ, zo dem underkoufe des gewantz, ind des sijne naronge zo haven, zozolaissen, as wir des ind alles guden genzlichen zogetruwen urre eirsamheit, die unse herregot etc. Geschreven 5 marcii anno LIII.
+  cs: |-
+    Náš přátelský pozdrav atd. Ctihodní atd. Náš měšťan Lambrecht van Wijner nám dal na vědomí, že se každoročně o veletrzích {missen} ve vašem městě obvykle živí zprostředkováním prodeje {underkoufe} sukna {gewande}, a slyší, že vaše ctihodnost nechce napříště k dohodcovství připustit nikoho, kdo by se nevyznal ve věcech, jichž se to týká. A protože tentýž Lambrecht byl u nás dohodcem a řadu let provozoval v našem městě jako mistr řemeslo postřihačů {schorreampt} a, jak slyšíme, se jím dosud živíᵇ, přátelsky vás žádáme, abyste výše řečeného Lambrechta ve svém městě, bude-li vám liboᶜ, připustili ke zprostředkování prodeje sukna, aby z toho měl svou obživu, jak to i vše dobré od vaší ctihodnosti plně očekáváme; Pán Bůh [vás opatruj] atd. Psáno 5. března roku [14]53.
+- typ: odstavec
+  de: Brb. XXI f. 121.
+  cs: Brb. XXI f. 121.
+- typ: odstavec
+  de: 'a) Überschrift: Van den schoerren, asvel die Coeltze halle antrift.'
+  cs: 'a) Nadpis: Van den schoerren, asvel die Coeltze halle antrift [O postřihačích, pokud jde o kolínskou halu].'
+- typ: odstavec
+  de: 'b) Hier folgt durchstrichen: ind des, as wir hoeren, verstendich sijn sall.'
+  cs: 'b) Zde následuje škrtnuto: ind des, as wir hoeren, verstendich sijn sall [a jak slyšíme, má se v tom vyznat].'
+- typ: odstavec
+  de: 'c) Die Worte: of id uch geleft sind am Rande nachgetragen.'
+  cs: 'c) Slova of id uch geleft [bude-li vám libo] jsou doplněna na okraji.'
+- typ: odstavec
+  de: ¹ Vgl. nn. 418 und 419. Letztere Verordnung giebt den Tuchscherern den Maklerdienst wieder frei, anscheinend für beide Tuchhallen.
+  cs: ¹ Srov. č. 418 a 419. Druhé z těchto nařízení postřihačům sukna službu dohodců opět povoluje, zřejmě pro obě sukenné haly.
+poznamky:
+- n: 1
+  text: 'Kolínské „in dat gesetze ind verdrach niet gedragen“ doslova „nechtějí do ustanovení a usnesení [nic] vnášet“, tj. nehodlají je měnit ani z něj povolovat výjimku. Stricher (Streicher) byl přísežný úředník na sukenné hale, který sukno přeměřoval loktem a zároveň zprostředkoval prodej; underkeufer = dohodce (sensál, makléř).'

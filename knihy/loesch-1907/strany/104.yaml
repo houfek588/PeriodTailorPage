@@ -1,0 +1,65 @@
+id: '104'
+list: '104'
+strana: verso
+sken: 111
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Färber.
+  cs: Barvíři (Färber).[^1]
+- typ: nadpis
+  uroven: 2
+  de: 309. 1452 Dez. 20—1453 Jan. 5¹. Verwer. Der Rat ändert trotz Widerstrebens des Amtes den Amtsbrief dahin ab, dass ein Färber, der die Witwe eines Bruders heiratet, das Amt, auch ohne ausgelernt zu haben, erlangtᵃ².
+  cs: 309. 20. prosince 1452 – 5. ledna 1453¹. Barvíři {Verwer}. Rada navzdory odporu cechu mění cechovní listinu {Amtsbrief} v tom smyslu, že barvíř, který se ožení s vdovou po některém z bratří, získá cech, i když se nevyučilᵃ².
+- typ: odstavec
+  de: |-
+    As die broeder ind meistere des verweamptz bescheiden geweist is mit irme amptzbrieve, umb ein punte darin zo lengen, darumb unse herren clage gehoirt ind ire verdrach gedain haint, indᵇ si niet komen sijnt, so is nu geslossen, dat punte hinzosetzen, updat dar niet in en valle, ind is dit:
+  cs: |-
+    Jelikož bratři {broeder} a mistři cechu barvířů {verweamptz} byli obesláni se svou cechovní listinou, aby se do ní doplnil jeden článek, kvůli čemuž naši páni vyslechli stížnost a učinili své usnesení, a oniᵇ nepřišli, bylo nyní uzavřeno ten článek připsat, aby o tom nevznikl spor, a zní takto:[^2]
+- typ: odstavec
+  de: |-
+    Were sache, dat einich meister of broeder avegienge ind sijne nagelaissen wedewe dan einen anderen man neme an dem ampte, hedde der dan sijnre lerejaire niet alre uisgelernt, so mach he doch dat ampte oeven ind hantieren, gelijch der vurman gedain hedde, indem he sijn amptzgelt ind reicht darvur gijft, as sich da na luide des briefs, den dat ampt hait, geburt. Referentibus Goebel Paffendorp et Iohanne Koelgin.
+  cs: |-
+    Kdyby se stalo, že by některý mistr nebo bratr zemřel a jeho pozůstalá vdova si pak v cechu vzala jiného muže, a ten by ještě nebyl vyučen ve všech svých učebních letech {lerejaire}, smí přesto řemeslo provozovat a vykonávat, jako to činil předchozí muž, jestliže za to dá svůj cechovní poplatek {amptzgelt} a poplatky {reicht}, jak se to podle znění listiny, kterou cech má, sluší. Referovali Goebel Paffendorp a Iohannes Koelgin.
+- typ: odstavec
+  de: M. Prot. I f. 6'.
+  cs: M. Prot. I f. 6'.
+- typ: nadpis
+  uroven: 2
+  de: 310. 1456 Juli 30. Der Rat erlaubt einem Färber, ein Gewässer zu seinem Hause zu leitenᶜ.
+  cs: 310. 30. července 1456. Rada dovoluje jednomu barvíři svést vodu ke svému domuᶜ.
+- typ: odstavec
+  de: Anno LVIᵈ die 30 iulii conclusum.
+  cs: Usneseno roku [14]56ᵈ dne 30. července.
+- typ: odstavec
+  de: |-
+    Tinctor inhabitans domum zu dem Lintworm iuxta s. Georgium petiit, quod posset aquam ibidem congregatam deducere ad domum suam pro dicto officio suo. Cui id graciose concessum fuit usque ad revocationem dominorum, dummodo per hoc non impediat
+  cs: |-
+    Barvíř {tinctor}, který obývá dům U draka (zu dem Lintworm) u sv. Jiří, žádal, aby směl vodu, která se tam shromažďuje, svést ke svému domu pro řečené své řemeslo. To mu bylo milostivě povoleno až do odvolání pánů, pokud tím nebude bránit
+- typ: odstavec
+  de: 'a) Am Rande: Non lege.'
+  cs: 'a) Na okraji: Non lege. [Nečti.]'
+- typ: odstavec
+  de: b) Die Worte von „ind“ bis „so is“ sind hineinkorrigiert für „ind haint darumb“.
+  cs: b) Slova od „ind“ po „so is“ jsou vepsána opravou místo „ind haint darumb“.
+- typ: odstavec
+  de: 'c) Am Rande: De domo Lyntworm.'
+  cs: 'c) Na okraji: De domo Lyntworm. [O domě U draka.]'
+- typ: odstavec
+  de: d) Im Texte steht eodem. Die Jahreszahl ist der letzten voll datierten Eintragung entnommen.
+  cs: d) V textu stojí eodem [téhož roku]. Letopočet je převzat z posledního úplně datovaného zápisu.
+- typ: odstavec
+  de: ¹ Datiert nach dem Platze in der Vorlage.
+  cs: ¹ Datováno podle místa [zápisu] v předloze.
+- typ: odstavec
+  de: ² Vgl. n. 535 § 1 und n. 20 § 1.
+  cs: ² Srov. č. 535 § 1 a č. 20 § 1.
+poznamky:
+- n: 1
+  text: |-
+    Horní část strany je konec předchozího oddílu (soustružníci, Drechsler; zápis z roku 1500); do edice nepatří.
+- n: 2
+  text: |-
+    „Bescheiden geweist is mit irme amptzbrieve“ – byli (radou) předvoláni i se svou cechovní listinou; „ein punte darin zo lengen“ – doplnit do ní jeden článek. Obrat „updat dar niet in en valle“ (doslova „aby do toho nic nepadlo“) překládám volně jako „aby o tom nevznikl spor“; čtení i výklad nejsou jisté.

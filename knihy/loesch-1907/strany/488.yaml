@@ -1,0 +1,66 @@
+id: '488'
+list: '488'
+strana: verso
+sken: 495
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    litteris apposui. Nos vero . . Richolphus de Stotzheym . . Iohannes Bachstraisse . . Iohannes de Gotzekirchen et . . Henricus de Stamheym fideiussores predicti omnia et singula premissa vera esse et nos ad ea, sicut dicta sunt, obligasse recognoscimus sub nostris sigillis in testimonium presentibus appensis. Datum anno domini MCCC septuagesimo crastino nativitatis b. Marie virginis gloriose.
+  cs: |-
+    k této listině připojil. My pak, Richolphus ze Stotzheymu, Johannes Bachstraisse, Johannes z Gotzekirchenu a Henricus ze Stamheymu, výše řečení ručitelé {fideiussores}, vyznáváme pod svými pečetěmi, přivěšenými na svědectví k této listině, že vše výše řečené je pravdivé a že jsme se k tomu zavázali, jak bylo řečeno. Dáno léta Páně 1370 nazítří po Narození blahoslavené slavné Panny Marie.
+- typ: odstavec
+  de: H. U. A. n. 2631. Urschr. Pgm. Die 5 Siegel sind ziemlich gut erhalten. Das des jüngeren Stotzheim zeigt ein durch ein Kreuz in vier Teile geteiltes Feld, das des älteren Stotzheim ein ebensolches grösseres Feld, das des Bachstrasse zeigt 3 Erhöhungen, vielleicht Köpfe, das des Gotzenkirchen einen gegitterten Querbalken und links oben anscheinend ein Tier, das des Stamheim, einen Stamm mit schrägen Seitenästen.
+  cs: H. U. A. n. 2631. Originál, pergamen. Všech 5 pečetí je dost dobře zachováno. Pečeť mladšího Stotzheima ukazuje pole rozdělené křížem na čtyři díly, pečeť staršího Stotzheima stejné, jen větší pole, pečeť Bachstrasseho ukazuje 3 vyvýšeniny, snad hlavy, pečeť Gotzenkirchena mřežované břevno a vlevo nahoře zřejmě zvíře, pečeť Stamheima kmen se šikmými postranními větvemi.
+- typ: nadpis
+  uroven: 2
+  de: 740. Ende 1371. Der Rat hebt nach der Niederwerfung des Weberaufstandes die Wollenweberzunft und die Walker-(Foller)zunft auf¹.
+  cs: 740. Konec roku 1371. Rada po potlačení povstání tkalců ruší cech tkalců vlny a cech valchářů (Foller)¹.
+- typ: odstavec
+  de: Die einschlägigen Quellenstellen sind zitiert Lau S. 139 f. Lau hält die fullones (Walker) irrtümlich für Gerber.
+  cs: Příslušná místa pramenů cituje Lau S. 139 f. Lau mylně pokládá fullones (valcháře) za koželuhy.
+- typ: nadpis
+  uroven: 2
+  de: '741. 1372 Febr. 22. Eid der Ratsherrn von den Einkünften: Die Zahl der Webstühle der Wollenweber wird auf ewige Zeiten auf 200² beschränkt³.'
+  cs: '741. 22. února 1372. Přísaha radních o městských důchodech: počet tkalcovských stavů tkalců vlny se navěky omezuje na 200² ³.'
+- typ: odstavec
+  de: Gedruckt Stein I S. 89 als n. 28 III § 11.
+  cs: Otištěno Stein I S. 89 jako n. 28 III § 11.
+- typ: nadpis
+  uroven: 2
+  de: 742. Bald nach 1388⁴. Ordnung der Wollküche (zugleich Kaufhaus für Wolle).
+  cs: 742. Brzy po roce 1388⁴. Řád vlnařské kuchyně {Wollküche} (zároveň prodejního domu pro vlnu)[^1].
+- typ: odstavec
+  de: Gedruckt Stein II SS. 52—53 als n. 51 V.
+  cs: Otištěno Stein II SS. 52–53 jako n. 51 V.
+- typ: nadpis
+  uroven: 2
+  de: 743. 1391. Mehrere Grundherrschaften bei Köln vereinbaren eine die Schafzucht beschränkende Ordnung.
+  cs: 743. 1391. Několik vrchnostenských panství u Kolína se dohodne na řádu omezujícím chov ovcí.
+- typ: odstavec
+  de: Gedruckt Mone, Zeitschr. f. d. Gesch. d. Oberrheins IX S. 175.
+  cs: Otištěno Mone, Zeitschr. f. d. Gesch. d. Oberrheins IX S. 175.
+- typ: nadpis
+  uroven: 2
+  de: 744. 1398 Okt. 31. Meister und Brüder des Wollenamtes fassen Beschlüsse über verschiedene Gegenstände.
+  cs: 744. 31. října 1398. Mistři a bratři cechu tkalců vlny se usnášejí o různých věcech.
+- typ: odstavec
+  de: In goitz namen amen!
+  cs: Ve jménu Páně, amen!
+- typ: odstavec
+  de: ¹ Über die 1372 eingeführte Accise vom Kölnischen Tuch und die Gebühr von der Aufstellung der Wollen- und Tirteiwebstühle vgl. Knipping I SS. LXIV und LXVII.
+  cs: ¹ O akcíze z kolínského sukna zavedené roku 1372 a o poplatku za postavení vlnařských stavů a stavů na tiretu srov. Knipping I SS. LXIV a LXVII.
+- typ: odstavec
+  de: ² Ob die Tirteiwebstühle inbegriffen sind, muss man mit Knipping als fraglich ansehen.
+  cs: ² Zda jsou v tom zahrnuty i stavy na tiretu, je třeba s Knippingem pokládat za sporné.
+- typ: odstavec
+  de: ³ In dem Eidbuch von 1382 (erneuert 1395 und 1396) ist die Höchstzahl auf 300 festgesetzt. S. Stein I SS. 126, 160 und 183. Wahrscheinlich ist die Vermehrung schon im Jahre 1378 erfolgt und die Namenliste n. 111 A mit ihr in Verbindung zu bringen.
+  cs: ³ V knize přísah z roku 1382 (obnovené 1395 a 1396) je nejvyšší počet stanoven na 300. Viz Stein I SS. 126, 160 a 183. Ke zvýšení došlo pravděpodobně už roku 1378 a souvisí s ním nejspíš jmenný seznam č. 111 A.
+- typ: odstavec
+  de: ⁴ Die Erwähnung des 1388 eröffneten Kaufhauses auf dem Malzbüchel (Lau S. 312) ermöglicht für die Handschriften A und C die genauere Datierung. Die Ordnung selbst kann freilich älter sein.
+  cs: ⁴ Zmínka o prodejním domě na Malzbüchelu, otevřeném roku 1388 (Lau S. 312), umožňuje přesněji datovat rukopisy A a C. Sám řád ovšem může být starší.
+poznamky:
+- n: 1
+  text: 'Wollküche („vlnařská kuchyně“) byla kolínská městská budova, v níž se vlna vážila a prodávala (editor ji označuje i za prodejní dům pro vlnu); název snad souvisí s praním či vyvářením vlny, to však z textu jisté není.'

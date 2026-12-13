@@ -1,0 +1,110 @@
+id: '235'
+list: '235'
+strana: recto
+sken: 261
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    richen, und was zu boessen und zu straifen is in sachen ir ampt anzutreffen, das zu boessen und zu straifen, als sich das erberlich geburt und van alders hercomen ist, nymans zu lieve und zu leide und des nyman zu oversehen, und solche boessen sullent vallen, as sy van alders gefallen synt.
+  cs: |-
+    bohaté; a co je třeba pokutovat a trestat ve věcech týkajících se jejich cechu {ampt}, to [mají] pokutovat a trestat, jak se počestně sluší a jak je odedávna zvykem, nikomu k lásce ani ke škodě, a nikomu nic z toho neprominout; a takové pokuty {boessen} mají připadat tak, jak odedávna připadaly.
+- typ: odstavec
+  de: |-
+    Item dieser ytzgenant artikel ist verandert also daß die weber nu hynvort zwene nu meister alle jair kesen sullen die auch ire eyde vur dem rade doin sullen. Actum sabbato post Letare anno etc. XC quinto, more treverensiᵃ.
+  cs: |-
+    Dále: tento právě jmenovaný článek byl změněn tak, že tkalci {weber} mají nyní napříště volit každý rok dva nové mistry {meister}, kteří mají také skládat přísahu {eyde} před radou. Jednáno v sobotu po neděli Laetare léta atd. [14]95, podle trevírského stylu.ᵃ
+- typ: odstavec
+  de: |-
+    Auch sal keyn wever bynnen Covelentz keyn doech doin verven, die vier meister des amptz zu der zyt haben dat gesehen, abe dat doich ufrechtich gut und wert sy zu verven, und sullent erberlich und ufrechtich doin eym as dem anderen ane allen ufsatzt und argelist ader yemans zu lebe oder zu leide, zu nyde oder zu hasse, unde were sache, das eynre oder zwene van den meisteren zu ziden nyt inheyms weren oder sus van krenkten oder anders umb redelich sachen nyt dar by komen mochten, in des oder der stat mogent die anderen van den meisteren zu ziden, die dan da by sin mogent, anderen eynen oder zwene van den nesten meisteren, die dan das neste vergangen jare meistere geweest waren, alles ungeverlich, zu in nemen, sulch doich in vurgeschribener maissen zu besehen.
+  cs: |-
+    Také nemá žádný tkadlec {wever} v Koblenci dát barvit {verven} žádné sukno {doech}, dokud čtyři mistři cechu toho času neprohlédnou, zda je to sukno poctivě dobré a hodné barvení; a [mistři] mají jednat počestně a poctivě s jedním jako s druhým, bez jakéhokoli úskoku a zlé lsti, nikomu k lásce ani ke škodě, ze závisti ani z nenávisti. A kdyby se stalo, že by jeden nebo dva z mistrů toho času nebyli doma nebo by jinak pro nemoc či z jiných řádných důvodů nemohli být přítomni, mohou ostatní z mistrů toho času, kteří přítomni být mohou, místo něho nebo místo nich přibrat k sobě jednoho nebo dva jiné z nejbližších mistrů, kteří byli mistry v právě uplynulém roce, vše bez lsti, aby takové sukno výše psaným způsobem prohlédli.
+- typ: odstavec
+  de: |-
+    Item zu dem ersten, so wer dat hantwerk gelden wilt, der sal eyn eekint syn.
+  cs: |-
+    Dále předně: kdo si chce koupit {gelden} řemeslo,[^1] má být manželského původu {eekint}.
+- typ: odstavec
+  de: |-
+    Item wer nit zunftich ist und dat hantwerk driven wilt, derᵇ sal iß gelden und sal synen vollen harnisch han.
+  cs: |-
+    Dále kdo není členem cechu {zunftich} a chce provozovat řemeslo, máᵇ si je koupit a mít svou plnou zbroj {harnisch}.[^2]
+- typ: odstavec
+  de: |-
+    Item eyn yeclicher sal zu der clocken und zu dem gebode komen unde gehoyrsam syn mit synen hosen.
+  cs: |-
+    Dále každý má přijít, když zvoní zvon a když je svoláno shromáždění {gebode}, a být poslušný se svými nohavicemi {hosen}.[^3]
+- typ: odstavec
+  de: |-
+    Item so wanne wir eyn gebot han oder by eyn syn, so sal nyman den anderen logen straifen noch vrevelich overgeven.
+  cs: |-
+    Dále kdykoli máme shromáždění nebo jsme pohromadě, nemá nikdo druhého nařknout ze lži ani ho zpupně urážet.
+- typ: odstavec
+  de: |-
+    Item so wer gewant machen wilt, der sal gelden und machen, das kaufmans gut ist, und sal nyt flocken noch snytzelen zu doiche machen anders dan zu decklochen und slagedoicheren.
+  cs: |-
+    Dále kdo chce vyrábět sukno {gewant}, má nakupovat a vyrábět to, co je kupeckým zbožím {kaufmans gut}, a nemá zpracovávat na sukno vlněný odpad {flocken} ani odstřižky {snytzelen}, leda na přikrývky {decklochen} a slagedoicher.[^4]
+- typ: odstavec
+  de: |-
+    Item sal man alle doicher, die zu Covelentz gemacht werdent unde kaufmans gut synt, segelen und blyen mit der stede wapen und des amptz segel.
+  cs: |-
+    Dále se mají všechna sukna, která se v Koblenci vyrábějí a jsou kupeckým zbožím, zapečetit a zaplombovat {blyen} městským znakem a pečetí {segel} cechu.
+- typ: odstavec
+  de: |-
+    Item nyeman sal eme selbs wolle slain in syme huse.
+  cs: |-
+    Dále si nikdo nemá sám ve svém domě tlouci vlnu {wolle slain}.[^5]
+- typ: odstavec
+  de: |-
+    Item ensal nyemans gesmeltzt garn und gesmeltzte wolle gelden, yd in sy dan veyle uf dem gemeynen vryen marte.
+  cs: |-
+    Dále nikdo nemá kupovat namaštěnou přízi {gesmeltzt garn} a namaštěnou vlnu, leda by byly na prodej na obecném svobodném trhu.[^6]
+- typ: odstavec
+  de: |-
+    Item nyemans sal doich machen den kemmerssen.
+  cs: |-
+    Dále nikdo nemá vyrábět sukno pro česačky vlny {kemmerssen}.[^7]
+- typ: odstavec
+  de: |-
+    Item nyemans sal dem anderen syne knechte oder gedingede kemmersen ab spannen.
+  cs: |-
+    Dále nikdo nemá druhému přetahovat {ab spannen} jeho tovaryše {knechte} ani najaté česačky.
+- typ: odstavec
+  de: |-
+    Item nyemans sal drome gelden, die er zu doich machen wilt.
+  cs: |-
+    Dále nikdo nemá kupovat zbytky osnovy {drome}, které chce zpracovat na sukno.[^8]
+- typ: odstavec
+  de: |-
+    Item eyns meisters wiff sal keine fremden kammen.
+  cs: |-
+    Dále mistrova žena nemá česat [vlnu] pro cizí.
+- typ: odstavec
+  de: |-
+    a) Von späterer Hand am unteren Rande hinzugefügt.
+  cs: |-
+    a) Připsáno pozdější rukou na dolním okraji.
+- typ: odstavec
+  de: |-
+    b) der — gelden von anderer Hand am Rande.
+  cs: |-
+    b) Slova der – gelden [má si je koupit] jsou připsána jinou rukou na okraji.
+poznamky:
+- n: 1
+  text: '„gelden“ znamená v porýnské (ripuárské) němčině „koupit“ (tak i v kolínských řádech), jinde také „zaplatit“. „Koupit si řemeslo“ = získat za poplatek právo provozovat řemeslo v cechu.'
+- n: 2
+  text: 'Plná zbroj („voller harnisch“) – mistr musel být vyzbrojen pro městskou obranu; tutéž podmínku klade i řád kloboučníků ([[239|s. 239]]).'
+- n: 3
+  text: 'Smysl slov „mit synen hosen“ (se svými nohavicemi) je nejasný. Snad se myslí, že má přijít řádně oblečen, nebo jde o chybu zápisu (např. za „boessen“ – být poslušen i co do pokut). Překládáno doslova.'
+- n: 4
+  text: '„slagedoicher“ – nejasný druh hrubé látky (snad „Schlagtuch“, plachta, pokrývka); ponecháno v původní podobě. Přikrývky (decklochen) se tkaly z méně hodnotné suroviny.'
+- n: 5
+  text: 'Tlučení (rozvolňování) vlny pruty před mykáním a předením bylo zvláštní prací (Wollschläger); tkadlec je nesměl provádět doma sám.'
+- n: 6
+  text: 'Vlna se před mykáním a předením mastila tukem nebo olejem (schmälzen). Zákaz nakupovat již rozpracovanou, namaštěnou vlnu a přízi mimo veřejný trh mířil zřejmě proti obchodu s odcizeným materiálem.'
+- n: 7
+  text: '„kemmersse“ = žena česající vlnu (Kämmerin). Smysl zákazu snad ten, že tkadlec nemá pracovat na zakázku česaček, které by tak obcházely cech.'
+- n: 8
+  text: '„drome“ (Trumm, Drahm) = konce osnovních nití, které zůstanou na stavu po dotkání kusu.'

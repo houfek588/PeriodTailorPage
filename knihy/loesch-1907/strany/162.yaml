@@ -1,0 +1,53 @@
+id: '162'
+list: '162'
+strana: verso
+sken: 169
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    diewilche vier rader ouch durch bequeme lude, die darzo schicklich, fuechlich ind zemlich weren, na aldem herkomen ind gewonden und mit geinen perden bi daige ader bij nacht, as sulchs eine wile zijtz her gehalden geweist is, gedrieven ind gearbeit sullen werden.
+  cs: |-
+    kterážto čtyři kola {rader} mají být také poháněna a provozována vhodnými lidmi, kteří by k tomu byli způsobilí, schopní a slušní, podle starého obyčeje a zvyklosti, a nikoli koňmi, ani ve dne, ani v noci, jak se to již nějakou dobu dělalo.
+- typ: odstavec
+  de: Lohntaxe für d. Zwirner.
+  cs: Mzdový sazebník pro skače.
+- typ: odstavec
+  de: |-
+    Item dat men den zwerneren van eime virdel Pruyssch garns zo zwirnen neit me geven sall dan 21 (s.)ᵃ coelz paiementz in zide der bezalongen binnen der stat Coelne genge ind geve; item van einem vierdel Osenbrugs garns 8 alb. desselven paiementz ind van eime vierdel gemeins garns 6 alb. des vurs. paiementz, allet in zijde der bezalongen gemeinlichen loufende. Doch of sache were, sich datselve paiement nu of hernamails veranderde, steigerde of afsloege, wie sulchs ouch zoqueme, dat unse herren v. r. asdan allezijt macht und gewalt haven mogen, den vurg. loin zo meiren, zo minneren ader na gelegenheit zo messigen, we in sulchs van noeden beduchte.
+  cs: |-
+    Item aby se skačům {zwerneren} za skaní čtvrtce {virdel} pruské příze nedávalo víc než 21 (šilinků)ᵃ v kolínském platidle {paiementz}, které je v době placení v městě Kolíně běžné a platné; item za čtvrtec osnabrücké příze 8 bílých peníků {alb.} v témže platidle a za čtvrtec obyčejné příze 6 bílých peníků ve výše řečeném platidle, vše v tom, které v době placení obecně obíhá. Kdyby se však stalo, že by se totéž platidlo nyní nebo později změnilo, stouplo nebo kleslo, ať by k tomu došlo jakkoli, mají naši páni z rady pak vždy mít moc a právo výše řečenou mzdu zvýšit, snížit nebo podle okolností upravit, jak by se jim to zdálo potřebné.[^1]
+- typ: odstavec
+  de: Androhung von Strafen.
+  cs: Pohrůžka tresty.
+- typ: odstavec
+  de: |-
+    Ind of't sache were, iemant van den zwirneren, de itzont daan wern of namails daan quemen, sich dain anders heilte, dan we vurs. steit, oder dat ouch einich van denselven zwirneren van einichen burgeren, burgersen of ingesessen, die des zweirns zo doin hetten, mit einicher vursprachen, listen of behendicheit me van iederem feirdel heische, forderde ader untfeinge, we ader in wilchererlei weisen sulchs ouch geschege ader zogeinge, der sall doch, somenchwerf hie dainne overtreden befonden wurde, zo boissen geven 100 m. coelz paiementz half unsen herren v. r., und de ander halfschijt dem gemeinen ampte und zo nutz ind profite desselven amptz zozofugen. Desgelichen of emantz van burgeren, burgersen of ingesessen sich dainne untgeinge ind den zweirneren darentboeven heimlich ader offenbair iet me zosechte ader boede zo geven, dat der ouch sulchen vurg. boisse geven, uisrichten und bezalen sulde, (we) vur danaif geschreven steit.
+  cs: |-
+    A kdyby se stalo, že by se někdo ze skačů, kteří tam nyní jsou nebo později přijdou, choval jinak, než je výše řečeno, nebo že by také některý z týchž skačů od některých měšťanů, měšťanek nebo obyvatel, kteří by potřebovali dát něco skát, nějakou výmluvou, lstí nebo úskokem žádal, požadoval nebo přijal za každý čtvrtec víc, ať by se to stalo nebo dělo jakkoli a jakýmkoli způsobem, ten má, kolikrát by byl shledán, že se v tom provinil, zaplatit pokutou {boissen} 100 marek {m.} kolínského platidla, polovinu našim pánům z rady a druhou polovinu odvést celému cechu k užitku a prospěchu téhož cechu. Stejně tak kdyby se někdo z měšťanů, měšťanek nebo obyvatel v tom provinil a skačům nad to tajně nebo veřejně něco víc slíbil nebo nabídl dát, ten má také zaplatit, odvést a splatit takovou výše řečenou pokutu, (jak) je o tom výše psáno.
+- typ: odstavec
+  de: Aufsichtsbeamte
+  cs: Dozorčí úředníci
+- typ: odstavec
+  de: |-
+    Ind umbdat ein flisliche upsicht und erfaronge daeinne geschein mochte, daebij de dinge nae vurberortem verdrage unverbruchlich gehalden wurden, so haint unse herren v. r. danaf den meisteren des garnmechersamptz, van unsen herren v. r. darzo jeirlichs gekoren werdent, mitsampt den meisteren des amptz, darzo van demselven ampte gesatztᵇ worden sint ader werden sullent, ernstlich und da bij iren eiden beveil gegeven, sich sulchs vurg. verdrages vortan ernstlich ind vestlich zo halden und darwedder niet geschein zo laissen in geinerhande wijs, sonder die boesse danaf strengelich zo forderen ind zo nemen, allet ain geferde ind argelist.
+  cs: |-
+    A aby se v tom dálo pilné dohlížení a zjišťování, a tím se věci podle zmíněného ustanovení neporušitelně dodržovaly, dali naši páni z rady těm mistrům cechu výrobkyň příze {garnmechersamptz}, kteří jsou k tomu každoročně voleni našimi pány z rady, spolu s mistry cechu, kteří jsou nebo budou k tomu dosazeniᵇ týmž cechem, vážně a při jejich přísahách příkaz, aby se toho výše řečeného ustanovení napříště vážně a pevně drželi a nedopustili, aby se proti němu jakkoli jednalo, nýbrž aby z toho přísně vymáhali a vybírali pokutu, vše bez lsti a úskoku.[^2]
+- typ: odstavec
+  de: Rmem. III ff. 274—274'.
+  cs: Rmem. III ff. 274–274'.
+- typ: odstavec
+  de: a) So ist die fehlende Bezeichnung der Geldsorte wohl zu ergänzen. 21 Schillinge sind 10½ Albus.
+  cs: a) Tak je třeba patrně doplnit chybějící označení druhu peněz. 21 šilinků je 10½ bílého peníku (albus).
+- typ: odstavec
+  de: b) Vorl. gesatz.
+  cs: 'b) Předloha: gesatz.'
+poznamky:
+- n: 1
+  text: |-
+    Vierdel (čtvrtec) je zde jednotka příze, z níž se platila mzda za skaní, patrně čtvrt libry nebo čtvrtina obvyklého svazku. Pruská a osnabrücká příze byly druhy lněné příze dovážené do Kolína (z Pruska, resp. z Osnabrücku), „obyčejná příze“ je příze běžné kvality. Paiement (platidlo) = v Kolíně běžná početní a platební měna, jejíž kurz vůči zlatým se měnil.
+- n: 2
+  text: |-
+    „Mistři cechu, které každoročně volí naši páni z rady“ jsou radní dozorci, „páni nad cechem příze“ (Herren zum Garnamt), srov. č. 387; vedle nich působí mistři dosazení samotným cechem. Na této straně oddíl výrobkyň příze končí; následující s. 163 začíná oddílem kupců se suknem (Gewandschneider).

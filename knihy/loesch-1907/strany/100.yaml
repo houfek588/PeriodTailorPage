@@ -1,0 +1,92 @@
+id: '100'
+list: '100'
+strana: verso
+sken: 107
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: II. Nach 1345. Liste der später auf den Vertrag verpflichteten Decklakenweberᵃ.
+  cs: II. Po roce 1345. Seznam tkalců přikrývek, kteří se ke smlouvě zavázali pozdějiᵃ.
+- typ: odstavec
+  de: 'Isti fratres fraternitatis de deckelachmecheren subsequentes ad observanciam premissorum recepti se obligaverunt:'
+  cs: 'Tito následující bratři z bratrstva tkalců přikrývek {deckelachmecheren} byli přijati a zavázali se k zachovávání výše uvedeného:'
+- typ: seznam
+  de:
+  - 1. primo Georgius de Groyven,
+  - 2. Hermannus de Nuwenhusen,
+  - 3. Iohannes de Ockenbur,
+  - 4. Iohannes de Růremonde,
+  - 5. Richardus de Erpe,
+  - 6. Reynardus de Wermolzkirchen,
+  - 7. Reynardus dictus Pijthane,
+  - 8. Wilhelmus de Mirkenich.
+  cs:
+  - 1. nejprve Georgius de Groyven,
+  - 2. Hermannus de Nuwenhusen,
+  - 3. Iohannes de Ockenbur,
+  - 4. Iohannes z Roermondu (de Růremonde),
+  - 5. Richardus de Erpe,
+  - 6. Reynardus de Wermolzkirchen,
+  - 7. Reynardus zvaný Pijthane,
+  - 8. Wilhelmus de Mirkenich.
+- typ: odstavec
+  de: Ebd. f. 130.
+  cs: Tamtéž f. 130.
+- typ: nadpis
+  uroven: 3
+  de: III. 1358 Sept. 1. Die Leinwandhändler veräussern ihren Anteil an dem Hause an die Decklakenweber ¹.
+  cs: III. 1. září 1358. Obchodníci s plátnem zcizují svůj podíl na domě tkalcům přikrývek¹.
+- typ: odstavec
+  de: Ebd. f. 131.
+  cs: Tamtéž f. 131.
+- typ: nadpis
+  uroven: 3
+  de: IV. 1377 Jan. 30. Der Erbzins de domo vocata olim Lijwaithus pronunc pertinente ad fratres fraternitatis, qui dicuntur decklachmeggere, geht teilweise in andere Hände über.
+  cs: IV. 30. ledna 1377. Dědičný úrok z domu kdysi zvaného Lijwaithus, nyní patřícího bratřím bratrstva, kteří se nazývají tkalci přikrývek {decklachmeggere}, přechází zčásti do jiných rukou.
+- typ: odstavec
+  de: Ebd. f. 131.
+  cs: Tamtéž f. 131.
+- typ: nadpis
+  uroven: 2
+  de: 305. (1371—1396².) Technische Bestimmungen für die Scharzenweber. Entwurf, von den 4 vom Rate konzessionierten Scharzenwebern eingereicht und vom Rate mit Änderungen genehmigtᵃ ᵇ.
+  cs: 305. (1371–1396².) Technická ustanovení pro tkalce vlněných pokrývek {Scharzenweber}. Návrh, který podali 4 tkalci vlněných pokrývek, jimž rada udělila povolení, a který rada se změnami schválilaᵃ ᵇ.[^1]
+- typ: odstavec
+  de: 'Dichtigkeit der Wolldecken: 230 Kettenfäden auf die Elle.'
+  cs: 'Hustota vlněných pokrývek: 230 osnovních nití na loket.'
+- typ: odstavec
+  de: |-
+    1. In dem eirsten van dem scharzenwerke, so sal haven eine ele 200 ind 30 ret³ ind vort de halve ele, dat vierdel ind dat halve vierdel iecliche sijn gebůr darna.
+  cs: |-
+    1. Za prvé o výrobě vlněných pokrývek {scharzenwerke}: [pokrývka široká] jeden loket {ele} má mít 200 a 30 zubů paprsku {ret}³ a dále půl lokte, čtvrt lokte a půl čtvrti lokte, každá šíře svůj poměrný díl.
+- typ: odstavec
+  de: a) Alle Namen sind gleichzeitig geschrieben.
+  cs: a) Všechna jména jsou zapsána současně.
+- typ: odstavec
+  de: |-
+    b) Von einer anderen Hand sind wohl auf Grund eines Ratsbeschlusses mehrere Zusätze beigefügt und am Schlusse geschrieben: Ind dat sal allet gesiegelt sijn.
+  cs: |-
+    b) Jinou rukou, patrně na základě usnesení rady, je připojeno několik dodatků a na konci je napsáno: Ind dat sal allet gesiegelt sijn. [A to vše má být zapečetěno.]
+- typ: odstavec
+  de: |-
+    c) Auf der Rückseite von Hand 15. Jahrhd. 1. Hälfte: Weveile reietz de van dem wullenampt zo iren doichen upsetzen ind haven soelen, gewant zo machen. Diese Aufschrift ist wohl versehentlich gegeben worden. Die Scharzenweber erscheinen sonst stets zum Decklakenweber- und nicht zum Wollenamte gehörig. S. n. 11 B IV und n. 12.
+  cs: |-
+    c) Na rubu rukou z 1. poloviny 15. století: Weveile reietz de van dem wullenampt zo iren doichen upsetzen ind haven soelen, gewant zo machen. [Kolik zubů paprsku mají ti z cechu tkalců vlny nasazovat a mít ke svým suknům, aby dělali sukno.] Tento nápis byl patrně připsán omylem. Tkalci vlněných pokrývek se jinak vždy objevují jako příslušníci cechu tkalců přikrývek, a nikoli cechu tkalců vlny. Viz č. 11 B IV a č. 12.
+- typ: odstavec
+  de: |-
+    ¹ 1370 Juli 29 veräussern die Decklakenweber den hintern Teil des Leinwandhauses. An demselben Tag lösen sie die Hälfte des bisherigen Erbzinses also 31 Mark Pfennige ab und nehmen andererseits 11 Mark Pfennige Erbzins auf das Vorderhaus auf. Schreinsb. n. 205 f. 10.
+  cs: |-
+    ¹ 29. července 1370 zcizují tkalci přikrývek zadní část Plátenného domu. Téhož dne vyplácejí polovinu dosavadního dědičného úroku, tedy 31 marek peníků, a naproti tomu přijímají na přední dům dědičný úrok 11 marek peníků. Schreinsb. n. 205 f. 10.
+- typ: odstavec
+  de: |-
+    ² Dieses Schriftstück ist in die Zeit der strengen Aufsicht des Rates über den Handwerksbetrieb zu setzen. Das erweist der Umstand, dass die Scharzenweber ihre Webstühle konzessioniert erhalten haben, ferner die Erwähnung der Obermeister. Auch die Schrift weist auf das Ende des 14. Jahrhunderts.
+  cs: |-
+    ² Tento písemný doklad je třeba zařadit do doby přísného dozoru rady nad provozováním řemesel. Dokazuje to okolnost, že tkalci vlněných pokrývek dostali na své stavy povolení, a dále zmínka o vrchních mistrech. Také písmo ukazuje na konec 14. století.
+- typ: odstavec
+  de: ³ Die Riete (ret, riet), eine noch heute übliche Bezeichnung, sind die aus
+  cs: ³ Riete (ret, riet), dodnes obvyklé označení, jsou
+poznamky:
+- n: 1
+  text: |-
+    V tisku stojí u záhlaví č. 305 odkazy „ᵃ ᵇ“, ačkoli písmeno a) už na této straně patří k seznamu II a poznámky k č. 305 jsou b) a c); správně má být patrně „ᵇ ᶜ“. Ponecháno podle tisku. Scharze (pl. scharzen) je podle marginálie editora vlněná pokrývka (houně), scharzenwerk výroba takových pokrývek.

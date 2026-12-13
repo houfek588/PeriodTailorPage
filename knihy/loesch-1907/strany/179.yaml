@@ -1,0 +1,53 @@
+id: '179'
+list: '179'
+strana: recto
+sken: 186
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et Hermannum de Arka cives Colonienses consanguineos meos, ut sigilla eorum ducerent appendenda. Et nos Richolfus de Mummersloch et Hermannus de Arka cives Colonienses iamdicti profitemur sigilla nostra ad rogatum dicti Gobelini Gysonis, premissa coram nobis vera esse recognoscentis, presentibus appendisse in testimonium super eo. Datum in die b. Agnetis virginis anno domini millesimo trecentesimo tricesimo quinto.
+  cs: |-
+    a Hermanna de Arka, kolínské měšťany a mé pokrevní příbuzné, aby se uvolili přivěsit své pečeti. A my, Richolfus z Mummersloch a Hermannus de Arka, již řečení kolínští měšťané, vyznáváme, že jsme na prosbu řečeného Gobelina Gysa, který před námi uznal výše uvedené za pravdivé, přivěsili k této listině své pečeti na svědectví toho. Dáno v den sv. Anežky panny léta Páně tisícího třístého třicátého pátého.
+- typ: odstavec
+  de: H. U. A. n. 1449ᵃ. G. B. Urschrift Pgm. 3 Löcher für Siegelschnüre.
+  cs: H. U. A. n. 1449ᵃ. G. B. Originál, pergamen. 3 otvory pro pečetní šňůry.
+- typ: nadpis
+  uroven: 2
+  de: 399. 1339 Juni 12. Eine vom Rate unter den Gademen und sämtlichen Verdienten und Unverdienten der Gewandschneiderbruderschaft bevollmächtigte Kommission von 5 Brüdern erlässt auf 1 Jahr Bestimmungen verschiedenen Inhalts, insbesondere solche gegen den Gewandschnitt ausserhalb der Gademen¹.
+  cs: 399. 12. června 1339. Komise 5 bratří, zmocněná radou pod kramy a všemi vysloužilými i nevysloužilými členy bratrstva kupců se suknem, vydává na 1 rok ustanovení různého obsahu, zejména proti prodeji sukna na střih mimo kramy¹.
+- typ: odstavec
+  de: 'Wir:'
+  cs: 'My:'
+- typ: seznam
+  de:
+  - (1) Herman van der Arken,
+  - (2) Herman vanme Kessele,
+  - (3) Tilman van Heynberg,
+  - (4) Heinrich van der Bůnter veyderen inde |
+  - (5) Herman van des Abtz hoven
+  cs:
+  - (1) Herman van der Arken,
+  - (2) Herman vanme Kessele,
+  - (3) Tilman van Heynberg,
+  - (4) Heinrich van der Bůnter veyderen a
+  - (5) Herman van des Abtz hoven
+- typ: odstavec
+  de: |-
+    doin kůnt, dat, want der rait under den gedemen ze Colne uns bevolen hait | inde darzů geschickit, inde he mit den gemeynen brůderen under den gedemen verdeynt inde unverdeynt uns | maicht gegeven haint, also as sij dat gesichert haint allesamen in eytstat, umbe des wille dat wir gevinden kůnnen inde geprůven einche we(i)ge, damide dat man dye snyde van gewande inbůissen den gedemen ze Colne dernyderleigen moychte inde verdrijven; inde vort sowat půnte wir maichen inde ordinerin umbe nůtz inde urbůr der brůdere gemeynclige verdeynt of unverdeynt, dat man dye halden sůle: so hain wir geprůyft inde geraymt, alsoverre as wir't kůnnen inde moychten, nůtz inde ůrbůr alle der brůdere under den gedemen in alle desen půnten, dye herna gescreven steynt, inde hain dye geordineirt inde gemaicht in dyser wijs:
+  cs: |-
+    oznamujeme, že poněvadž nám rada {rait} pod kramy {gedemen} v Kolíně uložila a k tomu nás vyslala a poněvadž nám ona spolu se všemi bratry {brůderen} pod kramy, vysloužilými {verdeynt} i nevysloužilými, dala plnou moc, jak to všichni zaručili místo přísahy, abychom mohli nalézt a vymyslet nějaký způsob, jímž by bylo možné prodej sukna na střih {snyde van gewande} mimo kramy v Kolíně potlačit a vymýtit, a dále aby se dodržovaly jakékoli články, které učiníme a nařídíme pro užitek a prospěch všech bratří, vysloužilých i nevysloužilých, zvážili a uvážili jsme, nakolik jsme mohli a dokázali, užitek a prospěch všech bratří pod kramy ve všech těchto článcích, které jsou níže psány, a nařídili a učinili jsme je tímto způsobem:
+- typ: odstavec
+  de: Eid, allen Gewandschnitt ausserhalb d. Gademen zu melden.
+  cs: Přísaha oznamovat každý prodej sukna na střih mimo kramy.
+- typ: odstavec
+  de: 1. Alsodat eyn ekelich brůder verdeynt inde unverdeynt under den gedemen sal sweren zů den heiligen, dat he aichtermåils melden sal inde vortbrencgen alle die snijde van gewainde, de he weis, inde ime vůrkoment, die gescheint inde gesnyden werdent inbůissen den gedemen zo Colne, dengienen, dye zerzijt geschickitᵃ sijnt under den gedemen. Inde solen oych sweren
+  cs: 1. Totiž že každý bratr pod kramy, vysloužilý i nevysloužilý, má přísahat na svaté, že napříště bude oznamovat a předkládat těm, kdo jsou toho času pod kramy [k tomu] vysláníᵃ, každý prodej sukna na střih, o němž ví a který mu přijde na oči, kdy se mimo kramy v Kolíně sukno prodává a stříhá. A mají také přísahat
+- typ: odstavec
+  de: 'a) Vorl.: geschickick.'
+  cs: 'a) Předloha: geschickick.'
+- typ: odstavec
+  de: ¹ Diese Kommission ist wohl mit dem späteren „Rate“ unter Gademen identisch. 1344 wird die Zahl seiner Mitglieder von 5 auf 7 erhöht. Nach der Einleitung scheint es noch einen weiteren Rat zu geben, dem wohl alle gewesenen Meister angehören. Vgl. n. 25 § 18. Die in den Mitteil. a. d. Stadtarchiv Heft 9 S. 128 irrtümlich zu 1309 Juni 14 registrierte Urkunde ist mit der vorliegenden (daselbst S. 124 richtig verzeichneten) identisch.
+  cs: ¹ Tato komise je patrně totožná s pozdější „radou“ pod kramy. Roku 1344 byl počet jejích členů zvýšen z 5 na 7. Podle úvodu se zdá, že existovala ještě další rada, k níž patrně patřili všichni bývalí mistři. Srov. č. 25 § 18. Listina zapsaná v Mitteil. a. d. Stadtarchiv Heft 9 S. 128 omylem k 14. červnu 1309 je totožná s touto listinou (tamtéž na S. 124 zapsanou správně).

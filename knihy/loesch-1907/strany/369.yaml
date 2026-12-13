@@ -1,0 +1,119 @@
+id: '369'
+list: '369'
+strana: recto
+sken: 376
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    haint van dengenen, die up dem sarrockshuis boiven dem koufhuise an dem Maltzbuchell sijtzent ind dat zo regieren haint:
+  cs: |-
+    o těch, kdo zasedají v barchetním domě {sarrockshuis} nad kupním domem {koufhuise} u Maltzbuchell a mají jej spravovat:
+- typ: odstavec
+  de: |-
+    Tagegelder. Verwendung der Stempelgebühr.
+  cs: |-
+    Denní platy. Použití pečetního poplatku.
+- typ: odstavec
+  de: |-
+    1. Alsodat die viere als die zwene van unser herren weigen ind de zwene van des amptz weigen, die zerzijt daebij sitzent, alle guedestaige ind saterstaige, als sij up dem koufhuise sitzen, haven soilen zo presencien mallich zwene wijspenninge. Ind wer niet dar en kumpt, der en sall den dach geine presencie haven. Ind up die zwene daige in der wechen moigen sij van dem gelde, dat dae gevelt, des daigs eine flesche wijns laissen hoelen ind die presencie afneimen; wat vorder oevert, dat sall man in den sack werpen ind up die rentkamer brengen.
+  cs: |-
+    1. Totiž aby ti čtyři, to jest dva za naše pány a dva za cech, kteří tam v tu dobu zasedají, dostávali každou středu a sobotu, kdy zasedají v kupním domě, každý dva bílé peníze {wijspenninge} jako prezenční plat {presencien}[^1]. A kdo tam nepřijde, nemá ten den dostat žádný prezenční plat. A v ty dva dny v týdnu si smějí z peněz, které tam vybírají, nechat za den přinést láhev vína a odebrat si prezenční plat; co zbude, má se vhodit do pytle a odnést do rentovní komory {rentkamer}.
+- typ: odstavec
+  de: |-
+    Halbjährliches gemeinsames Mahl.
+  cs: |-
+    Pololetní společná hostina.
+- typ: odstavec
+  de: |-
+    2. Vort zo halven jairen, as man rechent, so sall mallich van den vier bijsitzeren ein vierdeil raitzwijns haven ind die cost halden zo halven jairen mit namen zwene gl. ind niet me, als van alders gewoenlich geweist is.
+  cs: |-
+    2. Dále každého půl roku, když se účtuje, má každý ze čtyř přísedících {bijsitzeren} dostat čtvrtku {vierdeil} radního vína a každého půl roku [mají] vystrojit hostinu, a to za dva zlaté {gl.} a ne víc, jak bylo odedávna zvykem.
+- typ: odstavec
+  de: |-
+    Dit wart geraimpt ind oeverdraigen des . . . .ᵃ
+  cs: |-
+    To bylo stanoveno a usneseno dne . . . .ᵃ
+- typ: nadpis
+  uroven: 3
+  de: |-
+    III. Ratsverordnung.
+  cs: |-
+    III. Nařízení rady.
+- typ: odstavec
+  de: |-
+    Präsenzgebühr an den Abrechnungstagen.
+  cs: |-
+    Prezenční plat v zúčtovací dny.
+- typ: odstavec
+  de: |-
+    1. Vortme als man jairs zo cristmissen ind zo s. Johans missen dat gelt zelt, so en sall niemant me zo presencien geven dan vier s. coelz up den eit.
+  cs: |-
+    1. Dále když se každoročně o Vánocích a o svátku sv. Jana počítají peníze, nemá nikdo dávat jako prezenční plat víc než čtyři kolínské šilinky {s. coelz}, při přísaze.
+- typ: odstavec
+  de: |-
+    Nicht für Rechnung des eigenen Gesellen zu arbeiten.
+  cs: |-
+    Nepracovat na účet vlastního tovaryše.
+- typ: odstavec
+  de: |-
+    2. Vort dat gein kneicht sijme meister, dem he dient, niet zo wirken geven en sall. Ind of einich meister darweder dede, der sall sijn ampt verloiren hain.
+  cs: |-
+    2. Dále aby žádný tovaryš {kneicht} nedával práci svému mistrovi, u něhož slouží. A kdyby některý mistr jednal proti tomu, ztratí svůj cech.
+- typ: odstavec
+  de: |-
+    Weberzeichen.
+  cs: |-
+    Tkalcovská značka.
+- typ: odstavec
+  de: |-
+    3. Vort so sall ein ieklich meister sijn zeichen weven an die sardoicher, die hei macht, sij sijnt sijn of eins anderen, up die boisse van ieclichem doiche vier s., dat gein zeichen en hedde, half unsen herren ind half den bijsitzeren up dat siegelhuis.
+  cs: |-
+    3. Dále má každý mistr vetkávat svou značku {zeichen} do barchetů {sardoicher}, které dělá, ať jsou jeho, nebo někoho jiného, pod pokutou čtyř šilinků {s.} z každého kusu, který by značku neměl, napůl našim pánům a napůl přísedícím v pečetním domě {siegelhuis}.
+- typ: odstavec
+  de: |-
+    Pünktliche Zahlung der Bussen.
+  cs: |-
+    Včasné placení pokut.
+- typ: odstavec
+  de: |-
+    4. Item so haint unse herren oeverdraigen, sowen die meistere van dem sardoichs-ind lijnenampte boisfellich wijsent van bruchen weigen, die sij untgain unse burgere of ingesessenen gedain hetten, dat sij die boissen binnen vierzien daigen richten soilen. Ind of ein ieklich van den des niet en dede, so sall man dem sijn ampt verbieden, bis aslange dat he voldain hait van den bruchen vurg.
+  cs: |-
+    4. Také se naši páni usnesli, že koho mistři cechu tkalců barchetu a tkalců plátna uznají propadlým pokutě {boisfellich} za přestupky {bruchen}, jichž se dopustili vůči našim měšťanům nebo usedlým obyvatelům, ti mají pokutu zaplatit do čtrnácti dnů. A kdyby to některý z nich neučinil, má se mu zakázat jeho řemeslo {ampt}, dokud za výše řečené přestupky nedostojí.
+- typ: odstavec
+  de: |-
+    Je 1 Alt- und Jungmeister als Beisitzer.
+  cs: |-
+    Po jednom starém a jednom mladém mistru jako přísedících.
+- typ: odstavec
+  de: |-
+    5. Vort haint unse herren verdraigen, dat na desem daige die meistere van dem sarrocksampte der aldermeistere, die vur deser zijt meistere geweist sijnt, alleweige einen kiesen soilen bij dat segel up die Iserenwaige ind einen jungenmeister darbij.
+  cs: |-
+    5. Dále se naši páni usnesli, že po tomto dni mají mistři cechu tkalců barchetu {sarrocksampt} vždy volit k pečeti {segel} na Železné váze (Iserenwaige)[^2] jednoho ze starých mistrů {aldermeistere}, kteří byli mistry před touto dobou, a k němu jednoho mladého mistra {jungenmeister}.
+- typ: odstavec
+  de: |-
+    Ungestempeltes Tuch. Kostenloser Stempel für den Hausbedarf.
+  cs: |-
+    Nezpečetěná látka. Bezplatná pečeť pro domácí potřebu.
+- typ: odstavec
+  de: |-
+    6. Vort haint unse herren verdraigen: Sowat doiche diegene, die up die Iserenwaige van unser herren weigen ind dem ampte geschickt sijnt, in der bleichen vunden, die ungesiegelt weren, die doiche soilen verloiren sijn ind half vallen up die rentkamer ind die ander helfte dengenen, die darbij geschickt sijnt. Mer were sache, dat einich eirber man of frauwe behoifde, einich stucke sardoich zo machen zo sijnsselfs slijssen¹ bis zo zwenzich elen zo,
+  cs: |-
+    6. Dále se naši páni usnesli: kusy látky {doiche}, které ti, kdo jsou za naše pány a za cech vysláni na Železnou váhu, najdou na bělidle {bleichen} nezpečetěné, mají propadnout, a to napůl rentovní komoře a napůl těm, kdo jsou k tomu vysláni. Kdyby však některý ctihodný muž nebo žena potřebovali udělat nějaký kus barchetu pro vlastní spotřebu¹, a to až do dvaceti loket {elen},
+- typ: odstavec
+  de: |-
+    a) Das Datum ist in vorliegender Abschrift weggelassen worden.
+  cs: |-
+    a) Datum je v této předloze (opisu) vynecháno.
+- typ: odstavec
+  de: |-
+    ¹ abnutzen, gebrauchen.
+  cs: |-
+    ¹ opotřebovat, užívat.
+poznamky:
+- n: 1
+  text: „Presencie“ – prezenční plat (diety), odměna vyplácená jen přítomným při úředním zasedání; „wijspenninc“ (bílý peník, albus) byla kolínská stříbrná mince.
+- n: 2
+  text: Iserenwaige (Eisenwaage, „Železná váha“) – kolínská městská váha, u níž se barchet pečetil; podle odst. II zasedali pečetní mistři v barchetním domě nad kupním domem u Malzbüchelu, podle č. 591 (s. 376) „nahoře na Železné váze“ – šlo tedy zřejmě o tutéž budovu.

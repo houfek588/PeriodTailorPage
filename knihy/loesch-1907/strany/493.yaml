@@ -1,0 +1,88 @@
+id: '493'
+list: '493'
+strana: recto
+sken: 500
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: enbeiren ind darzo sine gezaůwe verloiren hain. Ind were sache, dat he genaden gesunne, so sall man in benaden mit 50 m., dat he sins amptz gebruchen mach as vur.
+  cs: zbaven cechu {amptz} a k tomu ztratit své stavy {gezaůwe}. A kdyby žádal o milost, má se mu milost udělit za 50 marek, aby mohl cechu užívat jako dříve.
+- typ: odstavec
+  de: Verbot, mehr als zwei Webstühle zu haben.
+  cs: Zákaz mít více než dva stavy.
+- typ: odstavec
+  de: 16. Vort so en sall nieman me wirken dan mit zwen gezauwen. Sowen¹ man vindt mit drijn wirken, der sall sin ampt verloiren hain.
+  cs: 16. Dále nikdo nesmí pracovat na více než dvou stavech. O kom¹ se zjistí, že pracuje na třech, ten ztratí cech.
+- typ: odstavec
+  de: Bestrafung der Gesellen wegen Arbeit bei Licht.
+  cs: Potrestání tovaryšů za práci při světle.
+- typ: odstavec
+  de: 17. Vort sowilch kneicht mit kerzenᵃ hilpt wirken, he sij junk of alt, der en sall sich dat jair an dem ampte niet geneiren. Ind of die kneicht irgen heimeligen woerte, sowe dan mit eme worte, die sall dieselve boisse lijden.
+  cs: 17. Dále kterýkoli tovaryš {kneicht}, který pomáhá pracovat při svíčkáchᵃ, ať mladý nebo starý, se ten rok nesmí řemeslem živit. A kdyby tovaryš někde tajně pracoval, kdo by pak s ním pracoval, ten má utrpět tutéž pokutu.
+- typ: odstavec
+  de: Verbot der kleinen Wollkämme.
+  cs: Zákaz malých hřebenů na vlnu.
+- typ: odstavec
+  de: 18. Vort alle diegene, die gezauwen haint, ind doent mit den kleinen kammen kammen, it sij wolle of underslach of litze² ³ of schroedelinge⁴ of flocken⁵, sowat zo gewande gehoert⁶, die gilt 8 gl. zo boissen. Ind sowat man bevindt, dat⁷ damit gewort is, dat sall verloiren sijn, id sin doich of stucke, asducke as man dat bevindt⁸.
+  cs: 18. Dále všichni, kdo mají stavy a dávají česat malými hřebeny {kleinen kammen}[^1], ať vlnu, nebo podřadnou vlnu {underslach}[^2], nebo okraje {litze}² ³, nebo odpadní vlnu {schroedelinge}⁴, nebo chlupy {flocken}⁵, cokoli patří k suknu⁶, zaplatí 8 zlatých {gl.} pokuty. A cokoli se zjistí, že⁷ bylo z toho vyrobeno, ať sukna nebo kusy, propadne, kolikrát se to zjistí⁸.
+- typ: odstavec
+  de: Beimengung geringer Wolle, ungleichmässig gearbeitete Tücher.
+  cs: Přimíšení podřadné vlny, nestejnoměrně zpracovaná sukna.
+- typ: odstavec
+  de: 19ᵇ. Vort sowe einich doich macht, da flocken of schroedelinge in gemengt sint, de doich soilen verloiren sin ind de gezauwe damit. Ind desselvengelichs ouch of einiche doich an beiden enden groiver weren dan enmidden, die doiche soilen 12 m. zo boissen gelden, ind sine broiderschaf verloiren hain, asducke man dat bevintᶜ.
+  cs: 19ᵇ. Dále kdo vyrobí nějaké sukno, do něhož jsou přimíseny chlupy nebo odpadní vlna, ta sukna propadnou a s nimi i stav. A stejně tak, kdyby některá sukna byla na obou koncích hrubší než uprostřed, z těch suken se má zaplatit 12 marek pokuty a [výrobce] ztratí své bratrstvo {broiderschaf}, kolikrát se to zjistíᶜ.
+- typ: odstavec
+  de: Kölnisches Tuch nur in der Halle zu verkaufen.
+  cs: Kolínské sukno se smí prodávat jen v hale.
+- typ: odstavec
+  de: 20. Vortme so en sall nieman, die gezauwen haint, gein gewant zeunen noch verkoufen enbuissen der hallen, id sij gemengt of ungemengt, dat Coeltz gewant is. Sowe darweder deit, de sall sine gezauwe verloiren hain, of sowe it van sinen weigen deide. Ind sine gezauwe mach he wederwinnen mit 12 m.
+  cs: 20. Dále nikdo z těch, kdo mají stavy, nesmí mimo halu {hallen} vystavovat ani prodávat žádné sukno {gewant}, které je kolínským suknem, ať míšené nebo nemíšené. Kdo proti tomu jedná, ten ztratí své stavy, [a stejně tak] kdokoli, kdo by to činil jeho jménem. A své stavy může získat zpět za 12 marek.
+- typ: odstavec
+  de: Ungebührliches Benehmen⁹.
+  cs: Nepřístojné chování⁹.
+- typ: odstavec
+  de: 21. Vort so en sall nieman den anderen leigen heischen noch vloichen noch hoirensun schelden noch doibelen umb gelt noch unhoesch sijn mit dem lijve, of sowe ein metz zoige up den anderen
+  cs: 21. Dále nikdo nesmí druhého nazvat lhářem, ani mu klít, ani mu nadávat do kurevských synů {hoirensun}, ani hrát v kostky o peníze, ani si tělesně hrubě počínat; nebo kdo by na druhého tasil nůž
+- typ: odstavec
+  de: 'a) Von späterer Hand ist of lichte übergeschrieben entsprechend dem Texte von n. 766 § 19.'
+  cs: 'a) Pozdější rukou je nadepsáno of lichte (nebo při světle), v souladu s textem č. 766 § 19.'
+- typ: odstavec
+  de: 'b) § 19 ist durchstrichen, am Rande: non. Vgl. n. 766 § 22.'
+  cs: 'b) § 19 je přeškrtnut, na okraji: non. Srov. č. 766 § 22.'
+- typ: odstavec
+  de: 'c) Zusatz von anderer, gleichzeitiger Hand, der aber besonders dick durchstrichen ist: Desgelijchs wer einich wasser in ein doich wege of besprenge, der sall unss amptz zen ewigen dagen verwijst sijn.'
+  cs: 'c) Dodatek jinou, současnou rukou, který je však zvlášť silně přeškrtnut: Desgelijchs wer einich wasser in ein doich wege of besprenge, der sall unss amptz zen ewigen dagen verwijst sijn (Stejně tak kdo by do sukna vážil vodu nebo je pokropil, ten má být z našeho cechu vypovězen na věčné časy).'
+- typ: odstavec
+  de: '¹ Der zweite Satz ist in n. 766 § 20 durch folgenden ersetzt: Ind were, dat iemant me dan mit zwein gezauwen worte, der en sall sich in dem jaire an dem ampte nietme geneiren. Ind wanne dat jair umb is, so mach he dat ampt wederumb gelden, as gewoenlich is ind niet ee.'
+  cs: '¹ Druhá věta je v č. 766 § 20 nahrazena touto: Ind were, dat iemant me dan mit zwein gezauwen worte, der en sall sich in dem jaire an dem ampte nietme geneiren. Ind wanne dat jair umb is, so mach he dat ampt wederumb gelden, as gewoenlich is ind niet ee (A kdyby někdo pracoval na více než dvou stavech, ten se po ten rok nesmí řemeslem dál živit. A když rok uplyne, smí si řemeslo znovu koupit, jak je obvyklé, a ne dříve).'
+- typ: odstavec
+  de: '² n. 766 § 21: lidsch.'
+  cs: '² Č. 766 § 21: lidsch.'
+- typ: odstavec
+  de: ³ Tuchleiste.
+  cs: ³ Okraj sukna.
+- typ: odstavec
+  de: ⁴ Art geringer Wolle.
+  cs: ⁴ Druh podřadné vlny.
+- typ: odstavec
+  de: ⁵ Flockiger Abgang der Wolle beim Tuchrauhen (Lübben).
+  cs: ⁵ Chomáčkovitý odpad vlny při počesávání sukna (Lübben).
+- typ: odstavec
+  de: '⁶ In n. 766 § 21 eingeschoben: der sall an den richteren urloff gesinnen. Ind der des niet en dede.'
+  cs: '⁶ V č. 766 § 21 vloženo: der sall an den richteren urloff gesinnen. Ind der des niet en dede (ten má požádat soudce o svolení. A kdo by to neučinil).'
+- typ: odstavec
+  de: '⁷ n. 766 § 21 schiebt ein: anders.'
+  cs: '⁷ Č. 766 § 21 vkládá: anders (jinak).'
+- typ: odstavec
+  de: '⁸ n. 766 § 21 fügt hinzu: vurder dan die snidedoiche, die mallich van dem ampte machen mach, gelijch davan geschreven steit.'
+  cs: '⁸ Č. 766 § 21 dodává: vurder dan die snidedoiche, die mallich van dem ampte machen mach, gelijch davan geschreven steit (nad rámec suken na střih, která smí každý z cechu vyrábět, jak je o tom psáno).'
+- typ: odstavec
+  de: ⁹ § 21 stimmt teilweise wörtlich überein mit Stein II n. 51 I § 11.
+  cs: ⁹ § 21 se zčásti doslovně shoduje se Stein II n. 51 I § 11.
+poznamky:
+- n: 1
+  text: 'Malé hřebeny (kleine kammen) – menší vlnařské hřebeny, jimiž se česala kratší a horší vlna; řád je zakazuje, protože z takové vlny vzniká méně jakostní sukno.'
+- n: 2
+  text: 'Underslach – význam nejistý; z kontextu nejspíš podřadná nebo vytříděná vlna (podle editorových výkladů sousedních slov schroedelinge a flocken).'

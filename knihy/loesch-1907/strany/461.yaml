@@ -1,0 +1,43 @@
+id: '461'
+list: '461'
+strana: recto
+sken: 468
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: geloefde ind eide gedain hain, as noch degelichs geschuit, vurbass gneitlichen zo hanthaven ind zo behalden, updat dieselve u. g. ind wir ouch sulchs ungewoenlichen vurneimens ind anmoiens vortan moigen enttragen blijven.
+  cs: složili slib a přísahu, jak se dosud denně děje, i nadále milostivě chránily a zachovaly, aby Vaše Milosti i my byli napříště ušetřeni takového neobvyklého počínání a obtěžování.
+- typ: odstavec
+  de: U. g. getruwe ind guetwillige meister ind broider des doichschorrenamptz gemeinlichen.
+  cs: Vašich Milostí věrní a ochotní mistři a bratři cechu postřihačů sukna {doichschorrenamptz} pospolu.
+- typ: odstavec
+  de: Z 183a Papierblatt.
+  cs: Z 183a, papírový list.
+- typ: nadpis
+  uroven: 2
+  de: 707. 1493. Akten betr. die Erhöhung der den Tuchscherern bewilligten Gesellenzahl.
+  cs: 707. 1493. Spisy o zvýšení počtu tovaryšů povoleného postřihačům sukna {Tuchscherern}.
+- typ: nadpis
+  uroven: 3
+  de: I. (1493 kurz vor Aug. 14¹.) Das Tuchschereramt bittet den Rat, die Bestimmung des Amtsbriefes von 1440 Juni 6 (n. 75 § 14), welche die Zahl der Gesellen beschränkt, zu mildern wegen der seitdem eingetretenen Steigerung des Arbeitsbedarfs.
+  cs: I. (1493 krátce před 14. srpnem¹.) Cech postřihačů sukna žádá radu, aby kvůli od té doby vzrostlé potřebě práce zmírnila ustanovení cechovní listiny ze 6. června 1440 (č. 75 § 14), které omezuje počet tovaryšů.
+- typ: odstavec
+  de: |-
+    G. l. herren! U. g. gelieve zo wissen, as u. g. in vurleden jairen dem gemeinen ampte ind meisteren des doichscherreamptz zo gude einen amptzbrief verlient ind verdraigen haint, geine gesellen zo halden vurder dan zwene meisterkneichte ind einen lierjongen under der boissen, daeinne begriffen, ind sodan die verhandelonge ind verkieronge des gemeinen koufmans, der marte ind der missen sich sere verwandelt ind nu eine ander gestalt hait, oevermitz wilch gebrech des gesintz ind der kneichte, wir degelichs behoven, (wir) dem gemeinen koufmanne ind den gewantsnijderen, binnen u. g. steide Coelne gein gerech ader uisbereidonge der doecher niet na noitturft gedoin en kunnen, dat u. g. rentkamer ind uns van dage zo dage sere schedelichen velt, as kundich ind offenbaire is; die zijt doe was ind nu niet en is, ind die nu is ind zo der zijt niet en was.
+  cs: |-
+    Milostiví milí páni! Račte, Vaše Milosti, vědět, že jste v minulých letech společnému cechu a mistrům cechu postřihačů sukna {doichscherreamptz} k dobru udělily a povolily cechovní listinu {amptzbrief}, [podle níž] se pod pokutou v ní obsaženou nemají držet tovaryši {gesellen} nad dva stárky {meisterkneichte}[^1] a jednoho učně {lierjongen}; a protože se obchod a směna obecného kupectva, trhů a veletrhů velmi změnily a mají nyní jinou podobu, nemůžeme pro nedostatek čeledi a tovaryšů {kneichte}, které denně potřebujeme, obecnému kupectvu a kupcům se suknem {gewantsnijderen} v městě Vašich Milostí Kolíně dostát ani sukna upravovat {uisbereidonge}, jak je třeba, což den ode dne velmi škodí rentovní komoře {rentkamer} Vašich Milostí i nám, jak je známo a zjevné; tehdy byla doba, jaká nyní není, a nyní je doba, jaká tehdy nebyla.
+- typ: odstavec
+  de: |-
+    Want dan allen anderen ampten redelicher wijsen verhengt ind zogelaissen wirt, kneichte ind gesinde zo halden dem gemeinen gude zome besten, ind u. g. in besonderheit ouch uisbehalden haint in dem vurs. amptzbrief, of einich punte, dairinne begriffen, ein meine beste niet en were, dat u. g. sulchs dan verbesseren ind corrigieren moigen: bidden ind anroifen wir darumb u. g. oitmoedelichen, die kouflude ind gewantsnijder, den diese dinge kundich, der erfaren, ind der viel hie binnen Coelne sint, darup zo verhoeren ind uns zo gunnen iederem manne, kneichte zo halden as nae noitturft vur zwene dische mit meisterkneichten dem koufmanne einen ind den gewantsnijderen einen, updat wir iederem gerech doin, sin doiche diebesse bereiden, in narongen blijven ind uns dairbij behalden moigen, sulchs asdan dem gemeinen gude
+  cs: |-
+    Protože se tedy všem jiným cechům rozumným způsobem dovoluje a povoluje držet tovaryše a čeleď k nejlepšímu obecného dobra, a Vaše Milosti si ve výše řečené cechovní listině také výslovně vyhradily, že kdyby některý bod v ní obsažený nebyl k obecnému nejlepšímu, mohou jej Vaše Milosti zlepšit a opravit, prosíme a vzýváme proto Vaše Milosti pokorně, abyste o tom vyslechly kupce a kupce se suknem, kteří tyto věci znají, mají v nich zkušenost a je jich tu v Kolíně mnoho, a abyste každému z nás dopřály držet tovaryše podle potřeby pro dva stoly {dische}[^2] se stárky, jeden pro kupce a jeden pro kupce se suknem, abychom mohli každému dostát, jeho sukna co nejlépe upravit, zůstat při obživě a tím se uživit, což pak bude obecnému dobru
+- typ: odstavec
+  de: ¹ Der Zusammenhang mit II. ist offensichtlich. Auch der Schriftcharakter passt in diese Zeit.
+  cs: ¹ Souvislost s II. je zřejmá. Také ráz písma odpovídá této době.
+poznamky:
+- n: 1
+  text: 'Meisterknecht (stárek) – zkušený, plně vyučený tovaryš, který samostatně pracoval u postřihačského stolu a vedl ostatní pomocníky; na rozdíl od učně (lierjonge, lerknecht).'
+- n: 2
+  text: 'Disch (stůl) – postřihačský stůl, polstrovaná pracovní deska, na které se sukno po počesání stříhalo velkými nůžkami; počet stolů udával velikost dílny.'

@@ -1,0 +1,97 @@
+id: '232'
+list: '232'
+strana: verso
+sken: 258
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    25. Item sal man eyn yclichin cleyder snyder von eyme slechten mannesᵃ rocke oder thabart, die eyme uf den waden stoissent, geben 3 ß. ind von eyme rocke ind kogelen, die eynfeldich sint, 3 ß., ind von eyme dubelen rock ind kogelen 5 ß., ind von eyner slechter eynfeldiger kogelen 6 d. und von eyner slechter dubelᵇ kogelen 1 ß.
+  cs: |-
+    25. Dále se má každému krejčímu šatů {cleyder snyder} dávat za prostou {slechten} mužskouᵃ suknici {rocke} nebo tabard {thabart}, které člověku sahají po lýtka, 3 šilinky {ß.}; za suknici a kuklu {kogelen}, které jsou jednoduché {eynfeldich}, 3 šilinky; za dvojitou {dubelen} suknici a kuklu 5 šilinků; za prostou jednoduchou kuklu 6 peníků {d.} a za prostou dvojitouᵇ kuklu 1 šilink.[^1]
+- typ: odstavec
+  de: |-
+    26. Item von eyme slechten par hoisen unberegen 6 d. und von par hoisen mit lynen duche beregen 1 ß.
+  cs: |-
+    26. Dále za pár prostých nohavic {hoisen} nepodšitých {unberegen} 6 peníků a za pár nohavic podšitých lněným plátnem {lynen duche} 1 šilink.[^2]
+- typ: odstavec
+  de: |-
+    27. Item von eyme slechten wammesch 3¹/₂ ß.
+  cs: |-
+    27. Dále za prostý kabátec {wammesch} 3¹/₂ šilinku.
+- typ: odstavec
+  de: |-
+    28. Item von eyme slechten langen mannes oder frauwen thabart, der eynfeldich ist, 6 ß., von eyme slechten frauwen rocke 3¹/₂ ß., von eyme slechten frauwen mantel 4 ß., von eyme slechten frauwen sarrock 2¹/₂ ß.
+  cs: |-
+    28. Dále za prostý dlouhý mužský nebo ženský tabard, který je jednoduchý, 6 šilinků; za prostou ženskou suknici {frauwen rocke} 3¹/₂ šilinku; za prostý ženský plášť {mantel} 4 šilinky; za prostý ženský sarrock {sarrock}[^3] 2¹/₂ šilinku.
+- typ: odstavec
+  de: |-
+    29. Item von eyme slechten eynfeldigen mannes henken 2¹/₂ ß. und von eynem slechten dubel henken 4 ß.
+  cs: |-
+    29. Dále za prostou jednoduchou mužskou huku {henken}[^4] 2¹/₂ šilinku a za prostou dvojitou huku 4 šilinky.
+- typ: odstavec
+  de: |-
+    30. Item wellich man oder wyff eyniche ander cleydungh, lang oder kurz, wyt oder enge, anders dan slecht habin wil gemacht, der sal mit dem meister dez loyns davon uberkomen, so daz er des gewesen moge.
+  cs: |-
+    30. Dále: který muž nebo která žena by si chtěli dát ušít nějaké jiné oblečení {cleydungh}, dlouhé nebo krátké, široké nebo úzké, jinak než prosté, ten se má s mistrem {meister} dohodnout na mzdě {loyns} za ně tak, aby při tom [mistr] mohl obstát.
+- typ: odstavec
+  de: |-
+    31. Item so han wir geboden, daz eyn yclich wirt, der wyn zeppen wilt oder zeppet, keynen menschen, heymsch noch fremde, keyne soppen noch eyncherley eßen spise geben in sal, sonder er mach eym yclichen zu rechtem eßen uber synre tafelen geben vil oder wenich, ain argelist, und eyme wynknechte von yder amen synen loin, als der gesast ist, ind syne kost, als gewonlich ist.
+  cs: |-
+    31. Dále jsme přikázali, že žádný hostinský {wirt}, který chce čepovat nebo čepuje víno, nemá nikomu, domácímu ani cizímu, dávat polévku {soppen} ani jakékoli jídlo, avšak může každému k řádnému jídlu u svého stolu dát mnoho nebo málo, bez lsti {ain argelist};[^5] a sklepníkovi {wynknechte} [má dát] od každého ámu {amen}[^6] jeho mzdu, jak je stanovena, a jeho stravu, jak je obvyklé.
+- typ: odstavec
+  de: |-
+    32. Item so han wir geboden, umb daz dy mynre eyde gesworen werden, daz eyn yclich mensch uf eynen dach komen sal vur den rait und geloben ind sweren, dat jair uß nit me dan sin gewaiß zappen in sal ind mit demselben eyde geloven, nit me dan eyn stuck uf eynen dach zappen insal underᶜ eyme huse ind uß eyme kelre, ind wer boven syn gewaiß me wyn keufen wilt oder keufet, der sal auch davon orloff heischen sunderlich als daz bis her gewonlich ist gewest undᵈ keynen ußfertigen wyn dat selle jaer zu zappen by dem selben eyde.
+  cs: |-
+    32. Dále jsme přikázali, aby se skládalo méně přísah {eyde}, že každý člověk má v jeden [určený] den přijít před radu {rait} a slíbit a přísahat, že po celý rok nebude čepovat víc než své vlastní víno {gewaiß}[^7], a touž přísahou slíbit, že nebude v jeden den čepovat víc než jeden sud {stuck} podᶜ jednou střechou a z jednoho sklepa. A kdo by nad své vlastní víno chtěl koupit nebo koupí víc vína, má si k tomu také zvlášť vyžádat povolení {orloff}, jak bylo až dosud obvyklé, aᵈ pod touž přísahou nečepovat v tomtéž roce žádné přespolní víno {ußfertigen wyn}.
+- typ: odstavec
+  de: |-
+    33. Auch ist zu wissen, so welch mensche, man oder wiff, jung oder alt, um diese vurgenante oder nageschrieven gebot und umb merren loyn anders war gain wulde oder ginghe, der sall die stat und die dorff, in daz ampt von Covelentz gehorich, rumen mit wibe ind mit kynden als lange, daz er die pene, die dar uf gesast ist, gebessert.
+  cs: |-
+    33. Také budiž vědomo: který člověk, muž nebo žena, mladý nebo starý, by kvůli těmto výše řečeným nebo níže psaným nařízením a kvůli vyšší mzdě chtěl odejít nebo odešel jinam, ten má opustit město a vesnice náležející ke koblenzskému amtu[^8], se ženou i s dětmi, a to tak dlouho, dokud nezaplatí pokutu {pene}, která je na to stanovena.
+- typ: odstavec
+  de: |-
+    a) Von späterer Hand eynfeldigen hinzugefügt.
+  cs: |-
+    a) Pozdější rukou doplněno „eynfeldigen“ [jednoduchou].
+- typ: odstavec
+  de: |-
+    b) Hier hat die spätere Hand eine Hinzufügung am Rande gemacht, von welcher jedoch in Folge eingerissenen Randes nur noch dubil und ß. sichtbar.
+  cs: |-
+    b) Zde pozdější ruka připsala na okraj dodatek, z něhož je však kvůli natrženému okraji vidět už jen „dubil“ a „ß.“
+- typ: odstavec
+  de: |-
+    c) Von späterer Hand geändert: zu zappen yn eyme.
+  cs: |-
+    c) Pozdější rukou změněno na: „zu zappen yn eyme“ [čepovat v jednom].
+- typ: odstavec
+  de: |-
+    d) Von hier ab von späterer Hand.
+  cs: |-
+    d) Odtud dále pozdější rukou.
+poznamky:
+- n: 1
+  text: |-
+    Slecht = prostý, bez zdobení; eynfeldich = jednoduchý, z jedné vrstvy látky (bez podšívky), dubel = dvojitý, tj. podšitý. Kukla (kogel, Gugel) je kápě s límcem přes ramena, nošená samostatně i k suknici. Pro srovnání: tesařský či kamenický mistr dostával podle čl. 11 se stravou 2 šilinky na den, kožešník v domě zákazníka podle čl. 21 rovněž 2 šilinky.
+- n: 2
+  text: |-
+    „Beregen / unberegen“ vykládám jako podšité / nepodšité (srov. střhn. rīhen, berīhen = sešít, prošít, podložit); nohavice „mit lynen duche beregen“ jsou tedy nohavice podložené lněným plátnem. Výklad je pravděpodobný, nikoli jistý.
+- n: 3
+  text: |-
+    Sarrock – ženský oděv, který editor nevykládá (snad druh suknice nebo haleny); jeho ušití stálo méně než ušití ženské suknice (rock). V kolínských pramenech znamená sarrock (sardoich) látku, barchet, a glosář proto tento tvar vede u hesla barchet; zde však jde o oděv, nikoli o látku.
+- n: 4
+  text: |-
+    V tisku „henken“, nejspíš chybné čtení rukopisu za „heuken“ (u/n): huka (Heuke) je volný plášť bez rukávů, přehazovaný přes ramena. Jiné vysvětlení (Hänge, Henke = věšák, závěs) ke kontextu oděvů nesedí.
+- n: 5
+  text: |-
+    Smysl ustanovení není zcela jasný: zřejmě se má zabránit tomu, aby hostinský lákal hosty na víno přídavkem jídla (soppen = kusy chleba namáčené ve víně či polévce), kdežto řádné stolování u něj zůstává dovoleno.
+- n: 6
+  text: |-
+    Ám (Ohm, ama) je dutá míra na víno, na středním Rýně asi 140–160 litrů; sklepník (wynknecht, vinný pacholek) dostával mzdu podle počtu ámů vína, které obsloužil (stočil, načepoval).
+- n: 7
+  text: |-
+    Gewaiß (Gewächs) = vlastní sklizeň, víno z vlastních vinic. Stuck (Stück) je velký sud, na Rýně a Mosele asi 1 200 litrů.
+- n: 8
+  text: |-
+    Ampt zde znamená správní okrsek (amt) trevírského amtmana, nikoli cech.

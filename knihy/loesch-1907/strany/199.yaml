@@ -1,0 +1,88 @@
+id: '199'
+list: '199'
+strana: recto
+sken: 206
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    XII. 1465 Juli 9. Beschluss der Hausgenossen unter den Gademen über die Verpflichtung des Kassenführers, Bürgen zu stellen¹.
+  cs: |-
+    XII. 9. července 1465. Usnesení domovních druhů {Hausgenossen} v kramech o povinnosti pokladníka stavět ručitele¹.
+- typ: odstavec
+  de: |-
+    Item anno domini MCCCCLXV des nuinden dages iulii in huse Mertyns van Duren zom dinste hant de heren d[e] huisgenoisen under den gedemen eindrechtlichen verdragen: Sowem dat los gevelt, sal haven under den huisgenoesen 20 de[ser] huisgenoesen indeᵃ dar en sal geinre merer noch voirder verbunden sin dan vur 25 overlentze gl. Ind sowe hie der an den huisgenoesen neit gehaven en kan, so mach hie zwene [an]der man vur einen huisgenoesen [bring]en zo burgenᵇ.
+  cs: |-
+    Item léta Páně MCCCCLXV devátého dne července v domě Mertyna van Duren při službě {dinste} se páni domovní druzi {huisgenoisen} v kramech {gedemen} jednomyslně usnesli: komu padne los, má mít mezi domovními druhy 20 [ručitelů] z těchto domovních druhůᵃ, a žádný z nich nemá být zavázán výše ani dále než za 25 rýnských zlatých {overlentze gl.}. A kolik jich nemůže mít z domovních druhů, za ty může místo jednoho domovního druha přivést za ručitele {burgen} dva jiné mužeᵇ.
+- typ: odstavec
+  de: Ebd. f. 30.
+  cs: Tamtéž f. 30.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    XIII. 1487 Apr. 3. Beschluss enthaltend Änderungen der Satzung von 1459 vor Febr. 2. (XI) hinsichtlich Mitgliederzahl, Dienst und Schreinmeisterwahl.
+  cs: |-
+    XIII. 3. dubna 1487. Usnesení obsahující změny ustanovení z roku 1459 před 2. únorem (XI) ohledně počtu členů, služby a volby správců pokladnice.
+- typ: odstavec
+  de: |-
+    In deme jaire unss heren duisent vierhondert sevenindechtzijch up den dirden dach des maintz aprilis verdroegen die heren ind broidere gemeinlichen under gedemen, dijt neuwe verdraich gehalden zo werden in maissen nageschreven.
+  cs: |-
+    Léta Páně tisícího čtyřstého osmdesátého sedmého, třetího dne měsíce dubna, se páni a bratři {broidere} v kramech společně usnesli, že se má dodržovat tato nová úmluva {verdraich} způsobem dále psaným.
+- typ: nadpis
+  uroven: 3
+  de: 1. Sowiewill nu der broidere sijn soillen.
+  cs: 1. Kolik má nyní být bratří.
+- typ: odstavec
+  de: Herabsetzung d. Zahl d. Brüder.
+  cs: Snížení počtu bratří.
+- typ: odstavec
+  de: |-
+    Zom eirsten is verdragen, dat unser broidere vurs. neit me dan zwelf sijn soillen.
+  cs: |-
+    Zaprvé je usneseno, že nás výše řečených bratří má být nejvýše dvanáct.
+- typ: odstavec
+  de: |-
+    Item so unser broidere dan noch 16 sijnt, sall man die seszijn in ein los werpen ind na grade uisheven; ind weme dat los velt, der sall eirst dienen, ind so vort bis die loisse uis sijnt, und dan widder inwerpen, sovill der dan noch weren, doch alsodat der broider under zwelfen neit sijn en suellen.
+  cs: |-
+    Item protože je nás bratří dosud 16, má se těch šestnáct vhodit do losu a postupně vytahovat; a komu padne los, ten má sloužit první, a tak dále, dokud losy nedojdou, a pak je znovu vhodit, kolik jich ještě bude, ovšem tak, aby bratří nebylo méně než dvanáct.
+- typ: odstavec
+  de: Dienstzwang. Anvertrautes Geld.
+  cs: Povinnost sloužit. Svěřené peníze.
+- typ: odstavec
+  de: 2. Item so sall man vortan allwege loissen up den dach des deinst.
+  cs: 2. Item napříště se má vždy losovat v den služby {deinst}.
+- typ: odstavec
+  de: |-
+    Item soweme dat los also gevelt, der sall denen ein jair up verloiss sijnre broderschaft ind demeselven soillen unse schrinmeistere alle jaire leveren uis unserem schrine zwaeinddrissich m. as 16 m. up s. Mertijns dach ind 16 m. up pinxtdach, doch binnen vier wechen na iederem vurs. termine neistvolgende unbevangen.
+  cs: |-
+    Item komu takto los padne, ten má sloužit jeden rok pod ztrátou svého bratrství {broderschaft}, a tomu mají naši správci pokladnice {schrinmeistere} každý rok vydat z naší pokladnice {schrine} třicet dva marek, totiž 16 marek na den sv. Martina a 16 marek na Letnice, avšak bez újmy {unbevangen}, [budou-li vydány] do čtyř týdnů po každém z výše řečených termínů.
+- typ: nadpis
+  uroven: 3
+  de: 3². Wanne man backen sall.
+  cs: 3². Kdy se má péci.
+- typ: odstavec
+  de: Kuchen für die Brüder.
+  cs: Koláče pro bratry.
+- typ: odstavec
+  de: |-
+    Vort so sall, der dae deint, ind zo dienen gebuirt, bi sijme eide die koichen doin machen also guet, als scheffenkoichen des hoengerichtz van alders geweijst sijnt ind ouch boeven zwene dage neit backen; ind dat segel nemant lenen. Ind sall ouch die koichen glijch guet backen uis glichem, guedem kruide, honich ind
+  cs: |-
+    Dále ten, kdo slouží a komu přísluší sloužit, má při své přísaze dát udělat koláče {koichen} tak dobré, jaké odedávna bývaly koláče šepmistrů {scheffenkoichen} Vysokého soudu {hoengerichtz}, a také je nepéci déle než dva dny; a pečeť {segel} nikomu nepůjčovat. A má také péci koláče stejně dobré ze stejně dobrého koření, medu a
+- typ: odstavec
+  de: |-
+    a) Vorl. inder. b) Darunter von anderer zeitgenössischer Hand: Zo gedenken upme lijchhoen.
+  cs: |-
+    a) V předloze inder. b) Pod tím jinou současnou rukou: Zo gedenken upme lijchhoen [Pamatovat na „lijchhoen“].[^1]
+- typ: odstavec
+  de: |-
+    ¹ Beschluss XII ist durchgestrichen und die Schrift ausgelöscht worden; sie liess sich aber nach Anwendung eines Reagens wieder lesen.
+  cs: |-
+    ¹ Usnesení XII je přeškrtnuto a písmo bylo vymazáno; po použití chemického činidla se však dalo opět přečíst.
+- typ: odstavec
+  de: ² Vgl. V sowie XI §§ 18—21.
+  cs: ² Srov. V a také XI §§ 18–21.
+poznamky:
+- n: 1
+  text: 'Lijchhoen – nejasné; snad „pohřební slepice“ (Leichhuhn), tj. dávka nebo dar při úmrtí bratra (srov. dar vosku zemřelým, XI § 7). Ponecháno nepřeloženo.'

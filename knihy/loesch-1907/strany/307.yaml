@@ -1,0 +1,43 @@
+id: '307'
+list: '307'
+strana: recto
+sken: 314
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Kürschner (Buntwörter und Pelzer)¹.
+  cs: Kožešníci (Kürschner, Buntwörter und Pelzer)¹.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    542. 1303 Juli 8. Fraternitas pellipariorum¹ in (die) episcopi Agylolphi. Die Brüder und Herren der Kürschnerbruderschaft erhalten von den Amtleuten des Kirchspiels St. Columba die Erlaubnis, ihre Gerichtsversammlungen in deren Geburhause abzuhalten.
+  cs: |-
+    542. 8. července 1303. Fraternitas pellipariorum¹ in (die) episcopi Agylolphi (Bratrstvo kožešníků, v den biskupa Agilolfa). Bratři a páni bratrstva kožešníků dostávají od úředníků farní obce sv. Kolumby povolení konat svá soudní shromáždění v jejich obecním domě (Geburhaus).
+- typ: odstavec
+  de: |-
+    Notum sit, quod domini nostri de officio videlicet officiales de unanimaᶜ voluntate favent et favebunt et consensum adhibent, quod fratres et domini fraternitatis pellipariorum imperpetuum optinebunt iudicia sua in domo officiatorum ipsorum de s. Columba duobus diebus in septimana videlicet feriis secundis et sabbatis diebus², usque ewangelium lectum est, et duobus diebus, qui dicuntur gewisse gedinge, in festo b. Pauli³ et in die b. Agilolphi⁴; ita etiam,
+  cs: |-
+    Budiž známo, že naši páni z úřadu, totiž úředníci {officiales}, jednomyslnouᶜ vůlí přejí a budou přát a dávají souhlas, aby bratři {fratres} a páni bratrstva kožešníků {fraternitatis pellipariorum} navěky konali své soudy {iudicia} v domě týchž úředníků u sv. Kolumby dva dny v týdnu, totiž v pondělí a v sobotu², dokud se nepřečte evangelium, a ve dva dny, které se nazývají „gewisse gedinge“, na svátek sv. Pavla³ a v den sv. Agilolfa⁴; a to tak, že také[^1]
+- typ: odstavec
+  de: 'c) Vorl.: unanimi.'
+  cs: 'c) Předloha: unanimi.'
+- typ: odstavec
+  de: |-
+    ¹ Vgl. oben n. 113. Die angesehene Stellung der Kürschner, die wohl zugleich Pelzhändler waren, geht auch aus der Bezeichnung als domini in n. 542 und den Namen (besonders 3 u. 15) in n. 543 hervor.
+  cs: |-
+    ¹ Srov. výše č. 113. Vážené postavení kožešníků, kteří byli zřejmě zároveň obchodníky s kožešinami, vyplývá také z jejich označení jako domini (páni) v č. 542 a ze jmen (zejména 3 a 15) v č. 543.
+- typ: odstavec
+  de: ² Montag u. Sonnabend.
+  cs: ² Pondělí a sobota.
+- typ: odstavec
+  de: ³ Jan. 25.
+  cs: ³ 25. ledna.
+- typ: odstavec
+  de: ⁴ Juli 9.
+  cs: ⁴ 9. července.
+poznamky:
+- n: 1
+  text: |-
+    Úředníci (officiales, Amtleute) farní obce sv. Kolumby tvořili samosprávu kolínské farní obce (Sondergemeinde) se sídlem v obecním domě (Geburhaus, domus officiatorum). „Gewisse gedinge“ jsou pevně stanovené (řádné) soudní dny bratrstva; svátek sv. Pavla je zde Obrácení sv. Pavla (25. ledna).

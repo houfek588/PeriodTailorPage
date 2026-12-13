@@ -1,0 +1,82 @@
+id: '208'
+list: '208'
+strana: verso
+sken: 215
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Item van eime Westerschen wisen doiche niet boeven eicht wispenninge.
+  cs: |-
+    Rovněž za bílé „westerské“ sukno {Westerschen wisen doiche} ne víc než osm bílých peněz {wispenninge}.[^1]
+- typ: odstavec
+  de: |-
+    Item van eime Norwyckswissen, Trychter, Eyckschen, Coelschen, Syber, Monsterschen, Hachenberger und dergelichen doicheren van eime ieklichen doiche zo scheren niet boeven ein m.
+  cs: |-
+    Rovněž za bílé norwichské, maastrichtské, maaseikské, kolínské, siegburské, münsterské, hachenburské a podobná sukna {doicheren} za postřih každého sukna ne víc než jednu marku {m.}.[^2]
+- typ: odstavec
+  de: |-
+    Item van eime langen van Loeven, eime puicken van Hollant, van eime langen van Mechelen, eime breiden van Bruesel und eime Iperschen und dergelichen van eime ieklichen doeche niet boeven zwenzich wispenninge.
+  cs: |-
+    Rovněž za dlouhé [sukno] z Lovaně, za „puik“ {puicken} z Holandska, za dlouhé z Mechelenu, za široké z Bruselu a za yperské a podobná za každé sukno ne víc než dvacet bílých peněz.
+- typ: odstavec
+  de: |-
+    Item van eime Brugeschenᵃ, Mechelschen, Loevenschen, Hollenschen, Bergschen up'me Soyme, Cornischen und dergelichen van eime ieklichen doiche zo scheren niet boeven seszein wispenninge.
+  cs: |-
+    Rovněž za bruggskéᵃ, mechelenské, lovaňské, holandské, [sukno] z Bergen op Zoom, cornwallské {Cornischen} a podobná za postřih každého sukna ne víc než šestnáct bílých peněz.
+- typ: odstavec
+  de: Item van eime gerdendoiche zo scheren niet boeven zwene s.
+  cs: |-
+    Rovněž za postřih sukna gerdendoich {gerdendoiche} ne víc než dva šilinky {s.}.[^3]
+- typ: odstavec
+  de: Hallenordnungen Z 87 ff. 2'—3. Abschrift von c. 1500.
+  cs: Řády haly Z 87 fol. 2'–3. Opis z doby kolem 1500.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    419. (1445—c. 1500¹). R.-V. Die Tuchscherer sollen alle Tuchkäufe, die sie abschliessen oder vermitteln, anzeigen (Bestandteil der Tafel in der Kaufhalle für fremdes Tuch²).
+  cs: |-
+    419. (1445–kolem 1500¹). Nařízení rady: Postřihači sukna mají ohlašovat všechny koupě sukna, které uzavřou nebo zprostředkují (součást tabule v kupecké hale pro cizí sukno²).
+- typ: odstavec
+  de: |-
+    Unse³ heren v. r. haint, umb mancherlei gebrech und schaeden irreᵇ assisen zo verhoeden, verdraigen, dat alle diegene, die sich an dem doichschererampt binnen irre stat Coelne as meistere des amptz generen, van nu vortan bi allen keufen ader koufeᶜ van gewande sin moegen; mit sulchem underscheide, dat sowat doichs ader gewantz si gulden ader helfen gelden, dat dieselve schorre bi iren eiden, die si unsen heren up den verbuntbreif gedain haint, binnen drin daegen, neist dairnae dat der koufe ader keufe gescheit weren, up die halle gain soellen und deme hallemeister saigen, van weime hei die doicher gegoulden hette. Und were saiche, dat einich van denselven sich daeinne vergeisse und deme hallmeister sulche (keufe) niet kunt en dede, somanchen dach hei daeinne versuimlich wurde nae den drin daigen vurs., somancheᵈ 18 m. sall hei zo boessen gelden; wilche boesse de meistere van dem ampte truwelichen bi iren eiden inforderen und die helfte dairvan up unser stede rentkaemer lieveren und die ander halfscheit dem ampte und meisteren zerzit.
+  cs: |-
+    Naši páni z rady {v. r.} se usnesli, aby předešli mnohým nedostatkům a škodám na své akcíze {assisen}, že všichni, kdo se v jejich městě Kolíně živí v cechu postřihačů sukna {doichschererampt} jako mistři {meistere} cechu, smějí od nynějška být při všech koupích sukna; s tou výhradou, že cokoli sukna nebo látky koupí nebo pomohou koupit, mají titíž postřihači {schorre} na svou přísahu, kterou složili našim pánům na Listinu spojenectví {verbuntbreif}, do tří dnů nejblíže po uskutečnění koupě nebo koupí jít na halu a říci správci haly {hallemeister}, od koho sukna koupil. A kdyby se některý z nich v tom zapomněl a takové (koupě) správci haly neoznámil, má zaplatit pokutu 18 marek za každý den, o který by se po výše řečených třech dnech opozdil; tu pokutu mají mistři cechu věrně na svou přísahu vybírat a polovinu z ní odevzdat rentovní komoře našeho města a druhou polovinu cechu a tehdejším mistrům.[^4]
+- typ: odstavec
+  de: a) Vorl. Burgeschen.
+  cs: a) Předloha má Burgeschen.
+- typ: odstavec
+  de: b) Vorl. ire.
+  cs: b) Předloha má ire.
+- typ: odstavec
+  de: c) Vorl. keufe.
+  cs: c) Předloha má keufe.
+- typ: odstavec
+  de: d) Vorl. somache.
+  cs: d) Předloha má somache.
+- typ: odstavec
+  de: |-
+    ¹ In der vorliegenden Abschrift der Tafel folgt diese R.-V. unmittelbar auf diejenige von 1445. (n. 418.)
+  cs: |-
+    ¹ V dochovaném opisu tabule následuje toto nařízení rady bezprostředně po nařízení z roku 1445 (č. 418).
+- typ: odstavec
+  de: ² Vgl. n. 394.
+  cs: ² Srov. č. 394.
+- typ: odstavec
+  de: |-
+    ³ In der vorliegenden Abschrift ist diese R.-V. durch Item an das Vorhergehende angeschlossen, ebenso der nächste Absatz.
+  cs: |-
+    ³ V dochovaném opisu je toto nařízení rady připojeno k předchozímu slovem Item, stejně tak následující odstavec.
+poznamky:
+- n: 1
+  text: |-
+    Původ „westerského“ sukna (Westersch) není jasný – snad sukno ze západních oblastí (Brabantsko, Flandry) nebo z Westerwaldu; ponecháváme podobu z tisku.
+- n: 2
+  text: |-
+    Místní určení suken: Norwyckswissen = bílé sukno z Norwiche, Trychter = z Maastrichtu (Tricht), Eyckschen = z Maaseiku, Syber = ze Siegburgu, Monsterschen = z Münsteru (snad Münstereifelu), Hachenberger = z Hachenburgu. „Puik“ (puicken) je holandské označení sukna nejlepší jakosti. „Cornischen“ = snad cornwallské (anglické) sukno.
+- n: 3
+  text: |-
+    Co je „gerdendoich“, není jasné (snad sukno z Gerdenu nebo zvláštní druh pruhovaného sukna); ponecháváme v podobě z tisku.
+- n: 4
+  text: |-
+    Listina spojenectví (Verbundbrief) z roku 1396 je kolínská ústava, na kterou přísahali členové gafflí a cechů. Postřihači sukna směli při koupích asistovat jako znalci; ohlašovací povinnost měla zajistit vybrání akcízy.

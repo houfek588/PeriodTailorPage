@@ -1,0 +1,44 @@
+id: '573'
+list: '573'
+strana: recto
+sken: 580
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    in Kraft zu setzen, dass alle Gaffelen, die bisher nur 1 Ratsherrn wählten, deren 2 wählen sollen¹².
+  cs: |-
+    uvedla v platnost, totiž že všechny gaffely {Gaffelen}, které dosud volily jen 1 radního, mají volit 2¹².
+- typ: odstavec
+  de: |-
+    Dat. Briefe, Papier, unbesiegelt.
+  cs: |-
+    Dat. Briefe, papír, nezpečetěno.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    560 B. 1499 Febr. 11. Beschwerde über das Leinen- und Sartuchamt.
+  cs: |-
+    560 B. 11. února 1499. Stížnost na cech tkalců plátna a barchetu {Leinen- und Sartuchamt}.
+- typ: odstavec
+  de: |-
+    Heinrich Schryver, geborener Bürger, an den Kölner Rat: sagt seinen Eid auf wegen Rechtsverweigerung und roher Behandlung durch die städtischen Nachtwächter. Er erwähnt, dass er den Meistern des Leinen- und Sartuchamtes zu Liebe eine Zeitlang gefangen gesessen habe, und dass diese jetzt zu ihrem „hessigen, nijdigen, unzemelichen erfulchnisse“ noch eine neue Klage gegen ihn erhoben hätten.
+  cs: |-
+    Heinrich Schryver, rodilý měšťan, kolínské radě: vypovídá svou [měšťanskou] přísahu pro odepření práva a hrubé zacházení ze strany městských nočních hlídačů. Zmiňuje, že kvůli mistrům cechu tkalců plátna a barchetu nějaký čas seděl ve vězení a že ti nyní ke svému „nenávistnému, závistivému, nepatřičnému pronásledování“ {erfulchnisse} podali proti němu ještě novou žalobu.
+- typ: odstavec
+  de: |-
+    Dat. Briefe, Papier, besiegelt.
+  cs: |-
+    Dat. Briefe, papír, zpečetěno.
+- typ: odstavec
+  de: |-
+    ¹ Auf der Rückseite: Ziechamt. Peter Buyrbach senior, Goebel Wyerstraisse, Wilhem van Rommelskirchen, Tiel van Gladbach, Heinrich Bijlstein, Clais Emmerich, Cornelis van Bair, Reynart Moelner presentaverunt anno LXXXII sabbato 8 iunii.
+  cs: |-
+    ¹ Na rubu: „Ziechamt (cech tkalců cíchovin). Peter Buyrbach starší, Goebel Wyerstraisse, Wilhem van Rommelskirchen, Tiel van Gladbach, Heinrich Bijlstein, Clais Emmerich, Cornelis van Bair, Reynart Moelner předložili roku [14]82 v sobotu 8. června.“
+- typ: odstavec
+  de: |-
+    ² Vom gleichen Tage liegt ein in demselben Sinne gehaltenes Schreiben des Fassbinderamtes an den Rat vor. Es beruft sich darauf, dass goideloff unse gaffel ind geselschaf eine groisse mennijnge van volke hait. Auf der Rückseite: Herman Junge, Johan Somer, Coynrait van Kerpen, Thomais Becker, Thijs Leiverijsen ex parte doliatorum. Presentatum sabbato 8 iunii anno etc. LXXX secundo.
+  cs: |-
+    ² Z téhož dne se dochoval dopis cechu bednářů radě téhož smyslu. Odvolává se na to, že „chvála Bohu náš gaffel a společnost má velké množství lidu“. Na rubu: „Herman Junge, Johan Somer, Coynrait van Kerpen, Thomais Becker, Thijs Leiverijsen za bednáře {ex parte doliatorum}. Předloženo v sobotu 8. června léta atd. [14]82.“

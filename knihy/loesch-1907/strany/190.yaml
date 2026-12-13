@@ -1,0 +1,127 @@
+id: '190'
+list: '190'
+strana: verso
+sken: 197
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Wachsspende f. Verstorbene.
+  cs: Dar vosku pro zemřelé.
+- typ: odstavec
+  de: |-
+    5. Vort wanne unser broeder einch aflivich wirt, dem soilen die schrijmeistere zerstůnt heimsenden 16 ℔ goitz¹ was. Ind dat gelt sal man neimen an dem irsten gelde, dat der broiderschaf in dat schrijn vallende is².
+  cs: |-
+    5. Dále, když některý náš bratr {broeder} zemře, mají mu správci pokladnice {schrijmeistere} ihned poslat domů 16 liber dobrého¹ vosku {was}. A ty peníze se mají vzít z prvních peněz, které bratrstvu {broiderschaf} připadnou do pokladnice {schrijn}².
+- typ: odstavec
+  de: Stellung von Bürgen.
+  cs: Stavění ručitelů.
+- typ: odstavec
+  de: |-
+    6. Ouch sij zu wissen, dat dieselve zwene, die dat gelt untfangent, ire burgen setzen soilen vůr gelt ind vur den dienst underᵃ alre pijnen ind vurwerden, as die vůrbrieve innehaldent.
+  cs: |-
+    6. Také budiž vědomo, že titíž dva, kteří peníze přijmou, mají postavit své ručitele {burgen} za peníze i za službu {dienst} podᵃ všemi tresty a podmínkami, jak je obsahují dřívější listiny {vůrbrieve}.
+- typ: odstavec
+  de: |-
+    Bruderschaftsbuch Z 85 f. 22'. Nach § 6 ist zu vermuten, dass auch dieser Beschluss ursprünglich in „Brief“-(Urkunden-)form abgefasst war.
+  cs: |-
+    Kniha bratrstva Z 85 f. 22'. Podle § 6 lze předpokládat, že i toto usnesení bylo původně sepsáno ve formě „listu“ (listiny).
+- typ: nadpis
+  uroven: 3
+  de: II. (1388—1404³.) Beschluss über die Kassenführung und die Verpflichtungen der Meister.
+  cs: II. (1388–1404³.) Usnesení o vedení pokladny a o povinnostech mistrů.
+- typ: odstavec
+  de: 'Ouch sij zů wissen van deme dienste, dat de sal sijn in der maissen, as herna geschreven steit:'
+  cs: 'Také budiž vědomo o službě, že má být taková, jak je dále psáno:'
+- typ: odstavec
+  de: Vorgerichte beim „Dienst“.
+  cs: Předkrmy při „službě“.
+- typ: odstavec
+  de: |-
+    1. Dat sij zů verstain: Up den dach, as man dienen sal, so solin die meistere setzen up die anrichte eine schinke ind durre vleisch, kirsen⁴ ind erberen⁵, of man sij veile vindt.
+  cs: |-
+    1. Tomu se rozumí takto: v den, kdy se má sloužit, mají mistři {meistere} postavit na kredenc {anrichte} šunku a sušené maso, třešně⁴ a jahody⁵, pokud jsou na prodej.
+- typ: odstavec
+  de: Speisenfolge bei Tafel.
+  cs: Pořadí jídel u stolu.
+- typ: odstavec
+  de: |-
+    2. Item as man essen sal gain, so sal man geiven ein guet moes ind irre zwen eine guede halve vette gans ind ganssleide darbij. Ouch sal man geiven stoer, of man in veile vindt; sowa man des stoers neit veile in vindt, so sal man geiven karpen ind barven⁶; ind guet rijs ind vladen darbij, bonen ind erwijsse⁷ ind guet broet ind gueden wijn.
+  cs: |-
+    2. Item když se půjde ke stolu, má se dát dobrá kaše {moes} a vždy dvěma dobrá půlka tučné husy a k tomu husí drůbky {ganssleide}[^1]. Také se má dát jeseter, pokud je na prodej; kde jesetera na prodej nenajdou, má se dát kapr a parma⁶; a k tomu dobrá rýže a placky {vladen}, boby a hrách⁷ a dobrý chléb a dobré víno.
+- typ: odstavec
+  de: Sendung von Speisen an Abwesende.
+  cs: Posílání jídel nepřítomným.
+- typ: odstavec
+  de: |-
+    3. Item were sache, dat unser brodere einich uslendich of kranc were, deme sal man senden zwei broet, eine guede vlesche wijns ind eine halve gans.
+  cs: |-
+    3. Item kdyby některý z našich bratří byl mimo zemi nebo nemocen, tomu se mají poslat dva chleby, dobrá láhev vína a půl husy.
+- typ: odstavec
+  de: Eid d. Meister.
+  cs: Přísaha mistrů.
+- typ: odstavec
+  de: |-
+    4. Item sij zů wissen: Sowie vur van den 700⁸ gl. ind van deme dienste geschreven steit⁹, dat solint die zwene meistere, den dat gelt velt, vursicheren ind na zu den heilgen sweiren, vaste ind stede zů halden in alle der maissen, as vurs. steit.
+  cs: |-
+    4. Item budiž vědomo: co je výše psáno o 700⁸ zlatých a o službě⁹, to mají ti dva mistři, jimž peníze připadnou, předem zaručit a potom na svaté přísahat, že to budou pevně a stále dodržovat ve všem, jak je výše psáno.
+- typ: odstavec
+  de: Neueingetretene von Geldverteilungen ausgeschlossen.
+  cs: Nově přijatí jsou vyloučeni z rozdělování peněz.
+- typ: odstavec
+  de: |-
+    5. Item sowilich man, de diesir broderschaf hernamails einiche gilt, de in sal ingein deil an deme gelde haven, as man't deilt¹⁰.
+  cs: |-
+    5. Item kdokoli si napříště toto bratrstvo {broderschaf} koupí, nemá mít žádný podíl na penězích, když se dělí¹⁰.
+- typ: nadpis
+  uroven: 3
+  de: 6. Wer disse broderschaf gelden machᵇ.
+  cs: 6. Kdo smí toto bratrstvo koupitᵇ.
+- typ: odstavec
+  de: Eintrittsgebühr für Söhne von Brüdern.
+  cs: Vstupní poplatek pro syny bratří.
+- typ: odstavec
+  de: |-
+    Item so hain wir verdragen: Sowanne dat einich van unsen broderen aflivich wirt, ind man die broderschaf verkoufen sal, sowilich
+  cs: |-
+    Item jsme se usnesli takto: kdykoli některý z našich bratří zemře a bratrstvo se má prodat, který
+- typ: odstavec
+  de: |-
+    a) under war durchgestrichen, ist aber wieder gültig gemacht. b) Diese Überschrift ist von etwas späterer Hand als der Text. Sie fehlt 1404.
+  cs: |-
+    a) under [pod] bylo přeškrtnuto, ale znovu uznáno za platné. b) Tento nadpis je psán o něco pozdější rukou než text. Roku 1404 chybí.
+- typ: odstavec
+  de: ¹ goitz fehlt 1404.
+  cs: ¹ goitz [dobrého] roku 1404 chybí.
+- typ: odstavec
+  de: '² 1404 am Rande von anderer Hand: Non.'
+  cs: '² Roku 1404 na okraji jinou rukou: Non [ne].'
+- typ: odstavec
+  de: |-
+    ³ Nach der Stellung im Buche datiert. II ist von anderer Hand geschrieben als die unmittelbar vorausgehende Satzung I.
+  cs: |-
+    ³ Datováno podle místa v knize. II je psáno jinou rukou než bezprostředně předcházející ustanovení I.
+- typ: odstavec
+  de: ⁴ Kirschen.
+  cs: ⁴ Třešně.
+- typ: odstavec
+  de: ⁵ Erdbeeren.
+  cs: ⁵ Jahody.
+- typ: odstavec
+  de: ⁶ Barbe, ein karpfenähnlicher Fisch.
+  cs: ⁶ Parma, ryba podobná kaprovi.
+- typ: odstavec
+  de: ⁷ Erbsen.
+  cs: ⁷ Hrách.
+- typ: odstavec
+  de: '⁸ 1404: 800.'
+  cs: '⁸ 1404: 800.'
+- typ: odstavec
+  de: ⁹ S. I § 1 und 2.
+  cs: ⁹ Viz I § 1 a 2.
+- typ: odstavec
+  de: ¹⁰ Vgl. eine ähnliche Bestimmung bei den Decklakenwebern n. 11 A § 6.
+  cs: ¹⁰ Srov. podobné ustanovení u tkalců přikrývek {Decklakenwebern} č. 11 A § 6.
+poznamky:
+- n: 1
+  text: 'Ganssleide (na s. 185 gassleide) – význam nejistý; snad husí drůbky (Gänseklein), případně omáčka či rosol k huse.'

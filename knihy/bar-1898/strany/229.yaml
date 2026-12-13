@@ -1,0 +1,80 @@
+id: '229'
+list: '229'
+strana: recto
+sken: 255
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ubermitz den fromen ritter hern Johan Rumlean von Coveren, amptman zu Covelentz, eyndrechtenclichin ind mit guden vurrade uberkomen syn mit gehenckenisse ind guden willen unsers gnedigen herren von Trere als umb eynen gemeynen loyn alre arbeidender lude und umb ander schedeliche sachen in der marcken zu virhuden ind umb gemeynen freden des landes da by festenclich zu bliben aen geverde etc. ind willen auch hie by blyven bis uf eyn wederruffen eyns besseren zu uberkomen.
+  cs: |-
+    jsme se prostřednictvím ctného rytíře pana Johana Rumleana z Coveren[^1], amtmana {amptman} v Koblenci, jednomyslně a po dobré předchozí poradě, se svolením a s dobrou vůlí našeho milostivého pána trevírského {gnedigen herren von Trere}, usnesli na obecné mzdě {loyn} všech pracujících lidí a na tom, jak zabránit jiným škodlivým věcem v marce {marcken}[^2] a jak pevně zachovávat obecný mír země, bez lsti {aen geverde} atd.; a chceme při tom také zůstat, dokud se odvoláním neusneseme na něčem lepším.
+- typ: odstavec
+  de: |-
+    2. Also zu virstaen, daz wir han geboden ind gesast, daz nyman von uns, er sy heymsch oder fremde, in steden, dorfferen oder lande in dem ampte zu Covelentz keynre dem andern uf dem syme schedigen in sal, it sy in wingarten, wytgarten, geseeden lande, wesen, garten oder bungarten, da ynne man schedigen mochte mit druffen, krude oder laube, mit wytholze, durre oder grune, mit graise oder eyncher fruchte dez landes, und wes man genyeßen mach, ind wer dat myt yede dem anderen dede, it were man, wyff, knechte, mede oder kint, da mede befonden wurde, mit yme enwech zu draen, der ist verfallen, dazᵃ man den menschen mit eynre oyren an eynen post slaen sall und dar zu geben alle jair eynen dieffschilling, den er auch mit funf marken abeloysen mach.
+  cs: |-
+    2. Totiž {zu virstaen}, že jsme přikázali a stanovili, že nikdo z nás, ať je domácí, nebo cizí {heymsch oder fremde}, ve městech, vesnicích nebo na venkově v koblenzském amtu[^3] nemá nikomu škodit na jeho majetku, ať ve vinicích, vrbinách, na osetých polích, loukách, v zahradách nebo sadech, kde by se dalo škodit na hroznech, zelí nebo listí, na vrbovém dříví, suchém i zeleném, na trávě nebo na jakékoli plodině země a na čemkoli, co lze užít. A kdo by to jinému udělal s čímkoli, ať by to byl muž, žena, čeledín, děvečka nebo dítě, a byl by přistižen, jak to odnáší s sebou pryč, propadá tomu, žeᵃ toho člověka mají jedním uchem přibít ke sloupu, a kromě toho má každý rok dávat jeden zlodějský šilink {dieffschilling}, který si také může vykoupit pěti markami.
+- typ: odstavec
+  de: |-
+    3. Auch ensal nyman, wer der sy, keyn vye, it sy pert, kuwe, geiß oder schaif, in dez anderen schaden laißen gaen, yme da ynne zu schedigen, so wer daz dede ind wie dicke daz geschege, da ist yclich stucke dez vyes erfallen zu rugen umb 6 ß. brab., ind die pert bynnen naichtes y dat stucke vur 5 mr., ind die swin buyßen ind enbynnen der stat zmale virboden uff virluste der swyne ind 5 mr. zu penen.
+  cs: |-
+    3. Také nikdo, ať je to kdokoli, nemá pouštět žádný dobytek, ať koně, krávy, kozy nebo ovce, do cizí škody, aby tam druhému škodil. Kdo by to udělal, a kolikrát by se to stalo, za každý kus dobytka propadá při udání[^4] pokutě 6 brabantských šilinků {ß. brab.}, za koně v noci za každý kus 5 marek {mr.}; a vepři jsou venku i uvnitř města zcela zakázáni pod ztrátou vepřů a pokutou {penen} 5 marek.
+- typ: odstavec
+  de: |-
+    4. Item han wir geboden ind gesast allen wingartluden, die durch daz jair arbeident, von allen werken umb degelichen loyn von unser frauwen dage lichtmisse an bis sente Remeistag alle dage zu geben zu snyden, zu sticken, zu graben ind zu proffen, dem heymschen 18 d. ind dem fremden umb der kerster willen 16 d. ind zu koste eynerley mitbroide ind an dem fleischtage ¹/₂ punt fleisch ind ¹/₂ quart wyns sunder zu graben 3 koppeᵇ ind an dem festeldage dem manne sin mitbroideᶜ 1 guden hering oderᵈ 4 eyer darvor ind sinen wyn als vurgeschrieven steit.
+  cs: |-
+    4. Dále jsme přikázali a stanovili [dávat] všem vinařům {wingartluden}, kteří pracují po celý rok, za všechny práce za denní mzdu {degelichen loyn} od svátku Naší Paní Hromnic {lichtmisse} až do dne sv. Remigia {sente Remeistag} každý den – za řez, kolíkování, kopání a hřížení[^5] – domácímu 18 peníků {d.} a cizímu kvůli „kerster“[^6] 16 peníků, a ke stravě jeden druh příkrmu {mitbroide} a v masitý den {fleischtage} ¹/₂ libry masa a ¹/₂ kvarty {quart} vína, avšak při kopání 3 koflíkyᵇ {koppe}; a v postní den {festeldage} muži jako jeho příkrmᶜ 1 dobrého sledě neboᵈ místo toho 4 vejce a jeho víno, jak je psáno výše.
+- typ: odstavec
+  de: |-
+    5. Item ensall nyman me arbeidender lude haben den dach, dan als manchen morgen erbs er haitᵉ und ensal auch keyn
+  cs: |-
+    5. Dále nikdo nemá mít na den více pracujících lidí, než kolik jiter {morgen} půdy {erbs} má,ᵉ a také žádný
+- typ: odstavec
+  de: |-
+    a) Von hier ab gestrichen und von einer späteren Hand geändert: der ist verfallen vor 5 mr. ind neme yman den andern dat syne, dat ächber were, den sulde man myt eynre oren an den post slain, alz von andern zyden herkomen ist.
+  cs: |-
+    a) Odtud škrtnuto a pozdější rukou změněno na: „ten propadá [pokutě] 5 marek; a kdyby někdo vzal jinému jeho [majetek], který by měl cenu {ächber}[^7], toho by měli přibít jedním uchem ke sloupu, jak je odedávna obyčejem.“
+- typ: odstavec
+  de: |-
+    b) 3 koppe ist gestrichen und in 1 quart geändert.
+  cs: |-
+    b) „3 koppe“ [3 koflíky] je škrtnuto a změněno na „1 quart“ [1 kvarta].
+- typ: odstavec
+  de: |-
+    c) Geändert in und zwein 3 hering.
+  cs: |-
+    c) Změněno na „und zwein 3 hering“ [a dvěma 3 sledě].
+- typ: odstavec
+  de: |-
+    d) Hinter oder eingefügt ykelich.
+  cs: |-
+    d) Za „oder“ vloženo „ykelich“ [každému].
+- typ: odstavec
+  de: |-
+    e) Hier findet sich von anderer Hand der spätere Zusatz: dan der eynen halben morgen hait, der sal eynen man haben und wer eynen morgen hait, der mach zwene man haben und nyt me.
+  cs: |-
+    e) Zde je jinou rukou pozdější dodatek: „neboť kdo má půl jitra, má mít jednoho muže, a kdo má jitro, smí mít dva muže a ne více.“
+poznamky:
+- n: 1
+  text: |-
+    Coveren = Kobern (dnes Kobern-Gondorf) na dolní Mosele, sídlo rytířských rodů v manství trevírských arcibiskupů; jméno ponechávám v podobě rukopisu (Johan Rumlean von Coveren).
+- n: 2
+  text: |-
+    Marka (Mark, Gemarkung) je území obce s poli, vinicemi, loukami a lesy; v nadpisu editora „Wald und Feld“ (les a pole).
+- n: 3
+  text: |-
+    „In dem ampte zu Covelentz“ – zde ampt (Amt) neznamená cech, nýbrž správní okrsek trevírského amtmana se sídlem v Koblenci.
+- n: 4
+  text: |-
+    „Erfallen zu rugen“ – rugen (rügen) = obžalovat, udat před soudem (při soudní „rüge“); pokuta se tedy vymáhá na základě udání.
+- n: 5
+  text: |-
+    Práce ve vinici: snyden = řez révy, sticken = zarážení kolíků (Stickel), graben = kopání (okopávání, rigolování), proffen = hřížení, tj. rozmnožování révy zahrabáváním výhonů do země (Propfen, Gruben).
+- n: 6
+  text: |-
+    „Umb der kerster willen“ – slovo kerster je nejasné. Smysl je, že cizí vinař dostává o 2 peníky méně než domácí, snad proto, že mu zaměstnavatel poskytuje i nocleh, nebo s ohledem na jiný prospěch; přesný výklad nenacházím, překládám proto opisem.
+- n: 7
+  text: |-
+    Čtení „ächber“ je nejisté (v tisku kurzívou, nad „a“ je zřetelná jen jedna tečka – snad poškozená přehláska); nejspíš jde o achtbar, achtbær = hodný zřetele, cenný.

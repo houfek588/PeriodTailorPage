@@ -1,0 +1,71 @@
+id: '323'
+list: '323'
+strana: recto
+sken: 330
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Ouch haint unse herren den Olvonden georloft, asverre as sij guetliche lijden, ir werk zo besein ind zo messen, as vurs. steit, dat sij binnen irre woningen 6 gezouwen haven ind halden moegen. Ind were sache, dat sij darboven me gezouwen begerden zo hain, die suellen sij winnen an genaden unser herren v. r.
+  cs: |-
+    Také naši páni Olvondům povolili, pokud po dobrém strpí, aby se jejich dílo ohledávalo a měřilo, jak výše řečeno, že smějí ve svém obydlí mít a držet 6 tkalcovských stavů {gezouwen}. A kdyby si přáli mít víc stavů, musí si je vyprosit u milosti našich pánů z rady.
+- typ: odstavec
+  de: |-
+    Datum et concordatum anno domini millesimo quadringentesimo crastino festi divisionis apostolorum.
+  cs: |-
+    Dáno a usneseno léta Páně tisícího čtyřstého nazítří po svátku Rozeslání apoštolů.[^1]
+- typ: odstavec
+  de: |-
+    Rmem. I f. 16'. Gedruckt Korth, Annalen d. Hist. Ver. f. d. Niederrhein 56 S. 187
+  cs: |-
+    Rmem. I f. 16'.[^2] Otištěno Korth, Annalen d. Hist. Ver. f. d. Niederrhein 56 S. 187
+- typ: nadpis
+  uroven: 3
+  de: II. 1400 Okt. 22. Van den Olvonden. Der Rat setzt aus Anlass ihres Streites mit den Leinewebern die Zahl ihrer Leinewebstühle und sonstigen Webstühle fest. Die Olvonden haben dem Amt keine Gebühren zu zahlen, unterstehen aber seiner Aufsicht. Sie zahlen der Stadt Accise.
+  cs: II. 22. října 1400. O Olvondech. Rada stanoví u příležitosti jejich sporu s tkalci plátna počet jejich stavů na plátno a ostatních tkalcovských stavů. Olvondové nemusejí cechu platit žádné poplatky, podléhají však jeho dozoru. Městu platí akcízu.
+- typ: odstavec
+  de: |-
+    Also as die van dem lijnenampte lange zijt her mit den Olvonden binnen Coelne zwistich undereinanderᵃ sijn gewest, so haint unse herren v. r. davan overdragen ind ire vrunde mit namen herren Johan Florijn ind Peter van Wichterich dabij geschickt, umb eindracht ind vruntschaf tuschen den van den linenampteᵇ ind den Olvonden zo maichen, nadem unse herren davan overdragen hain na formen ind maniren hijrna geschreven: alsodat die Olvonde binnen irme huse ind woningen binnen Coelne ind ire nakomelinge haven ind halden moegen, ungewunnen tgain iemande, 6 lijnengezouwen ind niet me, 4 tirteisgezouwen ind niet me, 1 scharzengezouwe ind niet me, 1 stoillakensgezouwe ind niet me ind eine groisse scharzengezouwe; ja also, sowannee die Olvonden mit der groissen scharzengezouwen wirkent of wirken doint, dat asdan die kleine scharzengezouwe ledich stain ind niet gain sal, bissolange dat die groisse gezouwe van dem werke geledicht wirt, alsodat die kleine scharzengezouwe mit der groissen gezouwen zo einer zijt zosamen niet gain sullen.
+  cs: |-
+    Protože ti z plátenického cechu {lijnenampte} byli s Olvondy v Kolíně po dlouhý čas spolu ve sporuᵃ, usnesli se o tom naši páni z rady a vyslali k tomu své přátele, jmenovitě pány Johana Florijna a Petera van Wichterich, aby zjednali svornost a přátelství mezi těmi z plátenického cechuᵇ a Olvondy, poté co se o tom naši páni usnesli ve formě a způsobem, jak je níže psáno: totiž že Olvondové a jejich nástupci smějí ve svém domě a obydlí v Kolíně mít a držet, aniž by to od kohokoli získávali,[^3] 6 stavů na plátno {lijnengezouwen} a ne víc, 4 stavy na tiretu {tirteisgezouwen} a ne víc, 1 stav na šarty {scharzengezouwe} a ne víc, 1 stav na stolicová sukna {stoillakensgezouwe} a ne víc a jeden velký stav na šarty;[^4] a to tak, že kdykoli Olvondové na velkém stavu na šarty tkají nebo dávají tkát, má malý stav na šarty stát prázdný a nesmí běžet, dokud velký stav nebude od díla uvolněn, takže malý stav na šarty a velký stav nesmějí běžet současně.
+- typ: odstavec
+  de: |-
+    Ouch haint unse herren overdragen, dat die meistere van dem ampte, die gesat sint ind gesat werden, der Olvonde werk guetliche besein ind messen sullen, gelijch die ander werk plegen zo besein ind zo messen, dat ouch die Olvonde guetliche duegen suellen. Ind were saiche, dat die meistere under den Olvonden einich werkᶜ boisswerdich vunden na gesetze des amptes, so suelen die Olvonde van alsuelchem boiswerdigen werke ire boiszen gelden ind geven, gelijch anderen van gelijchen werke geldent.
+  cs: |-
+    Také se naši páni usnesli, že mistři cechu {ampte}, kteří jsou nebo budou ustanoveni, mají dílo Olvondů po dobrém ohledávat a měřit, tak jako obvykle ohledávají a měří jiné dílo, a Olvondové to mají také po dobrém strpět. A kdyby mistři u Olvondů nalezli nějaké díloᶜ, které by podle cechovních předpisů propadlo pokutě {boisswerdich}, mají Olvondové z takového díla zaplatit a odvést své pokuty, stejně jako je z podobného díla platí jiní.
+- typ: odstavec
+  de: |-
+    Ouch sullen die Olvonde van iren werke, dat zijsbur is, ire assijse geven, gelijch anderen burgeren van dem ampte geburt zo geven.
+  cs: |-
+    Také mají Olvondové ze svého díla, které podléhá akcíze, odvádět svou akcízu {assijse}, jak ji přísluší odvádět ostatním měšťanům z cechu.
+- typ: odstavec
+  de: |-
+    Concordatum anno MCCCC crastino undecim milium virginum.
+  cs: |-
+    Usneseno léta 1400 nazítří po svátku jedenácti tisíc panen.[^5]
+- typ: odstavec
+  de: |-
+    Rmem. I f. 18. Gedruckt bei Keutgen, Urkunden zur städtischen Verfassungsgeschichte S. 476, Korth, Annalen des Hist. Ver. f. d. Niederrhein 56 S. 188.
+  cs: |-
+    Rmem. I f. 18. Otištěno u Keutgena, Urkunden zur städtischen Verfassungsgeschichte S. 476, Korth, Annalen des Hist. Ver. f. d. Niederrhein 56 S. 188.
+- typ: odstavec
+  de: a) Vorl. underenander.
+  cs: a) Předloha má underenander.
+- typ: odstavec
+  de: b) linenampte für durchgestrichenes wullenampte.
+  cs: b) linenampte místo přeškrtnutého wullenampte (cech tkalců vlny).
+- typ: odstavec
+  de: c) einich werk ist übergeschrieben.
+  cs: c) einich werk je připsáno nad řádek.
+poznamky:
+- n: 1
+  text: Svátek Rozeslání apoštolů (Divisio apostolorum) připadá na 15. července; datum je tedy 16. července 1400, jak uvádí editor v záhlaví.
+- n: 2
+  text: Rmem. = Ratsmemorialbuch, pamětní kniha kolínské rady (Historisches Archiv der Stadt Köln).
+- n: 3
+  text: „ungewunnen tgain iemande“ – doslova „nezískané vůči komukoli“; míněno patrně, že Olvondové nemusejí za tyto stavy získávat (kupovat) členství v cechu ani nikomu nic platit (srov. záhlaví editora „nemusejí cechu platit žádné poplatky“).
+- n: 4
+  text: Šarta (scharze, scharte) – hrubší tkanina, zřejmě keprová (typu serže), na niž měli v Kolíně vlastní cech tkalci šart (Schartenweber); stoillaken – patrně sukno na potahy stolic a lavic (Stuhllaken). Výklad obou slov je nejistý.
+- n: 5
+  text: Svátek sv. Voršily a jedenácti tisíc panen (21. října), kolínských patronek; datum je tedy 22. října 1400.

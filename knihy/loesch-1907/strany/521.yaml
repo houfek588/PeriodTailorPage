@@ -1,0 +1,81 @@
+id: '521'
+list: '521'
+strana: recto
+sken: 528
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    768. 1435 Jan. 26 (am tag des heiligen Policarpi) ist eine (jetzt verlorene) Ordnung des Wollenamts abgefasst. Diese fand sich unter anderen Ordnungen (eine von 1537 erwähnt) in einem alten mit Pergament eingebundenen und mit daumendicken Brettern bekleideten Buche.
+  cs: |-
+    768. 26. ledna 1435 (am tag des heiligen Policarpi – v den sv. Polykarpa) byl sepsán (nyní ztracený) řád cechu tkalců vlny {Wollenamts}. Nacházel se mezi jinými řády (zmiňuje ho řád z roku 1537) ve staré knize vázané v pergamenu a opatřené deskami tlustými na palec.
+- typ: odstavec
+  de: |-
+    Bericht in einem Amtsbuche des Wollenamts geschrieben c. 1675, Düsseldorf St.-A., Kurcöln, Stadt C. Versch. Gerechts. n. 18 f. 3'.
+  cs: |-
+    Zpráva v cechovní knize cechu tkalců vlny psané kolem roku 1675, Düsseldorf St.-A., Kurcöln, Stadt C. Versch. Gerechts. n. 18 f. 3'.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    769. 1437—1475¹. Beschwerde des Heinrich von Wipperfürth.
+  cs: |-
+    769. 1437–1475¹. Stížnost Heinricha von Wipperfürth.
+- typ: odstavec
+  de: |-
+    Heinrich von Wipperfürth, der früher ein Mitglied des Kölner Wollenamtes war, beschwert sich bei 2 genannten Amtleuten Gerhards, Herzogs von Jülich und zu dem Berge, Grafen von Ravensberg, zweimal ungerecht und gewaltsam in Köln gepfändet worden zu sein, das eine mal, da ich mine doiche hait stain gerechket na des amptz gewoende ind warde der steide siegel. Weder bei dem Wollenamte noch bei dem Rate zu Köln sei ihm in dieser Sache Recht widerfahren.
+  cs: |-
+    Heinrich von Wipperfürth, dříve člen kolínského cechu tkalců vlny, si stěžuje u 2 jmenovaných úředníků Gerharda, vévody jülišského a bergského, hraběte z Ravensbergu, že byl v Kolíně dvakrát nespravedlivě a násilím obstaven {gepfändet}, jednou „když jsem měl svá sukna {doiche} napnutá podle zvyklosti cechu a čekal na městskou pečeť“[^1]. Ani u cechu tkalců vlny, ani u rady v Kolíně se mu v této věci nedostalo práva.
+- typ: odstavec
+  de: |-
+    Zunfts. Papierbl.
+  cs: |-
+    Zunfts. Papírový list.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    770. 1442 Juni 8². Dat punt van dem wullenampte as van der zangen, dat man zo allen halven jairen lesen sall.
+  cs: |-
+    770. 8. června 1442². Článek cechu tkalců vlny o plombovacích kleštích {zangen}, který se má číst každého půl roku[^2].
+- typ: odstavec
+  de: |-
+    Der Text entspricht n. 756 § 1 mit den dort vermerkten Abweichungen. Ursprünglich war nur der Text von n. 756 in Rmem. I f. 61' verbessert worden, dann wurde Ende des 15. Jahrh. die berichtigte Ratsverordnung mit Weglassung der §§ 2—9 in Rmem. II auf das frei gebliebene erste Blatt geschrieben. Dorther ist die Überschrift entnommen, im übrigen ist der Text nach Rmem. I gegeben.
+  cs: |-
+    Text odpovídá č. 756 § 1 s odchylkami, které jsou tam poznamenány. Původně byl opraven jen text č. 756 v Rmem. I f. 61', potom bylo koncem 15. století opravené nařízení rady bez §§ 2–9 zapsáno do Rmem. II na první list, který zůstal volný. Odtud je převzat nadpis, jinak je text podán podle Rmem. I.
+- typ: odstavec
+  de: |-
+    Rmem. II f. 1.
+  cs: |-
+    Rmem. II f. 1.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    771. 1443 Febr. 11. R.-V. über die Prüfung des mit Waid gefärbten Wollentuchs, ob es hinreichend stark gefärbt sei³.
+  cs: |-
+    771. 11. února 1443. Nařízení rady o zkoušce vlněného sukna barveného borytem {Waid}, zda je obarveno dostatečně silně³.
+- typ: odstavec
+  de: |-
+    Gedruckt Stein II SS. 304—305.
+  cs: |-
+    Otištěno Stein II s. 304–305.
+- typ: odstavec
+  de: |-
+    ¹ Datiert nach der Regierungszeit des Herzogs Gerhard.
+  cs: |-
+    ¹ Datováno podle doby vlády vévody Gerharda.
+- typ: odstavec
+  de: |-
+    ² Juni 15 in das Memorialbuch eingetragen laut Bemerkung Rmem. I f. 61'. Dort ist auch vermerkt: Addita fuerunt hec verba die 8 iunii MCCCCXLII de mandato dominorum moderni et antiqui consulatus et eciam concordatum de unanimo consensu, ut hec convencio debeat firmiter observari.
+  cs: |-
+    ² 15. června zapsáno do pamětní knihy {Memorialbuch} podle poznámky Rmem. I f. 61'. Tam je také poznamenáno: „Tato slova byla připojena 8. června 1442 z příkazu pánů nynější i staré rady a bylo také jednomyslně usneseno, aby se tato úmluva pevně zachovávala.“
+- typ: odstavec
+  de: |-
+    ³ Eine ältere Fassung v. 1434 s. als n. 766 II §§ 1—3.
+  cs: |-
+    ³ Starší znění z roku 1434 viz pod č. 766 II §§ 1–3.
+poznamky:
+- n: 1
+  text: 'Kolínsky „da ich mine doiche hait stain gerechket na des amptz gewoende ind warde der steide siegel“: sukna se po valchování napínala na rámu (recken = napínat) a teprve pak je cech ohledal a opatřil městskou pečetí (olověnou plombou).'
+- n: 2
+  text: 'Zangen = plombovací kleště, jimiž cech tkalců vlny vtiskoval do olověných plomb na ohledaných suknech městskou značku (srov. č. 756 „van dem wullenampte ind irre zangen“). Sloveso „lesen“ může znamenat i „vybírat“ – podle č. 756 § 1 si mistři každého půl roku volili čtyři mistry, kteří s kleštěmi obcházeli; zde překládáno „číst“ (předčítat).'

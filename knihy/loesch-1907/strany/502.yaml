@@ -1,0 +1,75 @@
+id: '502'
+list: '502'
+strana: verso
+sken: 509
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 749. c. 1400—1409¹. Amtsbeschluss betr. die Kennzeichnung fehlerhafter Tücher².
+  cs: 749. Kolem 1400–1409¹. Usnesení cechu o označování vadných suken².
+- typ: odstavec
+  de: 'Id sij zo wijssen, dat oeverdragen is umb des gemeinen amptz beste:'
+  cs: 'Budiž známo, že se kvůli dobru celého cechu {amptz} ujednalo:'
+- typ: odstavec
+  de: Were sache, dat man einche doiche vunde, die wandelberich sint, ind die man mit waisse segelen seulde, der doiche en sall man numme besegelen mit waisse; dan man denselven doichen, die wandelwerich sint, ieklichem beide litzen afrijssen sall, updat der koufman die wandelweriche doiche kenne vur den guden doicheren.
+  cs: Kdyby se našla nějaká sukna {doiche}, která jsou vadná {wandelberich} a která by se měla pečetit voskem {waisse}, ta sukna se už nemají voskem pečetit; nýbrž každému z těchto vadných suken se mají utrhnout oba okraje {litzen}, aby kupec poznal vadná sukna od dobrých.
+- typ: odstavec
+  de: Erstes Hallenbuch Z 191 f. 10' oben.
+  cs: První kniha haly Z 191 f. 10' nahoře.
+- typ: nadpis
+  uroven: 2
+  de: 750. c. 1400—1409³. Amtsbeschluss betr. die Versäumung des Hallengerichtes.
+  cs: 750. Kolem 1400–1409³. Usnesení cechu o zameškání soudu v hale.
+- typ: odstavec
+  de: 'Ouch sij zo wijssen, dat oeverdragen is⁴: Wanne die richter up der hallen zerzijt dengenen, die die zangen haint ind umbgeint blien zerzijt, ein gebot gevent, dat sij komen solen vur die ramen of up die halle, einche bespraechen doiche zo oirdelen, sowe asdan dar niet en kompt van in, id sij meister of broider, der gilt 2 s. zo boissen.'
+  cs: 'Také budiž známo, že se ujednalo⁴: kdykoli soudci v hale {hallen} toho času přikážou těm, kdo mají plombovací kleště {zangen} a toho času obcházejí a plombují, aby přišli k rámům {ramen} nebo do haly posoudit nějaká napadená {bespraechen} sukna, kdo z nich tehdy nepřijde, ať mistr nebo bratr, zaplatí 2 šilinky pokuty.'
+- typ: odstavec
+  de: Erstes Hallenbuch Z 191 f. 10' Mitte.
+  cs: První kniha haly Z 191 f. 10' uprostřed.
+- typ: nadpis
+  uroven: 2
+  de: 751. c. 1400—1409⁵. Amtsbeschluss, der verschiedene Verbote enthält.
+  cs: 751. Kolem 1400–1409⁵. Usnesení cechu obsahující různé zákazy.
+- typ: odstavec
+  de: Lammwolle nicht zu färben.
+  cs: Jehněčí vlna se nesmí barvit.
+- typ: odstavec
+  de: 1. Vort so is gemeinlich verdragen, dat⁶ man geine lampwolle, sij sij geslagen of ungeslagen, of sus ander wolle, die man mit dem boigen sleit, niet verwen en sall. Wer darweder dede, de sall van eime ieklichen clude einen gl. zu boissen gelden.
+  cs: 1. Dále se všichni společně usnesli, že⁶ se nemá barvit žádná jehněčí vlna {lampwolle}, ať šlehaná, nebo nešlehaná, ani jiná vlna, která se šlehá lukem {boigen}[^1]. Kdo by proti tomu jednal, zaplatí z každého klubka {clude}[^2] jeden zlatý {gl.} pokuty.
+- typ: odstavec
+  de: Verbot des Garnkaufs.
+  cs: Zákaz nákupu příze.
+- typ: odstavec
+  de: 2ᵃ. Vort so en sall man gein Franckforder garn noch gein garn gelden. Wer darweder dede, asmennich clude as hei gulde, asmenchen gl. sall hei zu boissen gelden ind darzu dat garn verloren hainᵇ.
+  cs: 2ᵃ. Dále se nemá kupovat žádná frankfurtská příze {garn} ani [jiná] příze. Kdo by proti tomu jednal, kolik klubek by koupil, tolik zlatých pokuty zaplatí a k tomu přízi ztratíᵇ.
+- typ: odstavec
+  de: a) Am Rande non. Ersetzt durch n. 766 V § 7.
+  cs: a) Na okraji non. Nahrazeno č. 766 V § 7.
+- typ: odstavec
+  de: 'b) Hier ist mit anderer Tinte eingeschoben: Ind wen man damit bezijet, der mach mit eide afgain of hei sall die boisse gelden.'
+  cs: 'b) Zde je jiným inkoustem vloženo: Ind wen man damit bezijet, der mach mit eide afgain of hei sall die boisse gelden (A koho z toho obviní, ten se může očistit přísahou, jinak zaplatí pokutu).'
+- typ: odstavec
+  de: ¹ Datiert nach dem Platze in der Vorlage. Andere Tinte als in n. 745, auch fehlt die rote Verzierung der Initiale.
+  cs: ¹ Datováno podle místa v předloze. Jiný inkoust než v č. 745, chybí také červená výzdoba iniciály.
+- typ: odstavec
+  de: ² Am Rande vacat, d. h. kassiert. Ersetzt durch n. 766 I § 12. Vgl. n. 745 I § 11.
+  cs: ² Na okraji vacat, tj. zrušeno. Nahrazeno č. 766 I § 12. Srov. č. 745 I § 11.
+- typ: odstavec
+  de: ³ Datiert nach dem Platze in der Vorlage.
+  cs: ³ Datováno podle místa v předloze.
+- typ: odstavec
+  de: '⁴ 1434 statt der Worte bis is nur: Ouch.'
+  cs: '⁴ [Redakce z] roku 1434 má místo slov až po is pouze: Ouch (Také).'
+- typ: odstavec
+  de: ⁵ Datiert nach dem Platze in der Vorl. Andere Schrift als in der vorausgehenden n. 750.
+  cs: ⁵ Datováno podle místa v předloze. Jiné písmo než v předchozím č. 750.
+- typ: odstavec
+  de: '⁶ Anfang 1434: Vortme sall.'
+  cs: '⁶ Začátek v [redakci z] roku 1434: Vortme sall.'
+poznamky:
+- n: 1
+  text: 'Šlehání vlny lukem (mit dem boigen slaen) – vlna se načechrávala a čistila chvěním tětivy luku; tak se zpracovávala hlavně krátká, horší vlna, která se pak nehodila na jakostní sukno.'
+- n: 2
+  text: 'Clude (Klude, Kloot) – dobová jednotka váhy vlny a příze, doslova „klubko, chuchvalec“; přesná hodnota v Kolíně z textu nevyplývá.'

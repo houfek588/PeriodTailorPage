@@ -1,0 +1,82 @@
+id: '426'
+list: '426'
+strana: verso
+sken: 433
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Monopol der Lehrmädchenhaltung für die Reichen.
+  cs: Výsadní právo bohatých držet učednice.
+- typ: odstavec
+  de: '1. Item dat derde punte des brieves vermag: Folgt der wesentliche Inhalt von n. 62 § 4.'
+  cs: '1. Item třetí bod listiny {brieves} zní: Následuje podstatný obsah č. 62 § 4.'
+- typ: odstavec
+  de: Item dat dit punte vur eigennutz allein ind weder ein gemeintes is, schint, dat allein 4 ader 6, de so rich sin, dat sij jars 2ᵃ ader 3000 gl. umb roe sijden zo geven vermoigen, ind anders niemantz beide dochtere ind ouch ersselfs kindere leren ind nutz davan haven mogen, ouch vur houftsijdmecherschen allein in dem ampte gehalden ind geacht werdenᵇ, ind sus erbere lude, de dat ampt geliert hatten ind meistlichen wail konten, die sulchs verlochs niet en hân, en sijnt ouch in dem ampte vur houftsijdmechersen niet gehalden noch geachtetᶜ, en moessen ouch eigene dochtere ader ouch erssolfs kindere bij andere erbere borger goeden niet leren noch den nutz ader furdel davan haven, al is't, dat sij dat ampt so wale ind villichten besser, dan degene, de eressolffs goet zo maichen vermogen, konnen. Ind daeuis schijnt, dat degene, de dat sijdampt bij eresselfs gode niet konnen geovenᵈ glich de anderen sijdmecherschen, niet gefrijet en sin in dem brieve, da doch andere ampten zo Collen als goltsmede, schildere etc. wale de arme als de riche glijch moessen gefrijet sin, lerkneichte ader lermade zo halden ind zo leren sowale bij anderen luden goder als eren eigenen goderen zo machen¹.
+  cs: Item že tento bod slouží jen vlastnímu prospěchu a je proti obecnému [dobru], je zřejmé z toho, že jen 4 nebo 6 [hedvábnic], které jsou tak bohaté, že mohou ročně vydat 2ᵃ nebo 3000 zlatých za surové hedvábí {roe sijden}, a nikdo jiný, smějí učit jak učednice {dochtere}, tak vlastní děti a mít z toho užitek a jen ony jsou v cechu pokládány a váženy za samostatné hedvábnice {houftsijdmecherschen}ᵇ; a jiné poctivé osoby, které se řemeslu vyučily a ovládají je mistrovsky, ale takový kapitál {verlochs} nemají, nejsou v cechu pokládány ani váženy za samostatné hedvábniceᶜ a nesmějí ani vlastní učednice či vlastní děti učit na zboží jiných ctihodných měšťanů, ani z toho mít užitek či prospěch, ačkoli řemeslo ovládají stejně dobře a možná lépe než ty, které mohou zpracovávat vlastní zboží. A z toho je patrné, že ty, které nemohou provozovat hedvábnické řemeslo s vlastním zbožímᵈ jako ostatní hedvábnice, nemají v listině výsadu, ačkoli v jiných cechech v Kolíně, jako u zlatníků, malířů {schildere} atd., musejí být chudí i bohatí stejně oprávněni držet učně nebo učednice {lermade} a učit je pracovat jak na zboží jiných lidí, tak na svém vlastním¹.[^1]
+- typ: odstavec
+  de: Thatsächl. Verarbeitung auswärts gesponnener Seide.
+  cs: Skutečné zpracování hedvábí spředeného jinde.
+- typ: odstavec
+  de: '2. Item dat sesteᵉ punt des brieves vermach: Folgt der wesentliche Inhalt von n. 62 § 7.'
+  cs: '2. Item šestýᵉ bod listiny zní: Následuje podstatný obsah č. 62 § 7.'
+- typ: odstavec
+  de: Item dat alhie zo Collen sijde, de zo Venedyen gesponnen was, fort geferft was ind bereit worden is, wijrt sijch zo sijnen zijden findenᶠ.
+  cs: Item že zde v Kolíně bylo hedvábí, které bylo spředeno v Benátkách, dále barveno a zpracováno, to se v pravý čas ukážeᶠ.
+- typ: odstavec
+  de: Zulassung ehemals fortgezogener Seidmacherinnen.
+  cs: Připouštění hedvábnic, které se dříve odstěhovaly.
+- typ: odstavec
+  de: '3. Item dat 10deᵍ punt vermach: Folgt der wesentliche Inhalt von n. 62 § 11.'
+  cs: '3. Item desátýᵍ bod zní: Následuje podstatný obsah č. 62 § 11.'
+- typ: odstavec
+  de: Item is dit wale gehalden worden mit dengenen, die van dem sijdeampte vaeste uis Colne geruimpt sijnt, wijrt sich allet zo sijnen zijden fijndenʰⁱ.
+  cs: Item zda se to dobře dodržovalo u těch, které z cechu hedvábnic natrvalo odešly z Kolína, to vše se v pravý čas ukážeʰⁱ.
+- typ: odstavec
+  de: Widerrechtl. Zulassung der Knotenseide.
+  cs: Protiprávní připouštění uzlového hedvábí.
+- typ: odstavec
+  de: '4. Item dat 14deᵏ, punte des brieves vermach: Das Folgende entspricht n. 62 § 15.'
+  cs: '4. Item čtrnáctýᵏ bod listiny zní: Následující odpovídá č. 62 § 15.'
+- typ: odstavec
+  de: Item men besie doch, we dat punte gehalden worden is in dem ferfhuse zom Lewen², do den meistere ind meisterschen de
+  cs: Item ať se jen prověří, jak se tento bod dodržoval v barvírně {ferfhuse} U Lva², když mistři a mistrové {meisterschen}
+- typ: odstavec
+  de: a) Vor II ist III durchgestrichen.
+  cs: a) Před II je škrtnuto III.
+- typ: odstavec
+  de: b) Der Satz von ouch bis werden am Rande von gleicher Hand nachgetragen.
+  cs: b) Věta od ouch po werden je dopsána na okraji toutéž rukou.
+- typ: odstavec
+  de: c) Von en sijnt bis geachtet von gleicher Hand am Rande nachgetragen.
+  cs: c) Od en sijnt po geachtet dopsáno toutéž rukou na okraji.
+- typ: odstavec
+  de: 'd) Hinter geoven sind die Worte: in dem brieve durchgestrichen.'
+  cs: 'd) Za geoven jsou škrtnuta slova: in dem brieve.'
+- typ: odstavec
+  de: e) Für durchstrichenes eichte.
+  cs: e) Místo škrtnutého eichte.
+- typ: odstavec
+  de: 'f) Hinter § 2 folgt durchstrichen u. mit d. Randbemerkung: non stat in veteri littera d. h. in d. A.-Br. v. 1470 folgender Paragraph: Item dat zende punte vermach: Folgt der wesentliche Inhalt von n. 64 § 11. Item is dit bisherzo wale gehalden worden, ind wijrt solchs noch degelix wale gehalden, solchs wijrt sich ouch zo sijnen zijden fijnden.'
+  cs: 'f) Za § 2 následuje škrtnutý, s poznámkou na okraji non stat in veteri littera (není ve staré listině), tj. v cechovní listině z roku 1470, tento paragraf: Item dat zende punte vermach (Item desátý bod zní): Následuje podstatný obsah č. 64 § 11. Item is dit bisherzo wale gehalden worden, ind wijrt solchs noch degelix wale gehalden, solchs wijrt sich ouch zo sijnen zijden fijnden (Item zda se to dosud dobře dodržovalo a zda se to ještě denně dobře dodržuje, to se také v pravý čas ukáže).'
+- typ: odstavec
+  de: g) Statt durchstrichenem 15de.
+  cs: g) Místo škrtnutého 15de.
+- typ: odstavec
+  de: h) Vorl. fijndenden.
+  cs: h) Předloha fijndenden.
+- typ: odstavec
+  de: 'i) Statt der Worte von dengenen bis fijnden stand ursprünglich da: Aleyt Honemans, Gijrtgijn van Luntz ind Lyblars suster etc, dat frage men.'
+  cs: 'i) Místo slov od dengenen po fijnden stálo původně: Aleyt Honemans, Gijrtgijn van Luntz ind Lyblars suster etc, dat frage men (Aleyt Honemans, Gijrtgijn van Luntz a Lyblarova sestra atd., na to ať se zeptají).'
+- typ: odstavec
+  de: 'k) Statt d. durchstrichenen: 19de.'
+  cs: 'k) Místo škrtnutého: 19de.'
+- typ: odstavec
+  de: ¹ Der Transfixbrief von 1506 Jan. 14 erlaubt den Seidmacherinnen nur noch die Verarbeitung ihrer eigenen Seide. (Z 174 VI.)
+  cs: ¹ Transfix ze 14. ledna 1506 povoluje hedvábnicím již jen zpracování vlastního hedvábí. (Z 174 VI.)
+- typ: odstavec
+  de: ² S das Gerichtsprotokoll n. 662 über den Vorfall von 1490 Juli 15.
+  cs: ² Viz soudní protokol č. 662 o události z 15. července 1490.
+poznamky:
+- n: 1
+  text: 'Gerhard von Wesel kritizuje, že podle cechovní listiny smějí učednice držet jen bohaté samostatné hedvábnice (houftsijdmecherschen), které nakupují surové hedvábí na vlastní účet a dávají je zpracovávat (verlach = vklad, kapitál). Chudší mistrové, které pracují na hedvábí cizích kupců, učednice držet nesměly. Gefrijet = obdařen výsadou, oprávněn.'

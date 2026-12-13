@@ -1,0 +1,93 @@
+id: '200'
+list: '200'
+strana: verso
+sken: 207
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    anderem gereitschaft. Vort sall man die koichen backen vur kirsmissen, ind sobalde man den geswoeren becker haven mach, ind iederem broider der koichen vier heimsenden sonder vur s. Thomas dage.
+  cs: |-
+    jiných přísad. Dále se mají koláče {koichen} péci před Vánocemi {kirsmissen}, a to jakmile lze mít přísežného pekaře {geswoeren becker}, a každému bratrovi {broider} se mají poslat domů čtyři z těch koláčů, a to ještě před dnem sv. Tomáše.
+- typ: nadpis
+  uroven: 3
+  de: 4. Wanne man dienen sallᵃ.
+  cs: 4. Kdy se má sloužitᵃ.
+- typ: odstavec
+  de: Termin und Ansagung des Dienstes.
+  cs: Lhůta a ohlášení služby.
+- typ: odstavec
+  de: |-
+    Vort so sall, der da deint, ind zo dienen gebuirt, dienen binnen vier wechen na s. Johans dage zo mitzsomer up einen dach, as man anderswae neit en deint; ind dat man it den broideren kuntdoe des aeventz mit unserem boiden, wae man dienen sall.
+  cs: |-
+    Dále ten, kdo slouží {deint} a komu přísluší sloužit, má posloužit do čtyř týdnů po svátku sv. Jana o letním slunovratu, a to v den, kdy se nikde jinde neslouží; a bratřím se má večer předtím po našem poslovi {boiden} ohlásit, kde se bude sloužit.
+- typ: odstavec
+  de: § 5 entspricht XI § 6 mit dort vermerkten Abweichungen.
+  cs: § 5 odpovídá XI § 6 s odchylkami tam poznamenanými.
+- typ: nadpis
+  uroven: 3
+  de: 6. Schrinmeister zo kesenᵇ.
+  cs: 6. Volba správce pokladniceᵇ.
+- typ: odstavec
+  de: Schreinmeisterwahl.
+  cs: Volba správců pokladnice.
+- typ: odstavec
+  de: |-
+    Vort up den dach des deinst sall man einen neuwen schrinmeister kesen ind der sall zwei jair bliven. Ind wer also gekoeren wirt, sall sijch neit weigeren.
+  cs: |-
+    Dále se má v den služby zvolit nový správce pokladnice {schrinmeister} a ten má zůstat dva roky. A kdo bude takto zvolen, nemá se zdráhat.
+- typ: odstavec
+  de: Bei Verminderung unter 12 Brüder.
+  cs: Při poklesu pod 12 bratří.
+- typ: odstavec
+  de: |-
+    7. Vort of't sijch gevele, datᶜ unser broidere min wurden dan zwelf, so mach man ein verkoufen. Sowae dan ein eirber man of unser broider kijndere einich deser broiderschaft gesoent, so suellen unser broidere soene vurgain ind die broderschaft vur einem vremden haven vur zein overlensche gl.
+  cs: |-
+    7. Dále kdyby se stalo, žeᶜ by nás bratří bylo méně než dvanáct, může se jedno [bratrství] prodat. Kdyby pak o toto bratrství {broiderschaft} žádal některý počestný muž nebo některé z dětí našich bratří, mají mít synové našich bratří přednost a dostat bratrství před cizím za deset rýnských zlatých {overlensche gl.}.[^1]
+- typ: odstavec
+  de: Ebd. ff. 31—31'.
+  cs: Tamtéž f. 31–31'.
+- typ: nadpis
+  uroven: 3
+  de: 'XIV. Bald nach 1487 Apr. 3. Beschluss: Des boden loin¹.'
+  cs: 'XIV. Brzy po 3. dubnu 1487. Usnesení: Mzda posla¹.'
+- typ: odstavec
+  de: |-
+    Item ouch is verdroigen, dat unse boide sall haven zwene koichen, wilche koichen ouch uisrichten sall, der da deint.
+  cs: |-
+    Item je také usneseno, že náš posel má dostávat dva koláče, které mu má rovněž vydat ten, kdo slouží.
+- typ: odstavec
+  de: Ebd. f. 31' als Zusatz zu XIII von anderer Hand.
+  cs: Tamtéž f. 31' jako dodatek k XIII jinou rukou.
+- typ: nadpis
+  uroven: 2
+  de: 413. c. 1400. Zweite Ordnung der Kaufhalle für fremdes Tuch. (Erweiterung von n. 408.)
+  cs: 413. Kolem 1400. Druhý řád kupecké haly pro cizí sukno. (Rozšíření č. 408.)
+- typ: odstavec
+  de: Gedruckt Stein II SS. 117—118.
+  cs: Otištěno Stein II SS. 117–118.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    414. c. 1400. Die 2 Gewandschneider, die mit der Eintreibung der Accise vom Gewandschnitt beauftragt sind, sollen schwören, jeden anzuzeigen, der ohne das Recht zum Gewandschnitt oder die Bruderschaft gewonnen zu haben, den Gewandschnitt ausübt. Auch sollen sie alle Bussen rücksichtslos eintreiben².
+  cs: |-
+    414. Kolem 1400. Oba kupci se suknem {Gewandschneider}, kteří jsou pověřeni vybíráním akcízy {Accise} z prodeje sukna na střih {Gewandschnitt}, mají přísahat, že udají každého, kdo provozuje prodej sukna na střih, aniž získal právo k němu nebo bratrstvo. Také mají bezohledně vymáhat všechny pokuty².
+- typ: odstavec
+  de: Gedruckt Stein I S. 220. Vgl. ebd. SS. 283 n. 530.
+  cs: Otištěno Stein I S. 220. Srov. tamtéž SS. 283 č. 530.
+- typ: odstavec
+  de: a) Vgl. XI § 5. b) Vgl. XI § 16. c) Vgl. XI § 9.
+  cs: a) Srov. XI § 5. b) Srov. XI § 16. c) Srov. XI § 9.
+- typ: odstavec
+  de: ¹ Vgl. V § 4 und XI § 17.
+  cs: ¹ Srov. V § 4 a XI § 17.
+- typ: odstavec
+  de: |-
+    ² 1453 Nov. 28 schafft der Rat diese 2 Gewandschneider ab. Die Hallerichter sollen statt ihrer die Bussen eintreiben. 1454 Okt. 13 wird dieser Beschluss (was Knipping übersieht) wieder aufgehoben. Siehe Stein II S. 371, Knipping I S. LXVII Anmerk. 5.
+  cs: |-
+    ² 28. listopadu 1453 rada tyto 2 kupce se suknem zrušila; místo nich mají pokuty vymáhat halští rychtáři {Hallerichter}. 13. října 1454 bylo toto usnesení (což Knipping přehlíží) opět zrušeno. Viz Stein II S. 371, Knipping I S. LXVII pozn. 5.
+poznamky:
+- n: 1
+  text: 'Závěr „die broderschaft vur einem vremden haven vur zein overlensche gl.“ lze číst buď jako cenu (bratrství za deset zlatých), nebo jako zvýhodnění oproti cizímu (o deset zlatých levněji); podle dřívějších cen (40 zl. pro syny, 50 zl. pro cizí, XI a X) je pravděpodobnější druhý výklad. Překlad drží doslovné znění.'

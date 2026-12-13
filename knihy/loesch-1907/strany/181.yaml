@@ -1,0 +1,61 @@
+id: '181'
+list: '181'
+strana: recto
+sken: 188
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    brůder verdeynt of unverdeynt, dye zo gademe steyt under den gedemen, hailf alsovele, as he giet den schroderen zo vorincgen, van watkůnne gewainde dat is, dat gesnyden wirt ove gainz verkoicht, geven sal dengienen ůp sinen eyt, die darzo geschickit sijnt, alleweichgelichs up den satersdaych. Weir't oich saiche, dat eyman gewaint verkoichte ayn vorincge, nochdan so sal he syn gebůr geven up synen eyt alle satersdays gelich deme gewainde, danave he vorincge geve.
+  cs: |-
+    bratr {brůder}, vysloužilý i nevysloužilý, který stojí u krámu {gademe} pod kramy, má při své přísaze každý týden v sobotu odevzdávat těm, kdo jsou k tomu vysláni, polovinu toho, co dává krejčím {schroderen} jako dohodné {vorincgen}, z jakéhokoli druhu sukna {gewainde}, které se stříhá nebo prodává celé. Kdyby také někdo prodal sukno bez dohodného, má přesto při své přísaze každou sobotu odevzdat svůj díl {gebůr} stejně jako ze sukna, z něhož by dohodné dával.
+- typ: odstavec
+  de: Versäumung der Versammlungen.
+  cs: Zameškání shromáždění.
+- typ: odstavec
+  de: |-
+    6. Ever sowa den brůderen gemeynencligen, byinanderen ze sine, geboden wirt, sowilch broder dar neyt in kůympt, zerzijt as ime geboden wirt, de gilt ze boissen 16 d., de he up sine sichergeyt des neisten satersdays darna geven sal dengienen, dein't bevolen is under den geydemen.
+  cs: |-
+    6. Dále kdykoli se všem bratřím nařídí, aby se sešli, a některý bratr nepřijde v dobu, kdy je mu to nařízeno, zaplatí 16 peníků {d.} pokuty {boissen}, které má při své záruce odevzdat nejbližší sobotu potom těm, jimž je to pod kramy svěřeno.
+- typ: odstavec
+  de: |-
+    Alle dyse půnt solen důren eyn gaintz jar ůs, man in wille sij mit deme meisten parte mynren of meyrren. Datum et actum anno domini MCCC tricesimo nono sabbato ante festum b. Viti et Modesti martirum.
+  cs: |-
+    Všechny tyto články mají trvat celý rok, leda by je chtěla většina zmenšit nebo rozšířit. Dáno a jednáno léta Páně MCCC třicátého devátého, v sobotu před svátkem sv. Víta a Modesta, mučedníků.
+- typ: odstavec
+  de: H. U. A. n. 1584a. G. B. Unbesiegelter 59½ cm langer, 29½ cm breiter Pergamentstreifen.
+  cs: H. U. A. n. 1584a. G. B. Nezpečetěný pergamenový proužek, 59½ cm dlouhý a 29½ cm široký.
+- typ: nadpis
+  uroven: 2
+  de: 400. (1344—1359¹.) Beschluss über die Zuständigkeit und den Gang des Bruderschaftsgerichts.
+  cs: 400. (1344–1359¹.) Usnesení o příslušnosti bratrského soudu a o jeho řízení.
+- typ: odstavec
+  de: |-
+    Dit is, of eynge zwust ayf zweinge velt under unsen broyderin under den gedemin verdeynt of unverdeynt, dat de raytlude, de dat jair by dat schrin gekorin sint, de zwust inde de zweinge inde den uployf, blyginde dayt ayf wunde groys aif cleyne van in ayf van yrin kinderin ayf van yrme gesinde rychtin mogin inde solin na alme herkomin, kuntschaf inde waireyt. Weir dat sagge, dat eyman herweder dede, de is synre broderschaf gepant; inde steyt he eycht dage mit vravil in der pandingin, so gilt he wirzich m. zů bůsin. Inde weyr dat sagge, dat he de wirzich m. neyt in bezaylde binnin eycht dagin darna, so hayt he syne broyderschaf verlorin inde he is synre broyderschaf losleydich inde quit, as he ney broyder in were wordin. Beheltnisse allin gerichtin irs rechts.
+  cs: |-
+    Toto [platí]: kdyby mezi našimi bratry {broyderin} pod kramy {gedemin}, vysloužilými nebo nevysloužilými, vznikl nějaký spor {zwust} nebo rozepře {zweinge}, mohou a mají radní {raytlude}, kteří jsou ten rok zvoleni k truhlici {schrin}, spor, rozepři i výtržnost {uployf}, krvavý čin nebo zranění, velké či malé, mezi nimi samými nebo jejich dětmi nebo jejich čeledí soudit podle veškerého starého obyčeje, svědectví {kuntschaf} a pravdy. Kdyby někdo jednal proti tomu, bude mu jeho bratrstvo {broderschaf} zabaveno {gepant}; a setrvá-li svévolně osm dní v zabavení, zaplatí čtyřicet marek {m.} pokuty[^1]. A kdyby těch čtyřicet marek nezaplatil do osmi dnů potom, ztratil své bratrstvo a je ho zbaven a prost, jako by se nikdy nestal bratrem. S výhradou práva všech soudů.
+- typ: odstavec
+  de: Bruderschaftsbuch Z 85 f. 20'.
+  cs: Kniha bratrstva Z 85 f. 20'.
+- typ: nadpis
+  uroven: 2
+  de: 401. (1344—1359.) Beschluss betr. den Dienst der Meister und Bestätigung desselben.
+  cs: 401. (1344–1359.) Usnesení o službě mistrů a jeho potvrzení.
+- typ: nadpis
+  uroven: 3
+  de: I. (1344—1359².) Beschluss über den Dienst der Meister.
+  cs: I. (1344–1359².) Usnesení o službě mistrů.
+- typ: odstavec
+  de: Vort solin die viere . . meystere den verdienden broederen
+  cs: Dále mají čtyři . . mistři {meystere} vysloužilým {verdienden} bratřím
+- typ: odstavec
+  de: ¹ Nach der Stellung im Buche. n. 25 geht voraus.
+  cs: ¹ Podle umístění v knize. Předchází č. 25.
+- typ: odstavec
+  de: ² Nach der Stellung im Buche. Stück II von 1359 Juni 30, welches im Text dem letzten Wort von I unmittelbar folgt, aber von einer anderen Hand geschrieben ist, enthält wohl eine spätere Bestätigung.
+  cs: ² Podle umístění v knize. Kus II z 30. června 1359, který v textu bezprostředně navazuje na poslední slovo kusu I, ale je psán jinou rukou, obsahuje patrně pozdější potvrzení.
+poznamky:
+- n: 1
+  text: Gepant (gepfändet) – bratrstvo, tj. členská práva provinilce, se „zabaví“ jako zástava; kdo v tomto stavu setrvá, propadá pokutě a nakonec bratrstvo ztrácí. Slovo „blyginde“ (krvavý) je čteno ze skenu, kde se písmena n/u v tisku těžko rozlišují (snad „blygiude“).

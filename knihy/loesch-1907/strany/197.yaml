@@ -1,0 +1,81 @@
+id: '197'
+list: '197'
+strana: recto
+sken: 204
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sovill niet af in ginge, denselven sall, der da dient, dienen mit essen, was, presencien ind koichen. Ind darvur sullen ieme die schrinmeister uis deme schrine geven, somanch der me were, somanchwerf eilf m.ᵃ.
+  cs: |-
+    zároveň tolik neubývalo, má jim ten, kdo slouží {dient}, posloužit jídlem, voskem, prezenčními penězi {presencien} a koláči. A za to mu mají správci pokladnice {schrinmeister} dát z pokladnice {schrine} tolikrát jedenáct marek, o kolik by jich bylo víceᵃ.
+- typ: nadpis
+  uroven: 3
+  de: 9. Dait der broider min wirt dan 18.
+  cs: 9. Když bude bratří méně než 18.
+- typ: odstavec
+  de: Verkauf frei werdender Bruderschaften.
+  cs: Prodej uprázdněných bratrství.
+- typ: odstavec
+  de: |-
+    Vort is verdragen: Of id saiche were, dat der broeder min wurde dan eichtzien, so mach man die broiderschaf verkoufen ind allet eine vur vierzich overlensche gl. ind niet nairre. Ind dat gelt sal man deilen under den broederen. Desselvengelijchs of iemantz under den broederen geistlich werden weulde of verarmde, dat kuntlich wair were, ind der broderschaf darumb verzijen ind uisgain weulde, dat mach hie doin in der schrinmeister hant. Ind dat gelt, davan komende, sall man dem half geven ind die ander helfte deilen den broederen of in iren nutz keren na der broeder raide. Ind desselvengelijchs sall man id halden, of iemantz sine broderschaft afgekummert of gepant wurde. Ind dat en sall man nirgen anderswa doin noch richten dan vur den broederen, as sij zosamen verboit ind geheischen sint.
+  cs: |-
+    Dále je usneseno: kdyby se stalo, že by bratří {broeder} bylo méně než osmnáct, může se bratrství {broiderschaf} prodat, a to vždy jedno za čtyřicet rýnských zlatých {overlensche gl.}[^1] a ne levněji. A ty peníze se mají rozdělit mezi bratry. Stejně tak kdyby se někdo z bratří chtěl stát duchovním nebo zchudl, což by bylo prokazatelně pravda, a chtěl se proto bratrství vzdát a vystoupit z něho, může tak učinit do rukou správců pokladnice. A peníze, které z toho vzejdou, se mají z poloviny dát jemu a druhou polovinu rozdělit mezi bratry nebo obrátit k jejich užitku podle rady bratří. A stejně se má postupovat, kdyby někomu bylo jeho bratrství obstaveno {afgekummert} nebo zabaveno {gepant}. A to se nemá činit ani rozhodovat nikde jinde než před bratry, když jsou společně obesláni a svoláni.
+- typ: nadpis
+  uroven: 3
+  de: 10. Mit deim misten part zo kissen.
+  cs: 10. Volit většinou.
+- typ: odstavec
+  de: Aufnahme durch Mehrheitsbeschluss.
+  cs: Přijetí usnesením většiny.
+- typ: odstavec
+  de: |-
+    Ouch so en sall man niemantz in dese broderschaftᵇ nemen, hie en sij den broederen bequeme ind gedoeget van den broederen mit dem meisten parte, as sij bij ein verboit sint.
+  cs: |-
+    Také se do tohoto bratrstva {broderschaft}ᵇ nemá nikdo přijímat, leda by byl bratřím vhod a byl bratřími většinou schválen {gedoeget}, když jsou společně obesláni.
+- typ: nadpis
+  uroven: 3
+  de: 11. Wie man einen broider dugen sal.
+  cs: 11. Jak se má schvalovat bratr.
+- typ: odstavec
+  de: Vorzugsrecht d. Verwandten v. Brüdern.
+  cs: Přednostní právo příbuzných bratří.
+- typ: odstavec
+  de: |-
+    Item as man dan also einen nuwen broder dugen ind kesen sall, were dan einich broder, der einen son hette, der den broederen bequeme were, ind der vader der broderschaf vur den son begerde, deme sal man sij laissen vur eime anderen; ind were der me dan einre, so mogen sij darumb lossen. Ind of des niet en were, ind broeder weren, die der broderschaf begerden vur ire broeder, mit den of deme sal man id halden, as vur van der broeder soene geschreven steit, ind doch niet nairre dan vur vierzich oeverlensche gl.
+  cs: |-
+    Item když se má takto schválit a zvolit {kesen} nový bratr a byl-li by nějaký bratr, který by měl syna, jenž by byl bratřím vhod, a otec by o bratrství pro syna žádal, tomu se má ponechat přede všemi jinými; a bylo-li by jich více než jeden, mohou o ně losovat. A nebylo-li by tomu tak a byli by bratři, kteří by o bratrství žádali pro své bratry, s nimi nebo s ním se má postupovat tak, jak je výše psáno o synech bratří, ovšem ne levněji než za čtyřicet rýnských zlatých.
+- typ: nadpis
+  uroven: 3
+  de: 12. Wie man sal navolgen up geboider.
+  cs: 12. Jak se má uposlechnout obeslání.
+- typ: odstavec
+  de: Bruderschaftsversammlungen. Mehrheitsgrundsatz.
+  cs: Shromáždění bratrstva. Zásada většiny.
+- typ: odstavec
+  de: |-
+    Vort is verdragen: As man den broederen ein gebot gijft, so sal man getruwelichen navoulgen. Ind sowat asdan mit deme meisten parte van den, die nagevulgt sint, verdragen wurde, dat sall macht ind moege haven, ind besunder as dat gebot up die macht gegeven were, of as die broeder up dach des dienstes bijein weren.
+  cs: |-
+    Dále je usneseno: když se bratřím vydá obeslání {gebot}, mají ho věrně uposlechnout. A co se pak většinou těch, kdo uposlechli, usnese, to má mít moc a platnost, zvláště když bylo obeslání vydáno s touto mocí nebo když byli bratři shromážděni v den služby {dienstes}.
+- typ: nadpis
+  uroven: 3
+  de: 13. Hoisch zo sin, as man beiein eist.
+  cs: 13. Chovat se slušně, když jsme pohromadě.
+- typ: odstavec
+  de: Benehmen in d. Versammlungen.
+  cs: Chování ve shromážděních.
+- typ: odstavec
+  de: |-
+    Vort as wir bijeinander sint, so sall mallich hoisch sin. Ind of einche wort instoinden, die unzemelich weren, soe sullen die schrinmeister dem of den gebieden, stille ind hoisch zo sin, eins,
+  cs: |-
+    Dále když jsme pohromadě, má se každý chovat slušně {hoisch}. A kdyby padla nějaká slova, která by byla nepatřičná, mají správci pokladnice tomu nebo těm přikázat, aby byli zticha a chovali se slušně, jednou,
+- typ: odstavec
+  de: |-
+    a) Zusatz von anderer Hand 15. Jahrhd.: up den dach des deinstes. b) Vorl. brodersch.
+  cs: |-
+    a) Dodatek jinou rukou 15. století: up den dach des deinstes [v den služby]. b) V předloze brodersch.
+poznamky:
+- n: 1
+  text: 'Overlensche (oeverlensche) gulden, doslova „hornozemské“ (oberländisch) zlaté, tj. rýnské zlaté ražené v mincovnách porýnských kurfiřtů; v Kolíně běžná zlatá mince 15. století.'

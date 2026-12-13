@@ -1,0 +1,47 @@
+id: '173'
+list: '173'
+strana: recto
+sken: 180
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    schroderin meyster is under den gedemen, inde sin vrunt in heysch van sime gademe, inde hei d'uppe neit in is, dat dan sin knappe in vermunden mach, sintz meysters nutz ze done in alle den vůrworden, de(i) vůr steynt geschreven, alrehande argelist usbescheiden.
+  cs: |-
+    krejčích {schroderin} je mistrem pod kramy {gedemen} a jeho přítel si ho vyžádá u jeho krámu {gademe}, a on tam není, že ho pak může zastoupit jeho pacholek {knappe}, aby obstaral prospěch svého mistra ve všech úmluvách, které jsou výše psány, s vyloučením jakékoli zlé lsti.
+- typ: odstavec
+  de: |-
+    Dis zů eynme ůrkunde inde vaste stedegheit, so haen wir meystere inde de brodere gemeynne, de vůrsprochgin sint, desen breif mit ingeseigele der eirsome luden herin Symons Rodstoks inde herin Rycholfs van Mummerslog unser meistere důn beseigelin; beheltnisse uns aller der maigt, de(i)se punte sunderlinge inde semenclige ze wandelin, ze meirrin inde munrin umbe gemeynne beste unser broderschaf. Dis breif wart gegeven inde geschrevin up s. Symons inde Jůden dag der apostolin anme jare goetz dusent druhundert inde eygzeyn jair.
+  cs: |-
+    Na svědectví a pevné stvrzení toho jsme my, mistři {meystere} a všichni bratři, výše jmenovaní, dali tuto listinu zpečetit pečetí ctihodných mužů, pana Symona Rodstoka a pana Rycholfa van Mummerslog, našich mistrů; s výhradou veškeré moci tyto články jednotlivě i společně měnit, rozšiřovat a omezovat pro společné dobro našeho bratrstva {broderschaf}. Tato listina byla dána a sepsána na den sv. Šimona a Judy, apoštolů, léta Páně tisícího třístého osmnáctého.
+- typ: odstavec
+  de: H. U. A. n. 944ᵃ G. B. Urschrift Pgm. 2 Löcher für Siegelschnüre.
+  cs: H. U. A. n. 944ᵃ G. B. Originál, pergamen. 2 otvory pro pečetní šňůry.
+- typ: nadpis
+  uroven: 2
+  de: 394. 1318 Nov. 2. Meister und gemeine Brüder der Gewandschneiderbruderschaft beschliessen auf 1 Jahr, dass die Brüder den Schneidern, Tuchscherern und anderen Personen für Vermittlung des Verkaufs einer Elle Tuch im Werte von 1 Mark oder darunter höchstens 1 Heller, im Werte von über 1 Mark höchstens 2 Heller Gebühr geben sollen¹.
+  cs: 394. 2. listopadu 1318. Mistři a všichni bratři bratrstva kupců se suknem se na 1 rok usnášejí, že bratři mají krejčím, postřihačům sukna a jiným osobám za zprostředkování prodeje lokte sukna v ceně 1 marky nebo nižší dávat poplatek nejvýše 1 haléř, v ceně přes 1 marku nejvýše 2 haléře¹.
+- typ: odstavec
+  de: In godes namen amen!
+  cs: Ve jménu Páně, amen!
+- typ: odstavec
+  de: |-
+    Id si kunt allen denge(i)nen, de nu sint inde namaelz kůmen solen, de desen breif | aneseynt inde hůrent leisen, dat wir meystere inde vorderere inde oyge de brodere gemeynne der | broderschaf der gewantsnydere under den gedemen ze Kolne umbe gemeynne beste inde | nůtz unser broderschaf eyndreitligen overdragen haen der stucke, de na steynt geschreven in aldus gedaenre wijs:
+  cs: |-
+    Budiž známo všem, kdo nyní jsou a kdo teprve přijdou, kdo tuto listinu uvidí a uslyší číst, že jsme se my, mistři a vymahači {vorderere} i všichni bratři bratrstva kupců se suknem {gewantsnydere} pod kramy v Kolíně, pro společné dobro a užitek našeho bratrstva jednomyslně usnesli na článcích, které jsou níže psány, tímto způsobem:
+- typ: odstavec
+  de: |-
+    Dat ingeyn broder under den gedemen ze Kolne, de unse broderschaf hait inde nog wunnen sal, eynnegeme schroder nog schorre nog eynneger personen neit me van ekelicher elin gewanz, sowatkunne de(i) si, de bunnen eynre m. ove umbe eynne m. vergoilden wirt, dan eynnen hl. geven sal ze leifnisse ove ze voringhe. Inde vort van ekeliger elin gewanz, watkunne de si, de boven eynne m. vergoildin wirt, in sal man geven nemanne me dan zwene hl. ze voringe; usbescheyden eynne elin unbevangen.
+  cs: |-
+    Že žádný bratr pod kramy v Kolíně, který má naše bratrstvo nebo je teprve získá, nemá žádnému krejčímu {schroder} ani postřihači {schorre} ani žádné jiné osobě dávat z každého lokte {elin} sukna {gewanz}, ať je jakéhokoli druhu, který se prodá pod jednu marku {m.} nebo za jednu marku, víc než jeden haléř {hl.} jako odměnu {leifnisse} nebo dohodné {voringhe}. A dále z každého lokte sukna, ať je jakéhokoli druhu, který se prodá nad jednu marku, se nemá nikomu dávat víc než dva haléře jako dohodné; s výjimkou toho, že jeden loket zůstává [tomuto ustanovení] nepodroben {unbevangen}[^1].
+- typ: odstavec
+  de: Vort so haen wir overdragen, dat wir meistere inde unse samende brodere der gewantsnidere under den gedemen semenclichen
+  cs: Dále jsme se usnesli, že jsme my mistři a všichni naši bratři kupci se suknem pod kramy společně
+- typ: odstavec
+  de: ¹ Ein Tuchscherer oder ein Schneider geleitet den Käufer zu einem Gewandschneider und hilft ihm einen Stoff aussuchen; dafür erhält er von dem Gewandschneider die voringe (wohl Führungsgebühr). S. darüber n. 395 §§ 1 und 2.
+  cs: ¹ Postřihač sukna nebo krejčí doprovodí kupce ke kupci se suknem a pomůže mu vybrat látku; za to dostává od kupce se suknem voringe (patrně poplatek za přivedení zákazníka). Viz o tom č. 395 §§ 1 a 2.
+poznamky:
+- n: 1
+  text: Smysl závěrečné výhrady „usbescheyden eynne elin unbevangen“ není jistý; patrně se tím vyjímá prodej jednotlivého lokte (drobný prodej), na nějž se omezení poplatku nevztahuje. Leifnisse = dar, odměna (spropitné).

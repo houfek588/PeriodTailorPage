@@ -1,0 +1,41 @@
+id: '314'
+list: '314'
+strana: verso
+sken: 321
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    II. 1486 Okt. 16. Der Rat zieht den 1483 erlassenen Haftbefehl I zurück, da den beiden angeblich am Aufruhr beteiligten Buntwörtern ein böser Vorsatz nicht nachzuweisen war.
+  cs: |-
+    II. 16. října 1486. Rada odvolává příkaz k zatčení I vydaný roku 1483, neboť oběma kožešníkům {Buntwörtern}, údajně zúčastněným na vzpouře, nebylo možno prokázat zlý úmysl.
+- typ: odstavec
+  de: Gedruckt Stein I SS. 533—534.
+  cs: Otištěno Stein I s. 533–534.
+- typ: nadpis
+  uroven: 2
+  de: 547. 1485—86. Eid der Makler für Pelzwerk¹².
+  cs: |-
+    547. 1485–86. Přísaha dohodců {Makler} pro kožešinové zboží {Pelzwerk}¹².
+- typ: odstavec
+  de: |-
+    Sie sollen jedem zu Diensten stehen, alles nach Köln feil kommende Pelzwerk anzeigen (§ 1), keine feine Pelze für sich kaufen (§ 2), keinen Verkauf von feinen Pelzen an die Verfertiger groben Pelzwerks vermitteln (§ 3), alle Verpackungen überwachen (§ 4), alle Verkäufe, die sie vermitteln oder die ohne Makler gemacht werden, den Accisemeistern anzeigen (§ 5), nur ihre Taxe fordern (§ 6), sie dürfen endlich grobes Pelzwerk verfertigen (§ 7).
+  cs: |-
+    Mají být každému k službám, ohlašovat všechno kožešinové zboží, které přichází do Kolína na prodej (§ 1), nekupovat pro sebe žádné jemné kožešiny (§ 2), nezprostředkovávat prodej jemných kožešin výrobcům hrubého kožešinového zboží (§ 3), dohlížet na všechno balení (§ 4), ohlašovat mistrům akcízy {Accisemeistern} všechny prodeje, které zprostředkují nebo které se uskuteční bez dohodce (§ 5), požadovat jen svou taxu (§ 6), a konečně smějí [sami] zhotovovat hrubé kožešinové zboží (§ 7).[^1]
+- typ: odstavec
+  de: Gedruckt Stein II SS. 619—620 als n. 460 IX.
+  cs: Otištěno Stein II s. 619–620 jako č. 460 IX.
+- typ: odstavec
+  de: ¹ Vgl. Stein Stein II S. 619 Anm. 1, ferner den Amtsbrief n. 45.
+  cs: ¹ Srov. Stein II s. 619, pozn. 1, dále cechovní listinu č. 45.
+- typ: odstavec
+  de: |-
+    ² Auf einem Papierblatt i. d. Zunftsachen ist eine andere Fassung aus annähernd derselben Zeit (vielleicht der Entwurf zu dieser R.-V.) erhalten. Die Überschrift lautet: Item dit is der eit der underkeufer des buntworteramptz. Die Form ist knapper. Nach § 1 sind sie zur Anzeige auch der zum Stapel nach Köln gebrachten Waren verpflichtet; 5 Mark Strafe sind bei Unterlassung der Anzeige angedroht. In § 6 fehlt die Strafandrohung.
+  cs: |-
+    ² Na papírovém listu v cechovních spisech (Zunftsachen) se dochovalo jiné znění z přibližně téže doby (snad koncept tohoto nařízení rady). Nadpis zní: Item dit is der eit der underkeufer des buntworteramptz (Item toto je přísaha dohodců {underkeufer} cechu kožešníků). Znění je stručnější. Podle § 1 jsou povinni ohlašovat i zboží přivezené do Kolína na sklad (Stapel); za opomenutí ohlášení se hrozí pokutou 5 marek. V § 6 hrozba pokutou chybí.
+poznamky:
+- n: 1
+  text: |-
+    Regest editora k § 7 („sie dürfen endlich grobes Pelzwerk verfertigen“) je na skenu ověřen – zápor „nicht“ v tisku není. Jde zřejmě o výslovné povolení: dohodci nesmějí kupovat jemné kožešiny pro sebe (§ 2) ani je zprostředkovávat výrobcům hrubého zboží (§ 3), sami však hrubé kožešinové zboží zhotovovat smějí; plné znění je u Steina II s. 619–620. Editorovo „Makler“ odpovídá kolínskému underkeufer (dohodce), jak ukazuje nadpis konceptu v pozn. 2. Stapel = kolínské právo skladu, podle něhož muselo být zboží přivážené do města vyloženo a nabídnuto k prodeji. V pozn. 1 tisk omylem opakuje „Stein Stein“.

@@ -1,0 +1,58 @@
+id: '261'
+list: '261'
+strana: recto
+sken: 268
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Goldspinnerinnen¹.
+  cs: Přadleny zlaté nitě (Goldspinnerinnen)¹.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    485. 1437 Juli 19. Van den goultspenressen. Der Rat setzt ihnen auf ihre Bitte alljährlich einen Goldschmied zum Oberhaupt².
+  cs: |-
+    485. 19. července 1437. Van den goultspenressen (O přadlenách zlaté nitě). Rada jim na jejich prosbu ustanovuje každoročně za představeného zlatníka².
+- typ: odstavec
+  de: |-
+    Unse herren v. r. haint umb liefden ind beden wille der goultspenressen ind umb ere ind vorte desselben amptz uis dem goultsmedeampte in zo eime oiverheufde genant ind gekoiren Joist Lederbach, zo deser zijt zo raide sitzende, dat ampt in sijnen stucken ind regimente helpen zo oeversien, as dat van alders gewoenlich geweist is. Ind also vort willent unse herren v. r. alle jaire uis den goultsmedeampte den goultspenressen einen zo eime oiverheufde setzen. Verdragen des vrijdaigs na s. Allexius dage anno etc. XXXVII.
+  cs: |-
+    Naši páni z rady {v. r.} z lásky a na prosbu přadlen zlaté nitě {goultspenressen} a pro čest a prospěch téhož cechu {amptz} jim z cechu zlatníků {goultsmedeampte} jmenovali a zvolili za představeného {oiverheufde} Joista Lederbacha, toho času zasedajícího v radě, aby pomáhal dohlížet na cech v jeho článcích a správě, jak bylo odedávna obvyklé. A tak chtějí naši páni z rady i nadále každý rok dosazovat přadlenám zlaté nitě jednoho [muže] z cechu zlatníků za představeného. Usneseno v pátek po dni sv. Alexia roku atd. [14]37.
+- typ: odstavec
+  de: Rmem. I f. 156.
+  cs: Rmem. I f. 156.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    486. 1479 Dez. 29. Van den goultspenrissen. Auf die Klage der Goldspinnerinnen und ihrer Mägde (gegen die Zulassung einiger Frauen und Lehrtöchter) entscheidet der Rat, dass ihr Amtsbrief zur Anwendung kommen sollᵃ ³.
+  cs: |-
+    486. 29. prosince 1479. Van den goultspenrissen (O přadlenách zlaté nitě). Na stížnost přadlen zlaté nitě a jejich služek (proti přijetí některých žen a učednic) rozhoduje rada, že se má uplatnit jejich cechovní listinaᵃ ³.
+- typ: odstavec
+  de: |-
+    As onse herren v. r. up claigespricht der meistersen van den goultspenrissenampte ind der maigde an demselven ampte gemeinlichen ire frunde bij sij geschickt, die ire gebreche muntlichen ind ouch den amptzbrief ind der andere, daroever sij claigden, verantworden gehoirt ind die gestalt davan onsen hern in raitzstat gesacht haint, so haint onse herren darup gesprochen ind verdragen, dat man id bij des amptz brief laissen ind ein ieder an dem ampte sich darna vortan halden sole. Ind dit is denselven herren bevoilen, dat sij dat den partijen zo beiden sijden uissagen solen, sich darna zo richten. Conclusum anno domini etc. LXXX mercurii Thome Cantuariensis.
+  cs: |-
+    Když naši páni z rady na stížnost mistrových {meistersen} cechu přadlen zlaté nitě {goultspenrissenampte} a společně služek {maigde} téhož cechu vyslali k nim své přátele, kteří vyslechli ústně jejich stížnosti, a také cechovní listinu {amptzbrief} i odpověď druhých, na něž si stěžovaly, a stav věci našim pánům v radě oznámili, vynesli o tom naši páni výrok a usnesli se, že se má zůstat při cechovní listině a každý v cechu se jí má nadále řídit. A týmž pánům se ukládá, aby to oznámili stranám na obou stranách, aby se tím řídily. Usneseno léta Páně atd. [14]80 ve středu na [den] sv. Tomáše Canterburského.[^1]
+- typ: odstavec
+  de: Rmem. III f. 110'.
+  cs: Rmem. III f. 110'.
+- typ: odstavec
+  de: 'a) Am Rande steht: Vide in proxima pagina de eodem. S. n. 487.'
+  cs: |-
+    a) Na okraji stojí: Vide in proxima pagina de eodem (Viz o témže na následující straně). Viz č. 487.
+- typ: odstavec
+  de: ¹ Vgl. auch nn. 427, 438, 454 und 478.
+  cs: ¹ Srov. také č. 427, 438, 454 a 478.
+- typ: odstavec
+  de: |-
+    ² Später wird dieser Beamte als Herr zu den Goldschlägern bezeichnet. Seit 1454 werden jährlich 2 ernannt, vgl. nn. 125, 452, 454, § 7, 460 und 478 § 4.
+  cs: |-
+    ² Později se tento úředník označuje jako pán u zlatotepců. Od roku 1454 jsou každoročně jmenováni 2, srov. č. 125, 452, 454, § 7, 460 a 478 § 4.
+- typ: odstavec
+  de: ³ Vgl. n. 29.
+  cs: ³ Srov. č. 29.
+poznamky:
+- n: 1
+  text: |-
+    Svátek sv. Tomáše Becketa, arcibiskupa canterburského, připadá na 29. prosince; rok se tehdy v Kolíně počítal od Vánoc, proto zápis „LXXX“ odpovídá podle editora 29. prosinci 1479.

@@ -1,0 +1,107 @@
+id: '492'
+list: '492'
+strana: verso
+sken: 499
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Strafe f. untaugliche Tücher.
+  cs: Pokuta za nevyhovující sukna.
+- typ: odstavec
+  de: 4. Vort sowe ein unreicht doich van der blijkameren droege of vur sich sette of verkoechte, de gilt eine m. zo boissen, asducke as hie darweder dede.
+  cs: 4. Dále kdo by odnesl z plombovací komory {blijkameren}[^1] nevyhovující sukno {doich}, nebo je před sebe vystavil, nebo je prodal, zaplatí jednu marku pokuty, kolikrát by proti tomu jednal.
+- typ: odstavec
+  de: Belästigung der Mitverkäufer.
+  cs: Obtěžování ostatních prodávajících.
+- typ: odstavec
+  de: 5. Vort so en sall nieman gain vur des anderen stappel stain noch sinen kouf oeversien me dan sin nieste nabuir. Sowe herweder dede, der gilt 6 s. zo boissen, asducke as hie dat dede.
+  cs: 5. Dále se nikdo nesmí chodit stavět před hromadu zboží {stappel} jiného ani přihlížet jeho obchodu, leda jeho nejbližší soused. Kdo by proti tomu jednal, zaplatí 6 šilinků pokuty, kolikrát by to učinil.
+- typ: odstavec
+  de: Feierabend.
+  cs: Konec prodejní doby.
+- typ: odstavec
+  de: 6. Vort so en sall nieman na der schellen gewant zeunen noch verkoufen. We darweder deit, de gilt 6 s. zo boissen, asducke as hie dat deit.
+  cs: 6. Dále nikdo nesmí po zazvonění zvonku {schellen} sukno vystavovat ani prodávat. Kdo proti tomu jedná, zaplatí 6 šilinků pokuty, kolikrát to učiní.
+- typ: odstavec
+  de: Rückgabe des Stempels für ursprünglich zur Ausfuhr bestimmte (?) Ware.
+  cs: Vrácení plomby u zboží původně určeného (?) k vývozu.
+- typ: odstavec
+  de: 7. Vort sowe ein doich hait, dat hinden gebliet is, sowanne hie dat weder up die halle brengt, so sall hie zerstunt gain an die kiste ind leveren dat blij weder, ee hie dat doich zeune of verkoufe. Sowe des niet en dede, asmaench doich, asmaenche 6 s. zo boissen, asducke as hie dat deit.
+  cs: 7. Dále kdo má sukno, které je oplombováno vzadu {hinden gebliet}, ten má, jakmile je znovu přinese do haly {halle}, ihned jít k pokladnici {kiste} a vrátit olovo {blij}, dříve než sukno vystaví nebo prodá. Kdo by to neučinil, [zaplatí] za každé sukno 6 šilinků pokuty, kolikrát to učiní.
+- typ: odstavec
+  de: Lieferung amtlich gemessener Tücher.
+  cs: Dodávání úředně přeměřených suken.
+- typ: odstavec
+  de: 8. Vort were sache, dat der koufman die doich gestrichen haven weulde, wer sich darweder verwravelde, der sall umber vanme doiche 6 s. zo boissen gelden.
+  cs: 8. Dále kdyby kupec chtěl mít sukna přeměřená {gestrichen}[^2], kdo by se tomu opovážil vzepřít, zaplatí za každé sukno 6 šilinků pokuty.
+- typ: odstavec
+  de: Unbefugtes Verweilen an der Messstätte.
+  cs: Nepovolené zdržování na místě měření.
+- typ: odstavec
+  de: 9. Vort so en sall nieman gain stain, da man die doiche stricht, me dan dergen, des die doich sint. Sowe herweder dede, de gilt 6 s. zo boissen.
+  cs: 9. Dále nikdo nesmí chodit stát tam, kde se sukna měří, kromě toho, čí ta sukna jsou. Kdo by proti tomu jednal, zaplatí 6 šilinků pokuty.
+- typ: odstavec
+  de: Wollkämmerinnen.
+  cs: Česačky vlny.
+- typ: odstavec
+  de: 10. Vort asmanicherkunne wolle, as man me vindt in eincher kemberschen huise boiven zweierkunne, asmaench 3 s. gilt sij umber van dem deile zo boissen.
+  cs: 10. Dále kolik druhů vlny se v domě některé česačky vlny {kemberschen} najde nad dva druhy, tolikrát zaplatí za každý díl 3 šilinky pokuty.
+- typ: odstavec
+  de: Untaugliche Tücher.
+  cs: Nevyhovující sukna.
+- typ: odstavec
+  de: 11ᵃ. Vort alsulche doich, die wandelberich sint, de sall man rijssen, as dat bevunden wurde.
+  cs: 11ᵃ. Dále sukna, která jsou vadná {wandelberich}, se mají roztrhat, jakmile se to zjistí.
+- typ: odstavec
+  de: Herstellung kleiner Tücher bedarf besonderer Erlaubnis. Amtliches Zeichen erforderlich.
+  cs: Výroba malých suken vyžaduje zvláštní povolení. Je nutná úřední značka.
+- typ: odstavec
+  de: 12. Vort we eine¹ gezauwe hait, die en soilen geine stucken machen, sij en heischen den vieren urloff, den it bevoilen is, ind die stucke up die halle zo brengen ind da laissen zeichenen. Wa man einich stucke vunde, dat niet gezeichent en were, dat sall verloiren sin; ind mach dat weder loisen mit drijn m.².
+  cs: 12. Dále kdo má jeden¹ stav {gezauwe}, ten nesmí vyrábět žádné kusy {stucken}[^3], leda by si vyžádal svolení od čtyř, jimž je to svěřeno; a kusy má přinést do haly a dát je tam označit. Kde by se našel nějaký kus, který by nebyl označen, ten propadne; a [majitel] ho smí vyplatit třemi markami².
+- typ: odstavec
+  de: Anhängen eines falschen Stempels.
+  cs: Přivěšení falešné plomby.
+- typ: odstavec
+  de: 13ᵇ. Vort were sache, dat einich blij afqueme, ind ein unrecht blij weder angehangen wurde, der sall sine broiderschaf verloiren hain. Ind nochtant sall man van dem doiche richten, as gewoenligen is, ind darzo eine ame wijnz dem ampte zo besseren gelden ind mach die mit 8 m. afloesen.
+  cs: 13ᵇ. Dále kdyby nějaké olovo odpadlo a místo něho bylo přivěšeno nepravé olovo, [ten, kdo to učinil,] ztratí své bratrstvo {broiderschaf}. A přesto se má o suknu rozhodnout, jak je obvyklé, a k tomu má zaplatit cechu za pokutu ohm vína {ame} a smí jej vykoupit 8 markami.
+- typ: odstavec
+  de: Klagen vor dem Gericht in der Halle.
+  cs: Žaloby před soudem v hale.
+- typ: odstavec
+  de: 14. Vort we dem anderen wilt doin gebieden, die sall gain³ an die kiste ind laissen id⁴ zeichenen, of he is des geboitz ungewert. Ind sowe van den beiden niet na en volgt, den mach der ander in doin setzen vur 3 s. zo boissen.
+  cs: 14. Dále kdo chce druhého dát obeslat {gebieden}, ten má jít³ k pokladnici a dát to⁴ zapsat, jinak mu obeslání nebude přiznáno {ungewert}. A kdo z obou [stran] obeslání nevyhoví, toho může ten druhý dát potrestat pokutou 3 šilinků.
+- typ: odstavec
+  de: Verbot der Arbeit bei Licht.
+  cs: Zákaz práce při světle.
+- typ: odstavec
+  de: 15ᶜ. Vort we mit kerzen wirkt, de sall sins amptz ein jair
+  cs: 15ᶜ. Dále kdo pracuje při svíčkách, ten má být na rok
+- typ: odstavec
+  de: 'a) § 11 ist durchstrichen; am Rande: non. Vgl. n. 766 § 12.'
+  cs: 'a) § 11 je přeškrtnut; na okraji: non. Srov. č. 766 § 12.'
+- typ: odstavec
+  de: 'b) § 13 ist durchstrichen, am Rande: non. In n. 766 ist er durch § 16 ersetzt.'
+  cs: 'b) § 13 je přeškrtnut, na okraji: non. V č. 766 je nahrazen § 16.'
+- typ: odstavec
+  de: 'c) §§ 15 und 16 sind durchstrichen; am Rande: non. Vgl. n. 766 § 18.'
+  cs: 'c) §§ 15 a 16 jsou přeškrtnuty; na okraji: non. Srov. č. 766 § 18.'
+- typ: odstavec
+  de: '¹ n. 766 § 13: einche.'
+  cs: '¹ Č. 766 § 13: einche (nějaký).'
+- typ: odstavec
+  de: '² n. 766 § 13 Zusatz: coelz paimentz.'
+  cs: '² Č. 766 § 13 dodává: coelz paimentz (kolínského platidla).'
+- typ: odstavec
+  de: '³ n. 766 § 17 schiebt ein: in die halle.'
+  cs: '³ Č. 766 § 17 vkládá: in die halle (do haly).'
+- typ: odstavec
+  de: ⁴ n. 766 § 17 dat gebot statt id.
+  cs: ⁴ Č. 766 § 17 má dat gebot (obeslání) místo id.
+poznamky:
+- n: 1
+  text: 'Blijkamer – místnost v hale, kde se sukna ohledávala a plombovala olověnými pečetěmi (blij = olovo, plomba).'
+- n: 2
+  text: 'Strichen – přeměřit sukno, doslova „přejet“ měřidlem po jeho délce (odtud stricher = měřič sukna). Kupec si tak mohl dát úředně ověřit délku kusu.'
+- n: 3
+  text: 'Stucke (kusy) jsou tu menší, kratší sukna na rozdíl od celých suken (doich); viz marginálii editora.'

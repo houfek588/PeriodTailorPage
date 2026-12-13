@@ -1,0 +1,73 @@
+id: '205'
+list: '205'
+strana: recto
+sken: 212
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    steit, so sall ein iekliche doiche 18 m. zo boessen gelden, as zwei deil daevan unsen heren v. r., as dat koufhuis unverpecht were, und die pechtere, as dat koufhuis verpeicht is, soelen dat ein halfscheit van den vurs. unser heren deil haeven, dat dirde veirdel den richteren, hallmeisteren und stricheren und dat veirde veirdel dem, der dat melde.
+  cs: |-
+    pak má [se] za každé sukno {doiche} zaplatit 18 marek {m.} pokuty, a to dva díly z toho našim pánům z rady {v. r.}, když kupecký dům {koufhuis} není pronajat, a když je kupecký dům pronajat, mají nájemci {pechtere} dostat polovinu z výše řečeného dílu našich pánů; třetí čtvrtina [připadne] rychtářům, správcům haly a měřičům a čtvrtá čtvrtina tomu, kdo to udal.
+- typ: odstavec
+  de: Rückzahlung d. Accise.
+  cs: Vrácení akcízy.
+- typ: odstavec
+  de: |-
+    22. Vort of einich doiche verkouft und wandelber were und dem koufmane weder gelievert wurde, dat kuntlich were, so sall man demgeme, dem dat of die doiche weder woirden weren, an anderen doichen, sowill nae gebuir der assisen und hallegeltz geweist were, ave laissen gain. Und dat sall der hallmeister, as des noit were, up die rentkamer kuntdoen.
+  cs: |-
+    22. Dále, kdyby nějaké sukno bylo prodáno a bylo vadné {wandelber} a bylo kupci vráceno, a to by bylo prokázáno, pak má být tomu, komu se to sukno nebo ta sukna vrátila, odečteno na jiných suknech tolik, kolik z nich podle povinnosti činila akcíza {assisen} a poplatek za halu {hallegeltz}. A to má správce haly {hallmeister}, bude-li toho třeba, oznámit rentovní komoře.
+- typ: odstavec
+  de: Accisen.
+  cs: Akcízy.
+- typ: odstavec
+  de: |-
+    23. Vort so sall man van allen uiswendigen doichen hallegelt und assise gelden, as gewoenlich ist, id sin doiche van staepel of andersᵃ geine doiche; usgescheiden doch kirsenkotze und stoeckbreiden, wat der binnen Coelne verkouft wurde, soellen van staepelgelde geven 12 d. und vort van dem hundersten pennink die assise, as sich dat geburt.
+  cs: |-
+    23. Dále se má ze všech cizích suken platit poplatek za halu {hallegelt} a akcíza, jak je obvyklé, ať jsou to sukna ze stapelu {staepel}, nebo jinaᵃ sukna; vyjma však kerseje {kirsenkotze} a stoeckbreiden, z nichž, co se jich v Kolíně prodá, se má dávat 12 peněz {d.} stapelného {staepelgelde} a dále akcíza ve výši setého peníze, jak se patří.[^1]
+- typ: odstavec
+  de: Untaugliche Tücher.
+  cs: Nevyhovující sukna.
+- typ: odstavec
+  de: |-
+    24. Item sowat doiche vurg. in gescheren verkouft werden und sich dairnae unredelichen kurden in dem wasser, dat erkant wurde, der dat verkouft hedde, sall dat doich verloiren hain.
+  cs: |-
+    24. Rovněž, která výše řečená sukna by byla prodána nepostřižená {in gescheren} a potom by se ve vodě nepoctivě srazila a bylo by to zjištěno, ten, kdo je prodal, má sukno propadnout.[^2]
+- typ: odstavec
+  de: Hallenordnungen¹ Z 87 ff. 1—2'. Abschrift von c. 1500.
+  cs: Řády haly¹ Z 87 fol. 1–2'. Opis z doby kolem 1500.
+- typ: nadpis
+  uroven: 2
+  de: 416. Vor 1407. R.-V. betr. den Handel mit fremdem Tuche.
+  cs: 416. Před rokem 1407. Nařízení rady o obchodu s cizím suknem.
+- typ: odstavec
+  de: Stein II SS. 171—172.
+  cs: Stein II s. 171–172.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    417. 1438 Jan. 13. Der Rat erteilt dem Hans Cluntz für die Gewandschneidergilde zu Alt-Stettin ein Echtzeugnis.
+  cs: |-
+    417. 13. ledna 1438. Rada vydává Hansi Cluntzovi pro gildu kupců se suknem ve Starém Štětíně osvědčení o manželském původu.
+- typ: odstavec
+  de: |-
+    Den eirsamen, wijsen burgermeisteren ind raitmannen der stat Olden|-Statijn ind den olderluden ind den gemeinen broederen der gewantsnijder|gilde daselfs unsen besonderen, guden vrunden begeiren wir burgermeistere ind | rait der stat Coelne zo wissen, dat vur uns komen sint eirber, zuichwirdige lude unse burgere ind ingesessenen mit namen her Heinrich Eychhoultz pastoir zo s. Marien-aflais in unser stat, Tilman Huynswijn, Johan van Syberg, Gerart van Nuwenkirchen, Driess van Erckroide, Johan van Vlijssteiden
+  cs: |-
+    Počestným, moudrým purkmistrům a radním {raitmannen} města Starého Štětína a starším {olderluden} a všem bratřím {broederen} gildy kupců se suknem {gewantsnijdergilde} tamtéž, našim zvláštním dobrým přátelům, dáváme my, purkmistři {burgermeistere} a rada {rait} města Kolína, na vědomí, že před nás předstoupili počestní, svědectví hodní lidé, naši měšťané a usedlíci {ingesessenen}, jmenovitě pan Heinrich Eychhoultz, farář u Panny Marie Ablass (s. Marien-aflais) v našem městě, Tilman Huynswijn, Johan van Syberg, Gerart van Nuwenkirchen, Driess van Erckroide, Johan van Vlijssteiden
+- typ: odstavec
+  de: a) Der Abschreiber scheint hier einige Worte ausgelassen zu haben.
+  cs: a) Opisovač zde zřejmě vynechal několik slov.
+- typ: odstavec
+  de: |-
+    ¹ Z 87 besteht aus verschiedenen, wie sich aus dem Inhaltsverzeichnis ergiebt, im Anfang des 17. Jahrhd. zusammengehefteten Heften, die sich teils auf die Tuchhalle, teils auf die Wollküche bezogen. Letztere sind inzwischen wieder losgetrennt worden.
+  cs: |-
+    ¹ Z 87 se skládá z různých sešitů, jak vyplývá z obsahu, sešitých na počátku 17. století, které se týkaly zčásti sukenné haly, zčásti vlnařské kuchyně (Wollküche). Ty druhé byly mezitím opět odděleny.
+poznamky:
+- n: 1
+  text: |-
+    Kersej (kirsenkotze, angl. kersey) je hrubší vlněné sukno; „kotze“ je hrubá vlněná látka či houně. Co jsou „stoeckbreiden“, není jasné (snad úzká sukna prodávaná po kusech); ponecháváme v podobě z tisku. „Van dem hundersten pennink“ = jedno procento z ceny.
+- n: 2
+  text: |-
+    „In gescheren“ chápeme jako „ungeschoren“, tj. sukno prodané před postřižením; kolínské „kurden“ = zkrátit se, srazit se. Výklad je nejistý.

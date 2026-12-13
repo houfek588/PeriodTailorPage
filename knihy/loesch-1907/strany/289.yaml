@@ -1,0 +1,58 @@
+id: '289'
+list: '289'
+strana: recto
+sken: 296
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    519. 1446 Dez. 23. Van vilzhoeden. Die Krämer dürfen Feiertags Filzhüte nicht zum Verkauf aushängen. Letztere unterliegen der Besichtigung durch die Amtsmeister der Hutmacher.
+  cs: |-
+    519. 23. prosince 1446. Van vilzhoeden (O plstěných kloboucích). Kramáři nesmějí o svátcích vyvěšovat plstěné klobouky na prodej. Ty podléhají ohledání cechmistry kloboučníků.
+- typ: odstavec
+  de: |-
+    Unse herren v. r. haint verdragen, dat die kremer binnen Coelne gemeinlichen geinreleie vilzhoedeᵃ vijrdage uishangen soilen zo koufe ind sich damit halden, as dat na gesetze des hoedemecheramptz geburt¹. Vort soilen die kremere ire hoede, die sij zo koufe veile haint, die meister des vurs. amptz, as sij darumb umbgaent, laissen besien. Ind wat sij vinden, dat niet koufmansgut were, damit soilen sij id halden na irs amptz gesetzen. Ind wurde des werks iet vonden, dat valsch were, sonder argelist, daroever soilen die burgermeistere zerzijt richten, as sich dat geburt. Concordatum die veneris post Thome apostoli anno etc. XLVI referentibus Petro de Baer, Henrico Butgin et Iohanne de Nuysse.
+  cs: |-
+    Naši páni z rady {v. r.} se usnesli, že kramáři {kremer} v Kolíně vesměs nemají o svátcích {vijrdage} vyvěšovat na prodej žádné plstěné klobouky {vilzhoede}ᵃ a mají se v tom chovat tak, jak se to podle ustanovení cechu kloboučníků {hoedemecheramptz} patří¹. Dále mají kramáři dát své klobouky, které mají vystavené na prodej, ohledat mistrům {meister} výše řečeného cechu, když kvůli tomu obcházejí. A co shledají, že by nebylo poctivým kupeckým zbožím, s tím mají naložit podle ustanovení svého cechu. A kdyby se našlo nějaké zboží, které by bylo falešné, bez lsti, o tom mají soudit tehdejší purkmistři {burgermeistere}, jak se patří. Usneseno v pátek po [svátku] sv. Tomáše apoštola roku atd. [14]46 na zprávu Petra de Baer, Henrica Butgina a Johanna de Nuysse.
+- typ: odstavec
+  de: Rmem. II f. 34'.
+  cs: Rmem. II f. 34'.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    520. 1468—1478. Ratsverordnungen betr. die Streitigkeiten zwischen den Hutmachern und den Krämern (besonders in der Domfreiheit) über das Recht zum Handel mit Hüten.
+  cs: |-
+    520. 1468–1478. Nařízení rady o sporech mezi kloboučníky a kramáři (zejména v dómské imunitě) o právo obchodovat s klobouky.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    I. 1468 Mai 13. Van den vreimden hueden niet veil alhie zo halden. R.-V. Die Amtsmeister dürfen die Hüte beschlagnahmen, die von nicht zum Amte gehörigen Händlern feilgeboten werden².
+  cs: |-
+    I. 13. května 1468. Van den vreimden hueden niet veil alhie zo halden (Cizí klobouky zde neprodávat). Nařízení rady: Cechmistři smějí zabavit klobouky, které nabízejí k prodeji obchodníci nepatřící k cechu².
+- typ: odstavec
+  de: |-
+    Umbdat die meistere van dem hoedmecherampt an unse herren v. r. sich eine zijt her vast beclaigt haint, dat uiswendige ind anderen hiebinnen, die des amptz vrijheit niet en haint, huede veile brengent, verkoufent ind in ire naronge dairmit beneiment weder des amptz brief, in van unsen herren gegeven: so haint unse herren darup gesprochen ind na innehalde des amptzbriefs³, der vur
+  cs: |-
+    Protože se mistři cechu kloboučníků {hoedmecherampt} u našich pánů z rady již nějakou dobu důrazně stěžují, že přespolní {uiswendige} i jiní zdejší, kteří nemají svobodu cechu {amptz vrijheit}, přinášejí klobouky na prodej, prodávají je a berou jim tím obživu {naronge} proti cechovní listině, kterou jim naši páni vydali: vynesli o tom naši páni výrok a podle obsahu cechovní listiny³, která byla
+- typ: odstavec
+  de: a) vilz ist übergeschrieben von der Hand des Textes.
+  cs: a) vilz je připsáno nad řádek rukou textu.
+- typ: odstavec
+  de: ¹ S. den Amtsbrief n. 39 §. 12.
+  cs: ¹ Viz cechovní listinu č. 39 § 12.
+- typ: odstavec
+  de: |-
+    ² Diese R.-V. ist 1471 Mai 31 in Form eines Transfixes zum Amtsbriefe n. 39 neu veröffentlicht worden. Dabei ist die in Stück II enthaltene gleichzeitige Abänderung in den Text aufgenommen worden (Z 125 Abschrift 16 Jahrhd.).
+  cs: |-
+    ² Toto nařízení rady bylo 31. května 1471 znovu vyhlášeno ve formě transfixu[^1] k cechovní listině č. 39. Přitom byla do textu převzata současná změna obsažená v kusu II (Z 125, opis ze 16. století).
+- typ: odstavec
+  de: |-
+    ³ n. 39. Eine deutliche Bestimmung findet sich nicht darüber. Es scheint, dass das Recht zum Huthandel durch die Zahlung einer (vielleicht ermässigten) Gebühr an das Amt erworben wurde. Vgl. die analogen Bestimmungen über den Handel mit Gürteln bezw. Schuhen n. 32 § 4 und n. 60 § 3.
+  cs: |-
+    ³ Č. 39. Jasné ustanovení o tom v ní není. Zdá se, že právo obchodovat s klobouky se získávalo zaplacením (snad sníženého) poplatku cechu. Srov. obdobná ustanovení o obchodu s opasky, resp. obuví, č. 32 § 4 a č. 60 § 3.
+poznamky:
+- n: 1
+  text: |-
+    Transfix je listina připevněná k jiné listině proříznutím a provlečením pečetního proužku, jímž se starší listina doplňuje nebo mění.

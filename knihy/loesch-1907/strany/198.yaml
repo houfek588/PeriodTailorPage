@@ -1,0 +1,112 @@
+id: '198'
+list: '198'
+strana: verso
+sken: 205
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    anderwerf ind dat dirdemail up ein m. ind dat vierdemail up sine broderschaf zo erkentnisse der broedere; wilch wort ind handelonge man vur den broederen uisrichten ind nederlegen sall ind nirgens anders. Ind wer darweder dede, der sall sine broderschaf verloren haven.
+  cs: |-
+    podruhé, potřetí pod [pokutou] jedné marky a počtvrté pod [ztrátou] svého bratrství {broderschaf}, podle uvážení bratří {broedere}; taková slova a jednání se mají vyřídit a urovnat před bratry a nikde jinde. A kdo by proti tomu jednal, ztratí své bratrství.
+- typ: nadpis
+  uroven: 3
+  de: 14. Der eit, ein verdeint broider sal doin.
+  cs: 14. Přísaha, kterou má složit vysloužilý bratr.
+- typ: odstavec
+  de: Eid neuer Brüder.
+  cs: Přísaha nových bratří.
+- typ: odstavec
+  de: |-
+    Vort si zo wissen: Sower verdient, as vurs. steit, ind dat gelt oevergelievert hait, der sall zo den hilligen sweren, der broderschaft getruwe ind hoult zo sin ind dat minste part dem meisten zo voulgen ind alle punte ind gesetze dis boichs zo halden, sowie dat nu gesat ind geordiniert is. Ind dan sall man in in dat boich schrijven vur einen broder ind niet ee.
+  cs: |-
+    Dále budiž vědomo: kdo si [bratrství] vysloužil {verdient}, jak je výše řečeno, a peníze odevzdal, ten má na svaté přísahat, že bude bratrstvu věrný a oddaný, že se jako menšina podřídí většině a že bude dodržovat všechny body a ustanovení této knihy {boichs}, jak jsou nyní stanoveny a zřízeny. A teprve potom se má zapsat do knihy jako bratr, a ne dříve.
+- typ: nadpis
+  uroven: 3
+  de: 15. Wan deim gelt, man in schrin lait.
+  cs: 15. O penězích, které se vkládají do pokladnice.
+- typ: odstavec
+  de: Verwendung des nach § 9 einkommenden Geldes.
+  cs: Použití peněz, které přicházejí podle § 9.
+- typ: odstavec
+  de: |-
+    Vort so is verdragen, dat man sulche gelt, in vurs. maissen in dat schrin gevelt ind gelacht wirt, geincherleie wijs deilen en sall, sonder man sall id besunder in ein kistgin legen zo der broderschaf behoif, warnunge zo geven, den schrinmeisteren ind boiden zo lonen. Ind vort of id sich erliefe, dat zo einchen zokomenden zijden der broeder me wurden dan einindzwenzich, dat man den damit dienen sall in maissen vurg.
+  cs: |-
+    Dále je usneseno, že peníze, které výše řečeným způsobem připadnou a vloží se do pokladnice {schrin}, se nemají nijak dělit, nýbrž se mají zvlášť uložit do truhličky {kistgin} pro potřebu bratrstva: k vydávání zaopatření {warnunge}[^1] a k placení správců pokladnice {schrinmeisteren} a posla {boiden}. A dále, kdyby se stalo, že by v nějaké budoucí době bylo bratří více než dvacet jedna, má se jim z nich posloužit výše řečeným způsobem.
+- typ: nadpis
+  uroven: 3
+  de: 16. Wie man schrinmister kissen salᵃ.
+  cs: 16. Jak se mají volit správci pokladniceᵃ.
+- typ: odstavec
+  de: Schreinmeisterwahl.
+  cs: Volba správců pokladnice.
+- typ: odstavec
+  de: |-
+    Vort so en sall man niet me dan zwene schrinmeistere kesen, der sall ein den slussel haven ind der ander dat schrin. Ind ein ieklich schrinmeister sall jairs haven eine m. ind ein schrinmeister sall zwei jair blijven.
+  cs: |-
+    Dále se nemají volit více než dva správci pokladnice; jeden z nich má mít klíč a druhý pokladnici. A každý správce pokladnice má dostávat ročně jednu marku a jeden správce pokladnice má zůstat dva roky.
+- typ: nadpis
+  uroven: 3
+  de: 17¹. Dez boiden loin.
+  cs: 17¹. Mzda posla.
+- typ: odstavec
+  de: Gebührnisse des Boten.
+  cs: Požitky posla.
+- typ: odstavec
+  de: |-
+    Vort so sal man unsme boden geven uis dem schrine zwa m. zo lone, darvur sall hie die geboder doin, ind allit dat, des noit were, vort was ind koichen umb helpen dragen ind lieveren. Ind darzo sall, der da dient, ieme einen koichen geven.
+  cs: |-
+    Dále se má našemu poslovi dávat z pokladnice dvě marky jako mzda; za to má [bratry] obsílat {geboder} a dělat vše, čeho by bylo třeba, a dále pomáhat roznášet a doručovat vosk a koláče. A k tomu mu ten, kdo slouží {dient}, má dát jeden koláč.
+- typ: nadpis
+  uroven: 3
+  de: 18. Van den koichen.
+  cs: 18. O koláčích.
+- typ: odstavec
+  de: Güte d. Kuchen, Termin, Prüfung.
+  cs: Jakost koláčů, lhůta, zkouška.
+- typ: odstavec
+  de: |-
+    Vort sower desen dienst deit, de sall bij sime eide die koichen doin maichen also goit, as scheffenkoichen des hohengerichtz van alders sint geweist, ind ouch boven zwene dage lank niet backen ind dat segel niemantz lenen. Ind sullen ouch die koichen u. s. w. wie V § 1.
+  cs: |-
+    Dále kdo tuto službu koná, má při své přísaze dát udělat koláče {koichen} tak dobré, jaké odedávna bývaly koláče šepmistrů {scheffenkoichen} Vysokého soudu {hohengerichtz}, a také je nepéci déle než dva dny a pečeť {segel} nikomu nepůjčovat.[^2] A mají také koláče atd. jako V § 1.
+- typ: odstavec
+  de: § 19 entspricht V § 2 mit dort vermerkter Abweichung.
+  cs: § 19 odpovídá V § 2 s odchylkou tam poznamenanou.
+- typ: odstavec
+  de: Versendung der Kuchen.
+  cs: Rozesílání koláčů.
+- typ: odstavec
+  de: |-
+    20². Item is id dan, dat die koichen goit sint, so sall, der da dient, ieklichem broder des niesten dagis of des anderen darna in sin huis senden zien der vurs. koichen.
+  cs: |-
+    20². Item jsou-li pak koláče dobré, má ten, kdo slouží, poslat každému bratrovi nejbližšího dne nebo den nato domů deset výše řečených koláčů.
+- typ: odstavec
+  de: § 21 entspricht V § 3 Absatz 1 mit dort vermerkten Abweichungen.
+  cs: § 21 odpovídá V § 3 odst. 1 s odchylkami tam poznamenanými.
+- typ: odstavec
+  de: Vorbehalt der Abänderung.
+  cs: Výhrada změny.
+- typ: odstavec
+  de: |-
+    22. Vort so hain wir uns behalden, alle punten zo verbesseren, zo kurten ind zo lengen mit deme meisten parte, as wir zosamen verboit sint, sodicke des noit were.
+  cs: |-
+    22. Dále jsme si vyhradili všechny body opravovat, zkracovat a prodlužovat většinou, když jsme společně obesláni, kolikrát by toho bylo třeba.
+- typ: odstavec
+  de: Ebd. ff. 28—30.
+  cs: Tamtéž fol. 28–30.
+- typ: odstavec
+  de: 'a) Zusatz von anderer Hand: mit dem meisten parte.'
+  cs: 'a) Dodatek jinou rukou: mit dem meisten parte [většinou].'
+- typ: odstavec
+  de: ¹ Vgl. V § 4.
+  cs: ¹ Srov. V § 4.
+- typ: odstavec
+  de: ² Vgl. V § 3 Absatz 2.
+  cs: ² Srov. V § 3 odst. 2.
+poznamky:
+- n: 1
+  text: 'Warnunge – podle editorovy marginálie k § 7 (s. 196: „Wachs für verstorbene Brüder“) jde o dar vosku pozůstalým po zemřelém bratrovi; slovo patrně znamená „zaopatření, výbava“ (střhn. warnunge, k warnen = opatřit, vystrojit). Překládáno „zaopatření“.'
+- n: 2
+  text: 'Segel (pečeť) – patrně pečetidlo či razítko bratrstva, jímž se koláče označovaly; zákaz jej půjčovat měl zabránit pečení „bratrských“ koláčů pro cizí.'

@@ -1,0 +1,103 @@
+id: '191'
+list: '191'
+strana: recto
+sken: 198
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    broder in unser broderschaf dan sime sone of sime broder dan unse broderschaf gelden wilt, de sal de broderschaf gelden vur 36 gl.¹.
+  cs: |-
+    bratr v našem bratrstvu {broderschaf} by pak chtěl svému synovi nebo svému bratrovi naše bratrstvo koupit, ten má bratrstvo koupit za 36 zlatých {gl.}¹.
+- typ: odstavec
+  de: Verlosung der Bruderschaft.
+  cs: Losování o bratrství.
+- typ: odstavec
+  de: |-
+    7. Item wer't sache, dat it viele, dat man einiche broderschaf verkoufen sulde ind dan me dan ein were, de die broderschaf gelden wulden, so solint si umb die broderschaf lossen. Ind soweme die broderschaf mit deme losse dan velt, de sal si behalden ja van unsen verdienden broderen.
+  cs: |-
+    7. Item kdyby se stalo, že by se mělo prodat nějaké bratrství a bylo by pak více než jeden, kdo by je chtěli koupit, mají o bratrství losovat. A komu pak bratrství losem připadne, ten si je ponechá, a to jako bratrství našich vysloužilých bratří {verdienden broderen}.[^1]
+- typ: nadpis
+  uroven: 3
+  de: 8. Wat man vur diese broderschaft geifen salᵃ.
+  cs: 8. Co se má za toto bratrstvo dátᵃ.
+- typ: odstavec
+  de: Eintrittsgebühr für Fremde.
+  cs: Vstupní poplatek pro cizí.
+- typ: odstavec
+  de: |-
+    Item wer't sache, dat einich man diese broderschaf gulde, des vader of broder neit verdient in weren, de sal unse broderschaf gelden umb 45² gl. ind neit nairre.
+  cs: |-
+    Item kdyby si toto bratrstvo koupil někdo, jehož otec ani bratr nebyli vysloužilí {verdient}, ten má naše bratrstvo koupit za 45² zlatých a ne levněji.
+- typ: odstavec
+  de: Ebd. ff. 22'—23.
+  cs: Tamtéž fol. 22'–23.
+- typ: nadpis
+  uroven: 3
+  de: III. (1388—1404³.) Beschluss vermischten Inhalts.
+  cs: III. (1388–1404³.) Usnesení smíšeného obsahu.
+- typ: odstavec
+  de: Über die Güte der Kuchen.
+  cs: O jakosti koláčů.
+- typ: odstavec
+  de: |-
+    1. Vort sowe desen dienst deit, de sal die koichen doen machen as guet, as die scheffenenkoichen des hoingerichtz van alders sint geweist. Ind Rutger of ieman anders, de die koichen machent, soilen zen heilgen sweiren, dieselve koichen as guet zu machen, as vurs. steit.
+  cs: |-
+    1. Dále kdo tuto službu {dienst} koná, má dát koláče {koichen} udělat tak dobré, jaké odedávna bývaly koláče šepmistrů {scheffenenkoichen} Vysokého soudu {hoingerichtz}. A Rutger nebo kdokoli jiný, kdo ty koláče peče, mají na svaté přísahat, že tytéž koláče udělají tak dobré, jak je výše řečeno.[^2]
+- typ: odstavec
+  de: Vorzugsrecht d. Verwandten von Brüdern.
+  cs: Přednostní právo příbuzných bratří.
+- typ: odstavec
+  de: |-
+    2. Vort were sache, dat unser broeder einger afgienge, were dan sache, dat iemans queme ind gesunne der broiderschaf vur sinen sun of vur sinen broider, sowen he dan da nente, vur den he der gesunne, de sall sij haven ind behalden ind sal si nieman anders geven.
+  cs: |-
+    2. Dále kdyby některý z našich bratří {broeder} zemřel a kdyby pak někdo přišel a žádal o bratrství pro svého syna nebo pro svého bratra, ten, koho by pak jmenoval a pro koho o ně žádá, je má mít a ponechat si a nemá se dávat nikomu jinému.
+- typ: odstavec
+  de: Schreinmeister.
+  cs: Správci pokladnice.
+- typ: odstavec
+  de: |-
+    3. Vort so sal man niet me dan zwene schrijnmeister haven; der sal einre die slussel hain ind der ander dat schrijn ind ieklich schrinmeister sal haven des jairs 1 m. ind niet me⁴.
+  cs: |-
+    3. Dále se nemají mít více než dva správci pokladnice {schrijnmeister}; jeden z nich má mít klíč a druhý pokladnici {schrijn} a každý správce pokladnice má dostávat ročně 1 marku a nic víc⁴.
+- typ: odstavec
+  de: Ebd. f. 23.
+  cs: Tamtéž f. 23.
+- typ: nadpis
+  uroven: 3
+  de: IV. 1404 Juli 6. Satzungen (Erneuerung der Satzungen I v. 1388 Juli 5 und II. und III v. 1388—1404⁵).
+  cs: IV. 6. července 1404. Ustanovení (obnovení ustanovení I z 5. července 1388 a II. a III z let 1388–1404⁵).
+- typ: odstavec
+  de: |-
+    In den jairen unss herren duiseut vierhondert ind vier des andern sondages na s. Johans dage baptisten verdroigen die broedere deser nuwer ordinancien in deser wijs, as herna geschreven steitᵇ:
+  cs: |-
+    Léta Páně tisícího čtyřstého čtvrtého, druhou neděli po svátku sv. Jana Křtitele, se bratři usnesli na těchto nových ustanoveních {ordinancien} tímto způsobem, jak je dále psánoᵇ:
+- typ: odstavec
+  de: |-
+    a) Die Überschrift ist gleichzeitig mit der von § 6 und fehlt 1404. b) Am Rande der einzelnen Paragraphen sind teilweise Inhaltsangaben von späteren Schreibern des 15. Jahrhd. hinzugefügt.
+  cs: |-
+    a) Nadpis je současný s nadpisem § 6 a roku 1404 chybí. b) Na okraji jednotlivých paragrafů jsou zčásti připsány obsahové poznámky pozdějších písařů 15. století.
+- typ: odstavec
+  de: '¹ 1404 statt 36 gl. nunmehr: 40 gl. rinzsch.'
+  cs: '¹ Roku 1404 místo 36 gl. nyní: 40 gl. rinzsch [40 rýnských zlatých].'
+- typ: odstavec
+  de: '² 1404: vunfzich.'
+  cs: '² 1404: vunfzich [padesát].'
+- typ: odstavec
+  de: |-
+    ³ Nach der Stellung im Buche datiert. Satzung III ist von anderer Hand geschrieben als die vorausgehende Satzung II und die Schrift weist mehr auf die Zeit um 1400.
+  cs: |-
+    ³ Datováno podle místa v knize. Ustanovení III je psáno jinou rukou než předcházející ustanovení II a písmo ukazuje spíše na dobu kolem roku 1400.
+- typ: odstavec
+  de: '⁴ Zusatz 1404: Ind der ein schrinmester sall zwei jar bliven.'
+  cs: '⁴ Dodatek 1404: Ind der ein schrinmester sall zwei jar bliven [A jeden správce pokladnice má zůstat dva roky].'
+- typ: odstavec
+  de: ⁵ Die einzelnen Abweichungen sind dort vermerkt.
+  cs: ⁵ Jednotlivé odchylky jsou poznamenány tam.
+poznamky:
+- n: 1
+  text: 'Závěr „de sal si behalden ja van unsen verdienden broderen“ je nejasný; „ja“ snad zesiluje („právě, totiž“), smysl je patrně ten, že vylosovaný získá bratrství v plném rozsahu jako ostatní vysloužilí bratři. Překlad je výkladový.'
+- n: 2
+  text: 'Hoingericht = Vysoký (arcibiskupský) soud v Kolíně, jehož přísedícími byli šepmistři (Schöffen); jejich koláče sloužily jako měřítko jakosti. Rutger je patrně pekař, který koláče pro bratrstvo pekl.'

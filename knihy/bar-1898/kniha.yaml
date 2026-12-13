@@ -1,0 +1,90 @@
+id: bar-1898
+nazev: Koblenzské řemeslnické řády – krejčí, tkalci vlny a kloboučníci (1405–1471)
+nazev_orig: Urkunden und Akten zur Geschichte der Verfassung und Verwaltung der Stadt Koblenz bis zum Jahre 1500
+podtitul: 'Výběr: oddíl VIII „Einige Quellen aus dem Bereiche des Handwerks“ – úvod editora, ceny chleba 1405, nařízení rady o mzdách 1416 (mzdy krejčích a kožešníků), řád tkalců vlny 1432, mistrovská zkouška krejčích 1454, krejčovský cech 1459 a řád kloboučníků 1471.'
+autor: Max Bär
+autor_razeni: 'Bär, Max'
+autor_zivot: 'Max Bär (1855–1928), pruský archivář a historik; působil ve Státním archivu v Koblenci, v letech 1901–1912 budoval a vedl nově založený Státní archiv v Gdaňsku (tzv. Bärův princip pořádání), poté byl ředitelem Státního archivu v Koblenci. Pro Gesellschaft für Rheinische Geschichtskunde vydal prameny k ústavním a správním dějinám Koblenze do roku 1500.'
+vydani: 'Bonn, Hermann Behrendt, 1898 (Publikationen der Gesellschaft für Rheinische Geschichtskunde XVII)'
+rok: 1898
+katalog: 'Internet Archive urkundenundakte00brgoog (digitalizace Google Books, exemplář Harvard College Library)'
+rozsah: '296 s. PDF; v edici s. 225–241 (oddíl VIII až po řád kloboučníků)'
+jazyk: de          # jazyk originálu: pole `de` ve stranách obsahuje NĚMECKÝ (středoněmecký, latinský) text
+jazyk_orig: středoněmčina (moselská franština) 15. století v koblenzských nařízeních, latina (výpisy z celních rolí), němčina 1898 (úvod, záhlaví a poznámky editora)
+popis: >-
+  Bärova edice shromažďuje prameny k ústavě a správě Koblenze do roku 1500: městská práva, přísahy úředníků, celní
+  a tržní řády, soudní knihy a nařízení rady. Oddíl VIII obsahuje několik pramenů k řemeslu, jak se zachovaly – úvahu
+  editora o svobodném či nesvobodném postavení nejstarších koblenzských řemeslníků (ševců), ceny a váhu chleba z roku
+  1405 a nařízení rady z roku 1416 o ochraně polí a o mzdách řemeslníků, v němž jsou i sazby za šití suknic, tabardů,
+  kukel, nohavic, kabátců, ženských plášťů a huk a mzda kožešníka pracujícího v domě zákazníka. Následují řád tkalců
+  vlny (1432), nařízení rady o mistrovské zkoušce krejčích (1454) s popisem mistrovských kusů, výsada krejčovského cechu
+  přijímat jen manželsky zrozené (1459) a řád výrobců plstěných klobouků (1471).
+prekladatel: Překlad s pomocí LLM ze skenu (Internet Archive / Google), revize AI 2026
+strankovani: strany
+strany_poznamka: >-
+  Edice čísluje strany podle tisku. Zařazen je celý oddíl VIII od s. 225 po konec řádu kloboučníků na s. 241; zbytek
+  s. 241 (č. 7, řád pro vinné šroťáky – „Schröder“ zde nejsou krejčí) se nepřepisuje.
+zdroj_textu: 'Text je přepsán ze skenu Internet Archive (digitalizace Google) s oporou v pomocném OCR (Tesseract).'
+
+sken:
+  instituce: Internet Archive (digitalizace Google Books)
+  kratce: IA
+  portal: archive.org
+  paticka: 'Sken: Internet Archive / Google Books'
+  signatura: 'archive.org urkundenundakte00brgoog'
+  id: urkundenundakte00brgoog
+  url_dilo: https://archive.org/details/urkundenundakte00brgoog
+  # Prohlížeč IA čísluje snímky od 0: snímek n = strana PDF − 1 (ověřeno: n257 = s. 232); strana tisku N = strana PDF N + 26.
+  zaklad_id: -1
+  url_strana: https://archive.org/details/urkundenundakte00brgoog/page/n{erara_id}/mode/1up
+  # Náhledy lokální, výška 1100 px, 4 odstíny šedi.
+  url_obrazek: obrazky/sken-{sken4}.png
+  licence: 'Volné dílo (editor M. Bär † 1928); digitalizace Google Books, zveřejněno Internet Archive'
+  poznamka: 'Sken = strana PDF z Internet Archive (296 stran: 9 titul, strana tisku N = PDF N + 26). Náhledy skenů jsou zmenšené kopie oříznuté na sazbu, uložené u edice (obrazky/sken-NNNN.png).'
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je NĚMECKY ve třech vrstvách: (a) úvod k oddílu, záhlaví listin, údaje o pramenech a poznámky
+  editora (němčina 1898), (b) nařízení koblenzské rady a cechovní řády 15. stol. ve středoněmčině (moselská franština:
+  ind / und = a, ader / of = nebo, nyt / nit = ne, sal / sullent = má / mají, eyn yclich = každý, vurgeschrieven =
+  výše psaný, ß. = šilink, d. = peník, hl. = haléř, mr. = marka, alb. = albus), (c) latina (výpisy z celních rolí
+  1104 a 1209 v poznámkách, datace „Acta sunt …“, „Datum …“). Text se PŘEPISUJE ZE SKENU (`raw/skeny-bar/`); pomocné
+  OCR v `zdroje/ocr/` (Tesseract, model eng) je jen opora – plete ä/ö/ü, ß, zlomky (3¹/₂), horní indexy poznámek
+  a čísla řádků. Pravopis tisku zachovej přesně (u/v, i/j/y, velká a malá písmena, interpunkce editora, zlomky piš
+  „3¹/₂“). Živé záhlaví (číslo strany), patu archu („Bär, Urkunden u. Akten.“ + číslo) a ČÍSLA ŘÁDKŮ na okraji
+  (5, 10, 15 …) vynech.
+
+  STRUKTURA: úroveň 1 = nadpis oddílu „VIII. Einige Quellen aus dem Bereiche des Handwerks.“ / „VIII. Několik pramenů
+  z oblasti řemesla.“ (s. 225). Úroveň 2 = záhlaví listiny editora včetně data na dalším řádku, jako jeden blok:
+  „3. Ordnung der Wollenweber. 1432.“ / „3. Řád tkalců vlny. 1432.“ Údaj o prameni pod záhlavím (petit: „Aeltestes
+  Rathbuch Bl. 10. …“) = samostatný odstavec; signatury a citace ponech, vysvětlující slova přelož. Vlastní nadpis
+  v listině („Ordenonge der wever, daruf sy swerent.“) = úroveň 3. Číslované články nařízení 1416 („25. Item …“) jsou
+  samostatné odstavce s číslem. Poznámky pod čarou: textové s písmeny („a) Von späterer Hand …“) a věcné s horními
+  čísly („¹ Mittelrhein. U.-B. I, 468: …“) – každá jako samostatný odstavec za textem strany, nejdřív v pořadí tisku;
+  odkazy v textu piš horními indexy Unicode (¹ ² ³, ᵃ ᵇ ᶜ). Pokračuje-li odstavec nebo poznámka z předchozí strany,
+  nastav `pokracovani: true`; slovo rozdělené přes hranici stran ponech celé na straně, kde začíná.
+
+  PŘEKLAD: nařízení věrně a srozumitelně současnou češtinou, bez archaizace, se zachováním formulí („Budiž vědomo, že
+  my, šultys, šepmistři, purkmistři a rada…“, „Na svědectví toho…“). Latinu překládej také. Úvod a poznámky editora
+  věcně a plynule. Zkratky editora: Vgl. = srov., U.-B. = Urkundenbuch (ponech), Bl. = list, S. = s., Nr. = č.,
+  Jh. = stol. Instituce: scholteiß / Schultheiss = šultys, scheffen / Schöffen = šepmistři, burgermeister = purkmistr,
+  rait = rada, alt ind nuwe rait = stará a nová rada, amptman = amtman (úředník trevírského arcibiskupa), unser
+  gnediger herr von Trere = náš milostivý pán trevírský (arcibiskup), Zöllner = celník, S. Simeonstift = kapitula
+  sv. Simeona. Data: svátky česky („uf sente Johans Baptiste tag“ = na den sv. Jana Křtitele), „more treverensi /
+  secundum stilum treverensem“ = podle trevírského stylu (rok začínal 25. března) – data převádí jen editor.
+
+  TERMINOLOGIE (výchozí, shodně s loesch-1907, viz glosář): ampt = cech (řemeslo jako korporace), zunft = cech,
+  broderschaft = bratrstvo, meister = mistr, knecht = tovaryš, meister knecht = stárek, lerknecht = učeň, werkstat =
+  dílna, boesse / pene = pokuta, eyd = přísaha. Řemesla: cleyder snyder / snyder = krejčí, snyder ampt = cech krejčích,
+  wever = tkadlec (vlny), wollen ampt = cech tkalců vlny, peltzer / kursener = kožešník, filzhodemecher / hodemecher =
+  kloboučník (výrobce plstěných klobouků). Oděvy: rock = suknice, frauwen rock = ženská suknice, kogel = kukla,
+  tabart / thabart / tapert = tabard, wammesch / wambusch = kabátec, hoisen = nohavice, heuke = huka, mantel = plášť,
+  sarrock = sarrock (uveď ve {…}; druh suknice – výklad do poznámky jen s oporou), eynfeldich = jednoduchý (bez
+  podšívky), dubel = dvojitý (podšitý), slecht = prostý (bez zdobení), cleydungh = oblečení, kleidung. Látky a postupy:
+  doich / gewant = sukno, lynen duch = lněné plátno, verven = barvit, weyt = boryt, rode = mořena, karten = mykací
+  štětky (karty), snyden = stříhat, sneden = střih (kus k vystřižení), peltzwerk = kožešinové zboží. Peníze a míry:
+  mr. = marka, ß. = šilink, d. / pennig = peník, hl. / haller = haléř, alb. = albus (bílý peník), brab. = brabantský,
+  engelsch = anglický peník, malder = maldr, phunt = libra, loit = lot, quart = kvarta, kop = koflík (míra vína),
+  morgen = jitro. Původní termín uváděj při prvním výskytu na straně ve složené závorce v podobě z tisku:
+  „krejčí {snyder}“. Nejasná slova (vysvětluje-li je editor, drž se jeho výkladu) zapiš do zprávy.
